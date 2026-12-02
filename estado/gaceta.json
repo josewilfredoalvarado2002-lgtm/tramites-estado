@@ -80255,6 +80255,67 @@
    "tamano": "2.27 MB",
    "version": 2
   },
+  "37303": {
+   "actos": 2,
+   "extraido": "2026-12-01",
+   "fecha": "2026-11-24",
+   "notas": [
+    "11 Normativa/Acuerdos/2026/Acuerdo 068-2026 (Gaceta 37303).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 069-2026 (Gaceta 37303).md"
+   ],
+   "paginas": 56,
+   "paginas_a": 16,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37303 (2026-11-24).md",
+   "tamano": "6.86 MB",
+   "version": 2
+  },
+  "37304": {
+   "actos": 1,
+   "extraido": "2026-12-01",
+   "fecha": "2026-11-25",
+   "notas": [
+    "11 Normativa/Acuerdos/2026/Acuerdo 070-2026 (Gaceta 37304).md"
+   ],
+   "paginas": 28,
+   "paginas_a": 4,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37304 (2026-11-25).md",
+   "tamano": "4.45 MB",
+   "version": 2
+  },
+  "37305": {
+   "actos": 1,
+   "extraido": "2026-12-01",
+   "fecha": "2026-11-26",
+   "notas": [
+    "11 Normativa/Acuerdos/2026/Acuerdo 405-2026 (Gaceta 37305).md"
+   ],
+   "paginas": 44,
+   "paginas_a": 12,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37305 (2026-11-26).md",
+   "tamano": "5.98 MB",
+   "version": 2
+  },
+  "37306": {
+   "actos": 1,
+   "extraido": "2026-12-01",
+   "fecha": "2026-11-27",
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 032-2026 (Gaceta 37306).md"
+   ],
+   "paginas": 80,
+   "paginas_a": 4,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37306 (2026-11-27).md",
+   "tamano": "3.26 MB",
+   "version": 2
+  },
   "37307": {
    "actos": 1,
    "extraido": "2026-11-28",
@@ -80268,6 +80329,22 @@
    "resultado": "ok",
    "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37307 (2026-11-28).md",
    "tamano": "607.28 KB",
+   "version": 2
+  },
+  "37308": {
+   "actos": 2,
+   "extraido": "2026-12-01",
+   "fecha": "2026-11-30",
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto PCM-020-2026 (Gaceta 37308).md",
+    "11 Normativa/Decretos/2026/Decreto 324-2026 (Gaceta 37308).md"
+   ],
+   "paginas": 108,
+   "paginas_a": 64,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37308 (2026-11-30).md",
+   "tamano": "12.66 MB",
    "version": 2
   }
  },
@@ -80459,8 +80536,9 @@
   "2026-06",
   "2026-07",
   "2026-08",
-  "2026-09"
+  "2026-09",
+  "2026-10"
  ],
- "ultima_corrida": "2026-11-30 15:33",
+ "ultima_corrida": "2026-12-01 23:58",
  "version": 1
 }

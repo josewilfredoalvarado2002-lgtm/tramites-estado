@@ -8,7 +8,12 @@ tipo: "normativa_mes"
 
 | Fecha | Edición | Actos de la Sección A |
 | --- | --- | --- |
+| 2026-11-30 | [[11 Normativa/La Gaceta/2026/La Gaceta 37308 (2026-11-30)\|La Gaceta 37308]] | 2 |
 | 2026-11-28 | [[11 Normativa/La Gaceta/2026/La Gaceta 37307 (2026-11-28)\|La Gaceta 37307]] | 1 |
+| 2026-11-27 | [[11 Normativa/La Gaceta/2026/La Gaceta 37306 (2026-11-27)\|La Gaceta 37306]] | 1 |
+| 2026-11-26 | [[11 Normativa/La Gaceta/2026/La Gaceta 37305 (2026-11-26)\|La Gaceta 37305]] | 1 |
+| 2026-11-25 | [[11 Normativa/La Gaceta/2026/La Gaceta 37304 (2026-11-25)\|La Gaceta 37304]] | 1 |
+| 2026-11-24 | [[11 Normativa/La Gaceta/2026/La Gaceta 37303 (2026-11-24)\|La Gaceta 37303]] | 2 |
 | 2026-11-23 | [[11 Normativa/La Gaceta/2026/La Gaceta 37302 (2026-11-23)\|La Gaceta 37302]] | 1 |
 | 2026-11-21 | [[11 Normativa/La Gaceta/2026/La Gaceta 37301 (2026-11-21)\|La Gaceta 37301]] | 3 |
 | 2026-11-20 | [[11 Normativa/La Gaceta/2026/La Gaceta 37300 (2026-11-20)\|La Gaceta 37300]] | 8 |
