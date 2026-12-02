@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "noviembre 3, 2026"
 dominio_verificado: "sar.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:15
-huella: "980e6036ddaca64494f0c82aa217109d7cab1de4b7597cc17a603413c0a45143"
+extraido: 2026-12-02T05:27
+huella: "e5e6577a31d2407a30d24b69e51eadd2f9b68475a5096fa07c754df7cc3ac3b0"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -57,7 +57,7 @@ Teléfono y/o Celular y Correo Electrónico, RTN del Peticionario)
 3. Justificante boletín de pago libre por Actos Administrativos (L. 200.00).
 
 Nota: En caso de ser solicitado por un representante procesal o apoderado legal, se debe acompañar poder o carta poder debidamente autenticado, Documento Nacional de Identificación
-(DNI) para hondureños, Pasaporte o C arné de Residente vigente para extranjeros, indicando si posee las siguientes facultades:
+(DNI) para hondureños, Pasaporte o Carné de Residente vigente para extranjeros, indicando si posee las siguientes facultades:
 - Facultades para comparecer a realizar el trámite.
 - Facultades para firmar.
 
@@ -69,8 +69,8 @@ MINISTRA (O) DIRECTORA (O)
 SERVICIO DE ADMINISTRACIÓN DE RENTAS
 
 Yo: _____________________________________________________________________, hondureño(a), mayor de edad, profesión __________________________________________________, portador de la tarjeta de identidad número ______________________________, con teléfono celular número
-____________________, correo electrónico_____________________________ actuando en mi condición ________________________________________________ ( personal, propietario del negocio, apoderado legal, representante legal o procesal ), de ______________________________
-(razón, denominación o nombre comercial del negocio), con R.T.N número_____________________________, del domicilio tributario________________________________________________________, ( domicilio tributario completo), con teléfono número _____________________, celular número ___________________, correo electrónico___________________________________, comparezco ante usted Señora (o) Ministra
+____________________, correo electrónico_____________________________ actuando en mi condición ________________________________________________ (personal, propietario del negocio, apoderado legal, representante legal o procesal), de ______________________________
+(razón, denominación o nombre comercial del negocio), con R.T.N número_____________________________, del domicilio tributario________________________________________________________, (domicilio tributario completo), con teléfono número _____________________, celular número ___________________, correo electrónico___________________________________, comparezco ante usted Señora (o) Ministra
 (o) Directora (o) para solicitar enlace del RTN por duplicidad en el número y/o tipo de identificación, traslado documentos, declaraciones y pagos del RTN número _________________________ al RTN número
 __________________________, en base a los siguientes hechos y consideraciones de derecho:
 ___________________________________________________________________________________.
@@ -99,7 +99,7 @@ Formato de Muestra
 ## Fuente
 
 - Ficha: https://www.sar.gob.hn/download/requisitos-solicitud-de-enlace-por-duplicidad-persona-natural/
-- Fecha y hora de extracción: 2026-11-14 00:15 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:27 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

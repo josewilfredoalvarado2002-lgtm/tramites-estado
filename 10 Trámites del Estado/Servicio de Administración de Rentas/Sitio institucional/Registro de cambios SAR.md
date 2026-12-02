@@ -2,6 +2,21 @@
 
 Cada corrida agrega una entrada arriba.
 
+## 2026-12-02 05:27
+
+**Actualizadas (10)**
+
+- [[10 Trámites del Estado/Servicio de Administración de Rentas/Sitio institucional/SAR-24191 Requisitos Solicitud de Enlace por Duplicidad Persona Natural|Requisitos Solicitud de Enlace por Duplicidad Persona Natural]]
+- [[10 Trámites del Estado/Servicio de Administración de Rentas/Sitio institucional/SAR-21490 Constancia de Inicio de Operaciones y Constancia de Inscripción en el RTN|Constancia de Inicio de Operaciones y Constancia de Inscripción en el RTN]]
+- [[10 Trámites del Estado/Servicio de Administración de Rentas/Sitio institucional/SAR-3320 Solicitud de Verificación de Autorización de Impresión|Solicitud de Verificación de Autorización de Impresión]]
+- [[10 Trámites del Estado/Servicio de Administración de Rentas/Sitio institucional/SAR-3318 Notificación de Utilización de Papel Térmico|Notificación de Utilización de Papel Térmico]]
+- [[10 Trámites del Estado/Servicio de Administración de Rentas/Sitio institucional/SAR-3313 Notificación de Documentos Fiscales Impresos y No Entregados por Hurto, Robo, Extravió o Destrucción|Notificación de Documentos Fiscales Impresos y No Entregados por Hurto, Robo, Extravió o Destrucción]]
+- [[10 Trámites del Estado/Servicio de Administración de Rentas/Sitio institucional/SAR-3308 Requisitos Solicitud de Activación o Cancelación de Documentos Fiscales Pendientes de Activar por Imprenta Fue|Requisitos Solicitud de Activación o Cancelación de Documentos Fiscales Pendientes de Activar por Imprenta Fuera de la Tabla Pública]]
+- [[10 Trámites del Estado/Servicio de Administración de Rentas/Sitio institucional/SAR-22569 Notificación de Baja de Obligaciones por fallecimiento Persona Natural no constituida como Comerciante Individ|Notificación de Baja de Obligaciones por fallecimiento Persona Natural no constituida como Comerciante Individual]]
+- [[10 Trámites del Estado/Servicio de Administración de Rentas/Sitio institucional/SAR-22568 Notificación de Baja de Obligación por cierre temporal de operaciones|Notificación de Baja de Obligación por cierre temporal de operaciones]]
+- [[10 Trámites del Estado/Servicio de Administración de Rentas/Sitio institucional/SAR-21513 Inscripción del registro de prestamistas no bancarios|Inscripción del registro de prestamistas no bancarios]]
+- [[10 Trámites del Estado/Servicio de Administración de Rentas/Sitio institucional/SAR-21510 Demarcación del Registro de Prestamista no Bancario|Demarcación del Registro de Prestamista no Bancario]]
+
 ## 2026-11-16 16:44
 
 **Actualizadas (1)**

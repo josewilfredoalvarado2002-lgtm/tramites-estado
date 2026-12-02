@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "junio 3, 2026"
 dominio_verificado: "sar.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:15
-huella: "f5e56c618c36eeccfff8a039b6bc1335f177cbae7b707d8f2f0745f86e28a31c"
+extraido: 2026-12-02T05:27
+huella: "db0fed6d201906620032c21aecc4327778b63a83f7ebf6a82e1e3448f6386a6d"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -71,7 +71,7 @@ generará su constancia. Realice la descarga del documento solicitado.
 ## Fuente
 
 - Ficha: https://www.sar.gob.hn/download/solicitud-constancia-de-inicio-de-operaciones-prestamistas-no-bancarios-solvencia-de-persona-natural-asalariada-contribucion-especial/
-- Fecha y hora de extracción: 2026-11-14 00:15 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:27 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

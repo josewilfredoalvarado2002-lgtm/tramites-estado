@@ -2,6 +2,12 @@
 
 Cada corrida agrega una entrada arriba.
 
+## 2026-12-02 05:28
+
+**Actualizadas (1)**
+
+- [[10 Trámites del Estado/Comisión Nacional de Bancos y Seguros/Sitio institucional/CNBS-13674 Sistema de Gestiones Electrónicas|Sistema de Gestiones Electrónicas]]
+
 ## 2026-11-16 16:44
 
 Sin cambios en el sitio.

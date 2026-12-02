@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "julio 30, 2026"
 dominio_verificado: "sar.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:15
-huella: "e655679f5229b82a374ff6055d152decfcb7555e976c26e10a9bd6ce8313462e"
+extraido: 2026-12-02T05:27
+huella: "346c9953def2e49c519597222692cc2b16cd6aa100fab3c7a83fcb98ae778165"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -51,7 +51,7 @@ Escrito de Solicitud que contenga los requisitos establecidos en el Artículo 61
 Carta poder o poder especial, debidamente autenticado
 Balance inicial (EXCEL) Cualquier otra información que el OT considere necesaria para sustentar su petición
 Balance inicial, firmados, sellados y timbrados. (Formato PDF)
-Recibo TGR -1 -Institución 449 - Rubro
+Recibo TGR-1 -Institución 449 - Rubro
 12205, por un monto de L50.00 con su comprobante de pago o timbres de contratación del Estado en físico.
 Escritura de Constitución y sus modificaciones
 Comprobante de boletín de pago L200.00
@@ -64,7 +64,7 @@ Comprobante de boletín de pago L200.00
 ## Fuente
 
 - Ficha: https://www.sar.gob.hn/download/inscripcion-del-registro-de-prestamistas-no-bancarios/
-- Fecha y hora de extracción: 2026-11-14 00:15 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:27 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "ahac.gob.hn"
 verificacion_dominio: "verificado (GI)"
-extraido: 2026-11-14T00:48
-huella: "025505f415851991c55d775cccf8821fa4640a64880d6449b55d1da3238eaea7"
+extraido: 2026-12-02T06:04
+huella: "c30da2f10f8ead4b4acb572f40f614e96493a3cd974346dff858e4f234b7667b"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -67,7 +67,7 @@ Comercial Hondureño solo deberá de cumplir con los requisitos de experiencia r
 
 ## Notas (según el documento)
 
-Presentada la información el solicitante deb erá presentar el original y la copia de todos los documentos solicitados. Los orig inales serán devueltos al solicitante una vez constatados por el responsable de licencias. Las formas PEL -FORM-006 Y PEL-FORM-008 puede solicitarlas en la AHAC o en la página Web:
+Presentada la información el solicitante deberá presentar el original y la copia de todos los documentos solicitados. Los originales serán devueltos al solicitante una vez constatados por el responsable de licencias. Las formas PEL-FORM-006 Y PEL-FORM-008 puede solicitarlas en la AHAC o en la página Web:
 
 ## Otro texto del documento
 
@@ -84,7 +84,7 @@ SECCION DE LICENCIA
 ## Fuente
 
 - Ficha: https://ahac.gob.hn/Documentos_Licencias_v1
-- Fecha y hora de extracción: 2026-11-14 00:48 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 06:04 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

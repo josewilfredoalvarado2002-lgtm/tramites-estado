@@ -12,13 +12,14 @@ para_que: "Estudio de interferencia timbrado, sellado y firmado, por un profesio
 tiene_requisitos: true
 url_ficha: "https://conatel.gob.hn/formas-requisitos"
 documentos:
-  - "https://cms.conatel.gob.hn/assets/b9aeab3b-5be4-4f16-90ea-df197974d24d"
+  - "https://cms.conatel.gob.hn/assets/d0f2970b-51bf-47bc-b34a-ab724894ec25"
+  - "https://cms.conatel.gob.hn/assets/1a106716-2807-4a1e-83a1-687e7f90cb2f"
   - "https://cms.conatel.gob.hn/assets/f2a99e7f-e5f0-42b1-9916-19eb90f246f7"
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "conatel.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:37
-huella: "ef80a3bed27fff7b82bb67757ab2cf25a0dc625dfb750cf54d9e6d2a57b32301"
+extraido: 2026-12-02T05:51
+huella: "e2a24d08aeb769f37b1bca4a1202bc9b6fe0c4ba7f93419a429e501478c575ed"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -95,13 +96,14 @@ Nomenclatura
 
 ## Documentos
 
-- [Forma 500](https://cms.conatel.gob.hn/assets/b9aeab3b-5be4-4f16-90ea-df197974d24d)
+- [Forma 500](https://cms.conatel.gob.hn/assets/d0f2970b-51bf-47bc-b34a-ab724894ec25)
+- [Instructivo 500](https://cms.conatel.gob.hn/assets/1a106716-2807-4a1e-83a1-687e7f90cb2f)
 - [Descargar PDF](https://cms.conatel.gob.hn/assets/f2a99e7f-e5f0-42b1-9916-19eb90f246f7)
 
 ## Fuente
 
 - Ficha: https://conatel.gob.hn/formas-requisitos
-- Fecha y hora de extracción: 2026-11-14 00:37 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:51 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

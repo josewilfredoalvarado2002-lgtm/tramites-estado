@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "ahac.gob.hn"
 verificacion_dominio: "verificado (GI)"
-extraido: 2026-11-14T00:48
-huella: "3793ff303ba4058e464c4ea5a27268214d54619c44598c7c566761dd2aeeb9f5"
+extraido: 2026-12-02T06:04
+huella: "0bee4e3cfdc0d0232c2af7b923c1d84973cfc91e55c50e953cb35ec40a91814f"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -64,7 +64,7 @@ PRIVADO AVIÓN, HELICÓPTERO, DIRIGIBLE Y AERONAVES DE DESPEGUE VERTICAL:
 
 ## Notas (según el documento)
 
-Presentada la información el solicitante deberá presentar el original y la copia de todos los documentos solicitados. Los originales serán de vueltos al solicitante una vez constatados por el responsable de licencias. Las formas PEL -FORM-006 Y PEL -FORM-008 puede solicitarlas en la AHAC o en la página Web: www.ahac.gob.hn.
+Presentada la información el solicitante deberá presentar el original y la copia de todos los documentos solicitados. Los originales serán devueltos al solicitante una vez constatados por el responsable de licencias. Las formas PEL-FORM-006 Y PEL-FORM-008 puede solicitarlas en la AHAC o en la página Web: www.ahac.gob.hn.
 
 ## Otro texto del documento
 
@@ -81,7 +81,7 @@ SECCION DE LICENCIA
 ## Fuente
 
 - Ficha: https://ahac.gob.hn/Documentos_Licencias_v1
-- Fecha y hora de extracción: 2026-11-14 00:48 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 06:04 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

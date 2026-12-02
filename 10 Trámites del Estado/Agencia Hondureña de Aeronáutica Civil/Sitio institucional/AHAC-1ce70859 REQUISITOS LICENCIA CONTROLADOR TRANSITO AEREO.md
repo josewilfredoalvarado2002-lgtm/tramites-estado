@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "ahac.gob.hn"
 verificacion_dominio: "verificado (GI)"
-extraido: 2026-11-14T00:48
-huella: "c4063902084551b72628255911ef8db8522b4ca4b12d442fde4c88cfb09d652f"
+extraido: 2026-12-02T06:04
+huella: "ded5e8a017907686c679a9d9612619a64b1f10d3bf26df0fa36a537049b628db"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -64,7 +64,7 @@ LICENCIA DE CONTROLADOR DE TRÁNSITO AÉREO
 
 ## Notas (según el documento)
 
-Presentada la información el solicitante deb erá presentar el original y la copia de todos los documentos solicitados. Los orig inales serán devueltos al solicitante una vez constatados por el responsable de licencias. Las formas PEL-FORM-007 y PEL-
+Presentada la información el solicitante deberá presentar el original y la copia de todos los documentos solicitados. Los originales serán devueltos al solicitante una vez constatados por el responsable de licencias. Las formas PEL-FORM-007 y PEL-
 FORM-008 puede solicitarlas en la AHAC o en la página Web: www.ahac.gob.hn.
 
 ## Otro texto del documento
@@ -82,7 +82,7 @@ SECCION DE LICENCIA
 ## Fuente
 
 - Ficha: https://ahac.gob.hn/Documentos_Licencias_v1
-- Fecha y hora de extracción: 2026-11-14 00:48 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 06:04 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

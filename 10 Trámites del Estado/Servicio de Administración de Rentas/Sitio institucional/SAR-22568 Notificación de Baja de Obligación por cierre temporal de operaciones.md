@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "junio 8, 2026"
 dominio_verificado: "sar.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:15
-huella: "5f143517c38009337c516e65b898add9a8d6838f00ad4689b596f26c657d5e1c"
+extraido: 2026-12-02T05:27
+huella: "7f30c6f56a327309472b51607243016117ff7e5f67a375da9a265b1b765c298a"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -66,7 +66,7 @@ Nota 2: En caso de reactivar operaciones antes del periodo establecido, debe pre
 ## Fuente
 
 - Ficha: https://www.sar.gob.hn/download/notificacion-de-baja-de-obligacion-cierre-temporal-de-operaciones/
-- Fecha y hora de extracción: 2026-11-14 00:15 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:27 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "ahac.gob.hn"
 verificacion_dominio: "verificado (GI)"
-extraido: 2026-11-14T00:48
-huella: "15053e8f16972090f85b31f9711859350e40052126d980602df8b0c3b3b596f1"
+extraido: 2026-12-02T06:04
+huella: "6018947f67d50be03c00921f7dd2247505356181a5280fff74748e471761c7d3"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -60,7 +60,7 @@ DOCUMENTOS NECESARIOS PARA RENOVACION DE HABILITACION DE INSTRUCTOR DE VUELO DE 
 
 ## Notas (según el documento)
 
-Presentada la información el solicitante deb erá presentar el original y la copia de todos los documentos solicitados. Los or iginales serán devueltos al solicitante una vez constatados por el responsable de licencias. Las formas PEL -FORM-006 Y PEL-FORM-008 puede solicitarlas en la AHAC o en la página Web:
+Presentada la información el solicitante deberá presentar el original y la copia de todos los documentos solicitados. Los originales serán devueltos al solicitante una vez constatados por el responsable de licencias. Las formas PEL-FORM-006 Y PEL-FORM-008 puede solicitarlas en la AHAC o en la página Web:
 
 ## Otro texto del documento
 
@@ -77,7 +77,7 @@ SECCION DE LICENCIA
 ## Fuente
 
 - Ficha: https://ahac.gob.hn/Documentos_Licencias_v1
-- Fecha y hora de extracción: 2026-11-14 00:48 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 06:04 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

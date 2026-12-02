@@ -12,13 +12,13 @@ para_que: "Presentar Constancia de que está Solvente Económica y Documentalmen
 tiene_requisitos: true
 url_ficha: "https://conatel.gob.hn/formas-requisitos"
 documentos:
-  - "https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224"
+  - "https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0"
   - "https://cms.conatel.gob.hn/assets/6ba0a214-491b-4ba2-b1c9-f3b5972578cf"
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "conatel.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:37
-huella: "bb1c92410ab456ae9b8e1b0f541a164bfe3e8e551bbce4ce12d39f237d3a581a"
+extraido: 2026-12-02T05:51
+huella: "3dda521c84a88f725dd2299a4652be84681968016768021720e5212d86b0bde2"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -74,13 +74,13 @@ Nomenclatura
 
 ## Documentos
 
-- [Forma 100](https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224)
+- [Forma 100](https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0)
 - [Descargar PDF](https://cms.conatel.gob.hn/assets/6ba0a214-491b-4ba2-b1c9-f3b5972578cf)
 
 ## Fuente
 
 - Ficha: https://conatel.gob.hn/formas-requisitos
-- Fecha y hora de extracción: 2026-11-14 00:37 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:51 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

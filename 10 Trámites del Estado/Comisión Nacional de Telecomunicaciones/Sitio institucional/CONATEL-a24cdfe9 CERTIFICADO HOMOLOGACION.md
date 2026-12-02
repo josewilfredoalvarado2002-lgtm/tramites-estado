@@ -12,15 +12,15 @@ para_que: "No consta en el sitio"
 tiene_requisitos: true
 url_ficha: "https://conatel.gob.hn/formas-requisitos"
 documentos:
-  - "https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224"
-  - "https://cms.conatel.gob.hn/assets/1c8fd333-9d86-4bc4-b52a-149ff074fa71"
-  - "https://cms.conatel.gob.hn/assets/1025c36f-9fc8-4753-ab6f-57392fc2a53f"
+  - "https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0"
+  - "https://cms.conatel.gob.hn/assets/8225bc27-5c46-4fee-8fc8-986af4b5a687"
+  - "https://cms.conatel.gob.hn/assets/514269ba-2fd7-4594-9eca-86167692e9d1"
   - "https://cms.conatel.gob.hn/assets/78edab0b-b099-44fe-8b96-d10c61dd42e8"
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "conatel.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:37
-huella: "91bc5cd8c306ae539f081d57dca7e87ae068461856ac19c5168d233517eae059"
+extraido: 2026-12-02T05:51
+huella: "3b2211533fc8cbd2ffd87677e7acf9992a2bbf7b34c7676599c9b7aa5361127c"
 estado_sitio: "Vigente"
 posible_equivalente_diger: "[[10 Trámites del Estado/Comisión Nacional de Telecomunicaciones/TR-55 Certificado de homologación|Certificado de homologación]]"
 ---
@@ -101,15 +101,15 @@ Referente a las Modificaciones de las características Técnicas del Equipo, o d
 
 ## Documentos
 
-- [Forma 100](https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224)
-- [Forma 870](https://cms.conatel.gob.hn/assets/1c8fd333-9d86-4bc4-b52a-149ff074fa71)
-- [Instructivo 870](https://cms.conatel.gob.hn/assets/1025c36f-9fc8-4753-ab6f-57392fc2a53f)
+- [Forma 100](https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0)
+- [Forma 870](https://cms.conatel.gob.hn/assets/8225bc27-5c46-4fee-8fc8-986af4b5a687)
+- [Instructivo 870](https://cms.conatel.gob.hn/assets/514269ba-2fd7-4594-9eca-86167692e9d1)
 - [Descargar PDF](https://cms.conatel.gob.hn/assets/78edab0b-b099-44fe-8b96-d10c61dd42e8)
 
 ## Fuente
 
 - Ficha: https://conatel.gob.hn/formas-requisitos
-- Fecha y hora de extracción: 2026-11-14 00:37 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:51 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

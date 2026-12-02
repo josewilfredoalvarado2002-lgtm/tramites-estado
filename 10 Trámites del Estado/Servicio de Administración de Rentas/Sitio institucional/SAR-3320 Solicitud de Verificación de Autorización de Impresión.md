@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "junio 9, 2026"
 dominio_verificado: "sar.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:15
-huella: "ddafd772f285df0bcc57950cc8ffded5282886808c80d890067ab2e70fea73a6"
+extraido: 2026-12-02T05:27
+huella: "c164e82f14dfbd3aac66caec72c9cf9b70b36e43250c4f25dd5c4c7cca339eb7"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -65,8 +65,8 @@ SE SOLICITA VERIFICACIÓN DE AUTORIZACIÓN DE IMPRESIÓN (PRÓRROGA DE FACTURACI
 MINISTRA (O) DIRECTORA (O)
 SERVICIO DE ADMINISTRACIÓN DE RENTAS
 
-Yo: _____________________________________________________________________, hondureño(a), mayor de edad, profesión __________________________________________________, portador de la tarjeta de identidad número ______________________________, con teléfono celular número ____________________, correo electrónico_____________________________ actuando en mi condición ________________________________________________ ( personal, propietario del negocio, apoderado legal, representante legal o procesal ), de ______________________________
-(razón, denominación o nombre comercial del negocio), con R.T.N número_____________________________, del domicilio tributario________________________________________________________, ( domicilio tributario completo), con teléfono número _____________________, celular número ___________________, correo electrónico___________________________________, comparezco ante usted Señora (o) Ministra
+Yo: _____________________________________________________________________, hondureño(a), mayor de edad, profesión __________________________________________________, portador de la tarjeta de identidad número ______________________________, con teléfono celular número ____________________, correo electrónico_____________________________ actuando en mi condición ________________________________________________ (personal, propietario del negocio, apoderado legal, representante legal o procesal), de ______________________________
+(razón, denominación o nombre comercial del negocio), con R.T.N número_____________________________, del domicilio tributario________________________________________________________, (domicilio tributario completo), con teléfono número _____________________, celular número ___________________, correo electrónico___________________________________, comparezco ante usted Señora (o) Ministra
 (o) Directora (o), para solicitar la verificación de autorización de impresión para utilizar documentos fiscales, en vista que actualmente el sistema de facturación ha rechazado la solicitud, en base a los siguientes hechos y consideraciones de derecho____________________________________________________ asimismo se encuentra en trámite pendiente de resolver el expediente número
 _____________________________ ingresado en fecha ___________________________ en la Dirección
 Regional ________________________________________________________.
@@ -101,7 +101,7 @@ Departamento de Asistencia al Cumplimiento Nacional
 ## Fuente
 
 - Ficha: https://www.sar.gob.hn/download/solicitud-de-verificacion-de-autorizacion-de-impresion/
-- Fecha y hora de extracción: 2026-11-14 00:15 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:27 (hora de Honduras, UTC-6)
 
 <!-- normas:inicio -->
 ## Normas citadas

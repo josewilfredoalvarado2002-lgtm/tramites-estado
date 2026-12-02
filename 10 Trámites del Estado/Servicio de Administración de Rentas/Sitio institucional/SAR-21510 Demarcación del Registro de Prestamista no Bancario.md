@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "julio 30, 2026"
 dominio_verificado: "sar.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:15
-huella: "128b13961a60f6e5f31c261913f17d638e3cc65c52b8f78b4f78cd98021c9be2"
+extraido: 2026-12-02T05:27
+huella: "3fb0d97a73440f2fc59554256d736348b403d5329b289a0bc2919e842ccac4ce"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -38,7 +38,7 @@ estado_sitio: "Vigente"
 
 ## Requisitos (según el documento oficial)
 
-REQUISITOS D E DEMARCACIÓN DEL REGISTRO DE PRESTAMISTA NO BANCARIO
+REQUISITOS DE DEMARCACIÓN DEL REGISTRO DE PRESTAMISTA NO BANCARIO
 
 Dirección Nacional de Cumplimiento Tributario
 Departamento de Gestión Tributaria
@@ -66,7 +66,7 @@ Comprobante de boletín de pago L200.00
 ## Fuente
 
 - Ficha: https://www.sar.gob.hn/download/demarcacion-del-registro-de-prestamista-no-bancario/
-- Fecha y hora de extracción: 2026-11-14 00:15 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:27 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

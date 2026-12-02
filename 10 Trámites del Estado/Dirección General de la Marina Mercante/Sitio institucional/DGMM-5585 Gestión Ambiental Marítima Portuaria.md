@@ -22,8 +22,8 @@ documentos:
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "marinamercante.gob.hn"
 verificacion_dominio: "verificado (GI)"
-extraido: 2026-11-14T00:40
-huella: "751390e5d56c4a400e9c31701160652f442f93f330d5bc983be4b767404b6d6f"
+extraido: 2026-12-02T05:54
+huella: "73edac85bc0198324499990e2eb4fdfd9cf1e230c74976759f4e3f7468ecfcd2"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -638,12 +638,12 @@ Artículo 1.- De las definiciones. Para efectos de lo dispuesto en este Reglamen
 a) Ayudas sociales: Son aquellas asignaciones económicas destinadas a los funcionarios y servidores públicos de la DGMM, por casos de riesgo o emergencia, situaciones como muerte, incapacidad u otros acontecimientos destinados a solventar gastos ocasionados por enfermedades, educación (becas) o vivienda de carácter transitorio; así como donaciones a personas naturales o jurídicas que no suponen una contraprestación en bienes o servicios y cuyos importes no son reintegrados por los beneficiarios.
 b) Emergencia: Estado de necesidad y urgencia que obliga a tomar acciones inmediatas y a la utilización extraordinaria de recursos, con el fin de salvar vidas, obras y bienes, evitar el sufrimiento y atender las necesidades de las personas.
 c) Informe técnico de situación: Informe que consigna los resultados de la valoración y la recomendación técnica, realizada por funcionarios/as del Departamento de Recursos Humanos asignado para el otorgamiento de la ayuda temporal solicitada.
-d) Comité de Ayudas Sociales: Órgano encar gado de conocer y resolver las solicitudes de ayudas sociales de conformidad con el presente Reglamento.
+d) Comité de Ayudas Sociales: Órgano encargado de conocer y resolver las solicitudes de ayudas sociales de conformidad con el presente Reglamento.
 CAPÍTULO II
 
 Causas de la Ayuda Social, Beneficiarios y Requisitos
 Artículo 2.-Del ámbito de aplicación: La Dirección General de la Marina Mercante (DGMM) podrá otorgar ayudas sociales a sus funcionarios y/o servidores públicos que enfrenten situaciones debidamente comprobadas de emergencia, entre las cuales este reglamento contempla:
-a) Aquellos casos que presentan problem as de riesgo y emergencia por desastre conformado por la manifestación de amenazas de origen físico natur al (huracanes, inundaciones, sismos, deslizamiento, sequía); por amenazas causadas por la acción humana (incendios, contaminación del ambiente) y por amenazas de materiales peligrosos que ponen en peligro la vida humana, los bienes materiales y al medio ambiente en un momento y espacio determinado.
+a) Aquellos casos que presentan problemas de riesgo y emergencia por desastre conformado por la manifestación de amenazas de origen físico natural (huracanes, inundaciones, sismos, deslizamiento, sequía); por amenazas causadas por la acción humana (incendios, contaminación del ambiente) y por amenazas de materiales peligrosos que ponen en peligro la vida humana, los bienes materiales y al medio ambiente en un momento y espacio determinado.
 b) Aquellos casos donde se presenten situaciones como muerte, incapacidad u otros acontecimientos destinados a solventar gastos ocasionados por enfermedades, educación o vivienda de carácter transitorio, que afecten coyunturalmente la condición socioeconómica del núcleo familiar.
 Asimismo, la DGMM podrá otorgar donaciones a instituciones sin fines de lucro que presenten solicitud ante el titular de la institución.
 La DGMM podrá otorgar becas en el marco de lo establecido en las Disposiciones Presupuestarias vigentes y de conformidad al procedimiento que señala este Reglamento.
@@ -767,7 +767,7 @@ Denuncias ambientales: Todo hecho, acto u omisión que produzca o pueda llegar a
 Departamento de Protección del Medio Marino: Unidad de la Dirección General de la Marina Mercante responsable de ejecutar las potestades legalmente atribuidas a la institución, relativas a la protección del medio marino en aguas jurisdiccionales hondureñas;
 Desechos: Todo lo que es generado como producto de una actividad, ya sea por la acción directa del hombre o por la actividad de otros organismos vivos, formándose una masa heterogénea que, en muchos casos, es difícil de reincorporar a los ciclos naturales.
 Desguace: Es el proceso de desarmar la estructura obsoleta de un navío. Dicha operación se lleva a cabo en un embarcadero, un astillero o un varadero de desarmado e incluye una gran variedad de actividades, desde desmontar todos los engranajes y equipo hasta cortar y reciclar la infraestructura del buque.
-Dragados: Son los trabajos de excavación del fondo marino, que se efectúan para facilitar la na vegación segura en los puertos o canales de acceso.
+Dragados: Son los trabajos de excavación del fondo marino, que se efectúan para facilitar la navegación segura en los puertos o canales de acceso.
 Ecosistema marino-costero: Es un sistema natural que está formado por un conjunto de organismos vivos (biocenosis) y el medio físico donde se relacionan (biotopo) interactuando en una unidad compuesta de organismos interdependientes que comparten el mismo hábitat, el cual está relacionado con la línea costera y el océano, tales como los arrecifes coralinos, praderas de pastos marinos, bosques de manglar, fondos sedimentarios, playas y costas rocosas.
 Empresa dedicada a actividades marítimas: Sociedad creada con el fin de realizar actividades mercantiles relacionadas con el sector marítimo, la cual debe estar debidamente inscrita en la Dirección General de la Marina Mercante.
 Empresa OSRO: Sociedad creada con el fin de ofrecer servicios de respuesta ante episodios de contaminación por derrames de hidrocarburos y/o sustancias nocivas y potencialmente peligrosas, de acuerdo a lo descrito en el Reglamento aprobado mediante Acuerdo 023-2015 de la Dirección General de la Marina Mercante.
@@ -926,7 +926,7 @@ Jurídica, de la JUNTA ADMINISTRADORA DE AGUA
 POTABLE Y SANEAMIENTO DE LA COMUNIDAD
 DE LA LAGUNA EL RINCON DEL MUNICIPIO DE LA LIBERTAD, DEPARTAMENTO DE COMAYAGUA, para lo cual, acompaño los documentos que se requieren para casos como el indicado, y que a nuestro juicio, justifican la petición por él formulada.
 SEGUNDO: En este sentido, y según el análisis realizado, se logra apreciar que corren agregados a los folios tres, cuatro, cinco, seis, siete, ocho al once, doce al diecisiete, veinte al veintiséis, (3, 4, 5, 6 7, 8 al 11, 12 al 17, 20 al 26), los documentos referentes a carta poder, certificación de constitución, elección de junta directiva, autorización para la contratación de un abogado, discusión y aprobación de sus estatutos y certificación de listado de asistencia, enunciados en su respectivo orden, así como también, las copias de las tarjetas de identidad de cada uno de los miembros que integran su Junta Directiva.
-TERCERO: La Constitución de la República, dispone en el artículo 78, que: “… Se garantizan las libertades de asociación y de reunión siempre que no sean contrarias al orden público y a las buenas costumbres…”, según lo dispone la norma constitucional antes reproducida, la Libertad de Asociación es un derecho protegido por nuestra constitución en su artículo 78, derecho que posibilita o permite que los ciudadanos constituyamos todo tipo de asociaciones sin importar las tendencias; siempre y cuando éstas no sean contrarias a la Ley, procurando con ello mejorar y defender las condiciones de los grupos de interés con distintas tendencias ideológicas, políticas o religiosas para el fortalecimiento de la sociedad civil y la voz de la opinión pública, necesarias e indispensables en un país democrático.
+TERCERO: La Constitución de la República, dispone en el artículo 78, que: “…Se garantizan las libertades de asociación y de reunión siempre que no sean contrarias al orden público y a las buenas costumbres…”, según lo dispone la norma constitucional antes reproducida, la Libertad de Asociación es un derecho protegido por nuestra constitución en su artículo 78, derecho que posibilita o permite que los ciudadanos constituyamos todo tipo de asociaciones sin importar las tendencias; siempre y cuando éstas no sean contrarias a la Ley, procurando con ello mejorar y defender las condiciones de los grupos de interés con distintas tendencias ideológicas, políticas o religiosas para el fortalecimiento de la sociedad civil y la voz de la opinión pública, necesarias e indispensables en un país democrático.
 CUARTO: Por su parte el Código Civil en su Capítulo II, artículo
 56, se refiere a quienes la ley considera como Personas Jurídicas:
 “…1º El Estado y las corporaciones, asociaciones y fundaciones de interés público, reconocidas por la Ley. La personalidad de estas empieza en el instante mismo en que, con arreglo a derecho hubiesen quedado válidamente constituidas. 2º Las Asociaciones de interés particular, sean civiles, mercantiles o industriales, a las que la ley conceda personalidad propia, independientemente de la de cada uno de los asociados”.
@@ -963,23 +963,23 @@ DE COMAYAGUA, como una asociación de servicio comunal, de duración indefinida,
 
 ARTÍCULO 2.- El domicilio legal será en la comunidad LA LAGUNA EL RINCON DEL MUNICIPIO DE LA LIBERTAD
 DEPARTAMENTO DE COMAYAGUA y tendrá operación en dicha comunidad proporcionando el servicio de agua potable.
-ARTÍCULO 3.- Se considera componentes del sistema de agua potable los siguientes: 1) La microcuenca que comprende el área de terreno delimitada y protegida, 2) El acueducto que comprende las obras físicas de captación, c onducción, almacenamiento y distribución de agua potable. 3) Saneamiento que comprende las obras físicas para el saneamiento Ambiental en cada uno de los hogares, construido por la comunidad.
+ARTÍCULO 3.- Se considera componentes del sistema de agua potable los siguientes: 1) La microcuenca que comprende el área de terreno delimitada y protegida, 2) El acueducto que comprende las obras físicas de captación, conducción, almacenamiento y distribución de agua potable. 3) Saneamiento que comprende las obras físicas para el saneamiento Ambiental en cada uno de los hogares, construido por la comunidad.
 CAPÍTULO II
 DE LOS OBJETIVOS Y ACTIVIDADES
-ARTÍCULO 4 .- El fin primordial de los presentes Estatutos es regular y normalizar el funcionamiento Básico de la Junta
+ARTÍCULO 4.- El fin primordial de los presentes Estatutos es regular y normalizar el funcionamiento Básico de la Junta
 Administradora de Agua Potable y Saneamiento LA LAGUNA
 EL RINCON (JAASLLR) y los diferentes comités para la administración, operación y mantenimiento del sistema agua potable y saneamiento.
 ARTÍCULO 5.- La Organización tendrá los siguientes objetivos:
 a.- Mejorar la condición de salud de los usuarios y de las comunidades en general.- b.- Asegurar una correcta administración del sistema.- c.- Lograr un adecuado mantenimiento y operación del sistema.- d.- Solicitar capacitación y asesoría a las instituciones competentes según la ley Marco del Sector Agua Potable y Saneamiento- e.- Gestionar financiamiento para mejorar el servicio de abastecimiento de agua potable y el saneamiento básico de la forma siguiente: 1) obtención del área de la microcuenca por medio de la compra, firma de convenios con dueños de terreno.
 2) mejorando la infraestructura. 3) construyendo obras que ayuden a mejorar el saneamiento de la comunidad. f.- Vigilar porque la población use y maneje el agua adecuadamente y evitando el desperdicio del agua. g.- Gestionar la asistencia de técnica de SANAA necesaria para mantener adecuadamente el sistema.- h.- Realizar labores de vigilancia en todos los componentes del sistema: 1) Microcuencas 2) Acueducto 3) Saneamiento Básico).- i.- Asegurar la sostenibilidad de los servicios de agua potable y saneamiento. Básicos j.-Vigilar que la población practique hábitos higiénicos y sanitarios en los hogares.
-ARTÍCULO 6. - Para el logro de los objetivos indicados, la organización podrá realizar las siguientes actividades: a.- Recibir las aportaciones ordinarias en concepto de tarifa mensual por pagos del servicio de agua potable y extraordinaria en concepto de cuotas como ser actividades con fines de lucro Discutidas y aprobadas por la asamblea de usuarios con su firma respectiva en acta, categorización de la tarifa en base a: 1)Capacidad de pago 2)
+ARTÍCULO 6.- Para el logro de los objetivos indicados, la organización podrá realizar las siguientes actividades: a.- Recibir las aportaciones ordinarias en concepto de tarifa mensual por pagos del servicio de agua potable y extraordinaria en concepto de cuotas como ser actividades con fines de lucro Discutidas y aprobadas por la asamblea de usuarios con su firma respectiva en acta, categorización de la tarifa en base a: 1)Capacidad de pago 2)
 Número de familia por vivienda 3) Número de llaves adicionales 4) otras consideraciones establecidas por la junta directiva de acuerdo a la inversión que se requiera hacer al sistema de agua potable y saneamiento estimado por la misma.- b.- Establecer programas de capacitación permanentes a fin de mejorar y mantener la salud de los usuarios.- c.- Aumentar el patrimonio económico a fin de asegurar una buena operación y mantenimiento del sistema.- d.- Gestionar, canalizar y ejecutar recursos financieros de entes nacionales e internacionales.- e.- Coordinar y asociarse con otras juntas o Asociación de Juntas Administradoras de Agua a nivel
 Municipal e instituciones públicas y privadas para mantener y mejorar el sistema.- f.- Promover la integración de la comunidad e involucrarla con el sistema.- g.- Conservar, vigilar, mantener y aumentar el área de la microcuenca cada año.- h.- Realizar cualquier actividad que tienda mejorar la salud y/o a conservar el sistema de agua potable y saneamiento.
 CAPÍTULO III
 DE LOS MIEMBROS, DE LAS CLASES DE MIEMBROS, OBLIGACIONES DE LOS MIEMBROS
 3
 
-ARTÍCULO 7.- La Junta administradora de Agua potable y Saneamiento La LAGUNA EL RINCON “JAASLLR” tendrá las siguientes categorías de miembros: a) Fundadores. b )
+ARTÍCULO 7.- La Junta administradora de Agua potable y Saneamiento La LAGUNA EL RINCON “JAASLLR” tendrá las siguientes categorías de miembros: a) Fundadores. b)
 Activos, miembros Fundadores: Son los que suscriben el acta de Constitución de la Junta Administradora de Agua potable y Saneamiento La LAGUNA EL RINCON “JAASLLR” b) Activos:
 Son los que participan en las Asambleas de Usuarios.
 ARTÍCULO 8.- Son derechos de los miembros: a.- Ambas clases de miembros tienen derecho a voz y a voto. b.- Elegir y ser electos.
@@ -1075,7 +1075,7 @@ OCTAVO: Instruir a la Secretaría General para que de Oficio proceda a remitir e
 NOVENO: De oficio procédase a emitir la certificación de la presente resolución, a razón de ser entregada a la JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DE LA COMUNIDAD DE LA LAGUNA
 EL RINCON DEL MUNICIPIO DE LA LIBERTAD, DEPARTAMENTO DE COMAYAGUA, cuya petición se hará a través de la Junta Directiva para ser proporcionado en forma gratuita, dando cumplimiento con el Artículo 18
 Párrafo segundo de la Ley Marco del Sector Agua Potable y Saneamiento. NOTIFÍQUESE. (F) RICARDO ALFREDO
-MONTES N ÁJERA, SUBSECRETARIO DE ESTADO EN EL DESPACHO DE JUSTICIA. (F) WALTER ENRIQUE
+MONTES NÁJERA, SUBSECRETARIO DE ESTADO EN EL DESPACHO DE JUSTICIA. (F) WALTER ENRIQUE
 PINEDA PAREDES, SECRETARIO GENERAL.
 Extendida en la ciudad de Tegucigalpa, municipio del Distrito
 Central a los diecinueve días del mes de junio de dos mil diecinueve.
@@ -5344,7 +5344,7 @@ Artículo 19.- Al darse la circunstancia de que el proyecto que está siendo som
 General, ya cuente con una Licencia Ambiental emitida por la autoridad competente, la cual deriva de un SINEIA en el cual no participó esta Autoridad Marítima, la Dirección General de la Marina Mercante realizará una inspección a fin de detectar cualquier factor, tanto físico como documental, dentro del ámbito específico de su competencia, que pudo haber sido omitido, lo cual dará lugar al establecimiento de condiciones de estricto cumplimiento para el proponente del proyecto, las cuales serán trasladas a la Autoridad Ambiental.
 Artículo 20.- En caso de que el Departamento de Protección del Medio Marino realice una inspección donde se detecten contravenciones a otros marcos normativos nacionales e internacionales (Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres-CITES;
 Convenio sobre la Diversidad Biológica-CDB; Convención
-Relativa a los Humedales de Importancia Internacional especialmente como Hábitat de Aves Acuáticas -RAMSAR;
+Relativa a los Humedales de Importancia Internacional especialmente como Hábitat de Aves Acuáticas-RAMSAR;
 Convenio para la Protección y el Desarrollo del Medio Marino e la Región del Gran Caribe; Convención de Basilea sobre el control de los movimientos transfronterizos de los desechos peligrosos y su eliminación; Ley General del Ambiente;
 Ley General de Pesca y Acuicultura; Ley Forestal, Áreas
 Protegidas y Vida Silvestre; Plan de Arbitrios municipales, Ley Especial de las Áreas Protegidas de Islas de la Bahía, Normas
@@ -9623,7 +9623,7 @@ A MEM
 ## Fuente
 
 - Ficha: https://marinamercante.gob.hn/proteccion-del-medio-marino/
-- Fecha y hora de extracción: 2026-11-14 00:40 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:54 (hora de Honduras, UTC-6)
 
 <!-- normas:inicio -->
 ## Normas citadas
@@ -9641,12 +9641,12 @@ A MEM
 - Decreto Ejecutivo 002-2002 → anterior a 2011: no está en la colección de La Gaceta de la bóveda
 - Decreto 266-2013 → [[Decreto 266-2013 (Gaceta 33336)]] (La Gaceta del 2014-01-23; emisor: Poder Legislativo)
 - Acuerdo Ejecutivo 138-2018 → posible: [[Acuerdo 138-2018 (Gaceta 35457)]] (SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN)
-- Acuerdo Ministerial 58-2019 → posible: [[Acuerdo 058-2019 (Gaceta 34997)]] (Secretaría de Desarrollo Económico); [[Acuerdo 58-2019 (Gaceta 34888)]] (DIRECCIÓ DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN)
+- Acuerdo Ministerial 58-2019 → posible: [[Acuerdo 58-2019 (Gaceta 34888)]] (DIRECCIÓ DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN); [[Acuerdo 058-2019 (Gaceta 34997)]] (Secretaría de Desarrollo Económico)
 - Resolución 574-2019 → no aparece en la colección de La Gaceta de la bóveda
 - Resolución 387-2019 → no aparece en la colección de La Gaceta de la bóveda
 - Resolución 868-2019 → no aparece en la colección de La Gaceta de la bóveda
 - Acuerdo 118-2019 → no aparece en la colección de La Gaceta de la bóveda
-- Acuerdo 114-2019 → posible: [[Acuerdo 114-2019 (Gaceta 34991)]] (Secretaría de Gobernación, Justicia y Descentralización); [[Acuerdo 114-2019 (Gaceta 35100)]] (Secretaría de Derechos Humanos)
+- Acuerdo 114-2019 → posible: [[Acuerdo 114-2019 (Gaceta 35100)]] (Secretaría de Derechos Humanos); [[Acuerdo 114-2019 (Gaceta 34991)]] (Secretaría de Gobernación, Justicia y Descentralización)
 - Resolución 870-2019 → no aparece en la colección de La Gaceta de la bóveda
 - Decreto Ejecutivo PCM-009-2018 → [[Decreto PCM-009-2018 (Gaceta 34600)]] (La Gaceta del 2018-03-23; emisor: Poder Ejecutivo)
 <!-- normas:fin -->

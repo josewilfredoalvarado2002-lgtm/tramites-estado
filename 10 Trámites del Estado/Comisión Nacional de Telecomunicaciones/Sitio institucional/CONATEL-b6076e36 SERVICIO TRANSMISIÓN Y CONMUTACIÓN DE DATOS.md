@@ -12,20 +12,21 @@ para_que: "No consta en el sitio"
 tiene_requisitos: true
 url_ficha: "https://conatel.gob.hn/formas-requisitos"
 documentos:
-  - "https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224"
-  - "https://cms.conatel.gob.hn/assets/85c6bdab-b826-4610-bb23-2c98ba407695"
-  - "https://cms.conatel.gob.hn/assets/c55ae8d9-1ce6-4773-8d95-6b598c57623f"
-  - "https://cms.conatel.gob.hn/assets/28ae54d5-6344-4ab9-af4b-ccc7c25533a1"
-  - "https://cms.conatel.gob.hn/assets/b9aeab3b-5be4-4f16-90ea-df197974d24d"
-  - "https://cms.conatel.gob.hn/assets/c0ad5a62-c02d-4b2a-b2e3-84559a5ed643"
-  - "https://cms.conatel.gob.hn/assets/6bc9122e-1940-4e3b-b830-f5de759f4223"
-  - "https://cms.conatel.gob.hn/assets/c925e915-fae2-4739-92e3-59db81c43eb5"
+  - "https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0"
+  - "https://cms.conatel.gob.hn/assets/197d2696-71ef-40ab-a7aa-c8d3a8ea25a0"
+  - "https://cms.conatel.gob.hn/assets/1a0a1ddd-0ccb-443a-bc50-326ce51329ce"
+  - "https://cms.conatel.gob.hn/assets/8253b964-a4ed-4b28-96bf-c97bca320c1b"
+  - "https://cms.conatel.gob.hn/assets/d0f2970b-51bf-47bc-b34a-ab724894ec25"
+  - "https://cms.conatel.gob.hn/assets/c4bdf01b-e508-42da-ad90-7ba18a24f40e"
+  - "https://cms.conatel.gob.hn/assets/e634016c-3663-481d-86ad-208f68f50f65"
+  - "https://cms.conatel.gob.hn/assets/8473600e-9809-4858-9b93-5fcab16ce24a"
+  - "https://cms.conatel.gob.hn/assets/2ee9fca2-e5f6-458d-b235-d07a4a560a53"
   - "https://cms.conatel.gob.hn/assets/6d6f5167-5993-4215-8b49-6d4e7773a3f7"
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "conatel.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:37
-huella: "089048e2df1bceb04d3f8a5e3b558418abba5faf79ad62fbdc8236f082172c5f"
+extraido: 2026-12-02T05:51
+huella: "74e1765413893be27752fc65498c099ddf20c79c24bd5133180043a319ca2aa2"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -98,7 +99,7 @@ Cancelación Total de Licencia: según Resolución Normativa de Tasas y Canon Vi
 Cancelación de Permiso: según Resolución Normativa de Tasas y Canon Vigente (la cancelación del permiso lleva implícito la cancelación total de la licencia,)
 
 Presentar Constancias de que está Solvente Económica y documentalmente (esta última cuando el operador tenga autorizado un servicio de carácter público), emitidas por el Departamento de Administración de Cartera y Cobranzas y la Dirección de Planificación y Desarrollo, respectivamente, cuya vigencia aceptada será de 10 (diez) días hábiles desde su emisión. Excepto en los casos en los cuales el operador adeuda el canon radioeléctrico del año en curso.
-En el c aso que la cancelación se a autorizad a por CONATEL, se realizar á el cobr o total de las obligaciones económicas correspondientes, conforme a lo establecido en la Resolución NR017/99.
+En el caso que la cancelación sea autorizada por CONATEL, se realizará el cobro total de las obligaciones económicas correspondientes, conforme a lo establecido en la Resolución NR017/99.
 5.
 Para la cancelación de cualquier sistema del Servicio Transmisión y Conmutación de Datos, es necesario detallar en la Solicitud lo que se desea cancelar, especificando ya sea si es el Permiso que le fue autorizado, o la totalidad de las Licencias, o si se trata de una cancelación parcial. Lo anterior para evitar que se le cancelen Licencias no solicitadas.
 NS Nueva Solicitud
@@ -111,20 +112,21 @@ Nomenclatura
 
 ## Documentos
 
-- [Forma 100](https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224)
-- [Forma 101](https://cms.conatel.gob.hn/assets/85c6bdab-b826-4610-bb23-2c98ba407695)
-- [Forma 850](https://cms.conatel.gob.hn/assets/c55ae8d9-1ce6-4773-8d95-6b598c57623f)
-- [Forma 300](https://cms.conatel.gob.hn/assets/28ae54d5-6344-4ab9-af4b-ccc7c25533a1)
-- [Forma 500](https://cms.conatel.gob.hn/assets/b9aeab3b-5be4-4f16-90ea-df197974d24d)
-- [Forma 900](https://cms.conatel.gob.hn/assets/c0ad5a62-c02d-4b2a-b2e3-84559a5ed643)
-- [Forma 920](https://cms.conatel.gob.hn/assets/6bc9122e-1940-4e3b-b830-f5de759f4223)
-- [Instructivo 101](https://cms.conatel.gob.hn/assets/c925e915-fae2-4739-92e3-59db81c43eb5)
+- [Forma 100](https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0)
+- [Forma 101](https://cms.conatel.gob.hn/assets/197d2696-71ef-40ab-a7aa-c8d3a8ea25a0)
+- [Forma 850](https://cms.conatel.gob.hn/assets/1a0a1ddd-0ccb-443a-bc50-326ce51329ce)
+- [Forma 300](https://cms.conatel.gob.hn/assets/8253b964-a4ed-4b28-96bf-c97bca320c1b)
+- [Forma 500](https://cms.conatel.gob.hn/assets/d0f2970b-51bf-47bc-b34a-ab724894ec25)
+- [Forma 900](https://cms.conatel.gob.hn/assets/c4bdf01b-e508-42da-ad90-7ba18a24f40e)
+- [Forma 920](https://cms.conatel.gob.hn/assets/e634016c-3663-481d-86ad-208f68f50f65)
+- [Instructivo 101](https://cms.conatel.gob.hn/assets/8473600e-9809-4858-9b93-5fcab16ce24a)
+- [Instructivo 850](https://cms.conatel.gob.hn/assets/2ee9fca2-e5f6-458d-b235-d07a4a560a53)
 - [Descargar PDF](https://cms.conatel.gob.hn/assets/6d6f5167-5993-4215-8b49-6d4e7773a3f7)
 
 ## Fuente
 
 - Ficha: https://conatel.gob.hn/formas-requisitos
-- Fecha y hora de extracción: 2026-11-14 00:37 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:51 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

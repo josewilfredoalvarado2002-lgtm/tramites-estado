@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "junio 9, 2026"
 dominio_verificado: "sar.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:15
-huella: "431a14b422ccdbf081341d96c76a25b300c184aadba7f5d84d08e80f18c14f70"
+extraido: 2026-12-02T05:27
+huella: "beafe17b35b74ea537045d29c7ac394da3b355b6abc5497b24ac5db4108f9b85"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -49,7 +49,7 @@ Con este trámite el Obligado Tributario únicamente obtendrá su Comprobante de
 - Nombre del trámite o petición que se formula – NOTIFICACION DE
 UTILIZACIÓN DE PAPEL TÉRMICO.
 - Órgano a quien se dirige -Servicio de Administración de Rentas (SAR)
-- Nombres y generalidades del peticionario (domicilio t ributario, número
+- Nombres y generalidades del peticionario (domicilio tributario, número
 teléfono, celular y correo Electrónico).
 - Fecha y firma del OT, representante o apoderado legal.
 - Certificación original emitida por el proveedor con las especificaciones técnicas
@@ -66,9 +66,9 @@ SE NOTIFICA LA UTILIZACIÓN DE PAPEL TÉRMICO
 MINISTRA (O) DIRECTORA (O)
 SERVICIO DE ADMINISTRACIÓN DE RENTAS
 
-Yo: _____________________________________________________________________, hondureño(a), mayor de edad, profesión __________________________________________________, portador de la tarjeta de identidad número ______________________________, con teléfono c elular número ____________________, correo electrónico_____________________________ actuando en mi condición ________________________________________________ ( personal, propietario del negocio, apoderado legal, representante legal o procesal ), de ______________________________
-(razón, denominación o nombre comercial del negocio), con R.T.N número_____________________________, del domicilio tributario________________________________________________________, ( domicilio tributario completo), con teléfono número _____________________, celular número ___________________, correo electrónico___________________________________, comparezco ante usted Señora (o) Ministra
-(o) Directora (o) para notificar la utilización de papel térmico, en el estab lecimiento comercial ubicado en _____________________________________________, en base a los siguientes hechos y consideraciones de derecho:
+Yo: _____________________________________________________________________, hondureño(a), mayor de edad, profesión __________________________________________________, portador de la tarjeta de identidad número ______________________________, con teléfono celular número ____________________, correo electrónico_____________________________ actuando en mi condición ________________________________________________ (personal, propietario del negocio, apoderado legal, representante legal o procesal), de ______________________________
+(razón, denominación o nombre comercial del negocio), con R.T.N número_____________________________, del domicilio tributario________________________________________________________, (domicilio tributario completo), con teléfono número _____________________, celular número ___________________, correo electrónico___________________________________, comparezco ante usted Señora (o) Ministra
+(o) Directora (o) para notificar la utilización de papel térmico, en el establecimiento comercial ubicado en _____________________________________________, en base a los siguientes hechos y consideraciones de derecho:
 ______________________________________________________________.
 
 Asimismo, para soportar y documentar mi petición acompaño lo siguiente:
@@ -93,7 +93,7 @@ Formato de Muestra
 ## Fuente
 
 - Ficha: https://www.sar.gob.hn/download/notificacion-de-utilizacion-de-papel-termico/
-- Fecha y hora de extracción: 2026-11-14 00:15 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:27 (hora de Honduras, UTC-6)
 
 <!-- normas:inicio -->
 ## Normas citadas

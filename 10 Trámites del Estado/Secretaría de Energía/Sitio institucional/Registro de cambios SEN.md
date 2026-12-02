@@ -2,6 +2,12 @@
 
 Cada corrida agrega una entrada arriba.
 
+## 2026-12-02 06:00
+
+**Actualizadas (1)**
+
+- [[10 Trámites del Estado/Secretaría de Energía/Sitio institucional/SEN-54a5b162 Trámites disponibles — detalle|Trámites disponibles — detalle]]
+
 ## 2026-11-16 17:17
 
 Sin cambios en el sitio.

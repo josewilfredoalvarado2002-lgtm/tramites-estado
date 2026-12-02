@@ -12,13 +12,13 @@ para_que: "No consta en el sitio"
 tiene_requisitos: true
 url_ficha: "https://conatel.gob.hn/formas-requisitos"
 documentos:
-  - "https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224"
+  - "https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0"
   - "https://cms.conatel.gob.hn/assets/1a9ca5f2-6e91-4aa5-b097-4de5703d8770"
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "conatel.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:37
-huella: "f6b763a259e2745ecc10d2ab78311c04b5e447bcbded92f553babba470127ebd"
+extraido: 2026-12-02T05:51
+huella: "2b9202bd99cd0b956d1534fe35b1f7d6fa1b4ef55bfdd7fa1d37671c8dad9316"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -89,8 +89,7 @@ Cancelación de Registro: según Resolución Normativa de Tasas y Canon Vigente.
 Presentar Constancias de que está Solvente Económica y documentalmente emitida por el Departamento de Administración de Cartera y Cobranzas y/o la Dirección de Planificación y Desarrollo, respectivamente, cuya vigencia aceptada será de 10 (diez) días hábiles desde su emisión
 (En el caso que la cancelación sea autorizada por CONATEL, se realizará el cobro total de las obligaciones económicas conforme a lo establecido en la Resolución NR017/99.)
 5.
-Para la cancelación de cualquier sistema radioeléctrico del Servicio de Comercializador Tipo Sub-
-Operador, es necesario detallar en la Solicitud lo que se desea cancelar, especificando ya sea si es el Permiso que le fue autorizado, o la totalidad de las Licencias, o si se trata de una cancelación parcial.
+Para la cancelación de cualquier sistema radioeléctrico del Servicio de Comercializador Tipo SubOperador, es necesario detallar en la Solicitud lo que se desea cancelar, especificando ya sea si es el Permiso que le fue autorizado, o la totalidad de las Licencias, o si se trata de una cancelación parcial.
 Lo anterior para evitar que se le cancelen otras Licencias autorizadas.
 
 Informar con cuanto tiempo de anticipación informó a los usuarios del Servicio de Telefonía (Fija), que iba a cerrar operaciones. Presentando a la vez una copia de dicha comunicación de aviso a los usuarios.
@@ -110,13 +109,13 @@ Nomenclatura
 
 ## Documentos
 
-- [Forma 100](https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224)
+- [Forma 100](https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0)
 - [Descargar PDF](https://cms.conatel.gob.hn/assets/1a9ca5f2-6e91-4aa5-b097-4de5703d8770)
 
 ## Fuente
 
 - Ficha: https://conatel.gob.hn/formas-requisitos
-- Fecha y hora de extracción: 2026-11-14 00:37 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:51 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "junio 9, 2026"
 dominio_verificado: "sar.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:15
-huella: "427d361916621603f9bd5383d6d1576c923c8f6ad77bd25ebe325484792bd1f8"
+extraido: 2026-12-02T05:27
+huella: "11e279840c9ac33b056976aa5d94a437e4cb3772e971fbe1aacc863031c018e3"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -72,10 +72,10 @@ NOTIFICACIÓN DE DOCUMENTOS FISCALES IMPRESOS Y NO ENTREGADOS AL CLIENTE POR HUR
 SE NOTIFICA DOCUMENTOS FISCALES IMPRESOS Y NO ENTREGADOS AL CLIENTE POR HURTO, ROBO O DESTRUCCIÓN
 MINISTRA (O) DIRECTORA (O)
 SERVICIO DE ADMINISTRACIÓN DE RENTAS
-Yo: _____________________________________________________________________, hondureño(a), mayor de edad, profesión __________________________________________________, portador de la tarjeta de identidad número ______________________________, con teléfono celular número ____________________, correo electrónico_____________________________ actuando en mi condición ________________________________________________ ( personal, propietario de la imprenta, apoderado legal, representante legal o procesal ), de ______________________________
-(razón, denominación o nombre comercial de la Imprenta), con R.T.N número_____________________________, del domicilio tributario________________________________________________________, ( domicilio tributario completo), con teléfono número _____________________, celular número ___________________, correo electrónico___________________________________, con el número de Acreditación de Imprenta
-____________________________, comparezco ante usted Señora (o) Ministra (o) D irectora (o) para notificar la no utilización de _________________________________________, (Tipo de Documento
-Fiscal: Facturas, Factura Pre- valorada, Recibos por Honorarios, Ticket, Nota de Crédito, Nota de Débito, Comprobante de Retención, Guía de Remisión o Boleta de Compra), en base a los siguientes hechos y consideraciones de derecho ________________________________________________ (hurto, robo, extravió o destrucción ), del Obligado
+Yo: _____________________________________________________________________, hondureño(a), mayor de edad, profesión __________________________________________________, portador de la tarjeta de identidad número ______________________________, con teléfono celular número ____________________, correo electrónico_____________________________ actuando en mi condición ________________________________________________ (personal, propietario de la imprenta, apoderado legal, representante legal o procesal), de ______________________________
+(razón, denominación o nombre comercial de la Imprenta), con R.T.N número_____________________________, del domicilio tributario________________________________________________________, (domicilio tributario completo), con teléfono número _____________________, celular número ___________________, correo electrónico___________________________________, con el número de Acreditación de Imprenta
+____________________________, comparezco ante usted Señora (o) Ministra (o) Directora (o) para notificar la no utilización de _________________________________________, (Tipo de Documento
+Fiscal: Facturas, Factura Pre-valorada, Recibos por Honorarios, Ticket, Nota de Crédito, Nota de Débito, Comprobante de Retención, Guía de Remisión o Boleta de Compra), en base a los siguientes hechos y consideraciones de derecho ________________________________________________ (hurto, robo, extravió o destrucción), del Obligado
 Tributario___________________________________________________ con RTN número_______________________________ con rango de numeración correlativa número utilizada desde____________________________ hasta____________________________
 
 Asimismo, para soportar y documentar mi petición acompaño lo siguiente:
@@ -101,7 +101,7 @@ Formato de Muestra
 ## Fuente
 
 - Ficha: https://www.sar.gob.hn/download/notificacion-de-documentos-fiscales-impresos-y-no-entregados-por-hurto-robo-extravio-o-destruccion/
-- Fecha y hora de extracción: 2026-11-14 00:15 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:27 (hora de Honduras, UTC-6)
 
 <!-- normas:inicio -->
 ## Normas citadas

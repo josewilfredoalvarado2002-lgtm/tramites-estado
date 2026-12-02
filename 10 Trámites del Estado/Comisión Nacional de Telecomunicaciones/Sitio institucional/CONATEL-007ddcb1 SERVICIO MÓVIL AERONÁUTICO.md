@@ -12,15 +12,15 @@ para_que: "No consta en el sitio"
 tiene_requisitos: true
 url_ficha: "https://conatel.gob.hn/formas-requisitos"
 documentos:
-  - "https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224"
-  - "https://cms.conatel.gob.hn/assets/4d457902-fcda-4e14-8c42-cc57afd41fab"
-  - "https://cms.conatel.gob.hn/assets/beb49327-4701-4748-b0e6-e9a51a3f0baf"
+  - "https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0"
+  - "https://cms.conatel.gob.hn/assets/e9bfb4e4-5ea4-4924-a0c7-3102faf547b0"
+  - "https://cms.conatel.gob.hn/assets/219a6e3c-85ad-48ac-b33a-3872fa9af31c"
   - "https://cms.conatel.gob.hn/assets/adbfab5f-a348-46be-a6df-fd3b339fb407"
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "conatel.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:37
-huella: "438ad5f18bb1574eaf09e32dfb8acacc8386a7e50c74fdca3278f395166d6473"
+extraido: 2026-12-02T05:51
+huella: "ce70615ce4ca73a6fd35655cf592ba2d94cd50be30f2a541078cefa21385e1b0"
 estado_sitio: "Vigente"
 posible_equivalente_diger: "[[10 Trámites del Estado/Comisión Nacional de Telecomunicaciones/TR-1008 Servicio Móvil Aeronáutico|Servicio Móvil Aeronáutico]]"
 ---
@@ -88,15 +88,15 @@ Nomenclatura
 
 ## Documentos
 
-- [Forma 100](https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224)
-- [Forma 600](https://cms.conatel.gob.hn/assets/4d457902-fcda-4e14-8c42-cc57afd41fab)
-- [Instructivo 600](https://cms.conatel.gob.hn/assets/beb49327-4701-4748-b0e6-e9a51a3f0baf)
+- [Forma 100](https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0)
+- [Forma 600](https://cms.conatel.gob.hn/assets/e9bfb4e4-5ea4-4924-a0c7-3102faf547b0)
+- [Instructivo 600](https://cms.conatel.gob.hn/assets/219a6e3c-85ad-48ac-b33a-3872fa9af31c)
 - [Descargar PDF](https://cms.conatel.gob.hn/assets/adbfab5f-a348-46be-a6df-fd3b339fb407)
 
 ## Fuente
 
 - Ficha: https://conatel.gob.hn/formas-requisitos
-- Fecha y hora de extracción: 2026-11-14 00:37 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:51 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

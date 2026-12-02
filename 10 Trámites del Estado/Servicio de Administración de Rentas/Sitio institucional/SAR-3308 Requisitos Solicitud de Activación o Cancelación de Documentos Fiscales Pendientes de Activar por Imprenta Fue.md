@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "junio 9, 2026"
 dominio_verificado: "sar.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:15
-huella: "2f788111698200cfe2d78fe1ef2b8a4b1d36d1348554ff996c109a16580d5252"
+extraido: 2026-12-02T05:27
+huella: "3fa8614f432b81d7303ef2ad3e4b95d919c20557564f54011a0a8bfde3c419b7"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -49,10 +49,10 @@ FISCALES PENDIENTES DE ACTIVAR POR IMPRENTA FUERA DE LA TABLA
 PÚBLICA
 Esta solicitud puede ser realizada a través de la Oficina Virtual y en las ventanillas de Recepción y Notificación.
 1. Escrito de solicitud ante la Administración Tributaria que debe contener lo siguiente:
-- Nombre del trámite o petición que se formula– SOLICITUD DE
+- Nombre del trámite o petición que se formula–SOLICITUD DE
 ACTIVACIÓN O CANCELACIÓN DE DOCUMENTOS FISCALES.
 - Órgano a quien se dirige – Servicio de Administración de Rentas (SAR).
-- Nombre y generalidades del peticionario (domicilio t ributario completo,
+- Nombre y generalidades del peticionario (domicilio tributario completo,
 número de teléfono y/o celular, correo electrónico y RTN del Peticionario)
 - Nombre de la imprenta, tipo de documento fiscal, CAI, rango autorizado,
 cantidad y fecha límite de emisión.
@@ -72,9 +72,9 @@ SE SOLICITA ACTIVACIÓN O CANCELACIÓN DE DOCUMENTOS FISCALES
 MINISTRA (O) DIRECTORA (O)
 SERVICIO DE ADMINISTRACIÓN DE RENTAS
 
-Yo: _____________________________________________________________________, hondureño(a), mayor de edad, profesión __________________________________________________, portador de la tarjeta de identidad número ______________________________, con teléfono celular número ____________________, correo electrónico_____________________________ actuando en mi condición ________________________________________________ ( personal, propietario del negocio, apoderado legal, representante legal o procesal ), de ______________________________
-(razón, denominación o nombre comercial del negocio), con R.T.N número_____________________________, del domicilio tributario________________________________________________________, ( domicilio tributario completo), con teléfono número _____________________, celular número ___________________, correo electrónico___________________________________, comparezco ante usted Señora (o) Ministra
-(o) Directora (o), para solicitar LA ACTIVACIÓN DE LOS DOCUMENTOS FISCALES, en virtud de que la imprenta asignada para la elaboración de dichos documentos ha realizado la entrega física correspondiente. Sin embargo, no cumplió con el procedimiento de activación en tiempo y forma, y actualmente se encuentra fuera de la Tabla Publica da de Imprentas autorizadas. Por lo tanto, solicito respetuosamente se considere la activación de los siguientes documentos fiscales entregados, a fin de garantizar la continuidad de las operaciones y el cumplimiento de las obligaciones tributarias correspondientes.
+Yo: _____________________________________________________________________, hondureño(a), mayor de edad, profesión __________________________________________________, portador de la tarjeta de identidad número ______________________________, con teléfono celular número ____________________, correo electrónico_____________________________ actuando en mi condición ________________________________________________ (personal, propietario del negocio, apoderado legal, representante legal o procesal), de ______________________________
+(razón, denominación o nombre comercial del negocio), con R.T.N número_____________________________, del domicilio tributario________________________________________________________, (domicilio tributario completo), con teléfono número _____________________, celular número ___________________, correo electrónico___________________________________, comparezco ante usted Señora (o) Ministra
+(o) Directora (o), para solicitar LA ACTIVACIÓN DE LOS DOCUMENTOS FISCALES, en virtud de que la imprenta asignada para la elaboración de dichos documentos ha realizado la entrega física correspondiente. Sin embargo, no cumplió con el procedimiento de activación en tiempo y forma, y actualmente se encuentra fuera de la Tabla Publicada de Imprentas autorizadas. Por lo tanto, solicito respetuosamente se considere la activación de los siguientes documentos fiscales entregados, a fin de garantizar la continuidad de las operaciones y el cumplimiento de las obligaciones tributarias correspondientes.
 
 Asimismo, para soportar y documentar mi petición acompaño lo siguiente:
 ____________________________________________________________________________________
@@ -99,7 +99,7 @@ Formato de Muestra
 ## Fuente
 
 - Ficha: https://www.sar.gob.hn/download/solicitud-activacion-o-cancelacion-de-documentos-fiscales/
-- Fecha y hora de extracción: 2026-11-14 00:15 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:27 (hora de Honduras, UTC-6)
 
 <!-- normas:inicio -->
 ## Normas citadas

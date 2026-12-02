@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Secretaría de Energía"
 dominio_verificado: "sen.hn"
-actualizado: 2026-11-16T17:17
+actualizado: 2026-12-02T06:00
 ---
 # SEN — Sitio institucional
 

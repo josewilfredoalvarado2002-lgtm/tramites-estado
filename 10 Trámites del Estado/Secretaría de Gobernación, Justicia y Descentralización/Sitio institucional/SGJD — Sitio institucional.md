@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Secretaría de Gobernación, Justicia y Descentralización"
 dominio_verificado: "sgjd.gob.hn"
-actualizado: 2026-11-16T17:08
+actualizado: 2026-12-02T05:52
 ---
 # SGJD — Sitio institucional
 

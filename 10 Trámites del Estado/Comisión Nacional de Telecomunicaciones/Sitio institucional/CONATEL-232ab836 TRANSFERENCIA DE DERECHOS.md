@@ -12,15 +12,15 @@ para_que: "No consta en el sitio"
 tiene_requisitos: true
 url_ficha: "https://conatel.gob.hn/formas-requisitos"
 documentos:
-  - "https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224"
-  - "https://cms.conatel.gob.hn/assets/c0ad5a62-c02d-4b2a-b2e3-84559a5ed643"
-  - "https://cms.conatel.gob.hn/assets/6bc9122e-1940-4e3b-b830-f5de759f4223"
+  - "https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0"
+  - "https://cms.conatel.gob.hn/assets/c4bdf01b-e508-42da-ad90-7ba18a24f40e"
+  - "https://cms.conatel.gob.hn/assets/e634016c-3663-481d-86ad-208f68f50f65"
   - "https://cms.conatel.gob.hn/assets/4d48d7fb-3c31-4bec-817f-a5131b399e6a"
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "conatel.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:37
-huella: "f1b50ab5b6dd4533ac5af8bd91c41940631eb5b3fbc60420d4564a8b5501b714"
+extraido: 2026-12-02T05:51
+huella: "170375676787a3b4d8146fa2acc92e2869f540d6866a9534667dcbfea9c3d5c9"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -89,15 +89,15 @@ Nomenclatura
 
 ## Documentos
 
-- [Forma 100](https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224)
-- [Forma 900](https://cms.conatel.gob.hn/assets/c0ad5a62-c02d-4b2a-b2e3-84559a5ed643)
-- [Forma 920](https://cms.conatel.gob.hn/assets/6bc9122e-1940-4e3b-b830-f5de759f4223)
+- [Forma 100](https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0)
+- [Forma 900](https://cms.conatel.gob.hn/assets/c4bdf01b-e508-42da-ad90-7ba18a24f40e)
+- [Forma 920](https://cms.conatel.gob.hn/assets/e634016c-3663-481d-86ad-208f68f50f65)
 - [Descargar PDF](https://cms.conatel.gob.hn/assets/4d48d7fb-3c31-4bec-817f-a5131b399e6a)
 
 ## Fuente
 
 - Ficha: https://conatel.gob.hn/formas-requisitos
-- Fecha y hora de extracción: 2026-11-14 00:37 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:51 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

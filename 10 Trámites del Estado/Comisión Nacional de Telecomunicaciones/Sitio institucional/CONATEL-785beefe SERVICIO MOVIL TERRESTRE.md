@@ -12,13 +12,14 @@ para_que: "No consta en el sitio"
 tiene_requisitos: true
 url_ficha: "https://conatel.gob.hn/formas-requisitos"
 documentos:
-  - "https://cms.conatel.gob.hn/assets/3123f0b8-897e-48f9-9fad-d98312b021a7"
+  - "https://cms.conatel.gob.hn/assets/dc1a681c-9973-4908-adb7-c4e0e4afe570"
+  - "https://cms.conatel.gob.hn/assets/0dbfca83-5e55-4f21-9560-e5cd262c41b5"
   - "https://cms.conatel.gob.hn/assets/56a05a3f-6c82-4a48-b487-7aed9d893fcb"
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "conatel.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:37
-huella: "5de477fd0a67527e40937a657cdadcf8d769d8f92fb9511bb655b596f38eec4f"
+extraido: 2026-12-02T05:51
+huella: "b774094889182877f76a9ba4cccf985e2304e538104d60e056e10e65e92c6302"
 estado_sitio: "Vigente"
 posible_equivalente_diger: "[[10 Trámites del Estado/Comisión Nacional de Telecomunicaciones/TR-1008 Servicio Móvil Aeronáutico|Servicio Móvil Aeronáutico]]"
 ---
@@ -84,13 +85,14 @@ Nomenclatura
 
 ## Documentos
 
-- [Forma 400](https://cms.conatel.gob.hn/assets/3123f0b8-897e-48f9-9fad-d98312b021a7)
+- [Forma 400](https://cms.conatel.gob.hn/assets/dc1a681c-9973-4908-adb7-c4e0e4afe570)
+- [Instructivo 400](https://cms.conatel.gob.hn/assets/0dbfca83-5e55-4f21-9560-e5cd262c41b5)
 - [Descargar PDF](https://cms.conatel.gob.hn/assets/56a05a3f-6c82-4a48-b487-7aed9d893fcb)
 
 ## Fuente
 
 - Ficha: https://conatel.gob.hn/formas-requisitos
-- Fecha y hora de extracción: 2026-11-14 00:37 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:51 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

@@ -15,12 +15,12 @@ documentos:
   - "https://www.cnbs.gob.hn/wp-content/uploads/2020/06/Guia_Usuario_Firma_Documento_Acrobat_Reader.pdf"
   - "https://www.cnbs.gob.hn/wp-content/uploads/2020/06/Guia_Configurar_Acrobat_Reader_Firma_Digital.pdf"
   - "https://www.cnbs.gob.hn/wp-content/uploads/2020/06/Guia_Emision_Certificado_Para_Firma_Digital.pdf"
-  - "https://www.cnbs.gob.hn/wp-content/uploads/2026/03/00-Guia-para-uso-de-firma-digital-WEB-de-la-CNBS-V02.pdf"
-actualizado_sitio: "2026-04-13"
+  - "https://www.cnbs.gob.hn/educacionfinanciera/wp-content/uploads/2026/11/00-Guia-para-uso-de-firma-digital-WEB-de-la-CNBS-V03.pdf"
+actualizado_sitio: "2026-11-18"
 dominio_verificado: "cnbs.gob.hn"
 verificacion_dominio: "verificado (GDIE)"
-extraido: 2026-11-14T00:16
-huella: "808fd08646a2f849111f9af916df8494eddc817bc9c73f61587a8a8ac010769e"
+extraido: 2026-12-02T05:28
+huella: "40eb08eff726d2de985266d9a70206956f656623b6667450e8477ce46b46cdda"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -34,7 +34,7 @@ estado_sitio: "Vigente"
 | --- | --- |
 | Institución | Comisión Nacional de Bancos y Seguros |
 | Categoría | No consta en el sitio |
-| Última actualización que muestra el sitio | 2026-04-13 |
+| Última actualización que muestra el sitio | 2026-11-18 |
 | Calidad de la extracción | completo |
 
 > [!note] Las partes «según el documento» son el texto literal del PDF o Word oficial, ordenado bajo el encabezado que le corresponde (para qué se hace, requisitos, costo...). Lo que no se pudo ubicar queda en «Otro texto del documento».
@@ -74,15 +74,93 @@ Verificar instalación de certificado
 
 9. En la viñeta “Ruta de certificación”, podrá ver toda la cadena de certificación administrada por IFE-CNBS (Infraestructura de Firma Electrónica de la Comisión Nacional de Bancos y Seguros).
 
-## Requisitos (según el documento oficial) — 00-Guia-para-uso-de-firma-digital-WEB-de-la-CNBS-V02.pdf
+## Requisitos (según el documento oficial) — 00-Guia-para-uso-de-firma-digital-WEB-de-la-CNBS-V03.pdf
 
-5. Buscar y seleccionar archivo a firmar, clic en “Abrir”
+1
+Pasos para uso de firma digital de la CNBS 3
+2
+Acceso a la plataforma 4
+3
+Carga del documento a firmar 6
+4
+Firma y descarga del documento 7
 
-6. Marcar con el puntero de la pantalla el área donde colocara la firma
+Comisión Nacional de Bancos y Seguros 3
 
-7. Después de un tiempo le aparecerá su firma como una etiqueta o sello en área marcada del documento
+1. Pasos para uso de firma digital de la CNBS
 
-8. Al hacer clic en el botón “GUARDAR” le creara una copia en la carpeta de descargas
+Este documento describe los pasos para el uso de la firma digital de la CNBS. Para iniciar, ingrese a https://esign.cnbs.gob.hn/ y siga las instrucciones que se detallan en las secciones siguientes.
+
+Tabla 1: Resumen de pasos para firmar un documento
+
+Paso Acción Botón
+1 Escribir su correo electrónico Siguiente
+2 Escribir la clave y el código de seguridad solicitado Ingresar
+3 Escribir el código de seguridad enviado a su cuenta de correo Enviar
+4 Cargar el archivo que quiere firmar Seleccionar el archivo
+5 Buscar y seleccionar el archivo a firmar Abrir
+6 Marcar con el puntero el área donde colocará la firma —
+7 Verificar la firma como etiqueta o sello en el área marcada —
+8 Guardar una copia en la carpeta de descargas GUARDAR
+
+Nota: solo se pueden cargar archivos PDF con un tamaño no mayor de 50 MB.
+Fuente: Guía para uso de firma digital WEB de la CNBS
+
+Comisión Nacional de Bancos y Seguros 4
+
+2. Acceso a la plataforma
+
+Luego de hacer clic en https://esign.cnbs.gob.hn/:
+
+1. Escribir su correo electrónico y hacer clic en “Siguiente”.
+
+Ilustración 1: Ingreso de correo electrónico
+
+2. Escribir la clave y el código de seguridad solicitado, luego hacer clic en “Ingresar”.
+
+Ilustración 2: Ingreso de clave y código de seguridad
+
+Comisión Nacional de Bancos y Seguros 5
+
+3. Escribir el código de seguridad que se le envió a su cuenta de correo y hacer clic en “Enviar”.
+
+Ilustración 3: Código de seguridad enviado al correo
+
+Ilustración 4: Ingreso del código de seguridad
+
+Comisión Nacional de Bancos y Seguros 6
+
+3. Carga del documento a firmar
+
+4. Hacer clic en “Seleccionar el archivo” para cargar el archivo que quiere firmar.
+
+Ilustración 5: Selección del archivo
+
+Nota: considerar que solo se pueden cargar archivos PDF; igualmente, su tamaño no puede ser mayor de 50 MB.
+
+5. Buscar y seleccionar el archivo a firmar y hacer clic en “Abrir”.
+
+Ilustración 6: Búsqueda y apertura del archivo
+
+Comisión Nacional de Bancos y Seguros 7
+
+4. Firma y descarga del documento
+
+6. Marcar con el puntero de la pantalla el área donde colocará la firma.
+
+Ilustración 7: Selección del área de firma
+
+Ilustración 8: Área de firma marcada
+
+Comisión Nacional de Bancos y Seguros 8
+
+7. Después de un tiempo, le aparecerá su firma como una etiqueta o sello en el área marcada del documento.
+
+Ilustración 9: Firma aplicada en el documento
+
+8. Al hacer clic en el botón “GUARDAR”, se creará una copia en la carpeta de descargas.
+
+Ilustración 10: Guardado del documento firmado
 
 ## Procedimiento (según el documento)
 
@@ -305,31 +383,29 @@ Manual de Emisión de Certificado
 Digital por la Autoridad
 Certificadora de la CNBS
 
-## Otro texto del documento — 00-Guia-para-uso-de-firma-digital-WEB-de-la-CNBS-V02.pdf
+## Otro texto del documento — 00-Guia-para-uso-de-firma-digital-WEB-de-la-CNBS-V03.pdf
 
-Pasos para uso de firma digital de la CNBS
-Luego de Hacer clic en https://esign.cnbs.gob.hn/ :
-1. Escribir su correo electrónico y hacer clic en “Siguiente”
+Clasificación - Público
 
-2. Escribir clave y código de seguridad solicitado, luego “Ingresar”
+FIRMA DIGITAL CNBS
 
-3. Escribir código de seguridad que se le envió a su cuenta de correo y “Enviar”
+Gerencia de Tecnologías de Información y Comunicaciones
 
-4. Hacer clic en “Seleccionar el archivo” para cargar el archivo que quiere firmar
+Comisión Nacional de Bancos y Seguros 2
 
-Nota: considerar que solo se pueden cargar archivos PDF, igualmente su tamaño no pude ser mayor de 50 MB.
+ÍNDICE
 
 ## Documentos
 
 - [Guia_Usuario_Firma_Documento_Acrobat_Reader.pdf](https://www.cnbs.gob.hn/wp-content/uploads/2020/06/Guia_Usuario_Firma_Documento_Acrobat_Reader.pdf)
 - [Guia_Configurar_Acrobat_Reader_Firma_Digital.pdf](https://www.cnbs.gob.hn/wp-content/uploads/2020/06/Guia_Configurar_Acrobat_Reader_Firma_Digital.pdf)
 - [Guia_Emision_Certificado_Para_Firma_Digital.pdf](https://www.cnbs.gob.hn/wp-content/uploads/2020/06/Guia_Emision_Certificado_Para_Firma_Digital.pdf)
-- [00-Guia-para-uso-de-firma-digital-WEB-de-la-CNBS-V02.pdf](https://www.cnbs.gob.hn/wp-content/uploads/2026/03/00-Guia-para-uso-de-firma-digital-WEB-de-la-CNBS-V02.pdf)
+- [00-Guia-para-uso-de-firma-digital-WEB-de-la-CNBS-V03.pdf](https://www.cnbs.gob.hn/educacionfinanciera/wp-content/uploads/2026/11/00-Guia-para-uso-de-firma-digital-WEB-de-la-CNBS-V03.pdf)
 
 ## Fuente
 
 - Ficha: https://www.cnbs.gob.hn/sistema-de-gestiones-electronicas/
-- Fecha y hora de extracción: 2026-11-14 00:16 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:28 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

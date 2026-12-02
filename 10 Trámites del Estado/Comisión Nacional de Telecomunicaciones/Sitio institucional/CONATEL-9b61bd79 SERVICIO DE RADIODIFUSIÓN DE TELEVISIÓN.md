@@ -12,15 +12,16 @@ para_que: "No consta en el sitio"
 tiene_requisitos: true
 url_ficha: "https://conatel.gob.hn/formas-requisitos"
 documentos:
-  - "https://cms.conatel.gob.hn/assets/05a4406a-6797-4021-8b68-98d5606c95e2"
-  - "https://cms.conatel.gob.hn/assets/2ac434b0-2b8c-472d-aa19-dd49a696b1a9"
-  - "https://cms.conatel.gob.hn/assets/55bbc5a0-409e-4ee1-a1b3-6ffcaee077d0"
+  - "https://cms.conatel.gob.hn/assets/d4c1514c-30d5-491a-971f-940da51dd9bc"
+  - "https://cms.conatel.gob.hn/assets/e677afff-e370-4c66-b876-92ffa5265649"
+  - "https://cms.conatel.gob.hn/assets/a960da86-0866-4b21-9729-252d38c373c2"
+  - "https://cms.conatel.gob.hn/assets/f383eb3a-f460-4865-aa3d-989c009d4ef1"
   - "https://cms.conatel.gob.hn/assets/db5bdc7b-2881-4aeb-b306-67ef385d37ef"
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "conatel.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:37
-huella: "1e728b6f8621713fb8ad0a7c23c005cc0714aff1309e71154ba3f5322ef7ee03"
+extraido: 2026-12-02T05:51
+huella: "35b541f0550dd4d1d7b5027ce874975408cc5a73e5d9f033ef7a8f26567f5107"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -113,15 +114,16 @@ Nomenclatura
 
 ## Documentos
 
-- [Forma 203](https://cms.conatel.gob.hn/assets/05a4406a-6797-4021-8b68-98d5606c95e2)
-- [Forma 203-D](https://cms.conatel.gob.hn/assets/2ac434b0-2b8c-472d-aa19-dd49a696b1a9)
-- [Instructivo 203](https://cms.conatel.gob.hn/assets/55bbc5a0-409e-4ee1-a1b3-6ffcaee077d0)
+- [Forma 203](https://cms.conatel.gob.hn/assets/d4c1514c-30d5-491a-971f-940da51dd9bc)
+- [Forma 203-D](https://cms.conatel.gob.hn/assets/e677afff-e370-4c66-b876-92ffa5265649)
+- [Instructivo 203](https://cms.conatel.gob.hn/assets/a960da86-0866-4b21-9729-252d38c373c2)
+- [Instructivo 203-D](https://cms.conatel.gob.hn/assets/f383eb3a-f460-4865-aa3d-989c009d4ef1)
 - [Descargar PDF](https://cms.conatel.gob.hn/assets/db5bdc7b-2881-4aeb-b306-67ef385d37ef)
 
 ## Fuente
 
 - Ficha: https://conatel.gob.hn/formas-requisitos
-- Fecha y hora de extracción: 2026-11-14 00:37 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:51 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

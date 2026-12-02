@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "ahac.gob.hn"
 verificacion_dominio: "verificado (GI)"
-extraido: 2026-11-14T00:48
-huella: "8765d0430ed665cef1ec67a19a7339c34a04fd899bb97716f2d126eaa637a44a"
+extraido: 2026-12-02T06:04
+huella: "0b3dd9ced49de666e63f072d7c714773dff76fa7ff48dfb39f8901b954cdfd2e"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -63,7 +63,7 @@ LPTA 260, (b), (3).
 
 ## Notas (según el documento)
 
-Presentada la información el solicitante deb erá presentar el original y la copia de todos los documentos solicitados. Los orig inales serán devueltos al solicitante una vez constatados por el responsable de licencias. Las formas PEL-FORM-007 y PEL-
+Presentada la información el solicitante deberá presentar el original y la copia de todos los documentos solicitados. Los originales serán devueltos al solicitante una vez constatados por el responsable de licencias. Las formas PEL-FORM-007 y PEL-
 FORM-008 puede solicitarlas en la AHAC o en la página Web: www.ahac.gob.hn.
 
 ## Otro texto del documento
@@ -81,7 +81,7 @@ SECCION DE LICENCIA
 ## Fuente
 
 - Ficha: https://ahac.gob.hn/Documentos_Licencias_v1
-- Fecha y hora de extracción: 2026-11-14 00:48 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 06:04 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

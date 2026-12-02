@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "junio 8, 2026"
 dominio_verificado: "sar.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-16T16:43
-huella: "e108f9b9ef64adb6cea593d795ac2d84f9674da9ac1e57271bb338d05580a131"
+extraido: 2026-12-02T05:27
+huella: "4768e78a7263c9ad3d75a3a14d73fc2984c052aa3aead1c018555f9231cc0da3"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -44,7 +44,7 @@ COMO COMERCIANTE INDIVIDUAL
 Dirección Nacional de Cumplimiento Tributario
 Departamento de Asistencia al Cumplimiento Nacional
 
-La notificación está orientada para dar de baja a obligaciones a partir del fallecimiento de una persona natural que no se haya constituido como Comerciante Individual. Esta puede ser presentada por uno de los herederos o por un pariente hasta el cuarto gr ado de consanguinidad o el segundo de afinidad.
+La notificación está orientada para dar de baja a obligaciones a partir del fallecimiento de una persona natural que no se haya constituido como Comerciante Individual. Esta puede ser presentada por uno de los herederos o por un pariente hasta el cuarto grado de consanguinidad o el segundo de afinidad.
 Esta notificación no cancela el RTN, se recomienda realizar esta notificación mientras la herencia se encuentre indivisa, caso contrario presentar la notificación siguiente:
 - Notificación de cancelación del RTN persona natural con obligaciones por
 fallecimiento.
@@ -75,7 +75,7 @@ Nota: En caso de ser solicitado por un representante procesal o apoderado legal,
 ## Fuente
 
 - Ficha: https://www.sar.gob.hn/download/notificacion-de-baja-de-obligacion-por-fallecimiento-pn-no-ci/
-- Fecha y hora de extracción: 2026-11-16 16:43 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:27 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

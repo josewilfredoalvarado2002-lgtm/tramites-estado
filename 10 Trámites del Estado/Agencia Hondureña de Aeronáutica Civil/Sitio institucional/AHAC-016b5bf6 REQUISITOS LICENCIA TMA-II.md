@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "ahac.gob.hn"
 verificacion_dominio: "verificado (GI)"
-extraido: 2026-11-14T00:48
-huella: "7436ebf66915983e7d3a815b1ac62a1e354328ec56bed26857c9d65a094ed81d"
+extraido: 2026-12-02T06:04
+huella: "9097eb5f68024ad49791e24662610adcdf3b5c8116ebb2d3ca804872ad89fb0a"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -62,7 +62,7 @@ DOCUMENTOS NECESARIOS PARA RENOVACION LICENCIA DE TECNICO DE MANTENIMIENTO DE AE
 
 ## Notas (según el documento)
 
-Presentada la información el solicitante deb erá presentar el original y la copia de todos los documentos solicitados. Los orig inales serán devueltos al solicitante una vez constatados por el responsable de licencias. Las formas PEL -FORM-007 Y PEL-FORM-008 puede solicitarlas en la AHAC o en la página Web:
+Presentada la información el solicitante deberá presentar el original y la copia de todos los documentos solicitados. Los originales serán devueltos al solicitante una vez constatados por el responsable de licencias. Las formas PEL-FORM-007 Y PEL-FORM-008 puede solicitarlas en la AHAC o en la página Web:
 
 ## Otro texto del documento
 
@@ -79,7 +79,7 @@ SECCION DE LICENCIA
 ## Fuente
 
 - Ficha: https://ahac.gob.hn/Documentos_Licencias_v1
-- Fecha y hora de extracción: 2026-11-14 00:48 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 06:04 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

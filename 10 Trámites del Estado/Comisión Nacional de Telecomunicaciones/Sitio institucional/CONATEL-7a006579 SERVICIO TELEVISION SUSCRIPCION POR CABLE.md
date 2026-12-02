@@ -12,18 +12,19 @@ para_que: "Presentar Constancia de que está Solvente Económica y documentalmen
 tiene_requisitos: true
 url_ficha: "https://conatel.gob.hn/formas-requisitos"
 documentos:
-  - "https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224"
-  - "https://cms.conatel.gob.hn/assets/85c6bdab-b826-4610-bb23-2c98ba407695"
-  - "https://cms.conatel.gob.hn/assets/4c5303af-4d90-42da-818c-e42c07caa243"
-  - "https://cms.conatel.gob.hn/assets/c0ad5a62-c02d-4b2a-b2e3-84559a5ed643"
-  - "https://cms.conatel.gob.hn/assets/6bc9122e-1940-4e3b-b830-f5de759f4223"
-  - "https://cms.conatel.gob.hn/assets/c925e915-fae2-4739-92e3-59db81c43eb5"
+  - "https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0"
+  - "https://cms.conatel.gob.hn/assets/197d2696-71ef-40ab-a7aa-c8d3a8ea25a0"
+  - "https://cms.conatel.gob.hn/assets/70aab14d-0f80-41f0-a17b-9aeb9458c6f4"
+  - "https://cms.conatel.gob.hn/assets/c4bdf01b-e508-42da-ad90-7ba18a24f40e"
+  - "https://cms.conatel.gob.hn/assets/e634016c-3663-481d-86ad-208f68f50f65"
+  - "https://cms.conatel.gob.hn/assets/8473600e-9809-4858-9b93-5fcab16ce24a"
+  - "https://cms.conatel.gob.hn/assets/3a61a9aa-a0bd-4d15-baed-f15785ef08d1"
   - "https://cms.conatel.gob.hn/assets/4ef3f81d-7859-4cee-97d3-dfa68aabac6b"
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "conatel.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:37
-huella: "2a02e2bc74e4cd8f2964262847ad1b09b9410f101c0feb4a63402d3efa4b5a5c"
+extraido: 2026-12-02T05:51
+huella: "515df5cdd5de0654f81941dc1b43cbdfbd0faaab1714ee183669b100c43a2f7d"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -82,7 +83,7 @@ Constancia Bancaria emitida por una institución reconocida por la Comisión
 Nacional de Banca y Seguros (CNBS), que acredite el monto de la inversión inicial indicada en la memoria económica financiera; o en caso que el Solicitante esté operando el Servicio de Televisión por Suscripción por Cable sin autorización, entonces presentar el Acta de Inventario del Equipo, debidamente valuado, llenado, firmado y timbrado por un Profesional debidamente Colegiado, afín a la rama
 Económica Financiera.
 16.
-Presentar constancias recientes o vigentes emitidas por la Oficina Administrativa de Der echos de Autor y Derechos Conexos. (copia autenticada o debidamente cotejada).
+Presentar constancias recientes o vigentes emitidas por la Oficina Administrativa de Derechos de Autor y Derechos Conexos. (copia autenticada o debidamente cotejada).
 
 REQUISITOS
 
@@ -112,18 +113,19 @@ Nomenclatura
 
 ## Documentos
 
-- [Forma 100](https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224)
-- [Forma 101](https://cms.conatel.gob.hn/assets/85c6bdab-b826-4610-bb23-2c98ba407695)
-- [Forma 102](https://cms.conatel.gob.hn/assets/4c5303af-4d90-42da-818c-e42c07caa243)
-- [Forma 900](https://cms.conatel.gob.hn/assets/c0ad5a62-c02d-4b2a-b2e3-84559a5ed643)
-- [Forma 920](https://cms.conatel.gob.hn/assets/6bc9122e-1940-4e3b-b830-f5de759f4223)
-- [Instructivo 101](https://cms.conatel.gob.hn/assets/c925e915-fae2-4739-92e3-59db81c43eb5)
+- [Forma 100](https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0)
+- [Forma 101](https://cms.conatel.gob.hn/assets/197d2696-71ef-40ab-a7aa-c8d3a8ea25a0)
+- [Forma 102](https://cms.conatel.gob.hn/assets/70aab14d-0f80-41f0-a17b-9aeb9458c6f4)
+- [Forma 900](https://cms.conatel.gob.hn/assets/c4bdf01b-e508-42da-ad90-7ba18a24f40e)
+- [Forma 920](https://cms.conatel.gob.hn/assets/e634016c-3663-481d-86ad-208f68f50f65)
+- [Instructivo 101](https://cms.conatel.gob.hn/assets/8473600e-9809-4858-9b93-5fcab16ce24a)
+- [Instructivo 102](https://cms.conatel.gob.hn/assets/3a61a9aa-a0bd-4d15-baed-f15785ef08d1)
 - [Descargar PDF](https://cms.conatel.gob.hn/assets/4ef3f81d-7859-4cee-97d3-dfa68aabac6b)
 
 ## Fuente
 
 - Ficha: https://conatel.gob.hn/formas-requisitos
-- Fecha y hora de extracción: 2026-11-14 00:37 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:51 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

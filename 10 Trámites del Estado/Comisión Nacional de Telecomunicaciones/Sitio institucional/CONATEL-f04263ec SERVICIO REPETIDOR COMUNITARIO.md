@@ -12,19 +12,19 @@ para_que: "No consta en el sitio"
 tiene_requisitos: true
 url_ficha: "https://conatel.gob.hn/formas-requisitos"
 documentos:
-  - "https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224"
-  - "https://cms.conatel.gob.hn/assets/85c6bdab-b826-4610-bb23-2c98ba407695"
-  - "https://cms.conatel.gob.hn/assets/28ae54d5-6344-4ab9-af4b-ccc7c25533a1"
-  - "https://cms.conatel.gob.hn/assets/3123f0b8-897e-48f9-9fad-d98312b021a7"
-  - "https://cms.conatel.gob.hn/assets/c0ad5a62-c02d-4b2a-b2e3-84559a5ed643"
-  - "https://cms.conatel.gob.hn/assets/6bc9122e-1940-4e3b-b830-f5de759f4223"
-  - "https://cms.conatel.gob.hn/assets/c925e915-fae2-4739-92e3-59db81c43eb5"
+  - "https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0"
+  - "https://cms.conatel.gob.hn/assets/197d2696-71ef-40ab-a7aa-c8d3a8ea25a0"
+  - "https://cms.conatel.gob.hn/assets/8253b964-a4ed-4b28-96bf-c97bca320c1b"
+  - "https://cms.conatel.gob.hn/assets/dc1a681c-9973-4908-adb7-c4e0e4afe570"
+  - "https://cms.conatel.gob.hn/assets/c4bdf01b-e508-42da-ad90-7ba18a24f40e"
+  - "https://cms.conatel.gob.hn/assets/e634016c-3663-481d-86ad-208f68f50f65"
+  - "https://cms.conatel.gob.hn/assets/8473600e-9809-4858-9b93-5fcab16ce24a"
   - "https://cms.conatel.gob.hn/assets/8142e9ca-82a7-4655-915a-3e74a35f7291"
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "conatel.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:37
-huella: "0c3faae27ce03b3dd93b470e8d0dbf2e3c9c55566b504f74d511f9e999916525"
+extraido: 2026-12-02T05:51
+huella: "ac479c173c4743194ef49c940355765d9789bf6cece2a4f459f56640c00541e3"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -70,7 +70,7 @@ Forma 101, debe ser llenada, firmada, sellada y timbrada por un profesional de l
 12.
 Forma 300 debe ser llenada, firmada, sellada y timbrada por un profesional de la ingeniería, habilitado en el ejercicio de su profesión afín a la especialidad en telecomunicaciones que se encuentre debidamente colegiado por el Colegio de Ingenieros Mecánicos, Eléctricos, Químicos de Honduras (CIMEQH), Llenar esta forma para los enlaces entre repetidoras.
 13.
-Forma 400 debe ser llenada, firmada, sellada y timbrada por un profesional de la ingeniería, habilitado en el ejercicio de su profesión afín a la especialidad en telecomunicaciones que se encuentre debidamente colegiado por el Colegio de In genieros Mecánicos, El éctricos, Químicos de Honduras (CIMEQH). Llenar esta Forma para los datos de las repetidoras comunitarias en los sitios propuestos para instalación.
+Forma 400 debe ser llenada, firmada, sellada y timbrada por un profesional de la ingeniería, habilitado en el ejercicio de su profesión afín a la especialidad en telecomunicaciones que se encuentre debidamente colegiado por el Colegio de Ingenieros Mecánicos, Eléctricos, Químicos de Honduras (CIMEQH). Llenar esta Forma para los datos de las repetidoras comunitarias en los sitios propuestos para instalación.
 14. Breve Explicación Técnica (especificando la manera como se va a comercializar el servicio).
 15. Contrato Tipo a Suscribir con el Cliente
 16.
@@ -105,19 +105,19 @@ Nomenclatura
 
 ## Documentos
 
-- [Forma 100](https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224)
-- [Forma 101](https://cms.conatel.gob.hn/assets/85c6bdab-b826-4610-bb23-2c98ba407695)
-- [Forma 300](https://cms.conatel.gob.hn/assets/28ae54d5-6344-4ab9-af4b-ccc7c25533a1)
-- [Forma 400](https://cms.conatel.gob.hn/assets/3123f0b8-897e-48f9-9fad-d98312b021a7)
-- [Forma 900](https://cms.conatel.gob.hn/assets/c0ad5a62-c02d-4b2a-b2e3-84559a5ed643)
-- [Forma 920](https://cms.conatel.gob.hn/assets/6bc9122e-1940-4e3b-b830-f5de759f4223)
-- [Instructivo 101](https://cms.conatel.gob.hn/assets/c925e915-fae2-4739-92e3-59db81c43eb5)
+- [Forma 100](https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0)
+- [Forma 101](https://cms.conatel.gob.hn/assets/197d2696-71ef-40ab-a7aa-c8d3a8ea25a0)
+- [Forma 300](https://cms.conatel.gob.hn/assets/8253b964-a4ed-4b28-96bf-c97bca320c1b)
+- [Forma 400](https://cms.conatel.gob.hn/assets/dc1a681c-9973-4908-adb7-c4e0e4afe570)
+- [Forma 900](https://cms.conatel.gob.hn/assets/c4bdf01b-e508-42da-ad90-7ba18a24f40e)
+- [Forma 920](https://cms.conatel.gob.hn/assets/e634016c-3663-481d-86ad-208f68f50f65)
+- [Instructivo 101](https://cms.conatel.gob.hn/assets/8473600e-9809-4858-9b93-5fcab16ce24a)
 - [Descargar PDF](https://cms.conatel.gob.hn/assets/8142e9ca-82a7-4655-915a-3e74a35f7291)
 
 ## Fuente
 
 - Ficha: https://conatel.gob.hn/formas-requisitos
-- Fecha y hora de extracción: 2026-11-14 00:37 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:51 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

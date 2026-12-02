@@ -12,16 +12,16 @@ para_que: "No consta en el sitio"
 tiene_requisitos: true
 url_ficha: "https://conatel.gob.hn/formas-requisitos"
 documentos:
-  - "https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224"
-  - "https://cms.conatel.gob.hn/assets/85c6bdab-b826-4610-bb23-2c98ba407695"
-  - "https://cms.conatel.gob.hn/assets/b08b4d41-1231-4fa7-88eb-81517126c7cd"
-  - "https://cms.conatel.gob.hn/assets/449da2f1-221b-470c-bb2c-02d062b9dd9c"
+  - "https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0"
+  - "https://cms.conatel.gob.hn/assets/197d2696-71ef-40ab-a7aa-c8d3a8ea25a0"
+  - "https://cms.conatel.gob.hn/assets/27bbdd80-d1eb-456b-a9fc-b8188ba4eb9d"
+  - "https://cms.conatel.gob.hn/assets/a05dd662-3929-40fe-b668-040ecc917f00"
   - "https://cms.conatel.gob.hn/assets/7f1029fa-8836-4d4f-87ac-469858f790d7"
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "conatel.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:37
-huella: "3d95b5659de4ef256f6d383cf5d6d7fcf5acca7368cd82d220143b622695f6d5"
+extraido: 2026-12-02T05:51
+huella: "4d098006d7aefbc0bdf4c2bce8ea833fb7988c9d1a2ce5cd976cba5c965054ae"
 estado_sitio: "Vigente"
 posible_equivalente_diger: "[[10 Trámites del Estado/Comisión Nacional de Telecomunicaciones/TR-1013 Inscripción Centro de Atención de Llamadas|Inscripción Centro de Atención de Llamadas]]"
 ---
@@ -78,16 +78,16 @@ Nomenclatura
 
 ## Documentos
 
-- [Forma 100](https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224)
-- [Forma 101](https://cms.conatel.gob.hn/assets/85c6bdab-b826-4610-bb23-2c98ba407695)
-- [Forma 880](https://cms.conatel.gob.hn/assets/b08b4d41-1231-4fa7-88eb-81517126c7cd)
-- [Instructivo 880](https://cms.conatel.gob.hn/assets/449da2f1-221b-470c-bb2c-02d062b9dd9c)
+- [Forma 100](https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0)
+- [Forma 101](https://cms.conatel.gob.hn/assets/197d2696-71ef-40ab-a7aa-c8d3a8ea25a0)
+- [Forma 880](https://cms.conatel.gob.hn/assets/27bbdd80-d1eb-456b-a9fc-b8188ba4eb9d)
+- [Instructivo 880](https://cms.conatel.gob.hn/assets/a05dd662-3929-40fe-b668-040ecc917f00)
 - [Descargar PDF](https://cms.conatel.gob.hn/assets/7f1029fa-8836-4d4f-87ac-469858f790d7)
 
 ## Fuente
 
 - Ficha: https://conatel.gob.hn/formas-requisitos
-- Fecha y hora de extracción: 2026-11-14 00:37 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:51 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Tribunal Superior de Cuentas"
 dominio_verificado: "tsc.gob.hn"
-actualizado: 2026-11-16T17:18
+actualizado: 2026-12-02T06:01
 ---
 # TSC — Sitio institucional
 

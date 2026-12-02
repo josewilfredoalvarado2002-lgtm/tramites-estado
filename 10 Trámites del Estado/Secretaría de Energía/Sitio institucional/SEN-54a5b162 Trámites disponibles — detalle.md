@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "sen.hn"
 verificacion_dominio: "verificado (dominio .hn con respaldo oficial) (DIE)"
-extraido: 2026-11-14T00:44
-huella: "4cbed1d46f716b4b48607e20dec29639ce64fe6c9536fa1c36f62766b3933f11"
+extraido: 2026-12-02T06:00
+huella: "8f10effa318687813bdb049f55f5b357857faa6664cd67296acc8f23ca6cb084"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -128,7 +128,7 @@ Artículo 1.- REQUISITOS: Los peticionarios que soliciten su inscripción en el 
 ## Fuente
 
 - Ficha: https://sen.hn/tramites-sen/
-- Fecha y hora de extracción: 2026-11-14 00:44 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 06:00 (hora de Honduras, UTC-6)
 
 <!-- normas:inicio -->
 ## Normas citadas
@@ -137,8 +137,8 @@ Artículo 1.- REQUISITOS: Los peticionarios que soliciten su inscripción en el 
 
 - Acuerdo Ministerial 23-2019 → [[Acuerdo 23-2019 (Gaceta 35050)]] (La Gaceta del 2019-09-16; emisor: Secretaría de Estado en el Despacho de Energía)
 - Acuerdo 04-2017 → [[Acuerdo 004-2017 (Gaceta 34378)]] (La Gaceta del 2017-06-30; emisor: SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS)
-- Acuerdo 71-2019 → posible: [[Acuerdo 71-2019 (Gaceta 35050)]] (Secretaría de Gobernación, Justicia y Descentralización); [[Acuerdo 071-2019 (Gaceta 35186)]] (Agencia de Regulación Sanitaria)
-- Acuerdo 099-2019 → posible: [[Acuerdo 099-2019 (Gaceta 34979)]] (DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF); [[Acuerdo 99-2019 (Gaceta 35075)]] (Secretaría de Gobernación, Justicia y Descentralización); [[Acuerdo 99-2019 (Gaceta 34991)]] (Secretaría de Gobernación, Justicia y Descentralización); [[Acuerdo 099-2019 (Gaceta 35050)]] (Secretaría de Derechos Humanos)
+- Acuerdo 71-2019 → posible: [[Acuerdo 071-2019 (Gaceta 35186)]] (Agencia de Regulación Sanitaria); [[Acuerdo 71-2019 (Gaceta 35050)]] (Secretaría de Gobernación, Justicia y Descentralización)
+- Acuerdo 099-2019 → posible: [[Acuerdo 99-2019 (Gaceta 34991)]] (Secretaría de Gobernación, Justicia y Descentralización); [[Acuerdo 99-2019 (Gaceta 35075)]] (Secretaría de Gobernación, Justicia y Descentralización); [[Acuerdo 099-2019 (Gaceta 35050)]] (Secretaría de Derechos Humanos); [[Acuerdo 099-2019 (Gaceta 34979)]] (DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF)
 - Decreto Ejecutivo 009-2019 → posible: [[Decreto 009-2019 (Gaceta 35050)]] (Presidencia de la República)
 - Decreto PCM-048-2017 → no aparece en la colección de La Gaceta de la bóveda
 <!-- normas:fin -->

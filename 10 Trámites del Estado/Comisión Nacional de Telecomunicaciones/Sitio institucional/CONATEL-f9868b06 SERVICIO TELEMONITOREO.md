@@ -12,18 +12,19 @@ para_que: "No consta en el sitio"
 tiene_requisitos: true
 url_ficha: "https://conatel.gob.hn/formas-requisitos"
 documentos:
-  - "https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224"
-  - "https://cms.conatel.gob.hn/assets/85c6bdab-b826-4610-bb23-2c98ba407695"
-  - "https://cms.conatel.gob.hn/assets/4d457902-fcda-4e14-8c42-cc57afd41fab"
-  - "https://cms.conatel.gob.hn/assets/6413a86e-552c-4a98-ab40-578b7d54997f"
-  - "https://cms.conatel.gob.hn/assets/c0ad5a62-c02d-4b2a-b2e3-84559a5ed643"
-  - "https://cms.conatel.gob.hn/assets/6bc9122e-1940-4e3b-b830-f5de759f4223"
+  - "https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0"
+  - "https://cms.conatel.gob.hn/assets/197d2696-71ef-40ab-a7aa-c8d3a8ea25a0"
+  - "https://cms.conatel.gob.hn/assets/e9bfb4e4-5ea4-4924-a0c7-3102faf547b0"
+  - "https://cms.conatel.gob.hn/assets/b29c7e50-0931-4575-b40b-a49bc97e9814"
+  - "https://cms.conatel.gob.hn/assets/c4bdf01b-e508-42da-ad90-7ba18a24f40e"
+  - "https://cms.conatel.gob.hn/assets/e634016c-3663-481d-86ad-208f68f50f65"
+  - "https://cms.conatel.gob.hn/assets/0fe2c467-e6ab-42cc-9b8b-68645c11f754"
   - "https://cms.conatel.gob.hn/assets/78f2f72c-a700-47cc-8ba4-90917013cad2"
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "conatel.gob.hn"
 verificacion_dominio: "verificado (GDI)"
-extraido: 2026-11-14T00:37
-huella: "0dbc340e4fa9f17010a4289cea14a26ec0d87fd6f3584c63512eec132b978a42"
+extraido: 2026-12-02T05:51
+huella: "fb2ed12face2480c9d1dd172958d4e5c26bcb1525cd28870007e42e00b1f8bb2"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -108,18 +109,19 @@ Nomenclatura
 
 ## Documentos
 
-- [Forma 100](https://cms.conatel.gob.hn/assets/63784bbe-f531-4435-9e91-35cc745f5224)
-- [Forma 101](https://cms.conatel.gob.hn/assets/85c6bdab-b826-4610-bb23-2c98ba407695)
-- [Forma 600](https://cms.conatel.gob.hn/assets/4d457902-fcda-4e14-8c42-cc57afd41fab)
-- [Forma 820](https://cms.conatel.gob.hn/assets/6413a86e-552c-4a98-ab40-578b7d54997f)
-- [Forma 900](https://cms.conatel.gob.hn/assets/c0ad5a62-c02d-4b2a-b2e3-84559a5ed643)
-- [Forma 920](https://cms.conatel.gob.hn/assets/6bc9122e-1940-4e3b-b830-f5de759f4223)
+- [Forma 100](https://cms.conatel.gob.hn/assets/3dc3a581-2b2a-4577-a867-17a06c5246d0)
+- [Forma 101](https://cms.conatel.gob.hn/assets/197d2696-71ef-40ab-a7aa-c8d3a8ea25a0)
+- [Forma 600](https://cms.conatel.gob.hn/assets/e9bfb4e4-5ea4-4924-a0c7-3102faf547b0)
+- [Forma 820](https://cms.conatel.gob.hn/assets/b29c7e50-0931-4575-b40b-a49bc97e9814)
+- [Forma 900](https://cms.conatel.gob.hn/assets/c4bdf01b-e508-42da-ad90-7ba18a24f40e)
+- [Forma 920](https://cms.conatel.gob.hn/assets/e634016c-3663-481d-86ad-208f68f50f65)
+- [Instructivo 820](https://cms.conatel.gob.hn/assets/0fe2c467-e6ab-42cc-9b8b-68645c11f754)
 - [Descargar PDF](https://cms.conatel.gob.hn/assets/78f2f72c-a700-47cc-8ba4-90917013cad2)
 
 ## Fuente
 
 - Ficha: https://conatel.gob.hn/formas-requisitos
-- Fecha y hora de extracción: 2026-11-14 00:37 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-02 05:51 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias
