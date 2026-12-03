@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-17",
+ "fecha": "2026-12-03",
  "fichas_revisadas": 1053,
  "hallazgos": [
   {
@@ -1104,46 +1104,6 @@
    ],
    "titulos": [
     "SERVICIO DE TELEVISIÓN POR SUSCRIPCIÓN POR MEDIOS INALÁMBRICOS"
-   ]
-  },
-  {
-   "id": "0ae7e49b760f",
-   "institucion": "Comisión Nacional de Telecomunicaciones",
-   "seccion": "Requisitos (según el documento oficial)",
-   "antes": "En el c aso que la cancelación se a autorizad a por CONATEL, se",
-   "despues": "En el c aso que la cancelación sé a autorizad a por CONATEL, se",
-   "palabra": "se",
-   "sugerencia": "sé",
-   "otras": [],
-   "regla": "SE_A",
-   "mensaje": "Si es del v. ‘saber’ o ‘ser’ se escribe con tilde.",
-   "notas": [
-    "10 Trámites del Estado/Comisión Nacional de Telecomunicaciones/Sitio institucional/CONATEL-b6076e36 SERVICIO TRANSMISIÓN Y CONMUTACIÓN DE DATOS.md"
-   ],
-   "titulos": [
-    "SERVICIO TRANSMISIÓN Y CONMUTACIÓN DE DATOS"
-   ]
-  },
-  {
-   "id": "3469f9d80118",
-   "institucion": "Comisión Nacional de Telecomunicaciones",
-   "seccion": "Requisitos (según el documento oficial)",
-   "antes": "se a autorizad a por CONATEL, se realizar á el cobr o total de las obligaciones",
-   "despues": "se a autorizad a por CONATEL, sé realizar á el cobr o total de las obligaciones",
-   "palabra": "se realizar",
-   "sugerencia": "sé realizar",
-   "otras": [
-    "de realizar",
-    "se realiza",
-    "se realizará"
-   ],
-   "regla": "SE",
-   "mensaje": "Posible confusión. Pronombre átono sin verbo.",
-   "notas": [
-    "10 Trámites del Estado/Comisión Nacional de Telecomunicaciones/Sitio institucional/CONATEL-b6076e36 SERVICIO TRANSMISIÓN Y CONMUTACIÓN DE DATOS.md"
-   ],
-   "titulos": [
-    "SERVICIO TRANSMISIÓN Y CONMUTACIÓN DE DATOS"
    ]
   },
   {
@@ -12213,24 +12173,6 @@
    "otras": [],
    "regla": "FALTA_ELEMENTO_ENTRE_VERBOS",
    "mensaje": "Si es adjetivo o nombre, se escribe con tilde.",
-   "notas": [
-    "10 Trámites del Estado/Servicio de Administración de Rentas/Sitio institucional/SAR-3308 Requisitos Solicitud de Activación o Cancelación de Documentos Fiscales Pendientes de Activar por Imprenta Fue.md"
-   ],
-   "titulos": [
-    "Requisitos Solicitud de Activación o Cancelación de Documentos Fiscales Pendientes de Activar por Imprenta Fuera de la Tabla Pública"
-   ]
-  },
-  {
-   "id": "f9ba8a563553",
-   "institucion": "Servicio de Administración de Rentas",
-   "seccion": "Requisitos (según el documento oficial)",
-   "antes": "se encuentra fuera de la Tabla Publica da de Imprentas autorizadas. Por",
-   "despues": "se encuentra fuera de la Tabla Pública da de Imprentas autorizadas. Por",
-   "palabra": "Publica",
-   "sugerencia": "Pública",
-   "otras": [],
-   "regla": "PUBLICO",
-   "mensaje": "Si es adjetivo o nombre, se escribe con tilde. Correcto si es del v. ‘publicar’.",
    "notas": [
     "10 Trámites del Estado/Servicio de Administración de Rentas/Sitio institucional/SAR-3308 Requisitos Solicitud de Activación o Cancelación de Documentos Fiscales Pendientes de Activar por Imprenta Fue.md"
    ],
