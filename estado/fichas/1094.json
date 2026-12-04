@@ -244,16 +244,11 @@
        {
         "etiqueta": "Teléfonos",
         "valor": [
-         "[email protected]; +(504) 2242-8341"
+         "sochi.suazo@sde.gob.hn; +(504) 2242-8341"
         ]
        }
       ],
-      "enlaces": [
-       {
-        "texto": "[email protected]",
-        "url": "/cdn-cgi/l/email-protection"
-       }
-      ],
+      "enlaces": [],
       "titulo": [
        "Unidad de Contingentes y Licencias Arancelarias de la Secretaría de Desarrollo Económico"
       ]

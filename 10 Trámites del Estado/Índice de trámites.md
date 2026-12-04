@@ -8,6 +8,8 @@ Consulta de los trámites que publica el Portal de Trámites del Estado de Hondu
 
 Trámites vigentes en el portal: 300. Instituciones con trámites: 34.
 
+Conexión con el control de casos: [[00 Panel/Directorio|Directorio de Case Deck]]. Es el único enlace del índice hacia el resto de la bóveda, para que en la vista de grafo los trámites y Case Deck se vean como dos redes unidas por una línea.
+
 ## Instituciones
 
 - [[10 Trámites del Estado/Administración Aduanera de Honduras/Administración Aduanera de Honduras|Administración Aduanera de Honduras]] · 7

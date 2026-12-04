@@ -16,8 +16,8 @@ comparador_complejidad: "Medio"
 url_ficha: "https://tramites.diger.gob.hn/landingPage/DetalleTramite/368"
 url_inicio: "No consta en el portal"
 actualizado_portal: "No consta en el portal"
-extraido: 2026-11-09T14:42
-huella: "c3a007e3a3a28a17baf2198d81b838245f736e8b2369daf19f4fd3ea75fb19e0"
+extraido: 2026-12-04T00:58
+huella: "ad5687cf7abc2feb5badb54129a94901c7d15454254fb4e1cab1b03f5e66e75f"
 estado_portal: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -57,7 +57,7 @@ Una persona natural o jurídica que desee registrar una marca o signo distintivo
 ## Pasos del trámite
 
 1. 1. Solicitar la creación de un usuario en la plataforma WIPO FILE.
-   - Dependencia: Presentación en línea a través de los correos: [email protected] y [email protected]
+   - Dependencia: Presentación en línea a través de los correos: angel.perdomo@ip.gob.hn y cesar.aguilar@ip.gob.hn
 2. 2. Registrar la solicitud en la plataforma WIPO FILE
    - Dependencia: Plataforma WIPO FILE
 3. 3. Presentación física de la solicitud con todos los requisitos establecidos (Carta poder, escritura de constitución y fotocopia autenticada, 20 etiquetas, timbre de contratación de 50 lempiras y demás documentos que considere necesarios anexar a la solicitud)
@@ -109,7 +109,7 @@ Una persona natural o jurídica que desee registrar una marca o signo distintivo
 
 - Ficha: https://tramites.diger.gob.hn/landingPage/DetalleTramite/368
 - Última actualización según el portal: No consta en el portal
-- Fecha y hora de extracción: 2026-11-09 14:42 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-04 00:58 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

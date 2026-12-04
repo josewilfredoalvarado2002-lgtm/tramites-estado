@@ -1211,8 +1211,8 @@
     "tiempo_estimado_dias": 25
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "eecbb74b40620c9c6f6732985ad472e8580d88394429c42c3e531b9b38b8d111",
+   "extraido": "2026-12-04T00:58",
+   "huella": "2c6ce95bf0429e214a97bf5f036863cfd9fac19275e0c31adf69cb0ef2508769",
    "institucion": "11124",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -1221,7 +1221,7 @@
     "Descripción": "fd594b32f6e3a0ff676f2561ebf9fb2fdffa5c5d13dcb976441e39419da6f5f2",
     "Dirigido a": "045ffb597d5d7a313335cfb4a1e653c1955efa37135bd1e8d932f913246c76b6",
     "Entregables": "f7f6d978b00127702b37654f6523548b37eeb2731b2b4f8516553dafe6349954",
-    "Lugares": "228339ed953671e3440495891793cb20874ee9410a4c2af424599eca84a0dce1",
+    "Lugares": "42f9fa47f1b02489e8137d5f6e1b6eb984127fcd4d09857ebd3c3e96c0c4c14f",
     "Más información": "1b643f882ddab0d919e7ce56ed6f7dc0bf09385ea40a05262ecbfa32472465e3",
     "Objetivo": "5e4d554ab6161eb759d12ebea256fc7ccae33a32d8c72b6452eeac93aa520cb8",
     "Pasos del trámite": "bdb2293d78d8876020cff5230859d9cef5f2fde9e2c251e526b46dd64ba33fca",
@@ -1275,8 +1275,8 @@
     "tiempo_estimado_dias": 38
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "8ea0cad7cc0fcd15da491e183e94fa3000d0dc409b7f8a3858f6084a743f086b",
+   "extraido": "2026-12-04T00:58",
+   "huella": "76d09092e9c8e321ed968afca0adc3bd1dd68917a75be5f482c1b3dc3e6c7701",
    "institucion": "11118",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -1288,7 +1288,7 @@
     "Lugares": "a805403f1c1caf11eafb7cf80a87d57ec38453875f236a32e884914416eedd1b",
     "Más información": "1ff3a5a73808a30ae9dfb2250409a2f7800d19dc19c39aba093bf704b0534421",
     "Objetivo": "e36808205c8f4b006c4a8264268ba5b8bce1fc545fc1c6f871c68019567e5bae",
-    "Pasos del trámite": "4d7cd0d58a88d42b29759f4d1e41aa936714f36149930be3040b90f7bc64487d",
+    "Pasos del trámite": "8f0443c04ebacbd59693f6e3b162ccf5c18e451432be617d9e8d69a226ff4807",
     "Requisitos": "a81ac6ea5a41cb55516392ffaaf9a95255692676c0d12889ce1f3703d1dce612",
     "Responsable": "0be843f7f3f0b2e87afe6dc07e7f2045a9655b641b60dd5c647c76895258230a",
     "Según el comparador del portal": "72f09f843082add45b81a4333a41938a0530baac9cd21b8ab58fa85688f35f98",
@@ -1307,8 +1307,8 @@
     "tiempo_estimado_dias": 28
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "14b884874a12a7cc9a4712d3a2d202dda34b3035e7a49f30cadc31afec75e968",
+   "extraido": "2026-12-04T00:58",
+   "huella": "cd43a4bfe6d4b13132747c9926eeb9d616b45764192e40cc5c4a76b97c232d85",
    "institucion": "11118",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -1320,7 +1320,7 @@
     "Lugares": "a805403f1c1caf11eafb7cf80a87d57ec38453875f236a32e884914416eedd1b",
     "Más información": "d7258b71e789a176c64baeaa9b09594b2d01f3fb7ed7b45a95beacd03952938a",
     "Objetivo": "267d0a31bff8349e7d64517b1ffaf9a5ed62eed2eb4425f2bf3d7c8c35c330ad",
-    "Pasos del trámite": "4d7cd0d58a88d42b29759f4d1e41aa936714f36149930be3040b90f7bc64487d",
+    "Pasos del trámite": "8f0443c04ebacbd59693f6e3b162ccf5c18e451432be617d9e8d69a226ff4807",
     "Requisitos": "0f26ee0d1c45b713cfec40b8d1b42e5db565c6c9094d8358751cae0817241c62",
     "Responsable": "0be843f7f3f0b2e87afe6dc07e7f2045a9655b641b60dd5c647c76895258230a",
     "Según el comparador del portal": "8e814fd52088f4dd2df24b19c49e2705daa39948776347d1c0bb3146d1cc1c6a",
@@ -1435,8 +1435,8 @@
     "tiempo_estimado_dias": 21
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "a5b0d2feb8f836505900373ba5ee2f96c437d98c11ee89dbf01fc800e33931ae",
+   "extraido": "2026-12-04T00:58",
+   "huella": "72ffa4d9715ac1aa89c079be1fbf60ed66826624cee9e24f5a12e8c13e68f43e",
    "institucion": "11124",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -1445,7 +1445,7 @@
     "Descripción": "ba4e56556fb5f403dcd747866bdc3d91a44bdfc5e391b84d761b20788718d379",
     "Dirigido a": "045ffb597d5d7a313335cfb4a1e653c1955efa37135bd1e8d932f913246c76b6",
     "Entregables": "f7f6d978b00127702b37654f6523548b37eeb2731b2b4f8516553dafe6349954",
-    "Lugares": "654100d06aebe4d4c111f09b6a4b66b882b391ecd40711bd44d1e5c8894b92f4",
+    "Lugares": "409c0bac5f4e328439bb31222c09d027c635a105ef112bfd367df161add3fb2a",
     "Más información": "edb4f68cc39d25fe877c384a441429115241928528dea824d217e8f6ac18c31e",
     "Objetivo": "5e4d554ab6161eb759d12ebea256fc7ccae33a32d8c72b6452eeac93aa520cb8",
     "Pasos del trámite": "33552d5ba05070364ee851e4fa88818a93490776c284a810f2f5c5346643f74a",
@@ -2363,8 +2363,8 @@
     "tiempo_estimado_dias": 13
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "3426aec60221914d905882c47667a936f707fa528ee4a7d60445c48e17a13354",
+   "extraido": "2026-12-04T00:58",
+   "huella": "8c6914ca694f88b7becb375e7bb6ad7bc7ad7e0738e42df3822ff0fe257a8c22",
    "institucion": "11055",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -2373,7 +2373,7 @@
     "Descripción": "aa208a26cba00a36b8b4c5607be574854d76c2d102955335a6cc8b95b09634c1",
     "Dirigido a": "71254642b1202ec71b1019324eabe423ab997b93d131043bcfa535dc07ad4fb5",
     "Entregables": "90858bbcdc9cd59b823943cf06a2aeae186662b0a3a03133b760a9310da536ed",
-    "Lugares": "7aa2cbb56e05ed84ab3fed9dcf27e906bf11e5de316c1238af817eff8af932a8",
+    "Lugares": "bc33175d5368b87363a6154097adb90cd1d8de932ad9c64aba4dff8de613428a",
     "Más información": "890df75bf6a2e6064b0f6bd70b47fa5bf4e4d555c005fe9f0af256fceab9c605",
     "Objetivo": "b8666e3c826d4dd5a9c551ef29b60ca5cb1adf6900032d346ab0f4c7e4656480",
     "Pasos del trámite": "805744449af3e2c3b34153299667f5ad3008af40de2cf8628f600f8840cf14aa",
@@ -2619,8 +2619,8 @@
     "tiempo_estimado_dias": 18
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "db186bd8a145f800587cebff22f7b68147108540d5ee9ca5951591143351ff3c",
+   "extraido": "2026-12-04T00:58",
+   "huella": "c781eac63c9f799ba6fd1854429e876659a9c70b412da6e18e2a5bb64f50d878",
    "institucion": "11055",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -2629,7 +2629,7 @@
     "Descripción": "e089f6d360987e5b423b79a2a733970fc79cf5f88ff92dff47364246cccecc81",
     "Dirigido a": "300e00c31d27424ef8e8bc5ecf8f32af636d6c9b7f24380944ca46d9e77f6fb2",
     "Entregables": "b14000ab6696eb728cf9b88484c901e88b20ce559a69ba3792f7be84a083386e",
-    "Lugares": "f74b6e3d8639a09085e86f9f78a9a943b013d343bac6337781a3ce6578941ae9",
+    "Lugares": "a794d62f00917dadb0d8b62caa2de7d2a67462204d5ed363f93999d922a71059",
     "Más información": "95192c5f5ca969ca6c8ba6ff160285afe81cef10f8b55a288ab663185c520ffd",
     "Objetivo": "e87457b24dad29594a6dcbfdab3a4142c1bcb7e25f49d50ec20c3a2b657e1042",
     "Pasos del trámite": "805744449af3e2c3b34153299667f5ad3008af40de2cf8628f600f8840cf14aa",
@@ -2651,8 +2651,8 @@
     "tiempo_estimado_dias": 14
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "31980f39bf1e181abac15d4c8ba5d046ad20791eec0bff47894a660df7bd268c",
+   "extraido": "2026-12-04T00:58",
+   "huella": "3597089d1ed905b201f5f3a9f009238eaeb9b8eb9a22034ec6676966a0f3784e",
    "institucion": "11055",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -2661,7 +2661,7 @@
     "Descripción": "14b01c3587c27cbcfc5f28a9812ad66e238a3a25dbbe42d920bf5e8f158c01ec",
     "Dirigido a": "2f98891e10f29e79cf1dff78ceb0d8e456d60fd44d8ed57934eb3a5244505705",
     "Entregables": "16310f90c3038d1c891ef54de0ec9d6eb26f5485f27a184c509745471ba61543",
-    "Lugares": "bb45ebb0ce0c4d52f11cc0aaec00fe67802ebcd01f309871afd8b632ad9484a4",
+    "Lugares": "e461152ebe8271ae17eadb35cf07e8ebf343268fdc1864b5e993bb5dbf063dea",
     "Más información": "8ccd4e5b49c1d703d386ce581d13844244a584a7b1c033b3fa53bed435012e9f",
     "Objetivo": "cf9a8e3694a619ed3b044d57faad427d4f8b346647e0d64164e54d3d76139fd5",
     "Pasos del trámite": "805744449af3e2c3b34153299667f5ad3008af40de2cf8628f600f8840cf14aa",
@@ -2683,8 +2683,8 @@
     "tiempo_estimado_dias": 14
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "648d8db335e0ad5bf0fcf403ff72a542d3e0c2f9c56b904a3713063f65a6499c",
+   "extraido": "2026-12-04T00:58",
+   "huella": "2a6a2f570e3cb80eaef0a9654e71d0c7632b0dee072d591450afa7cea72eb4d9",
    "institucion": "11055",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -2693,7 +2693,7 @@
     "Descripción": "acbe182acd027123d0fe2f65ad4ef934c01082d82d59e3f88518aabc09c64320",
     "Dirigido a": "7ffbcb0bf92f56c17e58c37004ba6b148e6774f3e8a5a3233098d614f8fd85ca",
     "Entregables": "2e88cf79bd18950fa5c410ed3f610a635d446e3ad0bcde3597e8313fa8518106",
-    "Lugares": "fadedb38d33d789ae6a01331b7dd62880abdf22e66e4714e7e31e21cddea6fe8",
+    "Lugares": "5af2e214a9d853bea6f3e6f78d3d668b74fb7c1d30d82b4a9b7789ee6b80111a",
     "Más información": "92632fe07379da8dcdb206ed312057fd104ee74dd74cbab0dafe15aa23e77bf4",
     "Objetivo": "31db2c4c859b786c552e02303926292022f74e3346a080ab49b2d907eeed5a94",
     "Pasos del trámite": "805744449af3e2c3b34153299667f5ad3008af40de2cf8628f600f8840cf14aa",
@@ -2907,8 +2907,8 @@
     "tiempo_estimado_dias": 18
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "971b45f0747bd5af354e62b824af1d7d79795aa1a3a6deed14945b479aa9e109",
+   "extraido": "2026-12-04T00:58",
+   "huella": "fd1be78dc046d372ee0f4d15d51e50d234b6abe957b2ac8bb6049ac2c261681c",
    "institucion": "11055",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -2917,7 +2917,7 @@
     "Descripción": "55f5f9c58da180c8840006e92452cf8f8e189edcd08d88aafb014e57fef9ea9e",
     "Dirigido a": "8b31d4da4951d84b68425f0061dad9924f32de175c4865c8af766be7c46add38",
     "Entregables": "5b3a44ab8096bfc2d5b948284a083bcc86ed6ebd37aa6ddc4f16c5156cdbfffc",
-    "Lugares": "ff375130766b11ee2e1f09ef665fc7c0066951a09d7b89a6bf10163e830c3825",
+    "Lugares": "f17037aa61f92b11c0dc9d6b65b9e84aafad2d82a78e7be0f7296f365bec8b6c",
     "Más información": "7eaa85ca689fe076ce67d26cfc16cfdc2af61742d62513e80c4982891af739b2",
     "Objetivo": "80507dbfc745124b2e41511e437ce7eec6ebe356ab73111e96afad04119713b5",
     "Pasos del trámite": "805744449af3e2c3b34153299667f5ad3008af40de2cf8628f600f8840cf14aa",
@@ -3675,8 +3675,8 @@
     "tiempo_estimado_dias": 15
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "02d52e9d118fa27aed3044d53f4a6762176c5e1e261b0c6dba65c71e24ef8506",
+   "extraido": "2026-12-04T00:58",
+   "huella": "e1c20dec013d7f341f4cbd0c701ba9fd6747e3b142f62b6f3eebe8bb09194825",
    "institucion": "11055",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -3685,7 +3685,7 @@
     "Descripción": "1b9448efeeb02c724ae71ba781a33002ce6cd776d222803b0d7c068327eb78ea",
     "Dirigido a": "1f2e142dbd184b340cb7bd177b612cab687797a46857bc6e8dac33cee1fc5654",
     "Entregables": "540077d3ac3078c321d525d94fef8e728700ffd3c4870d0bee0ea01560fa78ba",
-    "Lugares": "f0c9540f9af86f13620e3201c9017aecc80cdb1d4a5998509782366628fb98cc",
+    "Lugares": "ee447c1306611d9ae910d72ffea91272f6ccd503bbc79ff4d7f9f6949ec1de35",
     "Más información": "32f8bc84790d8551a39e01168c9d8f0070ea1e4605dd445591c0076069d1b39e",
     "Objetivo": "452ddee824005ed791036e3c01ad60d8421e6eeded44ab26ba83c64c4a3a5d1d",
     "Pasos del trámite": "805744449af3e2c3b34153299667f5ad3008af40de2cf8628f600f8840cf14aa",
@@ -3707,8 +3707,8 @@
     "tiempo_estimado_dias": 15
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "e99a3dc25871ed1096e39095fb0018d04c2c3e80e58449b398ea8bd2f12f2ffb",
+   "extraido": "2026-12-04T00:58",
+   "huella": "9bf6713b34f89b144e6ae115f4b71c9ab9096e5a86f597453629ca1bcf159dfa",
    "institucion": "11055",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -3717,7 +3717,7 @@
     "Descripción": "1ac498c9dd558bda919642fe86c5b0f34ddba04ffd0b9ce7b59648edca9dccdc",
     "Dirigido a": "1f2e142dbd184b340cb7bd177b612cab687797a46857bc6e8dac33cee1fc5654",
     "Entregables": "8cde1b52eb6543675635ed2440fe98a18d505b6d774d51b4e2ee848a6c055bb5",
-    "Lugares": "f0c9540f9af86f13620e3201c9017aecc80cdb1d4a5998509782366628fb98cc",
+    "Lugares": "ee447c1306611d9ae910d72ffea91272f6ccd503bbc79ff4d7f9f6949ec1de35",
     "Más información": "b92f7179db47adbe7553b1c935a8ccc23d19e957bb1f9857737b2be35f0ce763",
     "Objetivo": "b33edd388a14963784ddc623c11421fb52731c2c6da86f1f6fe24f020cc0faf8",
     "Pasos del trámite": "805744449af3e2c3b34153299667f5ad3008af40de2cf8628f600f8840cf14aa",
@@ -3739,8 +3739,8 @@
     "tiempo_estimado_dias": 17
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "04e7bd41f097208cbae12caacefce2314947730b3f9239b79e9f38ab7d271ebb",
+   "extraido": "2026-12-04T00:58",
+   "huella": "7d0cd4a97537aad0d547db7ab3b425f8e719a99a7d0b0f4e10f18f095fc19c54",
    "institucion": "11055",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -3749,7 +3749,7 @@
     "Descripción": "5f8c4f7974b6a29322da30849fd9bc2f1680141786a1f465e744026b2b9e4e48",
     "Dirigido a": "23bd5330c83b1a9e57d02960cdcc0ed6435bc5fae24771cd31d22be24f24c6ea",
     "Entregables": "70e5d8d32c30ea7108a94a2b25557ed7e80955c5c3b0edb12913efe41441cff4",
-    "Lugares": "842e2a84e9e7cefba2a49305b424b1ec40a41299f9d72afb82f7c553796ea2ba",
+    "Lugares": "526461ec3f167d1594e0e5e855e9664dddb6343a385ff8fccdd0826ff1bb1cf3",
     "Más información": "ee6398f127d964952ba597785219f36da63efd7fa649f1da35374ad0ad0a1670",
     "Objetivo": "f26454c8aa1cc25201a35796178c11a86f8d601dcfa6988f63bdb3900068eb44",
     "Pasos del trámite": "805744449af3e2c3b34153299667f5ad3008af40de2cf8628f600f8840cf14aa",
@@ -3771,8 +3771,8 @@
     "tiempo_estimado_dias": 18
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "8fe61d19da4ba2a6c036fdb09371d9765296799f936887ec1f262adf80bee0be",
+   "extraido": "2026-12-04T00:58",
+   "huella": "43d9b436009e8bf607d846d293a84208730617f8704d9abe48e37c6d5fa841fc",
    "institucion": "11055",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -3781,7 +3781,7 @@
     "Descripción": "ae5a4ec1ad35060669ef7a0b36f7178e957d578e68eae23cbe769472153f6b91",
     "Dirigido a": "1f2e142dbd184b340cb7bd177b612cab687797a46857bc6e8dac33cee1fc5654",
     "Entregables": "81c77ccd8bced9a947f401a11bb333365977608ad506ca871fdb628c1fb3894e",
-    "Lugares": "3db6d5c66236bd3b4a14a94fc4802e9269f2d3fb7c4a9741566e2a1502df9a01",
+    "Lugares": "7e031e94594c9aeb960c2f52463045b3f4d66eaf843e8a56d6f954647773e968",
     "Más información": "d9f09c160ead78706880657ffc1ec6ac9223dc8fa54fe0de80ff18859f5bf4b3",
     "Objetivo": "e6853e9a9d4453157a91c1fe9ea33d39efdfd123e3729f1c003f879102a7215f",
     "Pasos del trámite": "805744449af3e2c3b34153299667f5ad3008af40de2cf8628f600f8840cf14aa",
@@ -3835,8 +3835,8 @@
     "tiempo_estimado_dias": 16
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "84ad6892f71c38696278e9ba2e9e3f8c93f3d582e0d6b25f3eba3de1f73a66d2",
+   "extraido": "2026-12-04T00:58",
+   "huella": "f52570a3f2c2dec0f653134a22eaec228e9c733b97d5c5a2ef8f0f557df18460",
    "institucion": "11055",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -3845,7 +3845,7 @@
     "Descripción": "af15996249b44df1b15af1590afd7d2389ec49fc3f4c071a9165daf049aa578d",
     "Dirigido a": "1f2e142dbd184b340cb7bd177b612cab687797a46857bc6e8dac33cee1fc5654",
     "Entregables": "06cd2991d54dfd8556cd62c54933c67db129f855c5ebf66cf01077be2e523341",
-    "Lugares": "f0c9540f9af86f13620e3201c9017aecc80cdb1d4a5998509782366628fb98cc",
+    "Lugares": "ee447c1306611d9ae910d72ffea91272f6ccd503bbc79ff4d7f9f6949ec1de35",
     "Más información": "38c7a337a47b39812ca4ba836a674f7fe8f7d02a684462b62e8e18edb585fc37",
     "Objetivo": "d4b29ca8bca18e8d7bec67e3d9d7a75466e5cdda9b8c45d467b3e44bc87fd910",
     "Pasos del trámite": "805744449af3e2c3b34153299667f5ad3008af40de2cf8628f600f8840cf14aa",
@@ -4603,8 +4603,8 @@
     "tiempo_estimado_dias": 38
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "b83f5f8c253a7c3b67ffaa42737256c99512753b0ac0861befa37e23ede6e9d2",
+   "extraido": "2026-12-04T00:58",
+   "huella": "9460ed206e82b133f3f5307bb576abf0982fbf60b6088fa5afd8077868cad957",
    "institucion": "11118",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -4616,7 +4616,7 @@
     "Lugares": "f9c5863b6df20904a51ae55f849cafb4bed0c73e3b897df8e4e8a76b0a858205",
     "Más información": "d2233b4720ebc4783e83c1fdf08e48c2462e099763b1c719523a1d2a95681c76",
     "Objetivo": "da22814f40dd042e98909b76c21496ffcf608dc63588c59f5b78a3ffb92bf750",
-    "Pasos del trámite": "4d7cd0d58a88d42b29759f4d1e41aa936714f36149930be3040b90f7bc64487d",
+    "Pasos del trámite": "8f0443c04ebacbd59693f6e3b162ccf5c18e451432be617d9e8d69a226ff4807",
     "Requisitos": "1c0aba75e5fa894f53d186ad12790706ccd291cfd4f9ace1213114ff0a70bc76",
     "Responsable": "0be843f7f3f0b2e87afe6dc07e7f2045a9655b641b60dd5c647c76895258230a",
     "Según el comparador del portal": "72f09f843082add45b81a4333a41938a0530baac9cd21b8ab58fa85688f35f98",
@@ -4731,8 +4731,8 @@
     "tiempo_estimado_dias": 23
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "f2d46c38c85eaa9e946a5ea7d3479b16a9de483609d8f140e79d6d815cb1b4cb",
+   "extraido": "2026-12-04T00:58",
+   "huella": "bfcb0b9d12d8a8d23aaf105dd2b95f55e21d1146dadb06199d08a402e6cc67c4",
    "institucion": "11118",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -4744,7 +4744,7 @@
     "Lugares": "3ccaa471e643719fcf863dca9478ae169d188405178704afd6a2f6d31b2dfbad",
     "Más información": "5be229d517f3ab2ef8e30ac601e7f92ccc0cd34a99b9f9a0987848f02798670a",
     "Objetivo": "41ecd7d58100b96d366dfe2d31fa9d6c900388ed2301f869e93d7f630def6b3a",
-    "Pasos del trámite": "90ec4c0a038af98ecd7a2c62c2abf7104ec7491e6a153ef348e3acb9261884d7",
+    "Pasos del trámite": "239c6ddc48f47c9b3694749f9aba1f241733b30d42ca47cc1fc23a23b237954c",
     "Requisitos": "d820d8520b64627818750de2b187be42f1fdc44e45175b2bab454aef61f34e26",
     "Responsable": "48130c27c381739010ea364d5a39a9a868cb8cfbaee4209b7917419bcf7ea189",
     "Según el comparador del portal": "4bd32cf835b53d7f304b921a61f8a0bea967e0dfd8a97e585314bc0ebc11b394",
@@ -6203,8 +6203,8 @@
     "tiempo_estimado_dias": 9
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "c3a007e3a3a28a17baf2198d81b838245f736e8b2369daf19f4fd3ea75fb19e0",
+   "extraido": "2026-12-04T00:58",
+   "huella": "ad5687cf7abc2feb5badb54129a94901c7d15454254fb4e1cab1b03f5e66e75f",
    "institucion": "11068",
    "modalidad": "Presencial",
    "no_aparece_desde": null,
@@ -6216,7 +6216,7 @@
     "Lugares": "1a87e2663db1fd60135365944b743f7f45f8236fd446e9aac8921695dd792693",
     "Más información": "36deaaaf6c3a4f42571a924251b3a1fab8c31cbc03b4007febba6c3dea9538ab",
     "Objetivo": "7268f17506494d14b6fa4deaaf31c0dec6e9edfa97be49c7f0befcb88cef051e",
-    "Pasos del trámite": "b0ce21377ff9203303e82f57f48992bd2bd1723c9384afda9337445700d9e458",
+    "Pasos del trámite": "4e6788565d597adfe1f9922d50e385353f04ff5b255dd1c9d66f6841edb44333",
     "Requisitos": "0b529d70c84b24b41dad9c9c0c6243a94b788c4cc51f511806e65e0af302c333",
     "Responsable": "8ba77713625a6fff91da8ab830107e8439fd6eef2e499914e750e1a9fbcfc25f",
     "Según el comparador del portal": "c6cd9d5841fe88f757e2e5e629a1c1d1c7a5c010b402ceba62d4e1ec6fb703e4",
@@ -6267,21 +6267,21 @@
     "tiempo_estimado_dias": 12
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "e971813dd833dad8ab639dcc1e1ca5b2df669b982c5e17d6aacd249e2653e3e3",
+   "extraido": "2026-12-04T00:58",
+   "huella": "f6361e697298daa4fe330b86cf41caf1fd5c9f3cb3854d176fa137df66e709f1",
    "institucion": "11065",
    "modalidad": "Presencial",
    "no_aparece_desde": null,
    "secciones": {
     "Cabecera": "86f0b3f6f4bb49fc479e219fe10336fa460569451f4d6dacc587e58a289ef87d",
-    "Descripción": "4733781d418d337f1f828f6ddf8cef2081ebe6aceaef83af06653e8c22a58748",
+    "Descripción": "c88a187e3984249a197349aa9b65236281a0ca9a5c2449b0adda48c96a99e44d",
     "Dirigido a": "df9874b31661fac789a780ea3674dc53ad520db6de29ebbb573defb845edbc35",
     "Entregables": "055bb3d6e6b4c014875e07c4bc89041f035e0ccebc0b9d26e9d49aaf849969bb",
     "Lugares": "193966f6cd77cd55890dfc0ca0f515805f9a9f51ba4d43a73fa9a8397c3279d9",
     "Más información": "0982e0ed7b99da4dc7fe8519cb4cd4d3eddc167c8a6838c4b6c20d57ae31399d",
     "Objetivo": "53e4a280f9afb1365e39a4fdcb3457a5abbc53706410d2b0399918e486a8fd26",
-    "Pasos del trámite": "61046693342efd5f7bc05d9fc8dec63c91525f1df870bd6dcc1c6226465fcfac",
-    "Requisitos": "2a9d35f7e4f9549c408f96baa53cc9e0d56a6680ebae9339eada6d64776dd173",
+    "Pasos del trámite": "d0afcc5886fabba62f1b6bfa0f91d00059ebf6ed7359093ea14b8d09d38768d4",
+    "Requisitos": "db00a9af5bd721d18d3233282f2a5be4a598b3ce7aeb68c1af2598e9743db9da",
     "Responsable": "9661d38fd1e2844a12c10e583f0dc63fb85b9cd1ed6d53de9b63a5c1bd179ae3",
     "Según el comparador del portal": "be19bcced6785a8e61968ab6103638d6afa9a1386a9f0b4a8ed4f58d59372310",
     "URL final del botón": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
@@ -7675,8 +7675,8 @@
     "tiempo_estimado_dias": 22
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "f1de916b5ff57aa80bf419a9a3efbb14d50c40c892a8525bbb935a15c3dbdeca",
+   "extraido": "2026-12-04T00:58",
+   "huella": "580083f6a3b9cedfdad48d138decaa8b727cd1c19be2f012b3b314db9b230db5",
    "institucion": "11118",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -7688,7 +7688,7 @@
     "Lugares": "384e00a74cdbebb30db01c4e7265ed9a3f6ff06a47998d33bdeaa1ecd01c6122",
     "Más información": "762de21158e2686bb4e81f914f997a2db044b8d649e99cf3936dac61b45a1792",
     "Objetivo": "dfb3e0e418b7567de4da6f1434ae771dd42b387387597748369b959605a8f888",
-    "Pasos del trámite": "4d7cd0d58a88d42b29759f4d1e41aa936714f36149930be3040b90f7bc64487d",
+    "Pasos del trámite": "8f0443c04ebacbd59693f6e3b162ccf5c18e451432be617d9e8d69a226ff4807",
     "Requisitos": "82b07428c9db4be83972af6ab21bb28a008a4a6a604a90c37569cda17e4afad1",
     "Responsable": "c137a57018ba66d5c60cdaec7722353da8b3feb0ff5092be0a9f1e77fed65f26",
     "Según el comparador del portal": "e0b523f03083e9e5538cd5f096fb25a74a655f1c7e81792da81b6c3b5d89ebbf",
@@ -8795,8 +8795,8 @@
     "tiempo_estimado_dias": 9
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "7472377db7d9507ef62d5c0ac324f9bef8c2781d5708c68adc61e01227549898",
+   "extraido": "2026-12-04T00:58",
+   "huella": "9122da038c7a2bf8fb2cfd612fea7217f68addfefa829c56f25583168c7842b4",
    "institucion": "11175",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -8812,11 +8812,11 @@
     "Requisitos": "2007ec23b374bf2d944313bcc9d8b0bedcbd74ad88a0e9729e86ae31988dee99",
     "Responsable": "70f7ad497830f5ea292ee5c5a0a631282f6d338d413aa84614d3c26d6c13293a",
     "Según el comparador del portal": "fe990c2f467d7008a498950ba69d56e9a3db798d50029baf468fb5f2a951a8f2",
-    "URL final del botón": "8fe6ca37b3c159ff4d84e8ef2648152ecea51ac12d498efea67df6f19c2216f2"
+    "URL final del botón": "84cf131096fb928673319b0d24f93c083dc2826843ae7d77739a46603cb316f5"
    },
    "titulo": "Registro de Plaguicida Sintetico",
    "url_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login",
-   "url_final_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login"
+   "url_final_accion": "https://ger.senasa.gob.hn/Account/Register?returnUrl=/authentication/login"
   },
   "943": {
    "archivo": "10 Trámites del Estado/Servicio Nacional de Sanidad e Inocuidad Agroalimentaria/TR-943 Registro de Fertilizante.md",
@@ -8827,8 +8827,8 @@
     "tiempo_estimado_dias": 9
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "52f4521ba66d36a8b345c078cbf3c44caf83ddf14718d0c9a639e0d3e25f1312",
+   "extraido": "2026-12-04T00:58",
+   "huella": "85ce6df8cb648670264331bf341b2982f72de0785c5722a49b8439330ab02536",
    "institucion": "11175",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -8844,11 +8844,11 @@
     "Requisitos": "5303d7f3d2bc7a70db87c6ca466959fd1098a2897131219f7c83ff59605e7afe",
     "Responsable": "70f7ad497830f5ea292ee5c5a0a631282f6d338d413aa84614d3c26d6c13293a",
     "Según el comparador del portal": "fe990c2f467d7008a498950ba69d56e9a3db798d50029baf468fb5f2a951a8f2",
-    "URL final del botón": "8fe6ca37b3c159ff4d84e8ef2648152ecea51ac12d498efea67df6f19c2216f2"
+    "URL final del botón": "84cf131096fb928673319b0d24f93c083dc2826843ae7d77739a46603cb316f5"
    },
    "titulo": "Registro de Fertilizante",
    "url_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login",
-   "url_final_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login"
+   "url_final_accion": "https://ger.senasa.gob.hn/Account/Register?returnUrl=/authentication/login"
   },
   "944": {
    "archivo": "10 Trámites del Estado/Servicio Nacional de Sanidad e Inocuidad Agroalimentaria/TR-944 Registro de Enmienda Agrícola.md",
@@ -8859,8 +8859,8 @@
     "tiempo_estimado_dias": 9
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "27cff756da7911cf17d0ac59d6196328d0a555b7e6a4607ffd2cb4a856ac6304",
+   "extraido": "2026-12-04T00:58",
+   "huella": "1c24a255b0e1325ab54c82c2574da74942415beade35d0cd777b0b845770dee2",
    "institucion": "11175",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -8876,11 +8876,11 @@
     "Requisitos": "a7f24c393ef00c157e260b265c19a200e8553861d7ca4898ba963c590ea82b6f",
     "Responsable": "70f7ad497830f5ea292ee5c5a0a631282f6d338d413aa84614d3c26d6c13293a",
     "Según el comparador del portal": "fe990c2f467d7008a498950ba69d56e9a3db798d50029baf468fb5f2a951a8f2",
-    "URL final del botón": "8fe6ca37b3c159ff4d84e8ef2648152ecea51ac12d498efea67df6f19c2216f2"
+    "URL final del botón": "84cf131096fb928673319b0d24f93c083dc2826843ae7d77739a46603cb316f5"
    },
    "titulo": "Registro de Enmienda Agrícola",
    "url_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login",
-   "url_final_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login"
+   "url_final_accion": "https://ger.senasa.gob.hn/Account/Register?returnUrl=/authentication/login"
   },
   "945": {
    "archivo": "10 Trámites del Estado/Servicio Nacional de Sanidad e Inocuidad Agroalimentaria/TR-945 Registro de Plaguicidas y Sustancias Afines.md",
@@ -8891,8 +8891,8 @@
     "tiempo_estimado_dias": 9
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "89ce4d0d6c3d8add931461caa86115e2ce5834ac38658a0e6a838d64c9e1464a",
+   "extraido": "2026-12-04T00:58",
+   "huella": "74182353a623719bcfdc2747cc47d010143cc334390616c7f70ba010c23d4239",
    "institucion": "11175",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -8908,11 +8908,11 @@
     "Requisitos": "beff0d2896ae4ecee1c7700d6ba6cf48ffed98c93ff35adde3ecd784017fa235",
     "Responsable": "70f7ad497830f5ea292ee5c5a0a631282f6d338d413aa84614d3c26d6c13293a",
     "Según el comparador del portal": "fe990c2f467d7008a498950ba69d56e9a3db798d50029baf468fb5f2a951a8f2",
-    "URL final del botón": "8fe6ca37b3c159ff4d84e8ef2648152ecea51ac12d498efea67df6f19c2216f2"
+    "URL final del botón": "84cf131096fb928673319b0d24f93c083dc2826843ae7d77739a46603cb316f5"
    },
    "titulo": "Registro de Plaguicidas y Sustancias Afines",
    "url_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login",
-   "url_final_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login"
+   "url_final_accion": "https://ger.senasa.gob.hn/Account/Register?returnUrl=/authentication/login"
   },
   "946": {
    "archivo": "10 Trámites del Estado/Servicio Nacional de Sanidad e Inocuidad Agroalimentaria/TR-946 Registro de Plaguicidas Microbiológicos.md",
@@ -8923,8 +8923,8 @@
     "tiempo_estimado_dias": 9
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "aa3e87a7f80e66a5b57ec1974572e98a19a7bed3a342358e438968562f986c1a",
+   "extraido": "2026-12-04T00:58",
+   "huella": "f123b086459a93ecf5f651c45bc31751650806b4b7b3546cc4fbc8844f59b523",
    "institucion": "11175",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -8940,11 +8940,11 @@
     "Requisitos": "eb77d85e7aecd1071db6a08a2254533eaa14cfe22de977d5540269015f5a920c",
     "Responsable": "70f7ad497830f5ea292ee5c5a0a631282f6d338d413aa84614d3c26d6c13293a",
     "Según el comparador del portal": "fe990c2f467d7008a498950ba69d56e9a3db798d50029baf468fb5f2a951a8f2",
-    "URL final del botón": "8fe6ca37b3c159ff4d84e8ef2648152ecea51ac12d498efea67df6f19c2216f2"
+    "URL final del botón": "84cf131096fb928673319b0d24f93c083dc2826843ae7d77739a46603cb316f5"
    },
    "titulo": "Registro de Plaguicidas Microbiológicos",
    "url_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login",
-   "url_final_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login"
+   "url_final_accion": "https://ger.senasa.gob.hn/Account/Register?returnUrl=/authentication/login"
   },
   "947": {
    "archivo": "10 Trámites del Estado/Servicio Nacional de Sanidad e Inocuidad Agroalimentaria/TR-947 Registro de Almacenadores de Plaguicidas y Fertilizantes.md",
@@ -8955,8 +8955,8 @@
     "tiempo_estimado_dias": 9
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "7cbe40f45531b6511ae9b787b206b4f59ca96f7f6808c14763edc5a69a1e7730",
+   "extraido": "2026-12-04T00:58",
+   "huella": "8f8278389c6282663ca55054e7648faecd78493f6e17aed016b9763ab7627e30",
    "institucion": "11175",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -8972,11 +8972,11 @@
     "Requisitos": "9922437ba7ea5502758985d01d218f0969ab660d0d66cf9f31b8fb461e295d7e",
     "Responsable": "70f7ad497830f5ea292ee5c5a0a631282f6d338d413aa84614d3c26d6c13293a",
     "Según el comparador del portal": "fe990c2f467d7008a498950ba69d56e9a3db798d50029baf468fb5f2a951a8f2",
-    "URL final del botón": "8fe6ca37b3c159ff4d84e8ef2648152ecea51ac12d498efea67df6f19c2216f2"
+    "URL final del botón": "84cf131096fb928673319b0d24f93c083dc2826843ae7d77739a46603cb316f5"
    },
    "titulo": "Registro de Almacenadores de Plaguicidas y Fertilizantes",
    "url_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login",
-   "url_final_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login"
+   "url_final_accion": "https://ger.senasa.gob.hn/Account/Register?returnUrl=/authentication/login"
   },
   "949": {
    "archivo": "10 Trámites del Estado/Servicio Nacional de Emprendimiento y de Pequeños Negocios/TR-949 Comercia.hn. Registro, página de comercio electrónico.md",
@@ -9243,8 +9243,8 @@
     "tiempo_estimado_dias": 9
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "0519e94e1d44c21e6866176546543c9bd30af4d463669271a63346783b68114e",
+   "extraido": "2026-12-04T00:58",
+   "huella": "7db8edcba87f96c92ea7585c8e8853e29fbc2b21ffb85bf01f20e66e61b2a093",
    "institucion": "11175",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -9260,11 +9260,11 @@
     "Requisitos": "db348e1423a3aee12e9971d5d9462884181ae1df9e4215d27d6f9e78cc9b01ac",
     "Responsable": "0f16655cf99f19b65ef3fc0ea9a7e4bb9c46a093ab9f7645a93ade1f2df4f762",
     "Según el comparador del portal": "fe990c2f467d7008a498950ba69d56e9a3db798d50029baf468fb5f2a951a8f2",
-    "URL final del botón": "8fe6ca37b3c159ff4d84e8ef2648152ecea51ac12d498efea67df6f19c2216f2"
+    "URL final del botón": "84cf131096fb928673319b0d24f93c083dc2826843ae7d77739a46603cb316f5"
    },
    "titulo": "Registro de Plaguicida Botanico",
    "url_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login",
-   "url_final_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login"
+   "url_final_accion": "https://ger.senasa.gob.hn/Account/Register?returnUrl=/authentication/login"
   },
   "962": {
    "archivo": "10 Trámites del Estado/Servicio Nacional de Sanidad e Inocuidad Agroalimentaria/TR-962 Registro de Coadyuvantes.md",
@@ -9275,8 +9275,8 @@
     "tiempo_estimado_dias": 9
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "1761458a47f77485158ba5ea472d9009195af94c7d6d38eb46ce37b55e3ff3b7",
+   "extraido": "2026-12-04T00:58",
+   "huella": "825776d2b74c051c637976a92f28756fd88fcb36959b0cb0d5ac20dc0ed7746b",
    "institucion": "11175",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -9292,11 +9292,11 @@
     "Requisitos": "266250fd27862bef1132690ea4d157c4c22f108fbdb17be0436288bad5373acf",
     "Responsable": "0f16655cf99f19b65ef3fc0ea9a7e4bb9c46a093ab9f7645a93ade1f2df4f762",
     "Según el comparador del portal": "fe990c2f467d7008a498950ba69d56e9a3db798d50029baf468fb5f2a951a8f2",
-    "URL final del botón": "8fe6ca37b3c159ff4d84e8ef2648152ecea51ac12d498efea67df6f19c2216f2"
+    "URL final del botón": "84cf131096fb928673319b0d24f93c083dc2826843ae7d77739a46603cb316f5"
    },
    "titulo": "Registro de Coadyuvantes",
    "url_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login",
-   "url_final_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login"
+   "url_final_accion": "https://ger.senasa.gob.hn/Account/Register?returnUrl=/authentication/login"
   },
   "963": {
    "archivo": "10 Trámites del Estado/Servicio Nacional de Sanidad e Inocuidad Agroalimentaria/TR-963 Registro y Renovación de Expendedor de Plaguicidas.md",
@@ -9307,8 +9307,8 @@
     "tiempo_estimado_dias": 9
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "2ba371fde723fe6288e557dc4304fba0fa229f596b7ae07dabf3af2aef991b35",
+   "extraido": "2026-12-04T00:58",
+   "huella": "bc5e5f58822285a45bfc2a2c1171ac9015836596c524d429c49dd97258098eea",
    "institucion": "11175",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -9324,11 +9324,11 @@
     "Requisitos": "9a0a12724c3f1ccaf61a005e935642469c33889ab010494ae548f92d5a92df95",
     "Responsable": "0f16655cf99f19b65ef3fc0ea9a7e4bb9c46a093ab9f7645a93ade1f2df4f762",
     "Según el comparador del portal": "fe990c2f467d7008a498950ba69d56e9a3db798d50029baf468fb5f2a951a8f2",
-    "URL final del botón": "8fe6ca37b3c159ff4d84e8ef2648152ecea51ac12d498efea67df6f19c2216f2"
+    "URL final del botón": "84cf131096fb928673319b0d24f93c083dc2826843ae7d77739a46603cb316f5"
    },
    "titulo": "Registro y Renovación de Expendedor de Plaguicidas",
    "url_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login",
-   "url_final_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login"
+   "url_final_accion": "https://ger.senasa.gob.hn/Account/Register?returnUrl=/authentication/login"
   },
   "964": {
    "archivo": "10 Trámites del Estado/Servicio Nacional de Sanidad e Inocuidad Agroalimentaria/TR-964 Registro y Renovacion de Fabricante.md",
@@ -9339,8 +9339,8 @@
     "tiempo_estimado_dias": 9
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "3d06e6eb935715eb8b25b82dfbd026e5572d015d18411087ea031dc2664b2ed0",
+   "extraido": "2026-12-04T00:58",
+   "huella": "272e0c18dfd343c1b2c46a0724abeb463306721d728d140aeb5f4cf6869b0de5",
    "institucion": "11175",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -9356,11 +9356,11 @@
     "Requisitos": "bb0c7caf7e22a7aca256ef1f24cf382977e78bae2cc4d0ffa76b127a61bb13dd",
     "Responsable": "0f16655cf99f19b65ef3fc0ea9a7e4bb9c46a093ab9f7645a93ade1f2df4f762",
     "Según el comparador del portal": "fe990c2f467d7008a498950ba69d56e9a3db798d50029baf468fb5f2a951a8f2",
-    "URL final del botón": "8fe6ca37b3c159ff4d84e8ef2648152ecea51ac12d498efea67df6f19c2216f2"
+    "URL final del botón": "84cf131096fb928673319b0d24f93c083dc2826843ae7d77739a46603cb316f5"
    },
    "titulo": "Registro y Renovacion de Fabricante",
    "url_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login",
-   "url_final_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login"
+   "url_final_accion": "https://ger.senasa.gob.hn/Account/Register?returnUrl=/authentication/login"
   },
   "965": {
    "archivo": "10 Trámites del Estado/Servicio Nacional de Sanidad e Inocuidad Agroalimentaria/TR-965 Registro y Renovación de Distribuidor de Plaguicidas.md",
@@ -9371,8 +9371,8 @@
     "tiempo_estimado_dias": 9
    },
    "estado_portal": "Vigente",
-   "extraido": "2026-11-09T14:42",
-   "huella": "1a4b9c3f0b83006a0054a1a5fe216d0a204a3f60deddd42eb2443c0cf2003b09",
+   "extraido": "2026-12-04T00:58",
+   "huella": "aff1dd219394b64d165c1247816f12505e86c9cc24cd8ca7f2da7863478b6087",
    "institucion": "11175",
    "modalidad": "En línea",
    "no_aparece_desde": null,
@@ -9388,11 +9388,11 @@
     "Requisitos": "68a014911b7ee12f0e5a14ff248079e560870050cea3350139e992470900c0d0",
     "Responsable": "0f16655cf99f19b65ef3fc0ea9a7e4bb9c46a093ab9f7645a93ade1f2df4f762",
     "Según el comparador del portal": "fe990c2f467d7008a498950ba69d56e9a3db798d50029baf468fb5f2a951a8f2",
-    "URL final del botón": "8fe6ca37b3c159ff4d84e8ef2648152ecea51ac12d498efea67df6f19c2216f2"
+    "URL final del botón": "84cf131096fb928673319b0d24f93c083dc2826843ae7d77739a46603cb316f5"
    },
    "titulo": "Registro y Renovación de Distribuidor de Plaguicidas",
    "url_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login",
-   "url_final_accion": "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login"
+   "url_final_accion": "https://ger.senasa.gob.hn/Account/Register?returnUrl=/authentication/login"
   },
   "966": {
    "archivo": "10 Trámites del Estado/Instituto Hondureño de Transporte Terrestre/TR-966 Certificación de ser concesionario.md",
@@ -9875,5 +9875,6 @@
    "url_final_accion": "https://sol.pdihonduras.gob.hn/consucoop/web/ciudadano/#/inicio"
   }
  },
- "version": 1
+ "version": 1,
+ "version_lector": "1.1"
 }

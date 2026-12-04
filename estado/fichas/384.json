@@ -21,7 +21,7 @@
   }
  ],
  "descripcion": [
-  "Todo ciudadano interesado en aplicar en una beca internacional deberá consultar por medio del correo de [email protected] y se le brindará la información detallada."
+  "Todo ciudadano interesado en aplicar en una beca internacional deberá consultar por medio del correo de becas@sreci.gob.hn y se le brindará la información detallada."
  ],
  "etiquetas": [
   "Aprobado"
@@ -37,12 +37,7 @@
     "elementos": [
      {
       "documentos": [],
-      "enlaces": [
-       {
-        "texto": "[email protected]",
-        "url": "/cdn-cgi/l/email-protection"
-       }
-      ],
+      "enlaces": [],
       "marca": "1",
       "meta": [
        {
@@ -54,7 +49,7 @@
       ],
       "otros": [],
       "texto": [
-       "Ciudadanos consultan por medio de correo electrónico [email protected]"
+       "Ciudadanos consultan por medio de correo electrónico becas@sreci.gob.hn"
       ]
      },
      {
@@ -136,12 +131,7 @@
     "elementos": [
      {
       "documentos": [],
-      "enlaces": [
-       {
-        "texto": "[email protected]",
-        "url": "/cdn-cgi/l/email-protection"
-       }
-      ],
+      "enlaces": [],
       "marca": "",
       "meta": [
        {
@@ -153,7 +143,7 @@
       ],
       "otros": [],
       "texto": [
-       "Enviar los documentos al Punto Focal Nacional (SRECI), de forma digital al correo [email protected]"
+       "Enviar los documentos al Punto Focal Nacional (SRECI), de forma digital al correo becas@sreci.gob.hn"
       ]
      }
     ],

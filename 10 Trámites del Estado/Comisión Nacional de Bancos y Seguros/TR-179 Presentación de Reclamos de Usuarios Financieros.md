@@ -16,8 +16,8 @@ comparador_complejidad: "Complejo"
 url_ficha: "https://tramites.diger.gob.hn/landingPage/DetalleTramite/179"
 url_inicio: "https://box.cnbs.gob.hn/"
 actualizado_portal: "No consta en el portal"
-extraido: 2026-11-09T14:42
-huella: "f2d46c38c85eaa9e946a5ea7d3479b16a9de483609d8f140e79d6d815cb1b4cb"
+extraido: 2026-12-04T00:58
+huella: "bfcb0b9d12d8a8d23aaf105dd2b95f55e21d1146dadb06199d08a402e6cc67c4"
 estado_portal: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -60,8 +60,7 @@ Público en general (personas naturales mayores de 18 años y personas jurídica
 2. 1. Digitalización de Documentos: Escanea o fotografía claramente los siguientes documentos (preferiblemente en formato PDF): Documento Nacional de Identidad (DNI) o pasaporte vigente del reclamante. Hoja de Reclamación presentada originalmente ante la institución. Respuesta de la Institución Supervisada (o una nota explicando la ausencia de respuesta). Documentación de Soporte (estados de cuenta, contratos, comprobantes de pago, notas de débito/crédito, etc.) que sustenten tu reclamo.
 3. 2. Acceso a la Ventanilla Electrónica (Recomendado): Ingresa a la Ventanilla Electrónica de Correspondencia (BOX) de la CNBS (ubicada en el sitio web oficial de la CNBS). Este es el canal oficial y más seguro para la recepción de documentos.
 4. 3. Envío del Reclamo: Sigue las instrucciones del BOX para adjuntar todos los documentos requeridos. Deberás incluir una descripción clara y concisa de los hechos, el motivo del reclamo y la solución que esperas.
-5. Opción Alterna (Correo Electrónico):: Como alternativa al BOX, puedes enviar el reclamo y todos los documentos adjuntos al correo electrónico oficial de la Gerencia de Protección al Usuario Financiero: [email protected].
-   - Enlace en el texto: [[email protected]](/cdn-cgi/l/email-protection)
+5. Opción Alterna (Correo Electrónico):: Como alternativa al BOX, puedes enviar el reclamo y todos los documentos adjuntos al correo electrónico oficial de la Gerencia de Protección al Usuario Financiero: consultasgpuf@cnbs.gob.hn.
 6. 4. Acuse de Recibo: La CNBS te enviará un correo electrónico de confirmación o un acuse de recibo de la Ventanilla Electrónica, con un número de referencia para tu expediente.
 7. 5. Seguimiento del Trámite: La CNBS notificará a la Institución Supervisada para que presente su descargo. Podrás realizar consultas sobre el estado de tu reclamo utilizando el número de referencia, contactando a la GPUF.
 8. Pasos para Cancelación del Registro de Remesadoras
@@ -124,7 +123,7 @@ Público en general (personas naturales mayores de 18 años y personas jurídica
 
 - Ficha: https://tramites.diger.gob.hn/landingPage/DetalleTramite/179
 - Última actualización según el portal: No consta en el portal
-- Fecha y hora de extracción: 2026-11-09 14:42 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-04 00:58 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

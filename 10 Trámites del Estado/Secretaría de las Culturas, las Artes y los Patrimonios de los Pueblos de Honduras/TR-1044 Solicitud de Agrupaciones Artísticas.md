@@ -16,8 +16,8 @@ comparador_complejidad: "Complejo"
 url_ficha: "https://tramites.diger.gob.hn/landingPage/DetalleTramite/1044"
 url_inicio: "https://sol.pdihonduras.gob.hn/secapph/web/ciudadano/#/inicio"
 actualizado_portal: "No consta en el portal"
-extraido: 2026-11-09T14:42
-huella: "eecbb74b40620c9c6f6732985ad472e8580d88394429c42c3e531b9b38b8d111"
+extraido: 2026-12-04T00:58
+huella: "2c6ce95bf0429e214a97bf5f036863cfd9fac19275e0c31adf69cb0ef2508769"
 estado_portal: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -89,9 +89,9 @@ Alcaldías municipales, Centros Educativos, Organismos internacionales, patronat
 
 - Ciudad: Tegucigalpa
 - Dirección: Bo Guadalupe, esquina opuesta al supermecado Delikatesen
-- Teléfonos: [email protected]
-- Enlace: [[email protected]](/cdn-cgi/l/email-protection)
+- Teléfonos: direccion.artes@secapph.gob.hn
 - Horario: No consta en el portal
+- Enlace de mapa: No consta en el portal
 
 ## Entregables
 
@@ -122,7 +122,7 @@ Alcaldías municipales, Centros Educativos, Organismos internacionales, patronat
 
 - Ficha: https://tramites.diger.gob.hn/landingPage/DetalleTramite/1044
 - Última actualización según el portal: No consta en el portal
-- Fecha y hora de extracción: 2026-11-09 14:42 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-04 00:58 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

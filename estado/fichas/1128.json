@@ -203,16 +203,11 @@
        {
         "etiqueta": "Teléfonos",
         "valor": [
-         "[email protected]; +(504) 2242-8341"
+         "emelinda.lara@sde.gob.hn; +(504) 2242-8341"
         ]
        }
       ],
-      "enlaces": [
-       {
-        "texto": "[email protected]",
-        "url": "/cdn-cgi/l/email-protection"
-       }
-      ],
+      "enlaces": [],
       "titulo": [
        "Dirección General de Sectores Productivos"
       ]

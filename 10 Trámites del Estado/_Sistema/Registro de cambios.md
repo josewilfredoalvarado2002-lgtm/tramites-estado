@@ -8,6 +8,40 @@ Cambios detectados en el portal, por corrida. La entrada más reciente va arriba
 
 <!-- registro:entradas -->
 
+## 2026-12-04 00:58 · Catálogo completo
+
+- Modificado: TR-138 Solicitud de inscripción en el Registro de Auditores Externos (RAE) · Pasos del trámite
+- Modificado: TR-179 Presentación de Reclamos de Usuarios Financieros · Pasos del trámite
+- Modificado: TR-368 Solicitud de Registro de Marcas · Pasos del trámite
+- Modificado: TR-384 Postulación para becas internacionales · Descripción, Pasos del trámite, Requisitos
+- Modificado: TR-694 Solicitud de cancelación del Registro de Sociedades Remesadoras de Dinero · Pasos del trámite
+- Modificado: TR-942 Registro de Plaguicida Sintetico · URL final del botón
+- Modificado: TR-943 Registro de Fertilizante · URL final del botón
+- Modificado: TR-944 Registro de Enmienda Agrícola · URL final del botón
+- Modificado: TR-945 Registro de Plaguicidas y Sustancias Afines · URL final del botón
+- Modificado: TR-946 Registro de Plaguicidas Microbiológicos · URL final del botón
+- Modificado: TR-947 Registro de Almacenadores de Plaguicidas y Fertilizantes · URL final del botón
+- Modificado: TR-961 Registro de Plaguicida Botanico · URL final del botón
+- Modificado: TR-962 Registro de Coadyuvantes · URL final del botón
+- Modificado: TR-963 Registro y Renovación de Expendedor de Plaguicidas · URL final del botón
+- Modificado: TR-964 Registro y Renovacion de Fabricante · URL final del botón
+- Modificado: TR-965 Registro y Renovación de Distribuidor de Plaguicidas · URL final del botón
+- Modificado: TR-1044 Solicitud de Agrupaciones Artísticas · Lugares
+- Modificado: TR-1048 Solicitud de reclasificación del Registro de Auditores Externos (RAE) · Pasos del trámite
+- Modificado: TR-1049 Solicitud de actualización en el Registro de Auditores Externos (RAE) · Pasos del trámite
+- Modificado: TR-1053 Solicitud de Artes Plásticas y Visuales, y Artes Audiovisuales · Lugares
+- Modificado: TR-1086 Licencia de Importación de Arroz · Lugares
+- Modificado: TR-1094 Licencia de Importación de Carne de Pollo · Lugares
+- Modificado: TR-1095 Presentación de Información Estadística ZOLI o Declaración Jurada de RIT, Call Center y Servicios Tercerizados · Lugares
+- Modificado: TR-1096 Prorroga de Licencia de Importación de Cebolla · Lugares
+- Modificado: TR-1103 Incorporación al Régimen de Zonas Libres (ZOLI) de Usuarias · Lugares
+- Modificado: TR-1127 Cancelación del Régimen de Zonas Libres (ZOLI) de Operadoras y Operadoras Usuarias · Lugares
+- Modificado: TR-1128 Cancelación del Régimen de Zonas Libres (ZOLI) de Usuarias · Lugares
+- Modificado: TR-1129 Constancia de beneficios de Regímenes Especiales (ZOLI y RIT) · Lugares
+- Modificado: TR-1130 Modificación al Régimen de Zonas Libres (ZOLI) de Operadoras y Operadoras Usuarias · Lugares
+- Modificado: TR-1132 Modificación al Régimen de Zonas Libres (ZOLI) de Usuarias · Lugares
+- Nota: En esta corrida cambió la versión del lector del crawler (1.0 → 1.1): los correos que Cloudflare oculta ahora se copian como los muestra el portal. Las fichas marcadas como modificadas pueden deberse a ese cambio y no a un cambio del portal.
+
 ## 2026-11-09 14:42 · Catálogo completo
 
 - Nuevo: TR-23 Solicitud de Préstamo de Consumo

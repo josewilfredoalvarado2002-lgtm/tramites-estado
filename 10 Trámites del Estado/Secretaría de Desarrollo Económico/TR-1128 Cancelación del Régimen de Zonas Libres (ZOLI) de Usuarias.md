@@ -16,8 +16,8 @@ comparador_complejidad: "Complejo"
 url_ficha: "https://tramites.diger.gob.hn/landingPage/DetalleTramite/1128"
 url_inicio: "https://sigob.org/hn/SDE/ciudadano/#/inicio"
 actualizado_portal: "No consta en el portal"
-extraido: 2026-11-09T14:42
-huella: "e99a3dc25871ed1096e39095fb0018d04c2c3e80e58449b398ea8bd2f12f2ffb"
+extraido: 2026-12-04T00:58
+huella: "9bf6713b34f89b144e6ae115f4b71c9ab9096e5a86f597453629ca1bcf159dfa"
 estado_portal: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -79,9 +79,9 @@ Sociedades Mercantiles o Comerciantes Individuales
 
 - Ciudad: Tegucigalpa, M.D.C.., Honduras, C.A.
 - Dirección: Centro Cívico Gubernamental, Torre 1, Piso No 8 y No.9, Boulevard Juan Pablo II
-- Teléfonos: [email protected]; +(504) 2242-8341
-- Enlace: [[email protected]](/cdn-cgi/l/email-protection)
+- Teléfonos: emelinda.lara@sde.gob.hn; +(504) 2242-8341
 - Horario: No consta en el portal
+- Enlace de mapa: No consta en el portal
 
 ## Entregables
 
@@ -112,7 +112,7 @@ Sociedades Mercantiles o Comerciantes Individuales
 
 - Ficha: https://tramites.diger.gob.hn/landingPage/DetalleTramite/1128
 - Última actualización según el portal: No consta en el portal
-- Fecha y hora de extracción: 2026-11-09 14:42 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-04 00:58 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

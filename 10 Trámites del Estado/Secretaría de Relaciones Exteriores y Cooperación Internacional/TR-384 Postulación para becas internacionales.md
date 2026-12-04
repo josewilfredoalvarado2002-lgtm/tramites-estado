@@ -16,8 +16,8 @@ comparador_complejidad: "Medio"
 url_ficha: "https://tramites.diger.gob.hn/landingPage/DetalleTramite/384"
 url_inicio: "No consta en el portal"
 actualizado_portal: "No consta en el portal"
-extraido: 2026-11-09T14:42
-huella: "e971813dd833dad8ab639dcc1e1ca5b2df669b982c5e17d6aacd249e2653e3e3"
+extraido: 2026-12-04T00:58
+huella: "f6361e697298daa4fe330b86cf41caf1fd5c9f3cb3854d176fa137df66e709f1"
 estado_portal: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -40,7 +40,7 @@ estado_portal: "Vigente"
 
 ## Descripción
 
-Todo ciudadano interesado en aplicar en una beca internacional deberá consultar por medio del correo de [email protected] y se le brindará la información detallada.
+Todo ciudadano interesado en aplicar en una beca internacional deberá consultar por medio del correo de becas@sreci.gob.hn y se le brindará la información detallada.
 
 ## Responsable
 
@@ -56,9 +56,8 @@ Público en general
 
 ## Pasos del trámite
 
-1. Ciudadanos consultan por medio de correo electrónico [email protected]
+1. Ciudadanos consultan por medio de correo electrónico becas@sreci.gob.hn
    - Dependencia: Unidad de Becas
-   - Enlace en el texto: [[email protected]](/cdn-cgi/l/email-protection)
 2. Especialistas en Gestión de Becas envía respuesta el mismo día en que se hace la consulta vía correo electrónico
    - Dependencia: Unidad de Becas
 3. Si se es postulante a una beca se recibe y revisa documentación en las oficinas de la Secretaría de Relaciones Exteriores y Cooperación Internacional.
@@ -70,9 +69,8 @@ Público en general
 
 ## Requisitos
 
-- Enviar los documentos al Punto Focal Nacional (SRECI), de forma digital al correo [email protected]
+- Enviar los documentos al Punto Focal Nacional (SRECI), de forma digital al correo becas@sreci.gob.hn
   - Documento: 637993564882539714.PNG
-  - Enlace en el texto: [[email protected]](/cdn-cgi/l/email-protection)
 
 ## Lugares
 
@@ -111,7 +109,7 @@ Público en general
 
 - Ficha: https://tramites.diger.gob.hn/landingPage/DetalleTramite/384
 - Última actualización según el portal: No consta en el portal
-- Fecha y hora de extracción: 2026-11-09 14:42 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-04 00:58 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

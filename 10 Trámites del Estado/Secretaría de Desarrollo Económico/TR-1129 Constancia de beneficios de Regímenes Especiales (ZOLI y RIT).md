@@ -16,8 +16,8 @@ comparador_complejidad: "Complejo"
 url_ficha: "https://tramites.diger.gob.hn/landingPage/DetalleTramite/1129"
 url_inicio: "https://sigob.org/hn/SDE/ciudadano/#/inicio"
 actualizado_portal: "No consta en el portal"
-extraido: 2026-11-09T14:42
-huella: "04e7bd41f097208cbae12caacefce2314947730b3f9239b79e9f38ab7d271ebb"
+extraido: 2026-12-04T00:58
+huella: "7d0cd4a97537aad0d547db7ab3b425f8e719a99a7d0b0f4e10f18f095fc19c54"
 estado_portal: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -82,9 +82,9 @@ Sociedades mercantiles incorporadas bajo regimenes especiales
 
 - Ciudad: Tegucigalpa, M.D.C.., Honduras, C.A.
 - Dirección: Centro Cívico Gubernamental, Torre 1, Piso No 8 y No.9, Boulevard Juan Pablo II
-- Teléfonos: [email protected]; +(504) 2242-8341
-- Enlace: [[email protected]](/cdn-cgi/l/email-protection)
+- Teléfonos: emelinda.lara@sde.gob.hn; +(504) 2242-8341
 - Horario: No consta en el portal
+- Enlace de mapa: No consta en el portal
 
 ## Entregables
 
@@ -115,7 +115,7 @@ Sociedades mercantiles incorporadas bajo regimenes especiales
 
 - Ficha: https://tramites.diger.gob.hn/landingPage/DetalleTramite/1129
 - Última actualización según el portal: No consta en el portal
-- Fecha y hora de extracción: 2026-11-09 14:42 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-04 00:58 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

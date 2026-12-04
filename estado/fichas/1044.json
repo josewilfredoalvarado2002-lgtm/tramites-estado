@@ -292,16 +292,11 @@
        {
         "etiqueta": "Teléfonos",
         "valor": [
-         "[email protected]"
+         "direccion.artes@secapph.gob.hn"
         ]
        }
       ],
-      "enlaces": [
-       {
-        "texto": "[email protected]",
-        "url": "/cdn-cgi/l/email-protection"
-       }
-      ],
+      "enlaces": [],
       "titulo": [
        "SECAPPH - Oficina Principal"
       ]

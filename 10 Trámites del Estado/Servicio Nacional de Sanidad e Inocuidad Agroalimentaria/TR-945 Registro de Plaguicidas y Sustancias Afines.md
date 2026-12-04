@@ -16,8 +16,8 @@ comparador_complejidad: "Complejo"
 url_ficha: "https://tramites.diger.gob.hn/landingPage/DetalleTramite/945"
 url_inicio: "https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login"
 actualizado_portal: "No consta en el portal"
-extraido: 2026-11-09T14:42
-huella: "89ce4d0d6c3d8add931461caa86115e2ce5834ac38658a0e6a838d64c9e1464a"
+extraido: 2026-12-04T00:58
+huella: "74182353a623719bcfdc2747cc47d010143cc334390616c7f70ba010c23d4239"
 estado_portal: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -36,7 +36,7 @@ estado_portal: "Vigente"
 | Etiquetas de la ficha | Aprobado |
 | Botón de acción | Iniciar trámite en línea |
 | URL del botón | https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login |
-| URL final del botón (después de redirecciones) | https://ger.senasa.gob.hn/Identity/Account/Register?returnUrl=/authentication/login |
+| URL final del botón (después de redirecciones) | https://ger.senasa.gob.hn/Account/Register?returnUrl=/authentication/login |
 
 ## Descripción
 
@@ -115,7 +115,7 @@ Sectores dedicados a la Agricultura y la Industria Agropecuaria.
 
 - Ficha: https://tramites.diger.gob.hn/landingPage/DetalleTramite/945
 - Última actualización según el portal: No consta en el portal
-- Fecha y hora de extracción: 2026-11-09 14:42 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-04 00:58 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

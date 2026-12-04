@@ -16,8 +16,8 @@ comparador_complejidad: "Complejo"
 url_ficha: "https://tramites.diger.gob.hn/landingPage/DetalleTramite/1096"
 url_inicio: "https://sigob.org/hn/SDE/ciudadano/#/inicio"
 actualizado_portal: "No consta en el portal"
-extraido: 2026-11-09T14:42
-huella: "648d8db335e0ad5bf0fcf403ff72a542d3e0c2f9c56b904a3713063f65a6499c"
+extraido: 2026-12-04T00:58
+huella: "2a6a2f570e3cb80eaef0a9654e71d0c7632b0dee072d591450afa7cea72eb4d9"
 estado_portal: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -79,9 +79,9 @@ Empresas y Comerciantes debidamente registrados en la SDE; apoderados legales de
 
 - Ciudad: Tegucigalpa, M.D.C.., Honduras, C.A.
 - Dirección: Centro Cívico Gubernamental, Torre 1, Piso No 8 y No.9, Boulevard Juan Pablo II
-- Teléfonos: [email protected]; +(504) 2242-8341
-- Enlace: [[email protected]](/cdn-cgi/l/email-protection)
+- Teléfonos: sochi.suazo@sde.gob.hn; +(504) 2242-8341
 - Horario: No consta en el portal
+- Enlace de mapa: No consta en el portal
 
 ## Entregables
 
@@ -112,7 +112,7 @@ Empresas y Comerciantes debidamente registrados en la SDE; apoderados legales de
 
 - Ficha: https://tramites.diger.gob.hn/landingPage/DetalleTramite/1096
 - Última actualización según el portal: No consta en el portal
-- Fecha y hora de extracción: 2026-11-09 14:42 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-04 00:58 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias

@@ -20,8 +20,8 @@ comparador_complejidad: "Complejo"
 url_ficha: "https://tramites.diger.gob.hn/landingPage/DetalleTramite/1086"
 url_inicio: "https://sigob.org/hn/SDE/ciudadano/#/inicio"
 actualizado_portal: "No consta en el portal"
-extraido: 2026-11-09T14:42
-huella: "3426aec60221914d905882c47667a936f707fa528ee4a7d60445c48e17a13354"
+extraido: 2026-12-04T00:58
+huella: "8c6914ca694f88b7becb375e7bb6ad7bc7ad7e0738e42df3822ff0fe257a8c22"
 estado_portal: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -88,9 +88,9 @@ Desarrollo Económico.
 
 - Ciudad: Tegucigalpa, M.D.C.., Honduras, C.A.
 - Dirección: Centro Cívico Gubernamental, Torre 1, Piso No 8 y No.9, Boulevard Juan Pablo II
-- Teléfonos: +(504) 2242-8341; [email protected]
-- Enlace: [[email protected]](/cdn-cgi/l/email-protection)
+- Teléfonos: +(504) 2242-8341; sochi.suazo@sde.gob.hn
 - Horario: No consta en el portal
+- Enlace de mapa: No consta en el portal
 
 ## Entregables
 
@@ -121,7 +121,7 @@ Desarrollo Económico.
 
 - Ficha: https://tramites.diger.gob.hn/landingPage/DetalleTramite/1086
 - Última actualización según el portal: No consta en el portal
-- Fecha y hora de extracción: 2026-11-09 14:42 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-04 00:58 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias
