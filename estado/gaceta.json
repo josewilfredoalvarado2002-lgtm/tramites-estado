@@ -80346,6 +80346,39 @@
    "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37308 (2026-11-30).md",
    "tamano": "12.66 MB",
    "version": 2
+  },
+  "37309": {
+   "actos": 3,
+   "extraido": "2026-12-04",
+   "fecha": "2026-12-01",
+   "notas": [
+    "11 Normativa/Acuerdos/2026/Acuerdo CREE-117-2026 (Gaceta 37309).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo CREE-118-2026 (Gaceta 37309).md",
+    "11 Normativa/Decretos/2026/Decreto 323-2026 (Gaceta 37309).md"
+   ],
+   "paginas": 72,
+   "paginas_a": 52,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37309 (2026-12-01).md",
+   "tamano": "11.26 MB",
+   "version": 2
+  },
+  "37310": {
+   "actos": 2,
+   "extraido": "2026-12-04",
+   "fecha": "2026-12-02",
+   "notas": [
+    "11 Normativa/Acuerdos/2026/Acuerdo 002-AMDC-UGA-2026 (Gaceta 37310).md",
+    "11 Normativa/Decretos/2026/Decreto 268-2026 (Gaceta 37310).md"
+   ],
+   "paginas": 48,
+   "paginas_a": 24,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37310 (2026-12-02).md",
+   "tamano": "4.69 MB",
+   "version": 2
   }
  },
  "meses_completos": [
@@ -80539,6 +80572,6 @@
   "2026-09",
   "2026-10"
  ],
- "ultima_corrida": "2026-12-03 04:27",
+ "ultima_corrida": "2026-12-04 11:12",
  "version": 1
 }
