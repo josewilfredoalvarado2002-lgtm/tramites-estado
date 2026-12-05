@@ -80379,6 +80379,49 @@
    "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37310 (2026-12-02).md",
    "tamano": "4.69 MB",
    "version": 2
+  },
+  "37312": {
+   "actos": 10,
+   "extraido": "2026-12-05",
+   "fecha": "2026-12-04",
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 270-2026 (Gaceta 37312).md",
+    "11 Normativa/Decretos/2026/Decreto 271-2026 (Gaceta 37312).md",
+    "11 Normativa/Decretos/2026/Decreto 272-2026 (Gaceta 37312).md",
+    "11 Normativa/Decretos/2026/Decreto 273-2026 (Gaceta 37312).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 057-DP-2026 (Gaceta 37312).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 058-DP-2026 (Gaceta 37312).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 059-DP-2026 (Gaceta 37312).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 060-DP-2026 (Gaceta 37312).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 061-DP-2026 (Gaceta 37312).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 411-2026 (Gaceta 37312).md"
+   ],
+   "paginas": 60,
+   "paginas_a": 16,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37312 (2026-12-04).md",
+   "tamano": "2.86 MB",
+   "version": 2
+  },
+  "37313": {
+   "actos": 5,
+   "extraido": "2026-12-05",
+   "fecha": "2026-12-05",
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 260-2026 (Gaceta 37313).md",
+    "11 Normativa/Decretos/2026/Decreto 266-2026 (Gaceta 37313).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo SAG-490-2026 (Gaceta 37313).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo SAG-505-2026 (Gaceta 37313).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 001-19-11-2026 (Gaceta 37313).md"
+   ],
+   "paginas": 32,
+   "paginas_a": 28,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37313 (2026-12-05).md",
+   "tamano": "1.71 MB",
+   "version": 2
   }
  },
  "meses_completos": [
@@ -80572,6 +80615,6 @@
   "2026-09",
   "2026-10"
  ],
- "ultima_corrida": "2026-12-04 11:12",
+ "ultima_corrida": "2026-12-05 11:21",
  "version": 1
 }
