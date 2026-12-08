@@ -2,7 +2,7 @@
 tipo: "institucion"
 nombre: "Municipalidad de San Pedro Sula"
 portal: "https://www.sanpedrosula.hn/gestion-informativa/"
-actualizado: 2026-11-30T21:39
+actualizado: 2026-12-07T20:55
 ---
 # Municipalidad de San Pedro Sula
 
@@ -10,7 +10,7 @@ actualizado: 2026-11-30T21:39
 
 - Trámites: **137**
 - Preguntas frecuentes: **234**
-- Última extracción: 2026-11-30 21:39
+- Última extracción: 2026-12-07 20:55
 - Historial: [[Registro de cambios SPS]]
 
 ## Trámites
