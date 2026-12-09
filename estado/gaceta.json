@@ -80439,6 +80439,23 @@
    "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37314 (2026-12-07).md",
    "tamano": "3.86 MB",
    "version": 2
+  },
+  "37315": {
+   "actos": 3,
+   "extraido": "2026-12-09",
+   "fecha": "2026-12-08",
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 321-2026 (Gaceta 37315).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 070-2026 (Gaceta 37315).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 082-2026 (Gaceta 37315).md"
+   ],
+   "paginas": 96,
+   "paginas_a": 64,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37315 (2026-12-08).md",
+   "tamano": "2.8 MB",
+   "version": 2
   }
  },
  "meses_completos": [
@@ -80632,6 +80649,6 @@
   "2026-09",
   "2026-10"
  ],
- "ultima_corrida": "2026-12-08 14:39",
+ "ultima_corrida": "2026-12-09 17:34",
  "version": 1
 }
