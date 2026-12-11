@@ -80380,6 +80380,24 @@
    "tamano": "4.69 MB",
    "version": 2
   },
+  "37311": {
+   "actos": 4,
+   "extraido": "2026-12-10",
+   "fecha": "2026-12-03",
+   "notas": [
+    "11 Normativa/Acuerdos/2026/Acuerdo 056-DP-2026 (Gaceta 37311).md",
+    "11 Normativa/Decretos/2026/Decreto 262-2026 (Gaceta 37311).md",
+    "11 Normativa/Decretos/2026/Decreto 264-2026 (Gaceta 37311).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo SAG-462-2026 (Gaceta 37311).md"
+   ],
+   "paginas": 32,
+   "paginas_a": 8,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37311 (2026-12-03).md",
+   "tamano": "1.71 MB",
+   "version": 2
+  },
   "37312": {
    "actos": 10,
    "extraido": "2026-12-05",
@@ -80455,6 +80473,43 @@
    "resultado": "ok",
    "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37315 (2026-12-08).md",
    "tamano": "2.8 MB",
+   "version": 2
+  },
+  "37316": {
+   "actos": 23,
+   "extraido": "2026-12-10",
+   "fecha": "2026-12-09",
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 276-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 279-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 281-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 282-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 283-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 285-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 287-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 288-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 289-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 291-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 292-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 293-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 295-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 296-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 298-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 302-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 303-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 304-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 305-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 306-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 308-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 309-2026 (Gaceta 37316).md",
+    "11 Normativa/Decretos/2026/Decreto 310-2026 (Gaceta 37316).md"
+   ],
+   "paginas": 100,
+   "paginas_a": 68,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37316 (2026-12-09).md",
+   "tamano": "3.02 MB",
    "version": 2
   }
  },
@@ -80649,6 +80704,6 @@
   "2026-09",
   "2026-10"
  ],
- "ultima_corrida": "2026-12-09 17:34",
+ "ultima_corrida": "2026-12-10 19:45",
  "version": 1
 }
