@@ -80511,6 +80511,32 @@
    "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37316 (2026-12-09).md",
    "tamano": "3.02 MB",
    "version": 2
+  },
+  "37317": {
+   "actos": 12,
+   "extraido": "2026-12-11",
+   "fecha": "2026-12-10",
+   "notas": [
+    "11 Normativa/Acuerdos/2026/Acuerdo 066-DP-2026 (Gaceta 37317).md",
+    "11 Normativa/Decretos/2026/Decreto 275-2026 (Gaceta 37317).md",
+    "11 Normativa/Decretos/2026/Decreto 280-2026 (Gaceta 37317).md",
+    "11 Normativa/Decretos/2026/Decreto 284-2026 (Gaceta 37317).md",
+    "11 Normativa/Decretos/2026/Decreto 294-2026 (Gaceta 37317).md",
+    "11 Normativa/Decretos/2026/Decreto 297-2026 (Gaceta 37317).md",
+    "11 Normativa/Decretos/2026/Decreto 299-2026 (Gaceta 37317).md",
+    "11 Normativa/Decretos/2026/Decreto 300-2026 (Gaceta 37317).md",
+    "11 Normativa/Decretos/2026/Decreto 301-2026 (Gaceta 37317).md",
+    "11 Normativa/Decretos/2026/Decreto 311-2026 (Gaceta 37317).md",
+    "11 Normativa/Decretos/2026/Decreto 315-2026 (Gaceta 37317).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 879-SEDESOL-2026 (Gaceta 37317).md"
+   ],
+   "paginas": 80,
+   "paginas_a": 48,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37317 (2026-12-10).md",
+   "tamano": "4.35 MB",
+   "version": 2
   }
  },
  "meses_completos": [
@@ -80704,6 +80730,6 @@
   "2026-09",
   "2026-10"
  ],
- "ultima_corrida": "2026-12-10 19:45",
+ "ultima_corrida": "2026-12-11 19:43",
  "version": 1
 }
