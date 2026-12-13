@@ -80537,6 +80537,28 @@
    "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37317 (2026-12-10).md",
    "tamano": "4.35 MB",
    "version": 2
+  },
+  "37318": {
+   "actos": 8,
+   "extraido": "2026-12-12",
+   "fecha": "2026-12-11",
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 307-2026 (Gaceta 37318).md",
+    "11 Normativa/Decretos/2026/Decreto 320-2026 (Gaceta 37318).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 6881-SE-2026 (Gaceta 37318).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo SEN-189-2026 (Gaceta 37318).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 489-2026 (Gaceta 37318).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 0645-ARSA-2026 (Gaceta 37318).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 0646-ARSA-2026 (Gaceta 37318).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 047-2026 (Gaceta 37318).md"
+   ],
+   "paginas": 80,
+   "paginas_a": 56,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11).md",
+   "tamano": "4.88 MB",
+   "version": 2
   }
  },
  "meses_completos": [
@@ -80730,6 +80752,6 @@
   "2026-09",
   "2026-10"
  ],
- "ultima_corrida": "2026-12-11 19:43",
+ "ultima_corrida": "2026-12-12 18:20",
  "version": 1
 }
