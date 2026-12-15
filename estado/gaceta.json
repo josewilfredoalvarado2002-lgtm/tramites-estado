@@ -80559,6 +80559,45 @@
    "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11).md",
    "tamano": "4.88 MB",
    "version": 2
+  },
+  "37319": {
+   "actos": 5,
+   "extraido": "2026-12-14",
+   "fecha": "2026-12-12",
+   "notas": [
+    "11 Normativa/Acuerdos/2026/Acuerdo 387-2026 (Gaceta 37319).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 403-2026 (Gaceta 37319).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 012-2026 (Gaceta 37319).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 0641-ARSA-2026 (Gaceta 37319).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo SE-025-2026 (Gaceta 37319).md"
+   ],
+   "paginas": 24,
+   "paginas_a": 12,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37319 (2026-12-12).md",
+   "tamano": "1.87 MB",
+   "version": 2
+  },
+  "37320": {
+   "actos": 6,
+   "extraido": "2026-12-14",
+   "fecha": "2026-12-14",
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 319-2026 (Gaceta 37320).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 05-2026 (Gaceta 37320).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 06-2026 (Gaceta 37320).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 07-2026 (Gaceta 37320).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 008-2026 (Gaceta 37320).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 09-2026 (Gaceta 37320).md"
+   ],
+   "paginas": 64,
+   "paginas_a": 44,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37320 (2026-12-14).md",
+   "tamano": "1.59 MB",
+   "version": 2
   }
  },
  "meses_completos": [
@@ -80752,6 +80791,6 @@
   "2026-09",
   "2026-10"
  ],
- "ultima_corrida": "2026-12-13 17:56",
+ "ultima_corrida": "2026-12-14 23:25",
  "version": 1
 }
