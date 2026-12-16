@@ -2,6 +2,12 @@
 
 Cada corrida agrega una entrada arriba.
 
+## 2026-12-16 15:57
+
+**Actualizadas (1)**
+
+- [[10 Trámites del Estado/Comisión Reguladora de Energía Eléctrica/Sitio institucional/CREE-1291 Registro Público de Empresas del Sector Eléctrico|Registro Público de Empresas del Sector Eléctrico]]
+
 ## 2026-12-02 05:52
 
 Sin cambios en el sitio.

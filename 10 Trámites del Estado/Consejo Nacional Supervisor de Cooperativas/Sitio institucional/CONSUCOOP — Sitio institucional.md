@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Consejo Nacional Supervisor de Cooperativas"
 dominio_verificado: "consucoop.hn"
-actualizado: 2026-12-02T06:01
+actualizado: 2026-12-16T16:05
 ---
 # CONSUCOOP — Sitio institucional
 

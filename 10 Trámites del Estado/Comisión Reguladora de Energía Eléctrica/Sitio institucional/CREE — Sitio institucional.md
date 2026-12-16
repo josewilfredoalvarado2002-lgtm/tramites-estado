@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Comisión Reguladora de Energía Eléctrica"
 dominio_verificado: "cree.gob.hn"
-actualizado: 2026-12-02T05:52
+actualizado: 2026-12-16T15:57
 ---
 # CREE — Sitio institucional
 

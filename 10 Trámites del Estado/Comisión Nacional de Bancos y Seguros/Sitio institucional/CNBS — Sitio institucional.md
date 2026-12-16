@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Comisión Nacional de Bancos y Seguros"
 dominio_verificado: "cnbs.gob.hn"
-actualizado: 2026-12-02T05:28
+actualizado: 2026-12-16T15:34
 ---
 # CNBS — Sitio institucional
 

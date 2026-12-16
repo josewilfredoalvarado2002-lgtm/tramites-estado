@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Procuraduría General de la República"
 dominio_verificado: "pgr.gob.hn"
-actualizado: 2026-12-02T05:54
+actualizado: 2026-12-16T16:00
 ---
 # PGR — Sitio institucional
 

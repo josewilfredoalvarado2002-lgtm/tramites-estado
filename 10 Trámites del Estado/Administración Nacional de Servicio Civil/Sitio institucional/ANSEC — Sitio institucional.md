@@ -2,7 +2,7 @@
 tipo: "indice_sitio_institucional"
 institucion: "Administración Nacional de Servicio Civil"
 dominio_verificado: "serviciocivil.gob.hn"
-actualizado: 2026-12-02T05:54
+actualizado: 2026-12-16T16:00
 ---
 # ANSEC — Sitio institucional
 

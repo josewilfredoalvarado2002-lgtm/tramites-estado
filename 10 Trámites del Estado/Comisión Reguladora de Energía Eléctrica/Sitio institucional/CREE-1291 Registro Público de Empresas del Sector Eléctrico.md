@@ -16,8 +16,8 @@ documentos:
 actualizado_sitio: "No consta en el sitio"
 dominio_verificado: "cree.gob.hn"
 verificacion_dominio: "verificado (GI)"
-extraido: 2026-11-14T00:38
-huella: "5d3892ac77e6a96f405f0167875f5ca068b7d371280a789c0ff0451bddcf42d7"
+extraido: 2026-12-16T15:57
+huella: "ba74c28c28b932d114bf449e04eb4da6368ed817360a670f385b3e0e3439d0e4"
 estado_sitio: "Vigente"
 ---
 <!-- portal:inicio -->
@@ -610,6 +610,12 @@ Empresas Generadoras
 Generación: En los términos de la Ley, es la actividad regulada que se basa exclusivamente en la producción de electricidad mediante el aprovechamiento y transformación de la energía de diversas clases de fuentes.
 Según el Artículo 5 de la Ley, las Empresas Generadoras deberán inscribirse en el Registro Público de Empresas del Sector Eléctrico que llevará la Comisión Reguladora de Energía Eléctrica (CREE), suministrando toda la información que se les pida en el formulario de inscripción. Cada vez que se produzcan cambios en las características de las instalaciones o de su operación, las empresas deberán notificar a la Comisión Reguladora de Energía Eléctrica (CREE), para los fines de la actualización de su inscripción en el registro antes referido.
 DESCARGAR FORMULARIO DE INSCRIPCIÓN Y ACTUALIZACIÓN PARA EMPRESA GENERADORA
+Empresas Comercializadoras
+Comercialización: En los términos de la Ley, es la actividad regulada que se basa exclusivamente en la compra y venta de capacidad y energía eléctrica a precios libremente pactados.
+Las Empresas Comercializadoras deberán inscribirse en el Registro Público de Empresas del Sector Eléctrico que llevará la Comisión Reguladora de Energía Eléctrica (CREE), proveyendo toda la información que se les pida en el formulario de inscripción.
+*Este requisito deberá incorporarse mediante actualización antes de iniciar transacciones en el mercado eléctrico.
+Para inscribirse en el Registro Público de Empresas del Sector Eléctrico:
+DESCARGA FORMULARIO DE INSCRIPCIÓN PARA EMPRESAS COMERCIALIZADORAS
 Empresas Distribuidoras del Sistema Interconectado Nacional
 Distribución: En los términos de la Ley, es la actividad regulada que se basa exclusivamente en el transporte de la energía desde la red eléctrica de alta tensión hasta las instalaciones de los consumidores finales; las redes de distribución están formadas por instalaciones de tensión inferior a sesenta mil voltios más los transformadores y equipos asociados para conectarlas a la red de transmisión.
 Las Empresas Distribuidoras además de inscribirse en el Registro Público de Empresas del Sector Eléctrico, deberán solicitar y obtener de la Comisión Reguladora de Energía Eléctrica (CREE), una licencia de operación para el servicio público de electricidad.
@@ -664,7 +670,7 @@ DOCUMENTACIÓN ESPECÍFICA
 ## Fuente
 
 - Ficha: https://www.cree.gob.hn/registro-publico-de-empresas-del-sector-electrico/
-- Fecha y hora de extracción: 2026-11-14 00:38 (hora de Honduras, UTC-6)
+- Fecha y hora de extracción: 2026-12-16 15:57 (hora de Honduras, UTC-6)
 <!-- portal:fin -->
 
 ## Notas propias
