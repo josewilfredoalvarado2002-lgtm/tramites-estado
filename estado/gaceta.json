@@ -80625,6 +80625,24 @@
    "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37321 (2026-12-15).md",
    "tamano": "2.66 MB",
    "version": 2
+  },
+  "37322": {
+   "actos": 4,
+   "extraido": "2026-12-17",
+   "fecha": "2026-12-16",
+   "notas": [
+    "11 Normativa/Acuerdos/2026/Acuerdo 063-DP-2026 (Gaceta 37322).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 756-2026 (Gaceta 37322).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo SAR-309-2026 (Gaceta 37322).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo SAG-525-2026 (Gaceta 37322).md"
+   ],
+   "paginas": 48,
+   "paginas_a": 24,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37322 (2026-12-16).md",
+   "tamano": "1.39 MB",
+   "version": 2
   }
  },
  "meses_completos": [
@@ -80818,6 +80836,6 @@
   "2026-09",
   "2026-10"
  ],
- "ultima_corrida": "2026-12-16 13:01",
+ "ultima_corrida": "2026-12-17 09:15",
  "version": 1
 }
