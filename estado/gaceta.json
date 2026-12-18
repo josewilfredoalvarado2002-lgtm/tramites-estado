@@ -80643,6 +80643,24 @@
    "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37322 (2026-12-16).md",
    "tamano": "1.39 MB",
    "version": 2
+  },
+  "37323": {
+   "actos": 4,
+   "extraido": "2026-12-18",
+   "fecha": "2026-12-17",
+   "notas": [
+    "11 Normativa/Acuerdos/2026/Acuerdo 64-DP-2026 (Gaceta 37323).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo 065-DP-2026 (Gaceta 37323).md",
+    "11 Normativa/Decretos/2026/Decreto 278-2026 (Gaceta 37323).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo CREE-115-2026 (Gaceta 37323).md"
+   ],
+   "paginas": 44,
+   "paginas_a": 24,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37323 (2026-12-17).md",
+   "tamano": "2.25 MB",
+   "version": 2
   }
  },
  "meses_completos": [
@@ -80836,6 +80854,6 @@
   "2026-09",
   "2026-10"
  ],
- "ultima_corrida": "2026-12-17 09:15",
+ "ultima_corrida": "2026-12-18 09:10",
  "version": 1
 }
