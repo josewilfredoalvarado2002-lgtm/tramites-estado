@@ -8,6 +8,7 @@ tipo: "normativa_mes"
 
 | Fecha | Edición | Actos de la Sección A |
 | --- | --- | --- |
+| 2026-12-19 | [[11 Normativa/La Gaceta/2026/La Gaceta 37325 (2026-12-19)\|La Gaceta 37325]] | 3 |
 | 2026-12-18 | [[11 Normativa/La Gaceta/2026/La Gaceta 37324 (2026-12-18)\|La Gaceta 37324]] | 3 |
 | 2026-12-17 | [[11 Normativa/La Gaceta/2026/La Gaceta 37323 (2026-12-17)\|La Gaceta 37323]] | 4 |
 | 2026-12-16 | [[11 Normativa/La Gaceta/2026/La Gaceta 37322 (2026-12-16)\|La Gaceta 37322]] | 4 |
