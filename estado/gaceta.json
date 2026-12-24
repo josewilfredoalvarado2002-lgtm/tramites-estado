@@ -80715,6 +80715,21 @@
    "tamano": "2.05 MB",
    "version": 2
   },
+  "37327": {
+   "actos": 1,
+   "extraido": "2026-12-24",
+   "fecha": "2026-12-22",
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 414-2026 (Gaceta 37327).md"
+   ],
+   "paginas": 244,
+   "paginas_a": 232,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37327 (2026-12-22).md",
+   "tamano": "4.14 MB",
+   "version": 2
+  },
   "37328": {
    "actos": 3,
    "extraido": "2026-12-23",
@@ -80730,6 +80745,22 @@
    "resultado": "ok",
    "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37328 (2026-12-23).md",
    "tamano": "7.26 MB",
+   "version": 2
+  },
+  "37330": {
+   "actos": 2,
+   "extraido": "2026-12-24",
+   "fecha": "2026-12-26",
+   "notas": [
+    "11 Normativa/Otros actos/2026/Otros actos (Gaceta 37330).md",
+    "11 Normativa/Decretos/2026/Decreto 383-2026 (Gaceta 37330).md"
+   ],
+   "paginas": 24,
+   "paginas_a": 16,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37330 (2026-12-26).md",
+   "tamano": "1.5 MB",
    "version": 2
   }
  },
@@ -80924,6 +80955,6 @@
   "2026-09",
   "2026-10"
  ],
- "ultima_corrida": "2026-12-23 09:54",
+ "ultima_corrida": "2026-12-24 09:47",
  "version": 1
 }
