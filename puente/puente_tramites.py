@@ -23,6 +23,10 @@ Normas reemplazadas: cuando el crawler vuelve a leer una edición y un acto camb
 que se separa en sus acuerdos), la nota vieja de la bóveda se MUEVE a "99 Archivo/Normativa reemplazada" con su misma
 ruta. No se borra nada, y si tenía «Notas propias» queda constancia en el registro.
 
+Notas que cambian de nombre: cuando se corrige el número de una edición o se agrega su tema al nombre, el repositorio lo
+anota en estado/movidas.json. Antes de copiar, el puente mueve la nota de la bóveda al nombre nuevo (con sus Notas propias y
+sus propiedades) y cambia los enlaces que la mencionan en el resto de la bóveda.
+
 Revisión de textos (corrector, capa 2): GitHub deja en revision/hallazgos.json los posibles errores de ortografía de las
 fichas. El puente los muestra en "00 Panel/Revisión de textos.md" con dos casillas por error: «Corregir» y «Dejar como
 está». Lo que marcás se guarda en .casedeck/corrector.json; las correcciones se aplican al copiar la ficha (y se vuelven a
@@ -73,6 +77,7 @@ PROPIEDADES_INSTITUCION = ["tipo", "nombre", "siglas_comparador", "id_portal_ins
 PROPIEDADES_NORMA = [
     "tipo", "tipo_acto", "numero", "titulo", "emisor", "gaceta_numero", "gaceta_fecha", "gaceta", "paginas", "sumario",
     "url_pdf", "url_detalle", "extraido", "huella", "paginas_seccion_a", "paginas_seccion_b", "actos",
+    "cotejo", "cotejo_detalle", "cotejo_fecha", "aviso_texto",
 ]
 GESTIONADAS = set(PROPIEDADES_TRAMITE) | set(PROPIEDADES_INSTITUCION) | set(PROPIEDADES_NORMA)
 
@@ -212,6 +217,126 @@ def mapa_normativa(origen):
 
 
 ARCHIVO_REEMPLAZADAS = "99 Archivo/Normativa reemplazada"
+MOVIDAS = os.path.join("estado", "movidas.json")
+
+
+class Espera(OSError):
+    """Hay que dejar los cambios de nombre para la próxima corrida."""
+
+
+def _libre(ruta):
+    """La misma ruta, o con un número al final si ya hay un archivo con ese nombre."""
+    base, n = ruta[:-3], 2
+    while os.path.exists(ruta):
+        ruta, n = f"{base} {n}.md", n + 1
+    return ruta
+
+
+def _url_pdf(ruta):
+    with open(ruta, encoding="utf-8") as f:
+        m = re.search(r'^url_pdf: "?(.*?)"?$', f.read(6000), re.M)
+    return m.group(1) if m else None
+
+
+def mover_renombradas(repo, boveda, estado, gracia_min=10, ahora=None):
+    """Aplica estado/movidas.json: [{"de", "fecha", "a", "url"}], con rutas del repositorio. Mueve la nota de la bóveda
+    solo si sigue siendo la misma (su url_pdf es la anotada), así que repetirlo no cambia nada. Devuelve
+    {ruta vieja: ruta nueva} en la bóveda, sin extensión, de lo que movió en esta corrida. Si una nota no se puede leer o
+    la estás editando, no mueve ninguna y lanza Espera: mover solo una parte podría dejar dos notas con el mismo nombre."""
+    ahora = ahora or time.time()
+    try:
+        lista = json.loads(leer(os.path.join(repo, MOVIDAS)))
+    except FileNotFoundError:
+        return {}
+    base = os.path.join(boveda, NORMATIVA)
+    mapa = mapa_normativa(os.path.join(repo, NORMATIVA))
+    pares = []
+    for x in lista:
+        de = _nfc(x["de"]).split("/", 1)[1]
+        a = mapa.get(_nfc(x["a"]).split("/", 1)[1][:-3])
+        vieja = destino_normativa(de, f'gaceta_fecha: "{x["fecha"]}"')
+        if not a or not vieja or vieja == a + ".md":
+            continue
+        ruta, nueva = os.path.join(base, *vieja.split("/")), os.path.join(base, *(a + ".md").split("/"))
+        if not (os.path.normpath(ruta).startswith(os.path.normpath(base) + os.sep)
+                and os.path.normpath(nueva).startswith(os.path.normpath(base) + os.sep)):
+            continue
+        try:
+            if not os.path.isfile(ruta) or _url_pdf(ruta) != x["url"]:
+                continue
+            previo = estado.get(_nfc(x["de"])) or {}
+            mtime = os.path.getmtime(ruta)
+            if mtime != previo.get("mtime") and ahora - mtime < gracia_min * 60:
+                raise Espera(f"{vieja} se editó hace poco")
+        except Espera:
+            raise
+        except OSError as e:
+            raise Espera(f"no se pudo leer {vieja} ({type(e).__name__})") from e
+        pares.append((x, ruta, nueva, vieja[:-3], a))
+    # en dos pasos, porque el nombre nuevo de una nota puede ser el viejo de otra que también se mueve
+    for n, (_, ruta, _, _, _) in enumerate(pares):
+        os.rename(ruta, ruta + f".mover{n}")
+    hechas = {}
+    for n, (x, ruta, nueva, vieja, a) in enumerate(pares):
+        if os.path.exists(nueva):
+            nueva = _libre(os.path.join(boveda, *ARCHIVO_REEMPLAZADAS.split("/"), *(vieja + ".md").split("/")))
+            log(f"AVISO {a} ya existe: la nota anterior {vieja} quedó en {ARCHIVO_REEMPLAZADAS}.")
+        os.makedirs(os.path.dirname(nueva), exist_ok=True)
+        os.rename(ruta + f".mover{n}", nueva)
+        hechas[vieja] = a
+        for clave in (_nfc(x["de"]), _nfc(x["a"])):
+            estado.pop(clave, None)   # se vuelve a copiar el contenido con el nombre nuevo
+    return hechas
+
+
+_ENLACE_BOVEDA = re.compile(r"\[\[((?:11 Normativa/)?)([^\]\[|\\#\n]+)")
+
+
+def cambiar_enlaces(contenido, movidas):
+    """Cambia los enlaces de Obsidian a notas movidas: con ruta completa o solo con el nombre. Un nombre que
+    correspondía a varias notas no se toca."""
+    nombres = {}
+    for vieja, nueva in movidas.items():
+        nombres.setdefault(vieja.rsplit("/", 1)[-1], set()).add(nueva.rsplit("/", 1)[-1])
+
+    def cambio(m):
+        destino = _nfc(m.group(2)).rstrip()
+        ext = ".md" if destino.endswith(".md") else ""
+        destino = destino[:-3] if ext else destino
+        if m.group(1):
+            nuevo = movidas.get(destino)
+        else:
+            nuevo = next(iter(nombres[destino])) if len(nombres.get(destino, ())) == 1 else None
+        return f"[[{m.group(1)}{nuevo}{ext}" if nuevo else m.group(0)
+    return _ENLACE_BOVEDA.sub(cambio, contenido)
+
+
+def actualizar_enlaces(boveda, movidas, archivos=None):
+    """Cambia en toda la bóveda los enlaces a las notas movidas, menos en lo que el puente copia del repositorio.
+    Devuelve (notas cambiadas, notas que no se pudieron leer)."""
+    if archivos is None:
+        archivos = []
+        propias = tuple(f"{NORMATIVA}/{x}/" for x in (FUENTE, INSTRUMENTOS))
+        for raiz, dirs, nombres in os.walk(boveda):
+            dirs[:] = [d for d in dirs if not d.startswith(".") and not os.path.islink(os.path.join(raiz, d))]
+            for a in nombres:
+                rel = _nfc(os.path.relpath(os.path.join(raiz, a), boveda).replace(os.sep, "/"))
+                if a.endswith(".md") and not a.startswith(".") and not rel.startswith(propias):
+                    archivos.append(os.path.relpath(os.path.join(raiz, a), boveda))
+    cambiadas, fallidas = 0, []
+    for rel in archivos:
+        ruta = os.path.join(boveda, rel)
+        try:
+            actual = leer(ruta)
+            nuevo = cambiar_enlaces(actual, movidas)
+            if nuevo != actual:
+                escribir_atomico(ruta, nuevo)
+                cambiadas += 1
+        except FileNotFoundError:
+            continue
+        except (OSError, UnicodeDecodeError):
+            fallidas.append(rel)
+    return cambiadas, fallidas
 
 
 def archivar_reemplazadas(repo, boveda, gracia_min=10, minimo_repo=500, ahora=None):
@@ -703,6 +828,27 @@ def sincronizar(repo, boveda, estado, gracia_min=10, ahora=None, carpeta=CARPETA
     return res
 
 
+def renombrar(repo, boveda, estado, gracia_min=10):
+    """Mueve las notas que cambiaron de nombre y corrige los enlaces. Lo que no se pudo leer queda anotado en el estado."""
+    pendientes = []
+    for p in estado.get("enlaces_pendientes") or []:
+        _, fallidas = actualizar_enlaces(boveda, p["movidas"], p["archivos"])
+        if fallidas:
+            pendientes.append({"movidas": p["movidas"], "archivos": fallidas})
+    movidas = mover_renombradas(repo, boveda, estado.setdefault("aplicadas", {}), gracia_min)
+    if movidas:
+        n, fallidas = actualizar_enlaces(boveda, movidas)
+        log(f"Normativa: {len(movidas)} notas cambiaron de nombre; enlaces corregidos en {n} notas.")
+        if fallidas:
+            pendientes.append({"movidas": movidas, "archivos": fallidas})
+            log(f"AVISO {len(fallidas)} notas no se pudieron leer para corregir enlaces; se reintentan.")
+    if pendientes:
+        estado["enlaces_pendientes"] = pendientes
+    else:
+        estado.pop("enlaces_pendientes", None)
+    return movidas
+
+
 def main():
     cfg = cargar_config()
     repo, boveda = cfg["repositorio"], cfg["boveda"]
@@ -729,6 +875,13 @@ def main():
         correcciones = {}
     res = None
     for carpeta in CARPETAS:
+        if _nfc(carpeta) == NORMATIVA:
+            try:
+                renombrar(repo, boveda, estado, int(cfg.get("minutos_de_gracia", 10)))
+            except (OSError, ValueError, KeyError, TypeError, IndexError) as e:
+                log(f"AVISO no se pudieron aplicar los cambios de nombre ({type(e).__name__}: {e}); la normativa se deja "
+                    "como está hasta la próxima corrida.")
+                continue
         r = sincronizar(repo, boveda, estado.setdefault("aplicadas", {}), int(cfg.get("minutos_de_gracia", 10)),
                         carpeta=carpeta, correcciones=correcciones)
         if _nfc(carpeta) == NORMATIVA and os.path.isdir(os.path.join(boveda, NORMATIVA)):
@@ -738,7 +891,7 @@ def main():
                 log(f"Normativa: {movidas} notas reemplazadas movidas a {ARCHIVO_REEMPLAZADAS}.")
             for c in con_notas:
                 log(f"AVISO {c} tenía Notas propias: quedó en {ARCHIVO_REEMPLAZADAS}; pasalas a la nota nueva.")
-            if r["nuevas"] or falta or movidas:
+            if r["nuevas"] or falta or movidas or r["actualizadas"]:
                 log(f"Normativa: {indices_normativa(boveda)} índices regenerados.")
         if res is None:
             res = r

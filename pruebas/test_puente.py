@@ -1,4 +1,5 @@
 """Pruebas del puente entre el repositorio y la bóveda (carpetas temporales, sin git)."""
+import json
 import os
 import shutil
 import sys
@@ -238,6 +239,86 @@ class Sincronizacion(unittest.TestCase):
         self.assertIn("[[20 Despacho/Catálogos/Instituciones/Transporte (IHTT)\\|Transporte (IHTT)]]", fila)
         self.assertNotIn("Finanzas", fila)
         self.assertTrue(fila.endswith("| Pendiente |"))
+
+
+
+def norma(numero, url, fecha="2012-01-05", texto="texto"):
+    return (f'---\ntipo: "norma"\ngaceta_numero: {numero}\ngaceta_fecha: "{fecha}"\nurl_pdf: "{url}"\n---\n'
+            f"{P.INICIO}\n{texto}\n{P.FIN}\n\n## Notas propias\n")
+
+
+class Renombradas(unittest.TestCase):
+    """Dos ediciones con el número corrido: la 100 es en realidad la 101 y la 101 es la 102."""
+
+    def setUp(self):
+        self.d = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, self.d)
+        self.repo, self.bov = os.path.join(self.d, "r"), os.path.join(self.d, "b")
+        self.e = lambda n: f"La Gaceta/2012/La Gaceta {n} (2012-01-05)"
+        self.a = lambda n: f"Acuerdos/2012/Acuerdo 1-2012 (Gaceta {n})"
+        self.va = lambda n: f"02 Instrumentos normativos/2012/01 Acuerdos/2012-01 Enero/Acuerdo 1-2012 (Gaceta {n})"
+        for n, url in ((101, "u1"), (102, "u2")):
+            self.poner(self.repo, "11 Normativa/" + self.e(n), norma(n, url, texto=f"[[11 Normativa/{self.a(n)}|x]]"))
+            self.poner(self.repo, "11 Normativa/" + self.a(n), norma(n, url, texto=f"[[11 Normativa/{self.e(n)}|x]]"))
+        for n, url in ((100, "u1"), (101, "u2")):
+            propia = norma(n, url).replace("url_pdf", "area_principal: Tributario\nurl_pdf") + f"mía {url}\n"
+            self.poner(self.bov, "11 Normativa/01 Fuente oficial/" + self.e(n), propia)
+            self.poner(self.bov, "11 Normativa/" + self.va(n), propia)
+        self.mov = [{"de": f"11 Normativa/{f(v)}.md", "fecha": "2012-01-05", "a": f"11 Normativa/{f(w)}.md", "url": u}
+                    for f in (self.e, self.a) for v, w, u in ((100, 101, "u1"), (101, 102, "u2"))]
+        self.poner(self.repo, "estado/movidas", json.dumps(self.mov), ".json")
+        self.poner(self.bov, "Caso", f"[[11 Normativa/{self.va(100)}|a]] [[11 Normativa/{self.va(101)}#Texto]] "
+                                     "[[Acuerdo 1-2012 (Gaceta 100)]] ![[Acuerdo 1-2012 (Gaceta 101)|b]] [[Otra]]")
+
+    def poner(self, base, rel, texto, ext=".md"):
+        ruta = os.path.join(base, rel + ext)
+        os.makedirs(os.path.dirname(ruta), exist_ok=True)
+        with open(ruta, "w", encoding="utf-8") as f:
+            f.write(texto)
+        os.utime(ruta, (1, 1))
+
+    def ver(self, rel):
+        return P.leer(os.path.join(self.bov, rel + ".md"))
+
+    def correr(self, estado):
+        m = P.renombrar(self.repo, self.bov, estado)
+        P.sincronizar(self.repo, self.bov, estado["aplicadas"], carpeta="11 Normativa")
+        return m
+
+    def test_cadena_conserva_notas_y_enlaces(self):
+        estado = {}
+        self.assertEqual(len(self.correr(estado)), 4)
+        for n, url in ((101, "u1"), (102, "u2")):
+            for rel in ("01 Fuente oficial/" + self.e(n), self.va(n)):
+                t = self.ver("11 Normativa/" + rel)
+                self.assertIn(f"gaceta_numero: {n}", t)
+                self.assertIn(f"mía {url}", t)
+                self.assertIn("area_principal: Tributario", t)
+        self.assertFalse(os.path.exists(os.path.join(self.bov, "11 Normativa", self.va(100) + ".md")))
+        self.assertEqual(self.ver("Caso"), f"[[11 Normativa/{self.va(101)}|a]] [[11 Normativa/{self.va(102)}#Texto]] "
+                         "[[Acuerdo 1-2012 (Gaceta 101)]] ![[Acuerdo 1-2012 (Gaceta 102)|b]] [[Otra]]")
+
+    def test_repetir_no_cambia_nada(self):
+        self.correr({})
+        antes = {r: self.ver(r) for r in ("Caso", "11 Normativa/" + self.va(101), "11 Normativa/" + self.va(102))}
+        self.assertEqual(self.correr({}), {})      # aunque se pierda el estado
+        self.assertEqual({r: self.ver(r) for r in antes}, antes)
+
+    def test_destino_ocupado_se_archiva(self):
+        self.poner(self.bov, "11 Normativa/" + self.va(102), norma(102, "otra"))
+        self.correr({})
+        self.assertIn("mía u2", self.ver("99 Archivo/Normativa reemplazada/" + self.va(101)))
+
+    def test_nota_en_edicion_espera(self):
+        os.utime(os.path.join(self.bov, "11 Normativa", self.va(101) + ".md"))
+        with self.assertRaises(P.Espera):
+            P.renombrar(self.repo, self.bov, {})
+        for n, url in ((100, "u1"), (101, "u2")):
+            self.assertIn(f"mía {url}", self.ver("11 Normativa/" + self.va(n)))
+
+    def test_sin_archivo_de_movidas(self):
+        os.remove(os.path.join(self.repo, "estado", "movidas.json"))
+        self.assertEqual(P.renombrar(self.repo, self.bov, {}), {})
 
 
 if __name__ == "__main__":

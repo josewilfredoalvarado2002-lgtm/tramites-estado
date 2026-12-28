@@ -19,7 +19,8 @@ from zoneinfo import ZoneInfo
 from . import reparar as R
 from . import texto as T
 from .listado import MESES, parsear_ediciones, tamano_mb, url_mes
-from .sonda import pedir, texto_columnas
+from .portada import identidad_documento, paginas_documento
+from .sonda import pedir
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ESTADO = os.path.join(RAIZ, "estado", "gaceta.json")
@@ -80,7 +81,49 @@ def ediciones_del_mes(anio, mes):
     return sorted(unicas.values(), key=lambda e: (e["fecha"], e["numero"]), reverse=True)
 
 
-def procesar(ed, cfg, hoy, previo=None):
+def identificar(ed, impresa, hechas):
+    """Compara la identidad del portal con la que imprime el PDF. Devuelve (edición, registro, confirmada).
+    Manda la portada impresa, salvo que esa edición ya esté cargada: entonces el portal enlazó el PDF de otra."""
+    if not impresa["numero"] or not impresa["fecha"]:
+        return ed, {}, False
+    if (impresa["numero"], impresa["fecha"]) == (ed["numero"], ed["fecha"]):
+        return ed, {}, True
+    for clave, r in hechas.items():
+        otra = r.get("impresa") or {"numero": int(clave), "fecha": r.get("fecha")}
+        if r.get("resultado") == "ok" and clave != str(ed["numero"]) and otra["numero"] == impresa["numero"]:
+            return ed, {"pdf_de_otra": impresa}, False
+    nueva = {**ed, **impresa, "cotejo_detalle": f"El portal de la ENAG la identifica como {ed['numero']} del {ed['fecha']}; "
+             f"la portada impresa dice {impresa['numero']} del {impresa['fecha']}."}
+    return nueva, {"impresa": impresa}, True
+
+
+def armar(ed, paginas, impresa, sin_texto, cfg, hoy, hechas):
+    """Notas de una edición: ({ruta: contenido}, ruta de la edición, registro)."""
+    ed, reg, confirmada = identificar(ed, impresa, hechas)
+    renglones, resumen = T.limpiar_paginas(paginas)
+    actos = [] if "pdf_de_otra" in reg else T.separar_actos(renglones, ed.get("sumario"))
+    avisos = T.alertas(ed, actos, sin_texto, confirmada)
+    if "pdf_de_otra" in reg:
+        avisos = [f"el enlace del portal abre el PDF de la edición {impresa['numero']} del {impresa['fecha']}"]
+    detalle = [ed["cotejo_detalle"]] if ed.get("cotejo_detalle") else []
+    if avisos:
+        detalle.append("Pendiente: " + "; ".join(avisos) + ".")
+    ed = {**ed, "cotejo": "pendiente" if avisos else ed.get("cotejo") or "sin alertas", "cotejo_detalle": " ".join(detalle)}
+    usadas, rutas, notas = set(), [], {}
+    for a in actos:
+        ruta = T.ruta_acto(ed, a, usadas)
+        notas[ruta] = R.reparar_nota(T.nota_acto(ed, a, hoy), cfg.get("_voc", frozenset()))
+        rutas.append(ruta)
+    ruta_ed = T.ruta_edicion(ed)
+    notas[ruta_ed] = R.reparar_nota(T.nota_edicion(ed, actos, rutas, resumen, hoy), frozenset())
+    reg.update({"resultado": "ok", "version": VERSION, "notas": rutas, "ruta": ruta_ed, "actos": len(actos),
+                "paginas": len(paginas), "paginas_a": resumen["paginas_a"], "paginas_sin_texto": sin_texto, "extraido": hoy})
+    if sin_texto > len(paginas) / 2:
+        reg["aviso"] = "la mayoría de las páginas no trae texto (haría falta OCR)"
+    return notas, ruta_ed, reg
+
+
+def procesar(ed, cfg, hoy, previo=None, hechas=None):
     """Devuelve el registro de la edición para el estado."""
     reg = {"fecha": ed["fecha"], "tamano": ed["tamano"]}
     mb = tamano_mb(ed["tamano"]) or 0
@@ -92,23 +135,23 @@ def procesar(ed, cfg, hoy, previo=None):
         import fitz
     pdf = pedir(ed["descarga"], binario=True, limite_mb=cfg["max_mb"] + 10)
     doc = fitz.open(stream=pdf, filetype="pdf")
-    paginas = [texto_columnas(p) for p in doc]
-    sin_texto = sum(1 for t in paginas if len(t.strip()) < 50)
-    renglones, resumen = T.limpiar_paginas(paginas)
-    actos = T.separar_actos(renglones, ed.get("sumario"))
-    usadas, rutas = set(), []
-    for a in actos:
-        ruta = T.ruta_acto(ed, a, usadas)
-        escribir(ruta, R.reparar_nota(T.nota_acto(ed, a, hoy), cfg.get("_voc", frozenset())))
-        rutas.append(ruta)
-    borrar_anteriores(previo or {}, rutas)
-    ruta_ed = T.ruta_edicion(ed)
-    escribir(ruta_ed, R.reparar_nota(T.nota_edicion(ed, actos, rutas, resumen, hoy), frozenset()))
-    reg.update({"resultado": "ok", "version": VERSION, "notas": rutas, "ruta": ruta_ed, "actos": len(actos), "paginas": len(paginas),
-                "paginas_a": resumen["paginas_a"], "paginas_sin_texto": sin_texto, "extraido": hoy})
-    if sin_texto > len(paginas) / 2:
-        reg["aviso"] = "la mayoría de las páginas no trae texto (haría falta OCR)"
-    return reg
+    paginas = paginas_documento(doc)
+    sin_texto = sum(1 for x in paginas if len(x.strip()) < 50)
+    notas, _, datos = armar(ed, paginas, identidad_documento(doc), sin_texto, cfg, hoy, hechas or {})
+    for ruta, contenido in notas.items():
+        escribir(ruta, contenido)
+    borrar_anteriores(previo or {}, datos["notas"])
+    return {**reg, **datos}
+
+
+def lista_ediciones(hechas):
+    """(fecha, número, ruta, actos) de cada edición cargada, con la identidad impresa cuando difiere de la del portal."""
+    res = []
+    for num, r in hechas.items():
+        if r.get("resultado") == "ok":
+            i = r.get("impresa") or {"numero": int(num), "fecha": r["fecha"]}
+            res.append((i["fecha"], i["numero"], r["ruta"], r.get("actos", 0)))
+    return res
 
 
 def main():
@@ -160,6 +203,8 @@ def main():
             previo = hechas.get(str(ed["numero"])) or {}
             if solo is not None and ed["numero"] not in solo:
                 continue
+            if previo.get("ocr"):       # texto obtenido por reconocimiento óptico: releer el PDF lo perdería
+                continue
             if solo is None and ((previo.get("resultado") == "ok" and previo.get("version", 1) >= VERSION) or previo.get("resultado") == "omitida" or previo.get("intentos", 0) >= cfg["intentos"]):
                 continue
             if n >= tope or time.time() - inicio > cfg["minutos_maximos"] * 60:
@@ -167,7 +212,7 @@ def main():
                 break
             n += 1
             try:
-                reg = procesar(ed, cfg, hoy, previo)
+                reg = procesar(ed, cfg, hoy, previo, hechas)
             except Exception as e:  # noqa: BLE001
                 reg = {"fecha": ed["fecha"], "resultado": "error", "motivo": f"{type(e).__name__}: {e}"[:300],
                        "intentos": previo.get("intentos", 0) + 1,
@@ -182,7 +227,7 @@ def main():
     estado["meses_completos"] = sorted(completos)
     estado["ultima_corrida"] = ahora.strftime("%Y-%m-%d %H:%M")
     escribir("estado/gaceta.json", json.dumps(estado, ensure_ascii=False, indent=1, sort_keys=True))
-    listas = [(r["fecha"], int(num), r["ruta"], r.get("actos", 0)) for num, r in hechas.items() if r.get("resultado") == "ok"]
+    listas = lista_ediciones(hechas)
     for ruta, contenido in T.notas_indice(listas).items():
         escribir(ruta, contenido)
     ok = sum(1 for r in hechas.values() if r.get("resultado") == "ok")

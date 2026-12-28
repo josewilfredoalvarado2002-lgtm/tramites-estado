@@ -158,11 +158,36 @@ def leer_sumario(sumario):
     return res
 
 
+RE_LARGO = re.compile(r"^((?:DECRETO|ACUERDO|RESOLUCI[ÓO]N)\b[^a-záéíóúñ]{0,40}?(?:No\.?|N[ÚU]MERO|N[°º]\.?)\s*"
+                      r"[A-Z0-9][\w\-/.]*\d[A-Z\d-]*)\s*[.,]\s*[-–—]*\s*(\S.*)$")
+
+
+def _encabezados(renglones, todo):
+    """Normaliza «478 - 2011» y separa el encabezado cuando el texto sigue en el mismo renglón («RESOLUCIÓN No.
+    247-2011. SECRETARÍA DE...»). Solo si ese número está en el sumario; si no, el renglón queda igual."""
+    out = []
+    for p, x in renglones:
+        if re.match(r"(?:CERTIFICACI[ÓO]N,?\s+)?(?:DECRETO|ACUERDO|RESOLUCI[ÓO]N)\b", x) and not RE_ACTO.match(x):
+            y = re.sub(r"(?<=\w)\s*[-–]\s*(?=\d)", "-", x) if len(x) < 90 else x
+            m = RE_ACTO.match(y)
+            if m and _compacto(numero_acto(m)) in todo:
+                x = y
+            else:
+                n = RE_LARGO.match(y)
+                m = RE_ACTO.match(n.group(1)) if n else None
+                if m and len(_compacto(numero_acto(m))) > 4 and _compacto(numero_acto(m)) in todo:
+                    out.append((p, n.group(1)))
+                    x = n.group(2)
+        out.append((p, x))
+    return out
+
+
 def separar_actos(renglones, sumario):
     """Corta la Sección A en actos. Un encabezado cuenta como inicio de acto si su número está en el
     sumario o si lo sigue la autoridad que lo emite (o un CONSIDERANDO)."""
     entradas = leer_sumario(sumario)
     todo = _compacto(" ".join(sumario or []))
+    renglones = _encabezados(renglones, todo)
     lin = [x for _, x in renglones]
     cortes = []
     for k, x in enumerate(lin):
@@ -192,6 +217,15 @@ def separar_actos(renglones, sumario):
     for k, m, num in cortes:
         j = emisor_impreso(k)
         limites.append((j if j is not None else k, k, m, num))
+    # un encabezado repetido, seguido de una o dos líneas, es la cita del número al pie o un rótulo de página
+    vistos, propios = set(), []
+    for n, x in enumerate(limites):
+        fin = limites[n + 1][0] if n + 1 < len(limites) else len(lin)
+        if x[3] and x[3] in vistos and len(" ".join(lin[x[1] + 1:fin])) < 200:
+            continue
+        vistos.add(x[3])
+        propios.append(x)
+    limites = propios
     primero = limites[0][0] if limites else len(lin)
     if len(" ".join(lin[:primero])) > 300:
         det = "; ".join(e["detalle"] for e in entradas) if not limites else ""
@@ -217,6 +251,36 @@ def separar_actos(renglones, sumario):
         a["paginas"] = f"A. {pags[0]}" + (f" - {pags[-1]}" if pags[-1] != pags[0] else "")
         del a["desde"], a["hasta"]
     return [a for a in actos if a["parrafos"]]
+
+
+def anunciados(sumario):
+    """Números que el sumario anuncia para la Sección A. Los que llevan «(B-24)» están en Avisos Legales, que no se copia."""
+    res = []
+    for s in sumario or []:
+        for m in RE_SUM.finditer(s):
+            sigue = s[m.end():m.end() + 25]
+            num = re.split(r"(?<=\d)(?=[A-Z][a-z])", m.group(2))[0].rstrip(".-/")
+            if re.search(r"\d", num) and not re.match(r"[^A-Za-z]{0,6}\(?\s*(?:P[áa]gs?\.?\s*)?B[-. ]*\d", sigue):
+                res.append(num)
+    return res
+
+
+def alertas(ed, actos, sin_texto=0, identidad=True):
+    """Señales de que la edición necesita cotejo contra el PDF. Lista vacía: sin alertas (no significa cotejada)."""
+    res = []
+    if not identidad:
+        res.append("el número o la fecha no se pudieron confirmar con la portada")
+    if sin_texto:
+        res.append(f"{sin_texto} páginas sin texto (imagen)")
+    if not actos:
+        res.append("sin actos identificados")
+    if any(a["tipo"] == "Otro acto" for a in actos):
+        res.append("hay texto sin encabezado de acto")
+    todo = _compacto(" ".join(f"{a['numero']} {a['titulo']} {' '.join(a['parrafos'])}" for a in actos)).replace("/", "-")
+    faltan = [n for n in anunciados(ed.get("sumario")) if _compacto(n).replace("/", "-") not in todo]
+    if faltan:
+        res.append("el sumario anuncia y no aparece: " + ", ".join(faltan))
+    return res
 
 
 # ---------------------------------------------------------------------------
@@ -279,14 +343,21 @@ def nota_acto(ed, a, hoy):
              ("emisor", a["emisor"] or NO_CONSTA), ("gaceta_numero", ed["numero"]), ("gaceta_fecha", ed["fecha"]),
              ("gaceta", enlace), ("paginas", a["paginas"]), ("sumario", a["sumario"] or NO_CONSTA),
              ("url_pdf", ed["descarga"]), ("extraido", hoy), ("huella", huella)]
+    if a.get("aviso"):
+        props.append(("aviso_texto", a["aviso"]))
     fm = "\n".join(f"{k}: {_yaml(v)}" for k, v in props)
     cab = [("Tipo de acto", a["tipo"]), ("Número", a["numero"] or NO_CONSTA), ("Emisor", a["emisor"] or NO_CONSTA),
            ("Publicado en", f"{enlace.replace('|', chr(92) + '|')} del {ed['fecha']}"), ("Páginas", a["paginas"]),
            ("Según el sumario de La Gaceta", a["sumario"] or NO_CONSTA)]
     tabla = "| Dato | Valor |\n| --- | --- |\n" + "\n".join(f"| {k} | {str(v).replace('|', chr(92) + '|') if k != 'Publicado en' else v} |" for k, v in cab)
+    if a.get("aviso"):
+        tabla += f"\n\n> [!warning] {a['aviso']}"
     return (f"---\n{fm}\n---\n{INICIO}\n# {titulo}\n\n{tabla}\n\n## Texto\n\n{texto}\n\n## Fuente\n\n"
             f"Texto extraído del PDF de La Gaceta No. {ed['numero']} del {ed['fecha']}, publicado por la ENAG: "
             f"{ed['descarga']}. Copia de consulta; el texto oficial es el del PDF.\n{FIN}\n\n## Notas propias\n\n")
+
+
+PROPS_COTEJO = ("cotejo", "cotejo_detalle", "cotejo_fecha")
 
 
 def nota_edicion(ed, actos, rutas, resumen, hoy):
@@ -294,6 +365,7 @@ def nota_edicion(ed, actos, rutas, resumen, hoy):
              ("paginas_seccion_a", resumen["paginas_a"]), ("paginas_seccion_b", resumen["paginas_b"]),
              ("actos", len(actos)), ("url_pdf", ed["descarga"]), ("url_detalle", ed.get("detalle") or NO_CONSTA),
              ("extraido", hoy)]
+    props += [(k, ed[k]) for k in PROPS_COTEJO if ed.get(k)]
     fm = "\n".join(f"{k}: {_yaml(v)}" for k, v in props)
     sumario = "\n".join(f"- {s}" for s in ed.get("sumario") or []) or NO_CONSTA
     lista = "\n".join(f"- [[{r[:-3]}|{a['titulo'] or 'Otros actos'}]] ({a['paginas']})" for a, r in zip(actos, rutas))
