@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "001-2017"
 titulo: "ACUERDO C.D. SENASA No. 001-2017"
-emisor: "SAG-SENASA SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA"
+emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 34365
 gaceta_fecha: "2017-06-15"
 gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34365 (2017-06-15)|La Gaceta 34365]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo C.D. SENASA No. 001-2017,Acuerdo No. 162-2017,Acuerdo número 163-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170615-34365/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "f24607b8a85b364f"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "f24607b8a85b364f"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 001-2017 |
-| Emisor | SAG-SENASA SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA |
+| Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
 | Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34365 (2017-06-15)\|La Gaceta 34365]] del 2017-06-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo C.D. SENASA No. 001-2017,Acuerdo No. 162-2017,Acuerdo número 163-2017 |

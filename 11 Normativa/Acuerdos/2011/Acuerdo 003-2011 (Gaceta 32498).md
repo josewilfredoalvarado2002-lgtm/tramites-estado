@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "003-2011"
 titulo: "ACUERDO EJECUTIVO No. 003-2011"
-emisor: "Secretaría de Recursos"
+emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 32498
 gaceta_fecha: "2011-04-25"
 gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32498 (2011-04-25)|La Gaceta 32498]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo No. 003-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110425-32498/download"
-extraido: "2026-11-15"
-huella: "95907a15993d52ef"
+extraido: "2026-12-28"
+huella: "547d043073b7853c"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 003-2011
@@ -20,7 +20,7 @@ huella: "95907a15993d52ef"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 003-2011 |
-| Emisor | Secretaría de Recursos |
+| Emisor | Secretaría de Recursos Naturales y Ambiente |
 | Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32498 (2011-04-25)\|La Gaceta 32498]] del 2011-04-25 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 003-2011. |
@@ -37,7 +37,7 @@ CONSIDERANDO: Que también corresponde al Presidente de la República la designa
 
 CONSIDERANDO: Que el proyecto de Interconexión Eléctrica de América Central SIEPAC ha solicitado al Gobierno de la República de Honduras la designación de un representante propietario y otro suplente ante el Consejo Director del Mercado Eléctrico Regional MER.
 
-CONSIDERANDO: De conformidad con el Segundo Protocolo al Tratado Marco del Mercado Eléctrico Regional, contenido en el Decreto Legislativo No. 147 2007, los países miembros del Mercado Eléctrico Regional, del cual Honduras es parte, deben nombrar un representante ante el Consejo Director de dicho mercado, a fin de que este órgano colegiado impulse el desarrollo del MER y adopte las decisiones que sean necesarias para el logro de los fines y objetivos del Tratado Marco y sus Protocolos, de igual forma dicho consejo debe facilitar el cumplimiento de los compromisos de las partes y
+CONSIDERANDO: De conformidad con el Segundo Protocolo al Tratado Marco del Mercado Eléctrico Regional, contenido en el Decreto Legislativo No. 147 2007, los países miembros del Mercado Eléctrico Regional, del cual Honduras es parte, deben nombrar un representante ante el Consejo Director de dicho mercado, a fin de que este órgano colegiado impulse el desarrollo del MER y adopte las decisiones que sean necesarias para el logro de los fines y objetivos del Tratado Marco y sus Protocolos, de igual forma dicho consejo debe facilitar el cumplimiento de los compromisos de las partes y coordinar la interrelación con los Organismos Regionales del Mercado Eléctrico Regional.
 
 POR TANTO:
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36813 (2025-04-10)|La Gaceta 36
 paginas: "A. 1 - 60"
 sumario: "Acuerdo CREE-07-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250410-36813/download"
-extraido: "2026-11-14"
-huella: "9a3d752e1e5eb660"
+extraido: "2026-12-28"
+huella: "d0ccaf546564b379"
 ---
 <!-- portal:inicio -->
 # ACUERDO CREE-07-2025
@@ -33,7 +33,7 @@ ARTÍCULOS DE LA NORMATIVA VIGENTE CON EL FIN DE INCORPORAR ELEMENTOS NORMATIVOS
 
 Resultando I.
 
-Que la Ley General de la Industria Eléctrica (LGIE) en su artículo 3 letra D establece las funciones de la Comisión Reguladora de Energía Eléctrica (CREE), incluyendo la de supervisar las actividades del subsector eléctrico, así como expedir las regulaciones, normas y reglamentos necesarios para la mejor AVANCE aplicación de la Ley y el adecuado funcionamiento de este.
+Que la Ley General de la Industria Eléctrica (LGIE) en su artículo 3 letra D establece las funciones de la Comisión Reguladora de Energía Eléctrica (CREE), incluyendo la de supervisar las actividades del subsector eléctrico, así como expedir las regulaciones, normas y reglamentos necesarios para la mejor aplicación de la Ley y el adecuado funcionamiento de este.
 
 II.
 
@@ -351,7 +351,9 @@ La formulación matemática… 𝐹𝐹𝐹𝐹𝐹𝐹𝐹𝐹𝐹𝐹𝐹𝐹�
 
 𝜕𝜕𝜕𝜕5𝐼𝐼𝐼𝐼𝐼𝐼𝐹𝐹𝐹𝜕𝜕𝜕
 
-: … + 𝜕𝜕𝜕𝜕4 × 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐹𝐹𝐹𝐹𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑡𝑡𝑡𝑡 × 𝑇𝑇𝑇𝑇𝐹𝐹𝐹𝐹𝑡𝑡𝑡𝑡 + 𝜕𝜕𝜕𝜕5 × 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐹𝐹𝐹𝐹𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑡𝑡𝑡𝑡 × 𝑇𝑇𝑇𝑇𝐹𝐹𝐹𝐹𝑡𝑡𝑡𝑡 𝜕𝜕𝜕 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐹𝐹𝐹𝐹𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼0 𝑇𝑇𝑇𝑇𝐹𝐹𝐹𝐹0 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐹𝐹𝐹𝐹𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼0 𝑇𝑇𝑇𝑇𝐹𝐹𝐹𝐹0 : Coeficiente de participación del insumo principal de la tecnología de los Sistemas de Almacenamiento de Energía 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐹𝐹𝐹𝐹𝑡𝑡𝑡𝑡: … instalada en el factor de ajuste de las Unidades Constructivas 𝑇𝑇𝑇𝑇𝐹𝐹𝐹𝐹𝑡𝑡𝑡𝑡: … 𝑇𝑇𝑇𝑇𝐹𝐹𝐹𝐹0: … 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑡𝑡𝑡𝑡: … 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼0: … 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑡𝑡𝑡𝑡: … 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼0: … 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑡𝑡𝑡𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑡𝑡𝑡𝑡: 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼 Índice de precios de insumo principal de Sistemas de Almacenamiento de Energía de la tecnología instalada del período t Índice de precios de insumo principal de Sistemas de Almacenamiento de Energía de la tecnología instalada del período base (0) Las ponderaciones de cada…” “Artículo 96. Los ARE correspondientes…
+: … + 𝜕𝜕𝜕𝜕4 × 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐹𝐹𝐹𝐹𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑡𝑡𝑡𝑡 × 𝑇𝑇𝑇𝑇𝐹𝐹𝐹𝐹𝑡𝑡𝑡𝑡 + 𝜕𝜕𝜕𝜕5 × 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐹𝐹𝐹𝐹𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑡𝑡𝑡𝑡 × 𝑇𝑇𝑇𝑇𝐹𝐹𝐹𝐹𝑡𝑡𝑡𝑡 𝜕𝜕𝜕 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐹𝐹𝐹𝐹𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼0 𝑇𝑇𝑇𝑇𝐹𝐹𝐹𝐹0 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐹𝐹𝐹𝐹𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼0 𝑇𝑇𝑇𝑇𝐹𝐹𝐹𝐹0 : Coeficiente de participación del insumo principal de la tecnología de los Sistemas de Almacenamiento de Energía 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐹𝐹𝐹𝐹𝑡𝑡𝑡𝑡: … instalada en el factor de ajuste de las Unidades Constructivas 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐹𝐹𝐹𝐹0: … 𝑇𝑇𝑇𝑇𝐹𝐹𝐹𝐹𝑡𝑡𝑡𝑡: … 𝑇𝑇𝑇𝑇𝐹𝐹𝐹𝐹0: … 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑡𝑡𝑡𝑡: … 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼0: … 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑡𝑡𝑡𝑡: … 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼0: … 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑡𝑡𝑡𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝑡𝑡𝑡𝑡: 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼 Índice de precios de insumo principal de Sistemas de Almacenamiento de Energía de la tecnología instalada del período t 𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼0:
+
+Índice de precios de insumo principal de Sistemas de Almacenamiento de Energía de la tecnología instalada del período base (0) Las ponderaciones de cada…” “Artículo 96. Los ARE correspondientes…
 
 a. …
 
@@ -409,7 +411,9 @@ c) Costos asociados al valor esperado de las indemnizaciones que la Empresa Tran
 
 d) La valorización de la energía retirada e inyectada a la red por los Sistemas de Almacenamiento de Energía que son activos de transmisión y que se encuentran ubicados en las subestaciones del Sistema Principal de Transmisión”.
 
-“Artículo 173. Forma del cálculo de los Peajes de Transmisión. Los Peajes de… Los peajes de transmisión… Para el Cálculo Tarifario, los… 𝑷𝑷𝑷𝑷𝒖𝒖𝒖𝒖𝑻𝑻𝑻𝑻𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐= 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐−𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐 𝑷𝑷𝑷𝑷𝟏𝟏𝟏𝟏+ 𝑷𝑷𝑷𝑷𝟐𝟐𝟐𝟐+ 𝑷𝑷𝑷𝑷𝟐𝟐𝟐𝟐.𝟓𝟓𝟓𝟓+ 𝑷𝑷𝑷𝑷𝟐𝟐𝟐𝟐+ 𝑷𝑷𝑷𝑷𝟒𝟒𝟒𝟒 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐:
+“Artículo 173. Forma del cálculo de los Peajes de Transmisión. Los Peajes de… Los peajes de transmisión… Para el Cálculo Tarifario, los… 𝑷𝑷𝑷𝑷𝒖𝒖𝒖𝒖𝑻𝑻𝑻𝑻𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐= 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐−𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐 𝑷𝑷𝑷𝑷𝟏𝟏𝟏𝟏+ 𝑷𝑷𝑷𝑷𝟐𝟐𝟐𝟐+ 𝑷𝑷𝑷𝑷𝟐𝟐𝟐𝟐.𝟓𝟓𝟓𝟓+ 𝑷𝑷𝑷𝑷𝟐𝟐𝟐𝟐+ 𝑷𝑷𝑷𝑷𝟒𝟒𝟒𝟒 𝑷𝑷𝑷𝑷𝒖𝒖𝒖𝒖𝑻𝑻𝑻𝑻𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐: … Donde:
+
+𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐:
 
 …
 
@@ -423,6 +427,10 @@ d) La valorización de la energía retirada e inyectada a la red por los Sistema
 
 𝑷𝑷𝑷𝑷𝟐𝟐𝟐𝟐.𝟓𝟓𝟓𝟓: suma de las potencias máximas en el bloque horario punta para las estaciones de transformación 230/69 kV medidas en la barra de 230 kV, descontando la potencia de carga en horario punta de los SAE de transmisión conectados en 69 kV.
 
+𝑷𝑷𝑷𝑷𝟐𝟐𝟐𝟐:
+
+…
+
 𝑷𝑷𝑷𝑷𝟒𝟒𝟒𝟒:
 
 … Para las subestaciones de… 𝑷𝑷𝑷𝑷𝒖𝒖𝒖𝒖𝑻𝑻𝑻𝑻𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐/𝟏𝟏𝟏𝟏𝟐𝟐𝟐𝟐𝟏𝟏𝟏𝟏𝟐𝟐𝟐𝟐= Donde:
@@ -431,9 +439,17 @@ d) La valorización de la energía retirada e inyectada a la red por los Sistema
 
 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐𝟐/𝟏𝟏𝟏𝟏𝟐𝟐𝟐𝟐𝟏𝟏𝟏𝟏 𝑷𝑷𝑷𝑷𝟓𝟓𝟓𝟓 suma de las potencias máximas en el bloque horario punta para las estaciones de transformación 230/138 kV medidas en la barra de 138 kV, descontando la potencia de carga en horario punta de los SAE de Transmisión conectados en 138 kV.
 
-𝑷𝑷𝑷𝑷𝒖𝒖𝒖𝒖𝑻𝑻𝑻𝑻𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟐𝟐𝟐𝟐= 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏−𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏 𝑷𝑷𝑷𝑷𝟔𝟔𝟔𝟔+ 𝑷𝑷𝑷𝑷𝟕𝟕𝟕𝟕+ 𝑷𝑷𝑷𝑷𝟏𝟏𝟏𝟏+ 𝑷𝑷𝑷𝑷𝟗𝟗𝟗𝟗 𝑷𝑷𝑷𝑷𝒖𝒖𝒖𝒖𝑻𝑻𝑻𝑻𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟐𝟐𝟐𝟐: … 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏: … 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏: … 𝑷𝑷𝑷𝑷𝟔𝟔𝟔𝟔:
+𝑷𝑷𝑷𝑷𝒖𝒖𝒖𝒖𝑻𝑻𝑻𝑻𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟐𝟐𝟐𝟐= 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏−𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏 Los Peajes unitarios… 𝑷𝑷𝑷𝑷𝟔𝟔𝟔𝟔+ 𝑷𝑷𝑷𝑷𝟕𝟕𝟕𝟕+ 𝑷𝑷𝑷𝑷𝟏𝟏𝟏𝟏+ 𝑷𝑷𝑷𝑷𝟗𝟗𝟗𝟗 Donde:
 
-… 𝑷𝑷𝑷𝟕𝟕𝟕 suma de las potencias máximas en el bloque horario punta para las estaciones de transformación 138/69 kV medidas en la barra de 138 kV, descontando la potencia de carga en horario punta de los SAE de transmisión conectados en 69 kV.
+𝑷𝑷𝑷𝑷𝒖𝒖𝒖𝒖𝑻𝑻𝑻𝑻𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟐𝟐𝟐𝟐: …
+
+𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏: … 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏: … 𝑷𝑷𝑷𝑷𝟔𝟔𝟔𝟔:
+
+… 𝑷𝑷𝑷𝟕𝟕𝟕 𝑷𝑷𝑷𝑷𝟕𝟕𝟕𝟕: suma de las potencias máximas en el bloque horario punta para las estaciones de transformación 138/69 kV medidas en la barra de 138 kV, descontando la potencia de carga en horario punta de los SAE de transmisión conectados en 69 kV.
+
+𝑷𝑷𝑷𝑷𝟏𝟏𝟏𝟏:
+
+…
 
 𝑷𝑷𝑷𝑷𝟗𝟗𝟗𝟗:
 
@@ -443,7 +459,11 @@ d) La valorización de la energía retirada e inyectada a la red por los Sistema
 
 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏/𝟔𝟔𝟔𝟔𝟗𝟗𝟗𝟗 𝑷𝑷𝑷𝑷𝟏𝟏𝟏𝟏𝟐𝟐𝟐𝟐 suma de las potencias máximas en el bloque horario punta para las estaciones de transformación 138/69 kV medidas en la barra de 69 kV, descontando la potencia de carga en horario punta de los SAE de transmisión conectados en 69 kV.
 
-𝑷𝑷𝑷𝑷𝒖𝒖𝒖𝒖𝑻𝑻𝑻𝑻𝟔𝟔𝟔𝟔𝟗𝟗𝟗𝟗𝟐𝟐𝟐𝟐= 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝟔𝟔𝟔𝟔𝟗𝟗𝟗𝟗−𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝐓𝐓𝐓𝐓𝟔𝟔𝟔𝟔𝟔𝟔𝟔𝟔 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝟔𝟔𝟔𝟔𝟗𝟗𝟗𝟗: … 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝟔𝟔𝟔𝟔𝟗𝟗𝟗𝟗: … 𝑷𝑷𝑷𝑷𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏:
+𝑷𝑷𝑷𝑷𝒖𝒖𝒖𝒖𝑻𝑻𝑻𝑻𝟔𝟔𝟔𝟔𝟗𝟗𝟗𝟗𝟐𝟐𝟐𝟐= 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝟔𝟔𝟔𝟔𝟗𝟗𝟗𝟗−𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝐓𝐓𝐓𝐓𝟔𝟔𝟔𝟔𝟔𝟔𝟔𝟔 Los Peajes unitarios para… Donde:
+
+𝑷𝑷𝑷𝑷𝒖𝒖𝒖𝒖𝑻𝑻𝑻𝑻𝟔𝟔𝟔𝟔𝟗𝟗𝟗𝟗𝟐𝟐𝟐𝟐: …
+
+𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝟔𝟔𝟔𝟔𝟗𝟗𝟗𝟗: … 𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑰𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝑻𝟔𝟔𝟔𝟔𝟗𝟗𝟗𝟗: … 𝑷𝑷𝑷𝑷𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏:
 
 …
 
@@ -453,7 +473,11 @@ d) La valorización de la energía retirada e inyectada a la red por los Sistema
 
 𝑷𝑷𝑷𝑷𝟏𝟏𝟏𝟏𝟐𝟐𝟐𝟐:
 
-…” 𝜕𝜕𝜕 “Artículo 198. Fórmula de ajuste de las Unidades Constructivas. Para el primer… 𝜕𝜕𝜕𝜕2: … 𝜕𝜕𝜕𝜕3: … 𝑷𝑷𝑷𝟔𝟔𝟔 𝜕𝜕𝜕𝜕4: … 𝜕𝜕𝜕𝜕5: 0%” “Artículo 201. Vida Útil Regulatoria de los Activos. Para el primer…
+…” 𝜕𝜕𝜕
+
+𝑷𝑷𝑷𝑷𝟏𝟏𝟏𝟏𝟏𝟏𝟏𝟏+ 𝑷𝑷𝑷𝑷𝟏𝟏𝟏𝟏𝟐𝟐𝟐𝟐+ 𝑷𝑷𝑷𝑷𝟏𝟏𝟏𝟏𝟐𝟐𝟐𝟐
+
+“Artículo 198. Fórmula de ajuste de las Unidades Constructivas. Para el primer… 𝜕𝜕𝜕𝜕1: … 𝜕𝜕𝜕𝜕2: … 𝜕𝜕𝜕𝜕3: … 𝑷𝑷𝑷𝟔𝟔𝟔 𝜕𝜕𝜕𝜕4: … 𝜕𝜕𝜕𝜕5: 0%” “Artículo 201. Vida Útil Regulatoria de los Activos. Para el primer…
 
 a. …
 
@@ -627,9 +651,9 @@ Por potencia efectiva de una central se entenderá la potencia máxima neta que 
 
 1. Tomará los datos horarios del medidor comercial de la central de los últimos 24 meses y determinará valores promedio aplicando una media móvil sobre subconjuntos de 3 horas. máximo valor como la potencia efectiva (K) de la central.
 
-∆𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼= ෍
+∆𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼= ෍ 𝑙𝑙𝑙𝑙=1
 
-La reducción de disponibilidad de la central para el año en estudio viene entonces dada por la expresión siguiente:
+2. Posteriormente, de los datos resultantes seleccionará el La reducción de disponibilidad de la central para el año en estudio viene entonces dada por la expresión siguiente:
 
 ∆𝐼𝐼𝐼𝐼= ∆𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼+ ∆𝐼𝐼𝐼𝐼𝐼𝐼𝐼𝐼
 

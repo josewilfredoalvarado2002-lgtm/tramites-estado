@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33375 (2014-03-10)|La Gaceta 33
 paginas: "A. 44 - 61"
 sumario: "Decretos Ejecutivos Nos.: PCM-001-2014, PCM-002-2014, PCM-003-2014, PCM-004-2014, PCM-005-2014, PCM-006-2014, PCM-007-2014, PCM-008-2014, PCM-013-2014 y PCM-014-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140310-33375/download"
-extraido: "2026-11-15"
-huella: "879b99aa86d3de61"
+extraido: "2026-12-28"
+huella: "9ffb032d203c46a3"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-002-2014
@@ -37,7 +37,7 @@ CONSIDERANDO: Que el Centro de las Naciones Unidas para la Facilitación del Com
 
 CONSIDERANDO: Que es de interés nacional alcanzar niveles óptimos de servicios que faciliten el comercio exterior en todas sus actividades, fortaleciendo los lazos en las relaciones comerciales con otros países e incentivando la inversión en el territorio nacional, proporcionando al usuario un servicio de ventanilla única de comercio exterior con trámites simples y efectivos.
 
-CONSIDERANDO: Que de conformidad con lo previsto en el Artículo 13 numeral 1 de la Ley de Promoción de la Alianza Público-Privada le corresponde a la Comisión para la Promoción de la Alianza Público-Privada (COALIANZA) de forma exclusiva la gestión de los
+CONSIDERANDO: Que de conformidad con lo previsto en el Artículo 13 numeral 1 de la Ley de Promoción de la Alianza Público-Privada le corresponde a la Comisión para la Promoción de la Alianza Público-Privada (COALIANZA) de forma exclusiva la gestión de los procesos de contratación que permitan la participación público-privada en la ejecución, desarrollo y administración de obras y servicios públicos de interés para el Estado.
 
 CONSIDERANDO: Que la Comisión para la Promoción de la Alianza Público-Privada recibió una propuesta de iniciativa privada para la constitución de una Alianza Público-Privada para el proyecto denominado “Implementación de la Ventanilla Única de Comercio Exterior de Honduras (VUCEH)”, proyecto que adopta las Recomendaciones emitidas por la UN/CEFACT, y al respecto admitió dicho Proyecto incorporando el mismo al Sistema Nacional de Inversión Pública (SNIP), publicando la calificación de interés público del Proyecto, conforme a lo dispuesto en el Artículo Cuarenta y Cuatro
 

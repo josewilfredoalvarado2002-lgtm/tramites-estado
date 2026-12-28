@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32868 (2012-07-10)|La Gaceta 32
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 29-2012 y 32-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120710-32868/download"
-extraido: "2026-11-15"
-huella: "90d5af1e0d214b81"
+extraido: "2026-12-28"
+huella: "959698fc01cef502"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 32-2012
@@ -43,7 +43,9 @@ CONSIDERANDO: Que los informes técnicos que ha recibido el Poder Ejecutivo indi
 
 POR TANTO:
 
-En aplicación del Artículo 245, numerales 11 y 30 y demás aplicables de la Constitución de la República, del Decreto No. 94 de fecha 28 de abril de 1983, Artículo 10 del Decreto Ejecutivo número PCM-02-2007 de fecha 13 de enero del 2007; Artículo 1 del Acuerdo Ejecutivo No. 016-2008 del 09 de abril del año 2008 y Artículos
+En aplicación del Artículo 245, numerales 11 y 30 y demás aplicables de la Constitución de la República, del Decreto No. 94 de fecha 28 de abril de 1983, Artículo 10 del Decreto Ejecutivo número PCM-02-2007 de fecha 13 de enero del 2007; Artículo 1 del Acuerdo Ejecutivo No. 016-2008 del 09 de abril del año 2008 y Artículos No. 1 y 2 del Decreto Ejecutivo No. PCM-M-37-2009 del 15 de diciembre de 2009, publicado el 16 de diciembre de 2009.
+
+ACUERDA:
 
 #### Artículo 1
 

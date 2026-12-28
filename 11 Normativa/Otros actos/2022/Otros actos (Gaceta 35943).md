@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35943 (2022-06-07)|La Gaceta 35
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220607-35943/download"
-extraido: "2026-11-14"
-huella: "95403e08d0b6b754"
+extraido: "2026-12-28"
+huella: "f6ddaebfd8441d3f"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -26,6 +26,8 @@ huella: "95403e08d0b6b754"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Poder Judicial
 
 ACUERDO N°. CSJ 2-2022 CREACIÓN Y ORGANIZACIÓN DEL TRIBUNAL DE SENTENCIA DE ROATÁN, ISLAS DE LA BAHÍA CORTE SUPREMA DE JUSTICIA.
 

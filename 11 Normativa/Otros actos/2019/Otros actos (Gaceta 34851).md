@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22)|La Gaceta 34
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190122-34851/download"
-extraido: "2026-11-15"
-huella: "a3e200b6abeee4fa"
+extraido: "2026-12-28"
+huella: "09b2900f7102884d"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -26,6 +26,8 @@ huella: "a3e200b6abeee4fa"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Secretaría de Finanzas
 
 ACUERDO NÚMERO: 838
 

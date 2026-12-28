@@ -27,7 +27,7 @@ tipo: "normativa_mes"
 | 2025-11-11 | [[11 Normativa/La Gaceta/2025/La Gaceta 36990 (2025-11-11)\|La Gaceta 36990]] | 3 |
 | 2025-11-10 | [[11 Normativa/La Gaceta/2025/La Gaceta 36989 (2025-11-10)\|La Gaceta 36989]] | 2 |
 | 2025-11-08 | [[11 Normativa/La Gaceta/2025/La Gaceta 36988 (2025-11-08)\|La Gaceta 36988]] | 5 |
-| 2025-11-07 | [[11 Normativa/La Gaceta/2025/La Gaceta 36987 (2025-11-07)\|La Gaceta 36987]] | 1 |
+| 2025-11-07 | [[11 Normativa/La Gaceta/2025/La Gaceta 36987 (2025-11-07)\|La Gaceta 36987]] | 2 |
 | 2025-11-06 | [[11 Normativa/La Gaceta/2025/La Gaceta 36986 (2025-11-06)\|La Gaceta 36986]] | 4 |
 | 2025-11-05 | [[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05)\|La Gaceta 36985]] | 7 |
 | 2025-11-04 | [[11 Normativa/La Gaceta/2025/La Gaceta 36984 (2025-11-04)\|La Gaceta 36984]] | 2 |

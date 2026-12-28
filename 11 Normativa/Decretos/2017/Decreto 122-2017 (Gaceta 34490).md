@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "122-2017"
 titulo: "DECRETO No. 122-2017"
-emisor: "PODER LEGISLATIVO"
+emisor: "Poder Legislativo"
 gaceta_numero: 34490
-gaceta_fecha: "2017-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34490 (2017-10-13)|La Gaceta 34490]]"
+gaceta_fecha: "2017-11-13"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34490 (2017-11-13)|La Gaceta 34490]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 122-2017; PODER EJECUTIVO: Decreto Ejecutivo No. 070-2017, Decreto Ejecutivo número PCM-073-2017; SECRETARÍA DE FINANZAS: Acuerdo número: 635"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171013-34490/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "2f49496926846084"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "2f49496926846084"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 122-2017 |
-| Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34490 (2017-10-13)\|La Gaceta 34490]] del 2017-10-13 |
+| Emisor | Poder Legislativo |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34490 (2017-11-13)\|La Gaceta 34490]] del 2017-11-13 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 122-2017; PODER EJECUTIVO: Decreto Ejecutivo No. 070-2017, Decreto Ejecutivo número PCM-073-2017; SECRETARÍA DE FINANZAS: Acuerdo número: 635 |
 
@@ -67,7 +67,7 @@ Por Tanto: Publíquese.
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34490 del 2017-10-13, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171013-34490/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34490 del 2017-11-13, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171013-34490/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

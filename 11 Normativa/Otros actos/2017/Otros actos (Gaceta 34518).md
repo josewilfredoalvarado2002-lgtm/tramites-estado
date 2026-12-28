@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34518 (2017-12-15)|La Gaceta 34
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171215-34518/download"
-extraido: "2026-11-15"
-huella: "9844f7cad2ab5ad9"
+extraido: "2026-12-28"
+huella: "93bde30de92fd61b"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -26,6 +26,8 @@ huella: "9844f7cad2ab5ad9"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Secretaría de Finanzas
 
 ACUERDO NÚMERO: 653
 

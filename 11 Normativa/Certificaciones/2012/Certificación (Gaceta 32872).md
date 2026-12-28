@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32872 (2012-07-14)|La Gaceta 32
 paginas: "A. 6 - 116"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120714-32872/download"
-extraido: "2026-11-15"
-huella: "16316cc582c22b79"
+extraido: "2026-12-28"
+huella: "b59207b9c296dd3a"
 ---
 <!-- portal:inicio -->
 # CERTIFICACIÓN
@@ -27,9 +27,13 @@ huella: "16316cc582c22b79"
 
 ## Texto
 
-El infrascrito, Director Secretario de la Junta de Dirección Universitaria de la Universidad Nacional Autónoma de Honduras (JDU-UNAH), CERTIFICA: El Punto número cinco (5) del Acta Número Diez (10) de la Sesión Extraordinaria de la JDUUNAH del martes 15 de mayo de dos mil doce, que literalmente expresa: “5. Aprobación del Manual de Normas y Procedimientos para el Inventario y Control de Bienes MANUAL DE NORMAS Y PROCEDIMIENTOS PARA EL INVENTARIO Y CONTROL DE BIENES MUEBLES E INMUEBLES DE USO DE LA UNAH Documento o Base Legal CUERPO DEL DOCUMENTO Consultada
+El infrascrito, Director Secretario de la Junta de Dirección Universitaria de la Universidad Nacional Autónoma de Honduras (JDU-UNAH), CERTIFICA: El Punto número cinco (5) del Acta Número Diez (10) de la Sesión Extraordinaria de la JDUUNAH del martes 15 de mayo de dos mil doce, que literalmente expresa: “5. Aprobación del Manual de Normas y Procedimientos para el Inventario y Control de Bienes Muebles e Inmuebles de uso de la UNAH. El Señor Presidente de la JDU, Doctor Olvin E. Rodríguez, informa al pleno de la JDU, que la Comisión de Control de Gestión, envió para su aprobación, el Manual de Normas y Procedimientos para el Inventario y control de Bienes Muebles e Inmuebles de uso de la UNAH, mismo, que somete a discusión de las directoras y directores. Suficientemente discutido y analizado el Manual, el pleno ACORDÓ: Aprobar el siguiente Manual de Normas y Procedimientos para el Inventario y control de Bienes Muebles e Inmuebles de uso de la UNAH, que literalmente expresa:
+
+MANUAL DE NORMAS Y PROCEDIMIENTOS PARA EL INVENTARIO Y CONTROL DE BIENES MUEBLES E INMUEBLES DE USO DE LA UNAH Documento o Base Legal CUERPO DEL DOCUMENTO
 
 TÍTULO I.
+
+Consultada
 
 DISPOSICIONES GENERALES
 
@@ -149,6 +153,12 @@ Activos: Son los bienes de cualquier tipo, corporales o incorporales, muebles o 
 
 Ley Contra el Delito de Lavado de Activos (Art. 2 numeral 1) Abandono: Se refiere a los bienes que los funcionarios o empleados de las instituciones estatales dejan en instituciones privadas sin ser reclamados, o aquellos que se encuentran en las instalaciones de la entidad estatal, pero en condiciones que no son las óptimas para que dicho bien mantenga las características iniciales del fabricante.
 
+Oficio
+
+DGBN-
+
+125-2012 del 31 de Enero 2012.
+
 Basado en el Reglamento de la Ley de Contratación del Estado.
 
 (Art. 223).
@@ -156,6 +166,12 @@ Basado en el Reglamento de la Ley de Contratación del Estado.
 Acta de entrega o recepción de bienes: Documento firmado por comisión especial, comité de compra u otra comisión nombrada para verificar y dar fe de la recepción provisional o definitiva de un bien adquirido, y que el mismo corresponde a las especificaciones solicitadas.
 
 La recepción tendrá carácter provisional, de la cual se levantará acta, quedando los recibos o constancias que se firmen sujetos a la recepción definitiva; esta última procederá luego de las inspecciones, pruebas y verificaciones que efectúe la Administración dentro del plazo previsto, levantándose el acta correspondiente.
+
+Oficio
+
+DGBN-125-
+
+2012 del 31 de Enero 2012.
 
 Cuando los bienes no se hallen en estado de ser recibidos por defectos o averías visibles, o cuando ocurran faltantes o cualquier otra razón calificada, se hará constar esta circunstancia en el Acta, así como las instrucciones precisas que se den al contratista para que proceda a la subsanación de dichas averías o defectos o, en su caso, para que proceda a una nueva entrega, o para que reponga los faltantes; la recepción definitiva no podrá realizarse sin que se corrijan las circunstancias señaladas, todo lo cual deberá constar debidamente acreditado en el expediente.
 
@@ -181,6 +197,8 @@ Tratamiento de Propiedad Perdida.
 
 Derogado.
 
+Código Civil (Art 599 y 600).
+
 Bienes corporales: Son las cosas que tienen un ser real y pueden ser percibidas por los sentidos. Estos se dividen en bienes muebles e inmuebles.
 
 Manual de Normas y Proc.
@@ -203,9 +221,11 @@ Derogado.
 
 Bienes fungibles: Son aquellos bienes muebles equivalentes funcionalmente a otro de la misma especie, y que pueden intercambiarse o substituirse los unos por los otros de la misma calidad y en igual cantidad.
 
+Código Civil (Art 609).
+
 Bienes incorporales: Son las cosas que consisten en meros derechos, como los créditos y las servidumbres activas.
 
-Bienes muebles: Son las cosas corporales que pueden transportarse de un lugar a otro. Siempre poseen las características siguientes:
+Código Civil (Art 599) Bienes muebles: Son las cosas corporales que pueden transportarse de un lugar a otro. Siempre poseen las características siguientes:
 
 Código Civil (Art 601); y Manual de Normas y Proc.
 
@@ -239,6 +259,8 @@ Documento o Base Legal Consultada Bienes de consumo: Son todos aquellos, objetos
 
 Se caracterizan porque se consumen en su primer uso, al aplicarlos a otros, se extinguen o desaparecen o los que por su uso frecuente generan un desgaste acelerado; son de movilidad física y período de duración igual o menor a un año.
 
+Basado en el Manual de Normas y Procedimientos para el Descargo de Bienes Muebles del Estado. (Art. 4).
+
 Normas Técnicas del Subsistema de Admón de Bienes. (Art. 6) Bienes de tratamiento especial: El equipo militar como las armas (misiles, cohetes y bombas) no se trata como activos fijos, porque son bienes de un solo uso y no bienes que se utilicen repetida o continuamente en la producción. Por extensión los vehículos, otros equipos y estructuras cuya función consiste en disparar las armas (por ejemplo, los buques de guerra, submarinos, aviones militares, tanques de guerra, porta-mísiles y silos) tampoco se tratan como activos fijos.
 
 La información contable de estos bienes no se incluye en el Balance General, sin embargo para fines analíticos deberá ser expuesta como una partida informativa.
@@ -255,9 +277,13 @@ Bienes en buen estado: Son aquellos que operan en perfectas condiciones técnica
 
 Superintendencia Nacional de Bienes Estatales del Perú CUERPO DEL DOCUMENTO Documento o Base Legal Consultada Bienes en mal estado: Son aquellos que tienen deterioros físicos y técnicos que obstaculizan su normal funcionamiento. Se considera que estos bienes son sujetos de reparación a un costo relativamente bajo.
 
-Bienes en condición de chatarra, inservibles o residuos: Son aquellos en estado avanzado de deterioro que hace imposible su recuperación.
+Superintendencia Nacional de Bienes Estatales del Perú Bienes en condición de chatarra, inservibles o residuos: Son aquellos en estado avanzado de deterioro que hace imposible su recuperación.
 
 Superintendencia Nacional de Bienes Estatales del Perú Bienes inmuebles: Son las cosas corporales que no pueden transportarse de un lugar a otro, como las tierras y minas, y las que se adhieren permanentemente a ellas, como los edificios, los árboles.
+
+Código Civil (Art 602); y Manual de Normas y Proced. para el Levant. del Inv. de Bienes Inmuebles Fiscales.
+
+(Cap. 4 numeral 4.2); otros.
 
 Los que se adhieren permanentemente a éstos no pueden separarse sin menoscabo del primero.
 
@@ -273,7 +299,15 @@ Manual de Normas y Proced. para el Levant. del Inv. de Bienes Inmuebles Fiscales
 
 Bienes inmuebles de la UNAH: Son los edificios, instalaciones y terrenos de la sede de Tegucigalpa, así como de las sedes de San Pedro Sula, La Ceiba, Olanchito, Santa Rosa de Copán, Comayagua, Choluteca, etc. y todos los predios urbanos y rurales, sin construir o construidos, registrados o inscritos a su nombre en esos y otros lugares, así como cualquier otro inmueble que le hubiese o le fuere asignado bajo cualquier título de riguroso dominio.
 
+Reglamento de la Ley Org. de la UNAH.
+
+(Art. 154).
+
 Bienes intangibles: Son básicamente los derechos de explotación y/o usufructo de cosas incorporales que de una manera directa o indirecta, consistente o inconsistentemente, apoyan los procesos productivos de servicios públicos en las dependencias estatales, como las aplicaciones informáticas (software, licencias), derechos de autor y otros.
+
+Manual de Normas y Proc. Tratamiento de Propiedad Perdida.
+
+Derogado.
 
 Bienes perecederos: Son aquellos que por su naturaleza o fecha de vencimiento, puedan perder en tiempo previsible sus cualidades intrínsecas y tornarse inútiles para su empleo o utilización.
 
@@ -287,21 +321,21 @@ CUERPO DEL DOCUMENTO
 
 Documento o Base Legal Consultada Ley Org. del Tribunal Superior de Cuentas (Art.
 
-97); Diccionario jurídico de Cavanelas Comisión de avalúo: Es la comisión integrada por la DGBN para fijar el valor de los bienes muebles e inmuebles en los casos de donaciones, compra, venta, permutas, transferencias, indemnizaciones, concesiones, entregas a cuenta de precio y bienes recibidos u otorgados en dación en pago; así como verificar el estatus legal, la ubicación geográfica y condición actual de los bienes. Esta Comisión, estará conformada de la siguiente manera:
-
-Caución: Es la seguridad que se exige y ofrece a efecto de cumplir lo pactado o prometido. Es una garantía, fianza o depósito que debe rendir un funcionario o empleado público en razón de la responsabilidad implícita.
-
-a) DGBN, quien coordinará.
-
-b) TSC, como observador.
-
-c) PGR.
+97); Diccionario jurídico de Cavanelas Caución: Es la seguridad que se exige y ofrece a efecto de cumplir lo pactado o prometido. Es una garantía, fianza o depósito que debe rendir un funcionario o empleado público en razón de la responsabilidad implícita.
 
 Basado en la Ley de Creación de la DGBN, (Art. 8 y 10);
 
 Normas Técnicas del Subsistema de Admón. de Bienes. (Art. 20, numeral 1);
 
 Manual de Procedimiento para la Propiedad Estatal Perdida (Conceptos y Definiciones, inciso 5.2.2) y Oficio DGBN – 125 - 2012 del 31 de Enero 2012.
+
+Comisión de avalúo: Es la comisión integrada por la DGBN para fijar el valor de los bienes muebles e inmuebles en los casos de donaciones, compra, venta, permutas, transferencias, indemnizaciones, concesiones, entregas a cuenta de precio y bienes recibidos u otorgados en dación en pago; así como verificar el estatus legal, la ubicación geográfica y condición actual de los bienes. Esta Comisión, estará conformada de la siguiente manera:
+
+a) DGBN, quien coordinará.
+
+b) TSC, como observador.
+
+c) PGR.
 
 La UNAH designará representantes para brindar acompañamiento a dicha Comisión.
 
@@ -310,6 +344,12 @@ Si la valuación de bienes requiere de conocimientos técnicos especiales, la DG
 Cuando se trate de bienes inmuebles, previamente a su adquisición, la Gerencia Administrativa de la institución interesada debe solicitar una certificación al Instituto de la Propiedad, donde conste que el inmueble a adquirir no es nacional, ni ejidal; y para su avalúo serán indispensables, entre otros, los siguientes documentos: Antecedentes de dominio del inmueble; constancia de libertad de gravamen, que estén inscritas las mejoras, si las hubiere, constancia del valor catastral, levantamiento topográfico del inmueble y naturaleza jurídica del bien.
 
 Comisión especial de recepción de bienes: Es la comisión integrada por tres (3) miembros designados por la Administración para la recepción de los bienes adquiridos a través de un proceso de contratación. En esta no podrán participar quienes hubieren intervenido en la adjudicación, pudiendo no obstante, requerirse su asesoramiento. La recepción provisional o definitiva se hará en presencia del representante del contratista.
+
+Reglamento de la Ley de Contratación del Estado.
+
+(Art.
+
+225).
 
 CUERPO DEL DOCUMENTO
 
@@ -325,11 +365,17 @@ La comisión que se integre en este contexto será de carácter temporal y ad ho
 
 Contratación directa: Procedimiento aplicable en situaciones de emergencia o en las demás situaciones de excepción previstas en la Ley de Contratación del Estado, excluyendo los requerimientos formales de la licitación o el concurso.
 
-Reglamento de la Ley de Contratación del Estado. (Art. 7, literal p) Contrato de obra pública: Es el celebrado por las autoridades competentes con una o más personas naturales o jurídicas para la construcción, reforma, reparación, conservación, mantenimiento, ampliación o demolición de una obra o la realización de trabajos que modifiquen la forma o sustancia del suelo o del subsuelo, a cambio de un precio. En especial se comprende la construcción de presas, acueductos, puentes, edificios, carreteras, puertos, aeropuertos, líneas de transmisión eléctrica y demás obras de infraestructura, así como dragados, sondeos, correcciones de impacto ambiental, inyecciones y perforaciones del subsuelo u otros análogos.
+Reglamento de la Ley de Contratación del Estado. (Art. 7, literal p) Reglamento de la Ley de Contratación del Estado. (Art. 7, literal j).
+
+Contrato de obra pública: Es el celebrado por las autoridades competentes con una o más personas naturales o jurídicas para la construcción, reforma, reparación, conservación, mantenimiento, ampliación o demolición de una obra o la realización de trabajos que modifiquen la forma o sustancia del suelo o del subsuelo, a cambio de un precio. En especial se comprende la construcción de presas, acueductos, puentes, edificios, carreteras, puertos, aeropuertos, líneas de transmisión eléctrica y demás obras de infraestructura, así como dragados, sondeos, correcciones de impacto ambiental, inyecciones y perforaciones del subsuelo u otros análogos.
 
 Contrato de seguro: Es aquel por el cual el asegurador responde del daño fortuito que sobrevenga en los bienes muebles o inmuebles asegurados, mediante cierto precio, el cual puede ser fijado libremente por las partes.
 
+Código Civil (Art 1973).
+
 Contrato de arrendamiento: Es aquel en que dos (2) partes se obligan recíprocamente, la una a conceder el goce de una cosa, o a ejecutar una obra o prestar un servicio, y la otra a pagar por este goce, obra o servicio, un precio determinado.
+
+Código Civil (Art 1681 primer párrafo).
 
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada Reglamento de la Ley de Contratación del Estado. (Art. 7, literal k).
 
@@ -361,7 +407,7 @@ Costo histórico: Es el valor total pagado por la adquisición legal de un bien,
 
 (Art. 7); y Manual de Normas y Proced. para el Levant. del Inv. de Bienes Inmuebles Fiscales.
 
-(Cap. 4 numeral 4.5).
+(Cap. 4 numeral 4.5). estatales.
 
 Cuando una institución del Estado se apropia de un bien por una vía diferente al de la compra, tal es el caso de las donaciones, los bienes involucrados deberán ser valuados al costo histórico, obteniendo del mercado de oferta de bienes fungibles iguales o similares, el importe de su adquisición.
 
@@ -399,9 +445,13 @@ Para efecto del presente Manual de la UNAH, se utilizará oficialmente el métod
 
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada Deterioro de inmuebles: Es la pérdida extraordinaria sufrida en la estructura de un bien inmueble, causada por efectos de la naturaleza o causas extraordinarias totalmente diferentes y extrañas a las del desgaste normal por el uso en el servicio general del alojamiento.
 
+Manual de Normas y Proced. para el Levant. del Inv. de Bienes Inmuebles Fiscales. (Cap. 4 numeral 4.9).
+
 Entre las pérdidas extraordinarias por este concepto se pueden ejemplificar, los efectos de las inundaciones, los terremotos, incendios, explosión de bombas o artefactos explosivos, contaminaciones, descuido y abandono de las edificaciones, etc.
 
 Descargo, desincorporación o baja de bienes: Es el retiro físico y registral de un bien estatal de la contabilidad patrimonial y del inventario general de bienes de una Institución Pública, fundamentado en el hecho de que no es útil a los propósitos de producción de servicios públicos de la dependencia que lo invoca, independientemente de su estado físico, de su valor real y en general de sus características individuales.
+
+Manual de Normas y Procedimientos para el Descargo de Bienes Muebles del Estado (Art. 13).
 
 Ley Orgánica de la Policía (Art.
 
@@ -411,11 +461,17 @@ Dirección Nacional de Investigación Criminal: Es el órgano dependiente de la 
 
 Edificios e instalaciones: Toda obra civil cimentada, construida o adherida al suelo dentro del perímetro de un terreno, construida o hecha con esfuerzos del ser humano, tales como: casas, edificios, parqueos, bodegas, almacenes de cualquier tipo, ramplas, aeropuertos, helipuertos, chimeneas, cuartos fríos, morgues, estaciones científicas, y en general cualquier tipo de edificación que es hecha por seres humanos para satisfacer las necesidades de infraestructura estatal, siempre que se hagan o construyan con el ánimo de producir servicios públicos.
 
+Manual de Normas y Proced. para el Levant. del Inv. de Bienes Inmuebles Fiscales. (Cap. 4 numeral 4.3).
+
 Elaboración de bienes: Es la fabricación o producción de un bien mueble, con distintas características a las de sus componentes de origen, en los talleres de la entidad estatal, con la utilización de materiales e insumos adquiridos por ella.
 
 Los bienes muebles elaborados para su incorporación al patrimonio de la entidad no deben estar sujetos a operaciones de venta.
 
+Superintendenci a Nacional de Bienes Estatales del Perú.
+
 Empleado público: Es la persona natural que por disposición de la ley o por nombramiento de la autoridad competente, participa en el ejercicio de funciones públicas o desempeña un cargo o empleo público.
+
+Código Penal Art 393.
 
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada Oficio DGBN-125-2012 del 31 de Enero 2012.
 
@@ -424,6 +480,8 @@ Etiquetado o identificación de bienes: Rotulación permanente mediante placas m
 La etiquetación oficial de bienes, será la que genere el Subsistema de Bienes Nacionales en el ámbito del SIAFI.
 
 Fiscalización: Es la actividad que tiene como objetivo primordial procurar la efectividad, eficiencia y economía en las operaciones y la calidad en los servicios; proteger los recursos públicos, contar cualquier pérdida, despilfarro, uso indebido, irregularidad o acto ilegal y cumplir las leyes, reglamentos y otras normas gubernamentales.
+
+Basado en la ley del TSC.
 
 Normas Técnicas del Subsistema de Admón de Bienes. (Art. 14, numeral 2, literal a).
 
@@ -479,6 +537,8 @@ Normas Técnicas del Subsistema de Admón de Bienes. (Art. 20, numeral 2).
 
 Informe final de inventario: Es el documento que contiene los resultados obtenidos producto de la toma de inventario, en el cual deberá detallarse los bienes en uso institucional, aquellos que no se encuentran en uso en la institución, los bienes prestados a otras dependencias o instituciones que deben ser recuperados, los bienes en proceso de transferencia, los bienes perdidos por cualquier causa, los bienes de procedencia desconocida, además de la relación de los servidores que tienen a su cargo dichos bienes y los nombres de los responsables de la redacción del dicho informe.
 
+Superintendenci a Nacional de Bienes Estatales del Perú.
+
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada Reglamento de la Ley de Contratación del Estado.
 
 (Art.7, literal o).
@@ -496,6 +556,8 @@ Mejora o adición: Comprende las renovaciones, reconstrucciones o ampliaciones q
 Normas Técnicas del Subsistema de Admón de Bienes. (Art. 15, numeral 11).
 
 Mejoras de bienes inmuebles fiscales: Es cualquier inversión que sobre un terreno fiscal se lleva a cabo para crear o aumentar las capacidades de instalación, alojamiento y servicio de la propiedad estatal.
+
+Manual de Normas y Proced. para el Levant. del Inv. de Bienes Inmuebles Fiscales. (Cap. 4 numeral 4.10).
 
 Cuando las mejoras se llevan a cabo sobre o en una obra civil existente, tal mejora necesariamente deberá aumentar la capacidad de producción del inmueble y en los casos que no sea así, deberá asegurarse que el valor del bien ha experimentado un incremento como efecto de la mejora en la calidad de los servicios.
 
@@ -516,6 +578,12 @@ Precio base de referencia: Valoración mínima de oferta que será determinado m
 Reglamento de la Ley de Contratación del Estado. (Art. 7, literal i).
 
 Programación de adquisiciones: Son los requerimientos de compra o adquisición de bienes necesarios para satisfacer las necesidades del servicio, que las unidades administrativas directamente interesadas, deben programar con suficiente anticipación y presentar a la Gerencia Administrativa de las instituciones públicas para su obtención oportuna.
+
+Reglamento de la Ley de Contratación del Estado.
+
+(Art.
+
+79).
 
 Basado en el Reglamento de la Ley de Contratación del Estado.
 
@@ -543,15 +611,19 @@ Normas Técnicas del Subsistema de Admón de Bienes. (Art. 20, numeral 3) Recepc
 
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada Registro de la propiedad inmueble: Comprende los derechos reales constituidos sobre bienes inmuebles, así como los gravámenes y anotaciones preventivas que se constituyan sobre ellos.
 
-Registro de la propiedad mueble: Comprende vehículos y otros, así como los gravámenes y anotaciones preventivas que se constituyan sobre bienes muebles.
+Ley de Propiedad. (Art.
+
+28 Inciso 1) Registro de la propiedad mueble: Comprende vehículos y otros, así como los gravámenes y anotaciones preventivas que se constituyan sobre bienes muebles.
 
 Ley de Propiedad. (Art.
 
 28 Inciso 2) Revalúo de bienes: Es el valor razonable de un bien, en el momento de revalúo, menos la depreciación acumulada y el importe acumulado de las pérdidas por deterioro que haya sufrido. Como consecuencia, la depreciación acumulada de un bien de uso revaluado será re-expresada proporcionalmente al cambio en el importe en libros bruto del activo, de manera que el importe en libros del mismo después del revalúo sea igual a su importe revaluado.
 
-Responsabilidad administrativa: Sanción que recae en el funcionario o empleado público, por la pérdida de un bien, dada su negligencia o dolo, una acción u omisión que contraviene el ordenamiento jurídico-administrativo y las normas que regulan la conducta funcionaria del servidor público.
+Normas Técnicas del Subsistema de Admón de Bienes. (Art. 15, numeral 16) Responsabilidad administrativa: Sanción que recae en el funcionario o empleado público, por la pérdida de un bien, dada su negligencia o dolo, una acción u omisión que contraviene el ordenamiento jurídico-administrativo y las normas que regulan la conducta funcionaria del servidor público.
 
 Basado en el Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 5.1.1).
+
+Basado en el Regl. de la Ley Org. del TSC (Art. 119).
 
 Responsabilidad civil: Es la obligación valuable en dinero, que se deduce a un servidor público o particular, cuando se determina que ha causado al Estado perjuicio económico, por situaciones o preceptos como los siguientes:
 
@@ -583,6 +655,10 @@ Cuando varias personas resultaren responsables del uso indebido también serán 
 
 Incurrirán en responsabilidad, las personas naturales o jurídicas que no siendo servidores públicos, se beneficiaren indebidamente con el uso de los bienes, servicios o recursos del Estado.
 
+Ley Org. del Tribunal Superior de Cuentas (Art.
+
+80).
+
 Ley Org. del Tribunal Superior de Cuentas (Art 75); y su Regl.
 
 (Art 115) Responsabilidad en el manejo de los bienes: Sin perjuicio del registro general de bienes del Estado, el registro, administración y custodia de los bienes nacionales estará a cargo de los titulares de las dependencias o de las personas naturales o jurídicas bajo cuya responsabilidad se encuentren, quienes además tienen las responsabilidades siguientes:
@@ -601,7 +677,7 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada Saneamiento: Acciones té
 
 Superintendenci a Nacional de Bienes Estatales del Perú Servidor público: Cualquier empleado o funcionario del Estado o de sus entidades, incluidos los que han sido seleccionados, nombrados, contratados o electos para desempeñar actividades o funciones en nombre del Estado o al servicio de éste en todos sus niveles jerárquicos.
 
-Ley Org. del Tribunal Superior de Cuentas (Art. 5) Sujetos pasivos: Se refiere a todos los servidores públicos y entidades sujetas a la Ley del TSC, mencionándose entre otros, los siguientes:
+Ley Org. del Tribunal Superior de Cuentas (Art. 2) Ley Org. del Tribunal Superior de Cuentas (Art. 5) Sujetos pasivos: Se refiere a todos los servidores públicos y entidades sujetas a la Ley del TSC, mencionándose entre otros, los siguientes:
 
 a) Servidores públicos que perciban, custodien, administren y dispongan de recursos o bienes del Estado.
 
@@ -615,25 +691,25 @@ e) Las personas públicas no estatales y personas naturales y jurídicas de cual
 
 f) Otros.
 
-Superintendenci a Nacional de Bienes Estatales del Perú Tradición: Es un modo de adquirir el dominio de las cosas, y consiste en la entrega que el dueño hace de ellas a otro, habiendo, por una parte, la facultad e intención de transferir el dominio, y por otra, la capacidad e intención de adquirirlo.
-
-Toma de inventario: Es un proceso que consiste en verificar físicamente los bienes con los que cuenta cada entidad a una fecha dada, con el fin de asegurar su existencia real.
+Superintendenci a Nacional de Bienes Estatales del Perú Toma de inventario: Es un proceso que consiste en verificar físicamente los bienes con los que cuenta cada entidad a una fecha dada, con el fin de asegurar su existencia real.
 
 Código Civil (Art 697, 698 y 713).
 
-CUERPO DEL DOCUMENTO Documento o Base Legal Consultada Ley Org. del Tribunal Superior de Cuentas (Art. 2) Valor de reposición o de responsabilización: Es el valor monetario que un servidor público tiene que enterar a las cuentas bancarias de la Tesorería General de la República o de la TG, según corresponda, por la pérdida con responsabilidad sobre un bien del Estado. El valor de reposición es el valor de mercado u opcionalmente la reposición por otro u otros bienes nuevos de igual o mejor calidad, con su respectiva factura de compra a nombre de la Institución que sufrió la pérdida, debiendo la Unidad Local de Administración de Bienes, incorporarlos a su Inventario, en el Sistema de Bienes Nacionales.
+Tradición: Es un modo de adquirir el dominio de las cosas, y consiste en la entrega que el dueño hace de ellas a otro, habiendo, por una parte, la facultad e intención de transferir el dominio, y por otra, la capacidad e intención de adquirirlo.
 
-Transparencia: Gestión clara, veraz y objetiva por medio de la ejecución y desarrollo de sistemas de control, fiscalización, probidad y ética, promoviendo la participación ciudadana.
+CUERPO DEL DOCUMENTO Documento o Base Legal Consultada Ley Org. del Tribunal Superior de Cuentas (Art. 2) Transparencia: Gestión clara, veraz y objetiva por medio de la ejecución y desarrollo de sistemas de control, fiscalización, probidad y ética, promoviendo la participación ciudadana.
+
+Valor de reposición o de responsabilización: Es el valor monetario que un servidor público tiene que enterar a las cuentas bancarias de la Tesorería General de la República o de la TG, según corresponda, por la pérdida con responsabilidad sobre un bien del Estado. El valor de reposición es el valor de mercado u opcionalmente la reposición por otro u otros bienes nuevos de igual o mejor calidad, con su respectiva factura de compra a nombre de la Institución que sufrió la pérdida, debiendo la Unidad Local de Administración de Bienes, incorporarlos a su Inventario, en el Sistema de Bienes Nacionales.
 
 Basado en el Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Incisos 4.2 y 8.1).
 
 Valor justo o razonable: Monto por el cual se puede cambiar un activo, como resultado de un acuerdo de voluntades entre las partes, dentro del marco de una transacción libre.
 
-Normas Técnicas del Subsistema de Admón de Bienes. (Art. 15, numeral 10) Valor residual: Monto estimado que la entidad podría recuperar si decidiera vender el bien, después de deducir los costos de disposición esperados, para efectos del presente Manual será del uno por ciento (1%) del valor histórico.
+Normas Técnicas del Subsistema de Admón de Bienes. (Art. 15, numeral 10) Normas Técnicas del Subsistema de Admón de Bienes. (Art. 15, numeral 22); y Catálogo de Bienes y su Vida Útil.
 
-Normas Técnicas del Subsistema de Admón de Bienes. (Art. 15, numeral 22); y Catálogo de Bienes y su Vida Útil.
+Valor residual: Monto estimado que la entidad podría recuperar si decidiera vender el bien, después de deducir los costos de disposición esperados, para efectos del presente Manual será del uno por ciento (1%) del valor histórico.
 
-Valuación o valorización: Es una operación técnico, administrativa y contable, que consiste en fijar técnicamente el valor monetario que corresponde a determinados bienes patrimoniales, que por razones de excepción, no cuentan con los documentos probatorios o que, de existir éstos, resulta imposible obtenerlos.
+Superintendenci a Nacional de Bienes Estatales del Perú Valuación o valorización: Es una operación técnico, administrativa y contable, que consiste en fijar técnicamente el valor monetario que corresponde a determinados bienes patrimoniales, que por razones de excepción, no cuentan con los documentos probatorios o que, de existir éstos, resulta imposible obtenerlos.
 
 Valuación de los inmuebles: Es el valor del terreno fiscal sin considerar el valor de la obra civil (edificios, instalaciones y adherencias), con fundamento científico en que los terrenos generalmente no sufren desgaste por su uso, en consecuencia no se deprecian, en cambio la obra civil sí sufre depreciación.
 
@@ -671,19 +747,25 @@ DGBN-
 
 \2) Los bienes intangibles o cosas incorporales: derechos como títulos valores (cheques, pagaré, letras de cambio, bonos), créditos, servidumbres activas, aplicaciones informáticas (software, licencias), derechos de autor y otros.
 
+Código Civil (Art 599) y otros.
+
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 \1) Bienes de consumo: los elementos que no tienen carácter devolutivo porque se consumen en su primer uso, o que debido a su uso frecuente generan un desgaste acelerado, duran menos de un año o que al aplicarlos a otros, se extinguen o desaparecen, tales como la papelería, tintas, cintas para máquina, alimentos, medicamentos, etc.
 
-\2) Material bibliográfico, revistas y otras publicaciones, que son objeto de registro e inventario de las bibliotecas. Estos bienes se excluyen de ser normados por el Manual, pero siempre estarían considerados dentro del inventario físico levantado por la UNAH, aquellos tipos de materiales didácticos como libros y colecciones.
+\3) 2) Material bibliográfico, revistas y otras publicaciones, que son objeto de registro e inventario de las bibliotecas. Estos bienes se excluyen de ser normados por el Manual, pero siempre estarían considerados dentro del inventario físico levantado por la UNAH, aquellos tipos de materiales didácticos como libros y colecciones.
+
+\4) Oficio DGBN- 125-2012 del 31 de Enero 2012.
 
 \3) Semovientes (Ganado vacuno, porcino, bovino, aviar, etc.). Estos bienes se excluyen de ser normados por el Manual, pero siempre estarían considerados dentro del inventario físico levantado por la UNAH.
 
+\5) Oficio DGBN- 125-2012 del 31 de Enero 2012.
+
 \4) Maderas en pie (madera de color, pino, caoba, etc.).
 
-\5) Otros bienes biológicos utilizados en investigación (banco de germoplasma, mariposario, Etc.).
+\6) 5) Otros bienes biológicos utilizados en investigación (banco de germoplasma, mariposario, Etc.).
 
-TÍTULO II.
+\7) TÍTULO II.
 
 LA RESPONSABILIDAD EN EL MANEJO DE LOS BIENES MUEBLES E INMUEBLES DE LA UNAH
 
@@ -694,6 +776,8 @@ DE LA RESPONSABILIDAD EN GENERAL
 #### Artículo 7
 
 ARTÍCULO 7. Son obligaciones de la UNAH, proporcionar oportunamente a los funcionarios y empleados, los bienes necesarios para ejecutar el trabajo convenido, los cuales serán de buena calidad y se repondrán tan pronto como dejen de ser eficientes.
+
+Basado en el Código del Trabajo (Art. 95, numeral 3).
 
 Basado en el Código del Trabajo (Art. 97, numeral 6).
 
@@ -727,15 +811,21 @@ Ley Org. de la UNAH (Art.15 numeral 21).
 
 2. Instruir a la CCG sobre la realización del inventario general del patrimonio de la UNAH y realizar investigación pormenorizada del uso que han hecho los organismos o unidades de la Universidad, corroborando si son los que la Ley y sus reglamentos han autorizado su manejo, en caso contrario deducir las responsabilidades consiguientes.
 
+Reglamento de la JDU (Art. 13, literal n).
+
 3. Recibir, conocer y resolver sobre los informes de rendición de cuentas, incluyendo los relacionados con el inventario y uso de bienes del patrimonio de la UNAH, que presente la CCG, la UAI y otras instancias.
 
+Ley Org. de la UNAH (Art.15 numeral 11 y 49 numeral 7).
+
 4. Solicitar de inmediato, la intervención del MP, la PGR y otras autoridades estatales, cuando considere que existen indicios de la comisión de algún delito, incluyendo los relacionados con los bienes de la UNAH.
+
+Ley Org. de la UNAH (Art.15 numeral 13).
 
 5. Aprobar mediante Resolución el inventario de bienes sujetos a descargo por diferentes causas.
 
 Basado en el Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 4.1).
 
-6. Negociar, en coordinación con la Rectoría, los compromisos financieros que contraiga la UNAH
+6. Negociar, en coordinación con la Rectoría, los compromisos financieros que contraiga la UNAH Ley Org. de la UNAH (Art.15 numeral 19).
 
 \2) Son responsabilidades de la Rectoría:
 
@@ -747,9 +837,13 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 1. Por medio de sus dependencias responsabilizarse por el registro, administración y custodia, de los bienes de la UNAH y delegarla en las personas bajo cuya responsabilidad se encuentren.
 
+2. Basado en la Ley Org. del TSC (Art.75)
+
 2. Recibir, conocer y resolver sobre los informes relacionados con el inventario y uso de bienes del patrimonio de la UNAH, que presente el DI, la CCG u otra Unidad.
 
-3. Crear las condiciones necesarias para que los bienes fiscales se mantengan en las mejores posibilidades de prestar servicios públicos, asegurando su correcta identificación, legalización, utilización, mantenimiento, registro, asignación y reasignación. Estas y otras actividades relacionadas con ese orden, podrán ser delegadas en las instancias técnicas y administrativas, sin ningún menoscabo en su responsabilidad.
+3. 3. Crear las condiciones necesarias para que los bienes fiscales se mantengan en las mejores posibilidades de prestar servicios públicos, asegurando su correcta identificación, legalización, utilización, mantenimiento, registro, asignación y reasignación. Estas y otras actividades relacionadas con ese orden, podrán ser delegadas en las instancias técnicas y administrativas, sin ningún menoscabo en su responsabilidad.
+
+4. Manual de Normas y Proced. para el Levant. del Inv. de Bienes Inmuebles Fiscales. (Cap. 4 numeral 4.12)
 
 4. Autorizar y remitir las solicitudes de descargo de bienes a la DGBN, firmando y sellando en cada una de sus hojas el Formato de Solicitud de Descargo.
 
@@ -759,7 +853,7 @@ Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art.
 
 5. Autorizar las donaciones de bienes que reciba la UNAH, las cuales también deberán contar con la autorización de la DGBN.
 
-Oficio
+5. Oficio
 
 DGBN-
 
@@ -767,9 +861,11 @@ DGBN-
 
 1. Ejercer la potestad disciplinaria y sancionadora respecto a las infracciones al presente Manual.
 
+6. 7.
+
 \1) Son responsabilidades de la CCG, las siguientes:
 
-1. Inventariar el patrimonio de la UNAH y rendir cuentas sobre su uso a la JDU.
+\3) 1. Inventariar el patrimonio de la UNAH y rendir cuentas sobre su uso a la JDU.
 
 Ley Org. de la UNAH (Art. 49 numeral 7)
 
@@ -779,21 +875,41 @@ Basado en Ley Org. del TSC (Art. 74 numeral 1).
 
 3. Advertir a los funcionarios y empleados sobre los riesgos y responsabilidades en que pueden incurrir por decisiones adoptadas en cualquier proceso relacionado con el patrimonio de la UNAH.
 
+Basado en el Art. 52 de la Ley org. UNAH.
+
 4. Proponer a la JDU mecanismos para garantizar la correcta aplicación de los procesos de contratación, adquisición asignación y uso de los recursos materiales, equipamiento, infraestructura y bienes, así como otras orientaciones para lograr la transparencia y eficiencia en el uso de los recursos institucionales.
+
+Regl. Reformado de la CCG (Art.
+
+7 incisos i y k).
 
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 1. Conocer y dictaminar, en su caso, sobre las solicitudes de la Rectoría que tengan por objeto la transferencia de activos fijos o el descargo del inventario de bienes patrimoniales, dando respuestas inmediatas, sin dilaciones de ninguna naturaleza.
 
+5. Regl. Reformado de la CCG (Art.
+
+7, inciso l).
+
 2. Emitir opinión razonada acerca de las propuestas que presente la Rectoría ante la JDU, que se relacionen con el otorgamiento de concesiones, autorizaciones y permisos para explotar el patrimonio universitario y su incremento.
+
+6. Regl. Reformado de la CCG (Art.
+
+7, inciso n).
 
 3. Dar cuenta de inmediato a la Rectoría, de situaciones de riesgo para las finanzas y el patrimonio de la UNAH, para él solo efecto de que ésta proceda a salvaguardar los intereses universitarios.
 
+7. Regl. Reformado de la CCG (Art.
+
+7, inciso o).
+
 4. Participar en las acciones que aseguren que los bienes se registren, administren y custodien, con principios de economía, eficiencia, eficacia, equidad, transparencia, rendición de cuentas y responsabilidad.
+
+8. Regl. de la CCG (Art. 6).
 
 5. Contribuir a proteger los recursos de la UNAH contra cualquier pérdida, despilfarro, uso indebido, irregularidad o acto ilegal.
 
-Ley Org. del TSC (Art. 46 numeral 2).
+9. Ley Org. del TSC (Art. 46 numeral 2).
 
 6. Participar como observadores en los Comités de Licitaciones y Obras Públicas.
 
@@ -801,25 +917,41 @@ Regl. de Org. y Func. de la CCG (Funciones de los Comisionados, literal f)
 
 7. Emitir Resoluciones para recomendar a la JDU, el inventario de bienes sujetos a descargo.
 
+10. 11.
+
 \1) Son responsabilidades de la UAI:
 
-1. Vigilar el cumplimiento de las disposiciones dictadas por el TSC, en relación a las cauciones y otras disposiciones relacionadas con bienes.
+\4) 1. Vigilar el cumplimiento de las disposiciones dictadas por el TSC, en relación a las cauciones y otras disposiciones relacionadas con bienes.
 
 Basado en la Ley Org. del TSC (Art. 97).
 
 2. Efectuar el control posterior parcial o total y/o exámenes especiales con respecto a la realización de proyectos de construcción, suministro de bienes y servicios que comprometan los recursos de la UNAH, empleando las técnicas necesarias para lograr el cumplimiento de cada una de sus fases.
 
+Basado en el Regl. de la Ley Org. del
+
+TSC
+
+(Art. 74 numeral 4).
+
 3. Comunicar a la Rectoría, los hechos descubiertos que puedan generar responsabilidades administrativas por el uso y manejo de bienes, para que en el término de 30 días dicte las medidas correctivas que correspondan, dándole seguimiento a las decisiones adoptadas; y en el caso de que no se apliquen medidas, comunicarlo al TSC en un plazo máximo de 15 días.
 
+Basado en la Ley Org. del TSC (Art. 50) y su Regl. (Art.
+
+61).
+
 4. Comunicar al TSC, los hechos con indicios de responsabilidad civil o penal relacionados con bienes, quien a su vez lo comunicará a la PGR y al MP respectivamente para las acciones correspondientes.
+
+Basado en la Ley Org. del TSC (Art. 50) y su Regl. (Art. 61 y 62).
 
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 1. Participar en la promoción entre los funcionarios y empleados de la Institución de una cultura de respeto y cumplimiento de las normas y procedimientos de control, como medio para lograr las metas y objetivos en forma económica, eficaz, eficiente y equitativa.
 
+5. Basado en el Regl. de la Ley Org. del TSC (Art. 73 literal e).
+
 \1) Son responsabilidades de la Oficina del Abogado General:
 
-1. Asegurar que en cada Acuerdo o Contrato de nombramiento de personal permanente o temporal, se incluya una cláusula relativa a la responsabilidad del funcionario o empleado, por el uso y custodia de los bienes que la Institución entrega para la ejecución de sus labores.
+\5) 1. Asegurar que en cada Acuerdo o Contrato de nombramiento de personal permanente o temporal, se incluya una cláusula relativa a la responsabilidad del funcionario o empleado, por el uso y custodia de los bienes que la Institución entrega para la ejecución de sus labores.
 
 2. Conocer y resolver las controversias judiciales, notificaciones y anomalías respecto a la posesión o propiedad de los bienes muebles e inmuebles de la UNAH.
 
@@ -833,7 +965,7 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 \2) Son responsabilidades de la SEAF:
 
-1. Administrar los bienes muebles e inmuebles de la UNAH, en coordinación con la DGBN.
+\6) 1. Administrar los bienes muebles e inmuebles de la UNAH, en coordinación con la DGBN.
 
 Ley de Creación de la
 
@@ -851,25 +983,39 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 1. Instruir el recuento físico periódico de bienes de uso de la UNAH, a fin de establecer con exactitud la existencia de bienes en operación, inservibles, en desuso, sustraída, siniestrada o en poder de terceros. Identificar a tiempo las fallas, faltantes, sobrantes y realizar las correcciones o ajustes pertinentes, estableciendo oportunamente responsabilidades por el mal uso, negligencia y descuido o sustracción.
 
+3. Normas Técnicas del Subsistema de Administración de Bienes Nacionales.
+
+(Art. 9, numeral 3).
+
 2. Programar con suficiente anticipación, en coordinación con las unidades requirentes, la adquisición de bienes necesarios para satisfacer las necesidades de la Institución, asegurando que se incluyan anualmente en el POAPresupuesto de la UNAH.
 
 Basado en el Regl. de la Ley de Contratación del Estado (Art. 79, 80 y 81).
 
 3. Exigir a los proveedores, la entrega total de los bienes o suministros que haya comprado la UNAH, en forma previa a la cancelación de su valor, salvo las excepciones legales.
 
+4. 5.
+
+Basado en el Regl. de la Ley Org. del TSC (Art. 119 numeral 6).
+
 4. Evitar la compra de maquinaria y equipo usado, así como, las compras a abastecedores únicos.
+
+6. Ley de Contratación del Estado (Art. 84).
 
 5. Brindar instrucciones para que se informe al DI, de todas las adquisiciones de bienes de la UNAH, para asegurar que el inventario se mantenga debidamente actualizado.
 
-6. Elaborar y ejecutar planes de mantenimiento y conservación de los bienes.
+7. 6. Elaborar y ejecutar planes de mantenimiento y conservación de los bienes.
 
-7. Emitir Oficio de Dictamen de Responsabilización o No por la pérdida de bienes fiscales, tipo de responsabilidad y demás aspectos vinculados a la Declaratoria de la Pérdida, con base en la documentación de soporte preparada por el DI y la evidencia que sustenta los hechos.
+8. 7. Emitir Oficio de Dictamen de Responsabilización o No por la pérdida de bienes fiscales, tipo de responsabilidad y demás aspectos vinculados a la Declaratoria de la Pérdida, con base en la documentación de soporte preparada por el DI y la evidencia que sustenta los hechos.
 
 Basado en el Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 3.2).
 
 8. Firmar y sellar los Formularios de Responsabilización por la pérdida de bienes. Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 6.3).
 
 9. Notificar y exigir al funcionario o empleado responsabilizado por la pérdida de un bien, que deposite en las cuentas bancarias de la TG el valor de mercado para reponer el bien perdido o la reposición por otro u otros bienes nuevos de igual o mejor calidad, con su respectiva factura de compra a nombre de la UNAH.
+
+9. 10.
+
+11. Basado en el Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 4.2, 6.1, 8.1 y 8.4).
 
 En los casos en que el imputado no quiera pagar el costo del bien perdido, notificará a la SEDP y la TG para que no se le entregue ningún pago por cualquier concepto, en tanto no obtenga y presente la Solvencia por el Manejo de Bienes en aplicación del Artículo 372 del Código del Trabajo.
 
@@ -905,21 +1051,27 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 1. Verificar que en cada Acuerdo o Contrato de nombramiento de personal permanente o temporal, se incluya una cláusula relativa a la responsabilidad del funcionario o empleado, por el uso y custodia de los bienes que la UNAH le entrega para la ejecución de sus labores.
 
+2. Basado en el Código del Trabajo (Art. 95, numeral 3 y 97 numeral 6).
+
 2. Asegurar que los funcionarios y empleados sujetos a rendir caución por la administración de bienes o recursos públicos, tomen posesión de su cargo, hasta después de haber confirmado el cumplimiento de este requisito.
 
 Basado en la Ley Org. del TSC (art. 97); y Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 9.5).
 
 3. Exigir al personal permanente o temporal, como requisito previo a concluir las acciones de traslado, permiso, renuncia, cesantías y trámite de pago de prestaciones o derechos, que presenten el Dictamen o Constancia de la Solvencia de Bienes emitida por el DI.
 
-Basado en el Código del Trabajo (Art. 95, numeral 3 y 97 numeral 6) y;
+3. Basado en el Código del Trabajo (Art. 95, numeral 3 y 97 numeral 6) y;
 
 Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 8.1).
 
 4. Asegurar que no se entregue ningún pago, por cualquier concepto a favor del funcionario o empleado que resulte imputado en Pérdidas Con Responsabilidad de Bienes, mientras no obtenga y presente la Solvencia por el Manejo de Bienes o haya restaurado o pagado el importe correspondiente (Artículo 372 del Código del Trabajo).
 
+4. 5.
+
+Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 8.1).
+
 \1) Son responsabilidades del DI:
 
-1. Realizar el recuento físico periódico de bienes de uso de la UNAH, a fin de establecer con exactitud la existencia de bienes en operación, inservibles, en desuso, sustraída, siniestrada o en poder de terceros.
+\9) 1. Realizar el recuento físico periódico de bienes de uso de la UNAH, a fin de establecer con exactitud la existencia de bienes en operación, inservibles, en desuso, sustraída, siniestrada o en poder de terceros.
 
 Identificar a tiempo las fallas, faltantes, sobrantes y proponer las recomendaciones necesarias sobre su uso, mantenimiento, salvaguarda, transferencia, descargo u otros.
 
@@ -975,7 +1127,11 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada Basado en la Resolución 
 
 1. Etiquetar o rotular los bienes, utilizando el Catálogo de Bienes de Depreciación y su Vida Útil, a fin de que los registros guarden compatibilidad con el Sistema de Administración de Bienes Nacionales de la DGBN.
 
-11. 3. No inventariar bienes cuya procedencia legal no pueda ser acreditada, excepto aquellas donaciones autorizadas por la Rectoría y la DGBN y los que se obtengan producto de bonificaciones, descuentos, donaciones que realizan los estudiantes en compensación de las 40 horas u otras, en cuyo caso se acreditará su procedencia mediante documentación pertinente extendida por los proveedores o donantes.
+10. 11.
+
+3. No inventariar bienes cuya procedencia legal no pueda ser acreditada, excepto aquellas donaciones autorizadas por la Rectoría y la DGBN y los que se obtengan producto de bonificaciones, descuentos, donaciones que realizan los estudiantes en compensación de las 40 horas u otras, en cuyo caso se acreditará su procedencia mediante documentación pertinente extendida por los proveedores o donantes.
+
+12. Oficio DGBN-125-2012 del 31 de Enero 2012.
 
 4. Coordinar permanentemente con el Departamento de Contabilidad, las operaciones de actualización de registros de inventarios, a fin de actualizar las bases de datos y registros contables correspondientes.
 
@@ -983,9 +1139,11 @@ Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 9.8).
 
 5. Participar en la recepción y asignación de los bienes adquiridos por licitación pública o privada, contratación directa, cotización, permuta, donación, descargo u otra forma de adquisición que modifique el patrimonio de la institución.
 
+13. 14.
+
 6. Identificar la cantidad de bienes en operación, tránsito, arrendamiento, almacenamiento, mantenimiento, obsoletos, inservibles, sustraídos, siniestrados y en poder de terceros.
 
-Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art.
+15. Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art.
 
 \19) 8. Almacenar y custodiar temporalmente los bienes sujetos a descargo.
 
@@ -995,7 +1153,9 @@ Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art.
 
 7. Levantar el inventario de los bienes a descargar, verificando los requisitos legales y administrativos, e inspeccionando en el campo, con el auxilio de técnicos competentes de las mismas u otras Unidades, que el descargo del bien procede.
 
-17. Basado en la Ley de creación de la
+16. 17.
+
+Basado en la Ley de creación de la
 
 DGBN
 
@@ -1003,17 +1163,21 @@ DGBN
 
 \2) 10. Generar información para realizar correcciones y ajustes, para que las unidades competentes establezcan responsabilidades por mal uso, negligencia, descuido o sustracción de bienes.
 
+18. 19.
+
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 1. Mantener comunicación, brindar seguimiento y asesoría a los Administradores o personas designadas por las distintas unidades académicas y administrativas de la UNAH, para la salvaguarda de bienes muebles e inmuebles de uso de la Institución.
 
-2. Emitir constancias o solvencias de cada uno de los funcionarios o empleados al momento de su retiro por razones de traslado, permiso, cesantía, jubilación o pensión u otro caso que lo amerite.
+20. 2. Emitir constancias o solvencias de cada uno de los funcionarios o empleados al momento de su retiro por razones de traslado, permiso, cesantía, jubilación o pensión u otro caso que lo amerite.
 
-3. Asegurarse de que la SEDP y demás autoridades relacionadas, estén debidamente informadas acerca de las responsabilidades contra funcionarios y empleados de la UNAH para evitar que se evada la misma.
+21. 3. Asegurarse de que la SEDP y demás autoridades relacionadas, estén debidamente informadas acerca de las responsabilidades contra funcionarios y empleados de la UNAH para evitar que se evada la misma.
 
 Basado en el Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 9.9).
 
 4. Emitir los informes que en materia de bienes corresponde a solicitud de la SEAF, CCG, UAI, u otros entes gubernamentales como TSC, DGBN, CGR según se solicite de forma periódica o eventual.
+
+22. 23.
 
 5. Mantener en sus archivos, los expedientes de las desincorporaciones por pérdidas y llevar a cabo las acciones necesarias a fin de actualizar los registros de inventario correspondientes, utilizando para tal fin el formulario de reporte de movimientos del Inventario General de Bienes.
 
@@ -1021,15 +1185,25 @@ Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 5.1.2).
 
 6. Mantener actualizado el inventario de leyes, normas, procedimientos, manuales, formatos y documentos que emitan las entidades estatales competentes en materia de bienes, a fin de incorporar los ajustes dentro del quehacer de la UNAH.
 
+24. 25.
+
 7. Preparar los informes técnicos que requiera la SEAF, para la contratación de pólizas para el aseguramiento de los bienes que más convenga a la Institución.
 
-\1) Son responsabilidades del Departamento de Contabilidad:
+26. 1) Son responsabilidades del Departamento de Contabilidad:
 
-1. Coordinar permanentemente con el DI, las operaciones de actualización de registros de inventarios, a fin de actualizar las bases de datos y registros contables correspondientes, para que los estados financieros revelen en forma fidedigna la realidad económica, financiera y patrimonial de la UNAH.
+\10) 1. Coordinar permanentemente con el DI, las operaciones de actualización de registros de inventarios, a fin de actualizar las bases de datos y registros contables correspondientes, para que los estados financieros revelen en forma fidedigna la realidad económica, financiera y patrimonial de la UNAH.
+
+Basado en el Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 9.8).
 
 \2) Son responsabilidades de la SEAPI:
 
-1. Informar previamente a la DGBN, sobre todas las contrataciones de obras o actos que impliquen el inicio de obras por administración o por contrato, a efecto de certificar en la actualización correspondiente, la propiedad estatal del inmueble donde se ejecutará la obra, sus límites, dimensiones y anotaciones catastrales del mismo.
+\11) 1. Informar previamente a la DGBN, sobre todas las contrataciones de obras o actos que impliquen el inicio de obras por administración o por contrato, a efecto de certificar en la actualización correspondiente, la propiedad estatal del inmueble donde se ejecutará la obra, sus límites, dimensiones y anotaciones catastrales del mismo.
+
+Ley de creación de la
+
+DGBN
+
+(Art. 9).
 
 CUERPO DEL DOCUMENTO Documento o Base
 
@@ -1067,29 +1241,33 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 1. Informar inmediatamente y proporcionar al DI, sobre cada adquisición de bienes de uso que realicen, independientemente del procedimiento utilizado, con los detalles que se considere pertinente.
 
-2. Informar al DI, sobre cualquier reposición que el proveedor en cumplimiento a garantías u otra razón justificada realice, adjuntando copia de la información de soporte.
+6. 2. Informar al DI, sobre cualquier reposición que el proveedor en cumplimiento a garantías u otra razón justificada realice, adjuntando copia de la información de soporte.
 
-3. Informar y gestionar ante el DI, sobre la existencia de bienes, que por razones operativas, técnicas o legales deben descargarse, por no ser necesarios para cumplir con su trabajo.
+7. 3. Informar y gestionar ante el DI, sobre la existencia de bienes, que por razones operativas, técnicas o legales deben descargarse, por no ser necesarios para cumplir con su trabajo.
 
-Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 16)
+8. Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 16)
 
 4. Revisar periódicamente si cuenta con las cantidades y tipos de bienes, activos e infraestructura que necesita para alcanzar mayores niveles de eficiencia y producción de servicios, al menor costo posible. Cuando determine que dispone de bienes no útiles o existan posibilidades de ser reemplazados por otros más modernos, nuevos o económicos, deberán solicitar el descargo respectivo del inventario de bienes asignado.
 
-5. Informar al DI en tiempo y forma de la asignación, reasignación y traslado de bienes que realicen. En el caso de los centros regionales que no cuenten con unidad local de bienes, los funcionarios o empleados comunicarán al administrador del centro, quien documentará temporalmente la acción y comunicará al DI.
+9. Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art.
 
-6. Comunicar al DI de las diferentes asignaciones de bienes por efectos de la implementación de turnos laborales en aquellos lugares como ser: laboratorios, salas de estudio, de conferencias o de proyección, cubículos de catedráticos, aulas de clases, centros de investigación u hospitalarios, bibliotecas, etc. En este ámbito todos los usuarios deberán acreditar su responsabilidad documentalmente.
+\19) 5. Informar al DI en tiempo y forma de la asignación, reasignación y traslado de bienes que realicen. En el caso de los centros regionales que no cuenten con unidad local de bienes, los funcionarios o empleados comunicarán al administrador del centro, quien documentará temporalmente la acción y comunicará al DI.
 
-7. Informar de forma inmediata al DI de cualquier robo, faltante no justificado, daño involuntario o con intención que atente contra los bienes de la institución. En estos casos también se informará a las autoridades de la UNAH, entes contralores del Estado y DNIC.
+10. 6. Comunicar al DI de las diferentes asignaciones de bienes por efectos de la implementación de turnos laborales en aquellos lugares como ser: laboratorios, salas de estudio, de conferencias o de proyección, cubículos de catedráticos, aulas de clases, centros de investigación u hospitalarios, bibliotecas, etc. En este ámbito todos los usuarios deberán acreditar su responsabilidad documentalmente.
 
-8. Comunicar inmediatamente a la Oficina del Abogado General, cualquier anomalía respecto de la posesión o propiedad de los inmuebles universitarios.
+11. 7. Informar de forma inmediata al DI de cualquier robo, faltante no justificado, daño involuntario o con intención que atente contra los bienes de la institución. En estos casos también se informará a las autoridades de la UNAH, entes contralores del Estado y DNIC.
 
-CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
+12. 8. Comunicar inmediatamente a la Oficina del Abogado General, cualquier anomalía respecto de la posesión o propiedad de los inmuebles universitarios.
+
+13. CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 1. Elaborar manuales o mantener los catálogos de proveedores, a fin de asegurar el adecuado uso y mantenimiento de los bienes.
 
-\1) Son responsabilidades de los funcionarios y empleados, permanentes o temporales:
+14. 1) Son responsabilidades de los funcionarios y empleados, permanentes o temporales:
 
-1. Restituir a la UNAH y conservar en buen estado los bienes que les hayan dado para el trabajo, no incurriendo en responsabilidad si el deterioro se originó por el uso natural, por caso fortuito, fuerza mayor, por mala calidad o defectuosa construcción de los mismos.
+\13) 1. Restituir a la UNAH y conservar en buen estado los bienes que les hayan dado para el trabajo, no incurriendo en responsabilidad si el deterioro se originó por el uso natural, por caso fortuito, fuerza mayor, por mala calidad o defectuosa construcción de los mismos.
+
+Basado en el Código del Trabajo (Art. 97 numeral 6), 98 numeral 4) y 7), 112 literal d)
 
 2. Abstenerse de sustraer útiles de trabajo, materias primas o productos elaborados, para uso distinto al cargo desempeñado.
 
@@ -1102,6 +1280,8 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 Basado en el Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 9.11).
 
 6. Rendir las cauciones que conforme a ley correspondan, cuando administre bienes o recursos de la UNAH.
+
+Ley Org. del TSC (Art. 97)
 
 7. Velar porque los identificativos, etiquetas y placas que indiquen el número de inventario de cada bien, no sean sujetas de daños o se desvinculen del bien, en cuyo caso deberá informarse al DI.
 
@@ -1117,15 +1297,17 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 1. Proporcionar información personal pertinente para el registro correspondiente como ser el nombre completo, número de identidad, número de empleado, cargo, categoría u otros datos que se consideren oportunos a la función inherente del manejo y control de bienes.
 
-2. Abstenerse de participar en actividades, orientadas a legitimar ingresos o activos provenientes de actividades ilícitas o carentes de fundamento o soporte económico o legal para su posesión.
+10. 2. Abstenerse de participar en actividades, orientadas a legitimar ingresos o activos provenientes de actividades ilícitas o carentes de fundamento o soporte económico o legal para su posesión.
 
-Basado en la Ley Contra el Delito de Lavado de Activos (Art. 2 numeral 9; 3 y 4).
+11. Basado en la Ley Contra el Delito de Lavado de Activos (Art. 2 numeral 9; 3 y 4).
 
 3. Responder en el término de 10 días hábiles, los requerimientos formales del DI, para dar cuenta sobre los bienes que le fueron asignados; caso contrario será declarado moroso con la hacienda pública, a través de notificación escrita de la SEAF.
 
+12. Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 9.4).
+
 \1) Son responsabilidades de los Estudiantes y Asociaciones Estudiantiles y de los Usuarios:
 
-1. Conservar, respetar y cuidar el patrimonio de la UNAH, absteniéndose en todo momento de destruir, inutilizar o sustraer sus bienes.
+\14) 1. Conservar, respetar y cuidar el patrimonio de la UNAH, absteniéndose en todo momento de destruir, inutilizar o sustraer sus bienes.
 
 Reglamento de los Estudiantes de la UNAH (Art. 8 literal e).
 
@@ -1134,6 +1316,8 @@ Reglamento de los Estudiantes de la UNAH (Art. 8 literal e).
 Reglamento de los Estudiantes de la UNAH (Art. 8 literal l).
 
 3. Abstenerse de incitar o cometer actos de violencia o intimidación en contra de los miembros de la comunidad universitaria, de las instalaciones físicas o contra personas ajenas a ellas, desde o dentro de los recintos universitarios y cualquier otra conducta violenta que produzca alteración y el normal desenvolvimiento de sus actividades académicas.
+
+Reglamento de los Estudiantes de la UNAH (Art. 9 literal a).
 
 4. Evitar causar daños materiales en los bienes de la UNAH o de terceras personas, sin perjuicio del pago de las reparaciones correspondientes.
 
@@ -1181,7 +1365,7 @@ CRITERIOS PARA EL LEVANTAMIENTO DEL INVENTARIO DE BIENES MUEBLES E INMUEBLES
 
 ARTÍCULO 12. Los criterios generales para el levantamiento del inventario de bienes muebles e inmuebles de uso de la UNAH, son los siguientes:
 
-CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
+Varios documentos CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 \1) El enfoque del levantamiento del inventario, será la verificación física de los bienes, considerando los siguientes aspectos:
 
@@ -1243,29 +1427,33 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 \1) La valoración de los bienes deberá especificarse en moneda nacional; por lo que deberá especificarse en los casos que corresponda la tasa de cambio utilizada para este propósito, por el BCH en el momento de la operación.
 
+\12) 12)
+
 \2) Los bienes en cuya documentación de propiedad no se sustente su valor, deben ser valorizados a través de la Comisión de Avalúo, cuya integración deberá solicitarse a la DGBN, por el DI a través de la SEAF.
 
-\3) A los bienes adquiridos a través de convenios de préstamo o donación, para usufructo de la Institución y que por mandato del órgano financiador o del responsable temporal del bien deben ser inventariados, se les asignará registro temporal de inventario, diferente al utilizado en los bienes propiedad de la UNAH, incluyendo aquellos cuyo valor sea inferior a Lps. 300.00 hasta que se formalice, en los casos que proceda, el traspaso definitivo a favor de la Institución, mediante la acreditación del documento de traspaso o propiedad.
+\13) 3) A los bienes adquiridos a través de convenios de préstamo o donación, para usufructo de la Institución y que por mandato del órgano financiador o del responsable temporal del bien deben ser inventariados, se les asignará registro temporal de inventario, diferente al utilizado en los bienes propiedad de la UNAH, incluyendo aquellos cuyo valor sea inferior a Lps. 300.00 hasta que se formalice, en los casos que proceda, el traspaso definitivo a favor de la Institución, mediante la acreditación del documento de traspaso o propiedad.
 
-El cuidado, control, manejo, mantenimiento de dichos bienes será responsabilidad de las unidades autorizadas, según lo establecido en las cláusulas contractuales que establezcan los convenios respectivos.
+\14) El cuidado, control, manejo, mantenimiento de dichos bienes será responsabilidad de las unidades autorizadas, según lo establecido en las cláusulas contractuales que establezcan los convenios respectivos.
 
 \4) Cada uno de los bienes inventariados, tendrá una etiqueta o identificación permanente que los diferencie de cualquier otro bien.
 
-\5) La identificación y clasificación de bienes, deberá efectuarse utilizando el Catálogo de Bienes de la CGR, a fin de que los registros guarden compatibilidad con el SIAFI.
+\15) 5) La identificación y clasificación de bienes, deberá efectuarse utilizando el Catálogo de Bienes de la CGR, a fin de que los registros guarden compatibilidad con el SIAFI.
 
-Resolución No. CGR-003/2010 del 21 de mayo de 2010.
+\16) Resolución No.
+
+CGR-003/2010 del 21 de mayo de 2010.
 
 \6) Cada bien deberá asignarse a una oficina de unidad académica o administrativa, con designación específica de responsables individuales directos de su custodia.
 
-\7) El responsable de la custodia de cada bien, será el funcionario o empleado a quien se le asigne para utilizarlo directamente en su trabajo y deberá firmar el inventario a su cargo.
+\17) 7) El responsable de la custodia de cada bien, será el funcionario o empleado a quien se le asigne para utilizarlo directamente en su trabajo y deberá firmar el inventario a su cargo.
 
-En caso de que un mismo bien, sea utilizado por más de una persona, todos los usuarios firmarán como responsables de la custodia de los mismos.
+\18) En caso de que un mismo bien, sea utilizado por más de una persona, todos los usuarios firmarán como responsables de la custodia de los mismos.
 
 Reg. Ley Org. del Presupuesto (Art. 38)
 
 \8) Los registros de datos de cada bien, se harán en el SIAFI y en el Sistema de Información de Inventario de la UNAH diseñado por el DI, los cuales deberán mantenerse debidamente actualizados.
 
-CUERPO DEL DOCUMENTO Documento o Base
+\19) CUERPO DEL DOCUMENTO Documento o Base
 
 CAPÍTULO III.
 
@@ -1333,6 +1521,8 @@ ARTÍCULO 16. Los bienes no inventaríales o no sujetos a inventario, son los si
 
 \1) Los bienes con un valor inferior a L.300.00 los cuales serán objeto de un control especial sobre su uso por parte de cada una de las unidades académicas y administrativas.
 
+Oficio DGBN-125-2012 del 31 de Enero 2012.
+
 \2) Los bienes cuyo documento de adquisición no quede acreditado.
 
 \3) Los bienes muebles fungibles o que se consumen con su primer uso, independientemente de su coste, o cuya vida útil sea inferior a un año.
@@ -1371,11 +1561,11 @@ Instruct. de la CGR para llenado Ficha Levant Inv. Inic.
 
 Bienes Muebles.
 
-\1) Fecha del levantamiento del inventario: Día, mes y año en que se realiza el levantamiento o se valida la información disponible.
-
 #### Artículo 17
 
 ARTÍCULO 17. Para la captura de datos del inventario de bienes muebles de uso de la UNAH, se utilizarán los formularios que emita la DGBN, incorporando otros aspectos para fines específicos de la UNAH. La información mínima requerida, se detalla a continuación:
+
+\1) Fecha del levantamiento del inventario: Día, mes y año en que se realiza el levantamiento o se valida la información disponible.
 
 \2) Nombre y ubicación de la dependencia: Se indicará el nombre de la Unidad sujeta a inventario y su ubicación, Ejemplo: CU-JTR, Tegucigalpa M.D.C Boulevard Suyapa.
 
@@ -1396,6 +1586,8 @@ ARTÍCULO 17. Para la captura de datos del inventario de bienes muebles de uso d
 Licitación pública, licitación privada, compra directa, donación, etc.
 
 \10) Número de inventario de la UNAH: Si se trata de un registro que se realiza por primera vez; el DI asignará un número de inventario, tomado de las etiquetas prefabricadas para tal efecto, si se trata de una verificación, se anotará el número de registro asignado a dicho bien.
+
+Oficio DGBN-125-2012 del 31 de Enero 2012.
 
 En todo caso, para efectos oficiales el número de inventario y etiquetado de bienes, prevalecerá el que genere el Subsistema de Bienes Nacionales en el ámbito del SIAFI.
 
@@ -1445,7 +1637,7 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 \1) Documentos de propiedad de vehículos: Especificar los datos siguientes:
 
-1. Inscripción registro de la DEI.
+\14) 1. Inscripción registro de la DEI.
 
 2. Fecha de la inscripción de la DEI.
 
@@ -1454,6 +1646,12 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 4. Declaración Única Aduanera.
 
 5. Fecha de la Declaración Única Aduanera.
+
+Instruct. de la
+
+CGR para llenado Ficha Levant Inv. Inic.
+
+Bienes Muebles.
 
 6. Número de póliza de seguro (aplica si el vehículo está asegurado).
 
@@ -1464,6 +1662,12 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 9. Moneda (tipo de moneda con el cual está asegurado el vehículo.
 
 \2) Valuación del bien: Especificar, los datos siguientes:
+
+\15) Instruct. de la
+
+CGR para llenado Ficha Levant Inv. Inic.
+
+Bienes Muebles.
 
 1. Tipo de documento: Factura, acta de transferencia, convenio, acta de recepción o donación.
 
@@ -1476,6 +1680,12 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 5. Los bienes en cuya documentación no se sustente su valor, deben ser valorizados posteriormente a través de la Comisión de Avalúo.
 
 \3) Responsable del bien: Especificar, los datos siguientes:
+
+\16) Instruct. de la
+
+CGR para el llenado de Ficha Levant Inv. Inic.
+
+Bienes Muebles y otros
 
 1. Número de carnet del funcionario o empleado responsable del uso del bien.
 
@@ -1585,7 +1795,7 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 \1) El Jefe o encargado del DI, recibe y revisa el informe y según los resultados realiza lo siguiente:
 
-1. Para los bienes en mal estado solicita a la Unidad, que inicie acciones para repararlo o descargarlo.
+\4) 1. Para los bienes en mal estado solicita a la Unidad, que inicie acciones para repararlo o descargarlo.
 
 2. Para los bienes inservibles solicita a la Unidad, que inicie los trámites de descargo de los mismos.
 
@@ -1606,6 +1816,8 @@ PROCEDIMIENTO PARA EL INVENTARIO DE BIENES INMUEBLES
 #### Artículo 19
 
 ARTÍCULO 19. Para la captura de datos del inventario de bienes inmuebles de uso de la UNAH, se utilizarán los formularios que emita la DGBN, incorporando otros aspectos para fines específicos de la UNAH. La información mínima requerida, se detalla a continuación:
+
+Ficha del Manual para levantamiento de inmuebles.
 
 \1) Foto: Tomar fotografía, preferiblemente a colores del inmueble, procurando enfocar la mayor y mejor apariencia física exterior del mismo. Una vez impresa, deberá colocarse en el recuadro de la Ficha destinado para este fin.
 
@@ -1761,13 +1973,11 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 \1) Responsable institucional: La Rectoría, como representante legal de la UNAH, debe firmar como responsable de la cesión del Estado a la Institución.
 
-\2) Responsable administrativo: En este campo se solicitará la Firma del Secretario Ejecutivo de la SEAF o Administrador del Centro Regional o dependencia correspondiente, para entregarle la responsabilidad administrativa por la utilización del Inmueble Fiscal.
+\17) 2) Responsable administrativo: En este campo se solicitará la Firma del Secretario Ejecutivo de la SEAF o Administrador del Centro Regional o dependencia correspondiente, para entregarle la responsabilidad administrativa por la utilización del Inmueble Fiscal.
 
-\3) Copias: Original de la Ficha, para la SEAF, copia para la Administración del centro regional, DI y DGBN.
+\18) 3) Copias: Original de la Ficha, para la SEAF, copia para la Administración del centro regional, DI y DGBN.
 
-#### Artículo 20
-
-ARTÍCULO 20. El procedimiento para levantar el inventario de bienes inmuebles de uso de la UNAH, se detalla a continuación:
+\19) ARTÍCULO 20. El procedimiento para levantar el inventario de bienes inmuebles de uso de la UNAH, se detalla a continuación:
 
 \1) El Jefe o encargado del DI, realizará lo siguiente:
 
@@ -1787,7 +1997,11 @@ Inv.
 
 Bienes Inmuebles Fiscales (Cap. 5 numeral 5.3) y Necesidades UNAH levantamiento del Inventario, considerando indicaciones de la DGBN; adicionalmente, incorpora requerimientos para uso exclusivo de la UNAH.
 
-d) Solicita a la DGBN, a través del Secretario Ejecutivo de la SEAF, el acompañamiento, supervisión y la aprobación de las Fichas de Bienes Inmuebles Fiscales a utilizar, como requisito indispensable de aprobación y de registro oficial en los aplicativos informáticos correspondientes y en el libro de la propiedad inmueble institucional.
+d) Solicita a la DGBN, a través del Secretario Ejecutivo de la SEAF, el Manual de Normas y Proc. para Levant. Inv.
+
+Bienes Inmuebles Fiscales (Cap.
+
+5 numerales 5.3). acompañamiento, supervisión y la aprobación de las Fichas de Bienes Inmuebles Fiscales a utilizar, como requisito indispensable de aprobación y de registro oficial en los aplicativos informáticos correspondientes y en el libro de la propiedad inmueble institucional.
 
 e) Designa por escrito, la o las personas del DI que realizarán el inventario, definiendo en común acuerdo quien coordinará el trabajo.
 
@@ -2281,6 +2495,12 @@ b) Compras o contrataciones.
 
 c) Transferencias recibidas.
 
+Normas Técnicas del Subsistema de Administración de Bienes. (Art.
+
+19); y Manual de Admón de Bienes Nacionales, Tomo I, Cap.
+
+III, numeral 1).
+
 d) Donaciones recibidas y autorizadas por el CU, la DGBN y la Rectoría.
 
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
@@ -2320,6 +2540,12 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 #### Artículo 67
 
 ARTÍCULO 67. Las altas por transferencias recibidas y autorizadas por la DGBN, son todos los bienes que acepta recibir la UNAH de personas naturales o jurídicas, públicas o privadas, nacionales o extranjeras, sin ninguna retribución a cambio, y que las Unidades deben informar al DI, para que proceda a adherirle la placa correspondiente e incluirlo en los registros de bienes propiedad de la UNAH, una vez cumplidos los requisitos siguientes:
+
+Oficio
+
+DGBN-
+
+125-2012 del 31 de Enero 2012.
 
 \1) Deberán ser de bienes nuevos o usados en buen estado, condición que será confirmada por dictamen emitido por personal competente de la Unidad que utilizará dichos bienes.
 
@@ -2367,7 +2593,9 @@ Manual de Admón de
 
 #### Artículo 73
 
-ARTÍCULO 73. Las Modificaciones, son todas las operaciones que implican cambios en los registros contables y en el inventario de bienes de uso, y que deben ser notificados por cada Unidad al DI, para que realice los ajustes y actualizaciones correspondientes. Las modificaciones pueden ser debido a los factores siguientes:
+ARTÍCULO 73. Las Modificaciones, son todas las operaciones que implican Bienes Nacionales, cambios en los registros contables y en el inventario de bienes de uso, y que deben Tomo I, Cap.
+
+III, ser notificados por cada Unidad al DI, para que realice los ajustes y actualizaciones numeral 2) y otros. correspondientes. Las modificaciones pueden ser debido a los factores siguientes:
 
 \1) Mejoras o adiciones, que constituyen cambios de estado de los bienes, para mejorar sus prestaciones o evitar obsolescencia.
 
@@ -2395,7 +2623,7 @@ CRITERIOS PARA EL REGISTRO DE BAJA, DESCARGO O DESINCORPORACIÓN DE BIENES
 
 #### Artículo 76
 
-ARTÍCULO 76. Las Bajas son todas las desincorporaciones físicas y contables que se registran en el inventario de bienes de uso y en la contabilidad de la UNAH, debido a los factores siguientes:
+ARTÍCULO 76. Las Bajas son todas las desincorporaciones físicas y contables que se registran Normas Técnicas del Subsistema de Admón de Bienes. (Art. 21) y Oficio DGBN-125-2012 del 31 de Enero 2012. en el inventario de bienes de uso y en la contabilidad de la UNAH, debido a los factores siguientes:
 
 \1) Transferencias entre Instituciones.
 
@@ -2415,7 +2643,9 @@ Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 18 y 
 
 #### Artículo 78
 
-ARTÍCULO 78. El descargo de bienes, es el retiro o extracción física y registral de uno o más bienes de la contabilidad patrimonial y del inventario general de bienes de uso de la UNAH, fundamentado en el hecho de que no es útil a los propósitos de producción de servicios brindados por la institución, independientemente de su estado físico, de su valor real y en general de sus características individuales.
+ARTÍCULO 78. El descargo de bienes, es el retiro o extracción física y registral de uno o más Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado (Art. 13 y 24);
+
+Manual de Admón de Bienes Nac. Tomo I, Cap. III, numeral 3); y Normas Técnicas del Subsistema de Admón. de Bienes (Art. 22 numeral 2). bienes de la contabilidad patrimonial y del inventario general de bienes de uso de la UNAH, fundamentado en el hecho de que no es útil a los propósitos de producción de servicios brindados por la institución, independientemente de su estado físico, de su valor real y en general de sus características individuales.
 
 Los descargos de bienes, deberán contar con autorización de la DGBN, única entidad competente, para analizar y decidir sobre los descargos definitivos solicitados por las instituciones públicas, aceptando o rechazando los mismos. En caso de aceptación, el inspector nombrado por la DGBN procederá a elaborar el o las actas respectivas, determinando el estado, importe del o de los bienes, su descripción y justificación.
 
@@ -2441,7 +2671,7 @@ Son todos aquellos bienes que independientemente de su estado físico, costo act
 
 Cuando un servidor público no pueda justificar la tenencia física de un bien del Estado para los propósitos del desempeño normal de su cargo, se calificará como excedente, en tal caso el DI y las autoridades institucionales agotarán inicialmente las posibilidades de reasignación en el fuero interno institucional.
 
-Manual de Normas y Procedimientos para el Descargo de Bienes Muebles del Estado. (Art. 12)
+Manual de Normas y Procedimientos para el Descargo de Bienes Muebles del Estado. (Art.9) Manual de Normas y Procedimientos para el Descargo de Bienes Muebles del Estado. (Art. 12)
 
 \3) Bienes inservibles: Son todos aquellos bienes que han perdido totalmente la posibilidad de volver a prestar servicios. La condición de inservible de un bien del Estado solo puede ser causada por:
 
@@ -2463,23 +2693,29 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 \1) Venta, enajenación o realización mediante subasta pública: Es el proceso de ofrecimiento público para facilitar la realización, enajenación o venta que realizan las dependencias estatales para recuperar del mercado, el mayor valor posible remanente de bienes o de las partes de estos, que ni las dependencias que lo tenían cargado o asignado, ni las restantes del sector público pudieron justificar su utilización.
 
+\4) Manual de Normas y Procedimientos para el Descargo de Bienes Muebles del Estado.
+
+(Art. 15)
+
 \2) Pérdida sin responsabilidad por robo, hurto, inundaciones, incendios, terremotos, guerras u otros casos, donde se comprueba que no hubo responsabilidad del funcionario público.
 
-\3) Pérdida con responsabilidad por robo, hurto, negligencia, uso indebido o mala fe de los funcionarios públicos.
+\5) 3) Pérdida con responsabilidad por robo, hurto, negligencia, uso indebido o mala fe de los funcionarios públicos.
 
-\4) Transferencias externas o reasignaciones físicas entre instituciones del sector público nacional.
+\6) 4) Transferencias externas o reasignaciones físicas entre instituciones del sector público nacional.
 
-\5) Sustracciones de la naturaleza imputables a los terrenos nacionales, privados o ejidales cuando por la acción de los efectos de la naturaleza en una nueva medición física de sus colindancias se determinan medidas inferiores.
+\7) 5) Sustracciones de la naturaleza imputables a los terrenos nacionales, privados o ejidales cuando por la acción de los efectos de la naturaleza en una nueva medición física de sus colindancias se determinan medidas inferiores.
 
-\6) Disposición legal como daciones en pago, embargos judiciales, donaciones, etc.
+\8) 6) Disposición legal como daciones en pago, embargos judiciales, donaciones, etc.
 
-#### Artículo 80
-
-ARTÍCULO 80. Las responsabilidades en la identificación de bienes a descargar de la UNAH, se determinan de la siguiente manera:
+\9) ARTÍCULO 80. Las responsabilidades en la identificación de bienes a descargar de la UNAH, se determinan de la siguiente manera:
 
 \1) Los funcionarios y empleados que tengan bienes asignados bajo su responsabilidad, y que consideren que no son útiles para el desempeño de sus responsabilidades están en la obligación y real derecho de solicitar y obtener el descargo correspondiente; debiendo dirigirse en forma escrita al jefe superior o al DI.
 
+Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 20)
+
 \2) Cada dependencia de la UNAH, debe revisar periódicamente las cantidades y tipos de bienes, activos e infraestructura que necesita para alcanzar al menor costo, mayores niveles de eficiencia y producción de servicios; y en caso de identificar la existencia de bienes no útiles o con posibilidades de ser reemplazados por otros más modernos, nuevos o económicos, solicitará al DI, que se descargue de su inventario.
+
+Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 16 y 19)
 
 \3) El DI, la UAI y la CCG, estarán en la obligación permanente de vigilar que los bienes para descargo sean reportados en tiempo y forma, para evitar la pérdida relativa a su disfuncionalidad en el tiempo.
 
@@ -2493,7 +2729,11 @@ Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 30) C
 
 ARTÍCULO 81. El no reportar la existencia de bienes para descargo de forma oportuna, hará responsables tanto al funcionario o empleado que los tiene directamente asignados, como a las autoridades superiores y administrativas de la institución, incluyendo al Secretario Ejecutivo de la SEAF y Jefe del DI.
 
-Cuando se establezca que el descargo no se ha realizado por negligencia o mala fe de uno o más funcionarios o empleado, se considerará como uso indebido de bienes nacionales, debiendo la UAI hacerlo del conocimiento del TSC para que aplique las sanciones que correspondan.
+Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado.
+
+(Art.
+
+28 y 36) Cuando se establezca que el descargo no se ha realizado por negligencia o mala fe de uno o más funcionarios o empleado, se considerará como uso indebido de bienes nacionales, debiendo la UAI hacerlo del conocimiento del TSC para que aplique las sanciones que correspondan.
 
 #### Artículo 82
 
@@ -2501,7 +2741,11 @@ ARTÍCULO 82. Los procedimientos de descargo de bienes, varían según el tipo d
 
 CAPÍTULO V.
 
-PROCEDIMIENTO PARA EL DESCARGO DE BIENES POR EXCEDENTES, OBSOLETOS O INSERVIBLES
+Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado.
+
+(Art.
+
+\18) PROCEDIMIENTO PARA EL DESCARGO DE BIENES POR EXCEDENTES, OBSOLETOS O INSERVIBLES
 
 #### Artículo 83
 
@@ -2513,7 +2757,11 @@ Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado.
 
 \26) ARTÍCULO 84. El proceso de descargo tiene variaciones y puede ser notificado de las siguientes maneras:
 
-\1) El funcionario o empleado a cargo de los bienes, notifica el descargo al superior respectivo y este a su vez al DI.
+Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado.
+
+(Art.
+
+\27) 1) El funcionario o empleado a cargo de los bienes, notifica el descargo al superior respectivo y este a su vez al DI.
 
 \2) Como resultado de una inspección o auditoría interna o externa; inventario realizado por el DI u otra dependencia; o denuncias válidas de personas naturales o jurídicas.
 
@@ -2525,7 +2773,11 @@ ARTÍCULO 85. El procedimiento de descargo, cuando la notificación la realiza e
 
 \1) Solicita por escrito a su jefe inmediato, con copia al Departamento u Oficina Regional de Inventarios, que presente la solicitud formal de descargo, según corresponda, al Jefe del DI o Encargado Regional de Inventarios, adjuntando el listado de bienes con su descripción, número de inventario y valor, especificando si la causa es por inservible, obsoleto o excedente, incluyendo dictamen que confirme esta condición. Si la consideración es por inservible, deberá detallar minuciosamente la estructura actual del bien, para evitar que en el traslado físico del futuro descargo se le extraigan piezas o accesorios y que éstas no puedan identificarse.
 
+\2) Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 20, 33 numeral 33.1, 37 numeral 37.1 y 38 numeral 38.1)
+
 \2) El jefe inmediato, analiza si el bien sujeto a descargo puede ser reasignado a otro funcionario o empleado de la misma unidad:
+
+\3) Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 33 numeral 33.1, 37 numeral 37.1 y 38 numeral 38.1)
 
 a) En caso de que proceda, lo reasigna mediante memorando a otro empleado, donde consten las firmas del que entrega y recibe, con copia al DI, para que actualice los registros.
 
@@ -2533,11 +2785,15 @@ b) Si no procede la reasignación en la misma unidad, remite en forma escrita, l
 
 \3) El jefe del segundo nivel superior, recibe y analiza si el bien puede ser reasignado a otro funcionario o empleado a lo interno de ese nivel.
 
-a) Si procede, lo reasigna mediante oficio a otro empleado, donde consten las firmas del que entrega y recibe, con copia al DI, para que actualice los registros.
+a) Si procede, lo reasigna mediante oficio a otro empleado, donde consten las
+
+\4) Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 33 numeral 33.1, 37 numeral 37.1 y 38 numeral 38.1) firmas del que entrega y recibe, con copia al DI, para que actualice los registros.
 
 b) Si no procede la reasignación a ese nivel, remite en forma escrita, la solicitud de descargo al jefe del tercer nivel para que proceda de igual forma, y así sucesivamente hasta llegar a la jefatura de mayor nivel de la dependencia interna de la UNAH, sea central o regional, donde se identificó la necesidad de descargo.
 
 \4) El Jefe del nivel superior, sea central o regional, recibe y analiza si el bien puede ser reasignado a otro funcionario o empleado a lo interno de ese nivel.
+
+\5) Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 33 numeral 33.1, 37 numeral 37.1 y 38 numeral 38.1)
 
 a) Si procede, lo reasigna mediante oficio a otro empleado, donde consten las firmas del que entrega y recibe, con copia al DI, para que actualice los registros.
 
@@ -2547,7 +2803,7 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 \1) El DI, realizará las acciones siguientes:
 
-a) Recibe y analiza la solicitud de descargo.
+\6) a) Recibe y analiza la solicitud de descargo.
 
 Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 17, 19 y 33)
 
@@ -2565,15 +2821,21 @@ f) Notifica al Secretario Ejecutivo de la SEAF, adjuntando el inventario, dictá
 
 \2) El Secretario Ejecutivo de la SEAF, revisa, firma y sella cada hoja del inventario a descargar y lo remite mediante oficio a la CCG para el seguimiento respectivo.
 
-\3) La CCG verifica el inventario y emite la Resolución, recomendando a la JDU que apruebe el descargo.
+\7) 3) La CCG verifica el inventario y emite la Resolución, recomendando a la JDU que apruebe el descargo.
 
 \4) La JDU emite acuerdo aprobando el inventario a descargar y lo remite a la Rectoría.
 
+\8) 9) Ley UNAH (Art. 46 y 49 numeral 7); y Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado.
+
+(Art. 39 y 40)
+
 \5) La Rectoría en el mismo documento de inventario a descargar ya firmado por la SEAF, incorpora su firma y sello a cada hoja y lo remite mediante oficio a la DGBN, solicitando la aprobación final del descargo.
 
-\6) La DGBN, analizará y decidirá si acepta o rechaza la solicitud, asimismo determinará el procedimiento que deberá seguirse para el descargo definitivo.
+\10) 6) La DGBN, analizará y decidirá si acepta o rechaza la solicitud, asimismo determinará el procedimiento que deberá seguirse para el descargo definitivo.
 
 En caso de aceptación, designará un inspector para que verifique la condición de los bienes, si lo estima conveniente y elabore el acta respectiva (de transferencia, destrucción, donación, subasta, etc.), determinando el estado, importe del o de los bienes a descargar, su descripción y justificación.
+
+\11) Regl. Ley Org. del Presupuesto (Art. 37).
 
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
@@ -2585,6 +2847,12 @@ ARTÍCULO 86. El procedimiento de descargo, cuando la notificación resulta por 
 
 a) Recibe y analiza los resultados de las inspecciones, auditorías, inventarios realizados o denuncias.
 
+Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado.
+
+(Art.
+
+35 numeral 35.1, 37 numeral 37.2 y 38 numeral 38.2)
+
 b) Revisa si los bienes están cargados en el inventario de bienes de uso de la UNAH y en el SIAFI, ya que para que proceda un descargo, antes debe haberse realizado un cargo.
 
 c) Investiga si procede o no, la reasignación del bien a otras dependencias centrales o regionales de la UNAH.
@@ -2595,6 +2863,12 @@ e) Notificará al Secretario Ejecutivo de la SEAF, de la existencia de bienes ex
 
 \2) El Secretario Ejecutivo de la SEAF, procederá de la manera siguiente:
 
+Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado.
+
+(Art.
+
+35 numeral 35.1, 37 numeral 37.2 y 38 numeral 38.2)
+
 a) Si procede, autoriza la reasignación a otra dependencia central o regional, donde consten las firmas del que entrega y recibe, con copia al DI, para que actualice los registros.
 
 b) Si no procede la reasignación en ninguna de las dependencias de la UNAH, remitirá la solicitud a la CCG, adjuntando el inventario, informes de inspección, auditorías y/o denuncias confirmadas para continuar con el trámite.
@@ -2603,11 +2877,15 @@ b) Si no procede la reasignación en ninguna de las dependencias de la UNAH, rem
 
 \4) La JDU emite acuerdo aprobando el inventario a descargar y lo remite a la Rectoría.
 
+Ley UNAH (Art. 46 y 49 numeral 7); y Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 39 y 40)
+
 \5) La Rectoría en el mismo documento de inventario a descargar ya firmado por la SEAF, incorpora su firma y sello a cada hoja y lo remite mediante oficio a la DGBN, solicitando la aprobación final del descargo.
 
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 \1) La DGBN, analizará y decidirá si acepta o rechaza la solicitud, asimismo determinará el procedimiento que deberá seguirse para el descargo definitivo.
+
+Regl. Ley Org. del Presupuesto (Art. 37).
 
 En caso de aceptación, designará un inspector para que verifique la condición de los bienes, si lo estima conveniente y elabore el acta respectiva (de transferencia, destrucción, donación, subasta, etc.), determinando el estado, importe del o de los bienes a descargar, su descripción y justificación.
 
@@ -2633,15 +2911,15 @@ Ley de Contratación del Estado (Art. 84);
 
 Normas Técnicas del Subsistema de Admón de Bienes. (Art 23); y Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado.(Art. 54).
 
-#### Artículo 90
-
-ARTÍCULO 90. El proceso de subasta pública puede realizarse en cualquier momento e inicia en la fecha en que la DGBN, autoriza el descargo de bienes a través de subasta pública.
-
 #### Artículo 89
 
 ARTÍCULO 89. La subasta pública, requiere autorización previa de la SEFIN a través de la DGBN u otro instrumento legal; caso contrario se incurre en responsabilidad administrativa, criminal y civil, ante los órganos contralores y judicial del Estado.
 
 Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 45)
+
+#### Artículo 90
+
+ARTÍCULO 90. El proceso de subasta pública puede realizarse en cualquier momento e inicia en la fecha en que la DGBN, autoriza el descargo de bienes a través de subasta pública.
 
 #### Artículo 91
 
@@ -2659,13 +2937,13 @@ Se considera que no hay pérdida, si con el valor de la venta se recupera, el va
 
 b) Notifica al Secretario Ejecutivo de la SEAF, que existen condiciones económicas para realizar la subasta pública, recomendándole gestionar a la DGBN, que integre la Comisión de Avalúo.
 
-Normas Técnicas del Subsistema de Admón de Bienes (20 numeral 1 y 23 numeral 1); Ley de creación de la DGBN (Art. 10 y 11); y Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 46)
-
-b) Delega en la jefatura del DI, la obligación de acompañamiento
+\2) El Secretario Ejecutivo de la SEAF, Normas Técnicas del Subsistema de Admón de Bienes (20 numeral 1 y 23 numeral 1); Ley de creación de la DGBN (Art. 10 y 11); y Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 46)
 
 a) Solicita a la DGBN que integre la Comisión de Avalúo, que tendrá la responsabilidad de valorar los bienes a subastar y determinar el precio base de referencia a utilizar para la venta.
 
 Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado.(Art. 55).
+
+b) Delega en la jefatura del DI, la obligación de acompañamiento operativa del proceso de la subasta pública.
 
 \3) La DGBN realizará las gestiones ante las entidades competentes y comunica a la SEAF los integrantes de la Comisión de Avalúo.
 
@@ -2677,7 +2955,11 @@ b) Valorará los bienes a subastar, utilizando los métodos que reflejen el valo
 
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
-a) Determina el precio base de referencia y lo oficializa mediante el Dictamen de Avalúo, el cual deberá contener lo siguiente:
+a) Determina el precio base de referencia y lo oficializa mediante el
+
+c) Normas Técnicas del Subsistema de Admón de Bienes. (Art. 23, numeral 1) y otros.
+
+Dictamen de Avalúo, el cual deberá contener lo siguiente:
 
 1. Número de Dictamen, asignado por la DGBN.
 
@@ -2695,15 +2977,21 @@ a) Determina el precio base de referencia y lo oficializa mediante el Dictamen d
 
 8. Referencia de la base legal, dictámenes técnicos y otra información que fundamenta el avalúo.
 
-b) Somete el Dictamen de Avalúo a revisión de la DGBN, lo imprime en papel membretado de la DGBN y lo firman cada uno de los miembros, quedando en poder de la DGBN para que realice oficial entrega a la SEAF de la UNAH.
+b) Somete el Dictamen de Avalúo a revisión de la DGBN, lo imprime
+
+d) en papel membretado de la DGBN y lo firman cada uno de los miembros, quedando en poder de la DGBN para que realice oficial entrega a la SEAF de la UNAH.
 
 \1) La DGBN entrega oficialmente el Dictamen de Avalúo a la SEAF.
+
+5 6
 
 \2) El Secretario Ejecutivo de la SEAF, realiza lo siguiente:
 
 a) Integra la Comisión Supervisora del Proceso de la Subasta, con los siguientes participantes:
 
-1. Un Inspector de la DGBN, que la coordinará.
+Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art 47, 48 y
+
+\55) 1. Un Inspector de la DGBN, que la coordinará.
 
 2. Un miembro del DI de la UNAH
 
@@ -2761,21 +3049,23 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 1. Adjudicación y formalización. La adjudicación debe realizarse de forma inmediata al oferente que presente la propuesta monetaria más alta, y el proceso se formalizará mediante un Acta de Cierre que será firmada por todos los oferentes, representantes de la UNAH y demás participantes, donde se hará constar los resultados de la subasta.
 
-2. Forma de pago. El oferente ganador; deberá depositar en efectivo o mediante cheque certificado, a favor de la UNAH, el 50% del valor total de los bienes adjudicados, estableciendo un plazo máximo de 3 horas para la cancelación total del bien, sin exceder la finalización de la subasta, en caso contrario no se devolverá dicho depósito. Todo depósito deberá efectuarse en las ventanillas de la TG.
+13. 2. Forma de pago. El oferente ganador; deberá depositar en efectivo o mediante cheque certificado, a favor de la UNAH, el 50% del valor total de los bienes adjudicados, estableciendo un plazo máximo de 3 horas para la cancelación total del bien, sin exceder la finalización de la subasta, en caso contrario no se devolverá dicho depósito. Todo depósito deberá efectuarse en las ventanillas de la TG.
 
-3. Documento de traspaso de bienes. Se proporcionará al oferente adjudicado una constancia de venta para fines legales.
+14. Normas Técnicas del Subsistema de Admón de Bienes. (23 numeral
 
-4. Entrega de los bienes. El retiro y movimiento de los bienes adjudicados se hará en días y horas hábiles por cuenta y riesgo del nuevo propietario, para lo cual se otorgará un plazo determinado, contado a partir de la fecha de la subasta pública; pasado este plazo la UNAH no se responsabiliza por la subsecuente custodia de los bienes y se aplicará un cargo diario por bodegaje.
+\4) 3. Documento de traspaso de bienes. Se proporcionará al oferente adjudicado una constancia de venta para fines legales.
 
-5. Si aconteciere que después de transcurrido un mes contado a partir de la fecha de la subasta pública, no se presentare a retirarlos, perderá su derecho a reclamarlo, así como el monto depositado a favor de la entidad pública en calidad de garantía y pago, quedando el bien bajo la administración del DI, hasta que se determine su destino final, para lo cual deberá consultarse a la DGBN.
+15. 4. Entrega de los bienes. El retiro y movimiento de los bienes adjudicados se hará en días y horas hábiles por cuenta y riesgo del nuevo propietario, para lo cual se otorgará un plazo determinado, contado a partir de la fecha de la subasta pública; pasado este plazo la UNAH no se responsabiliza por la subsecuente custodia de los bienes y se aplicará un cargo diario por bodegaje.
 
-6. Prohibiciones. No podrán participar en la subasta empleados y funcionarios de la UNAH, ni sus familiares dentro del cuarto grado de consanguinidad y segundo de afinidad ni por interpósita persona.
+16. 5. Si aconteciere que después de transcurrido un mes contado a partir de la fecha de la subasta pública, no se presentare a retirarlos, perderá su derecho a reclamarlo, así como el monto depositado a favor de la entidad pública en calidad de garantía y pago, quedando el bien bajo la administración del DI, hasta que se determine su destino final, para lo cual deberá consultarse a la DGBN.
 
-7. Fundamentos legales y técnicos del proceso como: Oficios de la DGBN, Resoluciones de la JDU, Dictámenes técnicos, etc.
+17. 6. Prohibiciones. No podrán participar en la subasta empleados y funcionarios de la UNAH, ni sus familiares dentro del cuarto grado de consanguinidad y segundo de afinidad ni por interpósita persona.
 
-8. Lo que pasará si por cualquier razón o circunstancia no se pudiere llevar a cabo la subasta.
+18. 7. Fundamentos legales y técnicos del proceso como: Oficios de la DGBN, Resoluciones de la JDU, Dictámenes técnicos, etc.
 
-CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
+19. 8. Lo que pasará si por cualquier razón o circunstancia no se pudiere llevar a cabo la subasta.
+
+20. CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 1. Otros que se consideren convenientes.
 
@@ -2873,7 +3163,9 @@ a) Elabora el Acta de Cierre, la cual deberá contener lo siguiente:
 
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
-a) Faculta a la Institución para realizar la entrega de los bienes al ganador o ganadores.
+a) Faculta a la Institución para realizar la entrega de los bienes al
+
+b) ganador o ganadores.
 
 \1) El DI, realiza lo siguiente:
 
@@ -2883,7 +3175,7 @@ b) Solicita a la SEAF autorice las salidas de bienes de las instalaciones de la 
 
 \2) El Secretario Ejecutivo de la SEAF, realiza lo siguiente:
 
-a) Autoriza el retiro de los bienes de las instalaciones de la UNAH, bajo la coordinación del DI.
+\12) a) Autoriza el retiro de los bienes de las instalaciones de la UNAH, bajo la coordinación del DI.
 
 b) Solicita a la TG, verificar y efectuar las devoluciones de garantías recibidas de los oferentes participantes que no fueron seleccionados.
 
@@ -2899,7 +3191,7 @@ Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art.42)
 
 c) Realiza los registros de descargo en el Sistema de Información de Inventarios y en el SIAFI, y asimismo coordinará con la Unidad de Contabilidad para que se registre en la contabilidad patrimonial de la UNAH.
 
-d) Si después de tres intentos no se logran subastar los bienes, por falta de postores o por defectos en la valuación básica o inicial, estos serán notificados a la DGBN para que en función de los intereses del Estado dicte lo procedente en el menor tiempo posible.
+d) Si después de tres intentos no se logran subastar los bienes, por falta Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art 56) de postores o por defectos en la valuación básica o inicial, estos serán notificados a la DGBN para que en función de los intereses del Estado dicte lo procedente en el menor tiempo posible.
 
 CUERPO DEL DOCUMENTO Documento o Base
 
@@ -2923,6 +3215,10 @@ Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art.
 
 \2) Hurto: Es el apoderamiento de bienes muebles sin mediar fuerza. Comete el delito de hurto:
 
+Código Penal (Art. 223); y Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art.
+
+14 numeral 14.3 literal b)
+
 a) Quien, sin la voluntad de su dueño, toma bienes muebles ajenos para aprovecharse de ellos, sin violencia o intimidación en las personas ni fuerza en las cosas.
 
 b) Quien encontrándose una cosa perdida, no la entregare a la autoridad, o a su dueño si supiese quien lo es, y se la apropiare con intención de lucro.
@@ -2937,7 +3233,17 @@ Wikipedia; y Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado
 
 \4) Incendio: Es la ocurrencia de fuego no controlada que puede abrasar algo que no está destinado a quemarse. Un incendio se produce cuando se conjugan tres elementos: oxígeno, combustible y temperatura.
 
+Wikipedia;
+
+Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado (Art.
+
+14 numeral 14.3 literal d).
+
 \5) Terremoto: Es el movimiento brusco de la tierra, causado por una liberación de energía que se ha acumulado durante mucho tiempo. Su origen es diverso, ya que puede ser por la ruptura de la corteza terrestre, por el movimiento de las placas tectónicas o por influencia de un volcán.
+
+Wikipedia; y Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art.
+
+14 numeral 14.3 literal e).
 
 \6) Guerra: Lucha, conflicto, combate, principalmente armado y referente al quiebre de la paz entre potencias y países, o dentro de un mismo país, persiguiendo un ideal determinado.
 
@@ -2948,6 +3254,10 @@ Wikipedia; y Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 \1) Fuerza mayor o caso fortuito: Establecer esta distinción en determinados accidentes puede suponer la diferencia entre recibir/pagar o no una indemnización.
+
+\7) Wikipedia; y Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado.
+
+(Art. 14 numeral 14.3 literal g).
 
 a) La fuerza mayor o causa mayor, también conocida como mano de Dios, es un hecho que no se puede evitar y tampoco se puede prever (irresistible, inevitable), ejemplo: desastres naturales, guerras, etc.
 
@@ -2985,6 +3295,8 @@ Corresponde a la DNIC, investigar los delitos, descubrir a los responsables, rec
 
 ARTÍCULO 94. Independientemente de los resultados de la investigación de la DGIC, será responsabilidad individual del funcionario o empleado, si la pérdida aconteció cuando hizo salir del edificio donde labora, bienes a su cargo, sin la correspondiente autorización escrita del jefe Inmediato o Secretario Ejecutivo de la SEAF, con copia al DI.
 
+Nuevo Manual de Procedimientos para Propiedad Estatal Perdida (Numeral 2.1).
+
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 #### Artículo 95
@@ -3015,21 +3327,29 @@ Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 14 nu
 
 El servidor público, responderá por la pérdida física total del bien y también cuando por las mismas circunstancias relacionadas con la responzabilización, esta deba aplicarse a la pérdida de partes, accesorios, repuestos o componentes de un bien estatal.
 
+Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 14 numeral 14.4); y Nuevo Manual de Procedimientos para Propiedad Estatal Perdida (Numeral 2.2).
+
 CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 #### Artículo 98
 
 ARTÍCULO 98. Al determinarse que existe responsabilidad en la pérdida de bienes, la aplicación de tal responsabilidad dependerá de las circunstancias que la provocaron, como se establece a continuación:
 
-\1) Responsabilidad individual: Procede si las causas de la pérdida únicamente son imputables al servidor o servidores públicos que los tenían asignados para el desempeño de su cargo; o cuando esta responsabilidad recae en personas que no los tenían asignados, sean servidores públicos o no.
+\1) Responsabilidad individual: Procede si las causas de la pérdida únicamente Nuevo Manual de Procedimientos para son imputables al servidor o servidores públicos que los tenían asignados Propiedad Estatal para el desempeño de su cargo; o cuando esta responsabilidad recae en personas que no los tenían asignados, sean servidores públicos o no.
 
-\2) Responsabilidad de naturaleza administrativa: Procede cuando por negligencia o dolo de empleado o servidor público, el Estado incurrió en pérdidas en su patrimonio o Hacienda Pública.
+Perdida (Numeral 2.1).
 
-\3) Responsabilidad institucional: Procede cuando por razones de incumplimiento de sus funciones y competencias, la Dependencia, Organismo o Institución, provoque pérdida alguna a la Hacienda Pública.
+\2) Responsabilidad de naturaleza administrativa: Procede cuando por Nuevo Manual de Procedimientos para negligencia o dolo de empleado o servidor público, el Estado incurrió en pérdidas en su patrimonio o Hacienda Pública.
+
+Propiedad Estatal Perdida (Numeral 2.2).
+
+\3) Responsabilidad institucional: Procede cuando por razones de Nuevo Manual de Procedimientos para Propiedad Estatal incumplimiento de sus funciones y competencias, la Dependencia, Organismo o Institución, provoque pérdida alguna a la Hacienda Pública.
+
+Perdida (Numeral 2.3).
 
 #### Artículo 99
 
-ARTÍCULO 99. Los entes particulares, personas naturales o jurídicas, a las que se les comprobare participación y responsabilidad en la pérdida de bienes muebles del Estado, serán responsables pecuniariamente con él. Esta igualmente, sin menoscabo de las acciones civiles y penales complementarias que apliquen en cada caso.
+ARTÍCULO 99. Los entes particulares, personas naturales o jurídicas, a las que Nuevo Manual de Procedimientos para se les comprobare participación y responsabilidad en la pérdida de bienes Propiedad Estatal Perdida (Numeral 2.7). muebles del Estado, serán responsables pecuniariamente con él. Esta igualmente, sin menoscabo de las acciones civiles y penales complementarias que apliquen en cada caso.
 
 #### Artículo 100
 
@@ -3039,7 +3359,7 @@ ARTÍCULO 100. El procedimiento para el tratamiento de la propiedad perdida, ser
 
 \2) Acciones que debe realizar un funcionario o empleado, cuando se pierde un bien cargado para su uso CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
-a) Si la pérdida es ocasionada por hurto o robo, corresponde al servidor público, interponer la denuncia ante el órgano de investigación del Estado más cercano ( DNIC o Posta Policial), dentro de las 48 horas, contadas desde el momento en que se suscita o tenga conocimiento del robo o hurto de un bien cargado para su uso y custodia. La tardanza o el incumplimiento de esta medida, se constituirán en agravante de responsabilidad por parte de los infractores.
+a) Si la pérdida es ocasionada por hurto o robo, corresponde al servidor público, Nuevo Manual de Procedimientos para Propiedad Estatal Perdida (Numeral 1.1). interponer la denuncia ante el órgano de investigación del Estado más cercano ( DNIC o Posta Policial), dentro de las 48 horas, contadas desde el momento en que se suscita o tenga conocimiento del robo o hurto de un bien cargado para su uso y custodia. La tardanza o el incumplimiento de esta medida, se constituirán en agravante de responsabilidad por parte de los infractores.
 
 b) Reportar inmediatamente y por escrito, el detalle de la pérdida a su Jefe Inmediato y al Jefe del DI o Encargado Regional de Inventarios, para que inicien todas las gestiones internas y externas para fundamentar el tipo de responsabilidad y medidas relacionadas con los hechos.
 
@@ -3079,7 +3399,9 @@ Nuevo Manual de Procedimientos para Propiedad Estatal Perdida (Numeral 1.2).
 
 \2) El DI realiza lo siguiente:
 
-a) Inicia y/o completa los trámites de denuncia, ante la autoridad policial más cercana y competente, y de no hacerse se constituirá en un agravante de responsabilidad en su contra.
+\3) 4)
+
+a) Inicia y/o completa los trámites de denuncia, ante la autoridad policial Nuevo Manual de Procedimientos para Propiedad Estatal Perdida (Numeral 1.1, 1.2, 1.3 y 2 y 3.1). más cercana y competente, y de no hacerse se constituirá en un agravante de responsabilidad en su contra.
 
 b) Recopila, analiza y documenta la propiedad perdida, y una vez sustentada la responsabilidad de la pérdida contra uno o varios funcionarios, lo comunica en tiempo y forma al Secretario Ejecutivo de la SEAF, solicitándole emitir Dictamen de Responsabilización o No por la pérdida de bienes.
 
@@ -3089,13 +3411,15 @@ d) Llena y firma los Formularios de Responsabilización por la pérdida de Nuevo
 
 \3) El Secretario Ejecutivo de la SEAF, realiza lo siguiente: bienes, para obtener la firma de la SEAF y Rectoría de la UNAH y DGBN.
 
-\5) a) Con base en la documentación de soporte preparada por el DI y la evidencia sustentatoria de los hechos, emite Oficio de Dictamen de Responsabilización o No por la pérdida de bienes fiscales, indicando el tipo de responsabilidad (Individual, Solidaria, Administrativa, Civil, Penal), valor de la pérdida y demás aspectos vinculados a la Declaratoria de la Pérdida.
+\5) a) Con base en la documentación de soporte preparada por el DI y la Basado en el Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 3.2). evidencia sustentatoria de los hechos, emite Oficio de Dictamen de Responsabilización o No por la pérdida de bienes fiscales, indicando el tipo de responsabilidad (Individual, Solidaria, Administrativa, Civil, Penal), valor de la pérdida y demás aspectos vinculados a la Declaratoria de la Pérdida.
 
 b) Firma los Formularios de Responsabilización por la pérdida de bienes.
 
 Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 6.3).
 
-c) Notifica y exige al funcionario o empleado responsabilizado por la pérdida de un bien, que deposite en las cuentas bancarias de la TG, el valor de mercado para reponer el bien perdido o lo sustituya por otro nuevo de igual o mejor calidad, con su respectiva factura de compra a nombre de la UNAH.
+c) Notifica y exige al funcionario o empleado responsabilizado por la Basado en el Nuevo Manual de Procedimientos para la Propiedad Estatal Perdida (Inciso 4.2, 6.1,
+
+8.1 y 8.4). pérdida de un bien, que deposite en las cuentas bancarias de la TG, el valor de mercado para reponer el bien perdido o lo sustituya por otro nuevo de igual o mejor calidad, con su respectiva factura de compra a nombre de la UNAH.
 
 En los casos en que el imputado no quiera pagar el costo del bien perdido, notificará a la SEDP y la TG para que no se le entregue ningún pago por cualquier concepto, en tanto no obtenga y presente la Solvencia por el Manejo de Bienes.
 
@@ -3105,7 +3429,7 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 \1) Los Funcionarios y Empleados responsabilizados, realizan lo siguiente:
 
-a) Efectúan el pago total o en cuotas conforme plan de pago, en la TG.
+\6) a) Efectúan el pago total o en cuotas conforme plan de pago, en la TG.
 
 b) Presentan comprobantes de pago al DI, solicitándole emitir la solvencia por el manejo de bienes.
 
@@ -3123,19 +3447,27 @@ b) Prepara solicitud de registro de descargo, junto con la documentación soport
 
 \4) La SEAF, realiza lo siguiente:
 
-a) Firma y remite a la DGBN, la solicitud de registro de descargo.
+\9) a) Firma y remite a la DGBN, la solicitud de registro de descargo.
 
 \5) La DGBN, realiza lo siguiente:
 
-a) Recibe solicitud de desincorporación registral y autoriza el descargo correspondiente, para fines de actualización de los registros y de la Contabilidad Gubernamental.
+\10) a) Recibe solicitud de desincorporación registral y autoriza el descargo correspondiente, para fines de actualización de los registros y de la Contabilidad Gubernamental.
 
 b) Remite solicitud autorizada a la SEAF para que a través del DI se actualicen los registros de desincorporaciones en el inventario de bienes.
 
 \6) La SEAF, recibe la autorización de descargo de la DGBN y la remite al DI, a fin de actualizar los registros.
 
-\12) 7) El DI, realiza lo siguiente:
+\11) 12)
+
+\7) El DI, realiza lo siguiente:
 
 a) Actualiza los registros en el sistema de información de inventarios de la Institución y el SIAFI.
+
+Manual de Normas y Proc.
+
+Tratamiento de Propiedad Perdida (Proced. Tratat. Prop.
+
+Perd. Numeral 15)
 
 b) Coordina con la Unidad de Contabilidad para que se efectúe el registro contable.
 
@@ -3155,15 +3487,15 @@ ARTÍCULO 101. Existen otros tipos de descargo de bienes, en los cuales siempre 
 
 \1) Descargos por transferencias externas: son aquellas reasignaciones físicas y regístrales entre entes contables del Sector Público Nacional.
 
-Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 14 numeral 14.7)
+Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 14 numeral 14.7) Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 14 numeral 14.8)
 
 \2) Descargos por sustracciones de la naturaleza: son imputables solamente a los terrenos nacionales, privados o ejidales cuando por la acción de los efectos de la naturaleza en una nueva medición física de sus colindancias se determinan medidas inferiores.
 
 Manual de Normas y Proc. para Descargo de Bienes Muebles del Estado. (Art. 14 numeral 14.9) y Oficio DGBN-125-2012 del 31 de Enero 2012.
 
-\4) Descargos por donaciones: procede cuando se efectúa la entrega - recepción de bienes muebles a título gratuito a favor de entidades del Estado o de éstas a favor de personas naturales o jurídicas, nacionales o extranjeras del Sector Público.
-
 \3) Descargos por disposición legal: proceden cuando por disposición de un decreto o ley emanada por autoridad competente, uno o más bienes tengan que ser desincorporados física y registralmente, por razones como: daciones en pago, embargos judiciales, donaciones autorizadas por la DGBN, etc.
+
+\4) Descargos por donaciones: procede cuando se efectúa la entrega - recepción de bienes muebles a título gratuito a favor de entidades del Estado o de éstas a favor de personas naturales o jurídicas, nacionales o extranjeras del Sector Público.
 
 \5) Descargos causados por fenómenos naturales: procede cuando existen bienes dañados, afectados o contaminados por efectos de fenómenos naturales, reduciéndolos a condición de inservibles o que deben destruirse o enterrarse por ser perjudiciales a la salud y medio ambiente, conforme dictamine autoridad competente.
 
@@ -3219,13 +3551,13 @@ CUERPO DEL DOCUMENTO Documento o Base Legal Consultada
 
 \1) Impulsar acciones que permitan que los bienes figuren en los registros de inventario, con los valores más aproximados, solicitando los servicios de funcionarios o empleados de las Unidades que tengan conocimiento del mismo, para que participen en el levantamiento de inventarios y realicen avalúos específicos.
 
-\2) Participar en los procesos de licitación para la adquisición de bienes, construcción, remodelación y mantenimiento de obras, hasta verificar la debida recepción y registro en el inventario de bienes.
+\3) 2) Participar en los procesos de licitación para la adquisición de bienes, construcción, remodelación y mantenimiento de obras, hasta verificar la debida recepción y registro en el inventario de bienes.
 
-\3) Levantar encuestas de opinión entre la comunidad universitaria, para obtener información que ayude a la toma de decisiones sobre el uso, mantenimiento y custodia de los bienes muebles e inmuebles de la UNAH.
+\4) 3) Levantar encuestas de opinión entre la comunidad universitaria, para obtener información que ayude a la toma de decisiones sobre el uso, mantenimiento y custodia de los bienes muebles e inmuebles de la UNAH.
 
-\4) Mantener estrecha comunicación entre el DI y Contabilidad, para asegurar que en los registros contables se incluyan todas las operaciones relacionadas con los activos fijos, por lo que debe mantener actualizados los registros auxiliares de activos de la UNAH.
+\5) 4) Mantener estrecha comunicación entre el DI y Contabilidad, para asegurar que en los registros contables se incluyan todas las operaciones relacionadas con los activos fijos, por lo que debe mantener actualizados los registros auxiliares de activos de la UNAH.
 
-En los registros contables todos los bienes deben estar valorizados a su costo, tomándolo de las siguientes fuentes:
+\6) En los registros contables todos los bienes deben estar valorizados a su costo, tomándolo de las siguientes fuentes:
 
 a) Para bienes muebles en uso:
 
@@ -3251,7 +3583,9 @@ MEDIDAS DE CONTROL INTERNO SOBRE LOS BIENES
 
 ARTÍCULO 106. El control interno, es el proceso permanente y continuo que deberán regular, vigilar y realizar los órganos colegiados de dirección y unipersonales de gerencia y administración de la UNAH con el propósito de asistir a los demás empleados en la prevención de infracciones a las leyes y a la ética, con motivo de su gestión y administración de los bienes nacionales.
 
-CUERPO DEL DOCUMENTO Documento o Base Legal Consultada Basado en la Ley Org. del TSC (Art 37 y 74); y Ley de Administración Pública (Art. 76).
+Ley Org. del TSC (Art.
+
+\2) y otros CUERPO DEL DOCUMENTO Documento o Base Legal Consultada Basado en la Ley Org. del TSC (Art 37 y 74); y Ley de Administración Pública (Art. 76).
 
 #### Artículo 107
 
@@ -3315,7 +3649,15 @@ ARTÍCULO 111. Las distintas medidas de control interno que deben acatarse para 
 
 1. Los documentos originales sobre bienes muebles, deberán mantenerse bajo custodia del Departamento de Contabilidad, los cuales podrán ser destruidos después de 5 años, previo estudio, si cumplieron su vida útil y se confirma que no representan riesgo de respaldo para la UNAH.
 
+Ley Org. del Presup.
+
+(Art. 125) y Reg. Ley Org. del Presup. (Art.
+
+43).
+
 2. Los documentos originales como escrituras, diseños, contratos y otros sobre bienes inmuebles, deberán mantenerse bajo custodia en las bóvedas de la TG y no se podrán, en ningún momento, incinerar, destruir o enterrar.
+
+Reg. Ley Org. del Presupuesto (Art. 38 y 43).
 
 3. Organizar y mantener los registros contables de bienes, acordes a los registros de inventario de bienes.
 
@@ -3477,6 +3819,8 @@ En acompañamiento a la función del TSC la JDU deberá realizar el control fina
 
 Artículo 114. De acuerdo a su Ley Orgánica y su Reglamento, corresponde al TSC, realizar en el caso de bienes, lo siguiente:
 
+Ley Org. del TSC (Art 54 numeral 5 y 73); y Regl. de la Ley Org. del TSC (Art 55 numerales 1 y 4).
+
 \1) Ejercer la vigilancia y control de los bienes nacionales que integran el patrimonio de las entidades estatales, por medio de inspecciones o investigaciones especiales.
 
 \2) Utilizar métodos de control para comprobar que los bienes, obras y servicios contratados además de cumplir con aspectos de legalidad, transparencia, de calidad, tiempo de entrega, mantenimiento, existencia de repuestos y de soporte técnico de sus operaciones corresponden a lo especificado en los respectivos contratos.
@@ -3531,6 +3875,10 @@ ARTÍCULO 117. Será obligación de las Secretarías Ejecutivas y administradore
 
 CAPÍTULO IV.
 
+Ley Org. del Presup.
+
+(Art. 6).
+
 RESPONSABILIDADES Y SANCIONES LEGALES POR INCUMPLIMIENTO A LA NORMATIVA SOBRE BIENES
 
 #### Artículo 118
@@ -3542,6 +3890,10 @@ ARTÍCULO 118. En el presente capítulo, se reproducen algunas de las multas y s
 ARTÍCULO 119. De conformidad con la legislación vigente, son causales de multas, sanciones y penas o multas relacionadas con bienes, así como responsables de su aplicación, las siguientes:
 
 \1) El TSC, según las atribuciones contenidas en su Ley y Reglamento, impondrá multas a los servidores públicos y particulares infractores, sin perjuicio de la responsabilidad civil o penal a que hubiere lugar; y éstas no serán inferiores a Cinco Mil Lempiras (L.5,000.00) ni superiores a Un Millón de Lempiras (L.1,000,000.00) según la gravedad de la falta, pudiendo, además, ser amonestados, suspendidos o destituidos de sus cargos por la autoridad nominadora a solicitud del TSC, cuando cometan infracciones como las siguientes:
+
+Ley Org. del TSC (Art 100 numerales 9 y 12); y Regl. de la Ley Org.
+
+TSC (Art. 168 y 182)
 
 a) No organizar ni mantener el sistema de contabilidad, de acuerdo con las disposiciones legales, reglamentarias y demás normas aplicables.
 
@@ -3621,13 +3973,21 @@ CUERPO DEL DOCUMENTO Documento o Base
 
 3. Quien con el propósito de causar un perjuicio a otro, mediando violencia o intimidación en las personas, se apoderare de una cosa inmueble o usurpare un derecho real, cuyo dominio o propiedad legítimamente sea de ajena pertenencia, se impondrá reclusión de uno a cuatro años.
 
-\5) 4) El Código Civil también señala que, el que por acción u omisión causa daño a otro, interviniendo culpa o negligencia, está obligado a reparar el daño causado. Esta obligación es exigible no solo por los actos u omisiones propios, sino por los de aquellas personas de quienes se debe responder.
+\5) Código Penal (Art. 218, 224 y 227).
+
+\4) El Código Civil también señala que, el que por acción u omisión causa daño a otro, interviniendo culpa o negligencia, está obligado a reparar el daño causado. Esta obligación es exigible no solo por los actos u omisiones propios, sino por los de aquellas personas de quienes se debe responder.
 
 El Estado es responsable en este concepto, cuando obra por mediación de un agente especial, pero no cuando el daño hubiese sido causado por el funcionario a quien propiamente corresponda la gestión practicada.
 
-\6) 5) El Código Civil establece que el propietario de un edificio es responsable de los daños que resulten de la ruina o parte de él, si esta se sobreviniere por falta de las reparaciones necesarias.
+\6) Código Civil (Art. 2236 y 2237).
+
+\5) El Código Civil establece que el propietario de un edificio es responsable de los daños que resulten de la ruina o parte de él, si esta se sobreviniere por falta de las reparaciones necesarias.
+
+Código Civil (Art. 2240).
 
 \6) Corresponde al MP, promover las acciones a que hubiere lugar para hacer efectiva la responsabilidad civil, penal, administrativa o disciplinaria en que hubieren incurrido los funcionarios o empleados públicos, con motivo o en ocasión del ejercicio de sus funciones y empleos, con excepción de los que competen a la PGR conforme la Constitución de la República.
+
+\7) Ley del MP (art 16).
 
 #### Artículo 120
 

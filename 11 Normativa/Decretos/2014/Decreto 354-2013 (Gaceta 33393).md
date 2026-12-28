@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33393 (2014-03-31)|La Gaceta 33
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140331-33393/download"
-extraido: "2026-11-15"
-huella: "5d88de7e444082c4"
+extraido: "2026-12-28"
+huella: "01072f90a03b030a"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 354-2013
@@ -27,7 +27,13 @@ huella: "5d88de7e444082c4"
 
 ## Texto
 
-integrada, para dinamizar y ampliar sustancialmente el mercado de trabajo a fin de mejorar las condiciones de vida de los hondureños.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que mediante Decreto Legislativo No. 230-2010 del 4 de noviembre del 2010 se aprobó el Programa Nacional de Empleo por Hora, como un programa especial de emergencia de carácter temporal, con el fin de fomentar el empleo digno, mantener los puestos de trabajo existentes, evitar el crecimiento de lo índices de desempleo y subempleo en el país, con la ampliación de nuevas oportunidades de trabajo para la población hondureña, en los momentos de crisis económica para el país, con vigencia al 31 de enero de 2014.
+
+CONSIDERANDO: Que las entidades responsables de la coordinación, supervisión y control del Programa Nacional de Empleo por Hora, reportan resultados satisfactorios como consecuencia de su implementación, dado que ha permitido la generación de al menos 177,369 empleos en todo el país, contribuyendo a la reactivación de la economía de las empresas más vulnerables del país, como lo son las micro, pequeña y mediana empresas (MIPYMES) e impactando en los conglomerados poblacionales con más problemas de empleo, tal es el caso de la población joven.
+
+CONSIDERANDO: Que las condiciones actuales de la economía y el mercado de trabajo y la tasa de desempleo abierto que presenta el país, hacen imperativo, la aprobación de leyes que amplíen las oportunidades de empleo y acceso al trabajo, que promuevan la reactivación económica integrada, para dinamizar y ampliar sustancialmente el mercado de trabajo a fin de mejorar las condiciones de vida de los hondureños.
 
 CONSIDERANDO: Que la Constitución de la República garantiza que toda persona tiene derecho al trabajo, a escoger libremente su ocupación y a renunciar a ella, a condiciones equitativas y satisfactorias de trabajo y a la protección contra el desempleo.
 

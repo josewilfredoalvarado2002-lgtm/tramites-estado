@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "08-2013"
 titulo: "ACUERDO No. 08-2013"
-emisor: "Secretaría de Estado Interior y Población"
+emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33128
 gaceta_fecha: "2013-05-20"
 gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33128 (2013-05-20)|La Gaceta 33128]]"
 paginas: "A. 5"
 sumario: "Acuerdos Nos.: 06-2013, 07-2013, 08-2013, 15-2013, 17-2013 y 23-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130520-33128/download"
-extraido: "2026-11-15"
-huella: "8840f95b2f87fffa"
+extraido: "2026-12-28"
+huella: "cd012869b5c4da2e"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 08-2013
@@ -20,7 +20,7 @@ huella: "8840f95b2f87fffa"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 08-2013 |
-| Emisor | Secretaría de Estado Interior y Población |
+| Emisor | Secretaría de Estado en los Despachos del Interior y Población |
 | Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33128 (2013-05-20)\|La Gaceta 33128]] del 2013-05-20 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 06-2013, 07-2013, 08-2013, 15-2013, 17-2013 y 23-2013. |
@@ -43,7 +43,7 @@ COMUNÍQUESE Y PUBLÍQUESE.
 
 Dado en la ciudad de Tegucigalpa, municipio del Distrito Central, a los veinticuatro días del mes de enero del año dos mil trece.
 
-PORFIRIO LOBO SOSA PRESIDENTE CARLOS ÁFRICO MADRID HART SECRETARIO DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN en los Despachos del Interior y Población
+PORFIRIO LOBO SOSA PRESIDENTE CARLOS ÁFRICO MADRID HART SECRETARIO DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN
 
 ## Fuente
 

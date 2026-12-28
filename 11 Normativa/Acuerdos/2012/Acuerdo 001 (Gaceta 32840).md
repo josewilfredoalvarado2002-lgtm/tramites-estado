@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07)|La Gaceta 32
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 334, 335, 001, 002, 003, 005 y 006."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120607-32840/download"
-extraido: "2026-11-15"
-huella: "31c97da364db2f0f"
+extraido: "2026-12-28"
+huella: "b8fc3b739204c1eb"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 001
@@ -43,7 +43,7 @@ Vecinos de: La Ceiba, Atlántida.
 
 Previo entero de (Lps. 10.00) DIEZ LEMPIRAS, en la Oficina que la Secretaría de Finanzas designe. COMUNÍQUESE. F) SECRETARIO DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA. F) SECRETARIO GENERAL.
 
-SECRETARIO GENERAL los Despachos de Gobernación y Justicia
+SECRETARIO GENERAL
 
 ## Fuente
 

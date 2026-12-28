@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "917-13"
 titulo: "ACUERDO No. 917-13"
-emisor: "Secretaría de Estado en Agricultura y Ganadería"
+emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33420
 gaceta_fecha: "2014-05-07"
 gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07)|La Gaceta 33420]]"
 paginas: "A. 21 - 23"
 sumario: "Acuerdos Nos.: 916-13 y 917-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140507-33420/download"
-extraido: "2026-11-15"
-huella: "fae4c84706113922"
+extraido: "2026-12-28"
+huella: "13d96b165440317b"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 917-13
@@ -20,7 +20,7 @@ huella: "fae4c84706113922"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 917-13 |
-| Emisor | Secretaría de Estado en Agricultura y Ganadería |
+| Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
 | Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07)\|La Gaceta 33420]] del 2014-05-07 |
 | Páginas | A. 21 - 23 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 916-13 y 917-13. |
@@ -40,6 +40,8 @@ Asimismo, en la aplicación de la Ley Fitozoosanitaria, se emitieron acciones co
 CONSIDERANDO: Que mediante Acuerdo Ejecutivo No. 894-01-A del 28 de septiembre de 2001, Honduras se declaró “País Libre” de las enfermedades New Castle, Influenza Aviar, Laringotraqueitis infecciosa y Salmonelosis Aviar (Tifosis y Pulorosis). También mediante Acuerdo Ejecutivo No. 766-02, del 27 de agosto de 2002, se creó el Reglamento para el Programa de la Prevención, Control y erradicación de New Castle velogénico.
 
 CONSIDERANDO: Que según Acuerdo Ejecutivo No. 088-08 del 26 de febrero de 2008 el Presidente Constitucional de la República, creó “La Comisión de Sanidad e Inocuidad de la Cadena Avícola (CSICA)”, en cuyo objetivo número 2 se establece que dicha Comisión puede: “Elaborar los estándares operativos o reglamentarios en bioseguridad y otras normas sanitarias que aseguren la prevención de enfermedades con el fin de garantizar la producción y la productividad de la Avicultura Nacional”.
+
+CONSIDERANDO: Que la SAG y la FEDAVIH suscribió “EL CONVENIO DE COOPERACIÓN TÉCNICO-FINANCIERO, PARA APOYAR EL SECTOR AVICOLA NACIONAL”, instrumento que contribuye a mantener el estatus sanitario que posee el país de haber sido declarado libre a las enfermedades de New Castle, Influenza Aviar, Laringotraqueitis Infecciosa y Salmonélosis Aviar”, y tomando en consideración la fuerte inversión que se ha destinado en recursos humanos y financieros para su sostenimiento, la Secretaría de Agricultura y Ganadería (SAG), a través del SENASA, en coordinación con el sector privado avícola y la CSICA, reconociendo que la bioseguridad y la vigilancia epidemiológica son los principales elementos para la prevención y lucha contra las enfermedades: Considera que para someter a las unidades de producción avícola del país a un eficiente control técnico-científico, es prioritario regular mediante el presente instrumento legal el establecimiento y funcionamiento de las granjas y demás instalaciones avícolas de engorde.
 
 POR TANTO:
 

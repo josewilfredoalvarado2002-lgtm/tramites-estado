@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34386 (2017-07-10)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 0176"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170710-34386/download"
-extraido: "2026-11-15"
-huella: "61d4acdbb9a0788b"
+extraido: "2026-12-28"
+huella: "23fd15fe62e6878d"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo 0176
@@ -26,6 +26,10 @@ huella: "61d4acdbb9a0788b"
 | Según el sumario de La Gaceta | Acuerdo 0176 |
 
 ## Texto
+
+Secretaría de Infraestructura y Servicios Públicos
+
+ACUERDO 0176
 
 09 de junio del 2017
 

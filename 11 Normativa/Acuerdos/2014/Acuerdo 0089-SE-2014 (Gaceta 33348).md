@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33348 (2014-02-06)|La Gaceta 33
 paginas: "A. 21 - 32"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140206-33348/download"
-extraido: "2026-11-15"
-huella: "8cc30f6a064d22bd"
+extraido: "2026-12-28"
+huella: "a6be6d74d74d1206"
 ---
 <!-- portal:inicio -->
 # ACUERDO MINISTERIAL No. 0089-SE-2014
@@ -41,7 +41,7 @@ CONSIDERANDO: Que el Currículo Nacional Básico (CNB), define a la Educación M
 
 (BCH) y Bachillerato Técnico Profesional (BTP).
 
-CONSIDERANDO: Que el Currículo Nacional Básico CNB, en su apartado 3.1.3 Pág. 95, define la modalidad Técnico Profesional como la oferta que permitirá a las y los estudiantes para adquirir las competencias que le permitan acceder al mercado
+CONSIDERANDO: Que el Currículo Nacional Básico CNB, en su apartado 3.1.3 Pág. 95, define la modalidad Técnico Profesional como la oferta que permitirá a las y los estudiantes para adquirir las competencias que le permitan acceder al mercado laboral o continuar estudios en el nivel de educación superior, esta modalidad se desarrollará con una duración de tres años.
 
 CONSIDERANDO: Que en la actualidad existen carreras aprobadas mediante acuerdo 0592-EP-79, 6200-SE-97, 494- SE-96, 2867-SE-07, 1075-SE-09, estos tres últimos con planes de estudios tan similares que generan conflictos al momento de tramitar equivalencia de estudio, reconocimiento de títulos e incorporación de las mismas, para continuar estudios en el nivel superior.
 

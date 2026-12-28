@@ -2,32 +2,34 @@
 tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "458-2017"
-titulo: "Según el sumario de La Gaceta: Acuerdo No. 458-2017"
-emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
+titulo: "ACUERDO No. 458-2017"
+emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34604
 gaceta_fecha: "2018-03-28"
 gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34604 (2018-03-28)|La Gaceta 34604]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 458-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180328-34604/download"
-extraido: "2026-11-15"
-huella: "f0b5c1c22b4417eb"
+extraido: "2026-12-28"
+huella: "2bb238abfea0099d"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Acuerdo No. 458-2017
+# ACUERDO No. 458-2017
 
 | Dato | Valor |
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 458-2017 |
-| Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
+| Emisor | Secretaría de Agricultura y Ganadería |
 | Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34604 (2018-03-28)\|La Gaceta 34604]] del 2018-03-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 458-2017 |
 
 ## Texto
 
-y Ganadería Tegucigalpa, M.D.C., 24 Nov. 2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+Tegucigalpa, M.D.C., 24 Nov. 2017
+
+EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
 
 CONSIDERANDO: Que el Presidente de la República en Consejo de Secretarios de Estado, en fecha veintiocho de septiembre del año dos mil dieciséis, emitió el Decreto Ejecutivo Número PCM-069-2016, publicado en el Diario Oficial “La Gaceta” No. 34,149, mediante el cual declaró Situación de Emergencia a Nivel de once (11) Departamentos de la República de Honduras.
 

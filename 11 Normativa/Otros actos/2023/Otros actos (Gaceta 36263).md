@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36263 (2023-06-24)|La Gaceta 36
 paginas: "A. 1 - 60"
 sumario: "Acuerdo Marco para la Competividad de la Cadena Agroalimentaria del Rubro de Marañón entre la Secretaría de Estado en los Despachos de Agricultura y Ganadería y el Sector Privado (2022-2026)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230624-36263/download"
-extraido: "2026-11-14"
-huella: "af4614dacabc62aa"
+extraido: "2026-12-28"
+huella: "f95fd5adcda4d5fe"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo Marco para la Competividad de la Cadena Agroalimentaria del Rubro de Marañón entre la Secretaría de Estado en los Despachos de Agricultura y Ganadería y el Sector Privado (2022-2026)
@@ -27,7 +27,7 @@ huella: "af4614dacabc62aa"
 
 ## Texto
 
-en los Despachos de Agricultura y Ganadería
+Secretaría de Estado en los Despachos de Agricultura y Ganadería
 
 ACUERDO MARCO PARA LA COMPETITIVIDAD DE LA CADENA AGROALIMENTARIA DEL RUBRO DE MARAÑON ENTRE LA SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA, Y EL SECTOR PRIVADO (2022 – 2026) La Secretaria de Estado en los Despachos de Agricultura y Ganadería, representada por la señora ministra Laura Elena Suazo Torres, mayor de edad, casada, PHD en Extensión Agrícola y Desarrollo, hondureña, con Tarjeta de Identidad No. 1201-1976-00144, de este domicilio, nombrada mediante Acuerdo Ejecutivo No. 011-2022 de fecha 27 de enero del 2022 y los miembros del Comité Nacional de la Cadena de Marañón, representados por actores privados como:
 
@@ -63,7 +63,9 @@ B. La producción del marañón en la Región 13 del Golfo de Fonseca En la Regi
 
 La Región 13 y ahora en otras zonas como Comayagua y La Mosquita existen pequeñas plantaciones de marañón mayoritariamente de variedades trinitarias3 y jamaiquinas reproducidas sexualmente de semillas provenientes de El Salvador y que se caracterizan por producir un árbol de marañón gigante de más de 15 metros, con un falso fruto de diferentes tamaños y formas, rústico, pero resistente a plagas y enfermedades. Este marañón produce una almendra de muy buena calidad, lo que le ha permitido comercializarla a nivel internacional. Según un análisis preliminar en el 2014 reporta que se generó una oferta aproximada a los 12,898 qq de nuez de marañón que equivalen a 586.27 TM que en términos monetarios representan US$ 4, 103,890. La producción está concentrada en 9 municipios de ambos departamentos (Ver tabla 1.) 3 Análisis Preliminar y Plan de Mejora. Cadena Mara­ ñón. Año 2014. V. Aplicano Tabla 1: Número de productores, área y producción por municipio.
 
-Porcentaj e s Porcentaj Producció Porcentaj e n (qq) e (Mz) Depto. de Choluteca 1,011 86.93% 1,636.9 5 75.62% 11,528.59 89.39% Choluteca 6 0.52% 3 0.14% 17.5 0.14% Concepció n de María 50 4.30% 62.47 2.89% 294.3 2.28% El Corpus 18 1.55% 17.75 0.82% 139.5 1.08% El Triunfo 638 54.86% 915.21 42.28% 5,151.45 39.94% Namasigu e 299 25.71% 638.52 29.50% 5,925.84 45.95% Depto. de Valle 152 13.07% 527.75 24.38% 1,369 10.61% Amapala 9 0.77% 12.5 0.58% 44 0.34% Langue 97 8.34% 139.25 6.43% 385.5 2.99% Nacaome 10 0.86% 93.5 4.32% 250 1.94% San Lorenzo 36 3.10% 282.5 13.05% 689.5 5.35% Total 1,163 100.00% 2,164.7 100.00% 12,897.59 100.00% Según el análisis el departamento de Choluteca cuenta con el 86.93% de los productores, el 75.62% del área cultivada y el 89.39% de la producción total de la nuez de marañón. Los municipios más importantes son El Triunfo y Namasigüe con el 80.57% de los productores, que generan el 85.89% de la producción total de la región.
+No.
+
+Produtore Porcentaj e s Area Total Porcentaj Producció Porcentaj e n (qq) e (Mz) Depto. de Choluteca 1,011 86.93% 1,636.9 5 75.62% 11,528.59 89.39% Choluteca 6 0.52% 3 0.14% 17.5 0.14% Concepció n de María 50 4.30% 62.47 2.89% 294.3 2.28% El Corpus 18 1.55% 17.75 0.82% 139.5 1.08% El Triunfo 638 54.86% 915.21 42.28% 5,151.45 39.94% Namasigu e 299 25.71% 638.52 29.50% 5,925.84 45.95% Depto. de Valle 152 13.07% 527.75 24.38% 1,369 10.61% Amapala 9 0.77% 12.5 0.58% 44 0.34% Langue 97 8.34% 139.25 6.43% 385.5 2.99% Nacaome 10 0.86% 93.5 4.32% 250 1.94% San Lorenzo 36 3.10% 282.5 13.05% 689.5 5.35% Total 1,163 100.00% 2,164.7 100.00% 12,897.59 100.00% Según el análisis el departamento de Choluteca cuenta con el 86.93% de los productores, el 75.62% del área cultivada y el 89.39% de la producción total de la nuez de marañón. Los municipios más importantes son El Triunfo y Namasigüe con el 80.57% de los productores, que generan el 85.89% de la producción total de la región.
 
 Características socioeconómicas del productor de marañón:
 
@@ -83,7 +85,11 @@ El rendimiento promedio de una mz de marañón a nivel de la región es de 7.33 
 
 El 78.4% de las parcelas de producción se encuentran en un nivel de fácil y medio acceso, únicamente el 30.7% de éstas se encuentran en un terreno plano y la diferencia se encuentra en terreno ondulado y quebrado. Por último, el 71.5% de los productores cuentan con título de sus propiedades y el 27% cuenta con propiedad ejidal.
 
-Tabla # 2 Departamento, rendimiento, numero de árboles y edad de las Departamento y Municipio Rendimiento Edad de las plantaciones Departamento de Choluteca 7.60 128 16.98 Choluteca 5.83 250 11.67 Concepción de Maria 6.68 118 15.65 El Corpus 8.19 92 17.11 El Triunfo 6.79 104 13.94 Namasigue 10.51 77 26.51 Departamento de Valle 3.54 121 20.12 Amapala 5.21 124 10.11 Langue 2.90 142 8.57 Nacaome 2.69 92 30.80 San Lorenzo 3.38 127 31.00 Como se puede observar en la tabla 2, el municipio que presenta mejores rendimientos productivos es Namasigüe del departamento de Choluteca (10.51qq/mz). Según los productores esta situación particular se debe, a que en este municipio se mantiene un micro clima con lluvias regulares y moderadas durante todo el año, debido a su alto nivel de forestación por las plantaciones de marañón. Es de hacer notar que son suelos de un clima tropical seco y de origen volcánico.
+Tabla # 2 Departamento, rendimiento, numero de árboles y edad de las plantaciones.
+
+Departamento y Municipio Rendimiento Edad de las plantaciones Departamento de Choluteca 7.60 128 16.98 (qq/Mz) Num.
+
+Arboles/mz Choluteca 5.83 250 11.67 Concepción de Maria 6.68 118 15.65 El Corpus 8.19 92 17.11 El Triunfo 6.79 104 13.94 Namasigue 10.51 77 26.51 Departamento de Valle 3.54 121 20.12 Amapala 5.21 124 10.11 Langue 2.90 142 8.57 Nacaome 2.69 92 30.80 San Lorenzo 3.38 127 31.00 Como se puede observar en la tabla 2, el municipio que presenta mejores rendimientos productivos es Namasigüe del departamento de Choluteca (10.51qq/mz). Según los productores esta situación particular se debe, a que en este municipio se mantiene un micro clima con lluvias regulares y moderadas durante todo el año, debido a su alto nivel de forestación por las plantaciones de marañón. Es de hacer notar que son suelos de un clima tropical seco y de origen volcánico.
 
 El departamento de Valle, cuenta con los rendimientos más bajos de la región, los municipios de Amapala y Langue, tienen las plantaciones más jóvenes, aunque Nacaome y San Lorenzo cuentan con las plantaciones más viejas que sobrepasan los 30 años de edad. Aún no se establece un criterio objetivo que pueda explicar por qué en el departamento de Valle se tiene el rendimiento más bajo.
 
@@ -215,6 +221,18 @@ Instituciones Financieras: Cooperativa La Chorotega, Cooperativa La Guadalupe, C
 
 • 224 viveros, 26,729 plantas generadas y 20234 plantas sembradas (141 manzanas) a través del Proyecto de Rehabilitación de Medios de Vida” a través del programa DEIT-Sur, La Mancomunidad de MANORCHO con el apoyo de DEIT-Sur en el 2019 más sostenibles y resilientes tales como los Sistemas Agro Forestales (SAF), y la diversificación de la producción intercalando con marañón cultivos de la zona rentables como el ajonjolí, sorgo sureño, pitahaya roja, ayote, maní, coco, limón y frijol de vaina para la seguridad alimentaria, así como mecanismos que permitan incrementar alcance de la asistencia técnica de forma sostenible
 
+• Mejorar La Productividad:
+
+Abordando la problemática por baja densidad de siembra por perdida de árboles o improductivas por su vejes, falta de riego, mal manejo de fincas, ataque de plagas y enfermedades y plantaciones viejas en decadencia siembra de áreas nuevas de marañón mejorado enano y precoz.
+
+• Ampliar y consolidar sistemas de asistencia técnica que respondan a las necesidades de los productores y que impulsen prácticas y tecnologías adecuadas a las necesidades de cada zona, La asistencia debe promover modelos productivos Para ambas acciones ejecutaremos Investigación científica para analizar las nuevas variedades de marañón, Rehabilitación de áreas en decadencia por su vejez injertando marañón más productivo, enano y precoz. Desarrollar paquete de asistencia técnica con Capacitación “No Formal” para productores y productoras (Para técnicos en Marañón y otras frutas, así como Injertadores (as) de plantas se crearon 8 viveros con un total de 60,000 plantas.
+
+• Oportunidades Rurales en el 2019 incremento 700 manzanas, veinte y uno (21) parcelas demostrativas y cinco (5) jardines clónales con tres
+
+(3) variedades (CIAL 14, CIAL 75, australiano)
+
+• • Jardines clónales establecidos Parcelas demostrativas Diversificadas
+
 • Estudio de factibilidad de cultivos asociados al marañón, Productores (as) capacitados
 
 (as) en la diversificación del marañón
@@ -229,11 +247,15 @@ Instituciones Financieras: Cooperativa La Chorotega, Cooperativa La Guadalupe, C
 
 • Mitigación al cambio climático: El Marañón es un cultivo atractivo y por su naturaleza de manejo es amigable con el medio ambiente y no es altamente susceptible al cambio climático.
 
-\3) Procesamiento y Postcosecha Datos Postcosecha 2018-2019 7 empresas procesadoras de la nuez en bruto: El Consorcio Cooperativa La Sureñita con 3 plantas procesadoras mecanismo para optimizar la infraestructura post cosecha y mejorar la eficiencia en el abastecimiento del producto (SUREÑITA, COPAIPUL Y COPROAINEL), luego ETRASAMOT, CREPAIMASUL, EACTRASVALLE y PROMALIPA), un promedio de 20 procesadores artesanales y 14 centros de acopio Diseñar e implementar mecanismos efectivos para la capitalización de las asociaciones de productores que aseguren la sostenibilidad financiera de procesos de beneficiado y post cosecha: Inversión en instalaciones y equipos, mantenimiento, contratación y capacitación de personal, etc.
+\3) Procesamiento y Postcosecha Datos Postcosecha 2018-2019 7 empresas procesadoras de la nuez en bruto: El Consorcio Cooperativa La Sureñita con 3 plantas procesadoras mecanismo para optimizar la infraestructura post cosecha y mejorar la eficiencia en el abastecimiento del producto Definir y consolidar la estrategia para trabajo en red de los centros y microcentros de acopio, como (SUREÑITA, COPAIPUL Y COPROAINEL), luego ETRASAMOT, CREPAIMASUL, EACTRASVALLE y PROMALIPA), un promedio de 20 procesadores artesanales y 14 centros de acopio Diseñar e implementar mecanismos efectivos para la capitalización de las asociaciones de productores que aseguren la sostenibilidad financiera de procesos de beneficiado y post cosecha: Inversión en instalaciones y equipos, mantenimiento, contratación y capacitación de personal, etc.
 
 .
 
+A pesar que a partir del procesamiento del falso fruto y nuez del marañón se pueden obtener alrededor de 42 productos, en Honduras actualmente solo aprovechamos la nuez, pero a nivel local ETRASAMOT produce vino del falso fruto y pasas .
+
 .
+
+Alianzas y acuerdos establecidos con proveedores de servicios: IBS, Sur en Acción, INFOP, AGROTEC PROJOVEN y el CURLP-UNAH .
 
 El marañón es un fruto del cual se pueden obtener un sin número de productos y subproductos y esa diversidad de productos es lo que lo hace atractivo como alternativa para el desarrollo de las familias pobres del área rural y específicamente del corredor seco de Honduras.
 
@@ -295,17 +317,19 @@ Alianzas y acuerdos establecidos con proveedores de servicios: IBS, Sur en Acci�
 
 CAPACIDAD INSTALADA DE LAS PLANTAS DE PROCESO DE MARAÑÓN
 
-Empleados Salario H M Cooperativa la Sureñita 15,000 qq 18 lb oro/qq 9 232 1- Todas las empresas realizan un pago por obra, de las actividades que realizan como quebrado y procesamiento.
+Rendimiento Empleados Salario H M Cooperativa la Empresa Procesadora Capacidad de procesamiento de Planta Sureñita 15,000 qq 18 lb oro/qq 9 232 1- Todas las empresas realizan un pago por obra, de las actividades que realizan como quebrado y procesamiento.
 
-2- No se genera tanto empleo ya que las plantas únicamente procesan entre todas un aproximado de 13000 quintales /año CREPAIMASUL 6,000 qq 18 lb oro/qq 9 59 ETRASAMOT 5,000 qq 18 lb oro/qq 5 12 ANAPROCOMAH 3,000 qq 20 lb oro/qq 1 15 PROMALIPA 15,000 qq 18 lb oro/qq 50 230 20 procesadores Artesanales del 5,000 qq 17 lb. oro/qq 60 100 TOTAL 49,000 qq 134 648 782 empleados/mes de proceso ejecutado
+2- No se genera tanto empleo ya que las plantas únicamente procesan entre todas un aproximado de 13000 quintales /año CREPAIMASUL 6,000 qq 18 lb oro/qq 9 59 ETRASAMOT 5,000 qq 18 lb oro/qq 5 12 ANAPROCOMAH 3,000 qq 20 lb oro/qq 1 15 PROMALIPA 15,000 qq 18 lb oro/qq 50 230 20 procesadores Artesanales del 5,000 qq 17 lb. oro/qq 60 100 Triunfo TOTAL 49,000 qq 134 648 782 empleados/mes de proceso ejecutado
 
-\5) Mercado y exportación Datos de mercado 2019 En Honduras, el cultivo de marañón presenta dos formas de producción: convencional y orgánico. El convencional es aquel que utiliza agroquímicos para su producción. La producción orgánica no utiliza agroquímicos, y es exigida por compradores de Europa y EUA y se realiza bajo el control de una organización certificadora. También existe un elemento marginal del mercado orgánico, y es aquel marañón producido sin ningún manejo, que no es certificado oficialmente, pero que puede ser vendido como “marañón natural” y recibir una bonificación en precio. El 15.23% de los productores tienen certificadas sus plantaciones con BIOLATINA e INOCERT Para la comercialización del marañón hondureño sin cascara se identifican tres opciones: a) la primera lo constituyen los procesadores o comercializadores de marañón que está relacionados con los mercados europeo y americano. En este grupo se identifican compradores grandes que prefieren establecer relaciones de largo plazo y hacer negocios con suplidores que cumplan con lo que se solicita en volumen, tiempo de entrega y calidad, y en quienes puedan confiar; b) La segunda opción es suplir de almendra al mercado centroamericano, ya que los precios del marañón son al menos iguales o mayores que los precios internacionales.
+\5) Mercado y exportación Datos de mercado 2019 En Honduras, el cultivo de marañón presenta dos formas de producción: convencional y orgánico. El convencional es aquel que utiliza agroquímicos para su producción. La producción orgánica no utiliza agroquímicos, y es exigida por compradores de Europa y EUA y se realiza bajo el control de una organización certificadora. También existe un elemento marginal del mercado orgánico, y es aquel marañón producido sin ningún manejo, que no es certificado oficialmente, pero que puede ser vendido como “marañón natural” y recibir una bonificación en precio. El 15.23% de los productores tienen certificadas sus plantaciones con BIOLATINA e INOCERT Trabajar en el desarrollo de marcas de origen o marcas colectivas que posicionen la almendra del marañón hondureño a nivel internacional.
+
+Para la comercialización del marañón hondureño sin cascara se identifican tres opciones: a) la primera lo constituyen los procesadores o comercializadores de marañón que está relacionados con los mercados europeo y americano. En este grupo se identifican compradores grandes que prefieren establecer relaciones de largo plazo y hacer negocios con suplidores que cumplan con lo que se solicita en volumen, tiempo de entrega y calidad, y en quienes puedan confiar; b) La segunda opción es suplir de almendra al mercado centroamericano, ya que los precios del marañón son al menos iguales o mayores que los precios internacionales.
 
 Acá también se podría incluir el mercado nacional, al cual se distribuye el marañón a través de ferias, mercados y tiendas de conveniencia ubicadas en gasolineras y; c) la tercera opción es el mercado orgánico del marañón.
 
 Comercializar el jugo o refresco producido por las asociaciones de productores a empresas dedicadas a este rubro.
 
-El eslabón de comercialización está conformado por más de 50 intermediarios locales y por 4 empresas que exportan directamente. Las principales limitantes para este eslabón son la falta de capacidades administrativas y de mercadeo, así como la falta de capital para la compra de materia prima.
+Buscar nuevos nichos de mercado con precios competitivos para la almendra procesada El eslabón de comercialización está conformado por más de 50 intermediarios locales y por 4 empresas que exportan directamente. Las principales limitantes para este eslabón son la falta de capacidades administrativas y de mercadeo, así como la falta de capital para la compra de materia prima.
 
 La comercialización del marañón en la Región Sur está poco desarrollada, lo que resulta en una cadena agro empresarial con altos costos de transacción y deficiencias en cada etapa.
 
@@ -313,11 +337,17 @@ Estas fallas amenazan la calidad e inocuidad de los productos, así como la rent
 
 \6) Servicios no financieros Mejorar el sistema de generación y transferencia de conocimiento para: i) asegurar que la información y resultados obtenidos de estudios e investigaciones pueda ser utilizada para la toma de decisiones oportuna y la orientación de la asistencia técnica que se brinda en el sector; ii) establecer mecanismos de recolección, triangulación y análisis de información que faciliten el acceso a información actualizada y confiable sobre la cadena y el sector; iii) generar información sobre indicadores o metas concretas que aporten en evidenciar avances en aspectos de producción y productividad.
 
-Asegurar que los resultados de investigaciones y estudios sean divulgados y utilizados por diversos actores de la cadena para la toma de decisiones estratégicas, técnicas y administrativas que beneficien al sector.
+Datos:
 
-Homologar aspectos relacionados con el paquete de formación básica a productores, facilitadores de Escuelas de Campo (ECA’s) y técnicos en el sector; y los paquetes de tecnologías más adecuados Incluir el monitoreo y evaluación (MEL) para todos los procesos proceso, Oportunidades Rurales con el sistema de monitoreo.
+El Programa Emprendesur y Oportunidades Rurales iniciaron con el establecimiento de Escuelas de Campo en Choluteca y valle Asegurar que los resultados de investigaciones y estudios sean divulgados y utilizados por diversos actores de la cadena para la toma de decisiones estratégicas, técnicas y administrativas que beneficien al sector.
+
+Alianzas y acuerdos establecidos con proveedores de servicios: con la SAG (DICTA, SENASA, SEDUCA Y PRONAGRO), Sur en Acción, y por establecer con INFOP y el CURLP-UNAH.
+
+Homologar aspectos relacionados con el paquete de formación básica a productores, facilitadores de Escuelas de Campo (ECA’s) y técnicos en el sector; y los paquetes de tecnologías más adecuados Incluir el monitoreo y evaluación (MEL) para todos los procesos El Programa DEIT (Technoserve- Ayuda en Acción) ya inicio este proceso, Oportunidades Rurales con el sistema de monitoreo.
 
 \7) Servicios financieros Generar y gestionar políticas públicas para facilitar el acceso al financiamiento para el rubro.
+
+Datos Servicios financieros No existen líneas de crédito para la siembra de nuevas áreas ni productos financieros acordes.
 
 Nuevos productos financieros acorde al contexto actual Consolidar los sistemas de financiamiento al servicio de los productores y procesadores de nuez y falso fruto de marañón.
 
@@ -327,15 +357,19 @@ Ejecutar una gira de intercambio a la Cadena de Cacao en enero 2023 Buscar una a
 
 \8) Gobernanza del sector Consolidar y dinamizar la gobernanza del sector.
 
-Es necesario asegurar la incorporación, permanencia y contribución de más actores para fortalecer las acciones impulsadas a nivel regional (Choluteca y Valle) y luego a nivel nacional a favor de la cadena de marañón.
+Es necesario asegurar la incorporación, permanencia y contribución de más actores para fortalecer las acciones impulsadas a nivel regional (Choluteca y Datos de Gobernanza 2019 Actualmente solo existe un Comité de cadena, que se convertirá en el Comité Nacional.
+
+Valle) y luego a nivel nacional a favor de la cadena de marañón.
 
 La Mancomunidades están apoyando la organización de Comités Regionales, Municipales o de Mancomunidades Tenemos un Censo de Productores del 2015 y en octubre del 2022 se presentó el censo de la cadena de marañón realizado con el aporte del proyecto Oportunidades Rurales y DEITSUR Asignar responsabilidades en cuanto a procesos de coordinación, impulso, implementación o monitoreo que es necesario realizar para asegurar el desarrollo y efectividad del AMC.
 
 Esta distribución puede realizarse y revisarse de forma anual —puede ser acorde a temas de interés, función clave o agenda de trabajo de los actores involucrados—, Esta asignación se puede realizar cuando se elabore la planificación operativa Elaborar el reglamento del Comité Nacional y de los Comités que se organizaran para orientar su quehacer y establecer aspectos generales sobre su funcionamiento y dinamización. Esto asegurará una labor más efectiva y más alineada con el quehacer del Comité Nacional de la Cadena de Marañón ya existente Diseñar y gestionar un mecanismo de sostenimiento económico para las estructuras y operación del Comité Nacional de la Cadena.
 
-Se piensa en donar cierta cantidad de dinero por kilo exportado Los proyectos o programas de cooperantes nacionales e internacionales, se alineen y armonicen con el AMC 2022-2026 para dar un cumplimiento más completo a las estrategias y acciones proyectadas, y asegurar el cumplimiento de metas.
+Se piensa en donar cierta cantidad de dinero por kilo exportado
 
-Orientar las acciones para asegurar una prestación de servicios mejor distribuida y más eficiente —nivel geográfico y técnico.
+\9) Cooperación internacional Los proyectos o programas de cooperantes nacionales e internacionales, se alineen y armonicen con el AMC 2022-2026 para dar un cumplimiento más completo a las estrategias y acciones proyectadas, y asegurar el cumplimiento de metas.
+
+Datos 2019 El Comité de Cadena organizo la Mesa de Cooperantes, pero solo Emprendesur proporciona información relevante Existe aún recelo institucional entre los cooperantes presentes en la región (Oportunidades Rurales y DEIT-SUR) Orientar las acciones para asegurar una prestación de servicios mejor distribuida y más eficiente —nivel geográfico y técnico.
 
 Establecer espacios y mecanismos que aseguren que las instituciones y programas que trabajan con el sector marañonero compartan y actualicen información con relación a las acciones realizadas, los logros obtenidos e información o datos sobre aspectos como producción, productividad, comercialización, etc. Esto facilitara el monitoreo, evaluación y obtención de información actualizada sobre el sector.
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35807 (2021-12-27)|La Gaceta 35
 paginas: "A. 1 - 29"
 sumario: "Acuerdo No. 084-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211227-35807/download"
-extraido: "2026-11-14"
-huella: "c8de7b08cbc7ce30"
+extraido: "2026-12-28"
+huella: "cf5133a7a0fb2b48"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 084-2021
@@ -825,7 +825,7 @@ VENCIDO. En virtud de lo establecido en el artículo anterior, respecto a la cla
 
 CLASIFICACION DE LAS INFRACCIONES DE LA LEY DE PROTECCION AL CONSUMIDOR INFRACCION
 
-ARTICULOS
+ARTICULOS TIPO DE INFRACCION SANCION PECUNIARIA
 
 DE
 
@@ -837,11 +837,13 @@ Ofrecer o vender al consumidor bienes para el consumo o la salud sin la debida a
 
 MUY GRAVE
 
-Por primera vez de 6 a 10 20 numeral 13
+Por primera vez de 6 a 10 salarios mínimos.
+
+20 numeral 13
 
 MUY GRAVE
 
-Por primera vez de 6 a 10 salarios mínimos.
+Por primera vez de 6 a 10 Ofrecer o vender bienes con posterioridad a su fecha de vencimiento. salarios mínimos.
 
 Ofrecer o utilizar de manera experimental, importar o comercializar materiales, materias primas, bienes o servicios cuya producción y su comercialización este prohibida o no aprobada en su país de origen o de fabricación.
 
@@ -849,29 +851,35 @@ Ofrecer o utilizar de manera experimental, importar o comercializar materiales, 
 
 64. MUY GRAVE
 
-Por primera vez de 6 a 10 19 numeral 2
+Por primera vez de 6 a 10 salarios mínimos.
+
+19 numeral 2
 
 MUY GRAVE
 
-Por primera vez de 6 a 10
+Por primera vez de 6 a 10 No retirar del mercado bienes o servicios que, con posterioridad a la introducción de los mismos en el mercado de producción tengan conocimiento de su peligrosidad. salarios mínimos.
 
 Artículo 62, 63
 
 MUY GRAVE
 
-Por primera vez de 6 a 10
+Por primera vez de 6 a 10 Incumplir las instrucciones y normas establecidas en la comercialización de bienes y servicios cuya utilización pueda suponer un riesgo para la salud o la integridad física de los consumidores. salarios mínimos.
 
-Artículo 65 MUY GRAVE Por primera vez de 6 a 10 ACCIONES QUE ATENTAN CONTRA EL HONOR O LA IMAGEN DEL CONSUMIDOR.
+Artículo 65 MUY GRAVE Por primera vez de 6 a 10 Por comercializar bienes o servicios que con posterioridad a la introducción de los mismos tenga conocimiento en el mercado de consumo de su peligrosidad y tal hecho no sea informado a la Autoridad y a los consumidores. salarios mínimos.
+
+ACCIONES QUE ATENTAN CONTRA EL HONOR O LA IMAGEN DEL CONSUMIDOR.
 
 Realizar acciones y/o cobros que atenten o dañen el honor o la imagen de los consumidores.
 
-20 numeral 4,
+GRAVE
+
+Por primera vez de 1 a 5 20 numeral 4,
 
 Articulo 67y 68 salarios mínimos.
 
 ´ numeral 6
 
-Articulo 67 GRAVE Por primera vez de 1 a 5 salarios mínimos.
+Articulo 67 GRAVE Por primera vez de 1 a 5 No garantizar las condiciones de atención o trato digno al consumidor. salarios mínimos.
 
 Negar o condicionar la provisión de bienes o servicios al consumidor por razones de raza, sexo, clase, religión, edad y cualquier otra lesiva a la dignidad humana;
 
@@ -879,17 +887,21 @@ Negar o condicionar la provisión de bienes o servicios al consumidor por razone
 
 GRAVE
 
-Por primera vez de 1 a 5 68 numeral 5
+Por primera vez de 1 a 5 salarios mínimos.
+
+68 numeral 5
 
 GRAVE
 
-Por primera vez de 1 a 5 9 numeral 14
+Por primera vez de 1 a 5 Hacer circular información o cualquier otra acción que desprestigie al consumidor a causa de las acciones que realice en ejercicio de sus derechos; salarios mínimos.
+
+9 numeral 14
 
 GRAVE
 
 Por primera vez de 1 a 5 salarios mínimos.
 
-INFRACCIONES QUE ATENTAN CONTRA LOS INTERESES ECONOMICOS DE LOS CONSUMIDORES.
+No proporcionar atención especial y prioritaria cuando se trate de consumidores menores de edad, discapacitados, mujeres gestantes y adultos mayores INFRACCIONES QUE ATENTAN CONTRA LOS INTERESES ECONOMICOS DE LOS CONSUMIDORES.
 
 La Protección de sus Intereses Económicos mediante un trato equitativo y no discriminatorio o abusivo por parte de los proveedores de bienes o servicios.
 
@@ -905,7 +917,13 @@ GRAVE
 
 Por primera vez de 1 a 5 salarios mínimos.
 
-Condicionar la adquisición de bienes o servicios a los de otros bienes o servicios no requeridos por el consumidor. Se exceptúan los que de acuerdo a los usos y costumbres comerciales sean ofrecidos en conjunto 68 numeral 1 GRAVE Por primera vez de 1 a 5 salarios mínimos.
+Condicionar la adquisición de bienes o servicios a los de otros bienes o servicios no requeridos por el consumidor. Se exceptúan los que de acuerdo a los usos y costumbres comerciales sean ofrecidos en conjunto La libertad de elección del bien o servicio.
+
+68 numeral 1
+
+GRAVE
+
+Por primera vez de 1 a 5 salarios mínimos.
 
 La libertad de contratación.
 
@@ -931,11 +949,15 @@ GRAVE
 
 Por primera vez de 1 a 5 salarios mínimos.
 
+Colocar sellos, pegamentos, cintas adhesivas o mecanismos análogos en los bienes impidiendo al consumidor su libre utilización, salvo los empleados por el fabricante para efectos de garantía;
+
 20 numeral 8
 
 GRAVE
 
 Por primera vez de 1 a 5 salarios mínimos.
+
+Condicionar al consumidor la garantía de los bienes o servicios a la adquisición de repuestos, materiales e insumos ofrecidos por el mismo proveedor, sin permitirle la libertad de contratación.
 
 9 numeral 6
 
@@ -943,37 +965,59 @@ GRAVE
 
 Por primera vez de 1 a 5 salarios mínimos.
 
+Emplear publicidad engañosa, modalidades de ventas coercitivas o discriminatorias y las prácticas y cláusulas abusivas que se le impongan en perjuicio de sus intereses económicos.
+
 9 numeral 8
 
 GRAVE
 
 Por primera vez de 1 a 5 salarios mínimos.
 
+La no indemnización integral al consumidor en caso de daño producido por incumplimiento de lo convenido en la transacción y/o violación a las disposiciones de ésta y otras leyes por parte del proveedor.
+
 MUY GRAVE
 
-Por primera vez de 6 a 10 20 numeral 1, 68 numeral 8 y 9 19 numeral 7 MUY GRAVE Por primera vez de 6 a 10 GRAVE Por primera vez de 1 a 5 19 numeral 10 y 11 establecidos en Ley e Incumplimiento de las condiciones de la cotización hechas al consumidor. salarios mínimos.
+Por primera vez de 6 a 10 20 numeral 1, 68 numeral 8 y 9 Acaparar, especular, adulterar, desabastecer o negar la venta de bienes para el consumo o la salud, así como de los insumos indispensables, materias primas, materiales, envases, empaques y productos semielaborados necesarios para su producción y comercialización con la finalidad de provocar el alza de sus precios o cualquier otro perjuicio económico al consumidor; salarios mínimos.
+
+19 numeral 7
+
+MUY GRAVE
+
+Por primera vez de 6 a 10 No mantener en buenas condiciones de funcionamiento y debidamente calibradas las pesas, medidas, registradoras, básculas y los demás instrumentos de medición que se utilicen en el negocio o establecimiento. salarios mínimos.
+
+GRAVE
+
+Por primera vez de 1 a 5 19 numeral 10 y 11 Por emitir cotizaciones que no contengan los requisitos establecidos en Ley e Incumplimiento de las condiciones de la cotización hechas al consumidor. salarios mínimos.
 
 20 numeral 10
 
 MUY GRAVE
 
-Por primera vez de 6 a 10 9 numeral 9
+Por primera vez de 6 a 10 Adulterar el peso, masa, volumen o cualquier otra medida especificada, así como la calidad y fecha de vencimiento de los bienes ofrecidos. salarios mínimos.
+
+9 numeral 9
 
 GRAVE
 
-Por primera vez de 1 a 5 9 numeral 11
+Por primera vez de 1 a 5 No brindar el derecho de renegociar las cláusulas contractuales que hayan establecido obligaciones que, en razón de hechos sobrevinientes, las hagan excesivamente onerosas, pudiendo proponer en este caso una modificación del contrato. salarios mínimos.
+
+9 numeral 11
 
 GRAVE
 
-Por primera vez de 1 a 5 68 numeral 7
+Por primera vez de 1 a 5 La no efectiva prevención y reparación de daños patrimoniales o de cualquier índole y la indemnización integral por los perjuicios ocasionados al consumidor, relacionados con los intereses y derechos individuales o de incidencia general o colectiva, y el acceso a los órganos administrativos y judiciales con este propósito. salarios mínimos.
+
+68 numeral 7
 
 GRAVE
 
-Por primera vez de 1 a 5 20 numeral 2
+Por primera vez de 1 a 5 Establecer precios fraccionados para los distintos elementos de un bien o servicio que constituya una unidad, cuando la finalidad asegure también el funcionamiento del bien o servicio, sea el incremento del precio normal para dicho bien o servicio o encubrir el valor completo del bien. salarios mínimos.
+
+20 numeral 2
 
 GRAVE
 
-Por primera vez de 1 a 5 salarios mínimos.
+Por primera vez de 1 a 5 Cobrar un precio superior al exhibido, informado o publicado. salarios mínimos.
 
 Realizar cobros basados en promedios históricos de consumo en la prestación de servicios.
 
@@ -989,33 +1033,57 @@ Solicitar, obligar o permitir al consumidor firmar en blanco, en todo o en parte
 
 GRAVE
 
-Por primera vez de 1 a 5 20 numeral 6
+Por primera vez de 1 a 5 salarios mínimos.
+
+20 numeral 6
 
 GRAVE
 
-Por primera vez de 1 a 5 20 numeral 9
+Por primera vez de 1 a 5 Gestionar o ejecutar el cobro de cualquier documento o título valor antes de la fecha pactada para ello. salarios mínimos.
+
+20 numeral 9
 
 GRAVE
 
-Por primera vez de 1 a 5 20 numeral 11
+Por primera vez de 1 a 5 Negar al consumidor la validez de la garantía cuando el bien sea revisado o reparado en taller ajeno al proveedor y ello no esté prohibido en las condiciones de la garantía del fabricante. salarios mínimos.
+
+20 numeral 11
 
 GRAVE
 
-Por primera vez de 1 a 5 20 numeral 15,
+Por primera vez de 1 a 5 Publicar o utilizar factores y tasas de conversión de moneda extranjera a moneda nacional diferentes a los autorizados por la institución competente. salarios mínimos.
+
+20 numeral 15,
 
 69. GRAVE
 
-Por primera vez de 1 a 5 ´
+Por primera vez de 1 a 5 Exhibir rótulos en los establecimientos o establecer clausulas en los contratos que limiten los derechos del consumidor.
 
-Articulo 25 GRAVE Por primera vez de 1 a 5 ´
+´ salarios mínimos.
 
-Articulo 25 GRAVE Por primera vez de 1 a 5 ´
+Articulo 25 GRAVE Por primera vez de 1 a 5 Comercializar productos con su precio en moneda extranjera y no se establezca su cambio en moneda nacional.
 
-Articulo 26 MENOS ´ en caso de reincidencia multa gradual desde 1 salario mínimo.
+´ salarios mínimos.
+
+Articulo 25 GRAVE Por primera vez de 1 a 5 Incrementar el precio exhibido cuando este sea cancelado en un solo pago con tarjeta de crédito, débito, de compra o cualquier otra análoga.
+
+´ salarios mínimos.
+
+Articulo 26 MENOS Incumplimiento en la diferencia de vuelto, en aquellos casos en los que surjan del monto total a pagar diferencia de dinero y el proveedor no cuente con la cantidad suficiente para la devolución del vuelto correspondiente, la diferencia o redondeo será siempre a favor del consumidor.
+
+´ Por primera
+
+GRAVE vez apercibimiento, en caso de reincidencia multa gradual desde 1 salario mínimo.
 
 Articulo 28 y 29
 
-MENOS en caso de reincidencia multa gradual desde 1 salario mínimo.
+MENOS
+
+Incumplir los parámetros establecidos previamente en relación a las modalidades, condiciones, limitaciones o restricciones de las ofertas.
+
+Por primera
+
+GRAVE vez Apercibimiento, en caso de reincidencia multa gradual desde 1 salario mínimo.
 
 Incumplimiento en la obligación contractual.
 
@@ -1033,71 +1101,105 @@ Artículo 34, 35, salarios mínimos.
 
 Por realizar cobros por traslado de los productos en garantía a fábrica o retorno del bien.
 
+´
+
 Articulo 36 GRAVE Por primera vez de 1 a 5 salarios mínimos.
 
 Incumplimiento del plazo para la reparación de bienes en garantía.
 
-Articulo 38 GRAVE Por primera vez de 1 a 5 salarios mínimos.
+´
 
-Negar la opción de sustitución del bien
+Articulo 38 GRAVE Por primera vez de 1 a 5 ´ salarios mínimos.
+
+Negar la opción de sustitución del bien ´
 
 Articulo 40 GRAVE Por primera vez de 1 a 5 salarios mínimos.
 
 Incumplimiento de los proveedores de servicios financieros y ventas al crédito para consumo de las prohibiciones establecidas.
 
-Artículo 44 GRAVE Por primera vez de 1 a 5
+Artículo 44 GRAVE Por primera vez de 1 a 5 salarios mínimos.
 
 Artículo 45, 46
 
 GRAVE
 
-Por primera vez de 1 a 5 ´
+Por primera vez de 1 a 5 Incumplimiento de la tasa de interés en la prestación de servicios financieros y ventas al crédito.
 
-Articulo 48 GRAVE Por primera vez de 1 a 5 salarios mínimos.
+´ salarios mínimos.
+
+Articulo 48 GRAVE Por primera vez de 1 a 5 Negar el derecho de rescisión contractual. salarios mínimos.
 
 Incumplimiento en el empleo de materiales utilizados en reparaciones estipulados en los contratos de prestación de servicios.
 
-Articulo 49 GRAVE Por primera vez de 1 a 5 ´
+´
 
-Articulo 52 GRAVE Por primera vez de 1 a 5 salarios mínimos.
+Articulo 49 GRAVE Por primera vez de 1 a 5 ´ salarios mínimos.
+
+Articulo 52 GRAVE Por primera vez de 1 a 5 Deficiencia en la prestación del servicio. salarios mínimos.
 
 Incumplimiento en el plazo de entrega de la factura por servicios prestados.
+
+´
 
 Articulo 55 GRAVE Por primera vez de 1 a 5 salarios mínimos.
 
 No brindar al consumidor, en el caso de venta domiciliaria, por correspondencia y otras similares el derecho de revocación de la aceptación contractual.
 
-Artículo 57, 58 salarios mínimos.
+GRAVE
 
-Articulo 60 GRAVE Por primera vez de 1 a 5 salarios mínimos.
+Por primera vez de 1 a 5
+
+Artículo 57, 58 y 59 salarios mínimos.
+
+Articulo 60 GRAVE Por primera vez de 1 a 5 Incumplimiento del plazo para restituir el valor pagado por revocación de la aceptación contractual.
+
+´ salarios mínimos.
 
 Realizar cargos al consumidor por un bien o servicio no requerido.
 
-Articulo 61 GRAVE Por primera vez de 1 a 5 ´
+Articulo 61 GRAVE Por primera vez de 1 a 5 ´ salarios mínimos.
 
-Articulo 69 GRAVE Por primera vez de 1 a 5 salarios mínimos.
+´
+
+Articulo 69 GRAVE Por primera vez de 1 a 5 Por contener los contratos Cláusulas Abusivas. salarios mínimos.
 
 Incumplimiento de los requisitos que deben contener los contratos de adhesión o similares de conformidad a lo establecido por la Dirección General de Protección al Consumidor.
 
-Articulo 70 GRAVE Por primera vez de 1 a 5 ´
+´
 
-Articulo 72 MUY GRAVE Por primera vez de 6 a 10 ´
+Articulo 70 GRAVE Por primera vez de 1 a 5 ´ salarios mínimos.
 
-Articulo 77 GRAVE Por primera salarios mínimos
+Articulo 72 MUY GRAVE Por primera vez de 6 a 10 Incumplir los precios máximos de venta determinados en el correspondiente acuerdo de estabilización de Precios.
+
+´ salarios mínimos.
+
+Articulo 77 GRAVE Por primera No comparecer a audiencia de conciliación vez 1 a 10 salarios mínimos
 
 VI. INCUMPLIMIENTO EN EL DEBER DE INFORMACION A LOS CONSUMIDORES.
 
-9 numeral 5, 19 numeral 3, 22,23,25,47,65.
+GRAVE
+
+Por primera vez de 1 a 5 9 numeral 5, 19 numeral 3, 22,23,25,47,65.
+
+Incumplimiento en el Deber de Información, por parte de los proveedores al no brindar información apropiada, clara, veraz y oportuna sobre los bienes y servicios que comercializan. salarios mínimos.
 
 19 numeral 2
 
 GRAVE
 
-Por primera vez de 1 a 5 19 numeral 5
+Por primera vez de 1 a 5 No Suministrar al consumidor información oportuna, veraz, apropiada y suficiente respecto del precio y de las características esenciales de los bienes o servicios, de tal modo que éste pueda realizar una elección adecuada y razonable. salarios mínimos.
+
+19 numeral 5
 
 GRAVE
 
-Por primera vez de 1 a 5 19 numeral 8, 23 GRAVE Por primera vez de 1 a 5 ensambladores e importadores.
+Por primera vez de 1 a 5 Por no cumplir con la obligación de emitir contratos y/o demás documentos relativos a las relaciones de consumo, violentando las disposiciones de la ley, teniéndose como inexistentes. salarios mínimos.
+
+19 numeral 8, 23
+
+GRAVE
+
+Por primera vez de 1 a 5 El incumplimiento de lo dispuesto en las normas pertinentes relativas al etiquetado de los bienes, siendo responsables de la veracidad del contenido, los productores, fabricantes, envasadores y a los que encomendaren envasar o fabricar, fraccionadores, salarios mínimos. ensambladores e importadores.
 
 El incumplimiento del contenido de las indicaciones consignadas en las etiquetas, serán responsables de la veracidad, los comerciantes mayoristas y minoristas, excepto cuando exhiban la documentación que individualice fehacientemente a los verdaderos responsables de su fabricación, ensamblaje, fraccionamiento, importación o comercialización.
 
@@ -1105,61 +1207,99 @@ El incumplimiento del contenido de las indicaciones consignadas en las etiquetas
 
 GRAVE
 
-Por primera vez de 1 a 5 ´
+Por primera vez de 1 a 5 ´ salarios mínimos.
 
-Articulo 23 GRAVE Por primera vez de 1 a 5 ´
-
-Articulo 24 GRAVE Por primera vez de 1 a 5 ´ GRAVE Por primera vez de 1 a 5
-
-Articulo 9 numeral 9 ´
-
-Articulo 30 GRAVE Por primera vez de 1 a 5 ´
-
-Articulo 31 GRAVE Por primera vez de 1 a 5 ´
-
-Articulo 33 GRAVE Por primera vez de 1 a 5 salarios mínimos.
-
-Incumplimiento de los requisitos que debe contener un certificado de garantía.
-
-Articulo 35 GRAVE Por primera vez de 1 a 5 salarios mínimos.
-
-Incumplimiento de los requisitos que deben
-
-Articulo 43 GRAVE Por primera vez de 1 a 5 consignarse en los contratos de las operaciones financieras y en las de crédito para el consumo.
+Articulo 23 GRAVE Por primera vez de 1 a 5 Incumplir los requisitos de etiquetado establecidos en otras leyes y reglamentos, los bienes pre empacados o envasados para el consumo o la salud.
 
 ´ salarios mínimos.
 
-Articulo 47 GRAVE Por primera vez de 1 a 5 salarios mínimos.
+Articulo 24 GRAVE Por primera vez de 1 a 5 Incumplir el deber de informar a los consumidores que los bienes que comercializan presentan alguna deficiencia, son usados o reconstruidos y se omita esta información en sus documentos de venta.
 
-Incumplimiento de los requisitos que debe contener un presupuesto en la prestación de un servicio.
-
-Articulo 50,51 GRAVE Por primera vez de 1 a 5 ´
-
-Articulo 114 GRAVE Por primera vez de 1 a 5 OTRAS INFRACCIONES No Permitir el libre acceso del personal de la Autoridad de Aplicación a sus establecimientos poniendo a su disposición los documentos y demás elementos necesarios para las diligencias que se realicen.
-
-´
+´ salarios mínimos.
 
 GRAVE
 
 Por primera vez de 1 a 5
 
-Articulo 19 numeral 6 ´ Denuncia Maliciosa.
+Articulo 9 numeral 9 Establecer Cláusulas contractuales en los contratos que vuelvan las obligaciones de los consumidores excesivamente onerosas.
 
-Articulo 91 GRAVE Por primera salarios mínimos Infracciones cometidas por las Asociaciones de consumidores.
+´ salarios mínimos.
+
+Articulo 30 GRAVE Por primera vez de 1 a 5 Incumplimiento de la publicidad realizada en anuncios, prospectos, circulares, etiquetas, embalajes, empaques, manuales u otros medios de difusión.
+
+´ salarios mínimos.
+
+Articulo 31 GRAVE Por primera vez de 1 a 5 Incumplimiento de los requisitos establecidos por la Autoridad de Aplicación para sorteos, concursos y promociones.
+
+´ salarios mínimos.
+
+Articulo 33 GRAVE Por primera vez de 1 a 5 Incumplir con los requisitos que deben contener los documentos de venta. salarios mínimos.
+
+Incumplimiento de los requisitos que debe contener un certificado de garantía.
+
+´
+
+Articulo 35 GRAVE Por primera vez de 1 a 5 salarios mínimos.
+
+Incumplimiento de los requisitos que deben ´
+
+Articulo 43 GRAVE Por primera vez de 1 a 5 consignarse en los contratos de las operaciones financieras y en las de crédito para el consumo.
+
+´ salarios mínimos.
+
+Articulo 47 GRAVE Por primera vez de 1 a 5 Incumplimiento en las modalidades contractuales. salarios mínimos.
+
+Incumplimiento de los requisitos que debe contener un presupuesto en la prestación de un servicio.
+
+´
+
+Articulo 50,51 GRAVE Por primera vez de 1 a 5 ´ salarios mínimos.
+
+Articulo 114 GRAVE Por primera vez de 1 a 5 Incumplimiento de los requisitos que debe cumplir los lotificadores, constructores, promotores y demás personas que intervengan en la asesoría y venta al público de lotes de terreno o viviendas destinadas a casas de habitación, en las operaciones de bienes inmuebles.
+
+OTRAS INFRACCIONES
+
+No Permitir el libre acceso del personal de la Autoridad de Aplicación a sus establecimientos poniendo a su disposición los documentos y demás elementos necesarios para las diligencias que se realicen.
+
+´ salarios mínimos.
+
+GRAVE
+
+Por primera vez de 1 a 5
+
+Articulo 19 numeral 6 ´ salarios mínimos.
+
+Denuncia Maliciosa.
+
+Articulo 91 GRAVE Por primera vez 1 a 5 salarios mínimos Infracciones cometidas por las Asociaciones de consumidores.
+
+´
 
 Articulo 18 y 97
 
 MENOS
 
-´ en caso de reincidencia multa gradual desde 1 salario
+´ Por primera
 
-Articulo 21 MENOS ´ mínimo.
+GRAVE vez apercibimiento, en caso de reincidencia multa gradual desde 1 salario
+
+Articulo 21 MENOS No contar con el Libro de quejas debidamente Autorizado ó por encontrar libros de quejas con faltantes de folios.
+
+´
+
+GRAVE mínimo.
 
 MENOS
 
-Articulo 19 numeral 4 ´
+Articulo 19 No indicar claramente en los lugares de acceso al establecimiento cuando se acepten otros medios de pago además del efectivo.
 
-Articulo 33 MENOS *Las sanciones pecuniarias aplicables serán incrementadas por reincidencia en infracciones a la Ley de Protección al Consumidor en cumplimiento a lo establecido en el artículo 89 de la misma, respetando principios de equidad, proporcionalidad y racionalidad apreciándose y analizándose la documentación que se encuentra en el expediente: el perjuicio resultante de la infracción para el consumidor, la posición del proveedor en el mercado, la capacidad económica del infractor debidamente comprobada mediante sus estados financieros, la cuantía del beneficio económico obtenido por la infracción, la gravedad de los riesgos, la gravedad de los perjuicios sociales derivados de la infracción y su generalización, la reincidencia y las demás circunstancias relevantes del hecho.
+GRAVE numeral 4 ´
+
+Articulo 33 MENOS Incumplimiento de los requisitos que deben contener los documentos de venta.
+
+GRAVE
+
+*Las sanciones pecuniarias aplicables serán incrementadas por reincidencia en infracciones a la Ley de Protección al Consumidor en cumplimiento a lo establecido en el artículo 89 de la misma, respetando principios de equidad, proporcionalidad y racionalidad apreciándose y analizándose la documentación que se encuentra en el expediente: el perjuicio resultante de la infracción para el consumidor, la posición del proveedor en el mercado, la capacidad económica del infractor debidamente comprobada mediante sus estados financieros, la cuantía del beneficio económico obtenido por la infracción, la gravedad de los riesgos, la gravedad de los perjuicios sociales derivados de la infracción y su generalización, la reincidencia y las demás circunstancias relevantes del hecho.
 
 ** En el caso de reincidencia por primera vez, se aplicará una sanción pecuniaria igual a la sanción original aumentada en un (1) salario mínimo.
 

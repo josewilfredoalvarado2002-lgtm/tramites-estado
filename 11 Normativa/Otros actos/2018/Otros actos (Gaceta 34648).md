@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34648 (2018-05-24)|La Gaceta 34
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180524-34648/download"
-extraido: "2026-11-15"
-huella: "79a20c59c55386a1"
+extraido: "2026-12-28"
+huella: "4f3f1b1419e1c014"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,7 +27,7 @@ huella: "79a20c59c55386a1"
 
 ## Texto
 
-Marina Mercante
+Dirección General de la Marina Mercante
 
 REGLAMENTO DE SERVICIOS Y TARIFAS DE LA DIRECCIÓN GENERAL DE LA MARINA MERCANTE TABLA DE CONTENIDO
 

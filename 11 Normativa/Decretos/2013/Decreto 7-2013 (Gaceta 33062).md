@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27)|La Gaceta 33
 paginas: "A. 63"
 sumario: "Decretos Nos.: 3-2013, 5-2013, 6-2013, 7-2013, 8-2013, 13-2013, 60-2012, 193-2012 y 230-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130227-33062/download"
-extraido: "2026-11-15"
-huella: "1c64b54534bef85d"
+extraido: "2026-12-28"
+huella: "e8c71b70933ac70b"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 7-2013
@@ -43,7 +43,11 @@ Que el señor Presidente de la República en su condición de Comandante General
 
 CONSIDERANDO: Que corresponde al Congreso Nacional la atribución de reformar la Constitución, en sesiones ordinarias, con dos tercios de votos de la totalidad de sus miembros. POR TANTO, DECRETA: ARTÍCULO 1.- Reformar el Artículo 279 de la CONSTITUCIÓN DE LA REPÚBLICA, el cual en adelante se leerá así:
 
-“ARTICULO 279.- El Secretario(a) de Estado en el Despacho de Defensa Nacional, será el ciudadano(a) que reúna los requisitos que señala esta Constitución y demás leyes; el Jefe del Estado Mayor Conjunto de las Fuerzas Armadas, será un oficial General o superior con el grado de Coronel de las Armas o su equivalente, en servicio activo, con mérito y liderazgo; hondureño por nacimiento y deberá reunir los requisitos que determine la Ley. No podrá ser Jefe del Estado
+“ARTICULO 279.- El Secretario(a) de Estado en el Despacho de Defensa Nacional, será el ciudadano(a) que reúna los requisitos que señala esta Constitución y demás leyes; el Jefe del Estado Mayor Conjunto de las Fuerzas Armadas, será un oficial General o superior con el grado de Coronel de las Armas o su equivalente, en servicio activo, con mérito y liderazgo; hondureño por nacimiento y deberá reunir los requisitos que determine la Ley. No podrá ser Jefe del Estado Mayor Conjunto ningún pariente del Presidente de la República o de sus sustitutos legales dentro del cuarto grado de consanguinidad y segundo de afinidad.” ARTÍCULO 2.- El presente Decreto debe ser ratificado constitucionalmente por este Congreso Nacional en la subsiguiente Legislatura Ordinaria y entrará en vigencia a partir del día de su publicación en el Diario Oficial La Gaceta. Dado en la ciudad de Tegucigalpa, municipio del Distrito Central, en el Salón de Sesiones del Congreso Nacional, a los veintitrés días del mes de enero de dos mil trece. (F.S.)MAURICIO OLIVA HERRERA, PRESIDENTE. (F.S.) RIGOBERTO CHANG CASTILLO, SECRETARIO. (F.S.) ELISEO NOEL MEJÍA CASTILLO, SECRETARIO. Al Poder Ejecutivo. Por Tanto: Publíquese. Tegucigalpa, M.D.C., 24 de Enero de 2013. (F) PORFIRIO LOBO SOSA, PRESIDENTE DE LA REPÚBLICA.
+
+EL
+
+SECRETARIO DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN, (F) CARLOS ÀFRICO MADRID HART.”
 
 #### Artículo 2
 

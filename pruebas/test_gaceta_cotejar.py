@@ -74,7 +74,7 @@ class Cotejo(unittest.TestCase):
 
     def test_si_pierde_texto_no_se_toca(self):
         antes = C.leer(self.hechas["100"]["notas"][0])
-        i = self.aplicar(self.resultado(100, [acto("100-2012", "corto")], perdidas=60, letras=[500, 5]))
+        i = self.aplicar(self.resultado(100, [acto("100-2012", "corto")], perdidas=60, letras=[500, 5], omitidas_actos=60))
         self.assertEqual((i[100]["estado"], C.leer(self.hechas["100"]["notas"][0])), ("pendiente", antes))
 
     def test_numeros_corridos(self):
@@ -95,6 +95,24 @@ class Cotejo(unittest.TestCase):
                                         avisos=["el enlace del portal abre el PDF de la edición 101 del 2012-01-05"]))
         self.assertEqual((i[100]["estado"], i[100]["actos"]), ("pendiente", []))
         self.assertIn("propio101", C.leer(self.hechas["101"]["notas"][0]))
+
+    def test_enlace_repetido_no_ocupa_el_nombre_de_la_verdadera(self):
+        otra = {"pdf_de_otra": {"numero": 100, "fecha": "2012-01-05"}}
+        self.aplicar(self.resultado(101, [], otra),
+                     self.resultado(102, [acto("102-2012", f"{LARGO} propio102")], {"impresa": {"numero": 101, "fecha": self.hechas["101"]["fecha"]}}))
+        self.assertIn("propio102", C.leer("11 Normativa/Decretos/2012/Decreto 102-2012 (Gaceta 101).md"))
+        est = json.loads(C.leer("estado/gaceta.json"))["ediciones"]
+        self.assertTrue(est["101"]["ruta"].endswith(" - Enlace repetido del portal.md"))
+        self.assertNotEqual(est["101"]["ruta"], est["102"]["ruta"])
+
+    def test_fecha_corregida_a_otro_mes_mueve_los_actos(self):
+        self.aplicar(self.resultado(100, [acto("100-2012", f"{LARGO} propio100")], {"impresa": {"numero": 100, "fecha": "2012-02-05"}}))
+        ruta, mov = self.hechas["100"]["notas"][0], json.loads(C.leer(C.MOVIDAS))
+        self.assertIn((ruta, ruta, "2012-01-05"), [(x["de"], x["a"], x["fecha"]) for x in mov])
+
+    def test_encabezado_repetido_no_es_perdida(self):
+        i = self.aplicar(self.resultado(100, [acto("100-2012", "corto")], perdidas=60, letras=[500, 5]))
+        self.assertFalse(i[100]["conservada"])
 
     def test_no_pisa_una_edicion_sin_cotejar(self):
         with self.assertRaises(ValueError):

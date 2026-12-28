@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36969 (2025-10-16)|La Gaceta 36
 paginas: "A. 8 - 18"
 sumario: "Acuerdos Nos. 016-2025, 079-2025, 083-2025, 089-2025, 097-2025, Acuerdos Institucionales Nos. ICF-091-2025, 092-2025, DE-DCHA-017-2025, DE-DCHA-031-2025, DE-DCHA-032-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251016-36969-2/download"
-extraido: "2026-11-09"
-huella: "43b717ea646d8b4c"
+extraido: "2026-12-28"
+huella: "a2a46f485370b519"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 079-2025
@@ -95,7 +95,9 @@ SEGUNDO: Tener por declarada las siguientes microcuencas:
 
 84 Municipio Depto.
 
-Familias Área (ha) Subcuenca X Y Microcuenca Adentro 298577 1646315 Concepció n Copán 60 1.992961 Chamelecón Alta Río Chamelecón Microcuenca Piedras Colorados 296893 1674304 Florida Copán 420 18.306723 Chamelecón Alta Río Chamelecón Microcuenca Agua Dulce Mecate Blanco 305277 1649822 Veracruz Copán 127 19.194661 Chamelecón Alta Río Chamelecón 4 Microcuenca El Chorro 312500 1652565 Trinidad Copán 840 7.732865 Chamelecón Alta Río Chamelecón 5 Microcuenca El Guamilón 300858 1677301 Florida Copán 222 12.776929 Chamelecón Alta Río Chamelecón 6 Microcuenca El Higo 315571 1653796 Trinidad Copán 170 20.107943 Río Jicatuyo Río Chamelecón 7 Microcuenca El Corralito 314228 1653415 Trinidad Copán 25 7.162834 Chamelecón Alta Río Chamelecón 8 Microcuenca Las Pilitas 316620 1653628 Trinidad Copán 170 21.613331 Chamelecón Alta Río Ulúa 9 Microcuenca Río Amarillo 273801 1654767 Copán Ruinas Copán 320 4.967539 Río Copán Río Motagua TOTAL 2,354 113.855786 Las que a partir de la fecha forman parte de las áreas sujetas a régimen especial de manejo por lo que debe protegerse y conservarse a perpetuidad.
+Familias Área (ha) Subcuenca No.
+
+Nombre X Y Microcuenca Cuenca Adentro 298577 1646315 Concepció n Copán 60 1.992961 Chamelecón Alta Río Chamelecón Montaña 1 Microcuenca Piedras Colorados 296893 1674304 Florida Copán 420 18.306723 Chamelecón Alta Río Chamelecón 2 Microcuenca Agua Dulce Mecate Blanco 305277 1649822 Veracruz Copán 127 19.194661 Chamelecón Alta Río Chamelecón 3 4 Microcuenca El Chorro 312500 1652565 Trinidad Copán 840 7.732865 Chamelecón Alta Río Chamelecón 5 Microcuenca El Guamilón 300858 1677301 Florida Copán 222 12.776929 Chamelecón Alta Río Chamelecón 6 Microcuenca El Higo 315571 1653796 Trinidad Copán 170 20.107943 Río Jicatuyo Río Chamelecón 7 Microcuenca El Corralito 314228 1653415 Trinidad Copán 25 7.162834 Chamelecón Alta Río Chamelecón 8 Microcuenca Las Pilitas 316620 1653628 Trinidad Copán 170 21.613331 Chamelecón Alta Río Ulúa 9 Microcuenca Río Amarillo 273801 1654767 Copán Ruinas Copán 320 4.967539 Río Copán Río Motagua TOTAL 2,354 113.855786 Las que a partir de la fecha forman parte de las áreas sujetas a régimen especial de manejo por lo que debe protegerse y conservarse a perpetuidad.
 
 La relación de medida del polígono de las microcuencas declaradas:
 

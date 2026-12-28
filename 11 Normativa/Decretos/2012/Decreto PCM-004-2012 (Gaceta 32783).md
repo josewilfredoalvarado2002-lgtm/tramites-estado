@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32783 (2012-03-27)|La Gaceta 32
 paginas: "A. 1 - 5"
 sumario: "Decretos Ejecutivos Nos.: PCM-004-2012 y PCM-005-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120327-32783/download"
-extraido: "2026-11-15"
-huella: "3cc98cc0ac3a86fa"
+extraido: "2026-12-28"
+huella: "63146b512aa9de7b"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-004-2012
@@ -27,7 +27,15 @@ huella: "3cc98cc0ac3a86fa"
 
 ## Texto
 
-reformas legales hasta la fecha, no ha sido sustituida y por lo tanto se ha encontrado sin representación efectiva); (c) El Secretario de Estado en los Despachos de Hacienda y Crédito Público (hoy Secretaría de Estado en el Despacho de Finanzas);
+EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA, EN CONSEJO DE MINISTROS
+
+CONSIDERANDO: Que corresponde al Presidente de la República la Administración General del Estado y entre otras atribuciones está la de dirigir la política general del Estado, representarlo y tomar las medidas que sea necesarias para el buen funcionamiento de los servicios públicos.
+
+CONSIDERANDO: Que el Presidente de la República tiene a su cargo la suprema dirección y coordinación de la Administración Pública centralizada y descentralizada, pudiendo actuar por sí o en Consejo de Ministros.
+
+CONSIDERANDO: Que la Empresa Nacional de Energía Eléctrica (ENEE) como un organismo autónomo de Servicio Público, es fundamental para el desarrollo del país y, de conformidad al Artículo 7 de su Ley Constitutiva, contenida en el Decreto Número 48 de la Junta Militar de Gobierno de fecha 20 de febrero de 1957 y publicada en “La Gaceta” Diario Oficial de la República de fecha 27 de febrero de 1957, la Dirección y Gobierno de la misma está a cargo de su Junta Directiva, integrada originalmente a su entrada en vigencia en el año 1957, por funcionarios públicos como: (a) El Secretario de Estado en los Despachos de Obras Públicas y Transporte (hoy esta representación específica está siendo ejercida por el Secretario de Estado en los Despachos de Recursos Naturales y Ambiente);
+
+(b) El Secretario de Estado en el Despacho de Recursos Naturales (esta específica representación no obstante las reformas legales hasta la fecha, no ha sido sustituida y por lo tanto se ha encontrado sin representación efectiva); (c) El Secretario de Estado en los Despachos de Hacienda y Crédito Público (hoy Secretaría de Estado en el Despacho de Finanzas);
 
 (d) El Secretario Ejecutivo del Consejo Superior de Planificación Económica (ocupada posteriormente por el Secretario de Planificación, Coordinación y Presupuesto y más recientemente hasta la fecha por reforma legal, por el Secretario de Estado en los Despachos de Obras Públicas, Transporte y Vivienda); (e) El Presidente del Banco Central de Honduras (actualmente sin representación efectiva por prohibición legal y que requiere reforma legislativa para su posible sustitución); y, (f) Un representante del Consejo Hondureño de la Empresa Privada (COHEP).
 

@@ -5,12 +5,12 @@ numero: "113-2017"
 titulo: "ACUERDO No. 113-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34489
-gaceta_fecha: "2017-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34489 (2017-10-11)|La Gaceta 34489]]"
+gaceta_fecha: "2017-11-11"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34489 (2017-11-11)|La Gaceta 34489]]"
 paginas: "A. 3 - 4"
 sumario: "Decreto No. 118-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo No. 113-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171011-34489/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "d0334d86ab81f528"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "d0334d86ab81f528"
 | Tipo de acto | Acuerdo |
 | Número | 113-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34489 (2017-10-11)\|La Gaceta 34489]] del 2017-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34489 (2017-11-11)\|La Gaceta 34489]] del 2017-11-11 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 118-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo No. 113-2017 |
 
@@ -63,7 +63,7 @@ Secretario de Estado en el Despacho de Desarrollo Económico y Coordinador del G
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34489 del 2017-10-11, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171011-34489/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34489 del 2017-11-11, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171011-34489/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

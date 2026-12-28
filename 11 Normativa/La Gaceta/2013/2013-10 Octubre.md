@@ -24,11 +24,11 @@ tipo: "normativa_mes"
 | 2013-10-14 | [[11 Normativa/La Gaceta/2013/La Gaceta 33252 (2013-10-14)\|La Gaceta 33252]] | 3 |
 | 2013-10-11 | [[11 Normativa/La Gaceta/2013/La Gaceta 33251 (2013-10-11)\|La Gaceta 33251]] | 3 |
 | 2013-10-10 | [[11 Normativa/La Gaceta/2013/La Gaceta 33250 (2013-10-10)\|La Gaceta 33250]] | 4 |
-| 2013-10-09 | [[11 Normativa/La Gaceta/2013/La Gaceta 33249 (2013-10-09)\|La Gaceta 33249]] | 4 |
+| 2013-10-09 | [[11 Normativa/La Gaceta/2013/La Gaceta 33249 (2013-10-09)\|La Gaceta 33249]] | 5 |
 | 2013-10-08 | [[11 Normativa/La Gaceta/2013/La Gaceta 33248 (2013-10-08)\|La Gaceta 33248]] | 5 |
 | 2013-10-07 | [[11 Normativa/La Gaceta/2013/La Gaceta 33247 (2013-10-07)\|La Gaceta 33247]] | 7 |
 | 2013-10-05 | [[11 Normativa/La Gaceta/2013/La Gaceta 33246 (2013-10-05)\|La Gaceta 33246]] | 5 |
 | 2013-10-04 | [[11 Normativa/La Gaceta/2013/La Gaceta 33245 (2013-10-04)\|La Gaceta 33245]] | 6 |
-| 2013-10-02 | [[11 Normativa/La Gaceta/2013/La Gaceta 33244 (2013-10-02)\|La Gaceta 33244]] | 3 |
+| 2013-10-02 | [[11 Normativa/La Gaceta/2013/La Gaceta 33244 (2013-10-02)\|La Gaceta 33244]] | 4 |
 | 2013-10-01 | [[11 Normativa/La Gaceta/2013/La Gaceta 33243 (2013-10-01)\|La Gaceta 33243]] | 1 |
 <!-- portal:fin -->

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35322 (2020-07-23)|La Gaceta 35
 paginas: "A. 1 - 4"
 sumario: "Decretos Legislativos Nos. 82-2020, 84-2020, 90-2020."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200723-35322/download"
-extraido: "2026-11-14"
-huella: "0aa7877617c1f97a"
+extraido: "2026-12-28"
+huella: "84d85cf343ad57fa"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 82-2020
@@ -34,6 +34,8 @@ CONSIDERANDO: Que mediante Decreto No. 903 emitido por la Junta Militar de Gobie
 CONSIDERANDO: Qué el Banco Nacional de Desarrollo Agrícola (BANADESA) que es la única Institución Financiera de Desarrollo de Primer Piso con que cuenta el Estado de Honduras, para impulsar la reactivación del Sector Agropecuario y que la misma a pesar de todo los problemas financieros que ha atravesado ha logrado cubrir los objetivos, para el cual fue creado, pero es imperativo fortalecimiento económico, saneamiento de sus cuentas, bajo un esquema que garantice la eficiencia, transparencia y sostenibilidad de la Institución.
 
 CONSIDERANDO: Que los Productores en los últimos años han sufrido pérdidas en sus actividades, debido a factores internos y externos no imputables a ellos mismos como son:
+
+SUMARIO
 
 Sección A Decretos y Acuerdos
 

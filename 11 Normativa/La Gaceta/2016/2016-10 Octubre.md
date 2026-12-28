@@ -26,7 +26,7 @@ tipo: "normativa_mes"
 | 2016-10-11 | [[11 Normativa/La Gaceta/2016/La Gaceta 34159 (2016-10-11)\|La Gaceta 34159]] | 1 |
 | 2016-10-10 | [[11 Normativa/La Gaceta/2016/La Gaceta 34158 (2016-10-10)\|La Gaceta 34158]] | 1 |
 | 2016-10-08 | [[11 Normativa/La Gaceta/2016/La Gaceta 34157 (2016-10-08)\|La Gaceta 34157]] | 1 |
-| 2016-10-07 | [[11 Normativa/La Gaceta/2016/La Gaceta 34156 (2016-10-07)\|La Gaceta 34156]] | 2 |
+| 2016-10-07 | [[11 Normativa/La Gaceta/2016/La Gaceta 34156 (2016-10-07)\|La Gaceta 34156]] | 3 |
 | 2016-10-06 | [[11 Normativa/La Gaceta/2016/La Gaceta 34155 (2016-10-06)\|La Gaceta 34155]] | 1 |
 | 2016-10-05 | [[11 Normativa/La Gaceta/2016/La Gaceta 34154 (2016-10-05)\|La Gaceta 34154]] | 4 |
 | 2016-10-04 | [[11 Normativa/La Gaceta/2016/La Gaceta 34153 (2016-10-04)\|La Gaceta 34153]] | 3 |

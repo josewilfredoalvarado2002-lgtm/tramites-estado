@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34537 (2018-01-09)|La Gaceta 34
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180109-34537/download"
-extraido: "2026-11-15"
-huella: "d28a49a27af8ef66"
+extraido: "2026-12-28"
+huella: "185437465fd0edf5"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,7 +27,7 @@ huella: "d28a49a27af8ef66"
 
 ## Texto
 
-Nacional
+Secretaría de Defensa Nacional
 
 EXPOSICIÓN DE MOTIVOS SECRETARIA DE DEFENSA EN EL DESPACHO DE DEFENSA NACIONAL El señor Presidente Constitucional de la República en su carácter de Comandante General de las Fuerzas Armadas, ha establecido como prioridad de su gestión la implementación de una política de protección social para la población hondureña, por lo que bajo el planeamiento estratégico de gobierno se ha proyectado el “Plan de todos para una vida mejor” y su alineación con los objetivos y metas del “Plan de Nación y Visión de País”.
 

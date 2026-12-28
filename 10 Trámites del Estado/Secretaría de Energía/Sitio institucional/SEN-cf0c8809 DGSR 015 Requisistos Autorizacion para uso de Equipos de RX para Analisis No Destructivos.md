@@ -251,7 +251,7 @@ Cada una de las fotocopias que consten en el certificado de autenticidad deben p
 
 - Acuerdo Ministerial SEN-026-2021 → [[Acuerdo SEN-026-2021 (Gaceta 35708)]] (La Gaceta del 2021-09-04; emisor: Secretaría de Estado en el Despacho de Energía)
 - Acuerdo Ministerial 002-2019 → [[Acuerdo 002-2019 (Gaceta 34918)]] (La Gaceta del 2019-04-10; emisor: Secretaría de Estado en el Despacho de Energía)
-- Acuerdo Ministerial SEN-015-2021 → [[Acuerdo SEN-015-2021 (Gaceta 35673)]] (La Gaceta del 2021-07-31; emisor: SECRETARÍA DE ENERGÍA)
+- Acuerdo Ministerial SEN-015-2021 → [[Acuerdo SEN-015-2021 (Gaceta 35673)]] (La Gaceta del 2021-07-31; emisor: Secretaría de Estado en el Despacho de Energía)
 <!-- normas:fin -->
 <!-- portal:fin -->
 

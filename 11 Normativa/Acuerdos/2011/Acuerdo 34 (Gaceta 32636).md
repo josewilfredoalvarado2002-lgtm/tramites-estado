@@ -10,8 +10,9 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32636 (2011-10-05)|La Gaceta 32
 paginas: "A. 5"
 sumario: "Acuerdo No. 34-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111005-32636/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "1bdea34bcfa4162a"
+aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 34
@@ -24,6 +25,8 @@ huella: "1bdea34bcfa4162a"
 | Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32636 (2011-10-05)\|La Gaceta 32636]] del 2011-10-05 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 34-2011. |
+
+> [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
 
 ## Texto
 

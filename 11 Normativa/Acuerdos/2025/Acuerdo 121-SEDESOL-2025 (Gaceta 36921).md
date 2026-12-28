@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36921 (2025-08-20)|La Gaceta 36
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial No. 121-SEDESOL-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250820-36921/download"
-extraido: "2026-11-09"
-huella: "8f9269b55cc23f1a"
+extraido: "2026-12-28"
+huella: "5ff9731c2b993b5c"
 ---
 <!-- portal:inicio -->
 # ACUERDO MINISTERIAL No. 121-SEDESOL-2025
@@ -32,8 +32,6 @@ CONSIDERANDO: Que según artículo 59 de la Constitución de la República “La
 CONSIDERANDO: Que la Constitución de la República en su artículo 151 establece que la educación es función esencial del Estado para la conservación, el fomento y difusión de la cultura, la cual deberá proyectar sus beneficios a la sociedad sin discriminación de ninguna naturaleza.
 
 CONSIDERANDO: Que de conformidad con el artículo 246 de la Constitución de la República “las Secretarías de Estado son órganos de la Administración General del País y dependen directamente del Presidente de la República”.
-
-AVANCE
 
 CONSIDERANDO: Que según artículo 36 de la Ley General de la Administración Pública 1. Son atribuciones y deberes comunes a los Secretarios de Estado, entre otras la de “[…] orientar, dirigir, coordinar, supervisar y controlar las actividades de sus respectivos despachos […], 5 Formular, respecto de los asuntos de su competencia, los proyectos de leyes, reglamentos y demás actos del Presidente de la República; 8. Emitir los acuerdos y resoluciones en los asuntos de su competencia y aquellos que le delegue el Presidente de la República”.
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33071 (2013-03-09)|La Gaceta 33
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130309-33071/download"
-extraido: "2026-11-15"
-huella: "8f1e12a31bf2ea3c"
+extraido: "2026-12-28"
+huella: "cb61a0d411522c15"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-009-2013
@@ -26,6 +26,12 @@ huella: "8f1e12a31bf2ea3c"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+EL PRESIDENTE DE LA REPÚBLICA EN CONSEJO DE MINISTROS, CONSIDERADO: Que corresponde al Presidente de la República, entre otras atribuciones, dirigir la política general del Estado, representarlo y emitir los acuerdos, decretos y expedir reglamentos y resoluciones conforme a la ley.
+
+CONSIDERANDO: Que el Presidente de la República tiene a su cargo la suprema dirección y coordinación de la Administración Pública Centralizada y Descentralizada, pudiendo actuar por sí o en Consejo de Ministros.
+
+CONSIDERANDO: Que el Artículo 119 de la Constitución de la República establece que el Estado tiene la obligación de proteger a la infancia y que los niños gozarán de la protección prevista en los acuerdos internacionales que velan por sus derechos, y, que las leyes de protección a la infancia son de orden público y los establecimientos oficiales destinados a dicho fin tienen carácter de centros de asistencia social.
 
 CONSIDERANDO: Que el Artículo 2 del Código de la Niñez y la Adolescencia establece como objetivo general la protección integral de las y los niños, entendiendo por protección integral el conjunto de medidas encaminadas a proteger a las y los niños individualmente considerados y sus derechos resultantes.
 

@@ -17,7 +17,7 @@ tipo: "normativa_mes"
 | 2020-11-24 | [[11 Normativa/La Gaceta/2020/La Gaceta 35439 (2020-11-24)\|La Gaceta 35439]] | 1 |
 | 2020-11-23 | [[11 Normativa/La Gaceta/2020/La Gaceta 35438 (2020-11-23)\|La Gaceta 35438]] | 3 |
 | 2020-11-22 | [[11 Normativa/La Gaceta/2020/La Gaceta 35437 (2020-11-22)\|La Gaceta 35437]] | 1 |
-| 2020-11-21 | [[11 Normativa/La Gaceta/2020/La Gaceta 35436 (2020-11-21)\|La Gaceta 35436]] | 2 |
+| 2020-11-21 | [[11 Normativa/La Gaceta/2020/La Gaceta 35436 (2020-11-21)\|La Gaceta 35436]] | 4 |
 | 2020-11-20 | [[11 Normativa/La Gaceta/2020/La Gaceta 35435 (2020-11-20)\|La Gaceta 35435]] | 5 |
 | 2020-11-19 | [[11 Normativa/La Gaceta/2020/La Gaceta 35434 (2020-11-19)\|La Gaceta 35434]] | 6 |
 | 2020-11-18 | [[11 Normativa/La Gaceta/2020/La Gaceta 35433 (2020-11-18)\|La Gaceta 35433]] | 3 |

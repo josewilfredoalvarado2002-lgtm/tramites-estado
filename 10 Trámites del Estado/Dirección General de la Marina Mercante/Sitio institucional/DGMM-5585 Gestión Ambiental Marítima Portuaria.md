@@ -9634,7 +9634,7 @@ A MEM
 - Acuerdo 003-2009 → anterior a 2011: no está en la colección de La Gaceta de la bóveda
 - Acuerdo 023-2015 → [[Acuerdo 023-2015 (Gaceta 33825)]] (La Gaceta del 2015-09-03; emisor: Dirección General de la Marina Mercante)
 - Acuerdo Ministerial 016-2015 → [[Acuerdo 016-2015 (Gaceta 33759)]] (La Gaceta del 2015-06-18; emisor: Dirección General de la Marina Mercante)
-- Acuerdo 053-2012 → no aparece en la colección de La Gaceta de la bóveda
+- Acuerdo 053-2012 → [[Acuerdo 053-2012 (Gaceta 32881)]] (La Gaceta del 2012-07-25; emisor: Dirección General de la Marina Mercante)
 - Acuerdo 022-2015 → [[Acuerdo 022-2015 (Gaceta 33825)]] (La Gaceta del 2015-09-03; emisor: Dirección General de la Marina Mercante)
 - Resolución 123-2017 → no aparece en la colección de La Gaceta de la bóveda
 - Resolución 760-2019 → no aparece en la colección de La Gaceta de la bóveda
@@ -9646,7 +9646,7 @@ A MEM
 - Resolución 387-2019 → no aparece en la colección de La Gaceta de la bóveda
 - Resolución 868-2019 → no aparece en la colección de La Gaceta de la bóveda
 - Acuerdo 118-2019 → no aparece en la colección de La Gaceta de la bóveda
-- Acuerdo 114-2019 → posible: [[Acuerdo 114-2019 (Gaceta 34991)]] (Secretaría de Gobernación, Justicia y Descentralización); [[Acuerdo 114-2019 (Gaceta 35100)]] (Secretaría de Derechos Humanos)
+- Acuerdo 114-2019 → posible: [[Acuerdo 114-2019 (Gaceta 35100)]] (Secretaría de Derechos Humanos); [[Acuerdo 114-2019 (Gaceta 34991)]] (Secretaría de Gobernación, Justicia y Descentralización)
 - Resolución 870-2019 → no aparece en la colección de La Gaceta de la bóveda
 - Decreto Ejecutivo PCM-009-2018 → [[Decreto PCM-009-2018 (Gaceta 34600)]] (La Gaceta del 2018-03-23; emisor: Poder Ejecutivo)
 <!-- normas:fin -->

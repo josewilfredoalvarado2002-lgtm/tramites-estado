@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36250 (2023-06-09)|La Gaceta 36
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230609-36250/download"
-extraido: "2026-11-14"
-huella: "37444f678bf44a93"
+extraido: "2026-12-28"
+huella: "e0e149847322432e"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,7 +27,7 @@ huella: "37444f678bf44a93"
 
 ## Texto
 
-de Honduras
+Administración Aduanera de Honduras
 
 ACUERDO ADUANAS-DE-035-2023
 

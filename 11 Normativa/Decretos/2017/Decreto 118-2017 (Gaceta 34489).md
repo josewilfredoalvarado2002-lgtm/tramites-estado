@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "118-2017"
 titulo: "DECRETO No. 118-2017"
-emisor: "PODER LEGISLATIVO"
+emisor: "Poder Legislativo"
 gaceta_numero: 34489
-gaceta_fecha: "2017-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34489 (2017-10-11)|La Gaceta 34489]]"
+gaceta_fecha: "2017-11-11"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34489 (2017-11-11)|La Gaceta 34489]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 118-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo No. 113-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171011-34489/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "0d1e68cd38ee3ed0"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "0d1e68cd38ee3ed0"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 118-2017 |
-| Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34489 (2017-10-11)\|La Gaceta 34489]] del 2017-10-11 |
+| Emisor | Poder Legislativo |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34489 (2017-11-11)\|La Gaceta 34489]] del 2017-11-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 118-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo No. 113-2017 |
 
@@ -77,7 +77,7 @@ Por Tanto: Publíquese
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34489 del 2017-10-11, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171011-34489/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34489 del 2017-11-11, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171011-34489/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

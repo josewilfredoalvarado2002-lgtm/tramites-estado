@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34673 (2018-06-22)|La Gaceta 34
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180622-34673/download"
-extraido: "2026-11-15"
-huella: "91ecd935209fe082"
+extraido: "2026-12-28"
+huella: "4bb9acc776378f70"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -26,6 +26,8 @@ huella: "91ecd935209fe082"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Secretaría de Finanzas
 
 ACUERDO NÚMERO: 582-2018
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36137 (2023-01-24)|La Gaceta 36
 paginas: "A. 1 - 68"
 sumario: "PODER LEGISLATIVO COMUNICADO,; Informe Final Junta Nominadora para la proposición de Selección para candidatos a Magistrados de la Corte Suprema de Justicia 2023-2030"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230124-36137/download"
-extraido: "2026-11-14"
-huella: "3caeee092887885a"
+extraido: "2026-12-28"
+huella: "d61335f19cc688d4"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: PODER LEGISLATIVO COMUNICADO,; Informe Final Junta Nominadora para la proposición de Selección para candidatos a Magistrados de la Corte Suprema de Justicia 2023-2030
@@ -207,7 +207,7 @@ El 28 de julio de 2022, el presidente del Congreso Nacional, don Luis Redondo, p
 
 La Ley Especial reguló, entre otras cosas, los procesos de elección de los integrantes de la Junta Nominadora. Para el caso, la elección de los representantes de las organizaciones de la sociedad civil, según su artículo 6, por medio de una # Institución Representante propietario 1 Corte Suprema de asamblea liderada por la Secretaría de Transparencia y Lucha contra la Corrupción, en colaboración con la Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización. El artículo 5 aclaró que la elección de los representantes del Colegio de Abogados de Honduras, el Consejo Hondureño de la Empresa Privada, el Claustro de las Escuelas de Ciencias Jurídicas y de las Confederaciones de Trabajadores, también se realizaría por medio de asambleas extraordinarias, como lo manda la Constitución de la República. De esta manera, la Junta Nominadora quedó integrada como se describe a continuación:
 
-Representante Fecha de suplente designación Carlos Josué Padilla Justicia Eveline 2 Colegio de de 2022 Mario Roberto Abogados de Urquía Fajardo Honduras 3 Comisionado de 2022 Blanca Saraí Nacional de los Izaguirre Lozano Derechos Humanos 4 Consejo Hondureño Milla Hernández de 2022 Olban Francisco Valladares Ordóñez Privada 5 Claustro de las Waldo Rodman Escuelas de Ciencias Rivera Portillo Jurídicas 6 Organizaciones de la Aguilar Santos de 2022 Martha Elizabeth sociedad civil Dubón Acosta 7 Confederaciones de Mencía de 2022 María Elena Sabillón trabajadores Paz Domínguez de 2022 Almendarez En el caso del CONADEH, la designación recae por mandato constitucional en su titular, quien también designa a su suplente. A la vez, en el caso de la representación de la CSJ, corresponde a los magistrados de la Corte elegir a su representante propietario y suplente con el voto favorable de las dos terceras (2/3) de sus magistrados, en sesión plenaria extraordinaria. Una vez designados los representantes de cada organización, el artículo 9 de la Ley Especial previó la apertura de un plazo de setenta y dos
+Representante Fecha de suplente designación Carlos Josué Padilla Justicia Eveline 2 Colegio de Daysi Rodríguez 29 de agosto de 2022 Mario Roberto Abogados de Urquía Fajardo Honduras 3 Comisionado Reina Isabel Nájera 20 de agosto de 2022 Blanca Saraí Nacional de los Izaguirre Lozano Derechos Humanos 4 Consejo Hondureño Rolando Arturo 4 de agosto Milla Hernández de 2022 Olban Francisco Helui Guadalupe 23 de agosto Valladares Ordóñez de la Empresa Privada 5 Claustro de las Castillo Hung de 2022 Waldo Rodman Escuelas de Ciencias Rivera Portillo Jurídicas 6 Organizaciones de la Yessenia Julissa 29 de agosto Aguilar Santos de 2022 Martha Elizabeth sociedad civil Dubón Acosta 7 Confederaciones de Tomás Andino 17 de agosto Mencía de 2022 María Elena Sabillón trabajadores Paz Mauro Joel 24 de agosto Domínguez de 2022 Almendarez En el caso del CONADEH, la designación recae por mandato constitucional en su titular, quien también designa a su suplente. A la vez, en el caso de la representación de la CSJ, corresponde a los magistrados de la Corte elegir a su representante propietario y suplente con el voto favorable de las dos terceras (2/3) de sus magistrados, en sesión plenaria extraordinaria. Una vez designados los representantes de cada organización, el artículo 9 de la Ley Especial previó la apertura de un plazo de setenta y dos
 
 (72) horas después de la publicación de la designación para que cualquier ciudadano impugnara, de forma motivada, ante una comisión permanente designada para la recepción, sustanciación y resolución de las impugnaciones.
 
@@ -223,7 +223,7 @@ Asimismo, la Junta Nominadora decidió que la abogada Blanca Izaguirre, quien fu
 
 Junta Directiva de la Junta Nominadora para el Proceso de Selección de la Corte Suprema de Justicia 2022-2023 Presidente Mario Roberto Urquía Fajardo Secretaria María Elena Sabillón Paz Vocero Carlos Josué Padilla Eveline Oficial de Información Pública Blanca Saraí Izaguirre Lozano Una vez que se instaló la Junta Nominadora, y después que fueron elegidos por la vía de sorteo los cargos de presidente, secretaria y vocero, y la designación de la oficial de información pública, la Junta Nominadora decidió que la Secretaría Técnica, como un apoyo a la Secretaría, estaría liderada por Gustavo Solórzano Díaz, pero también decidió integrar una Secretaría Adjunta así como los Asistentes Jurídicos y Técnicos que cada sector consideró prudente designar. De esta manera, la Secretaría Técnica quedó integrada de la siguiente manera:
 
-Secretaría Técnica de la Junta Nominadora Secretario Técnico Gustavo Rafael Solórzano Díaz la Empresa Privada Secretaria Técnica Adjunta Karol Sarahí Hernández Bobadilla Sociedad Civil Secretaria Técnica Adjunta Karla Ninoska Escalante Alegría Honduras Asistente Jurídico Ariel Díaz Comisionado Nacional de los Derechos Humanos Asistente Jurídico Rafael Jerez Moreno Consejo Hondureño de la Empresa Privada Asistente Jurídico Alejandra Flores Mejía Confederaciones de los trabajadores Asistente en sistemas Luis Antonio Mendoza Soliz Consejo Hondureño de la Empresa Privada Asistente Mónica Isabel Sierra Cooper Comisionado Nacional de los Derechos Humanos Asistente Benda Lizeth Zuniga Reyes Comisionado Nacional Asistente en temas de de los Derechos Humanos Carmen Elena Mejía difusión y comunicación Figueroa la Empresa Privada Asistente Angelica Navarro Consejo Hondureño de Asistente en Portal de la Empresa Privada Leonel Enrrique Valladares Velásquez Transparencia
+Secretaría Técnica de la Junta Nominadora Secretario Técnico Gustavo Rafael Solórzano Consejo Hondureño de Díaz la Empresa Privada Secretaria Técnica Adjunta Karol Sarahí Hernández Organizaciones de la Bobadilla Sociedad Civil Secretaria Técnica Adjunta Karla Ninoska Escalante Colegio de Abogados de Alegría Honduras Asistente Jurídico Ariel Díaz Comisionado Nacional de los Derechos Humanos Asistente Jurídico Rafael Jerez Moreno Consejo Hondureño de la Empresa Privada Asistente Jurídico Alejandra Flores Mejía Confederaciones de los trabajadores Asistente en sistemas Luis Antonio Mendoza Soliz Consejo Hondureño de la Empresa Privada Asistente Mónica Isabel Sierra Cooper Comisionado Nacional de los Derechos Humanos Asistente Benda Lizeth Zuniga Reyes Comisionado Nacional Asistente en temas de de los Derechos Humanos Carmen Elena Mejía difusión y comunicación Consejo Hondureño de Figueroa la Empresa Privada Asistente Angelica Navarro Consejo Hondureño de Asistente en Portal de la Empresa Privada Leonel Enrrique Valladares Velásquez Transparencia
 
 4. Procedimiento de selección de Candidatos(as) a Magistrados A. Fase de organización y definición de criterios.
 
@@ -1569,7 +1569,7 @@ Con la finalidad de incentivar la participación ciudadana en esta etapa, se est
 
 La etapa de presentación de denuncias y tachas se produjo entre el 19 al 27 de diciembre de 2022; la Junta Nominadora recibió alrededor de 207 tachas y/o denuncias dirigidas contra 42 personas postulantes.
 
-5 días hábiles para que el postulante denunciado o tachado responda No.
+5 días hábiles para que el postulante 7 días hábiles para la presentación de denuncias y tachas 3 días hábiles para que la Junta denunciado o tachado responda notifique la resolución No.
 
 Nombre de la persona postulante Cantidad Admitidas a Inadmitidas de trámite denuncias y/o tachas recibidas 1 Anny Belinda Ochoa Medrano 12 9 3 2 Fredis Alonso Cerrato Valladares 10 5 5 3 Jorge Alberto Zelaya Zaldaña 11 11 0 4 Edwin Francisco Ortez Cruz 10 10 0 5 Miriam Suyapa Barahona 10 5 5 6 Conan Rafael Argueta Bourdet 9 7 2 7 Jorge Abilio Serrano Villanueva 9 9 0 8 Daniel Arturo Sibrián 8 4 4 9 Rafael Bustillo Romero 8 8 0 10 Ingrid Belinda Monzón López 8 8 0 11 Gaudy Alejandra Bustillo 6 1 5 12 María Fernanda Castro Mendoza 6 6 0 13 Edgardo Cáceres Castellanos 5 5 0 14 Hermes Omar Moncada 5 1 4 15 Milton Danilo Jiménez Puerto 5 2 3 16 Nelson Omar Madrid Chinchilla 4 3 1 17 Norman Enrique Mejía Orozco 3 3 0 18 Garin Enoc Urquía Castro 3 3 0 19 José Tomás Guillén 3 3 0 20 Nery Mauricio Miranda Sanabria 3 2 1 21 Pablo Emilio Reyes Theodore 3 2 1 22 Roxana Lizeth Morales Toro 3 3 0 23 Yimi Daniel Chirinos Orellana 3 3 0 24 Yuri Fernando Melara Berlioz 3 3 0 25 Alejandro Hernández Oyuela 2 0 2 26 Danelia Ferrera Turcios 2 2 0 27 Daniella Gramziel Garay Caballero 2 2 0 28 Edin Yobany de la O 2 2 0 29 Isbela Bustillo Hernández 2 0 2 30 José María Díaz Ávila 2 1 31 Lester Ilich Mejía Flores 2 2 0 32 Linda Patricia Reyes Interiano 2 1 1 33 Marcia Núñez Ennabe 2 1 1 34 Marco Tulio Barahona Valle 2 2 0 35 Mario Alejandro Calderón 2 1 1 36 Marlene Suyapa Pérez Valle 2 2 0 37 Miguel Fernando Ruiz Rápalo 2 2 0 38 Odalis Aleyda Nájera 2 0 2 39 Roy Pineda Castro 2 0 2 40 Ruben Rivera Flores 2 2 0 41 Sonia Marlina Dubón 1 0 1 42 Nelson Danilo Mairena 1 1 1 43 Aida Estela Romero Reyes 1 0 1 44 Ana Alejandrina Pineda 1 0 1 45 Anibal Federico Izaguirre Maradiaga 1 1 0 46 Damián Gilberto Pineda Reyes 1 1 0 47 Edward Terencio Navarro Miranda 1 0 1 48 Emilio Cabrera Cabrera 1 1 0 49 Fernando Francisco Azcona 1 1 0 50 Antonio Isaac Martínez Dubón 1 1 0 51 José Joaquín Lizano Casco 1 1 0 52 José Luis Valladares Guifarro 1 0 1 53 José Raúl Pineda Alvarado 1 1 0 54 Luis Alonso Discua Cerrato 1 0 1 55 Luis Fernando Padilla Castellanos 1 1 0 56 Malcom Eduardo Guzmán Valladares 1 1 0 57 Marta Delia Merino Conde 1 0 1 58 Nelson Martin Reyes 1 0 1 59 Norma Iris Coto 1 1 0 60 Rubenia Esperanza Galeano Barralaga 1 1 0 61 Tirza del Carmen Flores Lanza 1 0 Tal como lo mencionaron las disposiciones del Protocolo de Denuncias y Tachas de la Junta Nominadora, tanto los medios de prueba aportados por la persona o personas que presentaron la denuncia o tacha respectiva, como los medios que acompañaron el descargo de la persona postulante fueron revisados para la deliberación que se desarrolló en el pleno de la Junta.
 
@@ -1593,7 +1593,7 @@ G. Fase 6: Entrevistas.
 
 La fase final del proceso de selección, previo al llenado de la Matriz de Evaluación Técnica que dio paso a la conformación de la nómina de candidatas y candidatos a Magistrados de la Corte Suprema de Justicia presentada ante el Congreso Nacional fueron las entrevistas públicas.
 
-Desarrollo de las entrevistas públicas 5 preguntas seleccionadas aleatoriamente por el postulante Las entrevistas fueron públicas y tuvieron como objetivo ayudar a la Junta Nominadora a conformar su nómina de candidatos(as), de acuerdo con los más altos estándares de idoneidad profesional, ética y personal, así como su posición sobre temas de interés jurídico doctrinario, sus intereses personales y las motivaciones que le han llevado a postularse.
+Desarrollo de las entrevistas públicas 5 preguntas seleccionadas aleatoriamente por el Autopresentación Preguntas abiertas de las y los miembros de la Junta Nominadora postulante Las entrevistas fueron públicas y tuvieron como objetivo ayudar a la Junta Nominadora a conformar su nómina de candidatos(as), de acuerdo con los más altos estándares de idoneidad profesional, ética y personal, así como su posición sobre temas de interés jurídico doctrinario, sus intereses personales y las motivaciones que le han llevado a postularse.
 
 Según el Protocolo del Proceso de Selección, las preguntas que la Junta Nominadora elaboró para su formulación en las entrevistas públicas tuvieron como base diferentes áreas temáticas:
 
@@ -1847,7 +1847,7 @@ Por su parte, el artículo 310 de la Constitución de la República establece qu
 
 Juan Pablo Cruz Garrido El postulante Juan Pablo Cruz Garrido no 103 presentó la correspondiente solvencia fiscal, además de los documentos señalados anteriormente. de lo anterior, se vislumbra que el postulante juan pablo cruz garrido, no ha acreditado que se encuentra solvente con No Expediente Nombre de la persona del postulante Postulante Motivos de Exclusión la hacienda pública, por lo que corresponde rechazar, de pleno derecho, su postulación en este proceso. b.2. Fase de Pruebas (Toxicológicas, de Conocimientos y Psicométricas).
 
-Nombre de la Persona del Postulante Postulante 1 PCSJ-2022-67 Luis Alfredo Galeano Ordoñez Reprobación en examen de 2 PCSJ-2022- conocimientos.
+Nombre de la Persona No Expediente del Postulante Postulante Motivo de Exclusión 1 PCSJ-2022-67 Luis Alfredo Galeano Ordoñez Reprobación en examen de 2 PCSJ-2022- conocimientos.
 
 Jorge Alberto García Martínez Reprobación en examen de 104 3 PCSJ-2022- conocimientos.
 
@@ -1865,7 +1865,7 @@ Humberto Domínguez Aguiluz Reprobación en examen de 176 conocimientos.
 
 9 PCSJ-2022-37 Marlon Javier Arévalo Cerna Reprobación en examen de conocimientos.
 
-Nombre de la Persona del Postulante Postulante 10 PCSJ-2022- Nery Esteban Baca Mondragón Reprobación en examen de 152 11 PCSJ-2022- conocimientos.
+Nombre de la Persona No Expediente del Postulante Postulante 10 PCSJ-2022- Motivo de Exclusión Nery Esteban Baca Mondragón Reprobación en examen de 152 11 PCSJ-2022- conocimientos.
 
 Vera Vanessa Goussen Paguaga Reprobación en examen de 123 conocimientos.
 
@@ -1887,11 +1887,11 @@ Nasry Javier Ictech Guifarro Reprobación en examen de 140 conocimientos.
 
 20 PCSJ-2022-20 Adán Guillermo López Lone Reprobación en examen de conocimientos.
 
-21 PCSJ-2022-04 Luis Alejandro Matamoros Quilico conocimientos.
+21 PCSJ-2022-04 Luis Alejandro Matamoros Quilico Reprobación en examen de conocimientos.
 
 22 PCSJ-2022-65 Linda Lizzie Rivera Lobo Reprobación en examen de conocimientos.
 
-Nombre de la Persona del Postulante Postulante 23 PCSJ-2022-34 Juan Rafael Soto Aguilar Reprobación en examen de 24 PCSJ-2022- conocimientos.
+Nombre de la Persona No Expediente del Postulante Postulante Motivo de Exclusión 23 PCSJ-2022-34 Juan Rafael Soto Aguilar Reprobación en examen de 24 PCSJ-2022- conocimientos.
 
 Marvin Omar Aguilar Romero Reprobación en examen de 145 25 PCSJ-2022- Mario Enrique Boquín 118 Hernández 26 PCSJ-2022- Gloria Guadalupe Oqueli 177 Solorzano conocimientos.
 
@@ -1917,7 +1917,7 @@ Remberto Ordoñez Reprobación en examen de 131 conocimientos.
 
 35 PCSJ-2022-75 Alex Rafael D´Vicente Jarquín Reprobación en examen de conocimientos.
 
-Nombre de la Persona del Postulante Postulante 36 PCSJ-2022-14 Suyapa Lizeth Mejía Portillo Reprobación en examen de conocimientos.
+Nombre de la Persona No Expediente del Postulante Postulante Motivo de Exclusión 36 PCSJ-2022-14 Suyapa Lizeth Mejía Portillo Reprobación en examen de conocimientos.
 
 37 PCSJ-2022-56 Greisy Zelaya Pineda Reprobación en examen de conocimientos.
 
@@ -1943,11 +1943,11 @@ Wilfredo Flores Valladares Reprobación en examen de 181 conocimientos.
 
 48 PCSJ-2022-89 Marco Tulio Lara Guevara Reprobación en examen de conocimientos.
 
-Nombre de la Persona del Postulante Postulante 49 PCSJ-2022-77 Carlos Ruben López Oliva Reprobación en examen de 50 PCSJ-2022-26 Hector Rodolfo Bueso Hernández conocimientos.
+Nombre de la Persona No Expediente del Postulante Postulante Motivo de Exclusión 49 PCSJ-2022-77 Carlos Ruben López Oliva Reprobación en examen de 50 PCSJ-2022-26 Hector Rodolfo Bueso Hernández conocimientos.
 
 Reprobación en examen de conocimientos.
 
-51 PCSJ-2022-58 Salome Antonia Castellanos Delgado 52 PCSJ-2022- conocimientos.
+51 PCSJ-2022-58 Salome Antonia Castellanos Delgado 52 PCSJ-2022- Reprobación en examen de conocimientos.
 
 Leon Homero Rojas Caron Reprobación en examen de 138 53 PCSJ-2022- conocimientos.
 
@@ -1969,7 +1969,7 @@ Juan Ramon Gonzales Rodriguez Reprobación en examen 175 psicométrico.
 
 61 PCSJ-2022-79 Elvin Francisco Romero Castillo Reprobación en examen psicométrico.
 
-Nombre de la Persona del Postulante Postulante 62 PCSJ-2022- Ivan Adan Martinez Ordoñez Reprobación en examen 163 63 PCSJ-2022- psicométrico.
+Nombre de la Persona No Expediente del Postulante Postulante 62 PCSJ-2022- Motivo de Exclusión Ivan Adan Martinez Ordoñez Reprobación en examen 163 63 PCSJ-2022- psicométrico.
 
 Isaias Morán Pavón Reprobación en examen 110 64 PCSJ-2022- psicométrico.
 
@@ -2009,13 +2009,13 @@ No se presentó a prueba 124 psicométrica.
 
 Durante la fase de investigación, se analizaron casos que presentaban razones de exclusión, que se consig­ nan a continuación.
 
-Nombre de la Persona Postulante Postulante 1 PCSJ-2022-141 Sergio Daniel Rivera Sagastume Al realizar un análisis comparado de la información y revisar los informes 2 PCSJ-2022-10 José Adalid Rodríguez Rosa se encontraron 3 PCSJ-2022-159 Rosa Helena Bonilla Galindo explicadas mediante resolución motivada a las 4 PCSJ-2022-45 Cesar Antonio Pinto Pacheco 5.1.3. Fase de Tachas y denuncias.
+Nombre de la Persona No Expediente del Postulante Postulante Motivo de Exclusión 1 PCSJ-2022-141 Sergio Daniel Rivera Sagastume Al realizar un análisis comparado de la información y revisar los informes 2 PCSJ-2022-10 José Adalid Rodríguez Rosa enviados por las instituciones se encontraron 3 PCSJ-2022-159 Rosa Helena Bonilla Galindo inconsistencias que fueron explicadas mediante resolución motivada a las 4 PCSJ-2022-45 Cesar Antonio Pinto Pacheco 5.1.3. Fase de Tachas y denuncias. personas postulantes.
 
 En cumplimiento con el mandato de protección a la información patrimonial, estas resoluciones y razones especificas de exclusión no fueron publicadas.
 
 Las razones de exclusión en esta etapa, se estableció en cada resolución emitida, que se adjuntan como anexos. Fueron excluidas las siguientes personas:
 
-Nombre de la Persona Postulante Postulante 1 PCSJ-2022-36 Conan Rafael Argueta Bourdett 2 PCSJ-2022-84 Edwin Francisco Ortez Cruz 3 PCSJ-2022-114 Fredis Alonso Cerrato Valladares 4 PCSJ-2022-27 Miriam Suyapa Barahona Rodríguez 5 PCSJ-2022-27 Jorge Abilio Serrano Villanueva 6 PCSJ-2022-115 Rafael Bustillo Romero 7 PCSJ-2022-19 Ingrid Ebelinda Monzón López 8 PCSJ-2022-81 Maria Fernanda Castro 9 PCSJ-2022-100 Edgardo Caseres Castellanos 10 PCSJ-2022-185 Nelson Omar Madrid Chinchilla 11 PCSJ-2022-94 Norman Mejía Orozco 12 PCSJ-2022-80 Garín Enoc Urquía 13 PCSJ-2022-170 José Tomas Guillen 14 PCSJ-2022-153 Yimi Daniel Chirinos Orellana 15 PCSJ-2022-169 Lester Ilich Mejía Flores 16 PCSJ-2022-121 Marlene Suyapa Perez Valle 17 PCSJ-2022-87 Fernando Francisco Azcona Schrenzel 18 PCSJ-2022-42 Emilio Cabrera Cabrera 5.1.4. Fase de Selección Final.
+Nombre de la Persona Postulante No Expediente del Postulante 1 PCSJ-2022-36 Conan Rafael Argueta Bourdett 2 PCSJ-2022-84 Edwin Francisco Ortez Cruz 3 PCSJ-2022-114 Fredis Alonso Cerrato Valladares 4 PCSJ-2022-27 Miriam Suyapa Barahona Rodríguez 5 PCSJ-2022-27 Jorge Abilio Serrano Villanueva 6 PCSJ-2022-115 Rafael Bustillo Romero 7 PCSJ-2022-19 Ingrid Ebelinda Monzón López 8 PCSJ-2022-81 Maria Fernanda Castro 9 PCSJ-2022-100 Edgardo Caseres Castellanos 10 PCSJ-2022-185 Nelson Omar Madrid Chinchilla 11 PCSJ-2022-94 Norman Mejía Orozco 12 PCSJ-2022-80 Garín Enoc Urquía 13 PCSJ-2022-170 José Tomas Guillen 14 PCSJ-2022-153 Yimi Daniel Chirinos Orellana 15 PCSJ-2022-169 Lester Ilich Mejía Flores 16 PCSJ-2022-121 Marlene Suyapa Perez Valle 17 PCSJ-2022-87 Fernando Francisco Azcona Schrenzel 18 PCSJ-2022-42 Emilio Cabrera Cabrera 5.1.4. Fase de Selección Final.
 
 En la selección final no se consideró incluir en la nómina a las personas que tenían las calificaciones más bajas, según el análisis realizado de la Matriz de Evaluación Técnica, siendo las personas siguientes:
 

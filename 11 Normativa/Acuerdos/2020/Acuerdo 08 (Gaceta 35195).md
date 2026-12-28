@@ -5,12 +5,12 @@ numero: "08"
 titulo: "ACUERDO NÚMERO 08"
 emisor: "COLEGIO PROFESIONAL SUPERACIÓN MAGISTERIAL HONDUREÑO - COLPROSUMAH"
 gaceta_numero: 35195
-gaceta_fecha: "2020-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35195 (2020-03-07)|La Gaceta 35195]]"
+gaceta_fecha: "2020-03-09"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35195 (2020-03-09)|La Gaceta 35195]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo número 08; SECRETARÍA DE FINANZAS: Acuerdos Ejecutivos números 193-2020, 196-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200307-35195/download"
-extraido: "2026-11-14"
+extraido: "2026-12-28"
 huella: "91576bc6317ba7b2"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "91576bc6317ba7b2"
 | Tipo de acto | Acuerdo |
 | Número | 08 |
 | Emisor | COLEGIO PROFESIONAL SUPERACIÓN MAGISTERIAL HONDUREÑO - COLPROSUMAH |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35195 (2020-03-07)\|La Gaceta 35195]] del 2020-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35195 (2020-03-09)\|La Gaceta 35195]] del 2020-03-09 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo número 08; SECRETARÍA DE FINANZAS: Acuerdos Ejecutivos números 193-2020, 196-2020 |
 
@@ -639,7 +639,7 @@ Demnis Alexander Núñez Bojorque Presidente Oneyda Lizeth Vallejo Fortín Secre
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 35195 del 2020-03-07, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20200307-35195/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 35195 del 2020-03-09, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20200307-35195/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

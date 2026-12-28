@@ -14,7 +14,6 @@ tipo: "normativa_mes"
 | 2013-02-25 | [[11 Normativa/La Gaceta/2013/La Gaceta 33060 (2013-02-25)\|La Gaceta 33060]] | 2 |
 | 2013-02-23 | [[11 Normativa/La Gaceta/2013/La Gaceta 33059 (2013-02-23)\|La Gaceta 33059]] | 4 |
 | 2013-02-22 | [[11 Normativa/La Gaceta/2013/La Gaceta 33058 (2013-02-22)\|La Gaceta 33058]] | 4 |
-| 2013-02-22 | [[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-02-22)\|La Gaceta 33031]] | 5 |
 | 2013-02-21 | [[11 Normativa/La Gaceta/2013/La Gaceta 33057 (2013-02-21)\|La Gaceta 33057]] | 1 |
 | 2013-02-20 | [[11 Normativa/La Gaceta/2013/La Gaceta 33056 (2013-02-20)\|La Gaceta 33056]] | 1 |
 | 2013-02-19 | [[11 Normativa/La Gaceta/2013/La Gaceta 33055 (2013-02-19)\|La Gaceta 33055]] | 1 |

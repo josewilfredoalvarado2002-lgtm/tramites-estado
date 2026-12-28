@@ -2,32 +2,38 @@
 tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "SE-025-2014"
-titulo: "Según el sumario de La Gaceta: Acuerdo No. SE-025-2014."
-emisor: "INSTITUTO DE ACCESO A LA INFORMACIÓN PÚBLICA"
+titulo: "ACUERDO No. SE-025-2014"
+emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 33478
 gaceta_fecha: "2014-07-14"
 gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33478 (2014-07-14)|La Gaceta 33478]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. SE-025-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140714-33478-2/download"
-extraido: "2026-11-15"
-huella: "44a654c9387c8507"
+extraido: "2026-12-28"
+huella: "30dd25092ac817d4"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Acuerdo No. SE-025-2014.
+# ACUERDO No. SE-025-2014
 
 | Dato | Valor |
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | SE-025-2014 |
-| Emisor | INSTITUTO DE ACCESO A LA INFORMACIÓN PÚBLICA |
+| Emisor | Instituto de Acceso a la Información Pública |
 | Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33478 (2014-07-14)\|La Gaceta 33478]] del 2014-07-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. SE-025-2014. |
 
 ## Texto
 
-(Defensoría del Pueblo), en la ciudad de Santiago de Chile, se crea la Red de Transparencia y Acceso a la Información.
+Tegucigalpa, Municipio del Distrito Central, 10 junio de 2014 EL INSTITUTO DE ACCESO A LA INFORMACIÓN PÚBLICA,
+
+CONSIDERANDO (1): Que mediante Decreto Legislativo número 170-2006, publicado en el Diario Oficial La Gaceta en fecha 30 de diciembre de 2007, el Congreso Nacional de la República aprobó la Ley de Transparencia y Acceso a la Información Pública, reformada con posterioridad por dicho Poder Estatal mediante Decreto Legislativo número 64-2007, y publicado en el mismo Diario Oficial en ejemplar de fecha 17 de julio de 2007.
+
+CONSIDERANDO (2): Que en el contexto de la referida Ley se crea el INSTITUTO DE ACCESO A LA INFORMACIÓN PÚBLICA, como el ente responsable de promover y facilitar el acceso de los ciudadanos a la información pública, así como de regular y supervisar los procedimientos de las Instituciones Obligadas en cuanto a la protección, clasificación y custodia de la información pública.
+
+CONSIDERANDO (3): Que en el mes de abril de 2011, con la participación de los organismos de transparencia activa pertenecientes a Bolivia (Ministerio de Transparencia Institucional y Lucha contra la Corrupción), Chile (Consejo para la Transparencia), México (Instituto Federal de Acceso a la Información y Protección de Datos), Uruguay (Agencia de Gobierno Electrónico y Sociedad de la Información), y Perú (Defensoría del Pueblo), en la ciudad de Santiago de Chile, se crea la Red de Transparencia y Acceso a la Información.
 
 CONSIDERANDO (4): Que la RED DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN, de acuerdo a sus Estatutos, es una organización conformada por organismos y entidades responsables de garantizar el derecho de acceso a la información pública o contribuir al desarrollo de la cultura de la transparencia, cuya finalidad es mantener una instancia formal de diálogo, cooperación e intercambio de conocimientos y experiencias entre sus miembros.
 

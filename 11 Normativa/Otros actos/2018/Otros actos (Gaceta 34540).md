@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34540 (2018-01-12)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180112-34540/download"
-extraido: "2026-11-15"
-huella: "a8e820aa72667495"
+extraido: "2026-12-28"
+huella: "5e341547116d9c33"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,7 +27,7 @@ huella: "a8e820aa72667495"
 
 ## Texto
 
-Nacional ACUERDO ejecutivo no. C.G. 055 El Presidente de la República
+Secretaría de Defensa Nacional ACUERDO ejecutivo no. C.G. 055 El Presidente de la República
 
 CONSIDERANDO: Que la Constitución de la República en su artículo 235 establece que: “La titularidad del Poder Ejecutivo la ejerce en representación y para beneficio del pueblo el Presidente y en su defecto, los designados a la Presidencia de la República”.
 

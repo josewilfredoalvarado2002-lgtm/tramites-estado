@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "77-2023"
 titulo: "ACUERDO No. 77-2023"
-emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
+emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36224
 gaceta_fecha: "2023-05-10"
 gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36224 (2023-05-10)|La Gaceta 36224]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 77-2023; AGENCIA DE REGULACIÓN SANITARIA ARSA Acuerdo No. 192-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS Acuerdo Número 171-202"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230510-36224/download"
-extraido: "2026-11-14"
+extraido: "2026-12-28"
 huella: "febda80fca7cc62b"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "febda80fca7cc62b"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 77-2023 |
-| Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
+| Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
 | Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36224 (2023-05-10)\|La Gaceta 36224]] del 2023-05-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 77-2023; AGENCIA DE REGULACIÓN SANITARIA ARSA Acuerdo No. 192-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS Acuerdo Número 171-202 |

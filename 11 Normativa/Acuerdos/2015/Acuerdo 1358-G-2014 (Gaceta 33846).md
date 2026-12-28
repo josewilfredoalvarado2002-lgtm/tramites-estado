@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33846 (2015-09-29)|La Gaceta 33
 paginas: "A. 26"
 sumario: "Acuerdos Nos.: 1357-2014, 1357-A-2014, 1357-B-2014, 1357-C-2014,1357-D-2014, 1357-E-2014, 1357-F-2014, 1357-G-2014,1357-H-2014, 1357-I-2014, 1357-J-2014, 1357-K-2014, 1357-L-2014, 1357-A-2014, 1357-M-2014, 1357-N-2014, 1357-Ñ-2014, 1357-O-2014, 1357-P-2014, 1357-Q-2014, 1357-R-2014, 1357-S-2014, 1357-T-2014,1357-U-2014, 1357-V-2014, 1357-W-2014, 1357-X-2014, 1357-Y-2014, 1358-F-2014, 1358-G-2014, 1358-H-2014, 1358-I-2014, 1358-J-2014, 1358-K-2014, 1358-L-2014, 1358-M-2014, 1358-N-2014, 1358-Ñ-2014, 1358-O-2014, 1358-P-2014, 1358-Q-2014, 1358-R-2014, 1358-S-2014, 1358-T-2014, 1358-U-2014, 1358-V-2014, 1358-W-2014,1358-X-2014, 1356-2014, 1356-P-2014, 1356-Q-2014, 1356-R-2014, 1356-S-2014, (Sección B) 1356-O-2014 y 1791-F-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150929-33846/download"
-extraido: "2026-11-15"
-huella: "56de53cdfb167a5f"
+extraido: "2026-12-28"
+huella: "1ad171406bcbb04f"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 1358-G-2014
@@ -33,7 +33,7 @@ EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNAC
 
 ACUERDA:
 
-PRIMERO: Trasladar a la ciudadana ALBA ROSARIO CORTEZ MEJIA, de: Institución 0260 Secretaría de Justicia y Derechos Humanos, puesto ANALISTA DE MECANISMOS DE PROTECCIÓN EN DEFENSA
+PRIMERO: Trasladar a la ciudadana ALBA ROSARIO CORTEZ MEJIA, de: Institución 0260 Secretaría de Justicia y Derechos Humanos, puesto ANALISTA DE MECANISMOS DE PROTECCIÓN EN DEFENSA DE LOS DD.HH., Programa 012, Actividad 004, Unidad Ejecutora 014 Dirección General de Mecanismos de Protección para Defensores, No. de puesto 0000640, Grupo-Nivel 02-008, a: Institución 40 Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización, puesto: ANALISTA DE MECANISMOS DE PROTECCIÓN EN DEFENSA DE LOS DD.HH., Programa 012 Justicia y Derechos Humanos, Actividad 008 Mecanismo de Protección y Análisis de Conflictos Sociales, Unidad Ejecutora 030 Derechos Humanos y Justicia, No. de puesto 006000, Grupo-Nivel 02-008.
 
 SEGUNDO: El presente Acuerdo es efectivo a partir del 01 de mayo del 2014 y deberá publicarse en el Diario Oficial “LA GACETA”.
 

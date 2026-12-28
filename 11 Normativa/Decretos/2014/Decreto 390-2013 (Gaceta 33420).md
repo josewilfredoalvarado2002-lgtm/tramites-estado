@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07)|La Gaceta 33
 paginas: "A. 1 - 5"
 sumario: "PODER LEGISLATIVO390-2013 Decreta: Reformar los Artículos 8, 37, 44, 45, 47, 54, 55 y 70 de la Ley de Propiedad, contenida en el Decreto número 82-2004 del 28 de mayo de 2004 y sus subsecuentes reformas."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140507-33420/download"
-extraido: "2026-11-15"
-huella: "ab43d3f74d97cde7"
+extraido: "2026-12-28"
+huella: "4de3f7906ed2f272"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 390-2013
@@ -26,6 +26,12 @@ huella: "ab43d3f74d97cde7"
 | Según el sumario de La Gaceta | PODER LEGISLATIVO390-2013 Decreta: Reformar los Artículos 8, 37, 44, 45, 47, 54, 55 y 70 de la Ley de Propiedad, contenida en el Decreto número 82-2004 del 28 de mayo de 2004 y sus subsecuentes reformas. |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que la Ley de Propiedad, aprobada y promulgada mediante Decreto número 82-2004 de fecha 28 de Mayo de 2004, fue concebida con la finalidad de contar con un sistema de la propiedad incluyente mediante el establecimiento de procesos de administración de regularización de la misma y la modernización de los sistemas de registro de derechos, con el objetivo de incrementar la seguridad jurídica permitiendo al país alcanzar niveles de desarrollo que generen progreso económico y bienestar para toda la población.
+
+CONSIDERANDO: Que los registros públicos juegan un papel fundamental en los procesos de simplificación administrativa, en el fortalecimiento de los mecanismos de generación de información pública, segura y confiable, y para mejorar las condiciones de inversión y competitividad del país, por lo que se requiere que sean administrados de manera eficiente, dinámica y confiable.
 
 CONSIDERANDO: Que la regularización de la propiedad raíz es una prioridad nacional a efecto de brindar seguridad jurídica, por lo que es necesario facilitar el cumplimiento de las funciones del Instituto de la Propiedad, para cuyo fin es preciso crear las condiciones legales necesarias para que dicha Institución se apoye en institutos y procedimientos jurídicos más claros, ágiles y seguros que a la vez puedan imprimir celeridad a los procesos de modernización de los Registros de Propiedad a su cargo y los de regularización y titulación masiva que acarrearía como consecuencia la dinamización de la actividad económica nacional propiciando a la vez un favorable clima de inversiones.
 

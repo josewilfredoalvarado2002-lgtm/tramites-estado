@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32954 (2012-10-22)|La Gaceta 32
 paginas: "A. 1 - 7"
 sumario: "Decreto No. 28-2012Decreto No. 66-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121022-32954/download"
-extraido: "2026-11-15"
-huella: "ce4de497a28d3cfb"
+extraido: "2026-12-28"
+huella: "8c4da8d2cfa1aac9"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 28-2012
@@ -27,7 +27,13 @@ huella: "ce4de497a28d3cfb"
 
 ## Texto
 
-este Congreso Nacional, aprobar o improbar los contratos que lleven exenciones, incentivos y concesiones fiscales o cualquier otro contrato que haya de producir o prolongar sus efectos al siguiente periodo de Gobierno de la República.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que es prioritario para el Estado de Honduras generar energía eléctrica por medios renovables a fin de revertir la actual matriz, donde es ampliamente prevalente, la generación mediante hidrocarburos.
+
+CONSIDERANDO: Que el Poder Ejecutivo a través de la Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente, aprobó el CONTRATO DE OPERACIÓN PARA LA GENERACIÓN DE POTENCIA Y ENERGÍA ELÉCTRICA, ENTRE LA SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE Y LA EMPRESA INVERSIONES RENOVABLES, S.A., para operar el PROYECTO HIDROELÉCTRICO LOS CHURUNE, ubicado en el Municipio de San Jerónimo, Aldea Potrero Sucio, en el Departamento de Comayagua.
+
+CONSIDERANDO: Que con fundamento del Artículo 205 numeral 19) de la Constitución de la República, corresponde a este Congreso Nacional, aprobar o improbar los contratos que lleven exenciones, incentivos y concesiones fiscales o cualquier otro contrato que haya de producir o prolongar sus efectos al siguiente periodo de Gobierno de la República.
 
 POR TANTO,
 

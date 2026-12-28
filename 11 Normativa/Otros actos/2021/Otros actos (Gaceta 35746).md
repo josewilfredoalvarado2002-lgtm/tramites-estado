@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35746 (2021-10-14)|La Gaceta 35
 paginas: "A. 1 - 40"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211014-35746/download"
-extraido: "2026-11-14"
-huella: "8d74106d98ca4914"
+extraido: "2026-12-28"
+huella: "b08698bfd78d677a"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -26,6 +26,8 @@ huella: "8d74106d98ca4914"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Consejo Nacional Electoral
 
 CNE
 

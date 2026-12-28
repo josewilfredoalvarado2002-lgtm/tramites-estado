@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "CREE-157-2023"
 titulo: "ACUERDO CREE-157-2023"
-emisor: "COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE"
+emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36421
 gaceta_fecha: "2023-12-29"
 gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36421 (2023-12-29)|La Gaceta 36421]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CREE-157-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231229-36421-2/download"
-extraido: "2026-11-14"
-huella: "db94288fc349e674"
+extraido: "2026-12-28"
+huella: "72a43dd67b8365e9"
 ---
 <!-- portal:inicio -->
 # ACUERDO CREE-157-2023
@@ -20,7 +20,7 @@ huella: "db94288fc349e674"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | CREE-157-2023 |
-| Emisor | COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE |
+| Emisor | Comisión Reguladora de Energía Eléctrica CREE |
 | Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36421 (2023-12-29)\|La Gaceta 36421]] del 2023-12-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CREE-157-2023 |
@@ -103,7 +103,11 @@ PRIMERO: Aprobar, como consecuencia de los cálculos descritos en el presente ac
 
 SEGUNDO: Aprobar un ajuste a la estructura tarifaria para la facturación que debe practicar la ENEE, a partir del mes de enero de 2024, de conformidad con la tabla siguiente:
 
-Cargo Fijo Precio de la L/abonado-m L/kW-mes L/kWh Servicio Residencial Consumo de 0 a 50 kWh/mes 56.98 4.4500 Consumo mayor de 50 kWh/mes 56.98 Primeros 50 kWh/mes 4.4500 Siguientes kWh/mes 5.7906 Servicio General en Baja Tensión 56.98 5.7959 Servicio en Media Tensión 2,477.58 312.0195 3.8174 Servicio en Alta Tensión 6,193.95 269.3610 3.6035 SERVICIO Cargo Fijo Precio de la Energía L/Lámpara-m L/kWh Alumbrado Público 63.76 4.5618
+Cargo Fijo Precio de la
+
+SERVICIO
+
+Precio de la Potencia Energía L/abonado-m L/kW-mes L/kWh Servicio Residencial Consumo de 0 a 50 kWh/mes 56.98 4.4500 Consumo mayor de 50 kWh/mes 56.98 Primeros 50 kWh/mes 4.4500 Siguientes kWh/mes 5.7906 Servicio General en Baja Tensión 56.98 5.7959 Servicio en Media Tensión 2,477.58 312.0195 3.8174 Servicio en Alta Tensión 6,193.95 269.3610 3.6035 SERVICIO Cargo Fijo Precio de la Energía L/Lámpara-m L/kWh Alumbrado Público 63.76 4.5618
 
 TERCERO: Instruir a la Secretaría General para que de conformidad con el artículo 3 literal D romano XII de la Ley General de la Industria Eléctrica (LGIE), proceda a publicar en la página web de la Comisión el presente acto administrativo.
 

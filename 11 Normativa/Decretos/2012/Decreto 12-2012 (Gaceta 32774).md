@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16)|La Gaceta 32
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 12-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120316-32774/download"
-extraido: "2026-11-15"
-huella: "8b41c28f94849197"
+extraido: "2026-12-28"
+huella: "62b5d0d06fdc9fd5"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 12-2012
@@ -26,6 +26,14 @@ huella: "8b41c28f94849197"
 | Según el sumario de La Gaceta | Decreto No. 12-2012 |
 
 ## Texto
+
+EL CONGRESO NACIONAL
+
+CONSIDERANDO: Que corresponde al Congreso Nacional, crear, decretar, interpretar, reformar y derogar las leyes.
+
+CONSIDERANDO: Que el transporte público de personas en las ciudades de Tegucigalpa y Comayagüela es de vital importancia para el desarrollo de la economía nacional, razón por la cual debe ser apoyado para superar necesidades imperiosas de mejoramiento y cambio de unidades en forma permanente, así como materiales y otros equipos; asimismo representa una actividad económica de interés social, en beneficio de los sectores de la población de escasos recursos, que exigen un servicio eficiente que no sea oneroso.
+
+CONSIDERANDO: Que se han efectuado estudios técnicos y socioeconómicos, que proporcionan datos fehacientes que determinan que las tarifas actuales resultan insuficientes para financiar el buen funcionamiento del sistema del transporte urbano en las ciudades de Tegucigalpa y Comayagüela de personas.
 
 CONSIDERANDO: Que las autoridades de la Secretaría de Estado en los Despachos de Obras Públicas, Transporte y Vivienda (SOPTRAVI) y los representantes del Sindicato del Transporte Urbano, de la Asociación de Transportistas de la Universidad Nacional Autónoma de Honduras (ASTRAUNAH) y de la Federación Nacional de Microbuses (FENADEMI), de mutuo acuerdo han convenido mantener a pesar de las adversidades económicas, el cobro de la tarifa sin incremento alguno para beneficio de los usuarios, con el compromiso de gestionar y obtener el pago de un bono compensatorio.
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32853 (2012-06-22)|La Gaceta 32
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120622-32853/download"
-extraido: "2026-11-15"
-huella: "e03f5a6675ad0ede"
+extraido: "2026-12-28"
+huella: "8e8760418272cea2"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -26,6 +26,20 @@ huella: "e03f5a6675ad0ede"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Secretaría de Estado en el Despacho de Obras Públicas, Transporte y Vivienda
+
+ACUERDO 0698
+
+08 de junio de 2012.
+
+EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA
+
+CONSIDERANDO: Que mediante Decreto Legislativo No. 58-2011, publicado en el Diario Oficial La Gaceta en fecha 13 de julio, 2011, se creó la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, la cual tiene por objeto simplificar y agilizar los procedimientos de ejecución de proyectos de infraestructura pública, con el propósito de generar empleo y lograr mayor crecimiento económico a través de la modernización de la infraestructura nacional, las normas y procedimientos establecidos en la presente Ley serán aplicables a las unidades ejecutoras de la Administración Pública Centralizada y Descentralizada a cargo de proyectos de infraestructura pública de cualquier naturaleza.
+
+CONSIDERANDO: Que la normativa antes relacionada concede al Estado, a través de las entidades competentes de la ejecución de los Proyectos de infraestructura pública, aprovechar de manera racional los recursos minerales no metálicos requeridos para la ejecución de proyectos; y en particular el Proyecto:
+
+“FINALIZACIÓN CONSTRUCCIÓN SECCIÓN I-B Y OBRAS COMPLEMENTARIAS ANILLO PERIFÉRICO DE TEGUCIGALPA”, ejecutado por esta Secretaría de Estado.
 
 CONSIDERANDO: Que la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, establece que los dueños de terrenos contiguos o cercanos a cualquier obra de infraestructura pública, cuyos predios hayan sido identificados por la respectiva unidad ejecutora a cargo del proyecto como idóneos para servir como bancos de materiales, están obligados a facilitar y permitir la extracción de todo el material que sea necesario para la apertura, construcción, mantenimiento del proyecto, sin costo alguno para el Estado o sus contratistas, previa notificación al Propietario.
 
@@ -79,7 +93,7 @@ Secretaria General
 
 SOPTRAVI
 
-Secretaría de Estado en Vivienda
+Secretaría de Estado en el Despacho de Obras Públicas, Transporte y Vivienda
 
 ACUERDO 0699
 
@@ -91,7 +105,7 @@ CONSIDERANDO: Que mediante Decreto Legislativo No. 58-2011, Publicado en el Diar
 
 CONSIDERANDO: Que la normativa antes relacionada concede al Estado, a través de las entidades competentes de la ejecución de los Proyectos de infraestructura pública, aprovechar de manera racional los recursos minerales no metálicos requeridos para la ejecución de proyectos; y en particular el Proyecto: “Ampliación y Mejoramiento de la Carretera la Esperanza - Camasca”, ejecutado por esta Secretaría de Estado.
 
-CONSIDERANDO: Que la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, establece que los dueños de terrenos contiguos o cercanos a cualquier obra de infraestructura pública, cuyos predios hayan sido identificados por la respectiva unidad ejecutora a cargo del proyecto como idóneos para permitir la extracción de todo el material que sea necesario para la apertura, construcción, mantenimiento del proyecto, sin costo alguno para el Estado o sus contratistas, previa notificación al Propietario.
+CONSIDERANDO: Que la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, establece que los dueños de terrenos contiguos o cercanos a cualquier obra de infraestructura pública, cuyos predios hayan sido identificados por la respectiva unidad ejecutora a cargo del proyecto como idóneos para servir como bancos de materiales, están obligados a facilitar y permitir la extracción de todo el material que sea necesario para la apertura, construcción, mantenimiento del proyecto, sin costo alguno para el Estado o sus contratistas, previa notificación al Propietario.
 
 CONSIDERANDO: Que de conformidad al Artículo 24 de la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, para que el Estado realice el aprovechamiento racional de los materiales requeridos, la Secretaría de Estado en los Despachos de Obras Públicas, Transporte y Vivienda (SOPTRAVI) podrá otorgar autorizaciones a los órganos estatales, encargados de la ejecución de los diferentes proyectos de infraestructura pública y/o a las empresas constructoras contratadas por dichos órganos ejecutores, para que procedan a la extracción y acarreo de los materiales, de conformidad con los respectivos contratos de obra pública.
 

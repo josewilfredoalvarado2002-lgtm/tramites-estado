@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "63-2014"
 titulo: "ACUERDO No. 63-2014"
-emisor: "Secretaría de Derechos Gobernación y Descentralización"
+emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33475
 gaceta_fecha: "2014-07-10"
 gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33475 (2014-07-10)|La Gaceta 33475]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 62-2014, 63-2014, 64-2014, 65-2014, 66-2014, 67-2014, 68-2014, 69-2014, 70-2014, 71-2014, 72-2014, 73-2014, 74-2014, 75-2014 y 76-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140710-33475/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "8ab7d6072b10aa63"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "8ab7d6072b10aa63"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 63-2014 |
-| Emisor | Secretaría de Derechos Gobernación y Descentralización |
+| Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
 | Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33475 (2014-07-10)\|La Gaceta 33475]] del 2014-07-10 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 62-2014, 63-2014, 64-2014, 65-2014, 66-2014, 67-2014, 68-2014, 69-2014, 70-2014, 71-2014, 72-2014, 73-2014, 74-2014, 75-2014 y 76-2014. |

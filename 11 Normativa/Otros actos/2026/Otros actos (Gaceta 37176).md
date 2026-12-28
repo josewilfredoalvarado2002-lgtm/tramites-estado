@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37176 (2026-06-24)|La Gaceta 37
 paginas: "A. 1 - 52"
 sumario: "Certificación, Resolución GEE No.406/04-06-2026; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260624-37176/download"
-extraido: "2026-11-14"
-huella: "9c7c6738c390839e"
+extraido: "2026-12-28"
+huella: "e68a2835d69e5914"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Certificación, Resolución GEE No.406/04-06-2026; AVANCE
@@ -35,7 +35,7 @@ La infrascrita Secretaria General de la Comisión Nacional de Bancos y Seguros C
 
 “… 4. Asuntos de la Gerencia de Estudios Económicos, Regulación, Competencia e Innovación Financiera: … literal a) … RESOLUCIÓN GEE No. 406/04-06-2026.- La Comisión Nacional de Bancos y Seguros,
 
-CONSIDERANDO (1): Que de conformidad con lo dispuesto en el Artículo 13, numerales 1), 2), 4) y 24) de la Ley de la Comisión Nacional de Bancos y Seguros, corresponde a este Ente Supervisor revisar, verificar, controlar, vigilar y fiscalizar AVANCE las instituciones supervisadas; asimismo, dictar las normas que requieren las instituciones supervisadas para el cumplimiento de su cometido, lo mismo que las normas prudenciales que deben cumplir éstas, basándose en la legislación vigente y en los acuerdos y prácticas internacionales; cumplir y hacer cumplir la Constitución de la República, las leyes generales y especiales, los reglamentos y resoluciones a que están sujetas las instituciones supervisadas; así como, velar por el estricto cumplimiento de las normas a que están sometidas las reservas, inversiones y contratación de reaseguros por parte de las instituciones de seguros.
+CONSIDERANDO (1): Que de conformidad con lo dispuesto en el Artículo 13, numerales 1), 2), 4) y 24) de la Ley de la Comisión Nacional de Bancos y Seguros, corresponde a este Ente Supervisor revisar, verificar, controlar, vigilar y fiscalizar las instituciones supervisadas; asimismo, dictar las normas que requieren las instituciones supervisadas para el cumplimiento de su cometido, lo mismo que las normas prudenciales que deben cumplir éstas, basándose en la legislación vigente y en los acuerdos y prácticas internacionales; cumplir y hacer cumplir la Constitución de la República, las leyes generales y especiales, los reglamentos y resoluciones a que están sujetas las instituciones supervisadas; así como, velar por el estricto cumplimiento de las normas a que están sometidas las reservas, inversiones y contratación de reaseguros por parte de las instituciones de seguros.
 
 CONSIDERANDO (2): Que la Ley de Instituciones de Seguros y Reaseguros en su artículo 77 establece que la Comisión organizará un registro de reaseguradores y corredores de reaseguro del exterior, que sirva de mecanismo informativo al mercado asegurador hondureño, a los tomadores o suscriptores de seguro y asegurados o beneficiarios y, en general, al público, conforme a la reglamentación que al efecto emita la Comisión. Asimismo, que la información proveniente de las agencias calificadoras de reconocido prestigio se integrará al registro, vinculándose con los reaseguradores y corredores de reaseguro que están inscritos.
 

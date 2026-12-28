@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33682 (2015-03-14)|La Gaceta 33
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 035-2015.SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 13-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150314-33682/download"
-extraido: "2026-11-15"
-huella: "d7ec276eb9136782"
+extraido: "2026-12-28"
+huella: "e64751b496a8db5d"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 035-2015
@@ -26,6 +26,18 @@ huella: "d7ec276eb9136782"
 | Según el sumario de La Gaceta | Acuerdo No. 035-2015.SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 13-2015. |
 
 ## Texto
+
+Tegucigalpa, municipio del Distrito Central, 10 de marzo de 2015 EL SECRETARIO DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO.
+
+CONSIDERANDO: Que de conformidad con el Decreto No. 94-83 de mayo de 1983, el Poder Ejecutivo está facultado para revisar la estructura de precios de los combustibles derivados del petróleo conforme a las variables externas e internas con el objeto de facilitar el suministro, almacenamiento y distribución de los combustibles derivados del petróleo.
+
+CONSIDERANDO: Que mediante Decreto Ejecutivo número PCM-02-2007 de fecha 13 de enero del 2007, se estableció el “Sistema de Precios Paridad de Importación”, como el mecanismo automático para determinar los Precios Máximos de Venta al Consumidor Final de los Combustibles Derivados del Petróleo, facultando a esta Secretaría de Estado para revisar y modificar cada una de las variables del Sistema antes citado, cuando lo considere oportuno y conveniente.
+
+CONSIDERANDO: Que el precio de los combustibles en el mercado internacional, es uno de los principales factores para establecer los precios máximos de venta al consumidor.
+
+CONSIDERANDO: Que es necesario ajustar el Sistema de Precios con el fin de garantizar que los consumidores paguen precios justos, utilizando el método más transparente, facilitando y garantizando el suministro de los productos derivados del petróleo.
+
+CONSIDERANDO: Que es de interés público y conveniencia nacional establecer disposiciones que regulen adecuadamente la comercialización de los combustibles.
 
 POR TANTO:
 

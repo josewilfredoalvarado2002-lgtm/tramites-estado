@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34446 (2017-09-19)|La Gaceta 34
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170919-34446-2/download"
-extraido: "2026-11-15"
-huella: "0b150774013db65f"
+extraido: "2026-12-28"
+huella: "2c87524074fda6bb"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,9 +27,7 @@ huella: "0b150774013db65f"
 
 ## Texto
 
-decreto ejecutivo número pcm-057-2017
-
-EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA EN CONSEJO DE SECRETARIOS DE ESTADO,
+Poder Ejecutivo decreto ejecutivo número pcm-057-2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA EN CONSEJO DE SECRETARIOS DE ESTADO,
 
 CONSIDERANDO: Que el Presidente de la República, tiene a su cargo la suprema dirección y coordinación de la Administración Pública Centralizada y Descentralizada, pudiendo actuar por sí o en Consejo de Ministros.
 

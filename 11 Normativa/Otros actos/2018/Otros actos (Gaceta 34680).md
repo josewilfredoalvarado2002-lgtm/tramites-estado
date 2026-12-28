@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34680 (2018-06-30)|La Gaceta 34
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180630-34680/download"
-extraido: "2026-11-15"
-huella: "7f30c15f397a03b1"
+extraido: "2026-12-28"
+huella: "b06b276e037d6b67"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -26,6 +26,8 @@ huella: "7f30c15f397a03b1"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Secretaría de Finanzas
 
 ACUERDO NÚMERO: 573
 

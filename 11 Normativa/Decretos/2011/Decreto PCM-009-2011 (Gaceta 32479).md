@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32479 (2011-03-29)|La Gaceta 32
 paginas: "A. 14 - 15"
 sumario: "Decretos Nos.: PCM-008-2011, PCM-009-2011 y PCM-012-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110329-32479/download"
-extraido: "2026-11-15"
-huella: "3a44144c147b0dd5"
+extraido: "2026-12-28"
+huella: "a1ba740b05d12d20"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-009-2011
@@ -37,7 +37,7 @@ CONSIDERANDO: Que en el marco de la II Reunión Extraordinaria de Ministros y Di
 
 CONSIDERANDO: Que en el mencionado Acuerdo de la II Reunión Extraordinaria de Ministros y Directores Generales de Cultura de la Coordinación Educativa y Cultural Centroamericana /Sistema de Integración Centroamericana (CECC/SICA), en el punto Décimo se insta a “Apoyar la iniciativa de la OEA de declarar el 2011 como “Año Interamericano de la Cultura” y en este contexto declarar el 2011 como “Año Centroamericano de la Cultura”.
 
-CONSIDERANDO: Que el citado Acuerdo, ordena a la Secretaría General de la Coordinación Educativa y Cultural Centroamericana /Sistema de Integración Centroamericana (CECC/ SICA), buscar los mecanismos para informar sobre dicho punto
+CONSIDERANDO: Que el citado Acuerdo, ordena a la Secretaría General de la Coordinación Educativa y Cultural Centroamericana /Sistema de Integración Centroamericana (CECC/ SICA), buscar los mecanismos para informar sobre dicho punto a todas las Secretarías del Sistema de Integración, Cancillerías y Embajadas.
 
 CONSIDERANDO: Que la actual Administración ha externado su compromiso de promover institucionalmente la identidad centroamericana, la difusión de conocimientos culturales, el sentido de pertenencia de la región, el respeto a la diversidad cultural regional y una cultura de paz en la región, por lo que resulta pertinente hacer nuestra el Punto Décimo del Acuerdo Regional supracitado declarando en Honduras el 2011 como el “Año Centroamericano de la Cultura”.
 

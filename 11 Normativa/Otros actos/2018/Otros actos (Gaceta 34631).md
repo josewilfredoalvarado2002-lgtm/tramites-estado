@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34631 (2018-05-04)|La Gaceta 34
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180504-34631/download"
-extraido: "2026-11-15"
-huella: "36a815ef7252d8e7"
+extraido: "2026-12-28"
+huella: "4cfb51134251ca78"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -26,6 +26,8 @@ huella: "36a815ef7252d8e7"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Secretaría de Finanzas
 
 ACUERDO NÚMERO: 433
 

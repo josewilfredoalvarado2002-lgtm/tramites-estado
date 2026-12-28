@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32648 (2011-10-20)|La Gaceta 32
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo Número PCM-067-2011.Decreto Ejecutivo Número PCM-068-2011.Decreto Ejecutivo Número 003-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111020-32648/download"
-extraido: "2026-11-15"
-huella: "b8d4731d55815fe1"
+extraido: "2026-12-28"
+huella: "5d3b3b3e8619fd0d"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-067-2011
@@ -26,6 +26,18 @@ huella: "b8d4731d55815fe1"
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-067-2011.Decreto Ejecutivo Número PCM-068-2011.Decreto Ejecutivo Número 003-2011. |
 
 ## Texto
+
+EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA, EN CONSEJO DE MINISTROS
+
+CONSIDERANDO: Que de conformidad con el
+
+Artículo 11 de la Ley General de Administración Pública, el Presidente de la República tiene a su cargo la suprema dirección y coordinación de la Administración Pública Centralizada y Descentralizada, pudiendo en el ejercicio de sus funciones, actuar por intermedio del Consejo de Ministros.
+
+CONSIDERANDO: Que es potestad del Presidente de la República emitir Acuerdos, Decretos y Resoluciones conforme a la Ley.
+
+CONSIDERANDO: Que según el Artículo 9 de la Ley de Contratación del Estado, la declaración del estado de emergencia se hará mediante Decreto del Presidente de la República en Consejo de Ministros cuando ocurran situaciones de emergencia ocasionadas por circunstancias excepcionales que afectaren sustancialmente la continuidad o la prestación oportuna y eficiente de los servicios públicos.
+
+CONSIDERANDO: Que la Ley del Sistema Nacional de Gestión de Riesgos contenida en el Decreto No. 151-2009 publicada en el Diario Oficial La Gaceta el 26 de diciembre del 2009, establece que el titular del Poder Ejecutivo es la máxima autoridad del Sistema Nacional de Gestión de Riesgos (SINAGER) y en cualquier momento puede asumir ese cargo aun cuando lo haya delegado formalmente.
 
 CONSIDERANDO: Que en base al Artículo 29 de la Ley del Sistema Nacional de Gestión de Riesgos, en casos de emergencias, el Consejo de Ministros presidido por el Presidente de la República, se convierte automáticamente en el Gabinete de Manejo de Crisis.
 

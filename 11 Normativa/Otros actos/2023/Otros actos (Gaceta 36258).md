@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36258 (2023-06-19)|La Gaceta 36
 paginas: "A. 1 - 4"
 sumario: "Convocatoria"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230619-36258/download"
-extraido: "2026-11-14"
-huella: "5b1a7ce1e0e66749"
+extraido: "2026-12-28"
+huella: "1dc05135eaa7f3a2"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Convocatoria
@@ -26,6 +26,8 @@ huella: "5b1a7ce1e0e66749"
 | Según el sumario de La Gaceta | Convocatoria |
 
 ## Texto
+
+Junta Proponente Ministerio Público
 
 CONVOCATORIA CONVOCATORIA A PRESENTAR POSTULACIONES PARA EL PROCESO DE SELECCIÓN DE PERSONAS ELEGIBLES PARA OSTENTAR LA TITULARIDAD DE LA FISCALÍA GENERAL Y FISCAL ADJUNTA DEL MINISTERIO PÚBLICO DE HONDURAS, DURANTE EL PERIODO 2023-2028.
 

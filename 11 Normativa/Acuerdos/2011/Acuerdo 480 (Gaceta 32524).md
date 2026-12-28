@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25)|La Gaceta 32
 paginas: "A. 13"
 sumario: "Acuerdos Nos. 0419, 480. 0491"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110525-32524/download"
-extraido: "2026-11-15"
-huella: "e289261715350dbe"
+extraido: "2026-12-28"
+huella: "e25b54a8f05d68f8"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 480
@@ -36,6 +36,8 @@ CONSIDERANDO: Que con fecha 11 de noviembre de 2010, el Gobierno de la Repúblic
 CONSIDERANDO: Que mediante Oficio No. IHMAGG-015-2011 de fecha 22 de febrero de 2011, el Gerente General del IHMA, manifiesta que con instrucciones de su Comité y en vista de la escases de frijol que se ha previsto para el presente año y de la necesidad de incrementar la Reserva de Frijol para solventar un poco la dieta alimenticia del pueblo hondureño, solicita que se modifique el Contrato enunciado en el segundo considerando, y quede establecido que los fondos serán destinados para la compra de granos básicos.
 
 CONSIDERANDO: Que para atender la solicitud de reorientar el destino de los DIEZ MILLONES DE LEMPIRAS EXACTOS (L. 10,000,000.00), que fueron otorgados para la compra de maíz y ahora serán para la compra de granos básicos es necesario suscribir un Addendum No. 1, al Contrato de Préstamo Temporal suscrito el 11 de noviembre de 2010.
+
+POR TANTO:
 
 En uso de las facultades de que está investido y en aplicación de los Artículos 245 Numeral 11 de la Constitución de la República, 116 y 118 de la Ley General de la Administración Pública.
 

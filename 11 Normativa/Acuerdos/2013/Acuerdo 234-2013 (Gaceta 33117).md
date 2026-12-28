@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33117 (2013-05-07)|La Gaceta 33
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 234-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130507-33117/download"
-extraido: "2026-11-15"
-huella: "4163abd1e7ae70b7"
+extraido: "2026-12-28"
+huella: "d9b6ec3133e8755a"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 234-2013
@@ -27,7 +27,15 @@ huella: "4163abd1e7ae70b7"
 
 ## Texto
 
-a todas las recomendaciones que la CITES emite sobre el uso y comercio internacional de esta especie.
+Tegucigalpa, M.D.C., 11 de abril, 2013
+
+EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA
+
+CONSIDERANDO: Que la Secretaría de Estado en los Despachos de Agricultura y Ganadería a través de la Dirección General de Pesca y Acuicultura (DIGEPESCA), es la autoridad superior en materia de pesca y sus conexos, pudiendo dictar medidas, procedimientos y requisitos necesarios para las investigaciones científicas y el aprovechamiento sostenible de los recursos marinos del Estado.
+
+CONSIDERANDO: Que es de utilidad y necesidad pública, la investigación científica de los recursos pesqueros y acuícolas del Estado de Honduras.
+
+CONSIDERANDO: Que el caracol gigante Strombus gigas es una especie protegida que se encuentra en el apéndice II de la Convención sobre el Comercio Internacional de Especies Amenazadas de la Fauna y Flora Silvestre (CITES), y que está sometida a restricciones en cuanto a su captura y comercialización, teniendo Honduras obligaciones directas concernientes a todas las recomendaciones que la CITES emite sobre el uso y comercio internacional de esta especie.
 
 CONSIDERANDO: Que por esfuerzos conjuntos entre el Gobierno de Honduras y la industria pesquera, se han logrado avances significativos en lo relativo al otorgamiento por la CITES de una cuota científica como consta en Oficio de fecha 2 de mayo del 2006 de este organismo, donde el país debe mantener la moratoria indefinida, mientras el país no cuente con las cuotas de captura y exportación científicamente justificados para la especie.
 

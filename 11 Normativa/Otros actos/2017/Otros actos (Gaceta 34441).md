@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34441 (2017-09-12)|La Gaceta 34
 paginas: "A. 1 - 67"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170912-34441/download"
-extraido: "2026-11-15"
-huella: "de47b39af048e5ce"
+extraido: "2026-12-28"
+huella: "746fb428e5b522ba"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,9 +27,7 @@ huella: "de47b39af048e5ce"
 
 ## Texto
 
-de Cooperativas
-
-CONSUCOOP
+Consejo Nacional Supervisor de Cooperativas CONSUCOOP
 
 ACUERDO No. J.D. 03-05-30-2017
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34234 (2017-01-09)|La Gaceta 34
 paginas: "A. 63 - 64"
 sumario: "Acuerdo número: 003Acuerdo Ejecutivo No. 555"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170109-34234/download"
-extraido: "2026-11-15"
-huella: "c81c136afa7a8088"
+extraido: "2026-12-28"
+huella: "ddaacaaa1e550b80"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 555
@@ -37,7 +37,7 @@ CONSIDERANDO: Que corresponde a los Secretarios de Estado emitir Acuerdos y Reso
 
 CONSIDERANDO: Que la delegación de funciones dentro de la Administración Pública se establece con el propósito de generar una dinámica y ágil administración en el trámite y despacho de los asuntos que ante ella se ventilen.
 
-CONSIDERANDO: Que el actual Titular de la Dirección General de Crédito Público Ingeniero Rigoberto Romero Flores, mediante memorando número DGCP-DIR-132-2016 de fecha 27 de Diciembre de 2016, solicitó Acuerdo de Delegación a favor de la Licenciada Jania Ramírez Uclés, en vista que el suscrito fue invitado a participar en el Roadshow de Londres, Nueva York, Los Ángeles y Boston, durante el periodo del 04 al 15 de enero de 2017.
+CONSIDERANDO: Que el actual Titular de la Dirección General de Crédito Público Ingeniero Rigoberto Romero Flores, mediante memorando número DGCP-DIR-132-2016 de fecha 27 de Diciembre de 2016, solicitó Acuerdo de Delegación a favor de la Licenciada Jania Ramírez Uclés, en vista que el suscrito fue invitado a participar en el Roadshow de la colocación de Bono Soberano, a realizarse en la Ciudad de Londres, Nueva York, Los Ángeles y Boston, durante el periodo del 04 al 15 de enero de 2017.
 
 POR TANTO:
 

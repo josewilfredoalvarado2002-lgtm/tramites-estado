@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "PCM-024-2012"
 titulo: "DECRETO EJECUTIVO NÚMERO PCM-024-2012"
-emisor: "Presidencia de la"
+emisor: "Presidencia de la República"
 gaceta_numero: 32871
 gaceta_fecha: "2012-07-13"
 gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32871 (2012-07-13)|La Gaceta 32871]]"
 paginas: "A. 6 - 14"
 sumario: "Decretos Ejecutivos Nos.: PCM-024-2012 y PCM-025-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120713-32871/download"
-extraido: "2026-11-15"
-huella: "910d5faddf120260"
+extraido: "2026-12-28"
+huella: "2b94dcc271344149"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-024-2012
@@ -20,7 +20,7 @@ huella: "910d5faddf120260"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | PCM-024-2012 |
-| Emisor | Presidencia de la |
+| Emisor | Presidencia de la República |
 | Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32871 (2012-07-13)\|La Gaceta 32871]] del 2012-07-13 |
 | Páginas | A. 6 - 14 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-024-2012 y PCM-025-2012. |
@@ -39,7 +39,7 @@ CONSIDERANDO: Que la protección, fomento, prevención, preservación, restituci
 
 CONSIDERANDO: Que de conformidad a lo establecido en el Artículo 29 de la Ley General de la Administración Pública, corresponde a la Secretaría de Estado en el Despacho de Salud, entre otras, la competencia fundamental concerniente a la formulación, coordinación, ejecución y evaluación de las políticas relacionadas con la protección, fomento, prevención, preservación, restitución y rehabilitación de la salud de la población y, de conformidad a lo establecido en los literales b) y c) del
 
-Artículo 67 del Reglamento de Organización, Funcionamiento y Competencia del Poder Ejecutivo, corresponde a la Secretaría de Estado en el Despacho de Salud, adicionalmente, la prestación
+Artículo 67 del Reglamento de Organización, Funcionamiento y Competencia del Poder Ejecutivo, corresponde a la Secretaría de Estado en el Despacho de Salud, adicionalmente, la prestación de los servicios públicos de asistencia sanitaria, con excepción de los de la seguridad social y, la coordinación, normatización, orientación, supervisión técnica de los servicios públicos y privados de salud.
 
 CONSIDERANDO: Que el HOSPITAL-ESCUELA fue en su proceso de fundación un proyecto cuyas bases y directrices en su planificación, ejecución y administración, fueron concebidas y establecidas exclusivamente mediante un CONVENIO suscrito el nueve (9) de agosto de mil novecientos sesenta y ocho (1968) por ARTURO QUESADA en su condición de Rector y Representante Legal de la Universidad Nacional Autónoma de Honduras y, ANTONIO PERAZA CASACA en su condición de Secretario de Estado en el Ministerio de Salud Pública y Asistencia Social de Honduras y, por virtud exclusiva de este convenio, con vigencia original de quince (15) años prorrogables, fue a la Universidad Nacional Autónoma de Honduras a la que se le asignaba la Administración y Funcionamiento del HOSPITALESCUELA que nació y conserva su naturaleza de ser un Hospital Universitario como un centro de docencia en la rama de la salud llenando a su vez una finalidad asistencial en la salud del pueblo hondureño y, no fue sino hasta el trece (13) de octubre de mil novecientos setenta y siete (1977) que exclusivamente mediante una modificación del Convenio relacionado, fue la Secretaría de Estado en los Despachos de Salud Pública y Asistencia Social, la que en este convenio asumiría en adelante la administración del HOSPITAL-ESCUELA, modificación que suscribieron JORGE ARTURO REINA en su condición de Rector y Representante Legal de la Universidad Nacional Autónoma de Honduras y, ENRIQUE AGUILAR PAZ en su condición de Secretario de Estado en los Despachos de Salud Pública y Asistencia Social, siendo lo contenido en este considerando todo lo que documentalmente existe en relación a la génesis del HOSPITAL-ESCUELA.
 

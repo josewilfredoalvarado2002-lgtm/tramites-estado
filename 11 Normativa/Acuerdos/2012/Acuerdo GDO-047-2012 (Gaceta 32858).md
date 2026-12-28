@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "GDO-047-2012"
 titulo: "ACUERDO No. GDO-047-2012"
-emisor: "Secretaría de Estado Interior y Población"
+emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32858
 gaceta_fecha: "2012-06-28"
 gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32858 (2012-06-28)|La Gaceta 32858]]"
 paginas: "A. 7"
 sumario: "Acuerdo No. GDO-047-2012, GDO-032-2012 y GDO-034-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120628-32858/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "863226d2cb5ba4ea"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "863226d2cb5ba4ea"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | GDO-047-2012 |
-| Emisor | Secretaría de Estado Interior y Población |
+| Emisor | Secretaría de Estado en los Despachos del Interior y Población |
 | Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32858 (2012-06-28)\|La Gaceta 32858]] del 2012-06-28 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdo No. GDO-047-2012, GDO-032-2012 y GDO-034-2012. |

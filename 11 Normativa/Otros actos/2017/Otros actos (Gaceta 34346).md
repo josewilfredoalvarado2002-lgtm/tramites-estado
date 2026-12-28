@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34346 (2017-05-24)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Acuerdos IDECOAS-No. 009-2017 y 011-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170524-34346/download"
-extraido: "2026-11-15"
-huella: "22d6264a0fc97de1"
+extraido: "2026-12-28"
+huella: "198fe40823ea774a"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos IDECOAS-No. 009-2017 y 011-2017
@@ -27,7 +27,7 @@ huella: "22d6264a0fc97de1"
 
 ## Texto
 
-Comunitario, Agua y Saneamiento ACUERDO IDECOAS-No. 009-2017 INSTITUTO DE DESARROLLO COMUNITARIO, municipio del Distrito Central, departamento de Francisco Morazán, diecisiete (17) de abril del año dos mil diecisiete (2017).
+Instituto de Desarrollo Comunitario, Agua y Saneamiento ACUERDO IDECOAS-No. 009-2017 INSTITUTO DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO (IDECOAS).- Comayagüela, municipio del Distrito Central, departamento de Francisco Morazán, diecisiete (17) de abril del año dos mil diecisiete (2017).
 
 VISTA: La necesidad de aumentar la flota de vehículos con que cuenta el Fondo Hondureño de Inversión Social (FHIS) para efectuar la visita, supervisión como la inspectoría de los diferentes proyectos en las distintas comunidades a nivel nacional y encontrándose disponibles tres (3) vehículos asignados al Programa Nacional de Desarrollo Rural y Urbano Sostenible (PRONADERS) descritos así:1).- REGISTRO:
 

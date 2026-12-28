@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14)|La Gaceta 33
 paginas: "A. 9 - 11"
 sumario: "PODER LEGISLATIVO62-2013 Decreta: Aprobar en todas y cada una de sus partes LA MODIFICACIÓN No. 3 AL CONTRATO DE LA SUPERVISIÓNDEL PROYECTO: CONSTRUCCIÓN Y PAVIMENTACIÓN DE LA CARRETERA COLOLACA-VALLADOLID, EN LOSDEPARTAMENTOS DE OCOTEPEQUE Y LEMPIRA.Decreto No. 87-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130614-33150/download"
-extraido: "2026-11-15"
-huella: "c3e6943ade44fd7b"
+extraido: "2026-12-28"
+huella: "d4c1721f0099a234"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 87-2013
@@ -45,7 +45,9 @@ DECRETA:
 
 #### Artículo 1
 
-ARTÍCULO 1.- Reformar los Artículos 16, numeral 1), 29, 75, 95, 96, 120, 131 y 216 del Decreto No. 223-2012 de fecha 18 de enero de 2013, publicado en el Diario Oficial La Gaceta No. 33,044 el 6 de febrero de 2013, que “ARTÍCULO 16.- Todas las instituciones de la Administración Central que generen o perciban ingresos, sea por actividades propias, eventuales o emanadas de leyes vigentes, depositarán en la Cuenta General de Ingresos que la Tesorería General de la República mantiene en el Banco Central de Honduras (BCH) el total de los mismos a más tardar dos (2) días después de percibidos, utilizando para ello los procedimientos del Módulo de Ejecución de Ingresos del Sistema de Administración Financiera Integrada (SIAFI) o el comprobante de depósito autorizado por la Secretaría de Estado en el Despacho de Finanzas.
+ARTÍCULO 1.- Reformar los Artículos 16, numeral 1), 29, 75, 95, 96, 120, 131 y 216 del Decreto No. 223-2012 de fecha 18 de enero de 2013, publicado en el Diario Oficial La Gaceta No. 33,044 el 6 de febrero de 2013, que contiene las DISPOSICIONES GENERALES DEL PRESUPUESTO GENERAL DE INGRESOS Y EGRESOS DE LA REPÚBLICA Y DE LAS INSTITUCIONES DESCENTRALIZADAS, EJERCICIO FISCAL 2013, los que en lo sucesivo se leerán así:
+
+“ARTÍCULO 16.- Todas las instituciones de la Administración Central que generen o perciban ingresos, sea por actividades propias, eventuales o emanadas de leyes vigentes, depositarán en la Cuenta General de Ingresos que la Tesorería General de la República mantiene en el Banco Central de Honduras (BCH) el total de los mismos a más tardar dos (2) días después de percibidos, utilizando para ello los procedimientos del Módulo de Ejecución de Ingresos del Sistema de Administración Financiera Integrada (SIAFI) o el comprobante de depósito autorizado por la Secretaría de Estado en el Despacho de Finanzas.
 
 La Secretaría de Estado en el Despacho de Finanzas podrá autorizar, mediante el Módulo de Modificaciones Presupuestarias del Sistema de Administración Financiera Integrada (SIAFI) y el respectivo dictamen que a tal efecto emitirá la Dirección General de Presupuesto, hasta un cincuenta por ciento (50%), de los ingresos netos generados por actividades de su propia naturaleza y que se refieran a la venta de bienes y servicios, para que puedan ser utilizados por tales dependencias y ampliar en forma automática sus asignaciones presupuestarias, previa verificación en el Sistema del Registro de los Ingresos Percibidos.
 

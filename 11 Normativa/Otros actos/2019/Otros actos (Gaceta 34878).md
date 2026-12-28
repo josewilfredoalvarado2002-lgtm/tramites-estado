@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34878 (2019-02-22)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Certificación de los Acuerdos Nos. 002, 043-A.; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190222-34878/download"
-extraido: "2026-11-15"
-huella: "a596780c007e7194"
+extraido: "2026-12-28"
+huella: "66da253c8ed72321"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Certificación de los Acuerdos Nos. 002, 043-A.; AVANCE
@@ -27,7 +27,7 @@ huella: "a596780c007e7194"
 
 ## Texto
 
-Distrito Central
+Alcaldía Municipal del Distrito Central
 
 CERTIFICACIÓN LA INFRASCRITA, SECRETARIA MUNICIPAL DEL
 

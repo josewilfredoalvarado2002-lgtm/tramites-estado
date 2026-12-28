@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34525 (2017-12-23)|La Gaceta 34
 paginas: "A. 1 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171223-34525/download"
-extraido: "2026-11-15"
-huella: "93e1473588b7716d"
+extraido: "2026-12-28"
+huella: "cd34e5677fd8914b"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,7 +27,7 @@ huella: "93e1473588b7716d"
 
 ## Texto
 
-y Transformación de la Policía Nacional
+Comisión Especial para el Proceso de Depuración y Transformación de la Policía Nacional
 
 ACUERDO ESPECIAL COMISIÓN ESPECIAL PARA EL PROCESO DE DEPURACIÓN Y TRANSFORMACIÓN DE LA POLICÍA NACIONAL TEGUCIGALPA, M.D.C. 28 DE NOVIEMBRE DE 2017.
 

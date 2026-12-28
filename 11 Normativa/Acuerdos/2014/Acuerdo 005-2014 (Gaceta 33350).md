@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33350 (2014-02-08)|La Gaceta 33
 paginas: "A. 16 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140208-33350/download"
-extraido: "2026-11-15"
-huella: "e38821f975550d70"
+extraido: "2026-12-28"
+huella: "44ed0e998e68fccc"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 005-2014
@@ -63,7 +63,7 @@ Dado en la ciudad de Tegucigalpa, municipio del Distrito Central, a los siete (7
 
 COMUNÍQUESE Y PUBLÍQUESE.
 
-JUAN ORLANDO HERNÁNDEZ ALVARADO PRESIDENTE DE LA REPÚBLICA ALDEN RIVERA MONTES SECRETARIO DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO ENCARGADO DE LA SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INDUSTRIA Y COMERCIO ANEXO I Lista de Artículos Esenciales de Consumo Popular establecidos de conformidad al mandato del Artículo 2 del Decreto No. 2-2014 (Incisos Arancelarios) Nota: Donde se refiere a la Lista Específica, prevalece la descripción del producto, caso contrario prevalece la fracción arancelaria especificada con las excepciones señaladas.
+JUAN ORLANDO HERNÁNDEZ ALVARADO PRESIDENTE DE LA REPÚBLICA ALDEN RIVERA MONTES SECRETARIO DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO ENCARGADO DE LA SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INDUSTRIA Y COMERCIO ANEXO I Lista de Artículos Esenciales de Consumo Popular establecidos de conformidad al mandato del Artículo 2 del Decreto No. 2-2014 (Incisos Arancelarios) (Productos) Nota: Donde se refiere a la Lista Específica, prevalece la descripción del producto, caso contrario prevalece la fracción arancelaria especificada con las excepciones señaladas.
 
 ´ ´ ´ ´ ´ ´ ´ ´ ´
 

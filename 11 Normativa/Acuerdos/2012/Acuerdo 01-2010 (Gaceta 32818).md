@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32818 (2012-05-12)|La Gaceta 32
 paginas: "A. 5 - 29"
 sumario: "Certificación.Acuerdos Nos.: 01-2010.CertificaciónReglamento para Regular el Uso de los Sistemas de Agua Potable, Alcantarillado Sanitario y Pluvial, para UrbanizacionesFraccionamientos y Edificios para el Área del Distrito Central."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120512-32818/download"
-extraido: "2026-11-15"
-huella: "8f33a4c8c9d56285"
+extraido: "2026-12-28"
+huella: "54b7872903f770cf"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 01-2010
@@ -889,7 +889,9 @@ L. 250.00
 
 L. 200.00
 
-L. 200.00 ¾”
+L. 200.00 ½”
+
+L. 100.00 ¾”
 
 L. 150.00
 
@@ -1045,7 +1047,11 @@ F= Factor de áreas de nivel = 1-1/n n= nivel del edificio Tipo n D*E*F media fa
 
 260 73 48.02 53.02 56
 
-DENSIDAD Y ESPACIO HABITABLE INDICES POR TIPO DE LOTIFICACION.
+DENSIDAD Y ESPACIO HABITABLE INDICES POR TIPO DE
+
+Área construcción habitable.
+
+LOTIFICACION.
 
 TABLA No. 11 Parámetros R1 R2 R3 R4 R5 Dotación (LPPD) 300 230 190 150 100 Longitud frente lote (m) 15 10 8 6 6 Área de lote (m2) 400 150 100 72 60 Población (hab.) 4 5 6 6 8 Densidad poblacional (hab/m2)
 

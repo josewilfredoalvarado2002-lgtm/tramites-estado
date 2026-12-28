@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20)|La Gaceta 33
 paginas: "A. 1 - 36"
 sumario: "PODER LEGISLATIVO24-2013 Decreta: Aprobar el Contrato No. 54-2012 relativo al “Suministro de Energía Eléctrica entre la Sociedad Honduran Green Power Corporation, S.A. de C.V., y la Empresa Nacional de Energía Eléctrica con Recursos Naturales. Decreto No. 11-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130420-33104/download"
-extraido: "2026-11-15"
-huella: "e6ac5200809ce224"
+extraido: "2026-12-28"
+huella: "42a5b9ebe9531b2b"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 24-2013
@@ -27,7 +27,13 @@ huella: "e6ac5200809ce224"
 
 ## Texto
 
-proyectos con energía renovable los incentivos convenientes para la inversión segura y confiable de sus recursos financieros en el desarrollo de sus proyectos, adicionalmente provee a la Empresa Nacional de Energía Eléctrica (ENEE), los medios para la compra de energía garantizando un precio (Costo Marginal de Corto Plazo) que es sustancialmente inferior al costo de compra de energía proveniente de plantas generadoras que utilizan combustibles fósiles no renovables, instrumento que producirá efectos positivos en el mejoramiento de la economía del país en general y de los consumidores de energía tanto domésticos como industriales en particular.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que de conformidad a lo establecido en el Artículo 205 atribución 1) de la Constitución de la República, corresponde al Congreso Nacional, crear, decretar, interpretar, reformar y derogar las leyes.
+
+CONSIDERANDO: Que los costos de generación de energía eléctrica con recursos térmicos, se han visto afectados por los efectos de la crisis financiera mundial, circunstancia que ha producido un incremento desmesurado en sus precios, lo que consecuentemente afecta dramáticamente la economía del país, debido al encarecimiento de la importación de combustibles, de los bienes de consumo y consecuentemente el alza en los precios de la energía eléctrica doméstica e industrial, constituyendo suficiente motivo para que el Estado de Honduras, a través de sus diferentes instituciones, busque y provea soluciones adecuadas, ágiles y rápidas orientadas a resolver la problemática energética nacional.
+
+CONSIDERANDO: Que el Congreso Nacional de la República en el ámbito de las soluciones requeridas y del aprovechamiento de los recursos con que cuenta el país, emitió el Decreto 70-2007 que contiene la Ley de Promoción a la Generación de Energía Eléctrica con Recursos Renovables, marco legal que ofrece a los generadores y desarrolladores de proyectos con energía renovable los incentivos convenientes para la inversión segura y confiable de sus recursos financieros en el desarrollo de sus proyectos, adicionalmente provee a la Empresa Nacional de Energía Eléctrica (ENEE), los medios para la compra de energía garantizando un precio (Costo Marginal de Corto Plazo) que es sustancialmente inferior al costo de compra de energía proveniente de plantas generadoras que utilizan combustibles fósiles no renovables, instrumento que producirá efectos positivos en el mejoramiento de la economía del país en general y de los consumidores de energía tanto domésticos como industriales en particular.
 
 CONSIDERANDO: Que la Sociedad Mercantil Honduran Green Power Corporation, S.A. de C.V. (HGPC), ha solicitado a la ENEE realizar las acciones legales pertinentes, al amparo del
 

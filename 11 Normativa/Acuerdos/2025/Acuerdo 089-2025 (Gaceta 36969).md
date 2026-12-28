@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36969 (2025-10-16)|La Gaceta 36
 paginas: "A. 25 - 64"
 sumario: "Acuerdos Nos. 016-2025, 079-2025, 083-2025, 089-2025, 097-2025, Acuerdos Institucionales Nos. ICF-091-2025, 092-2025, DE-DCHA-017-2025, DE-DCHA-031-2025, DE-DCHA-032-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251016-36969-2/download"
-extraido: "2026-11-09"
-huella: "26082c5f0318c398"
+extraido: "2026-12-28"
+huella: "80cceba2741dafc4"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 089-2025
@@ -185,13 +185,21 @@ En el cuadro siguiente se muestra la delimitación del Parque y sus definiciones
 
 Zona espacial Zona de uso Área (ha) Definición 18,547.57 Zona donde se pueden realizar actividades de manejo de los recursos marinos, fundamentado en las técnicas productivas coherentes con el concepto de desarrollo sostenible.
 
+Zona de protección especial marina:
+
 572.82 Zona que, por su importancia ecológica, será restringida completamente a la intervención humana, exceptuando aquellas actividades relacionadas con la investigación científica y la educación ambiental.
 
-1,856.74 Zona donde se permitido el uso regulado de los recursos marinos quedando restringida la pesca artesanal, industrial y la acuicultura 31,436.29 Zona donde se permite el uso regulado de los recursos marinos y será propicia para el crecimiento y desarrollo económico de las comunidades 593.67 Áreas destinadas a la recuperación de poblaciones de peces y otros recursos.
+Zona restringida:
 
-594,400.34 Es el área perimetral de doce (12) millas náuticas contiguo al límite externo de la Zona Especial Marina (60 metros de profundidad), en el cual se pueden realizar prácticas permitidas según la normativa, exceptuando la pesca industrial 343.45 Es la franja costera adyacente al interior de la Zona Especial Marina que se extiende desde la Línea de Marea Alta (LMA) hasta diez (10) metros dentro del territorio insular, en concordancia con la primera subzona de la Zona A definida en el Artículo 7 del Acuerdo Ejecutivo No. 002-2004, Normas Generales para el Control del Desarrollo de las Islas de la Bahía.
+Zona especial marina 1,856.74 Zona donde se permitido el uso regulado de los recursos marinos quedando restringida la pesca artesanal, industrial y la acuicultura Zona restringida a la pesca y acuicultura:
 
-Fuente: Decreto Legislativo No. 75-2010.
+31,436.29 Zona donde se permite el uso regulado de los recursos marinos y será propicia para el crecimiento y desarrollo económico de las comunidades Zona de desarrollo económico y zona de uso múltiple:
+
+593.67 Áreas destinadas a la recuperación de poblaciones de peces y otros recursos.
+
+Sub zona de recuperación pesquera 594,400.34 Es el área perimetral de doce (12) millas náuticas contiguo al límite externo de la Zona Especial Marina (60 metros de profundidad), en el cual se pueden realizar prácticas permitidas según la normativa, exceptuando la pesca industrial Zona de amortiguamiento 343.45 Es la franja costera adyacente al interior de la Zona Especial Marina que se extiende desde la Línea de Marea Alta (LMA) hasta diez (10) metros dentro del territorio insular, en concordancia con la primera subzona de la Zona A definida en el Artículo 7 del Acuerdo Ejecutivo No. 002-2004, Normas Generales para el Control del Desarrollo de las Islas de la Bahía.
+
+Zona Costera Fuente: Decreto Legislativo No. 75-2010.
 
 Nota: Esta zonificación y Subzonificación fue establecida en el Decreto Legislativo No. 75-2010, tomando como referencia la línea costera como punto de partida. No obstante, se reconoce que dicha línea es dinámica y su evolución natural puede influir en la delimitación espacial de las zonas definidas, lo cual deberá ser considerado en procesos de revisión y actualización.
 

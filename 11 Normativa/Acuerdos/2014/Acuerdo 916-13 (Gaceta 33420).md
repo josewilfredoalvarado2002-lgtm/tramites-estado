@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "916-13"
 titulo: "ACUERDO No. 916-13"
-emisor: "Secretaría de Estado en Agricultura y Ganadería"
+emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33420
 gaceta_fecha: "2014-05-07"
 gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07)|La Gaceta 33420]]"
 paginas: "A. 18 - 20"
 sumario: "Acuerdos Nos.: 916-13 y 917-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140507-33420/download"
-extraido: "2026-11-15"
-huella: "f0219f23d493ab84"
+extraido: "2026-12-28"
+huella: "ed866d039e01ae4e"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 916-13
@@ -20,7 +20,7 @@ huella: "f0219f23d493ab84"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 916-13 |
-| Emisor | Secretaría de Estado en Agricultura y Ganadería |
+| Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
 | Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07)\|La Gaceta 33420]] del 2014-05-07 |
 | Páginas | A. 18 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 916-13 y 917-13. |
@@ -36,6 +36,8 @@ CONSIDERANDO:
 Que mediante la Ley Fitozoosanitaria aprobada por Decreto Legislativo No. 157-94 y reformada por Decreto Legislativo No. 344-2005, se creó el Servicio Nacional de Sanidad Agropecuaria (SENASA); Institución a la que le corresponde, planificar y ejecutar acciones para el control sanitario y fitosanitario en el país. Asimismo en la aplicación de la Ley Fitozoosanitaria, se emitieron acciones con la participación del sector privado e instituciones del sector público, organizaciones internacionales y países colaboradores para la planificación y desarrollo de Programas y campañas de prevención, control y erradicación de las enfermedades aviares.
 
 CONSIDERANDO: Que mediante Acuerdo Ejecutivo No. 894-01-A del 28 de septiembre de 2001, Honduras se declaró “País Libre” de las enfermedades New Castle, Influenza Aviar, Laringotraqueitis Infecciosa y Salmonelosis Aviar (Tifosis y Pulorosis). También mediante Acuerdo Ejecutivo No. 766-02, del 27 de agosto de 2002, se creó el Reglamento para el Programa de la Prevención, Control y erradicación de New Castle velogénico.
+
+CONSIDERANDO: Que según Acuerdo Ejecutivo Mo.- 088-08 del 26 de febrero de 2008 el Presidente Constitucional de la República, creó “La Comisión de Sanidad de Inocuidad de la Cadena Avícola (CSICA)”, en cuyo objetivo número 2 se establece que dicha Comisión puede: “Elaborar los estándares operativos o reglamentarios en bioseguridad y otras normas sanitarias que aseguren la prevención de enfermedades con el fin de garantizar la producción y la productividad de la Avicultura Nacional”.
 
 CONSIDERANDO: Que la SAG y la FEDAVIH suscribió “EL CONVENIO DE COOPERACION TECNICO-FINANCIERO, PARA APOYAR EL SECTOR AVICOLA NACIONAL”, instrumento que contribuye a mantener el estatus sanitario que posee el país de haber sido declarado libre a las enfermedades de New Castle, Influenza Aviar, Laringotraqueitis Infecciosa y Salmonélosis Aviar”, y tomando en consideración la fuerte inversión que se ha destinado en recursos humanos, materiales y financieros para su sostenimiento, la Secretaría de Agricultura y Ganadería (SAG), a través del SENASA, en coordinación con el sector privado avícola y la CSICA, reconociendo que la bioseguridad y la vigilancia epidemiológica son los principales elementos para la prevención y lucha contra las enfermedades:
 

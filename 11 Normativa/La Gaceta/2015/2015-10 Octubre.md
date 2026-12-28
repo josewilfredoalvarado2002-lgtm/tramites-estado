@@ -30,6 +30,6 @@ tipo: "normativa_mes"
 | 2015-10-07 | [[11 Normativa/La Gaceta/2015/La Gaceta 33852 (2015-10-07)\|La Gaceta 33852]] | 8 |
 | 2015-10-06 | [[11 Normativa/La Gaceta/2015/La Gaceta 33851 (2015-10-06)\|La Gaceta 33851]] | 2 |
 | 2015-10-05 | [[11 Normativa/La Gaceta/2015/La Gaceta 33850 (2015-10-05)\|La Gaceta 33850]] | 1 |
-| 2015-10-02 | [[11 Normativa/La Gaceta/2015/La Gaceta 33849 (2015-10-02)\|La Gaceta 33849]] | 9 |
+| 2015-10-02 | [[11 Normativa/La Gaceta/2015/La Gaceta 33849 (2015-10-02)\|La Gaceta 33849]] | 8 |
 | 2015-10-01 | [[11 Normativa/La Gaceta/2015/La Gaceta 33848 (2015-10-01)\|La Gaceta 33848]] | 4 |
 <!-- portal:fin -->

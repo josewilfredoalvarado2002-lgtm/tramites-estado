@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34782 (2018-10-31)|La Gaceta 34
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181031-34782/download"
-extraido: "2026-11-15"
-huella: "9e8906706c4465d5"
+extraido: "2026-12-28"
+huella: "4ae61b252c218e42"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -26,6 +26,8 @@ huella: "9e8906706c4465d5"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Secretaría de Finanzas
 
 ACUERDO NÚMERO: 756-2018
 

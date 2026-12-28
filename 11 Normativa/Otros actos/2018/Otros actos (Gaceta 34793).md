@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34793 (2018-11-13)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 01088"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181113-34793/download"
-extraido: "2026-11-15"
-huella: "a71deefa818b407d"
+extraido: "2026-12-28"
+huella: "972f4cd27b2bcc89"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo 01088
@@ -26,6 +26,10 @@ huella: "a71deefa818b407d"
 | Según el sumario de La Gaceta | Acuerdo 01088 |
 
 ## Texto
+
+Secretaría de Infraestructura y Servicios Públicos
+
+ACUERDO 01088
 
 22 de octubre del 2018
 

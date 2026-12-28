@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "557-2023"
 titulo: "ACUERDO No. 557-2023"
-emisor: "AGENCIA DE REGULACIÓN SANITARIA ARSA"
+emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 36385
 gaceta_fecha: "2023-11-16"
 gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36385 (2023-11-16)|La Gaceta 36385]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 557-2023, 560-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231116-36385/download"
-extraido: "2026-11-14"
+extraido: "2026-12-28"
 huella: "05e578eb11418db1"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "05e578eb11418db1"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 557-2023 |
-| Emisor | AGENCIA DE REGULACIÓN SANITARIA ARSA |
+| Emisor | Agencia de Regulación Sanitaria (ARSA) |
 | Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36385 (2023-11-16)\|La Gaceta 36385]] del 2023-11-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 557-2023, 560-2023 |

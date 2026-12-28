@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34397 (2017-07-22)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 217-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170722-34397/download"
-extraido: "2026-11-15"
-huella: "07677c3853573e16"
+extraido: "2026-12-28"
+huella: "f09d30bc144e1c94"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo No. 217-2017
@@ -27,7 +27,7 @@ huella: "07677c3853573e16"
 
 ## Texto
 
-en los Despachos de Agricultura y Ganadería Tegucigalpa, M.D.C., 30 junio 2017 EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA
+Secretaría de Estado en los Despachos de Agricultura y Ganadería Acuerdo No. 217-2017 Tegucigalpa, M.D.C., 30 junio 2017 EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA
 
 CONSIDERANDO: Que mediante Acuerdo Ejecutivo Número 229 del 4 de julio de 1991, la responsabilidad sobre el manejo y la legislación de los Playones del Golfo de Fonseca, destinados al cultivo de camarón, pasa a ser competencia de la Dirección General de Pesca y Acuicultura, dependiente de la Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG), la cual, asumirá las funciones normativas de fomento y protección del recurso pesquero, marítimo y continental, así como las funciones correspondientes a la Acuicultura, Investigación y Política Pesquera en General.
 

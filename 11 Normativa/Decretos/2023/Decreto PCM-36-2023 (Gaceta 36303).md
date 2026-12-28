@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "PCM-36-2023"
 titulo: "DECRETO EJECUTIVO NÚMERO PCM 36-2023"
-emisor: "No consta en la fuente"
+emisor: "Poder Ejecutivo"
 gaceta_numero: 36303
 gaceta_fecha: "2023-08-09"
 gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36303 (2023-08-09)|La Gaceta 36303]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230809-36303/download"
-extraido: "2026-11-14"
+extraido: "2026-12-28"
 huella: "095bd49b72466662"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "095bd49b72466662"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | PCM-36-2023 |
-| Emisor | No consta en la fuente |
+| Emisor | Poder Ejecutivo |
 | Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36303 (2023-08-09)\|La Gaceta 36303]] del 2023-08-09 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |

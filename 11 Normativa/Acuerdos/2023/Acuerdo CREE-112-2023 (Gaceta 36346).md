@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "CREE-112-2023"
 titulo: "ACUERDO CREE-112-2023"
-emisor: "COMISIÓN REGULADORA DE ENERGÍA CREE"
+emisor: "Comisión Reguladora de Energía CREE"
 gaceta_numero: 36346
 gaceta_fecha: "2023-09-29"
 gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36346 (2023-09-29)|La Gaceta 36346]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CREE-112-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230929-36346/download"
-extraido: "2026-11-14"
-huella: "c01f9532bf060112"
+extraido: "2026-12-28"
+huella: "0d0ad5ef03a7e584"
 ---
 <!-- portal:inicio -->
 # ACUERDO CREE-112-2023
@@ -20,7 +20,7 @@ huella: "c01f9532bf060112"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | CREE-112-2023 |
-| Emisor | COMISIÓN REGULADORA DE ENERGÍA CREE |
+| Emisor | Comisión Reguladora de Energía CREE |
 | Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36346 (2023-09-29)\|La Gaceta 36346]] del 2023-09-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CREE-112-2023 |
@@ -93,7 +93,11 @@ SEGUNDO: Ordenar a la ENEE el registro de un monto de USD 15,000,000.00 en una c
 
 TERCERO: Aprobar un ajuste a la estructura tarifaria para la facturación que debe practicar la ENEE a partir del mes de octubre de 2023, de conformidad con la tabla siguiente:
 
-Cargo Fijo Precio de la Potencia HNL/abonado-m HNL/kW-mes HNL/kWh Servicio Residencial Consumo de 0 a 50 kWh/mes 56.97 4.3467 56.97 Primeros 50 kWh/mes 4.3467 Siguientes kWh/mes 5.6562 Servicio General en Baja Tensión 56.97 5.6647 Servicio en Media Tensión 2,476.48 311.8809 3.7021 Servicio en Alta Tensión 6,191.20 269.2414 3.4918 SERVICIO Cargo Fijo Precio de la Energía HNL/lámpara-m HNL/kWh Alumbrado Público 63.74 4.4492
+Cargo Fijo Precio de la Potencia
+
+SERVICIO
+
+Precio de la Energía HNL/abonado-m HNL/kW-mes HNL/kWh Servicio Residencial Consumo de 0 a 50 kWh/mes 56.97 4.3467 56.97 Consumo mayor de 50 kWh/mes Primeros 50 kWh/mes 4.3467 Siguientes kWh/mes 5.6562 Servicio General en Baja Tensión 56.97 5.6647 Servicio en Media Tensión 2,476.48 311.8809 3.7021 Servicio en Alta Tensión 6,191.20 269.2414 3.4918 SERVICIO Cargo Fijo Precio de la Energía HNL/lámpara-m HNL/kWh Alumbrado Público 63.74 4.4492
 
 CUARTO: Instruir a la Secretaría General para que de conformidad con el artículo 3 literal D romano XII de la Ley General de la Industria Eléctrica (LGIE), proceda a publicar en la página web de la Comisión el presente acto administrativo.
 

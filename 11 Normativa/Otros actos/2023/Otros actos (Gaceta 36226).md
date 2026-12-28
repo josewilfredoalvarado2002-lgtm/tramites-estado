@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36226 (2023-05-12)|La Gaceta 36
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230512-36226/download"
-extraido: "2026-11-14"
-huella: "57f7c8876de3b699"
+extraido: "2026-12-28"
+huella: "642fc423f21d5834"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,9 +27,7 @@ huella: "57f7c8876de3b699"
 
 ## Texto
 
-y Vida Silvestre ICF
-
-DE-DCHA-001-2023
+Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF DE-DCHA-001-2023
 
 ACUERDO DE DECLARATORIA ZONA DE PROTECCION FORESTAL
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34464 (2017-10-11)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial 243-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171011-34464/download"
-extraido: "2026-11-15"
-huella: "0d18da4019607005"
+extraido: "2026-12-28"
+huella: "98a06415b5e5bb86"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo Ministerial 243-2017.
@@ -27,7 +27,7 @@ huella: "0d18da4019607005"
 
 ## Texto
 
-Humanos, Justicia, Gobernación y Descentralización acuerdo MINISTERIAL 243-2017 Tegucigalpa, M.D.C., 09 de octubre del 2017.
+Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización acuerdo MINISTERIAL 243-2017 Tegucigalpa, M.D.C., 09 de octubre del 2017.
 
 El Secretario de Estado en los Despachos de Derechos Humanos, Justicia, Gobernación y Descentralización.
 

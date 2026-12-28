@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33524 (2014-09-05)|La Gaceta 33
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140905-33524-2/download"
-extraido: "2026-11-15"
-huella: "570ff9d3ae722348"
+extraido: "2026-12-28"
+huella: "b9ea23c402cd8e95"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO NÚMERO 303-2014
@@ -27,7 +27,15 @@ huella: "570ff9d3ae722348"
 
 ## Texto
 
-procedimientos y mecanismos para la aplicación de la Ley de Migración y Extranjería.
+EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA,
+
+CONSIDERANDO: Que de conformidad al Artículo 235 de la Constitución de la República, la titularidad del Poder Ejecutivo la ejerce en representación y para beneficio del Pueblo, el Presidente de la República.
+
+CONSIDERANDO: Que es atribución del Presidente de la República, dirigir la política económica y financiera del Estado, crear y mantener los servicios públicos y tomar medidas necesarias para el buen funcionamiento de los mismos.
+
+CONSIDERANDO: Que en relación al artículo 116 de la Ley General de la Administración Púbica, los actos de los órganos de la Administración Pública adoptarán la forma de Decretos, Acuerdos, Resoluciones o Providencias.
+
+CONSIDERANDO: Que el Reglamento de la Ley de Migración y Extranjería tiene por objeto desarrollar los procedimientos y mecanismos para la aplicación de la Ley de Migración y Extranjería.
 
 L
 

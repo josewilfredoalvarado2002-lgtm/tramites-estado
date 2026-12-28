@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34800 (2018-11-21)|La Gaceta 34
 paginas: "A. 1 - 12"
 sumario: "Acta No. 289, Sesión OrdinariaConsejo de Educación Superior"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181121-34800/download"
-extraido: "2026-11-15"
-huella: "437c3da7ed095331"
+extraido: "2026-12-28"
+huella: "0f3407bb5ec4cbbd"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acta No. 289, Sesión OrdinariaConsejo de Educación Superior
@@ -27,7 +27,7 @@ huella: "437c3da7ed095331"
 
 ## Texto
 
-Acta No. 289 Sesión Ordinaria Consejo de Educación Superior Viernes 13 de febrero de 2015.
+Universidad Nacional Autónoma de Honduras Acta No. 289 Sesión Ordinaria Consejo de Educación Superior Viernes 13 de febrero de 2015.
 
 “REGLAMENTO PARA LA APROBACIÓN Y DESARROLLO DE ESTUDIOS DE GRADO Y POSGRADO EN CONVENIO CON UNIVERSIDADES EXTRANJERAS”
 

@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "109-2018"
 titulo: "DECRETO No. 109-2018"
-emisor: "PODER LEGISLATIVO"
+emisor: "Poder Legislativo"
 gaceta_numero: 35352
 gaceta_fecha: "2020-08-24"
 gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35352 (2020-08-24)|La Gaceta 35352]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos números 109-2018, 106-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200824-35352/download"
-extraido: "2026-11-14"
-huella: "e883bfa80aed0303"
+extraido: "2026-12-28"
+huella: "45686671b83bda74"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 109-2018
@@ -20,7 +20,7 @@ huella: "e883bfa80aed0303"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 109-2018 |
-| Emisor | PODER LEGISLATIVO |
+| Emisor | Poder Legislativo |
 | Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35352 (2020-08-24)\|La Gaceta 35352]] del 2020-08-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos números 109-2018, 106-2020 |
@@ -41,7 +41,7 @@ DECRETA:
 
 #### Artículo 1
 
-ARTÍCULO 1.- Autorizar a la ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL, para la compra y exoneración de todos los Sección A Decretos y Acuerdos PODER LEGISLATIVO Decretos números 109-2018, 106-2020 A. 1 - 4 impuestos del equipo pesado, para la propiedad municipal tales como ser:
+ARTÍCULO 1.- Autorizar a la ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL, para la compra y exoneración de todos los SUMARIO Sección A Decretos y Acuerdos PODER LEGISLATIVO Decretos números 109-2018, 106-2020 A. 1 - 4 impuestos del equipo pesado, para la propiedad municipal tales como ser:
 
 \1) VOLQUETA 6M3 MARCA:
 

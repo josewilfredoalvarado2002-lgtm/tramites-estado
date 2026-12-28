@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33021 (2013-01-10)|La Gaceta 33
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos.: 0790, 0871-2012, Acuerdos Ejecutivos Nos.: 0886-A-2012, 0893-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130110-33021/download"
-extraido: "2026-11-15"
-huella: "d27157c4246b3b29"
+extraido: "2026-12-28"
+huella: "8685c7975eaa34b6"
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 0790
@@ -113,7 +113,7 @@ TEGUCIGALPA, M.D.C., 09 de noviembre del 2012 _____________________________ ____
 
 Frente al boulevard 15 de Septiembre, 1/2 cuadra al este Apdo. Postal 3774, Tel.: PBX: 2238-1750, Fax: (504) 2238-1714 Barrio El Centro. Apdo. Postal 2927, Tel.: 2557-9911 del Banco Central, Tels.: 2443-4208, 2443-4210 Tegucigalpa, M.D.C., www.crefisa.hn Fax: (504) 2558-0942, San Pedro Sula, Cortés Fax: (504) 2443-4209, La Ceiba, Atlántida COMPROBANTE DE RECEPCIÓN Dirección Ejecutiva de Ingresos.- OFICINA TRIBUTARIA DE TEGUCIGALPA, EDIFICIO HÉCTOR V. MEDINA, AVENIDA CERVANTES, TEGUCIGALPA, M.D.C., en la oficina, Departamento de FRANCISCO MORAZÁN, fecha 20121112.
 
-1
+R 1
 
 RTN
 
@@ -127,7 +127,15 @@ Ha presentado la Solicitud de:
 
 Acompañando al efecto los siguientes documentos:
 
-En aplicación de los Artículos 50, 51, 52 y 53 de la Ley de Procedimiento Administrativo, el suscrito ha procedido con el respectivo registro de la solicitud, habiendo asignado el número de expediente: 321-12-10901-15999, en la Dirección Ejecutiva de Ingresos, OFICINA TRIBUTARIA DE TEGUCIGALPA, EDIFICIO HÉCTOR V. MEDINA, AVENIDA CERVANTES, TEGUCIGALPA, M.D.C.
+• Aceptación y Renovación de Garantías de Operación o Fianzas de los A.F.P.A. (Auxiliares de la Función Pública Aduanera)
+
+• ESCRITO DE SOLICITUD (ACREDITACIÓN DE PODER)
+
+• ORIGINAL DE LA GARANTÍA BANCARIA O FIANZA
+
+• RECIBO OFICIAL DE PAGO LPS. 200.00
+
+• Otros: OTROS En aplicación de los Artículos 50, 51, 52 y 53 de la Ley de Procedimiento Administrativo, el suscrito ha procedido con el respectivo registro de la solicitud, habiendo asignado el número de expediente: 321-12-10901-15999, en la Dirección Ejecutiva de Ingresos, OFICINA TRIBUTARIA DE TEGUCIGALPA, EDIFICIO HÉCTOR V. MEDINA, AVENIDA CERVANTES, TEGUCIGALPA, M.D.C.
 
 Firmas y Sellos
 

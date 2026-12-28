@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32414 (2011-01-12)|La Gaceta 32
 paginas: "A. 1 - 7"
 sumario: "Decretos Nos.: 184-2010 y 186-2010"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110112-32414/download"
-extraido: "2026-11-15"
-huella: "9fab64078671df82"
+extraido: "2026-12-28"
+huella: "fa94f07fcbea8134"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 184-2010
@@ -27,7 +27,19 @@ huella: "9fab64078671df82"
 
 ## Texto
 
-condición de Representante Legal de la Empresa “CCS de Honduras, S.A de C.V.”, por un monto de CIENTO NOVENTA Y CUATRO MIL OCHOCIENTOS CINCUENTA Y CINCO LEMPIRAS (L. 194,855.00), con vigencia de un año, y que literalmente dice:
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que de conformidad con el Artículo 205, numeral 19) de la Constitución de la República, corresponde al Congreso Nacional, aprobar o improbar los contratos que lleven involucrados exenciones, incentivos y concesiones fiscales o cualquier otro Contrato que haya de producir o prolongar sus efectos al siguiente período de Gobierno de la República.
+
+CONSIDERANDO: Que de conformidad con el Artículo 205, numeral 1) del Decreto No. 131 de fecha 11 enero de 1982 de la Asamblea Nacional Constituyente que contiene la Constitución de la República, corresponde al Congreso Nacional crear, decretar, interpretar, reformar y derogar las leyes.
+
+POR TANTO,
+
+DECRETA:
+
+#### Artículo 1
+
+ARTÍCULO 1.- Aprobar en todas y cada una de sus partes el CONTRATO PARA EL SUMINISTRO, INSTALACIÓN Y CONFIGURACIÓN DE SEISCIENTAS (600) LICENCIAS DE ANTIVIRUS Y ANTISPYWARE CORPORATIVO, suscrito en la ciudad de Tegucigalpa, municipio del Distrito Central, a los 24 días del mes de noviembre de 2009, entre el Licenciado Jorge Oviedo Imboden, actuando en carácter de Gerente y Representante Legal del Banco Central de Honduras, y el Licenciado Luis Eduardo Quilico Tábora, actuando en su condición de Representante Legal de la Empresa “CCS de Honduras, S.A de C.V.”, por un monto de CIENTO NOVENTA Y CUATRO MIL OCHOCIENTOS CINCUENTA Y CINCO LEMPIRAS (L. 194,855.00), con vigencia de un año, y que literalmente dice:
 
 “SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS. BANCO CENTRAL DE HONDURAS.
 

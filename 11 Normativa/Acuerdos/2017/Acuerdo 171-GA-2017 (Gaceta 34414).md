@@ -2,7 +2,7 @@
 tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "171-GA-2017"
-titulo: "Según el sumario de La Gaceta: Acuerdo No. 171-GA-2017"
+titulo: "ACUERDO No. 171-GA-2017"
 emisor: "SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL"
 gaceta_numero: 34414
 gaceta_fecha: "2017-08-11"
@@ -10,11 +10,11 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34414 (2017-08-11)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 171-GA-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170811-34414/download"
-extraido: "2026-11-15"
-huella: "9c82731c4b967222"
+extraido: "2026-12-28"
+huella: "1f22423fae1418bd"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Acuerdo No. 171-GA-2017
+# ACUERDO No. 171-GA-2017
 
 | Dato | Valor |
 | --- | --- |
@@ -27,8 +27,6 @@ huella: "9c82731c4b967222"
 
 ## Texto
 
-en los Despachos de Relaciones Exteriores y Cooperación Internacional
-
 CONSIDERANDO: Que la Secretaría de Relaciones Exteriores y Cooperación Internacional, en el marco de las atribuciones que le han sido conferidas según Acuerdo Ejecutivo No. 031-2016, de fecha 14 de abril de 2016, tiene la potestad de obtener el máximo aprovechamiento de los recursos recibidos, producto de la cooperación externa.
 
 CONSIDERANDO: Que constituye una responsabilidad de Estado el manejo adecuado de los recursos financieros, por lo que los fondos procedentes del Gobierno de Taiwán aportados a favor de esta Secretaría de Estado, deberán ser utilizados conforme el marco de SICA correspondiente al Proyecto de Fortalecimiento Institucional de las Cancillerías centroamericanas.
@@ -39,7 +37,7 @@ CONSIDERANDO: Que el objetivo principal del presente Reglamento es el establecim
 
 POR TANTO
 
-En ejercicio de las atribuciones conferidas según Acuerdo Ejecutivo No. 031-2016 de fecha 14 del mes de abril de 2016,
+En ejercicio de las atribuciones conferidas según Acuerdo Ejecutivo No. 031-2016 de fecha 14 del mes de abril de 2016, 247 248, de la Constitución de la República, 29 numeral 14), 36 numeral 8), 11), 12), 21), 24); 24, 50, 51 del Reglamento de Organización, Funcionamiento y Competencias del Poder Ejecutivo; 1, 2, 11 numeral 1, 21, 23, 24, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 59, 63 y demás de la Ley de Contratación del Estado; 4, 6 del Decreto No. 274-2010 de fecha 13 de enero de 2011, que contiene la creación de la Dirección General de Bienes Nacionales; 32, 49, 68, 69, 70, 72, 76 de las Disposiciones Generales del Presupuesto General de Ingresos y Egresos de la República 2017; 6, 12 numeral 5, 105, 107, 109 de la Ley Orgánica del Presupuesto; 7, 27, 28, 29, de la Ley de Transparencia y Acceso a la Información Pública.
 
 ACUERDA:
 

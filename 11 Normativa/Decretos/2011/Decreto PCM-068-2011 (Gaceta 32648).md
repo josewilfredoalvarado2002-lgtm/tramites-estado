@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32648 (2011-10-20)|La Gaceta 32
 paginas: "A. 4 - 5"
 sumario: "Decreto Ejecutivo Número PCM-067-2011.Decreto Ejecutivo Número PCM-068-2011.Decreto Ejecutivo Número 003-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111020-32648/download"
-extraido: "2026-11-15"
-huella: "c28991911019bbcb"
+extraido: "2026-12-28"
+huella: "acd388e251a49c97"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-068-2011
@@ -39,7 +39,9 @@ CONSIDERANDO: Que el fenómeno climatológico de baja presión que afecta actual
 
 POR TANTO;
 
-En aplicación de los Artículos 245 numeral 11), 248, y 252 de la Constitución de la República; Artículos 116, 117 y 119 de la Ley
+En aplicación de los Artículos 245 numeral 11), 248, y 252 de la Constitución de la República; Artículos 116, 117 y 119 de la Ley General de la Administración Pública; Artículos 9 y 63 numeral
+
+\1) de la Ley de Contratación del Estado; Artículos 1, 20, 26, 29, 44, 47 y 48 de la Ley del Sistema Nacional de Gestión de Riesgos contenida en el Decreto No. 151-2009 publicado en el Diario Oficial La Gaceta el 26 de diciembre del 2009 y, Decreto Ejecutivo Número PCM-067-2011 de fecha dieciséis (16) de octubre del año dos mil once (2011).
 
 DECRETA:
 

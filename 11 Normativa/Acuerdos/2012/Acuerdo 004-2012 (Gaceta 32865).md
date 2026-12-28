@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "004-2012"
 titulo: "ACUERDO No. 004-2012"
-emisor: "Tribunal Supremo"
+emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 32865
 gaceta_fecha: "2012-07-06"
 gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32865 (2012-07-06)|La Gaceta 32865]]"
 paginas: "A. 16 - 20"
 sumario: "Acuerdo No. 004-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120706-32865/download"
-extraido: "2026-11-15"
-huella: "04a5a38c79ced202"
+extraido: "2026-12-28"
+huella: "ae54343c07e307da"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 004-2012
@@ -20,7 +20,7 @@ huella: "04a5a38c79ced202"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 004-2012 |
-| Emisor | Tribunal Supremo |
+| Emisor | Tribunal Supremo Electoral |
 | Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32865 (2012-07-06)\|La Gaceta 32865]] del 2012-07-06 |
 | Páginas | A. 16 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 004-2012 |
@@ -41,7 +41,7 @@ CONSIDERANDO (4): Que la Ley Electoral y de las Organizaciones Políticas detall
 
 CONSIDERANDO (5): Que la misma Ley Electoral y de las Organizaciones Políticas establece en diversos artículos prohibiciones específicas en materia de propaganda electoral, cuyas normas son también aplicables a las Elecciones Primarias.
 
-CONSIDERANDO (6): Que para todo lo relacionado con los actos y procedimientos electorales habrá un Tribunal Supremo Electoral, autónomo e independiente, con personalidad jurídica,
+CONSIDERANDO (6): Que para todo lo relacionado con los actos y procedimientos electorales habrá un Tribunal Supremo Electoral, autónomo e independiente, con personalidad jurídica, con jurisdicción y competencia en toda la República, cuya organización y funcionamiento serán establecidos por la Constitución y la Ley, la cual fijará igualmente lo relativo a los demás organismos electorales y que dentro de sus atribuciones tiene la facultad de emitir Reglamentos, Instructivos, Acuerdos y Resoluciones;
 
 POR TANTO:
 

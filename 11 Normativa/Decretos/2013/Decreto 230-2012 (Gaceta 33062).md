@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27)|La Gaceta 33
 paginas: "A. 95 - 96"
 sumario: "Decretos Nos.: 3-2013, 5-2013, 6-2013, 7-2013, 8-2013, 13-2013, 60-2012, 193-2012 y 230-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130227-33062/download"
-extraido: "2026-11-15"
-huella: "35cb6eb3d7d4f48e"
+extraido: "2026-12-28"
+huella: "f28b14c1a362690e"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 230-2012
@@ -43,7 +43,7 @@ DECRETA:
 
 #### Artículo 1
 
-ARTÍCULO 1.- Reformar los Artículos 40, 66 y 187 de la LEY CONSTITUTIVA DE LAS FUERZAS ARMADAS, contenida en el Decreto Legislativo No. 39-2001, los cuales en adelante se leerán así:
+ARTÍCULO 1.- Reformar los Artículos 40, 66 y 187 de la LEY CONSTITUTIVA DE LAS FUERZAS ARMADAS, contenida en el Decreto Legislativo No. 39-2001, de fecha 16 de Abril de 2001 y, publicado en el Diario Oficial “La Gaceta”,en fecha 29 de Octubre del 2001, los cuales en adelante se leerán así:
 
 “ARTÍCULO 40.- La Jefatura del Estado Mayor Conjunto está formada por el Jefe y Subjefe del Estado Mayor Conjunto.
 

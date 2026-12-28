@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34852 (2019-01-23)|La Gaceta 34
 paginas: "A. 1 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190123-34852/download"
-extraido: "2026-11-15"
-huella: "ff9eff210cdd7a1c"
+extraido: "2026-12-28"
+huella: "f6c399bbef629326"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,7 +27,7 @@ huella: "ff9eff210cdd7a1c"
 
 ## Texto
 
-Públicos
+Secretaría de Infraestructura y Servicios Públicos
 
 ACUERDO 1241
 

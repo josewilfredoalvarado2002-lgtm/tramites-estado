@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "12/2020"
 titulo: "ACUERDO No.12/2020.- Sesión No.3847 del 24 de julio de"
-emisor: "BANCO CENTRAL DE HONDURAS"
+emisor: "Banco Central de Honduras"
 gaceta_numero: 35334
 gaceta_fecha: "2020-08-05"
 gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35334 (2020-08-05)|La Gaceta 35334]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo No. 12/2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200805-35334/download"
-extraido: "2026-11-14"
-huella: "519e409d0c34cd1a"
+extraido: "2026-12-28"
+huella: "f67e8755c17609ac"
 ---
 <!-- portal:inicio -->
 # ACUERDO No.12/2020.- Sesión No.3847 del 24 de julio de
@@ -20,7 +20,7 @@ huella: "519e409d0c34cd1a"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 12/2020 |
-| Emisor | BANCO CENTRAL DE HONDURAS |
+| Emisor | Banco Central de Honduras |
 | Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35334 (2020-08-05)\|La Gaceta 35334]] del 2020-08-05 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 12/2020 |
@@ -113,7 +113,7 @@ Monto del Préstamo en L____________________Cod de Préstamo (IFI)____________ P
 
 2. INFORMACIÓN DE GARANTÍAS COMPLEMENTARIAS
 
-Monto del préstamo L Estructura de las Garantías Presentadas Tipo de Garantía Garantías provistas Préstamo % Factor cobertura Monto en lempiras Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total Estructura Garantías L % Monto del Certificado de Garantía de Cobertura a Emitir L.
+Monto del préstamo L ´ Estructura de las Garantías Presentadas Tipo de Garantía Garantías provistas Valor crediticio % s/Monto Préstamo % Factor cobertura Monto en lempiras Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total Estructura Garantías L % Monto del Certificado de Garantía de Cobertura a Emitir L.
 
 % La vigencia de la garantía inicia en la fecha de desembolso de la obligación y su valor y efecto se extingue por la ocurrencia de los eventos indicados en el Artículo 31 del Reglamento del Fondo de Garantía para la Reactivación de las Mipymes afectadas por la pandemia provocada por el Covid-19.
 
@@ -121,7 +121,7 @@ Fecha de expiración del Certificado de Garantía de Cobertura _____ de ______ d
 
 Este documento no es negociable.
 
-Tegucigalpa, MDC ______de _____de 20______ ANEXO II FORMATO DE SOLICITUD DE GARANTÍA COMPLEMENTARIA AL CRÉDITO RESPALDADO CON RECURSOS DEL FONDO DE GARANTÍA PARA LA REACTIVACIÓN DE LAS MIPYMES AFECTADAS POR LA PANDEMIA PROVOCADA POR EL COVID-19 Institución _______________________________ Formulario solicitud_______ No. de solicitud_______ Cod Prestatario_______
+Tegucigalpa, MDC ______de _____de 20______ ´ Firma Autorizada Firma Autorizada ANEXO II FORMATO DE SOLICITUD DE GARANTÍA COMPLEMENTARIA AL CRÉDITO RESPALDADO CON RECURSOS DEL FONDO DE GARANTÍA PARA LA REACTIVACIÓN DE LAS MIPYMES AFECTADAS POR LA PANDEMIA PROVOCADA POR EL COVID-19 Institución _______________________________ Formulario solicitud_______ No. de solicitud_______ Cod Prestatario_______
 
 1. PRESTATARIO O REPRESENTANTE LEGAL
 
@@ -133,9 +133,9 @@ Monto del Préstamo L____________________Cod. de Préstamo (IFI)____________ Pla
 
 3. INFORMACION DE GARANTIAS COMPLEMENTARIAS
 
-Estructura de las Garantías Complementarias Tipo de Garantía Garantías provistas Préstamo % Factor cobertura Monto en lempiras Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total estructura garantías L % Monto de Certificado de Garantía de Cobertura a emitir L.
+Estructura de las Garantías Complementarias Tipo de Garantía Garantías provistas Valor crediticio % s/Monto Préstamo % Factor cobertura Monto en lempiras Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total estructura garantías L % Monto de Certificado de Garantía de Cobertura a emitir L.
 
-%
+% ´
 
 4. APROBACIÓN POR LA IFI Y EL PRESTATARIO
 
@@ -917,13 +917,13 @@ Monto del Préstamo en L____________________Cod de Préstamo (IFI)____________ P
 
 2. INFORMACIÓN DE GARANTÍAS COMPLEMENTARIAS
 
-Monto del préstamo L Estructura de las Garantías Presentadas Tipo de Garantía Garantías provistas Préstamo % Factor cobertura Monto en lempiras Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total Estructura Garantías L % Monto del Certificado de Garantía de Cobertura a Emitir L.
+Monto del préstamo L Estructura de las Garantías Presentadas Tipo de Garantía Garantías provistas Valor crediticio % s/Monto Préstamo % Factor cobertura Monto en lempiras Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total Estructura Garantías L % Monto del Certificado de Garantía de Cobertura a Emitir L.
 
 % La vigencia de la garantía inicia en la fecha de desembolso de la obligación y su valor y efecto se extingue por la ocurrencia de los eventos indicados en el Artículo 31 del Reglamento del Fondo de Garantía para la Reactivación de las Mipymes afectadas por la pandemia provocada por el Covid-
 
 19. Fecha de expiración del Certificado de Garantía de Cobertura _____ de ______ de 20_____ Para hacer efectivo el presente Certificado de Garantía de Cobertura, (Nombre de la IFI) deberá cumplir con los requisitos descritos en el Reglamento del Fondo de Garantía para la Reactivación de las Mipymes afectadas por la pandemia provocada por el Covid-19. Nota este documento no es negociable.
 
-Tegucigalpa, MDC ______de _____de 20______ ANEXO II FORMATO DE SOLICITUD DE GARANTÍA COMPLEMENTARIA AL CRÉDITO RESPALDADO CON RECURSOS DEL FONDO DE GARANTÍA PARA LA REACTIVACIÓN DE LAS MIPYMES AFECTADAS POR LA PANDEMIA PROVOCADA POR EL COVID-19 Institución _______________________________ Formulario solicitud_______ No. de solicitud_______ Cod Prestatario_______
+Tegucigalpa, MDC ______de _____de 20______ Firma Autorizada Firma Autorizada ANEXO II FORMATO DE SOLICITUD DE GARANTÍA COMPLEMENTARIA AL CRÉDITO RESPALDADO CON RECURSOS DEL FONDO DE GARANTÍA PARA LA REACTIVACIÓN DE LAS MIPYMES AFECTADAS POR LA PANDEMIA PROVOCADA POR EL COVID-19 Institución _______________________________ Formulario solicitud_______ No. de solicitud_______ Cod Prestatario_______
 
 1. PRESTATARIO O REPRESENTANTE LEGAL
 
@@ -935,7 +935,7 @@ Monto del Préstamo L____________________Cod. de Préstamo (IFI)____________ Pla
 
 3. INFORMACION DE GARANTIAS COMPLEMENTARIAS
 
-Estructura de las Garantías Complementarias Tipo de Garantía Garantías provistas Préstamo % Factor cobertura Monto en lempiras Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total estructura garantías L % Monto de Certificado de Garantía de Cobertura a emitir L.
+Estructura de las Garantías Complementarias Tipo de Garantía Garantías provistas Valor crediticio % s/Monto Préstamo % Factor cobertura Monto en lempiras Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total estructura garantías L % Monto de Certificado de Garantía de Cobertura a emitir L.
 
 %
 

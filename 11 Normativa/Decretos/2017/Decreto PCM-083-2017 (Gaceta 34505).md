@@ -5,12 +5,12 @@ numero: "PCM-083-2017"
 titulo: "DECRETO EJECUTIVO NÚMERO PCM 083-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34505
-gaceta_fecha: "2017-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34505 (2017-10-30)|La Gaceta 34505]]"
+gaceta_fecha: "2017-11-30"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34505 (2017-11-30)|La Gaceta 34505]]"
 paginas: "A. 16 - 20"
 sumario: "Decreto No. 26-2017; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdos Nos. 386-2017, 387-2017, 393-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-083-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171030-34505/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "9528ec46c3749950"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "9528ec46c3749950"
 | Tipo de acto | Decreto |
 | Número | PCM-083-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34505 (2017-10-30)\|La Gaceta 34505]] del 2017-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34505 (2017-11-30)\|La Gaceta 34505]] del 2017-11-30 |
 | Páginas | A. 16 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 26-2017; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdos Nos. 386-2017, 387-2017, 393-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-083-2017 |
 
@@ -103,7 +103,7 @@ La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus client
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34505 del 2017-10-30, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171030-34505/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34505 del 2017-11-30, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171030-34505/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

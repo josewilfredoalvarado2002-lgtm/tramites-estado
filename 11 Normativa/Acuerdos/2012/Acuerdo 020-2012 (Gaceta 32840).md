@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "020-2012"
 titulo: "ACUERDO EJECUTIVO NÚMERO 020-2012"
-emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE SEGURIDAD"
+emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 32840
 gaceta_fecha: "2012-06-07"
 gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07)|La Gaceta 32840]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdo Ejecutivo Número 020-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120607-32840/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "05a68d3a3ce1ea1a"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "05a68d3a3ce1ea1a"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 020-2012 |
-| Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE SEGURIDAD |
+| Emisor | Secretaría de Estado en el Despacho de Seguridad |
 | Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07)\|La Gaceta 32840]] del 2012-06-07 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 020-2012 |

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34747 (2018-09-18)|La Gaceta 34
 paginas: "A. 1 - 30"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180918-34747/download"
-extraido: "2026-11-15"
-huella: "45984807429a3fcc"
+extraido: "2026-12-28"
+huella: "e7a37d2802cb0524"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,7 +27,7 @@ huella: "45984807429a3fcc"
 
 ## Texto
 
-CONSUCOOP
+Consejo Nacional Supervisor de Cooperativas CONSUCOOP
 
 ACUERDO No. J.D. 01-12-21-2017
 
@@ -475,7 +475,7 @@ Femenino.
 
 Otros.
 
-Reuniones de Asamblea General Tipo de Asamblea Cantidas Ordinarias.
+Total Reuniones de Asamblea General Tipo de Asamblea Cantidas Ordinarias.
 
 Extraordinarias.
 
@@ -531,7 +531,7 @@ Comites.
 
 Colaboradores.
 
-Evaluación de los Criterios de Satisfacción de los Afiliados Descripción Cantidad Satisfacción.
+Total Evaluación de los Criterios de Satisfacción de los Afiliados Femenino Masculino Participación Masculino Descripción Cantidad Satisfacción.
 
 Mejoramiento en el estilo de vida.
 
@@ -543,7 +543,7 @@ Condiciones para acceso a créditos interno o externo.
 
 Medición de la relación Cooperativa / Afiliado.
 
-Consejo Nacional Supervisor de Cooperativas CONSUCOOP
+Total Consejo Nacional Supervisor de Cooperativas CONSUCOOP
 
 ACUERDO No. J.D. 08-05-30-2017
 
@@ -711,15 +711,21 @@ Evaluar el nivel de protección de los activos con recursos propios (Capital Ins
 
 Capital Institucional / Activos Netos No menos al 12% Evaluar el nivel de protección de los activos con el patrimonio, que incluye las aportaciones y capital Institucional, que mantiene la cooperativa ante dificultades financieras eventuales.
 
-5 Rendimientos Mide el porcentaje que queda de cada Lempira en ventas, después que la cooperativa paga sus bienes.
+5 Rendimientos Mide el Índice de Solvencia patrimonial ajustando el patrimonio total, considerando las oportunidades y el capital institucional.
+
+4.3 Índice de solvencia patrimonial Patrimonio Ajustado / Activo Neto Igual o mayor al 20% Mide el porcentaje que queda de cada Lempira en ventas, después que la cooperativa paga sus bienes.
 
 Determina la eficiencia de la cooperativa en la adquisición de la mercadería.
 
-(Ventas - Costo de los bienes vendidos) / ventas Mide el porcentaje que queda de cada lempira de venta después de haber deducido todos los costos excluyendo los intereses por obligaciones bancarias.
+(Ventas - Costo de los bienes vendidos) / ventas 5.1 Margen de utilidad bruta Mide el porcentaje que queda de cada lempira de venta después de haber deducido todos los costos excluyendo los intereses por obligaciones bancarias.
+
+Mayor o igual al 30% Entre mayor sea este límite es mejor porque el costo relativo a la mercadería vendida es menor.
 
 Entre mayor es el resultado de este indicador, dado que muestra la eficiencia operativa de la cooperativa.
 
-Excedente operativo / Ingreso de Operaciones Ordinarias Capitulo IV Bases para el cálculo de límites de riesgo e Indicadores y Razones Financieras.
+Excedente operativo / Ingreso de Operaciones Ordinarias 5.2 Utilidad operativa Mayor o igual al 10 % En caso que este indicador sea menor al parámetro establecido la cooperativa debe crear y presentar ante el Ente Regulador un programa de reducción de costos y gastos.
+
+Capitulo IV Bases para el cálculo de límites de riesgo e Indicadores y Razones Financieras.
 
 1 Límite de Riesgo
 

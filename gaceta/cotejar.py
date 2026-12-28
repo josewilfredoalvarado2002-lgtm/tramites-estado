@@ -122,9 +122,9 @@ def cotejar(arg):
     paginas = P.paginas_documento(doc, ocr)
     impresa = P.identidad_impresa(["\n".join(t for _, _, t in ocr[i]) if i in ocr else p.get_text() for i, p in enumerate(doc)])
     sin_texto = sum(1 for x in paginas if len(x.strip()) < 50)
-    ed2, nuevo, confirmada = E.identificar(ed, impresa, _hechas)
     viejas = {r: leer(r) for r in reg.get("notas") or []}
     antes = sum((palabras(cuerpo(x)) for x in viejas.values()), Counter())
+    ed2, nuevo, confirmada = E.identificar(ed, impresa, _hechas)
     renglones, resumen = T.limpiar_paginas(paginas)
     actos = [] if "pdf_de_otra" in nuevo else T.separar_actos(renglones, ed["sumario"])
     if ocr:
@@ -133,6 +133,8 @@ def cotejar(arg):
     avisos = T.alertas(ed, actos, sin_texto, confirmada) + numeracion(doc)
     if ocr:
         avisos.append(f"{len(ocr)} páginas del PDF son imagen y su texto viene de reconocimiento óptico")
+    if not confirmada and impresa["numero"] and impresa["numero"] != numero:
+        avisos.append(f"la portada imprime el número {impresa['numero']}")
     if "pdf_de_otra" in nuevo:
         avisos = [f"el enlace del portal abre el PDF de la edición {impresa['numero']} del {impresa['fecha']}"]
     notas, usadas, rutas = {}, set(), []
@@ -177,7 +179,7 @@ def anotar_movidas(lista, pares):
                 x["a"] = a
         lista[:] = [x for x in lista if not (x["de"] == de and x["url"] == url)]
         lista.append({"de": de, "fecha": fecha, "a": a, "url": url})
-    lista[:] = sorted((x for x in lista if x["de"] != x["a"]), key=lambda x: (x["de"], x["url"]))
+    lista.sort(key=lambda x: (x["de"], x["url"]))
     return lista
 
 
@@ -264,7 +266,9 @@ def aplicar(resultados, hoy):
         reg = hechas[clave]
         res["identidad"] = ed2.get("cotejo_detalle", "") if "impresa" in res["reg"] else ""
         otra = "pdf_de_otra" in res["reg"]
-        res["conservada"] = not otra and res["perdidas"] > 10 and res["letras"][1] < res["letras"][0]
+        # si todas las palabras del PDF quedaron en las notas, lo que falta respecto de antes eran encabezados repetidos
+        fuera = res["omitidas_actos"] + res["omitidas_lector"]
+        res["conservada"] = not otra and fuera > 5 and res["perdidas"] > 10 and res["letras"][1] < res["letras"][0]
         if res["conservada"]:
             if res["identidad"]:
                 raise ValueError(f"{clave}: identidad corregida y texto conservado; hay que revisarla a mano")
@@ -282,7 +286,7 @@ def aplicar(resultados, hoy):
             nueva_ruta = reg["ruta"]
             nota_ed = con_cotejo(leer(nueva_ruta), ed2)
         else:
-            nueva_ruta = T.ruta_edicion(ed2)
+            nueva_ruta = T.ruta_edicion(ed2, otra)
             nota_ed = R.reparar_nota(T.nota_edicion(ed2, actos, rutas, res["resumen"], hoy), frozenset())
         borrar |= set(viejas) | {reg["ruta"]}
         for r, x in {**notas, nueva_ruta: nota_ed}.items():
@@ -292,6 +296,8 @@ def aplicar(resultados, hoy):
         if nueva_ruta != reg["ruta"]:
             pares.append((reg["ruta"], reg["fecha"], nueva_ruta, ed["descarga"]))
         mapa = emparejar(viejas, notas)
+        if ed2["fecha"][:7] != reg["fecha"][:7]:      # en la bóveda los actos van por mes: cambian de carpeta sin cambiar de nombre
+            pares += [(x, reg["fecha"], x, ed["descarga"]) for x in viejas if x in notas]
         pares += [(de, reg["fecha"], a, ed["descarga"]) for de, a in mapa.items()]
         if otra:
             de_otra.append((res, reg["fecha"], ed["descarga"], viejas))

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32849 (2012-06-18)|La Gaceta 32
 paginas: "A. 1 - 8"
 sumario: "Manual de Procedimientos del Sistema de Seguimiento de Recomendaciones de Auditoría (SISERA).; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120618-32849/download"
-extraido: "2026-11-15"
-huella: "c7f30960097f7357"
+extraido: "2026-12-28"
+huella: "05702666b06ba8a5"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Manual de Procedimientos del Sistema de Seguimiento de Recomendaciones de Auditoría (SISERA).; AVANCE
@@ -26,6 +26,24 @@ huella: "c7f30960097f7357"
 | Según el sumario de La Gaceta | Manual de Procedimientos del Sistema de Seguimiento de Recomendaciones de Auditoría (SISERA).; AVANCE |
 
 ## Texto
+
+Tribunal Superior de Cuentas La infrascrita, Secretaria General del Tribunal Superior de Cuentas, CERTIFICA: El contenido de MANUAL DE PROCEDIMIENTOS DEL SISTEMA DE SEGUIMIENTO DE RECOMENDACIONES DE AUDITORÍA (SISERA), reformado según Acta Administrativa N°. 010-2012-TSC de fecha 29 de mayo del año en curso, el cual literalmente SE LEE ASI: SISERA:
+
+Contenido
+
+1.INTRODUCCIÓN..........................................................2 2.DEFINICIÓN DE RECOMENDACIÓN.......................2 3.TIPOS DE RECOMENDACIONES...............................3 4.ESTADOS DE LA RECOMENDACIÓN........................3 5.DEPARTAMENTOS DEL TRIBUNAL RESPONSABLES DEL SEGUIMIENTO DE LAS RECOMENDACIONES...4
+
+6. DEL PROCESO DE LAS RECOMENDACIONES EN CADA ESTADO...........................................................5
+
+6.1 Del proceso de las Recomendaciones Oficialmente Aceptadas...............................................................5
+
+6.2 Del proceso de las Recomendaciones Oficialmente Ejecutadas...............................................................6
+
+6.3 Del proceso de las Recomendaciones Parcialmente Ejecutadas..............................................................7
+
+6.4 Del proceso de las Recomendaciones de Carácter Preventivo................................................................7
+
+6.5 Del proceso de las Recomendaciones No Aplicables..8
 
 6.6 Del proceso de las Recomendaciones No Ejecutadas.......................................................................8
 
@@ -94,6 +112,8 @@ Departamento de Seguimiento de Recomendaciones de Auditoría – Dirección de A
 Municipalidades y mancomunidades.
 
 Departamento de Seguimiento de Recomendaciones de Auditoría Municipal.
+
+Contempladas en el artículo 5 de la Ley Orgánica del TSC, excluyendo las municipalidades y mancomunidades.
 
 El seguimiento a las Recomendaciones contenidas en los Informes de Auditoría emitidos por la Dirección de Fiscalización, estará a cargo del personal correspondiente a dicha Dirección.
 

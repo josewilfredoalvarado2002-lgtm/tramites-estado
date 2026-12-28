@@ -7,11 +7,11 @@ emisor: "SECRETARÍA DE DERECHOS,HUMANOS, JUSTICIA GOBERNACIÓN Y DESCENTRALIZAC
 gaceta_numero: 34287
 gaceta_fecha: "2017-03-11"
 gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11)|La Gaceta 34287]]"
-paginas: "A. 3"
+paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos. 565-2016, 572-2016, 573-2016, 574-2016, 578-2016, 584-2016, 586-A-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170311-34287/download"
-extraido: "2026-11-15"
-huella: "87c5ac5cc47c8e42"
+extraido: "2026-12-28"
+huella: "5460c6a1e7df085f"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 573-2016
@@ -22,7 +22,7 @@ huella: "87c5ac5cc47c8e42"
 | Número | 573-2016 |
 | Emisor | SECRETARÍA DE DERECHOS,HUMANOS, JUSTICIA GOBERNACIÓN Y DESCENTRALIZACIÓN |
 | Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11)\|La Gaceta 34287]] del 2017-03-11 |
-| Páginas | A. 3 |
+| Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 565-2016, 572-2016, 573-2016, 574-2016, 578-2016, 584-2016, 586-A-2016 |
 
 ## Texto
@@ -45,7 +45,7 @@ Secretario de Estado
 
 RICARDO ALFREDO MONTES NÁJERA
 
-Secretario General
+Secretario General Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización
 
 ## Fuente
 

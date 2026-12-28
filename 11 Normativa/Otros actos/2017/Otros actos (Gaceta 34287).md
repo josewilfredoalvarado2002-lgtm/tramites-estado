@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11)|La Gaceta 34
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170311-34287/download"
-extraido: "2026-11-15"
-huella: "b71ef059d137e7e5"
+extraido: "2026-12-28"
+huella: "05b7c2ee2f486b36"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -29,7 +29,19 @@ huella: "b71ef059d137e7e5"
 
 Secretaría de Finanzas
 
-ACUERDO NÚMERO: 133 de Control de Franquicias Aduaneras, responsable de conocer y registrar los asuntos relacionados con todas las exenciones y exoneraciones fiscales que se deban otorgar conforme a los convenios, tratados internacionales y las leyes vigentes, sin perjuicio de las atribuciones que por ley corresponde a cada Secretaría de Estado; y estas adscrita a la Subsecretaria de Finanzas y Presupuesto.
+ACUERDO NÚMERO: 133
+
+Tegucigalpa, M.D.C., 22 febrero de 2017
+
+EL SECRETARIO DE ESTADO EN EL DESPACHO DE FINANZAS
+
+CONSIDERANDO: Que los Secretarios de Estado son colaboradores del Presidente de la República en la orientación, coordinación, dirección y supervisión de los órganos y entidades de la administración pública nacional, en el área de su competencia.
+
+CONSIDERANDO: Que los citados funcionarios les corresponde el conocimiento y resolución de los asuntos competentes a su ramo, de conformidad con la Ley, pudiendo delegar en los Subsecretarios de Estado, Secretario General y Directores Generales, el ejercicio de atribuciones específicas.
+
+CONSIDERANDO: Que corresponde a los Secretarios de Estado emitir Acuerdos y Resoluciones en los asuntos de su competencia y en aquellos que les delegue el Presidente de la República y que la firma de esos actos será autorizado por el Secretario General respectivo.
+
+CONSIDERANDO: Que mediante Decreto Ejecutivo PCM-017-2011 del 22 marzo de 2011, se creó la Dirección General de Control de Franquicias Aduaneras, responsable de conocer y registrar los asuntos relacionados con todas las exenciones y exoneraciones fiscales que se deban otorgar conforme a los convenios, tratados internacionales y las leyes vigentes, sin perjuicio de las atribuciones que por ley corresponde a cada Secretaría de Estado; y estas adscrita a la Subsecretaria de Finanzas y Presupuesto.
 
 CONSIDERANDO: Que la delegación de funciones se entiende posible siempre y cuando se dirija de manera rauda, económica y eficiente a satisfacer el interés general y que, en definitiva, resulte en una simplificación de los procesos que se llevan a cabo en la administración Pública.
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33235 (2013-09-21)|La Gaceta 33
 paginas: "A. 1 - 6"
 sumario: "TRIBUNAL SUPREMO ELECTORAL008-2013 Acuerda: Aprobar el siguiente REGLAMENTO QUE REGULA LA PROPAGANDA ELECTORAL, LASENCUESTAS, LAS REUNIONES PÚBLICAS Y MANIFESTACIONES POLÍTICAS, PARA LAS ELECCIONES GENERALES DE 2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130921-33235/download"
-extraido: "2026-11-15"
-huella: "54c6790315544bc7"
+extraido: "2026-12-28"
+huella: "772a32d298d289cd"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 008-2013
@@ -27,7 +27,15 @@ huella: "54c6790315544bc7"
 
 ## Texto
 
-la campaña y propaganda electoral, las encuestas y sondeos de opinión, así como las reuniones públicas y las manifestaciones políticas.
+REGLAMENTO QUE REGULA LA PROPAGANDA ELECTORAL, LAS ENCUESTAS, LAS REUNIONES PÚBLICAS Y MANIFESTACIONES POLÍTICAS, PARA LAS ELECCIONES GENERALES DE 2013.
+
+EL TRIBUNAL SUPREMO ELECTORAL,
+
+CONSIDERANDO (1): Que el 24 de noviembre de 2013, en aplicación de las disposiciones de la Ley Electoral y de las Organizaciones Políticas, el pueblo hondureño deberá acudir a las urnas para ejercer el sufragio y elegir a sus autoridades para el periodo 2014-2017.
+
+CONSIDERANDO (2): Que para todo lo relacionado con los actos y procedimientos electorales habrá un Tribunal Supremo Electoral, autónomo e independiente, con personalidad jurídica, con jurisdicción y competencia en toda la República, cuya organización y funcionamiento serán establecidos por la Constitución y la Ley, la cual fijará igualmente lo relativo a los demás organismos electorales y que dentro de sus atribuciones tiene la facultad de emitir Reglamentos, Instructivos, Acuerdos y Resoluciones.
+
+CONSIDERANDO (3): Que la Ley Electoral y de las Organizaciones Políticas detalla en el Título IX, en sus Capítulos I, II y III, la regulación de las actividades políticas permanentes, la campaña y propaganda electoral, las encuestas y sondeos de opinión, así como las reuniones públicas y las manifestaciones políticas.
 
 CONSIDERANDO (4): Que el presente Reglamento Que Regula La Propaganda Electoral, Las Encuestas, Las Reuniones Públicas y Manifestaciones Políticas, Para las Elecciones Generales de 2013, ha sido consultado con todos los Partidos Políticos que integran el Consejo Consultivo y fue aprobado por unanimidad por el Tribunal Supremo Electoral;
 

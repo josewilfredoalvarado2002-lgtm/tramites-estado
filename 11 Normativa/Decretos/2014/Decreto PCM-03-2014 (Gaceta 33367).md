@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28)|La Gaceta 33
 paginas: "A. 114 - 116"
 sumario: "PODER EJECUTIVODECRETOS EJECUTIVOS NÚMEROS: PCM-02-2014, PCM-03-2014 y PCM-04-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140228-33367/download"
-extraido: "2026-11-15"
-huella: "bef2ce44db1777f3"
+extraido: "2026-12-28"
+huella: "2a89d2521733f472"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO PCM-03-2014
@@ -34,6 +34,8 @@ CONSIDERANDO: Que la Constitución de la República establece en su artículo 24
 CONSIDERANDO: Que mediante Decreto Ejecutivo PCM-008-2012, el Presidente, reunido en Consejo de Ministros aprobó la Política de Protección Social, que tiene como objetivo Generar gradual y progresivamente condiciones sociales que contribuyan al bienestar personal y colectivo, así como a la potenciación de las habilidades y capacidades para el ejercicio pleno de los derechos de las personas en situación de pobreza, pobreza extrema, vulnerabilidad, exclusión y riesgo social, a fin de crear y ampliar sus oportunidades de generación de bienestar y riqueza familiar y colectiva logrando su inclusión activa en la sociedad.
 
 CONSIDERANDO: Que mediante Decreto No. 266-2013, de la Ley para Optimizar la Administración Pública, Mejorar los Servicios a la Ciudadanía y Fortalecimiento de la Transparencia en el Gobierno, que modifica la competencia de la Secretaría de Desarrollo Social y la denomina Secretaría de Estado en el Despacho de Desarrollo e Inclusión Social conforme a lo establecido en el Artículo 29 de la Ley para Optimizar la Administración Pública, Mejorar los Servicios a la Ciudadanía y Fortalecimiento de la Transparencia en el Gobierno, cuyas nuevas competencias son: “Lo concerniente a la formulación, coordinación, ejecución, y evaluación de las Políticas Públicas en materia de Desarrollo e Inclusión Social, de reducción de la pobreza: así como la planificación, administración y ejecución de los Programas y Proyectos que se derivan de esas políticas, y los que vayan dirigidos a grupos vulnerables y los orientados a la niñez, juventud, pueblos indígenas y afro hondureños, discapacitados y personas con necesidades especiales, y adultos mayores”.
+
+CONSIDERANDO: Que es necesario racionalizar el gasto corriente para aumentar la inversión social y mejorar los mecanismos de compensación social.
 
 CONSIDERANDO: Que es necesario modernizar la contratación del Estado y fortalecer los mecanismos de transparencia, administración, ejecución y rendición de cuentas.
 

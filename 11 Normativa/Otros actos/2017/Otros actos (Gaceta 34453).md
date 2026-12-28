@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34453 (2017-09-27)|La Gaceta 34
 paginas: "A. 1 - 16"
 sumario: "Decretos Nos.: 95-2017, 103-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170927-34453/download"
-extraido: "2026-11-15"
-huella: "2370377f47326b29"
+extraido: "2026-12-28"
+huella: "358a5b20eb0042f9"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Decretos Nos.: 95-2017, 103-2017
@@ -27,7 +27,7 @@ huella: "2370377f47326b29"
 
 ## Texto
 
-decreto no. 95-2017
+Poder Legislativo decreto no. 95-2017
 
 EL CONGRESO NACIONAL,
 

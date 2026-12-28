@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "5-2023"
 titulo: "DECRETO No. 5-2023"
-emisor: "PODER LEGISLATIVO"
+emisor: "Poder Legislativo"
 gaceta_numero: 36393
 gaceta_fecha: "2023-11-25"
 gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36393 (2023-11-25)|La Gaceta 36393]]"
 paginas: "A. 1 - 396"
 sumario: "Decreto No. 5-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231125-36393/download"
-extraido: "2026-11-14"
-huella: "5bd322bfd0b294d6"
+extraido: "2026-12-28"
+huella: "47ca6c000ba91f66"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 5-2023
@@ -20,7 +20,7 @@ huella: "5bd322bfd0b294d6"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 5-2023 |
-| Emisor | PODER LEGISLATIVO |
+| Emisor | Poder Legislativo |
 | Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36393 (2023-11-25)\|La Gaceta 36393]] del 2023-11-25 |
 | Páginas | A. 1 - 396 |
 | Según el sumario de La Gaceta | Decreto No. 5-2023 |
@@ -87,7 +87,9 @@ EN EL DEPARTAMENTO DE INTIBUCA” EN EL MARCO DE LA LEY DE INGRESOS COMPLEMENTAR
 
 De acuerdo a los proyectos descritos a continuación:
 
-DESCRIPCIÒN DE LA MONTO OBRA CONVENIOPRONADERS-002-2020 INTIBUCA DONACION DE VIVIENDA
+DESCRIPCIÒN DE LA MONTO OBRA CONVENIOPRONADERS-002-2020 INTIBUCA DONACION DE VIVIENDA SOCIAL (06 UNIDADES)
+
+L. 1,215, 759.30
 
 L. 2,420,604.34
 
@@ -177,7 +179,7 @@ L.202,626.55
 
 L. 1,215, 759.30
 
-L. 2,420,604.34 5,897.01 M2 L.410.48 CAL.28 TOTAL, COSTO DIRECTO
+L. 2,420,604.34 5,897.01 M2 L.410.48 “LAMINA ALUZIN CAL.28 TOTAL, COSTO DIRECTO
 
 L. 3,636,363.64
 
@@ -603,7 +605,11 @@ No.
 
 DEPARTAMENTO DESCRIPCION DE LAS OBRAS COSTO DIRECTO TECHO CANALETA 4” LAMINA ALUZINC CAL 28
 
-L. 3,818,170.22 2
+L. 3,818,170.22 1
+
+LEMPIRA
+
+2
 
 PISO DE CONCR. SIMPLE CON
 
@@ -839,13 +845,19 @@ No.
 
 DEPARTAMENTO DESCRIPCION DE LAS OBRAS COSTO DIRECTO TECHO CANALETA 4” LAMINA ALUZINC CAL 28
 
-L. 5,454,545.60 2
+L. 5,454,545.60 1
+
+LA PAZ
+
+2
 
 PISO DE CONCR. SIMPLE CON
 
 COLORANTE e= 5cms
 
 L. 3,636,3654.59
+
+L. 3,636,363.49
 
 COSTO DIRECTO
 
@@ -997,9 +1009,13 @@ DEL CONVENIO: El presente Convenio tiene por objeto establecer las condiciones p
 
 MUNICIPIO DESCRIPCION DE LAS OBRAS MONTO
 
-Cantarranas Ampliación Escuela Rural Rafael Bardales y Kínder Nuevo Amanecer 2 FRANCISCO MORAZÁN Construcción de huellas
+No.
 
-L. 7,277,028.00 Tegucigalpa Reposición de muro perimetral DINAF Cedros 4
+DEPARTAMENTO
+
+Cantarranas Ampliación Escuela Rural Rafael Bardales y Kínder Nuevo Amanecer 1 San Antonio de Oriente 2 FRANCISCO MORAZÁN Construcción de huellas
+
+L. 7,277,028.00 Tegucigalpa Reposición de muro perimetral DINAF 3 Cedros 4
 
 CLÁUSULA SEGUNDA: PLAZO DE EJECUCIÓN Y ORDEN DE INICIO:
 
@@ -1063,15 +1079,25 @@ MONTO DEL CONVENIO. - El presente convenio se suscribe por un monto de SIETE MIL
 
 MUNICIPIO DESCRIPCION DE LAS OBRAS COSTO DIRECTO
 
+No.
+
+DEPARTAMENTO
+
 Cantarranas Ampliación Escuela Rural Rafael Bardales y Kínder Nuevo Amanecer
 
-L. 4,223,300.00 2 San Antonio de
+L. 4,223,300.00 1 2 San Antonio de
 
 FRANCISCO MORAZÁN
 
 Oriente Construcción de huellas
 
-L. 700,000.00 3 Tegucigalpa Reposición de muro perimetral DINAF 4 Cedros Muro Manuel Bonilla TOTAL, COSTO DIRECTO
+L. 700,000.00 3 Tegucigalpa Reposición de muro perimetral DINAF
+
+L. 350,000.00 4 Cedros Muro Manuel Bonilla
+
+L. 1,000,000.00
+
+TOTAL, COSTO DIRECTO
 
 L. 6,273,300.00
 
@@ -1235,9 +1261,17 @@ DEL CONVENIO: El presente Convenio tiene por objeto establecer las condiciones p
 
 EN EL MARCO DE LA LEY DE INGRESOS COMPLEMENTARIOS EN ZONAS RURALES Y URBANO MARGINALES A SER FINANCIADO CON FONDOS NACIONALES, de acuerdo a los proyectos descritos a continuación:
 
-MUNICIPIO DESCRIPCION DE LAS OBRAS MONTO ESQUIAS
+MUNICIPIO DESCRIPCION DE LAS OBRAS MONTO
 
-CEB Gregorio Donaire, cancha techada Construcción de pavimento de concreto hidráulico MONTO CONVENIO
+No.
+
+DEPARTAMENTO ESQUIAS
+
+CEB Gregorio Donaire, cancha techada 1
+
+COMAYAGUA
+
+L. 7,478,865.13 Construcción de pavimento de concreto hidráulico 2 INTIBUCÁ MONTO CONVENIO
 
 L. 7,478,865.13
 
@@ -1297,7 +1331,11 @@ CLÁUSULA CUARTA:
 
 MONTO DEL CONVENIO. - El presente convenio se suscribe por un monto de SIETE MILLONES CUATROCIENTOS SETENTA Y OCHO MIL OCHOCIENTOS SESENTA Y CINCO LEMPIRAS CON TRECE CENTAVOS EXACTOS (L.7,478,865.13). - De acuerdo al siguiente presupuesto:
 
-MUNICIPIO DESCRIPCION DE LAS OBRAS COSTO DIRECTO ESQUIAS
+MUNICIPIO DESCRIPCION DE LAS OBRAS COSTO DIRECTO
+
+No.
+
+DEPARTAMENTO ESQUIAS
 
 1
 
@@ -1323,7 +1361,11 @@ UTILIDAD 6%
 
 L. 386,837.85
 
-L. 7,478,865.13 Monto que será financiado con fondos nacionales disponibles en el SEDECOAS/PRONADERS.
+L. 7,478,865.13
+
+MONTO TOTAL DEL CONVENIO
+
+Monto que será financiado con fondos nacionales disponibles en el SEDECOAS/PRONADERS.
 
 CLÁUSULA QUINTA: GARANTÍAS:
 
@@ -1471,6 +1513,10 @@ EN EL MARCO DE LA LEY DE INGRESOS COMPLEMENTARIOS EN ZONAS RURALES Y URBANO MARG
 
 MUNICIPIO DESCRIPCION DE LAS OBRAS MONTO
 
+No.
+
+DEPARTAMENTO
+
 1
 
 INTIBUCÁ INTIBUCA CONFORMACION Y BALASTREO CALLES MUNICIPIOS DE INTIBUCÁ
@@ -1533,9 +1579,17 @@ CONVENIO. - El presente convenio se suscribe por un monto de TRES MILLONES CUATR
 
 MUNICIPIO DESCRIPCION DE LAS OBRAS COSTO DIRECTO
 
+No.
+
+DEPARTAMENTO
+
 1
 
-INTIBUCA INTIBUCA CONFORMACIÓN Y BALASTREO CALLES TOTAL, COSTO DIRECTO
+INTIBUCA INTIBUCA CONFORMACIÓN Y BALASTREO CALLES MUNICIPIO DE INTIBUCÁ
+
+L. 3,000,000.00
+
+TOTAL, COSTO DIRECTO
 
 L. 3,000,000.00
 
@@ -1697,7 +1751,11 @@ DEL CONVENIO: El presente Convenio tiene por objeto establecer las condiciones p
 
 EN EL MARCO DE LA LEY DE INGRESOS COMPLEMENTARIOS EN ZONAS RURALES Y URBANO MARGINALES A SER FINANCIADO CON FONDOS NACIONALES, de acuerdo a los proyectos descritos a continuación:
 
-BO/COL/ALDEA DESCRIPCION DE LAS CONCEPCION DE CHOLUTECA CENTRO Bº MORAZAN PAVIMENTO DE CONCRETO HIDRAHULICO TOTAL CONVENIO L.4,319,935.51
+BO/COL/ALDEA DESCRIPCION DE LAS
+
+No.
+
+DEPARTAMENTO MUNICIPIO OBRAS MONTO CONCEPCION DE CHOLUTECA CENTRO 1 LA PAZ LA PAZ PAVIMENTO DE CONCRETO HIDRAHULICO L.4,319,935.51 Bº MORAZAN PAVIMENTO DE CONCRETO HIDRAHULICO MARCALA 2 TOTAL CONVENIO L.4,319,935.51
 
 CLAUSULA SEGUNDA: PLAZO DE EJECUCIÓN Y ORDEN DE INICIO:
 
@@ -1751,7 +1809,11 @@ CLAUSULA CUARTA: MONTO
 
 DEL CONVENIO. - El presente convenio se suscribe por un monto de CUATRO MILLONES TRESCIENTOS DIECINUEVE MIL NOVECIENTOS TREINTA Y CINCO LEMPIRAS CON CINCUENTA Y UN CENTAVOS (L.4,319,935.51). - De acuerdo al siguiente presupuesto:
 
-BO/COL/ALDEA DESCRIPCION DE LAS concepción de Choluteca Centro LA PAZ 2 Marcala Bº Morazán Pavimento De Concreto Hidráulico L.1,860,371.95 SUB TOTAL L.3,724,082.34 UTILIDAD (6%) L.223,444.94 TOTAL L.4,319,935.51 Monto que será financiado con fondos nacionales disponibles en el SEDECOAS/PRONADERS.
+BO/COL/ALDEA DESCRIPCION DE LAS MUNICIPIO
+
+No.
+
+DEPARTAMENTO OBRAS MONTO concepción de Choluteca Centro 1 La Paz LA PAZ 2 Marcala Pavimento de Concreto Hidráulico L.1,863,710.39 Bº Morazán Pavimento De Concreto Hidráulico L.1,860,371.95 SUB TOTAL L.3,724,082.34 GASTOS ADMINISTRATIVOS (10%) L.372,408.23 UTILIDAD (6%) L.223,444.94 TOTAL L.4,319,935.51 Monto que será financiado con fondos nacionales disponibles en el SEDECOAS/PRONADERS.
 
 CLAUSULA QUINTA: GARANTÍAS:
 
@@ -1903,7 +1965,7 @@ DEPARTAMENTO DESCRIPCION DE LAS
 
 1
 
-INTIBUCA PISOS Y TECHOS
+OBRAS COSTO DIRECTO INTIBUCA PISOS Y TECHOS
 
 L. 10,440,000.00
 
@@ -2419,13 +2481,13 @@ Tegucigalpa, M.D.C., 05 de julio del 2021 F Y S Ing. Miguel Rafael Rodezno Espin
 
 #### Artículo 12
 
-ARTÍCULO 12.- Aprobar en todas y cada una de sus partes el “CONVENIO PARA LA EJECUCIÓN DEL PROYECTO F O R TA LE CIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE COPÁN ”, número 107-2021, entre el Ingeniero RUBEN DARÍO ESPINOZA OLIVERA, en representación de la SECRETARÍA DE DESARROLLO COMUNI TA R I O, AGUA Y SANEAMIENTO, actuando en su calidad de contratante y el señor CARLOS ROBERTO PADGETT LAGOS, en representación de la Empresa SERVICIOS PROFESIONALES DE INGENIERÍA PADGETT S. DE R.L (SERPIP S. DE R.L), actuando como contratado, suscrito a los veintiún (21) días del mes de Julio del año 2021, mismo que literalmente dice:
+ARTÍCULO 12.- Aprobar en todas y cada una de sus partes el “CONVENIO PARA LA EJECUCIÓN DEL PROYECTO F O R TA LECIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE COPÁN ”, número 107-2021, entre el Ingeniero RUBEN DARÍO ESPINOZA OLIVERA, en representación de la SECRETARÍA DE DESARROLLO COMUNI TA R I O, AGUA Y SANEAMIENTO, actuando en su calidad de contratante y el señor CARLOS ROBERTO PADGETT LAGOS, en representación de la Empresa SERVICIOS PROFESIONALES DE INGENIERÍA PADGETT S. DE R.L (SERPIP S. DE R.L), actuando como contratado, suscrito a los veintiún (21) días del mes de Julio del año 2021, mismo que literalmente dice:
 
-CONVENIO No. PRONADERS-107-2021 CONVENIO DE COLABORACIÓN SUSCRITO ENTRE LA SECRETARIA DE DESARROLLO COMUNI TA R I O, AGUA Y SANEAMIENTO (SEDECOAS) A TRAVÉS DEL PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS) Y LA EMPRESA SERVICIOS PROFESIONALES DE INGENIERÍA PADGETT S. DE R.L. (SERPIP S. DE R.L), PARA LA EJECUCIÓN DEL PROYECTO F O R TA LE CIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE COPÁN;
+CONVENIO No. PRONADERS-107-2021 CONVENIO DE COLABORACIÓN SUSCRITO ENTRE LA SECRETARIA DE DESARROLLO COMUNI TA R I O, AGUA Y SANEAMIENTO (SEDECOAS) A TRAVÉS DEL PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS) Y LA EMPRESA SERVICIOS PROFESIONALES DE INGENIERÍA PADGETT S. DE R.L. (SERPIP S. DE R.L), PARA LA EJECUCIÓN DEL PROYECTO F O R TA LECIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE COPÁN;
 
 EN EL MARCO DE LA LEY DE INGRESOS COMPLEMENTARIOS EN ZONAS RURALES Y URBANO MARGINALES A SER FINANCIADO CON FONDOS NACIONALES.
 
-Nosotros: RUBEN DARÍO ESPINOZA OLIVERA, mayor de edad, casado, Ingeniero Agrónomo, hondureño, con domicilio legal en Colonia Montecarlo, segunda calle, Edificio Santa Esmeralda 50 mts al Sur de la Oficina Principal de Hondutel, Blvd. Morazán, Tegucigalpa, Municipio de Distrito Central, Departamento de Francisco Morazán, con Tarjeta de Identidad Número 0703-1976-02046 actuando en su condición de Secretario de Estado de la SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DESARROLLO COMUNITARIO AGUA Y SANEAMIENTO (SEDECOAS) órgano responsable de organizar y dirigir entre otras al PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS), entidad desconcentrada, creada mediante Decreto Legislativo Número 12-2000 del 07 de marzo del año 2000 y reformada mediante Decreto Legislativo Número 137-2011 del 30 de agosto del año 2011 y nombrado mediante Acuerdo Número cincuenta y tres guíon dos mil veintiuno (53-2021) de fecha veinticuatro (24) de mayo del año dos mil veintiuno (2021); quien en adelante será denominado el SEDECOAS/PRONADERS y CARLOS ROBERTO PADGETT LAGOS, mayor de edad, casado, Ingeniero Civil, Hondureño, con Tarjeta de Identidad 0801-1957-01076, y con Registro Tributario Nacional 08011957010765, teléfono móvil (504) 9992-5021, correo electrónico serpiphn@ gmail.com, con domicilio en Residencial Pinares de Uyuca, km 14 carretera a Zamorano, Departamento de Francisco Morazán, actuando en su condición de Representante Legal de la Empresa SERVICIOS PROFESIONALES DE INGENIERÍA PADGETT S. DE R.L (SERPIP S. DE R.L) constituida mediante Testimonio de la Escritura Pública número cuarenta y dos (42) de fecha diecisiete (17) de septiembre del año dos mil dos (2002), otorgada en la ciudad de Tegucigalpa M.D.C Departamento Francisco Morazán, ante los oficios del Abogado y Notario Público Carlos Alfredo debidamente inscrita con el número setenta y tres (73), tomo quinientos diecisiete (517) del Registro Comerciantes Sociales del Registro de la Propiedad de Francisco Morazán, en fecha uno (01) de octubre del año dos mil dos (2002), con Registro Tributario Nacional Número 08019002273660, quien en adelante será denominado LA EMPRESA; cada uno en nuestra condición de Representantes Legales de los entes jurídicos arriba mencionados en uso de nuestras facultades legales, hemos convenido celebrar el presente CONVENIO PARA LA EJECUCION DEL PROYECTO F O R TA LE CIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DE PA R TA MENTO DE COPÁN; que se regirá por los antecedentes y cláusulas siguientes:
+Nosotros: RUBEN DARÍO ESPINOZA OLIVERA, mayor de edad, casado, Ingeniero Agrónomo, hondureño, con domicilio legal en Colonia Montecarlo, segunda calle, Edificio Santa Esmeralda 50 mts al Sur de la Oficina Principal de Hondutel, Blvd. Morazán, Tegucigalpa, Municipio de Distrito Central, Departamento de Francisco Morazán, con Tarjeta de Identidad Número 0703-1976-02046 actuando en su condición de Secretario de Estado de la SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DESARROLLO COMUNITARIO AGUA Y SANEAMIENTO (SEDECOAS) órgano responsable de organizar y dirigir entre otras al PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS), entidad desconcentrada, creada mediante Decreto Legislativo Número 12-2000 del 07 de marzo del año 2000 y reformada mediante Decreto Legislativo Número 137-2011 del 30 de agosto del año 2011 y nombrado mediante Acuerdo Número cincuenta y tres guíon dos mil veintiuno (53-2021) de fecha veinticuatro (24) de mayo del año dos mil veintiuno (2021); quien en adelante será denominado el SEDECOAS/PRONADERS y CARLOS ROBERTO PADGETT LAGOS, mayor de edad, casado, Ingeniero Civil, Hondureño, con Tarjeta de Identidad 0801-1957-01076, y con Registro Tributario Nacional 08011957010765, teléfono móvil (504) 9992-5021, correo electrónico serpiphn@ gmail.com, con domicilio en Residencial Pinares de Uyuca, km 14 carretera a Zamorano, Departamento de Francisco Morazán, actuando en su condición de Representante Legal de la Empresa SERVICIOS PROFESIONALES DE INGENIERÍA PADGETT S. DE R.L (SERPIP S. DE R.L) constituida mediante Testimonio de la Escritura Pública número cuarenta y dos (42) de fecha diecisiete (17) de septiembre del año dos mil dos (2002), otorgada en la ciudad de Tegucigalpa M.D.C Departamento Francisco Morazán, ante los oficios del Abogado y Notario Público Carlos Alfredo debidamente inscrita con el número setenta y tres (73), tomo quinientos diecisiete (517) del Registro Comerciantes Sociales del Registro de la Propiedad de Francisco Morazán, en fecha uno (01) de octubre del año dos mil dos (2002), con Registro Tributario Nacional Número 08019002273660, quien en adelante será denominado LA EMPRESA; cada uno en nuestra condición de Representantes Legales de los entes jurídicos arriba mencionados en uso de nuestras facultades legales, hemos convenido celebrar el presente CONVENIO PARA LA EJECUCION DEL PROYECTO F O R TA LECIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DE PA R TA MENTO DE COPÁN; que se regirá por los antecedentes y cláusulas siguientes:
 
 ANTECEDENTES:
 
@@ -2619,7 +2681,7 @@ SECRETARIA DE DESARROLLO COMUNI TA R I O, AGUA Y SANEAMIENTO (SEDECOAS) A TRAVÉ
 
 DE C.V. PARA LA EJECUCIÒN DEL PROYECTO FORTALECIMIENTO DE INFRAESTUCTURA VIAL, EN EL DEPARTAMENTO DE EL PARAÌSO; EN EL MARCO DE LA LEY DE INGRESOS COMPLEMENTARIOS EN ZONAS RURALES Y URBANO MARGINALES A SER FINANCIADO CON FONDOS NACIONALES.
 
-Nosotros: RUBEN DARIO ESPINOZA OLIVERA, mayor de edad, casado, Ingeniero Agrónomo, hondureño, con domicilio legal en Colonia Montecarlo, Segunda Calle, Edificio Santa Esmeralda 50 mts al Sur de la Oficina Principal de Hondutel, Blvd. Morazán, Tegucigalpa, Municipio de Distrito Central, Departamento de Francisco Morazán, con Tarjeta de Identidad Número 0703-1976-02046 actuando en mi condición de Secretario de Estado de la Secretaría de Estado en los Despachos de Desarrollo Comunitario Agua y Saneamiento (SEDECOAS) órgano responsable de organizar y dirigir entre otras al PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS), entidad desconcentrada, creada mediante Decreto Legislativo número 12-2000 del 07 de marzo del año 2000 y reformada mediante Decreto Legislativo número 137-2011 del 30 de agosto del año 2011, nombrado mediante acuerdo Número cincuenta y tres guion dos mil veintiuno (53-2021) de fecha veinticuatro (24) de mayo del año dos mil veintiuno (2021); quien en adelante será denominado SEDECOAS/ PRONADERS y MEYLIN YADIRA NAJARO SOLORZANO, mayor de edad, soltera, contadora, hondureña, con tarjeta de identidad 0801-1972-08047, y con Registro Tributario Nacional 08011972080478, teléfono móvil (504) 3352-1566, correo electrónico meylinnajarro@yahoo. com, con domicilio en Residencial Roble Oeste Bloque 19, casa 3, tercera etapa, Comayagüela, Francisco Morazán, actuando en su condición de Representante Legal de la “EMPRESA CONSTRUCTORA MYN S. DE R.L. DE C.V.” constituida mediante Testimonio de la Escritura Pública número doscientos seis (206) de fecha nueve (9) de marzo del año mil seis (2006) otorgada en la ciudad de Comayagüela M.D.C, Departamento de Francisco Morazán, ante los oficios de la Abogada y Notario Público María Lastenia Cruz Mejía, debidamente inscrita bajo el número 5, Tomo 618 del Registro de Comerciantes Sociales, Registro Mercantil Francisco Morazán Centro Asociado I.P., en fecha dieciocho (18) de abril del año dos mil seis (2006), con Registro Tributario Nacional Número 08019008171357 quien en adelante será denominado LA EMPRESA; cada uno en nuestra condición de Representantes Legales de los entes jurídicos arriba mencionados y en uso de nuestras facultades legales, hemos convenido celebrar como al efecto celebramos el presente CONVENIO PARA LA EJECUCIÓN DEL PROYECTO F O R TA LE CIMIENTO DE INFRAESTRUCTURA VIAL, EN EL DEPARTAMENTO DE EL PARAISO;
+Nosotros: RUBEN DARIO ESPINOZA OLIVERA, mayor de edad, casado, Ingeniero Agrónomo, hondureño, con domicilio legal en Colonia Montecarlo, Segunda Calle, Edificio Santa Esmeralda 50 mts al Sur de la Oficina Principal de Hondutel, Blvd. Morazán, Tegucigalpa, Municipio de Distrito Central, Departamento de Francisco Morazán, con Tarjeta de Identidad Número 0703-1976-02046 actuando en mi condición de Secretario de Estado de la Secretaría de Estado en los Despachos de Desarrollo Comunitario Agua y Saneamiento (SEDECOAS) órgano responsable de organizar y dirigir entre otras al PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS), entidad desconcentrada, creada mediante Decreto Legislativo número 12-2000 del 07 de marzo del año 2000 y reformada mediante Decreto Legislativo número 137-2011 del 30 de agosto del año 2011, nombrado mediante acuerdo Número cincuenta y tres guion dos mil veintiuno (53-2021) de fecha veinticuatro (24) de mayo del año dos mil veintiuno (2021); quien en adelante será denominado SEDECOAS/ PRONADERS y MEYLIN YADIRA NAJARO SOLORZANO, mayor de edad, soltera, contadora, hondureña, con tarjeta de identidad 0801-1972-08047, y con Registro Tributario Nacional 08011972080478, teléfono móvil (504) 3352-1566, correo electrónico meylinnajarro@yahoo. com, con domicilio en Residencial Roble Oeste Bloque 19, casa 3, tercera etapa, Comayagüela, Francisco Morazán, actuando en su condición de Representante Legal de la “EMPRESA CONSTRUCTORA MYN S. DE R.L. DE C.V.” constituida mediante Testimonio de la Escritura Pública número doscientos seis (206) de fecha nueve (9) de marzo del año mil seis (2006) otorgada en la ciudad de Comayagüela M.D.C, Departamento de Francisco Morazán, ante los oficios de la Abogada y Notario Público María Lastenia Cruz Mejía, debidamente inscrita bajo el número 5, Tomo 618 del Registro de Comerciantes Sociales, Registro Mercantil Francisco Morazán Centro Asociado I.P., en fecha dieciocho (18) de abril del año dos mil seis (2006), con Registro Tributario Nacional Número 08019008171357 quien en adelante será denominado LA EMPRESA; cada uno en nuestra condición de Representantes Legales de los entes jurídicos arriba mencionados y en uso de nuestras facultades legales, hemos convenido celebrar como al efecto celebramos el presente CONVENIO PARA LA EJECUCIÓN DEL PROYECTO F O R TA LECIMIENTO DE INFRAESTRUCTURA VIAL, EN EL DEPARTAMENTO DE EL PARAISO;
 
 EN EL MARCO DE LA LEY DE INGRESOS COMPLEMENTARIOS EN ZONAS RURALES Y URBANO MARGINALES A SER FINANCIADO CON FONDOS NACIONALES; que se regirá por los antecedentes y cláusulas siguientes:
 
@@ -2989,7 +3051,11 @@ Orden de Inicio Convenio PRONADERS-136-2021 “Fortalecimiento de Infraestructur
 
 Representante Legal: Juan Carlos Cortés Ramírez La presente orden se autoriza a partir del 16 de agosto del dos mil veintiuno (2021), el contratista deberá entregar la obra objeto de contrato, dentro de un plazo máximo de ciento cuarenta y un (141) días calendario, a partir de la fecha en que SEDECOAS/PRONADERS autoriza la orden de inicio.
 
-Tegucigalpa M.D.C. 16 de agosto del 2021 F Y S Ing. Miguel Rafael Rodezno Espinoza Gerente Técnico SEDECOAS/PRONADERS Sección “A-1” partes el “CONVENIO PARA LA EJECUCIÓN DE PROYECTO FORTALECIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE FRANCISCO MORAZÁN”, número 139-2021, entre el Ingeniero RUBEN DARÍO ESPINOZA OLIVERA, en representación de la SECRETARÍA DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO, actuando en su calidad de contratante y la señora AYDA MARICELA CÁCERES SANDOVAL, en representación de la Empresa SERVICIO DE DISEÑO Y CONSTRUCCIÓN S. DE R.L DE C.V (SERDICON), actuando como contratado, suscrito a los diecisiete (17) días del mes de Agosto del año 2021, mismo que literalmente dice:
+Tegucigalpa M.D.C. 16 de agosto del 2021 F Y S Ing. Miguel Rafael Rodezno Espinoza Gerente Técnico SEDECOAS/PRONADERS Sección “A-1”
+
+#### Artículo 15
+
+ARTÍCULO 15.- Aprobar en todas y cada una de sus partes el “CONVENIO PARA LA EJECUCIÓN DE PROYECTO FORTALECIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE FRANCISCO MORAZÁN”, número 139-2021, entre el Ingeniero RUBEN DARÍO ESPINOZA OLIVERA, en representación de la SECRETARÍA DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO, actuando en su calidad de contratante y la señora AYDA MARICELA CÁCERES SANDOVAL, en representación de la Empresa SERVICIO DE DISEÑO Y CONSTRUCCIÓN S. DE R.L DE C.V (SERDICON), actuando como contratado, suscrito a los diecisiete (17) días del mes de Agosto del año 2021, mismo que literalmente dice:
 
 CONVENIO No. PRONADERS-139-2021
 
@@ -2997,7 +3063,7 @@ CONVENIO DE COLABORACIÓN SUSCRITO ENTRE
 
 L A
 
-SECRETARIA DE DESARROLLO COMUNI TA R I O, AGUA Y SANEAMIENTO (SEDECOAS) A TRAVÉS DEL PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS) Y LA EMPRESA S E RV ICI O DE DISEÑO Y DE C.V. (SERDICON) PARA LA EJECUCIÓN DE PROYECTO F O R TA LE CIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE FRANCISCO MORAZAN; EN EL MARCO DE LA LEY DE INGRESOS COMPLEMETARIOS EN ZONAS RURALES MARGINALES A SER FINANCIADOS CON FONDOS NACIONALES.
+SECRETARIA DE DESARROLLO COMUNI TA R I O, AGUA Y SANEAMIENTO (SEDECOAS) A TRAVÉS DEL PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS) Y LA EMPRESA S E RV ICI O DE DISEÑO Y CONSTRUCCION S. DE R.L DE C.V. (SERDICON) PARA LA EJECUCIÓN DE PROYECTO F O R TA LECIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE FRANCISCO MORAZAN; EN EL MARCO DE LA LEY DE INGRESOS COMPLEMETARIOS EN ZONAS RURALES MARGINALES A SER FINANCIADOS CON FONDOS NACIONALES.
 
 Nosotros: RUBEN DARIO ESPINOZA OLIVERA, mayor de edad, casado, Ingeniero Agrónomo, hondureño, con domicilio legal en Colonia Montecarlo, Segunda Calle, Edificio Santa Esmeralda 50 mts al Sur de la Oficina Principal de Hondutel, Blvd. Morazán, Tegucigalpa, Municipio de Distrito Central, Departamento de Francisco Morazán, con Tarjeta de Identidad Número 0703-1976-02046 actuando en mi condición de Secretario de Estado de la SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO (SEDECOAS) órgano responsable de organizar y dirigir entre otras al PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS), entidad desconcentrada, creada mediante Decreto Legislativo número 12-2000 del 07 de marzo del año 2000 y reformada mediante Decreto Legislativo número 137-2011 del 30 de agosto del año 2011 y nombrado mediante Acuerdo Número cincuenta y tres guión dos mil veintiuno (53-2021) de fecha veinticuatro (24) de mayo del año dos mil veintiuno (2021); quien en adelante será denominado el SEDECOAS/PRONADERS y AYDA MARICELA CACERES SANDOVAL, mayor de edad, Soltera, Ingeniera Ambiental, hondureña, con Tarjeta de Identidad 0801-1990-18501, con Registro Tributario Nacional 08011990185019, teléfono móvil
 
@@ -3005,7 +3071,7 @@ Nosotros: RUBEN DARIO ESPINOZA OLIVERA, mayor de edad, casado, Ingeniero Agróno
 
 (89) de fecha diecisiete (17) del mes de febrero del año dos mil veinte (2020) de la empresa SERVICIOS DE DISEÑO Y CONSTRUCCION S. DE R.L.
 
-DE C.V. (SERDICON), constituida mediante testimonio de la Escritura Pública número ciento cincuenta y cinco (155) de fecha dieciséis (16) de julio del año dos mil uno (2001) otorgada en la ciudad de Tegucigalpa M.D.C, Departamento de Francisco Morazán, ante los oficios del Abogado y Notario Público David López Ramos, debidamente inscrito bajo el número treinta y siete (37) y con tomo siete (7) del Registro de Comerciantes Sociales del Registro de la Propiedad Mercantil de Comayagua, en fecha dieciséis (16) de mayo del año dos mil dos (2002), con Registro Tributario Nacional número 02039002029167 quien en adelante será denominado LA EMPRESA; cada uno en nuestra condición de representantes legales de los entes jurídicos arriba mencionados y en uso de nuestras facultades legales, hemos convenido celebrar el presente CONVENIO PARA LA EJECUCION DEL PROYECTO F O R TA LE CIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE FRANCISCO MORAZAN; EN EL MARCO DE LEY DE INGRESOS COMPLEMENTARIOS EN ZONAS RURALES Y URBANO MARGINALES A SER FINANCIADO CON FONDOS NACIONALES que se regirá por los antecedentes y cláusulas siguientes:
+DE C.V. (SERDICON), constituida mediante testimonio de la Escritura Pública número ciento cincuenta y cinco (155) de fecha dieciséis (16) de julio del año dos mil uno (2001) otorgada en la ciudad de Tegucigalpa M.D.C, Departamento de Francisco Morazán, ante los oficios del Abogado y Notario Público David López Ramos, debidamente inscrito bajo el número treinta y siete (37) y con tomo siete (7) del Registro de Comerciantes Sociales del Registro de la Propiedad Mercantil de Comayagua, en fecha dieciséis (16) de mayo del año dos mil dos (2002), con Registro Tributario Nacional número 02039002029167 quien en adelante será denominado LA EMPRESA; cada uno en nuestra condición de representantes legales de los entes jurídicos arriba mencionados y en uso de nuestras facultades legales, hemos convenido celebrar el presente CONVENIO PARA LA EJECUCION DEL PROYECTO F O R TA LECIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE FRANCISCO MORAZAN; EN EL MARCO DE LEY DE INGRESOS COMPLEMENTARIOS EN ZONAS RURALES Y URBANO MARGINALES A SER FINANCIADO CON FONDOS NACIONALES que se regirá por los antecedentes y cláusulas siguientes:
 
 ANTECEDENTES:
 
@@ -3033,15 +3099,17 @@ CLAUSULAS CLAUSULA PRIMERA:
 
 OBJETO DEL CONVENIO: El presente Convenio tiene por objeto establecer las condiciones para la ejecución del proyecto denominado;
 
-F O R TA LE CIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE FRANCISCO MORAZAN, EN EL MARCO DE LA LEY DE INGRESOS COMPLEMEN TA RIOS EN ZONAS RURALES Y URBANO MARGINALES A SER FINANCIADO CON FONDOS NACIONALES, de acuerdo a los proyectos descritos a continuación:
+F O R TA LECIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE FRANCISCO MORAZAN, EN EL MARCO DE LA LEY DE INGRESOS COMPLEMEN TA RIOS EN ZONAS RURALES Y URBANO MARGINALES A SER FINANCIADO CON FONDOS NACIONALES, de acuerdo a los proyectos descritos a continuación:
 
-No.
+Secretaría de Estado en el Despacho de No.
 
 DEPARTAMENTO MUNICIPIO
 
 Bo./COL/ALDEA
 
-DESCRIPCION DE LA OBRA DISTRITO CENTRAL COL. EL PEDREGAL
+DESCRIPCION DE LA OBRA DISTRITO CENTRAL COL. EL PEDREGAL FRANCISCO
+
+1. MORAZÁN REPARACIÓN CEB REPÚBLICA DE PERÚ
 
 Ó
 
@@ -3067,7 +3135,7 @@ RESPONSABILIDADES DEL SEDECOAS/PRONADERS:
 
 2. Recibir, revisar y procesar las solicitudes de pago de estimaciones y las liquidaciones que oportunamente sean presentadas por LA EMPRESA, a través del Departamento de Infraestructura Civil.
 
-3. Realizar la inspección y supervisión del proyecto FORTALECIMIENTO DE LA INFRAESTRUCTURA E D U C AT I VA EN EL DEPARTAMENTO DE FRANCISCO MORAZÁN, a través del Departamento de Infraestructura Civil, a fin de verificar que cumpla con los requerimientos técnicos y administrativos respectivos y de ser necesario hacer las recomendaciones pertinentes.
+3. Realizar la inspección y supervisión del proyecto FORTALECIMIENTO DE LA INFRAESTRUCTURA EDUC AT I VA EN EL DEPARTAMENTO DE FRANCISCO MORAZÁN, a través del Departamento de Infraestructura Civil, a fin de verificar que cumpla con los requerimientos técnicos y administrativos respectivos y de ser necesario hacer las recomendaciones pertinentes.
 
 4. Verificar en visitas de campo la información incluida en el Informe de Liquidación y Acta de Recepción de Beneficio presentada por LA EMPRESA.
 
@@ -3107,7 +3175,7 @@ Bo./COL/ALDEA
 
 DESCRIPCIÓN DE
 
-1
+No. 1
 
 FRANCISCO MORAZÁN DEL DISTRITO CENTRAL
 
@@ -3115,7 +3183,7 @@ Monto que será financiado con fondos nacionales disponibles en el SEDECOAS/PRON
 
 CLAUSULA QUINTA: GARANTÍAS:
 
-De solicitar primer desembolso LA EMPRESA, para iniciar los trabajos una vez firmada y entregada la orden de inicio, deberá presentar una solicitud de desembolso acompañada de una fianza o garantía bancaria equivalente al cien por ciento (100%) del valor solicitado a favor del SEDECOAS/ PRONADERS. La garantía deberá contener la siguiente cláusula especial obligatoria: “la presente garantía/fianza, será ejecutada por el monto total de la misma, a simple requerimiento del CONTRATANTE, acompañado de una resolución firme de incumplimiento, sin ningún otro requisito, pudiendo requerirse en cualquier momento dentro del plazo de vigencia de la garantía/fianza.- La presenta garantía/ fianza emitida a favor del beneficiario constituye una obligación solidaria, REPARACIÓN CEB COL. EL PEDREGAL
+De solicitar primer desembolso LA EMPRESA, para iniciar los trabajos una vez firmada y entregada la orden de inicio, deberá presentar una solicitud de desembolso acompañada de una fianza o garantía bancaria equivalente al cien por ciento (100%) del valor solicitado a favor del SEDECOAS/ PRONADERS. La garantía deberá contener la siguiente cláusula especial obligatoria: “la presente garantía/fianza, será ejecutada por el monto total de la misma, a simple requerimiento del CONTRATANTE, acompañado de una resolución firme de incumplimiento, sin ningún otro requisito, pudiendo requerirse en cualquier momento dentro del plazo de vigencia de la garantía/fianza.- La presenta garantía/ fianza emitida a favor del beneficiario constituye una obligación solidaria, LAS OBRAS MONTO REPARACIÓN CEB COL. EL PEDREGAL
 
 L. 11,110,309.73
 
@@ -3505,7 +3573,7 @@ DEL CONVENIO: El presente Convenio tiene por objeto establecer las condiciones p
 
 No.
 
-DEPARTAMENTO DESCRIPCIÓN DE LA OBRA CONSTRUCCION IGLESIA PADRE JAVIER LOARQUE CONSTRUCCION CAJA PUENTE CAPUCA, GRACIAS LEMPIRA 2 LEMPIRA
+DEPARTAMENTO DESCRIPCIÓN DE LA OBRA CONSTRUCCION IGLESIA PADRE JAVIER LOARQUE 1 FRANCISCO MORAZAN CONSTRUCCION CAJA PUENTE CAPUCA, GRACIAS LEMPIRA 2 LEMPIRA
 
 CLAUSULA SEGUNDA: PLAZO DE EJECUCIÓN Y ORDEN DE
 
@@ -3741,7 +3809,7 @@ EN EL MARCO DE LA LEY DE INGRESOS COMPLEMENTARIOS EN ZONAS RURALES Y URBANO MARG
 
 No.
 
-DEPARTAMENTO DESCRIPCIÓN DE LA OBRA TECHO CANALETA 4”, LAMINA DE ALUZINC CAL.28 PISO DE CONCRETO SIMPLE CON COLORANTE e= 5 cms.
+DEPARTAMENTO DESCRIPCIÓN DE LA OBRA TECHO CANALETA 4”, LAMINA DE ALUZINC CAL.28 1 EL PARAISO PISO DE CONCRETO SIMPLE CON COLORANTE e= 5 cms.
 
 CLAUSULA SEGUNDA: PLAZO DE EJECUCIÓN Y ORDEN DE INICIO:
 
@@ -4229,7 +4297,9 @@ DEPARTAMENTO DESCRIPCIÓN DE LA OBRA MONTO TECHO CANALETA 4”, LAMINA DE ALUZIN
 
 L. 9,482,758.62 PISO DE CONCRETO SIMPLE CON COLORANTE e= 5 cms.
 
-COSTO DIRECTO
+1
+
+EL PARAISO COSTO DIRECTO
 
 L. 9,482,758.62
 
@@ -4341,11 +4411,11 @@ Tegucigalpa, M.D.C., 28 de octubre del 2021 F Y S Ing. Miguel Rafael Rodezno Esp
 
 #### Artículo 21
 
-ARTÍCULO 21.- Aprobar en todas y cada una de sus partes el “CONVENIO D E F O R TA LE CIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE COMAYAGUA”, número 217-2021, entre el señor RUBÉN DARÍO ESPINOZA OLIVERA, en representación de la SECRETARÍA DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO, actuando en su calidad de contratante y el señor JOSÉ ANTONIO JUÁREZ PEREIRA, en representación de la Empresa SERVICIOS DE INGENIERIA Y CONSTRUCCION S. DE R.L DE C.V (SERICON), actuando como contratado, suscrito a los veintisiete (27) días del mes de octubre del año 2021, mismo que literalmente dice:
+ARTÍCULO 21.- Aprobar en todas y cada una de sus partes el “CONVENIO D E F O R TA LECIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE COMAYAGUA”, número 217-2021, entre el señor RUBÉN DARÍO ESPINOZA OLIVERA, en representación de la SECRETARÍA DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO, actuando en su calidad de contratante y el señor JOSÉ ANTONIO JUÁREZ PEREIRA, en representación de la Empresa SERVICIOS DE INGENIERIA Y CONSTRUCCION S. DE R.L DE C.V (SERICON), actuando como contratado, suscrito a los veintisiete (27) días del mes de octubre del año 2021, mismo que literalmente dice:
 
-CONVENIO No. PRONADERS-217-2021 CONVENIO DE COLABORACIÓN SUSCRITO ENTRE LA SECRETARIA DE DESARROLLO COMUNI TA R I O, AGUA Y SANEAMIENTO (SEDECOAS) A TRAVÉS DEL PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS) Y LA EMPRESA SERVICIO DE INGENIERIA Y CONSTRUCCION S. DE R.L DE C.V (SERICON) PARA LA EJECUCIÓN DE PROYECTO F O R TA LE CIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE COMAYAGUA; EN EL MARCO DE LA LEY DE INGRESOS COMPLEMETARIOS EN ZONAS RURALES MARGINALES A SER FINANCIADOS CON FONDOS NACIONALES.
+CONVENIO No. PRONADERS-217-2021 CONVENIO DE COLABORACIÓN SUSCRITO ENTRE LA SECRETARIA DE DESARROLLO COMUNI TA R I O, AGUA Y SANEAMIENTO (SEDECOAS) A TRAVÉS DEL PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS) Y LA EMPRESA SERVICIO DE INGENIERIA Y CONSTRUCCION S. DE R.L DE C.V (SERICON) PARA LA EJECUCIÓN DE PROYECTO F O R TA LECIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE COMAYAGUA; EN EL MARCO DE LA LEY DE INGRESOS COMPLEMETARIOS EN ZONAS RURALES MARGINALES A SER FINANCIADOS CON FONDOS NACIONALES.
 
-Nosotros: RUBEN DARIO ESPINOZA OLIVERA, mayor de edad, casado, Ingeniero Agrónomo, hondureño, con domicilio legal en Colonia Montecarlo, segunda calle, Edificio Santa Esmeralda, 50 mts al Sur de la Oficina principal de Hondutel, Blvd. Morazán, Tegucigalpa, Municipio de Distrito Central, Departamento de Francisco Morazán, con Tarjeta de Identidad Número 0703-1976-02046 actuando en mi condición de Secretario de Estado de la SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO (SEDECOAS) órgano responsable de organizar y dirigir entre otras al PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS), entidad desconcentrada, creada mediante Decreto Legislativo número 12-2000 del 07 de marzo del año 2000 y reformada mediante Decreto Legislativo número 137-2011 del 30 de agosto del año 2011 y nombrado mediante acuerdo Número cincuenta y tres guión dos mil veintiuno (53-2021) de fecha veinticuatro (24) de mayo del año dos mil veintiuno (2021); quien en adelante será denominado el SEDECOAS/PRONADERS y JOSE ANTONIO JUAREZ PEREIRA, mayor de edad, soltero, ingeniero Civil, hondureño, con Tarjeta de Identidad 0301-1961-00264, con Registro Tributario Nacional 03011961002640, teléfono móvil (504) 3197-5444, correo electrónico jose_juli17@yahoo.es con domicilio legal en Residencial Las Colinas, calle 14, casa 1607, bloque z, Tegucigalpa M.D.C. departamento de Francisco Morazán actuando en su condición de Representante Legal tal como consta en el Testimonio de Escritura Pública, doscientos setenta y cinco (275) de fecha veintitrés (23) de noviembre del año dos mil quince (2015), debidamente inscrita con el No. 002, tomo 19 en el registro especial de poderes del registro de la propiedad de Comayagua en fecha 25 de noviembre del 2015; de la empresa SERVICIOS DE INGENIERIA Y CONSTRUCCION S. DE R.L DE C.V (SERICON), constituida mediante testimonio de la Escritura Pública número ciento noventa y uno (191) de fecha veinticinco (25) de mayo del año dos mil cinco (2005) otorgada en la ciudad de Comayagua, departamento de Comayagua, ante los oficios del Abogado y Notario público Manuel Octavio López Rivas, debidamente inscrito en el Registro de Comerciantes Sociales bajo el número setenta (70), tomo nueve (09) con fecha (05) de agosto del año dos mil cinco (2005) del Registro de la Propiedad Mercantil del departamento de Comayagua, con Registro Tributario Nacional Número 03019006460432 quien en adelante será denominado LA EMPRESA; cada uno en nuestra condición de representantes legales de los entes jurídicos arriba mencionados y en uso de nuestras facultades legales, hemos convenido celebrar el presente CONVENIO PARA LA EJECUCION DEL PROYECTO F O R TA LE CIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE COMAYAGUA; EN EL MARCO DE LEY DE INGRESOS COMPLEMENTARIOS EN ZONAS RURALES Y URBANO MARGINALES A SER FINANCIADO CON FONDOS NACIONALES que se regirá por los antecedentes y cláusulas siguientes:
+Nosotros: RUBEN DARIO ESPINOZA OLIVERA, mayor de edad, casado, Ingeniero Agrónomo, hondureño, con domicilio legal en Colonia Montecarlo, segunda calle, Edificio Santa Esmeralda, 50 mts al Sur de la Oficina principal de Hondutel, Blvd. Morazán, Tegucigalpa, Municipio de Distrito Central, Departamento de Francisco Morazán, con Tarjeta de Identidad Número 0703-1976-02046 actuando en mi condición de Secretario de Estado de la SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO (SEDECOAS) órgano responsable de organizar y dirigir entre otras al PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS), entidad desconcentrada, creada mediante Decreto Legislativo número 12-2000 del 07 de marzo del año 2000 y reformada mediante Decreto Legislativo número 137-2011 del 30 de agosto del año 2011 y nombrado mediante acuerdo Número cincuenta y tres guión dos mil veintiuno (53-2021) de fecha veinticuatro (24) de mayo del año dos mil veintiuno (2021); quien en adelante será denominado el SEDECOAS/PRONADERS y JOSE ANTONIO JUAREZ PEREIRA, mayor de edad, soltero, ingeniero Civil, hondureño, con Tarjeta de Identidad 0301-1961-00264, con Registro Tributario Nacional 03011961002640, teléfono móvil (504) 3197-5444, correo electrónico jose_juli17@yahoo.es con domicilio legal en Residencial Las Colinas, calle 14, casa 1607, bloque z, Tegucigalpa M.D.C. departamento de Francisco Morazán actuando en su condición de Representante Legal tal como consta en el Testimonio de Escritura Pública, doscientos setenta y cinco (275) de fecha veintitrés (23) de noviembre del año dos mil quince (2015), debidamente inscrita con el No. 002, tomo 19 en el registro especial de poderes del registro de la propiedad de Comayagua en fecha 25 de noviembre del 2015; de la empresa SERVICIOS DE INGENIERIA Y CONSTRUCCION S. DE R.L DE C.V (SERICON), constituida mediante testimonio de la Escritura Pública número ciento noventa y uno (191) de fecha veinticinco (25) de mayo del año dos mil cinco (2005) otorgada en la ciudad de Comayagua, departamento de Comayagua, ante los oficios del Abogado y Notario público Manuel Octavio López Rivas, debidamente inscrito en el Registro de Comerciantes Sociales bajo el número setenta (70), tomo nueve (09) con fecha (05) de agosto del año dos mil cinco (2005) del Registro de la Propiedad Mercantil del departamento de Comayagua, con Registro Tributario Nacional Número 03019006460432 quien en adelante será denominado LA EMPRESA; cada uno en nuestra condición de representantes legales de los entes jurídicos arriba mencionados y en uso de nuestras facultades legales, hemos convenido celebrar el presente CONVENIO PARA LA EJECUCION DEL PROYECTO F O R TA LECIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE COMAYAGUA; EN EL MARCO DE LEY DE INGRESOS COMPLEMENTARIOS EN ZONAS RURALES Y URBANO MARGINALES A SER FINANCIADO CON FONDOS NACIONALES que se regirá por los antecedentes y cláusulas siguientes:
 
 ANTECEDENTES:
 
@@ -4381,7 +4451,7 @@ CLAUSULAS CLAUSULA PRIMERA:
 
 OBJETO DEL CONVENIO: El presente Convenio tiene por objeto establecer las condiciones para la ejecución del proyecto denominado;
 
-F O R TA LE CIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE COMAYAGUA, EN EL MARCO DE LA LEY DE INGRESOS COMPLEMEN TA RIOS EN ZONAS RURALES Y URBANO MARGINALES A SER FINANCIADO CON FONDOS NACIONALES, de acuerdo a los proyectos descritos a continuación:
+F O R TA LECIMIENTO DE INFRAESTRUCTURA EDUCATIVA EN EL DEPARTAMENTO DE COMAYAGUA, EN EL MARCO DE LA LEY DE INGRESOS COMPLEMEN TA RIOS EN ZONAS RURALES Y URBANO MARGINALES A SER FINANCIADO CON FONDOS NACIONALES, de acuerdo a los proyectos descritos a continuación:
 
 No. DEPARTAMENTO
 
@@ -4687,7 +4757,7 @@ DEL CONVENIO. - El presente convenio se suscribe por un monto de DIEZ MILLONES L
 
 No.
 
-DEPARTAMENTO DESCRIPCION DE LA OBRA MONTO TECHOS DE CANALETA 4” LAMINA ALUZINC CAL FRANCISCO MORAZAN 2 PISOS DE CONCRETO SIMPLE CON COLORANTE TOTAL, COSTO DIRECTO L 9,090,909.63 09 GASTOS ADMINISTRATIVOS (10%)
+DEPARTAMENTO DESCRIPCION DE LA OBRA MONTO TECHOS DE CANALETA 4” LAMINA ALUZINC CAL 1 FRANCISCO MORAZAN 28 L 9,090,909.93 2 PISOS DE CONCRETO SIMPLE CON COLORANTE e=5 Cms TOTAL, COSTO DIRECTO L 9,090,909.63 09 GASTOS ADMINISTRATIVOS (10%)
 
 L. 909,090.93 1
 
@@ -4825,7 +4895,11 @@ DEL CONVENIO: El presente Convenio tiene por objeto establecer las condiciones p
 
 No.
 
-DEPARTAMENTO DESCRIPCIÓN DE LA OBRA TECHO DE CANALETA 4” LAMINA ALUZINC. CAL 28 2 PISOS DE CONCRETO SIMPLE CON COLORANTE e=5 Cms.
+DEPARTAMENTO DESCRIPCIÓN DE LA OBRA TECHO DE CANALETA 4” LAMINA ALUZINC. CAL 28
+
+1. COMAYAGUA
+
+2 PISOS DE CONCRETO SIMPLE CON COLORANTE e=5 Cms.
 
 CLAUSULA SEGUNDA: PLAZO DE EJECUCIÓN Y ORDEN DE INICIO:
 
@@ -5053,7 +5127,9 @@ EN EL MARCO DE LA LEY DE INGRESOS COMPLEMENTARIOS EN ZONAS RURALES Y URBANO MARG
 
 No.
 
-DEPARTAMENTO DESCRIPCIÓN DE LA OBRA TECHO DE CANALETA 4”, LAMINA ALUZINC CAL 28 PISOS DE CONCRETO SIMPLE CON COLORANTE e= 5 cms.
+DEPARTAMENTO DESCRIPCIÓN DE LA OBRA TECHO DE CANALETA 4”, LAMINA ALUZINC CAL 28 1 PISOS DE CONCRETO SIMPLE CON COLORANTE e= 5 cms.
+
+FRANCISCO MORAZAN
 
 2
 
@@ -5117,11 +5193,17 @@ FRANCISCO TECHO DE CANALETA 4”, LAMINA ALUZINC CAL 28
 
 L. 2,586,206.90 2 PISOS DE CONCRETO SIMPLE CON COLORANTE e= 5 cms.
 
+MORAZAN
+
 Monto que será financiado con Fondos Nacionales disponibles en SEDECOAS/ PRONADERS.
 
 CLAUSULA QUINTA: GARANTÍAS:
 
-De solicitar primer desembolso LA EMPRESA, para iniciar los trabajos una vez firmada y entregada la orden de inicio, deberá presentar una solicitud de desembolso, acompañada de una fianza o garantía bancaria equivalente al cien por ciento (100%) del valor UTILIDAD (6%) L. 155,172.41 TOTAL, CONVENIO
+De solicitar primer desembolso LA EMPRESA, para iniciar los trabajos una vez firmada y entregada la orden de inicio, deberá presentar una solicitud de desembolso, acompañada de una fianza o garantía bancaria equivalente al cien por ciento (100%) del valor COSTO DIRECTO
+
+L. 2,586,206.90
+
+GASTOS ADMINISTRATIVOS (10%) L. 258,620.69 UTILIDAD (6%) L. 155,172.41 TOTAL, CONVENIO
 
 L. 3,000,000.00 solicitado a favor de la SEDECOAS/ PRONADERS. La Garantía deberá contener la siguiente Cláusula Especial Obligatoria: “La presente Garantía/ Fianza, será ejecutada por el monto total de la misma, a simple requerimiento del CONTRATANTE, acompañada de una Resolución Firme de Incumplimiento, sin ningún otro requisito, pudiendo requerirse en cualquier momento dentro del plazo de vigencia de la Garantía/Fianza.- La presente garantía/ fianza emitida a favor del Beneficiario constituye una obligación solidaria, incondicional, irrevocable y de ejecución automática.- En caso de conflicto entre el Beneficiario y el ente emisor del Título, ambas partes se someten a la jurisdicción de los Tribunales de la República del domicilio del Beneficiario.- La presente cláusula especial obligatoria prevalecerá sobre cualquier otra condición”;
 
@@ -5697,7 +5779,7 @@ DEL CONVENIO: El presente Convenio tiene por objeto establecer las condiciones p
 
 No.
 
-DEPARTAMENTO DESCRIPCIÒN DE LA OBRA TECHO CANALETA 4”, LAMINA ALUZINC CAL 28 PISOS DE CONCR. SIMPLE CON COLORANTE e=5 CMS
+DEPARTAMENTO DESCRIPCIÒN DE LA OBRA TECHO CANALETA 4”, LAMINA ALUZINC CAL 28 1 FRANCISCO MORAZAN PISOS DE CONCR. SIMPLE CON COLORANTE e=5 CMS
 
 CLÁUSULA SEGUNDA: PLAZO DE EJECUCIÓN Y ORDEN DE INICIO:
 
@@ -5759,7 +5841,7 @@ No.
 
 DEPARTAMENTO DESCRIPCION DE LA OBRA MONTO TECHO CANALETA 4”, LAMINA ALUZINC CAL 28
 
-L. 1,818,181.82 PISO CONCR. SIMPLE CON COLORANTE e=5 CMS COSTO DIRECTO
+L. 1,818,181.82 PISO CONCR. SIMPLE CON COLORANTE e=5 CMS FRANCISCO 1 MORAZAN COSTO DIRECTO
 
 L. 1,818,181.82
 
@@ -5907,7 +5989,11 @@ DEPARTAMENTO EN ZONAS RURALES Y URBANO MARGINALES A SER FINANCIADO CON FONDOS NA
 
 DESCRIPCION DE LAS OBRAS MONTO
 
-Bº/ COL/ ALDEA 1
+Bº/ COL/ ALDEA
+
+MUNICIPIO
+
+1
 
 LA PAZ SANTIAGO DE PURINGLA
 
@@ -5985,7 +6071,7 @@ CLAUSULA CUARTA: MONTO
 
 DEL CONVENIO. - El presente convenio se suscribe por un monto de TRES MILLONES SETECIENTOS CINCUENTA Y CINCO MIL DIECISIETE LEMPIRAS CON OCHO CENTAVOS (L.3,755,017.08) -De acuerdo al siguiente presupuesto:
 
-DESCRIPCION DE LAS OBRAS MONTO REPARACION INSTITUTO MATILDE CORDOBA SUAZO L.3,237,083.69 1 SUB TOTAL L.3,237,083.69 GASTOS ADMINISTRATIVOS (10%) L.323,708.37 UTILIDAD (6%)
+DESCRIPCION DE LAS OBRAS MONTO REPARACION INSTITUTO MATILDE CORDOBA SUAZO L.3,237,083.69 SANTIAGO LA PAZ DE PURINGLA 1 SUB TOTAL L.3,237,083.69 GASTOS ADMINISTRATIVOS (10%) L.323,708.37 UTILIDAD (6%)
 
 L. 194,225.02
 
@@ -6135,9 +6221,19 @@ EN EL MARCO DE LA LEY DE INGRESOS COMPLEMENTARIOS EN ZONAS RURALES Y URBANO MARG
 
 Bº/ COL/ ALDEA
 
-DESCRIPCION DE LAS EL HIGUERO REPOSICION CEB RAMON MONTOYA
+DESCRIPCION DE LAS MUNICIPIO
+
+No.
+
+DEPARTAMENTO OBRAS MONTO EL HIGUERO REPOSICION CEB RAMON MONTOYA
 
 L. 14,623,529.48
+
+CHOLOMA
+
+1
+
+CORTES
 
 CLAUSULA SEGUNDA: PLAZO DE EJECUCIÓN Y ORDEN DE
 
@@ -6199,17 +6295,21 @@ CONVENIO. - El presente convenio se suscribe por un monto de CATORCE MILLONES SE
 
 Bº/ COL/ ALDEA
 
-DESCRIPCION DE LAS EL HIGUERO REPOSICION CEB RAMON MONTOYA
+DESCRIPCION DE LAS MUNICIPIO
 
-L.12,606,490.93 L.12,606,490.93
+No.
 
-GASTOS ADMINISTRATIVOS UTILIDAD
-
-Monto que será financiado con fondos nacionales disponibles en el SEDECOAS/PRONADERS.
+DEPARTAMENTO OBRAS MONTO EL HIGUERO REPOSICION CEB RAMON MONTOYA L.12,606,490.93 CHOLOMA CORTES L.12,606,490.93 GASTOS ADMINISTRATIVOS 1 SUB TOTAL (10%) L.1,260,649.09 UTILIDAD Monto que será financiado con fondos nacionales disponibles en el SEDECOAS/PRONADERS.
 
 CLÁUSULA QUINTA: GARANTÍAS:
 
-De solicitar primer desembolso LA EMPRESA para iniciar trabajo, debe presentar una solicitud de desembolso y una fianza o garantía bancaria de cumplimiento equivalente al cien por ciento (100%) del valor solicitado a favor del SEDECOAS/PRONADERS, la cual quedará en custodia del departamento de TOTAL L.14,623,529.48 contrataciones y adquisiciones de la SEDECOAS/PRONADERS.
+De solicitar primer desembolso LA EMPRESA para iniciar trabajo, debe presentar una solicitud de desembolso y una fianza o garantía bancaria de cumplimiento equivalente al cien por ciento (100%) del valor solicitado a favor del SEDECOAS/PRONADERS, la cual quedará en custodia del departamento de (6%)
+
+L. 756,389.46
+
+TOTAL
+
+L.14,623,529.48 contrataciones y adquisiciones de la SEDECOAS/PRONADERS.
 
 Los siguientes desembolsos deberán otorgarse una vez que LA EMPRESA acredite haber liquidado parcial o totalmente el primer desembolso, previa revisión y aprobación de la liquidación por parte del Departamento de Infraestructura Civil de SEDECOAS/ PRONADERS. El /los desembolso(s) subsiguiente(s) al primero no podrá ser mayor al ochenta por ciento (80%) a la fianza o garantía bancaria presentada y el veinte por ciento (20%) restante se hará efectivo hasta el momento de la recepción definitiva de la obra. - La Fianza o garantía bancaria rendida tendrá vigencia de tres (3) meses después del plazo previsto para la finalización de las obras. Se exigirá la presentación de la Garantía de Calidad de Obra, equivalente al cinco por ciento (5%) del monto del proyecto, esta Garantía deberá tener vigencia de un año a partir de la fecha de emisión del Acta de Recepción Definitiva.
 

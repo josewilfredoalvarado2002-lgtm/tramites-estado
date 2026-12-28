@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36043 (2022-10-04)|La Gaceta 36
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 15/2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221004-36043/download"
-extraido: "2026-11-14"
-huella: "cc95463575d3d763"
+extraido: "2026-12-28"
+huella: "f8b2a5727ac254a7"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 15/2022
@@ -27,7 +27,7 @@ huella: "cc95463575d3d763"
 
 ## Texto
 
-Sesión No. 3991 del 22 de septiembre de 2022.- EL
+Sesión No. 3991 del 22 de septiembre de 2022.- EL DIRECTORIO DEL BANCO CENTRAL DE HONDURAS,
 
 CONSIDERANDO: Que de conformidad con la Constitución de la República y la Ley del Banco Central de Honduras, le corresponde al Banco Central de Honduras (BCH) formular, desarrollar y ejecutar la política monetaria, crediticia y cambiaria del país; y en coordinación con la Comisión Nacional de Bancos y Seguros (CNBS), organizar y reglamentar el funcionamiento del sistema de pagos, de tal forma que se protejan los intereses de los usuarios de los servicios financieros y bancarios.
 

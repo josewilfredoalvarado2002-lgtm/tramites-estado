@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32511 (2011-05-10)|La Gaceta 32
 paginas: "A. 2 - 12"
 sumario: "Resolución No. 164-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110510-32511/download"
-extraido: "2026-11-15"
-huella: "f3ef1aa7d8ba946b"
+extraido: "2026-12-28"
+huella: "fec806fd121f5a5e"
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 164-2011
@@ -193,7 +193,9 @@ Un lote piloto puede elaborarse para destinarlo a estudios de estabilidad o estu
 
 3.20.
 
-Período de validez tentativo: período establecido con carácter provisional no mayor a dos (2) años, estimado por proyección de datos provenientes de estudios acelerados de estabilidad, efectuados con el producto envasado en el sistema de envase-cierre utilizado para su 3.21.
+Período de validez tentativo: período establecido con carácter provisional no mayor a dos (2) años, estimado por proyección de datos provenientes de estudios acelerados de estabilidad, efectuados con el producto envasado en el sistema de envase-cierre utilizado para su comercialización. Este período de validez está sujeto a comprobación mediante estudios de estabilidad en condiciones controladas de almacenamiento. El período de validez tentativo es aplicable para productos farmacéuticos de nuevo desarrollo, para aquellos todavía no comercializados y los ya comercializados en el país para los cuales no existía el respaldo de estudios de estabilidad en condiciones controladas de almacenamiento.
+
+3.21.
 
 Principio o ingrediente activo: toda sustancia natural, sintética o semi-sintética, que tenga alguna actividad farmacológica y que se identifica por sus propiedades físicas, químicas o acciones biológicas, que no se presente en forma farmacéutica y que reúna condiciones para ser empleada como medicamento o ingrediente de un medicamento.
 
@@ -223,17 +225,17 @@ REGLAMENTO TÉCNICO CENTROAMERICANO RTCA 11.01.04:10
 
 Se aplica para el registro de un medicamento o modificaciones a las condiciones de registro; se deben llevar a cabo en tres lotes piloto o tres lotes de producción o su combinación con la formulación y el material de empaque / envase primario sometido a registro.
 
-CONDICIONES PARA REALIZAR ESTUDIOS DE ESTABILIDAD DE LOS MEDICAMENTOS QUE NO REQUIEREN REFRIGERACIÓN NI CONGELACIÓN TIEMPO 6 MESES (180 DÍAS) CONDICIONES DE ALMACENAMIENTO 40° C ± 2° C con 75 % ± 5 % de humedad relativa para formas farmacéuticas sólidas Inicial 90 días 180 días 40° C ± 2° C para formas farmacéuticas líquidas y semisólidas Inicial 90 días 180 días Notas:
+CONDICIONES PARA REALIZAR ESTUDIOS DE ESTABILIDAD DE LOS MEDICAMENTOS QUE NO REQUIEREN REFRIGERACIÓN NI CONGELACIÓN TIEMPO 6 MESES (180 DÍAS) CONDICIONES DE ALMACENAMIENTO 40° C ± 2° C con 75 % ± 5 % de humedad relativa para formas farmacéuticas sólidas FRECUENCIA DE ANÁLISIS Inicial 90 días 180 días 40° C ± 2° C para formas farmacéuticas líquidas y semisólidas Inicial 90 días 180 días Notas:
 
 \1) También puede recomendarse el almacenamiento a temperaturas más altas, por ejemplo: 3 meses 45ºC – 50ºC y 75 % de Humedad Relativa para la zona IV.
 
 \2) Se acepta para objeto de este Reglamento Técnico, como mínimo (3 intervalos analíticos: Inicial, final y uno intermedio de los cuales éste último, puede presentarse a un tiempo menor o mayor de 90 días. Se aceptan también 4 ó más intervalos para apoyar el estudio.
 
-CONDICIONES PARA REALIZAR ESTUDIOS DE ESTABILIDAD DE LOS MEDICAMENTOS QUE REQUIEREN REFRIGERACIÓN PERÍODO MÍNIMO ANÁLISIS 25° C ± 2° C con 60% ± 5% de humedad relativa No menor de 6 meses El empaque primario de un medicamento con un principio activo fotosensible debe proporcionar protección a la luz y demostrar que el producto es estable. Para esto debe evaluar un lote conservado bajo condiciones de luz natural o luz artificial que simulen condiciones normales, durante 3 meses, con un análisis inicial y otro final. En el caso que el producto lleve un empaque que lo proteja de la luz, se requerirá únicamente la presentación de documentación técnica que avale dicha protección.
+CONDICIONES PARA REALIZAR ESTUDIOS DE ESTABILIDAD DE LOS MEDICAMENTOS QUE REQUIEREN REFRIGERACIÓN PERÍODO MÍNIMO CONDICIONES DE ALMACENAMIENTO FRECUENCIA DE ANÁLISIS 25° C ± 2° C con 60% ± 5% de humedad relativa No menor de 6 meses El empaque primario de un medicamento con un principio activo fotosensible debe proporcionar protección a la luz y demostrar que el producto es estable. Para esto debe evaluar un lote conservado bajo condiciones de luz natural o luz artificial que simulen condiciones normales, durante 3 meses, con un análisis inicial y otro final. En el caso que el producto lleve un empaque que lo proteja de la luz, se requerirá únicamente la presentación de documentación técnica que avale dicha protección.
 
 Si el medicamento en estudio no cumple con los requisitos de tiempo, humedad o temperatura descritas en los numerales anteriores, deben realizar estudios de estabilidad a largo plazo bajo condiciones controladas y el tiempo en que se propone conservar o usar el producto, presentando resultados a tiempo inicial, a los 12 meses y el compromiso de presentar los resultados al finalizar los 2 años del estudio.
 
-Cuando en el curso de estudios acelerados se producen cambios significativos se deben efectuar otras pruebas en condiciones intermedias, por ejemplo 30 ºC ± 2 ºC y 60 % ± 5% de humedad relativa. En este caso, la solicitud inicial de registro farmacéutico incluirá datos de al menos 6 meses, provenientes de un estudio de un año.
+Inicial, 3 y 6 meses Cuando en el curso de estudios acelerados se producen cambios significativos se deben efectuar otras pruebas en condiciones intermedias, por ejemplo 30 ºC ± 2 ºC y 60 % ± 5% de humedad relativa. En este caso, la solicitud inicial de registro farmacéutico incluirá datos de al menos 6 meses, provenientes de un estudio de un año.
 
 Se permitirá presentar estudios de estabilidad, utilizando las técnicas de bracketing y matrixing con muestras de 3 lotes.
 
@@ -251,13 +253,17 @@ Notas:
 
 \2) En productos líquidos y semisólidos puede obviarse el requerimiento de la humedad relativa controlada, para la realización de este tipo de estudios.
 
-CONDICIONES PARA REALIZAR ESTUDIOS DE ESTABILIDAD EN MEDICAMENTOS QUE REQUIEREN REFRIGERACIÓN CONDICIONES DE ALMACENAMIENTO PERÍODO MÍNIMO FRECUENCIA DE ANÁLISIS 5° C ± 3° C Tiempo no menor de 12 meses CONDICIONES PARA REALIZAR ESTUDIOS DE ESTABILIDAD EN MEDICAMENTOS QUE REQUIEREN CONGELACIÓN CONDICIONES DE ALMACENAMIENTO PERÍODO MÍNIMO FRECUENCIA DE ANÁLISIS -20 °C ± 5°C Tiempo no menor de 12 meses intermedio y 12 meses 4.3 Modificaciones posteriores al registro Toda solicitud de modificación posterior al registro requiere la presentación de estudios de estabilidad, cuando se haya modificado uno o más de los siguientes puntos:
+CONDICIONES PARA REALIZAR ESTUDIOS DE ESTABILIDAD EN MEDICAMENTOS QUE REQUIEREN REFRIGERACIÓN CONDICIONES DE ALMACENAMIENTO PERÍODO MÍNIMO FRECUENCIA DE ANÁLISIS 5° C ± 3° C Tiempo no menor de 12 meses Tiempo Inicial, tiempo intermedio y 12 meses CONDICIONES PARA REALIZAR ESTUDIOS DE ESTABILIDAD EN MEDICAMENTOS QUE REQUIEREN CONGELACIÓN CONDICIONES DE ALMACENAMIENTO PERÍODO MÍNIMO FRECUENCIA DE ANÁLISIS -20 °C ± 5°C Tiempo no menor de 12 meses Tiempo Inicial, tiempo intermedio y 12 meses 4.3 Modificaciones posteriores al registro Toda solicitud de modificación posterior al registro requiere la presentación de estudios de estabilidad, cuando se haya modificado uno o más de los siguientes puntos:
 
 4.3.1 El material de empaque o envase primario.
 
 4.3.2 La fórmula en términos cualitativos y cuantitativos. No será necesario presentar estudios de estabilidad del producto con una nueva fórmula cualicuantitativa en el caso de modificaciones en las cantidades de excipiente(s) de un máximo de 10% con respecto al peso total de la fórmula (en el caso de líquidos puede ser tanto con respecto al peso como al volumen), siempre y cuando no se le agreguen nuevos excipientes al producto ni se suprima alguno que sea fundamentalmente necesario para su estabilidad, como preservantes, antioxidantes u otros.
 
-Nota 1. De acuerdo con las Buenas Prácticas de Manufactura, será responsabilidad del titular del medicamento el llevar a cabo estudios que demuestren que la estabilidad del 4.3.4 El sitio de manufactura:
+Nota 1. De acuerdo con las Buenas Prácticas de Manufactura, será responsabilidad del titular del medicamento el llevar a cabo estudios que demuestren que la estabilidad del producto no se ha alterado al cambiar un proveedor de materia prima o alguna característica física de presentación de la materia prima.
+
+4.3.3 El método de fabricación del producto.
+
+4.3.4 El sitio de manufactura:
 
 En el caso de un cambio en el sitio de manufactura, hacia una localización diferente de la original, como cambio de país o ciudad, deben realizarse nuevos estudios de estabilidad acelerados mínimo de dos lotes, por un período mínimo de tres meses con muestras del nuevo sitio de fabricación y con el compromiso de realizar el estudio de estabilidad en condiciones controladas de almacenamiento, por parte del titular o el fabricante y presentarlo ante la autoridad de salud competente. Se otorgará el mismo período de validez aprobado anteriormente al producto siempre y cuando los resultados sean satisfactorios.
 
@@ -377,7 +383,7 @@ c) Ensayo de disolución (cuando aplique), los resultados deben ser expresados e
 
 d) Si las concentraciones no son cuantificables, los resultados deben ser referidos a los límites de sensibilidad del método, expresados en función de la concentración estándar. Cuantificación de los productos de degradación, cuando existan especificaciones de límites.
 
-e) Los resultados de los estudios de desafío a los preservantes con el fin de demostrar que su actividad se mantiene al final de la vida útil de aquellos
+e) Los resultados de los estudios de desafío a los preservantes con el fin de demostrar que su actividad se mantiene al final de la vida útil de aquellos medicamentos en los cuales la concentración de preservante(s) es un parámetro crítico (p. Ej: colirios, inyectables de dosis múltiple).
 
 f) Los demás parámetros indicativos de la estabilidad física, química o microbiológica del producto (según la forma farmacéutica), relevantes a la estabilidad.
 

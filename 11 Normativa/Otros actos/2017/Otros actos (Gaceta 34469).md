@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34469 (2017-10-18)|La Gaceta 34
 paginas: "A. 1 - 20"
 sumario: "ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL; Certiﬁcación del Acuerdo No. 029"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171018-34469/download"
-extraido: "2026-11-15"
-huella: "52df66ccca44403c"
+extraido: "2026-12-28"
+huella: "d14a17835096b49e"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL; Certiﬁcación del Acuerdo No. 029
@@ -27,9 +27,7 @@ huella: "52df66ccca44403c"
 
 ## Texto
 
-Distrito Central certificación
-
-LA INFRASCRITA SECRETARIA MUNICIPAL DEL DISTRITO CENTRAL, CERTIFICA: EL ACUERDO No. 029 CONTENIDO EN EL ACTA No. 020 DE FECHA VEINTIUNO DE SEPTIEMBRE DEL AÑO DOS MIL DIECISIETE, EL CUAL LITERALMENTE DICE:
+Alcaldía Municipal del Distrito Central certificación LA INFRASCRITA SECRETARIA MUNICIPAL DEL DISTRITO CENTRAL, CERTIFICA: EL ACUERDO No. 029 CONTENIDO EN EL ACTA No. 020 DE FECHA VEINTIUNO DE SEPTIEMBRE DEL AÑO DOS MIL DIECISIETE, EL CUAL LITERALMENTE DICE:
 
 “ACUERDO No. 029.- CONSIDERANDO: Que la Corporación es la máxima autoridad dentro del término municipal y es el órgano deliberativo de la Alcaldía Municipal del Distrito Central, cuya finalidad principal es la administración del municipio y existe para lograr el bienestar de sus habitantes y cuenta entre sus atribuciones crear, reformar y derogar los instrumentos jurídicos locales de conformidad con la Ley de Municipalidades y su Reglamento General, así como emitir los reglamentos y manuales para el buen funcionamiento de la Municipalidad.
 

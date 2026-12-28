@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16)|La Gaceta 32
 paginas: "A. 10 - 20"
 sumario: "Acuerdo No. 003-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120316-32774/download"
-extraido: "2026-11-15"
-huella: "4a83816b540f9967"
+extraido: "2026-12-28"
+huella: "ef1ed1eae1477993"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 003-2012
@@ -93,7 +93,7 @@ ARTÍCULO 2.- Que todas las nóminas a presentarse deberán incluir el porcentaj
 
 ARTICULO 3.- Que la distribución de diputados de los ciento veintiocho (128) candidatos a Diputados Propietarios y Suplentes al Congreso Nacional de la República, queda distribuida de la siguiente forma:
 
-Código Departamento No. Diputados Suplentes 01 Atlántida 08 08 02 Colón 04 04 03 Comayagua 07 07 04 Copán 07 07 05 Cortés 20 20 06 Choluteca 09 09 07 El Paraíso 06 06 08 Francisco Morazán 23 23 09 Gracias a Dios 01 01 10 Intibucá 03 03 11 Islas de la Bahía 01 01 12 La Paz 03 03 13 Lempira 05 05 14 Ocotepeque 02 02 15 Olancho 07 07 16 Santa Bárbara 09 09 17 Valle 04 04 18 Yoro 09
+Código Departamento No. Diputados No. Diputados Suplentes 01 Atlántida 08 08 02 Colón 04 04 03 Comayagua 07 07 04 Copán 07 07 05 Cortés 20 20 06 Choluteca 09 09 07 El Paraíso 06 06 08 Francisco Morazán 23 23 09 Gracias a Dios 01 01 10 Intibucá 03 03 11 Islas de la Bahía 01 01 12 La Paz 03 03 13 Lempira 05 05 14 Ocotepeque 02 02 15 Olancho 07 07 16 Santa Bárbara 09 09 17 Valle 04 04 18 Yoro 09 09 Propietarios
 
 #### Artículo 4
 

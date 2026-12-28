@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37037 (2026-01-07)|La Gaceta 37
 paginas: "A. 1 - 5"
 sumario: "Acuerdos Institucionales Nos. ICF-113-2025, ICF-116-2025, ICF-117-2025, ICF-119-2025, ICF-120-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260107-37037/download"
-extraido: "2026-11-09"
-huella: "496e0046f4bc8511"
+extraido: "2026-12-28"
+huella: "bd97440873f1dfcb"
 ---
 <!-- portal:inicio -->
 # ACUERDO INSTITUCIONAL No. ICF-113-2025
@@ -75,7 +75,9 @@ WGS-84
 
 Municipio Depto.
 
-X Y Santa Rita de 1 Martínez 275218 1648582 Copan Copan 230 5.193893
+No.
+
+Nombre X Y Santa Rita de 1 Martínez 275218 1648582 Área (ha) Beneficiarias Copan Copan 230 5.193893
 
 SEGUNDO: El beneficio a las comunidades y a la población en general es un objetivo de la Ley Forestal, Áreas Protegidas y Vida Silvestre, a través de la declaratoria de microcuencas como zonas de protección forestal, ya que al protegerlas se les garantiza la captación, filtración y almacenamiento de agua, con un flujo constante y la calidad del recurso, mejorando la salud y las condiciones de vida de estas.
 

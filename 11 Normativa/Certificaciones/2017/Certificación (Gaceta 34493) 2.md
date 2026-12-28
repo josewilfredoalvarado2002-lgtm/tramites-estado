@@ -5,12 +5,12 @@ numero: "No consta en la fuente"
 titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34493
-gaceta_fecha: "2017-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34493 (2017-10-16)|La Gaceta 34493]]"
+gaceta_fecha: "2017-11-16"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34493 (2017-11-16)|La Gaceta 34493]]"
 paginas: "A. 4"
 sumario: "Certificación No. 1651-2017Certificación del Acuerdo No. 72-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171016-34493/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "97f78e592b558d0e"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "97f78e592b558d0e"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34493 (2017-10-16)\|La Gaceta 34493]] del 2017-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34493 (2017-11-16)\|La Gaceta 34493]] del 2017-11-16 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Certificación No. 1651-2017Certificación del Acuerdo No. 72-2017 |
 
@@ -43,7 +43,7 @@ RICARDO ALFREDO MONTES NÁJERA SECRETARIO GENERAL
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34493 del 2017-10-16, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171016-34493/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34493 del 2017-11-16, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171016-34493/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

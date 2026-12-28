@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35282 (2020-06-13)|La Gaceta 35
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200613-35282/download"
-extraido: "2026-11-14"
-huella: "28f13daeffe605b6"
+extraido: "2026-12-28"
+huella: "23df14424768e37e"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -37,7 +37,7 @@ CONSIDERANDO: Que los Secretarios de Estado son colaboradores del Presidente de 
 
 CONSIDERANDO: Que los citados funcionarios les corresponde el conocimiento y resolución de los asuntos competentes a su ramo, de conformidad con la Ley, pudiendo delegar en los Subsecretarios de Estado, Secretario General y Directores Generales, el ejercicio de atribuciones específicas.
 
-CONSIDERANDO: Que corresponde a los Secretarios de Estado emitir Acuerdos y Resoluciones en los asuntos de su competencia y en aquellos que les delegue el Presidente de Sección A Decretos y Acuerdos SECRETARÍA DE FINANZAS Acuerdo número: 220-2020 A. 1 - 2 SECRETARÍA DE DESARROLLO ECONÓMICO Acuerdo Ministeriale No. 056-2020, Acuerdo No. 058-2020 A. 3 - 4 A. 5 - 7 AVANCE A. 8 la República y que la firma de esos actos será autorizado por el Secretario General respectivo.
+CONSIDERANDO: Que corresponde a los Secretarios de Estado emitir Acuerdos y Resoluciones en los asuntos de su competencia y en aquellos que les delegue el Presidente de SUMARIO Sección A Decretos y Acuerdos SECRETARÍA DE FINANZAS Acuerdo número: 220-2020 A. 1 - 2 SECRETARÍA DE DESARROLLO ECONÓMICO Acuerdo Ministeriale No. 056-2020, Acuerdo No. 058-2020 A. 3 - 4 A. 5 - 7 AVANCE A. 8 la República y que la firma de esos actos será autorizado por el Secretario General respectivo.
 
 CONSIDERANDO: Que la delegación de funciones se entiende posible siempre y cuando se dirija de manera rauda, económica y eficiente a satisfacer el interés general y que, en definitiva, resulte en una simplificación de los procesos que se llevan a cabo en la Administración Pública.
 

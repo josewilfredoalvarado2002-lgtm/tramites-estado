@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "47-2011"
 titulo: "DECRETO No. 47-2011"
-emisor: "PODER LEGISLATIVO"
+emisor: "Poder Legislativo"
 gaceta_numero: 32533
 gaceta_fecha: "2011-06-04"
 gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32533 (2011-06-04)|La Gaceta 32533]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Nos.: 40-2011, 45-2011, 46-2011 y 47-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR YPOBLACIÓN: Acuerdos Nos.: GDO-025-2011, GDO-0262011, GDO-027-2011, GDO-028-2011, GDO029-2011, GDO-030-2011, GDO-031-2011 yGDO-032-2011 (S-B: 6, 7 y 8)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110604-32533/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "4341e93b62042b53"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "4341e93b62042b53"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 47-2011 |
-| Emisor | PODER LEGISLATIVO |
+| Emisor | Poder Legislativo |
 | Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32533 (2011-06-04)\|La Gaceta 32533]] del 2011-06-04 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 40-2011, 45-2011, 46-2011 y 47-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR YPOBLACIÓN: Acuerdos Nos.: GDO-025-2011, GDO-0262011, GDO-027-2011, GDO-028-2011, GDO029-2011, GDO-030-2011, GDO-031-2011 yGDO-032-2011 (S-B: 6, 7 y 8). |

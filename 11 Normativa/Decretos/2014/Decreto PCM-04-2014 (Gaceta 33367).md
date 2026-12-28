@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28)|La Gaceta 33
 paginas: "A. 117 - 119"
 sumario: "PODER EJECUTIVODECRETOS EJECUTIVOS NÚMEROS: PCM-02-2014, PCM-03-2014 y PCM-04-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140228-33367/download"
-extraido: "2026-11-15"
-huella: "68429aaad08e1354"
+extraido: "2026-12-28"
+huella: "2c9f67cf5cc02d9d"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO PCM-04-2014
@@ -46,6 +46,8 @@ DECRETA:
 ARTÍCULO 1.- Aprobar el Programa Presidencial de Empleo “Con Chamba Vivís Mejor”, el que consiste en proporcionar oportunidad de empleo al menos a 100,000 personas, y está orientado a dar un beneficio económico de la mitad del salario mínimo durante dos meses por concepto de capacitación para insertar al mercado laboral a población desempleada en riesgo de exclusión y vulnerabilidad social. A través del Programa se insertará a los beneficiarios o desempleados a oportunidades de empleo formal, gozando de salario mínimo vigente de acuerdo a Ley y seguridad social, mediante contrato escrito por tiempo indefinido registrado en el Servicio Nacional de Empleo de Honduras (SENAEH).
 
 Además, se podrá brindar formación en competencias blandas y habilidades para la vida por parte del Instituto Nacional de Formación Profesional (INFOP), a través de los Convenios con las gremiales empresariales con los que el Instituto tiene relación.
+
+Para este Programa la empresa se considera como elemento formador para el trabajo y las competencias laborales.
 
 Si al terminarse el periodo de prueba de cada joven contratado, ninguna de las partes (empleador o joven beneficiario) manifiesta su voluntad de dar por terminado el contrato de trabajo, se reconocerá en concepto de incentivo a la empresa por la continuidad de la contratación permanente de cada joven, la cantidad única de la mitad del salario mínimo promedio vigente al concluir los noventa días de trabajo o hará el pago proporcional al tiempo laborado por el joven contratado.
 

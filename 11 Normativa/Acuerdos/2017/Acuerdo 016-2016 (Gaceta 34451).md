@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34451 (2017-09-25)|La Gaceta 34
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Número 016-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170925-34451/download"
-extraido: "2026-11-15"
-huella: "8032dcf6592faf11"
+extraido: "2026-12-28"
+huella: "d08478775395f2ed"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo Número 016-2016.
@@ -27,7 +27,7 @@ huella: "8032dcf6592faf11"
 
 ## Texto
 
-y Vida Silvestre acuerdo número 016-2016 EL DIRECTOR EJECUTIVO DEL INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE REDEFINICION LIMITES REFUGIO DE VIDA SILVESTRE BARRAS CUERO Y SALADO
+Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre acuerdo número 016-2016 EL DIRECTOR EJECUTIVO DEL INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE REDEFINICION LIMITES REFUGIO DE VIDA SILVESTRE BARRAS CUERO Y SALADO
 
 CONSIDERANDO: Que el Estado de Honduras tiene derechos soberanos sobre sus recursos naturales y está plenamente interesado en el cumplimiento de los artículos 172 y 340 de la Constitución de la República.
 

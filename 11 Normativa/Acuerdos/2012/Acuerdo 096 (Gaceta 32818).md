@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32818 (2012-05-12)|La Gaceta 32
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 096."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120512-32818/download"
-extraido: "2026-11-15"
-huella: "2dc3d91f1326c2ee"
+extraido: "2026-12-28"
+huella: "219791bb5d2bf0fe"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 096
@@ -26,6 +26,22 @@ huella: "2dc3d91f1326c2ee"
 | Según el sumario de La Gaceta | Acuerdo No. 096. |
 
 ## Texto
+
+Tegucigalpa, M.D.C., 07 de marzo del 2012 EL SECRETARIO DE ESTADO EN EL DESPACHO DE SALUD
+
+CONSIDERANDO: Que el Congreso Nacional ha decretado el Programa Nacional de Salud denominado “Clínicas Médicas Móviles Escolares” a efecto de dar protección y conservación de la salud a los menores escolares de toda la República.
+
+CONSIDERANDO: Que para poder ejecutar integralmente el programa en referencia, se hace necesario el establecimiento de la normativa jurídica que regule, desarrolle y posibilite su implementación en una forma gradual y progresiva, tomando en consideración la disponibilidad, recursos y experiencia que se obtengan.
+
+CONSIDERANDO: Que es obligación del Estado velar por que se cumplan los objetivos tendientes a asegurar la protección de los derechos de la niñez, entre ellos el derecho a la salud.
+
+POR TANTO: El Secretario de Estado en el Despacho de Salud, en uso de las facultades que le confieren los artículos 116, 118 numeral 2) y 122 de la Ley General de la Administración Pública así como el Decreto Legislativo 257-2010 de fecha dos de diciembre del 2010,
+
+ACUERDA:
+
+Aprobar el “REGLAMENTO PARA LA
+
+EJECUCIÓN DEL PROGRAMA DE SALUD CLÍNICAS MÉDICAS MÓVILES ESCOLARES”.
 
 OBJETIVOS
 

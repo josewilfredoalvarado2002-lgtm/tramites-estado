@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33050 (2013-02-13)|La Gaceta 33
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130213-33050/download"
-extraido: "2026-11-15"
-huella: "eff3e77376a64829"
+extraido: "2026-12-28"
+huella: "48eb37146216a101"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 155-2012
@@ -37,7 +37,7 @@ CONSIDERANDO: Que en el Gran Acuerdo Nacional del 7 de febrero de 2012 firmado p
 
 CONSIDERANDO: Que es necesario que la Comisión Nacional de Bancos y Seguros (CNBS), ante la situación expuesta, emita una resolución, permitiendo al sistema financiero que modifique temporalmente las categorías de riesgo a las MIPYMES con las que refinancien sus créditos.
 
-CONSIDERANDO: Que es absolutamente necesario solventar los problemas estructurales que impiden a la MIPYMES tener acceso al crédito formal por falta de garantías, lo que se logra en gran medida fortaleciendo financieramente los patrimonios del Fondo de Garantía
+CONSIDERANDO: Que es absolutamente necesario solventar los problemas estructurales que impiden a la MIPYMES tener acceso al crédito formal por falta de garantías, lo que se logra en gran medida fortaleciendo financieramente los patrimonios del Fondo de Garantía para la Micro, Pequeña y Mediana Empresa y del Fondo Agropecuario de Garantía Recíproca, creados mediante la Ley del Sistema de Fondos de Garantía Recíproca para la Promoción de las MIPYMES, Vivienda Social y Educación Técnica - Profesional aprobado mediante Decreto Legislativo No. 205-2011 de fecha 15 de noviembre de 2011.
 
 CONSIDERANDO: Que es atribución del Congreso Nacional crear, decretar, interpretar, reformar o derogar la ley.
 

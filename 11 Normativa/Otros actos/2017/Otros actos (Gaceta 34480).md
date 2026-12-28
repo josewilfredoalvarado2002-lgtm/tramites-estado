@@ -5,13 +5,13 @@ numero: "No consta en la fuente"
 titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34480
-gaceta_fecha: "2017-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34480 (2017-10-01)|La Gaceta 34480]]"
+gaceta_fecha: "2017-11-01"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34480 (2017-11-01)|La Gaceta 34480]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171001-34480/download"
-extraido: "2026-11-15"
-huella: "def3ff455f475919"
+extraido: "2026-12-28"
+huella: "769a447aa166f4d2"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -21,13 +21,13 @@ huella: "def3ff455f475919"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34480 (2017-10-01)\|La Gaceta 34480]] del 2017-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34480 (2017-11-01)\|La Gaceta 34480]] del 2017-11-01 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
 
-DECRETO no. 67-2017
+Poder Legislativo DECRETO no. 67-2017
 
 EL CONGRESO NACIONAL,
 
@@ -36,8 +36,6 @@ CONSIDERANDO: Que la Federación Internacional de Fútbol Asociado (FIFA) en fec
 CONSIDERANDO: Que en esta misma fecha 12 de enero del 2016, la Federación Internacional de Fútbol Asociado (FIFA) nombró una Comisión Normalizadora con función interina con tres (3) mandatos de estricto cumplimiento: 1) Hacerse cargo de la administración, control y manejo del fútbol en Honduras; 2) Aprobar y homologar los nuevos estatutos de la Federación Nacional Autónoma de Fútbol de Honduras (FENAFUTH) a los estatutos modelos de la Federación Internacional de Fútbol Asociado (FIFA); y, 3) Convocar a elecciones y elegir al nuevo Comité Ejecutivo de la Federación Nacional Autónoma de Fútbol de Honduras (FENAFUTH) de acuerdo a los nuevos Estatutos aprobados.
 
 CONSIDERANDO: Que los nuevos Estatutos de la Federación Nacional Autónoma de Fútbol de Honduras (FENAFUTH), fueron analizados, discutidos, aprobados y homologados el 22 de octubre del 2016, por UNINAMIDAD en la realización del XIII CONGRESO EXTRAORDINARIO de autoridades de la Federación Nacional Autónoma de Fútbol de Honduras (FENAFUTH), los cuales constan de setenta y ocho (78) artículos.
-
-AVANCE
 
 CONSIDERANDO: Que la Federación Nacional Autónoma de Fútbol de Honduras (FENAFUTH), es una institución autónoma, con personería propia mediante Decreto No. 203-84 de fecha 29 de octubre de 1984 y 171-89 de fecha 7 de Noviembre de 1989, con sujeción a las leyes de Honduras, así mismo en su Artículo 7, se establece la forma en como deben integrarse los Congresos de la Federación Nacional Autónoma de Fútbol de Honduras (FENAFUTH).
 
@@ -213,7 +211,7 @@ Secretario de Estado en el Despacho de Coordinación General de Gobierno Acuerdo
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34480 del 2017-10-01, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171001-34480/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34480 del 2017-11-01, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171001-34480/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34781 (2018-10-30)|La Gaceta 34
 paginas: "A. 1 - 36"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181030-34781/download"
-extraido: "2026-11-15"
-huella: "979d1fcded3c8cb6"
+extraido: "2026-12-28"
+huella: "b77f3b4c445b436d"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Certificación
@@ -27,11 +27,13 @@ huella: "979d1fcded3c8cb6"
 
 ## Texto
 
-La Infrascrita Secretaria General de la Universidad Nacional El Acuerdo N° CU-O-155-10-2017 del Acta N° CU-O-009-10-2017, de la Sesión Ordinaria del Consejo Universitario, celebrada el viernes veintisiete de octubre de dos mil diecisiete, relativo a aprobar la Política Cultural de la UNAH 2017-2022, que literalmente dice:
+Universidad Nacional Autónoma de Honduras CERTIFICACIÓN La Infrascrita Secretaria General de la Universidad Nacional Autónoma de Honduras (UNAH), por este acto CERTIFICA:
+
+El Acuerdo N° CU-O-155-10-2017 del Acta N° CU-O-009-10-2017, de la Sesión Ordinaria del Consejo Universitario, celebrada el viernes veintisiete de octubre de dos mil diecisiete, relativo a aprobar la Política Cultural de la UNAH 2017-2022, que literalmente dice:
 
 “Certificación No. 010-2018. El Infrascrito Secretario del Consejo Universitario de la Universidad Nacional Autónoma de Honduras (UNAH), por este acto, CERTIFICA:
 
-El Acuerdo No.CU-O-155-10-2017, contenido en el Acta No.CU-O-009-10-2017 del 27 de octubre de 2017, que literalmente dice: “CIRCULAR. Oficio SCUNo.07-2018. 12 de enero del 2018. SEÑORES (AS) AUTORIDADES UNIVERSITARIAS, DECANOS (AS), DIRECTORES (AS) DE CENTROS REGIONALES U N I V E R S I TA RIOS, S E C R E TA RIOS ( A S ) DE FACULTADES Y CENTROS REGIONALES UNIVERSITARIOS, SED, COMISIONADO UNIVERSITARIO, COORDINADORES (AS) DE CARRERA, REPRESENTANTES ESTUDIANTILES, PRESENTE. Estimados (as) Señores (as): La Secretaría del Consejo Universitario de la Universidad Nacional Autónoma de Honduras, hace de su conocimiento, que en la Sesión Ordinaria celebrada el viernes veintisiete (27) de octubre de dos mil diecisiete, en Acta No.CU-O-009-10-2017 levantada al efecto, obra el ACUERDO No. CU-O-155-10-2017, que en su parte resolutiva dice:
+El Acuerdo No.CU-O-155-10-2017, contenido en el Acta No.CU-O-009-10-2017 del 27 de octubre de 2017, que literalmente dice: “CIRCULAR. Oficio SCUNo.07-2018. 12 de enero del 2018. SEÑORES (AS) AUTORIDADES UNIVERSITARIAS, DECANOS (AS), DIRECTORES (AS) DE CENTROS REGIONALES U N I V E R S I TA RIOS, SECRE TA RIOS ( A S ) DE FACULTADES Y CENTROS REGIONALES UNIVERSITARIOS, SED, COMISIONADO UNIVERSITARIO, COORDINADORES (AS) DE CARRERA, REPRESENTANTES ESTUDIANTILES, PRESENTE. Estimados (as) Señores (as): La Secretaría del Consejo Universitario de la Universidad Nacional Autónoma de Honduras, hace de su conocimiento, que en la Sesión Ordinaria celebrada el viernes veintisiete (27) de octubre de dos mil diecisiete, en Acta No.CU-O-009-10-2017 levantada al efecto, obra el ACUERDO No. CU-O-155-10-2017, que en su parte resolutiva dice:
 
 “ACUERDO No. CU-O-155-10-2017
 

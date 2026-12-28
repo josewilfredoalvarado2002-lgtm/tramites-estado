@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34367 (2017-06-17)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 262-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170617-34367/download"
-extraido: "2026-11-15"
-huella: "208380217b3f0371"
+extraido: "2026-12-28"
+huella: "0a4e1e91d71b5998"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo No. 262-2017
@@ -27,7 +27,7 @@ huella: "208380217b3f0371"
 
 ## Texto
 
-Acuerdo No. 262-2017 Tegucigalpa M.D.C., 24 de mayo de 2017 EL SECRETARIO DE ESTADO EN EL DESPACHO DE FINANZAS,
+Secretaría de Finanzas Acuerdo No. 262-2017 Tegucigalpa M.D.C., 24 de mayo de 2017 EL SECRETARIO DE ESTADO EN EL DESPACHO DE FINANZAS,
 
 CONSIDERANDO: Que el Artículo 247 de la Constitución de la República, establece que los Secretarios de Estado son colaboradores del Presidente de la República en la orientación, coordinación, dirección y supervisión de los órganos y entidades de la administración pública nacional, en el área de su competencia.
 

@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "159-2013"
 titulo: "DECRETO No. 159-2013"
-emisor: "PODER LEGISLATIVO"
+emisor: "Poder Legislativo"
 gaceta_numero: 33436
 gaceta_fecha: "2014-05-26"
 gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33436 (2014-05-26)|La Gaceta 33436]]"
 paginas: "A. 10 - 12"
 sumario: "Decretos Nos.: 13-2014, 318-2013, 281-,397- 2013 y 159-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140526-33436/download"
-extraido: "2026-11-15"
-huella: "05a040863236c11e"
+extraido: "2026-12-28"
+huella: "c2e5f10862f2b0ab"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 159-2013
@@ -20,14 +20,14 @@ huella: "05a040863236c11e"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 159-2013 |
-| Emisor | PODER LEGISLATIVO |
+| Emisor | Poder Legislativo |
 | Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33436 (2014-05-26)\|La Gaceta 33436]] del 2014-05-26 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos.: 13-2014, 318-2013, 281-,397- 2013 y 159-2013. |
 
 ## Texto
 
-Poder Legislativo El Congreso Nacional,
+El Congreso Nacional,
 
 CONSIDERANDO: Que para que los Gobiernos Municipales puedan obtener préstamos por financiamientos internos y externos que trasciendan al período de ejercicio de las autoridades electas, se requiere la aprobación del Congreso Nacional, a efecto de asegurarse que los niveles de endeudamiento se mantengan de manera apropiada.
 

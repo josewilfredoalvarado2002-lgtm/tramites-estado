@@ -5,13 +5,13 @@ numero: "No consta en la fuente"
 titulo: "Según el sumario de La Gaceta: Acuerdo 0173"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34608
-gaceta_fecha: "2018-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34608 (2018-04-09)|La Gaceta 34608]]"
+gaceta_fecha: "2018-04-05"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34608 (2018-04-05)|La Gaceta 34608]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 0173"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180409-34608/download"
-extraido: "2026-11-15"
-huella: "cab2d3924effd9c0"
+extraido: "2026-12-28"
+huella: "1720f70d38be1c5d"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo 0173
@@ -21,13 +21,13 @@ huella: "cab2d3924effd9c0"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34608 (2018-04-09)\|La Gaceta 34608]] del 2018-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34608 (2018-04-05)\|La Gaceta 34608]] del 2018-04-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo 0173 |
 
 ## Texto
 
-Públicos
+Secretaría de Infraestructura y Servicios Públicos
 
 ACUERDO 0173
 
@@ -93,7 +93,7 @@ La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus client
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34608 del 2018-04-09, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20180409-34608/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34608 del 2018-04-05, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20180409-34608/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

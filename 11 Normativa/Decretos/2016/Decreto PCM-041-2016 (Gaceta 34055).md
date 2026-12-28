@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34055 (2016-06-09)|La Gaceta 34
 paginas: "A. 1 - 9"
 sumario: "Decreto Ejecutivo Número PCM- 041-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160609-34055/download"
-extraido: "2026-11-15"
-huella: "1ffdc0de00b335f1"
+extraido: "2026-12-28"
+huella: "c3cfb5f164b1019a"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM- 041-2016
@@ -27,7 +27,13 @@ huella: "1ffdc0de00b335f1"
 
 ## Texto
 
-en su Artículo No. 1 se reforma el Artículo 29 de la Ley General de la Administración Pública, estableciéndose en el numeral 13 que la Secretaría de Estado en los Despachos de Obras Públicas, Transporte, Vivienda y Servicios Públicos, ahora Secretaría de Estado en los Despachos de Infraestructura y Servicios Públicos (INSEP), tiene competencias fundamentales, en lo concerniente a la formulación, coordinación, ejecución y evaluación de las políticas relacionadas con la vivienda, las obras de infraestructura pública, el sistema vial, urbanístico y del transporte, los asuntos concernientes a las empresas públicas, así como el régimen concesionario de obras públicas.
+EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA EN CONSEJO DE SECRETARIOS DE ESTADO
+
+CONSIDERANDO (1): Que de conformidad al Artículo 245 de la Constitución de la República de Honduras, corresponde al Presidente Constitucional de la República la Administración General del Estado, siendo entre otras sus atribuciones la de emitir Acuerdos, Decretos y expedir Reglamentos y Resoluciones conforme a la Ley.
+
+CONSIDERANDO (2): Que de conformidad al Artículo 11 de la Ley General de la Administración Pública, el Presidente de la República, tiene a su cargo la Suprema Dirección y Coordinación de la Administración Pública Centralizada y Descentralizada.- El Presidente de la República en el ejercicio de sus funciones, podrá actuar por sí o en Consejos de Ministros.
+
+CONSIDERANDO (3) : Que mediante Decreto Legislativo No. 266-2013 publicado en el Diario Oficial “La Gaceta”, en fecha veintitrés (23) de enero del dos mil catorce (2014) en su edición No. 33,336, se crea La Ley para Optimizar la Administración Pública, mejorar los Servicios a la Ciudadanía y Fortalecimiento de la Transparencia en el Gobierno, en la cual en su Artículo No. 1 se reforma el Artículo 29 de la Ley General de la Administración Pública, estableciéndose en el numeral 13 que la Secretaría de Estado en los Despachos de Obras Públicas, Transporte, Vivienda y Servicios Públicos, ahora Secretaría de Estado en los Despachos de Infraestructura y Servicios Públicos (INSEP), tiene competencias fundamentales, en lo concerniente a la formulación, coordinación, ejecución y evaluación de las políticas relacionadas con la vivienda, las obras de infraestructura pública, el sistema vial, urbanístico y del transporte, los asuntos concernientes a las empresas públicas, así como el régimen concesionario de obras públicas.
 
 CONSIDERANDO (4): Que de conformidad con lo previsto en el artículo 13 atribución 1 de la Ley de Promoción de la Alianza Público Privada, corresponde a la Comisión para la Promoción de la Alianza Público Privada (COALIANZA), de forma exclusiva la gestión de los procesos de contratación que permitan la participación público-privada en la ejecución, desarrollo y administración de obras y servicios públicos de interés para el Estado.
 

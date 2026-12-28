@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22)|La Gaceta 32
 paginas: "A. 1 - 4"
 sumario: "Decretos Nos.: 17-2012, 20-2012,35-2012 y 55-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120522-32826/download"
-extraido: "2026-11-15"
-huella: "a0db4f67c48cdd17"
+extraido: "2026-12-28"
+huella: "078d0f00d1718cb9"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 17-2012
@@ -27,7 +27,13 @@ huella: "a0db4f67c48cdd17"
 
 ## Texto
 
-contratos y convenios que llevan involucrados exenciones, incentivos y concesiones fiscales celebrados por el Poder Ejecutivo.
+El Congreso Nacional,
+
+CONSIDERANDO: Que mediante Decreto No. 17-2010 de fecha 21 de Abril de 2010, en su Artículo No. 70 de la Ley de Fortalecimiento de los Ingresos Equidad Social y Racionalización del Gasto Público el Congreso Nacional de la República autoriza al Poder Ejecutivo para que suscriba los Convenios sobre los empréstitos que considere necesarios en virtud del estado de emergencia actual de las Finanzas Públicas, y que deban ser financiados en capital externo; aprobándose para tal efecto los proyectos de convenio correspondientes, sin perjuicio de su posterior ratificación por parte del Congreso Nacional una vez firmados los mismos por el Poder Ejecutivo y el Organismo de Crédito Externo de que se trate.
+
+CONSIDERANDO: Que el Contrato de Préstamo No. 1412P suscrito el 1 de Diciembre de 2011, entre el Fondo OPEC para el Desarrollo Internacional (OFID), en su condición de Prestamista y el Gobierno de la República de Honduras, en su condición de Prestatario del financiamiento hasta por un monto de Veinticinco Millones de Dólares de los Estados Unidos de América (US$ 25,000,000.00), fondos destinados a financiera la ejecución del “ Proyecto Rehabilitación de la Carretera del Corredor Agrícola”.
+
+CONSIDERANDO: Que de conformidad al Artículo 205, numerales 19, 30 y 36 de la Constitución de la República, corresponde al Congreso Nacional aprobar o improbar los contratos y convenios que llevan involucrados exenciones, incentivos y concesiones fiscales celebrados por el Poder Ejecutivo.
 
 POR TANTO,
 

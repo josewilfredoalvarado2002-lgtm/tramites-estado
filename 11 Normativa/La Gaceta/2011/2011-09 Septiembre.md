@@ -11,7 +11,7 @@ tipo: "normativa_mes"
 | 2011-09-30 | [[11 Normativa/La Gaceta/2011/La Gaceta 32633 (2011-09-30)\|La Gaceta 32633]] | 7 |
 | 2011-09-29 | [[11 Normativa/La Gaceta/2011/La Gaceta 32632 (2011-09-29)\|La Gaceta 32632]] | 3 |
 | 2011-09-28 | [[11 Normativa/La Gaceta/2011/La Gaceta 32631 (2011-09-28)\|La Gaceta 32631]] | 1 |
-| 2011-09-27 | [[11 Normativa/La Gaceta/2011/La Gaceta 32630 (2011-09-27)\|La Gaceta 32630]] | 4 |
+| 2011-09-27 | [[11 Normativa/La Gaceta/2011/La Gaceta 32630 (2011-09-27)\|La Gaceta 32630]] | 5 |
 | 2011-09-26 | [[11 Normativa/La Gaceta/2011/La Gaceta 32629 (2011-09-26)\|La Gaceta 32629]] | 6 |
 | 2011-09-24 | [[11 Normativa/La Gaceta/2011/La Gaceta 32628 (2011-09-24)\|La Gaceta 32628]] | 7 |
 | 2011-09-23 | [[11 Normativa/La Gaceta/2011/La Gaceta 32627 (2011-09-23)\|La Gaceta 32627]] | 2 |

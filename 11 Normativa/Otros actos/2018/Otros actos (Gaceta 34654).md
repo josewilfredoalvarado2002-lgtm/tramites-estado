@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34654 (2018-05-31)|La Gaceta 34
 paginas: "A. 1 - 11"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180531-34654/download"
-extraido: "2026-11-15"
-huella: "d51e9ee24f4cc2f8"
+extraido: "2026-12-28"
+huella: "61599896fa91ee13"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,7 +27,7 @@ huella: "d51e9ee24f4cc2f8"
 
 ## Texto
 
-Comayagua
+Alcaldía Municipal de Comayagua
 
 CORPORACIÓN MUNICIPAL DE COMAYAGUA
 

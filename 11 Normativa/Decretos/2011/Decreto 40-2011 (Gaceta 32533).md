@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32533 (2011-06-04)|La Gaceta 32
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 40-2011, 45-2011, 46-2011 y 47-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR YPOBLACIÓN: Acuerdos Nos.: GDO-025-2011, GDO-0262011, GDO-027-2011, GDO-028-2011, GDO029-2011, GDO-030-2011, GDO-031-2011 yGDO-032-2011 (S-B: 6, 7 y 8)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110604-32533/download"
-extraido: "2026-11-15"
-huella: "7bd649b0c4c39aad"
+extraido: "2026-12-28"
+huella: "94336764bbb324ce"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 40-2011
@@ -27,7 +27,51 @@ huella: "7bd649b0c4c39aad"
 
 ## Texto
 
-CAPACIDAD:
+El Congreso Nacional
+
+CONSIDERANDO: Que el municipio de Sulaco, ubicado en el departamento de Yoro, con una población de 13,292 habitantes y con escasos recursos económicos, por lo cual requiere de la ayuda del Gobierno para poder llevar a cabo proyectos que conlleven a su desarrollo.
+
+CONSIDERANDO: Que según el Artículo 205, numeral
+
+\1) de la Constitución de la República, corresponde al Congreso Nacional crear, decretar, interpretar, reformar y derogar las leyes.
+
+POR TANTO,
+
+DECRETA:
+
+#### Artículo 1
+
+ARTÍCULO 1.- Autorizar a la ALCALDÍA
+
+MUNICIPAL DE SULACO, DEPARTAMENTO DE
+
+YORO, a introducir al país libre de gravamen, impuesto sobre ventas, tasas, sobretasas, un vehículo que será utilizado por la Alcaldía antes referida, para el beneficio de su población, el cual tiene las características siguientes:
+
+VEHÍCULO:
+
+STOCK:
+
+CK1137
+
+MARCA:
+
+TOYOTA AÑO:
+
+2011
+
+TIPO:
+
+CK11-1AA PICK-UP HILUX 4X4 DSL DOBLE CABINA DLX MODELO:
+
+KUN25L-HRMDH CILINDRAJE: 2494 CC MOTOR:
+
+2KD-5176590
+
+SERIE:
+
+MROFR22G600579941 COLOR:
+
+AZUL METÁLICO CAPACIDAD:
 
 CINCO (5) PASAJEROS + 3/4 TONELADAS COMBUSTIBLE: DIESEL
 

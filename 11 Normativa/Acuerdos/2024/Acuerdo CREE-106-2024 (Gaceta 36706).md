@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36706 (2024-12-04)|La Gaceta 36
 paginas: "A. 1 - 18"
 sumario: "Acuerdo CREE-106-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241204-36706/download"
-extraido: "2026-11-14"
-huella: "a186bfea1ffa4805"
+extraido: "2026-12-28"
+huella: "d3c1a2b7e3f6a2e5"
 ---
 <!-- portal:inicio -->
 # ACUERDO CREE-106-2024
@@ -41,7 +41,7 @@ II.
 
 Que mediante Acuerdo CREE-23-2024 de fecha cuatro
 
-(04) de abril de dos mil veinticuatro (2024) la Comisión Reguladora de Energía Eléctrica (CREE) aprobó la ampliación de la consulta pública denominada “Norma AVANCE Técnica de Cogeneración y Modificaciones asociadas a los Costos Variables de Generación”.
+(04) de abril de dos mil veinticuatro (2024) la Comisión Reguladora de Energía Eléctrica (CREE) aprobó la ampliación de la consulta pública denominada “Norma Técnica de Cogeneración y Modificaciones asociadas a los Costos Variables de Generación”.
 
 III. Que la consulta pública relacionada en el apartado anterior tuvo como objeto someter ante los distintos actores del subsector eléctrico y de la ciudadanía en general, las propuestas regulatorias en materia de Cogeneración y modificaciones asociadas a los costos variables de generación, de manera específica:
 
@@ -125,19 +125,19 @@ Artículo 3. Definiciones. En adición a las definiciones establecidas en la Ley
 
 Son aquellas empresas generadoras que poseen equipos de cogeneración que producen de manera integrada, en un único proceso que mejora la eficiencia del uso de los recursos energéticos y dentro de un mismo predio como parte de su propia cadena de producción, electricidad y otras formas de energía útil para los procesos industriales de una empresa conectada en redes de media o alta tensión.
 
-Cogenerador sujeto a despacho del Operador del Sistema.
+Empresa Generadora con equipos de cogeneración o Cogenerador Cogenerador sujeto a despacho del Operador del Sistema.
 
-Cogenerador que por razones justificadas en forma técnica (presentadas por el Agente y aprobadas por el Operador del Sistema) no estará, total o parcialmente, sujeto al despacho del Operador del Sistema siempre y cuando no se afecte la seguridad del Sistema Interconectado Nacional (SIN). No obstante, para los efectos de la planificación operativa que realiza el Operador del Sistema, deberá declarar sus pronósticos de inyección a efectos de ser considerado dentro del Despacho Económico que realiza el Operador del Sistema.
+Cogenerador Gestionable Cogenerador que por razones justificadas en forma técnica (presentadas por el Agente y aprobadas por el Operador del Sistema) no estará, total o parcialmente, sujeto al despacho del Operador del Sistema siempre y cuando no se afecte la seguridad del Sistema Interconectado Nacional (SIN). No obstante, para los efectos de la planificación operativa que realiza el Operador del Sistema, deberá declarar sus pronósticos de inyección a efectos de ser considerado dentro del Despacho Económico que realiza el Operador del Sistema.
 
-Cantidad de combustible, dada en litros (L), kilogramos (kg) o british thermal units (BTU), requerida por una unidad de generación térmica para producir una unidad de energía eléctrica (kWh) funcionando a un determinado nivel de carga.
+Cogenerador No Gestionable Cantidad de combustible, dada en litros (L), kilogramos (kg) o british thermal units (BTU), requerida por una unidad de generación térmica para producir una unidad de energía eléctrica (kWh) funcionando a un determinado nivel de carga.
 
-Consumo de electricidad que una central cogeneradora requiere para la operación de sus equipos auxiliares, necesarios para la producción de energía eléctrica y los procesos industriales.
+Consumo Específico de Combustible Consumo de electricidad que una central cogeneradora requiere para la operación de sus equipos auxiliares, necesarios para la producción de energía eléctrica y los procesos industriales.
 
-Contrato Pre-existente Es un contrato de compra de capacidad y energía que la Empresa Nacional de Energía Eléctrica (ENEE) tenga a la entrada en vigencia de la Ley General de la Industria Eléctrica, cuyo tratamiento se establece en el Título XI “Disposiciones Transitorias”, literal B del artículo 28 de la LGIE.
+Consumo Propio del Cogenerador Contrato Pre-existente Es un contrato de compra de capacidad y energía que la Empresa Nacional de Energía Eléctrica (ENEE) tenga a la entrada en vigencia de la Ley General de la Industria Eléctrica, cuyo tratamiento se establece en el Título XI “Disposiciones Transitorias”, literal B del artículo 28 de la LGIE.
 
 Costo variable necesario para operar y mantener una unidad generadora, que depende del grado de carga de la unidad o central generadora.
 
-Despacho Económico Es la programación optimizada de las centrales o unidades generadoras y la importación regional, que resulta de minimizar los costos variables para suministrar la demanda eléctrica del SIN y la exportación, cumpliendo con las restricciones operativas de las centrales o unidades generadoras y las restricciones que imponen los Criterios de Calidad, Seguridad y Desempeño Mínimo (CCSDM).
+Costo Variable de Operación y Mantenimiento Despacho Económico Es la programación optimizada de las centrales o unidades generadoras y la importación regional, que resulta de minimizar los costos variables para suministrar la demanda eléctrica del SIN y la exportación, cumpliendo con las restricciones operativas de las centrales o unidades generadoras y las restricciones que imponen los Criterios de Calidad, Seguridad y Desempeño Mínimo (CCSDM).
 
 Operador del Sistema Entidad de capital público que forma parte de la estructura de la ENEE y que se reconoce como Centro Nacional de Despacho (CND), encargada de la operación del SIN y su coordinación con el Sistema Eléctrico Regional, y de la administración del Mercado Eléctrico Nacional (MEN) y su coordinación con el Mercado Eléctrico Regional (MER).
 

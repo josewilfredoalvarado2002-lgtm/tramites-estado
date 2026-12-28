@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34702 (2018-07-26)|La Gaceta 34
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180726-34702/download"
-extraido: "2026-11-15"
-huella: "c53af0640da2cbc0"
+extraido: "2026-12-28"
+huella: "4819200a218169e3"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,7 +27,7 @@ huella: "c53af0640da2cbc0"
 
 ## Texto
 
-Recursos Naturales, Ambiente y Minas (Mi Ambiente)
+Secretaría de Energía, Recursos Naturales, Ambiente y Minas (Mi Ambiente)
 
 ACUERDO INTERINSTITUCIONAL DE COOPERACIÓN Y COORDINACIÓN EN EL MARCO DE LA CREACIÓN DE LA MESA NACIONAL DE MONITOREO BIOLÓGICO (MNMB).
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36105 (2022-12-17)|La Gaceta 36
 paginas: "A. 1 - 20"
 sumario: "Acuerdos de Declaratoria Zona de Protección Forestal DE-DCHA-012-2022,DE-DCHA-027-2022, DE-DCHA-028-2022, DE-DCHA-029-2022, DE-DCHA-030-2022, DE-DCHA-031-2022, DE-DCHA-032-2022, DE-DCHA-033-2022, DE-DCHA-034-2022, DE-DCHA-035-2022, DE-DCHA-036-2022, DE-DCHA-037-2022, DE-DCHA-038-2022, DE-DCHA-039-2022, DE-DCHA-040-2022, DE-DCHA-041-2022, DE-DCHA-042-2022, DE-DCHA-043-2022, DE-DCHA-044-2022, DE-DCHA-046-2022,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221217-36105/download"
-extraido: "2026-11-14"
-huella: "0425505a062c454b"
+extraido: "2026-12-28"
+huella: "433ec8b1a8bb405a"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos de Declaratoria Zona de Protección Forestal DE-DCHA-012-2022,DE-DCHA-027-2022, DE-DCHA-028-2022, DE-DCHA-029-2022, DE-DCHA-030-2022, DE-DCHA-031-2022, DE-DCHA-032-2022, DE-DCHA-033-2022, DE-DCHA-034-2022, DE-DCHA-035-2022, DE-DCHA-036-2022, DE-DCHA-037-2022, DE-DCHA-038-2022, DE-DCHA-039-2022, DE-DCHA-040-2022, DE-DCHA-041-2022, DE-DCHA-042-2022, DE-DCHA-043-2022, DE-DCHA-044-2022, DE-DCHA-046-2022,
@@ -27,7 +27,7 @@ huella: "0425505a062c454b"
 
 ## Texto
 
-y Vida Silvestre ICF
+Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF
 
 ACUERDO DE DECLARATORIA ZONA DE PROTECCION FORESTAL DE-DCHA-012-2022
 

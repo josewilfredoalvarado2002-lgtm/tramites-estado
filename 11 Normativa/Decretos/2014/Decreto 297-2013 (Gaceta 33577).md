@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33577 (2014-11-10)|La Gaceta 33
 paginas: "A. 3 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141110-33577/download"
-extraido: "2026-11-15"
-huella: "5d6d2afec289233b"
+extraido: "2026-12-28"
+huella: "f37a936702c58f5f"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 297-2013
@@ -42,6 +42,8 @@ CONSIDERANDO: Que en el año 2002, en el marco de La Cumbre Mundial sobre Desarr
 CONSIDERANDO: Que el Artículo 7 de La Ley General del Ambiente, manda: Que el Estado adopte cuantas medidas sean necesarias para prevenir la contaminación del ambiente.
 
 CONSIDERANDO: Que de conformidad al Artículo 205 Atribución 1, de la Constitución de la Republica, corresponde al Congreso Nacional crear, decretar, interpretar, reformar y derogar las leyes.
+
+POR TANTO,
 
 DECRETA:
 

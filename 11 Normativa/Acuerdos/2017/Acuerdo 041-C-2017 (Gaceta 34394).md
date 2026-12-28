@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34394 (2017-07-19)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 041-C-2017, 044-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170719-34394/download"
-extraido: "2026-11-15"
-huella: "fd588145cb7a25be"
+extraido: "2026-12-28"
+huella: "0b8a42d4fbff4499"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo Ejecutivo Número 041-C-2017, 044-2017
@@ -27,7 +27,7 @@ huella: "fd588145cb7a25be"
 
 ## Texto
 
-República Acuerdo EJECUTIVO NÚMERO 041-C-2017 GASTOS DE REPRESENTACIÓN DEL CIUDADANO OLVIN ANÍBAL VILLALOBOS VELÁSQUEZ EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA,
+Presidencia de la República Acuerdo EJECUTIVO NÚMERO 041-C-2017 GASTOS DE REPRESENTACIÓN DEL CIUDADANO OLVIN ANÍBAL VILLALOBOS VELÁSQUEZ EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA,
 
 CONSIDERANDO: Que de conformidad con el Artículo 28 del Decreto Legislativo Número 171-2016, publicado en el Diario Oficial “La Gaceta” el 27 de diciembre de 2016, contentivo de las Disposiciones Generales del Presupuesto de Ingresos y Egresos de la República para el presente ejercicio fiscal, se establece que los Gastos de Representación dentro y fuera del país, son los montos que se determinan por gastos no liquidables, inherentes al ejercicio de sus funciones, los mismos son otorgados a los funcionarios acorde al cargo y sus responsabilidades y serán determinados por el Presidente de la República para la Administración Central y Desconcentrada o del órgano de Dirección Superior cuando se trate de la Administración Descentralizada. Estos gastos son distintos a los que se refiere el Reglamento de Viáticos y Otros Gastos de Viaje para Funcionarios y Empleados del Poder Ejecutivo.
 
@@ -115,11 +115,19 @@ Secretario de Estado Secretaría de la Presidencia Avance Próxima Edición Supl
 
 CENTROS DE DISTRIBUCIÓN:
 
-SAN PEDRO SULA
+SAN PEDRO SULA LA CEIBA CHOLUTECA
 
 Salida a Puerto Cortés, Centro Comercial, “Los Castaños”. Teléfono: 25519910.
 
-La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
+La Ceiba, Atlántida, barrio Solares Nuevos, Ave.
+
+Colón, edificio Pina, 2a. planta, Aptos. A-8 y A-9, Tel.: 443-4484 Choluteca, Choluteca, barrio La Esperanza, calle, barrio La Esperanza, calle, principal, costado Oeste, del Campo AGACH, Tel.: 782-0881 La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
+
+1. Suscripción por seis meses Lps. 1,000.00
+
+2. Suscripción por 1 año Lps. 2,000.00
+
+3. Servicio de consulta en línea.
 
 ## Fuente
 

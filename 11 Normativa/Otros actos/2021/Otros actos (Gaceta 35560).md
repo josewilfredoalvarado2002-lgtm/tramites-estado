@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35560 (2021-03-31)|La Gaceta 35
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 0156"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210331-35560/download"
-extraido: "2026-11-14"
-huella: "21665e0db7a08c41"
+extraido: "2026-12-28"
+huella: "0eb96ccf2a7f72ae"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo 0156
@@ -26,6 +26,10 @@ huella: "21665e0db7a08c41"
 | Según el sumario de La Gaceta | Acuerdo 0156 |
 
 ## Texto
+
+Secretaría de Infraestructura y Servicios Públicos
+
+ACUERDO 0156
 
 15 de febrero del 2021
 

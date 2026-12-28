@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36085 (2022-11-24)|La Gaceta 36
 paginas: "A. 1 - 4"
 sumario: "Acuerdo SETUR No. 012-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221124-36085/download"
-extraido: "2026-11-14"
-huella: "91f313e4c28e0cb2"
+extraido: "2026-12-28"
+huella: "8a7c6f85f7564bee"
 ---
 <!-- portal:inicio -->
 # ACUERDO SETUR No. 012-2022
@@ -27,7 +27,7 @@ huella: "91f313e4c28e0cb2"
 
 ## Texto
 
-CONSIDERANDO: Que mediante Decreto Ejecutivo de 2018, publicado en el Diario Oficial La Gaceta de fecha 10 de abril de 2018 se creó la Secretaría de Estado en el Despacho de Turismo.
+CONSIDERANDO: Que mediante Decreto Ejecutivo Número PCM 014-2018 de fecha veintidós (22) de marzo de 2018, publicado en el Diario Oficial La Gaceta de fecha 10 de abril de 2018 se creó la Secretaría de Estado en el Despacho de Turismo.
 
 CONSIDERANDO: Que mediante Acuerdo No. 32-2022 de fecha veintisiete (27) de enero del año mil veintidós (2022), se nombró a la Secretaria de Estado en el Despacho de Turismo la ciudadana YADIRA ESTHER GOMEZ CHAVARRIA.
 

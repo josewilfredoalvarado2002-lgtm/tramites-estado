@@ -8,14 +8,14 @@ tipo: "normativa_mes"
 
 | Fecha | Edición | Actos de la Sección A |
 | --- | --- | --- |
-| 2018-11-30 | [[11 Normativa/La Gaceta/2018/La Gaceta 347808 (2018-11-30)\|La Gaceta 347808]] | 5 |
-| 2018-11-29 | [[11 Normativa/La Gaceta/2018/La Gaceta 347807 (2018-11-29)\|La Gaceta 347807]] | 2 |
-| 2018-11-28 | [[11 Normativa/La Gaceta/2018/La Gaceta 347806 (2018-11-28)\|La Gaceta 347806]] | 5 |
-| 2018-11-27 | [[11 Normativa/La Gaceta/2018/La Gaceta 347805 (2018-11-27)\|La Gaceta 347805]] | 3 |
-| 2018-11-26 | [[11 Normativa/La Gaceta/2018/La Gaceta 347804 (2018-11-26)\|La Gaceta 347804]] | 2 |
-| 2018-11-24 | [[11 Normativa/La Gaceta/2018/La Gaceta 347803 (2018-11-24)\|La Gaceta 347803]] | 1 |
-| 2018-11-23 | [[11 Normativa/La Gaceta/2018/La Gaceta 347802 (2018-11-23)\|La Gaceta 347802]] | 7 |
-| 2018-11-22 | [[11 Normativa/La Gaceta/2018/La Gaceta 347801 (2018-11-22)\|La Gaceta 347801]] | 4 |
+| 2018-11-30 | [[11 Normativa/La Gaceta/2018/La Gaceta 34808 (2018-11-30)\|La Gaceta 34808]] | 5 |
+| 2018-11-29 | [[11 Normativa/La Gaceta/2018/La Gaceta 34807 (2018-11-29)\|La Gaceta 34807]] | 2 |
+| 2018-11-28 | [[11 Normativa/La Gaceta/2018/La Gaceta 34806 (2018-11-28)\|La Gaceta 34806]] | 5 |
+| 2018-11-27 | [[11 Normativa/La Gaceta/2018/La Gaceta 34805 (2018-11-27)\|La Gaceta 34805]] | 3 |
+| 2018-11-26 | [[11 Normativa/La Gaceta/2018/La Gaceta 34804 (2018-11-26)\|La Gaceta 34804]] | 2 |
+| 2018-11-24 | [[11 Normativa/La Gaceta/2018/La Gaceta 34803 (2018-11-24)\|La Gaceta 34803]] | 1 |
+| 2018-11-23 | [[11 Normativa/La Gaceta/2018/La Gaceta 34802 (2018-11-23)\|La Gaceta 34802]] | 7 |
+| 2018-11-22 | [[11 Normativa/La Gaceta/2018/La Gaceta 34801 (2018-11-22)\|La Gaceta 34801]] | 4 |
 | 2018-11-21 | [[11 Normativa/La Gaceta/2018/La Gaceta 34800 (2018-11-21)\|La Gaceta 34800]] | 1 |
 | 2018-11-20 | [[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20)\|La Gaceta 34799]] | 5 |
 | 2018-11-19 | [[11 Normativa/La Gaceta/2018/La Gaceta 34798 (2018-11-19)\|La Gaceta 34798]] | 2 |

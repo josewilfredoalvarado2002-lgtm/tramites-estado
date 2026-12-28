@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34568 (2018-02-14)|La Gaceta 34
 paginas: "A. 1 - 8"
 sumario: "Acuerdo 0166; Acuerdo Ejecutivo número 0049-SEP-2017; Acuerdo Ministerial No. 013-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180214-34568/download"
-extraido: "2026-11-15"
-huella: "f399328ac953cff3"
+extraido: "2026-12-28"
+huella: "fa1d4911250fc150"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo 0166; Acuerdo Ejecutivo número 0049-SEP-2017; Acuerdo Ministerial No. 013-2018
@@ -27,7 +27,7 @@ huella: "f399328ac953cff3"
 
 ## Texto
 
-Públicos Acuerdo No. 0166 24 de enero del 2018 EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS (INSEP) Y COORDINADOR DEL GABINETE SECTORIAL DE INFRAESTRUCTURA PRODUCTIVA, POR LEY
+Secretaría de Infraestructura y Servicios Públicos Acuerdo No. 0166 24 de enero del 2018 EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS (INSEP) Y COORDINADOR DEL GABINETE SECTORIAL DE INFRAESTRUCTURA PRODUCTIVA, POR LEY
 
 CONSIDERANDO: Que mediante Decreto Legislativo No. 58-2011, publicado en el Diario Oficial La Gaceta en fecha 13 de julio 2011, fue aprobada la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, la cual tiene por objeto simplificar y agilizar los procedimientos de ejecución de proyectos de infraestructura pública, con el propósito de generar empleo y lograr mayor crecimiento económico a través de la modernización de la infraestructura nacional, las normas y procedimientos establecidos en esta Ley serán aplicables a las unidads ejecutoras de la Administración Pública Centralizada y Descentralizada a cargo de proyectos de infraestructura pública de cualquier naturaleza.
 

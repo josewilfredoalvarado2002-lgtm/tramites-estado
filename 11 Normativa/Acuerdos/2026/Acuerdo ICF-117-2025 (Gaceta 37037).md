@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37037 (2026-01-07)|La Gaceta 37
 paginas: "A. 9 - 13"
 sumario: "Acuerdos Institucionales Nos. ICF-113-2025, ICF-116-2025, ICF-117-2025, ICF-119-2025, ICF-120-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260107-37037/download"
-extraido: "2026-11-09"
-huella: "d329faaee042dcf4"
+extraido: "2026-12-28"
+huella: "faa25e8038f6b4cc"
 ---
 <!-- portal:inicio -->
 # ACUERDO INSTITUCIONAL No. ICF-117-2025
@@ -75,7 +75,9 @@ WGS-84
 
 Municipio Depto.
 
-X Y 1 El León La 289330 1671271 El Paraiso Copan 630 27.36627
+No.
+
+Nombre X Y 1 El León La Área (ha) Beneficiarias 289330 1671271 El Paraiso Copan 630 27.36627 Sarroza
 
 SEGUNDO: El beneficio a las comunidades y a la población en general es un objetivo de la Ley Forestal, Áreas Protegidas y Vida Silvestre, a través de la declaratoria de microcuencas como zonas de protección forestal, ya que al protegerlas se les garantiza la captación, filtración y almacenamiento de agua, con un flujo constante y la calidad del recurso, mejorando la salud y las condiciones de vida de estás.
 

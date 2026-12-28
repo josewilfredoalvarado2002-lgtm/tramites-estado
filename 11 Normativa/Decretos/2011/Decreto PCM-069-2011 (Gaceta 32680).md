@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32680 (2011-11-28)|La Gaceta 32
 paginas: "A. 6 - 8"
 sumario: "Decretos Ejecutivos Nos.: PCM-058-2011, PCM-059-2011 y PCM-069-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111128-32680/download"
-extraido: "2026-11-15"
-huella: "cfef3abd9b4057ac"
+extraido: "2026-12-28"
+huella: "105b397a61f32f61"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-069-2011
@@ -39,7 +39,11 @@ CONSIDERANDO: Que según datos contables del Instituto Hondureño de Mercadeo Ag
 
 POR TANTO;
 
-En uso de sus atribuciones y en aplicación del Artículo 245 numeral 11 de la Constitución de la República; Artículos
+En uso de sus atribuciones y en aplicación del Artículo 245 numeral 11 de la Constitución de la República; Artículos 116 y 117 de la Ley General de la Administración Pública;
+
+Artículo 5 literal b), reformado de la Ley del Instituto Hondureño de Mercadeo Agrícola por el Decreto No. 31-92;
+
+Artículos 18, 20, 21 y 22 y demás aplicables del Reglamento de Comercialización de Productos Agrícolas y, el Decreto Ejecutivo Número PCM-067-2011 del dieciséis (16) de octubre del año dos mil once (2011).
 
 DECRETA:
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34347 (2017-05-25)|La Gaceta 34
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Ejecutivo No. 0001 DGAJT-C"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170525-34347/download"
-extraido: "2026-11-15"
-huella: "c5b4747844c4fda1"
+extraido: "2026-12-28"
+huella: "812f3c121994ca8e"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo Ejecutivo No. 0001 DGAJT-C
@@ -27,7 +27,7 @@ huella: "c5b4747844c4fda1"
 
 ## Texto
 
-Internacional ACUERDO EJECUTIVO No. 0001 DGAJT-C Tegucigalpa, M.D.C., 20 de marzo de 2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+Secretaría de Relaciones Exteriores y Cooperación Internacional ACUERDO EJECUTIVO No. 0001 DGAJT-C Tegucigalpa, M.D.C., 20 de marzo de 2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
 
 CONSIDERANDO: Que el artículo 15 de la Constitución de la República, estipula que: “Honduras hace suyos los principios y prácticas del derecho internacional que propenden a la solidaridad humana, al respeto de la autodeterminación de los pueblos, a la no intervención y al afianzamiento de la paz y la democracia universales”.
 
@@ -579,11 +579,19 @@ COMUNÍQUESE Y PUBLÍQUESE JORGE RAMON HERNANDEZ ALCERRO SECRETARIO DE ESTADO CO
 
 CENTROS DE DISTRIBUCIÓN:
 
-SAN PEDRO SULA
+SAN PEDRO SULA LA CEIBA CHOLUTECA
 
 Salida a Puerto Cortés, Centro Comercial, “Los Castaños”. Teléfono: 25519910.
 
-La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
+La Ceiba, Atlántida, barrio Solares Nuevos, Ave.
+
+Colón, edificio Pina, 2a. planta, Aptos. A-8 y A-9, Tel.: 443-4484 Choluteca, Choluteca, barrio La Esperanza, calle, barrio La Esperanza, calle, principal, costado Oeste, del Campo AGACH, Tel.: 782-0881 La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
+
+1. Suscripción por seis meses Lps. 1,000.00
+
+2. Suscripción por 1 año Lps. 2,000.00
+
+3. Servicio de consulta en línea.
 
 ## Fuente
 

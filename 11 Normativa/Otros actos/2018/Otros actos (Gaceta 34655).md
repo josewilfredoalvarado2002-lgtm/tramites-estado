@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34655 (2018-06-01)|La Gaceta 34
 paginas: "A. 1 - 8"
 sumario: "Acuerdos números 161-A, 547-A, 547-B, 547-C, 547-D, 547-E"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180601-34655/download"
-extraido: "2026-11-15"
-huella: "c89e92f419363211"
+extraido: "2026-12-28"
+huella: "54adac957e566e3d"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos números 161-A, 547-A, 547-B, 547-C, 547-D, 547-E
@@ -26,6 +26,8 @@ huella: "c89e92f419363211"
 | Según el sumario de La Gaceta | Acuerdos números 161-A, 547-A, 547-B, 547-C, 547-D, 547-E |
 
 ## Texto
+
+Secretaría de Finanzas
 
 ACUERDO NÚMERO: 161-A
 

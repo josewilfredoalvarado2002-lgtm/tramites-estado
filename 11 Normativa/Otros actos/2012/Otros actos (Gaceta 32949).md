@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32949 (2012-10-16)|La Gaceta 32
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121016-32949/download"
-extraido: "2026-11-15"
-huella: "33e8d62fdbc19852"
+extraido: "2026-12-28"
+huella: "42a1c4172477c9bb"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -26,6 +26,24 @@ huella: "33e8d62fdbc19852"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Secretaría de Educación
+
+ACUERDO NÚMERO 15,368-SE-2012
+
+04 de septiembre de 2012
+
+EL SECRETARIO DE ESTADO EN EL DESPACHO DE EDUCACIÓN
+
+CONSIDERANDO: Que la Secretaría de Estado en el Despacho de Educación tiene la obligación jurídica de contribuir al establecimiento de medidas tendientes a la protección de la salud de los y las escolares que asisten a las instituciones educativas del país y consumen alimentos que compran en casetas o tiendas ubicadas en el interior de sus centros educativos.
+
+CONSIDERANDO: Que es competencia de las autoridades educativas que en cada institución se controlen y vigilen las actividades y servicios relacionados con la comercialización de alimentos en los centros educativos para que los mismos ofrezcan las normas básicas de higiene y calidad.
+
+CONSIDERANDO: Que dentro de su misión se encuentra el compromiso de fomentar entre los prestadores de este servicio una cultura de prevención de la salud y la nutrición, que garantice el combate a la propagación de enfermedades tanto infecciosas como crónicas que tengan relación con la alimentación.
+
+CONSIDERANDO: Que es su responsabilidad vigilar y prevenir la salud de todas estas personas.
+
+CONSIDERANDO: Que de conformidad a lo establecido en nuestro ordenamiento jurídico se ha escuchado la opinión legal de la Unidad de Servicios Legales de esta Secretaría de Estado.
 
 POR TANTO:
 

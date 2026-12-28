@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "FGR-012-2017"
 titulo: "ACUERDO FGR-012-2017"
-emisor: "MINISTERIO PÚBLICO"
+emisor: "Ministerio Público"
 gaceta_numero: 34456
 gaceta_fecha: "2017-09-30"
 gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34456 (2017-09-30)|La Gaceta 34456]]"
 paginas: "A. 1 - 40"
 sumario: "Acuerdo FGR-012-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170930-34456/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "e7c9ae1b6c39e97a"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "e7c9ae1b6c39e97a"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | FGR-012-2017 |
-| Emisor | MINISTERIO PÚBLICO |
+| Emisor | Ministerio Público |
 | Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34456 (2017-09-30)\|La Gaceta 34456]] del 2017-09-30 |
 | Páginas | A. 1 - 40 |
 | Según el sumario de La Gaceta | Acuerdo FGR-012-2017 |

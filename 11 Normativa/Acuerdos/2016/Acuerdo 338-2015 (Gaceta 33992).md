@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "338-2015"
 titulo: "ACUERDO No. 338-2015"
-emisor: "Secretaría de Derechos Gobernación y Descentralización"
+emisor: "No consta en la fuente"
 gaceta_numero: 33992
 gaceta_fecha: "2016-03-23"
 gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33992 (2016-03-23)|La Gaceta 33992]]"
 paginas: "A. 10"
 sumario: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos. 163-A-2015, 302-2015, 302-A-2015, 303-2015, 304-A-2015, 309-D-2015 309-E-2015, 312-2015, 322-C-2015, 335-2015, 337-2015, 338-2015, 497-2015, 506-2015, 507-2015, 508-2015, 509-2015, 510-2015, 511-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160323-33992/download"
-extraido: "2026-11-15"
-huella: "1c19404cc78df19e"
+extraido: "2026-12-28"
+huella: "743969f33a63e4eb"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 338-2015
@@ -20,7 +20,7 @@ huella: "1c19404cc78df19e"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 338-2015 |
-| Emisor | Secretaría de Derechos Gobernación y Descentralización |
+| Emisor | No consta en la fuente |
 | Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33992 (2016-03-23)\|La Gaceta 33992]] del 2016-03-23 |
 | Páginas | A. 10 |
 | Según el sumario de La Gaceta | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos. 163-A-2015, 302-2015, 302-A-2015, 303-2015, 304-A-2015, 309-D-2015 309-E-2015, 312-2015, 322-C-2015, 335-2015, 337-2015, 338-2015, 497-2015, 506-2015, 507-2015, 508-2015, 509-2015, 510-2015, 511-2015. |
@@ -39,7 +39,7 @@ SEGUNDO: El presente Acuerdo es efectivo a partir del 09 de junio al 08 de dicie
 
 COMUNÍQUESE:
 
-RIGOBERTO CHANG CASTILLO SECRETARIO DE ESTADO RICARDO ALFREDO MONTES NÁJERA SECRETARIO GENERAL Gobernación y Descentralización
+RIGOBERTO CHANG CASTILLO SECRETARIO DE ESTADO RICARDO ALFREDO MONTES NÁJERA SECRETARIO GENERAL Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización
 
 ## Fuente
 

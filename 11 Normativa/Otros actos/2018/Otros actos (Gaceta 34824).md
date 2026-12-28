@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34824 (2018-12-19)|La Gaceta 34
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181219-34824/download"
-extraido: "2026-11-15"
-huella: "2c2041223bf29087"
+extraido: "2026-12-28"
+huella: "ce6f5eb6054b9fb3"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -26,6 +26,8 @@ huella: "2c2041223bf29087"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Instituto de la Propiedad
 
 CERTIFICACIÓN
 

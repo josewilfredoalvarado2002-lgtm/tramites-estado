@@ -5,12 +5,12 @@ numero: "385-2017"
 titulo: "ACUERDO No. 385-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34504
-gaceta_fecha: "2017-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34504 (2017-10-29)|La Gaceta 34504]]"
+gaceta_fecha: "2017-11-29"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34504 (2017-11-29)|La Gaceta 34504]]"
 paginas: "A. 11 - 16"
 sumario: "Acuerdos Nos. 383-2017, 384-2017, 385-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171029-34504/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "7641e1cc677f5ec0"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "7641e1cc677f5ec0"
 | Tipo de acto | Acuerdo |
 | Número | 385-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34504 (2017-10-29)\|La Gaceta 34504]] del 2017-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34504 (2017-11-29)\|La Gaceta 34504]] del 2017-11-29 |
 | Páginas | A. 11 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 383-2017, 384-2017, 385-2017 |
 
@@ -125,7 +125,7 @@ La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus client
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34504 del 2017-10-29, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171029-34504/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34504 del 2017-11-29, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171029-34504/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

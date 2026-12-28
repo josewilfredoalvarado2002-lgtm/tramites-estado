@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32516 (2011-05-16)|La Gaceta 32
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 016-2011, 020-2011, 021-2011, 022-2011, 024-2011, 025-2011, 026-2011, 298-2011. 315-2011, 316-2011 y 321-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110516-32516/download"
-extraido: "2026-11-15"
-huella: "6ffac14fe2a6c535"
+extraido: "2026-12-28"
+huella: "3ddea4473fd4f9d3"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 025-2011
@@ -34,6 +34,8 @@ En uso de las facultades de que está investido, y en aplicación de los Artícu
 ACUERDA:
 
 PRIMERO: Nombrar a la ciudadana JEANNE SORAYA SIMÓN PINEDA, al puesto de DIRECTOR DE MODERNIZACIÓN, de la Secretaría de Estado en los Despachos de Industria y Comercio.
+
+SEGUNDO: La nombrada tomará posesión de su cargo inmediatamente después que preste la promesa de ley y presente su Declaración Jurada de Bienes ante el Tribunal Superior de Cuentas.
 
 TERCERO: El presente Acuerdo es efectivo a partir del primero de marzo del año dos mil once y deberá publicarse en el Diario Oficial “La Gaceta”.
 

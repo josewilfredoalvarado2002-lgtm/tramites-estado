@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32565 (2011-07-12)|La Gaceta 32
 paginas: "A. 1 - 4"
 sumario: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo Número 010-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110712-32565/download"
-extraido: "2026-11-15"
-huella: "f460ff124fc32ddf"
+extraido: "2026-12-28"
+huella: "6218806359490425"
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 010-2011
@@ -27,7 +27,15 @@ huella: "f460ff124fc32ddf"
 
 ## Texto
 
-programas de aprovechamiento, protección y de restauración en áreas forestales nacionales, privadas y ejidales.
+EL DIRECTOR EJECUTIVO DEL INSTITUTO NACIONAL DE CONSERVACION Y DESARROLLO FORESTAL, AREAS PROTEGIDAS Y VIDA SILVESTRE
+
+CONSIDERANDO: Que dentro de las atribuciones que le concede la ley se encuentra la de Administrar al Instituto de Conservación Forestal y ejercer la representación del mismo.
+
+CONSIDERANDO: Que el ICF es el encargado de diseñar, formular, coordinar, dar seguimiento, ejecutar y evaluar las políticas relacionadas con el Sector Forestal, Áreas Protegidas y Vida Silvestre.
+
+CONSIDERANDO: Que corresponde al ICF coordinar y ejecutar las políticas relacionadas con la protección de los recursos forestales, supervisar y evaluar el cumplimiento de los planes de manejo para la conservación de las zonas forestales, así como también ejecutar las actividades de control de incendios, plagas y enfermedades en áreas forestales.
+
+CONSIDERANDO: Que es mantener una base de datos actualizada a fin de coordinar y ejecutar eficazmente los programas de aprovechamiento, protección y de restauración en áreas forestales nacionales, privadas y ejidales.
 
 CONSIDERANDO: Que es necesaria y urgente una eficaz supervisión, control y seguimiento del manejo forestal en áreas con o sin manejo independientemente del tipo de tenencia del suelo forestal.
 

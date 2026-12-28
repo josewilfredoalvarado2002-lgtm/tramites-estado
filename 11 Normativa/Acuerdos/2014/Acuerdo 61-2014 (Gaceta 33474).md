@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "61-2014"
 titulo: "ACUERDO No. 61-2014"
-emisor: "Secretaría de Estado en Descentralización"
+emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33474
 gaceta_fecha: "2014-07-09"
 gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33474 (2014-07-09)|La Gaceta 33474]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Nos.: 80-2014 y 61-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140709-33474/download"
-extraido: "2026-11-15"
-huella: "4fcb41de1c5242d5"
+extraido: "2026-12-28"
+huella: "d7fce159e0e8d07b"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 61-2014
@@ -20,7 +20,7 @@ huella: "4fcb41de1c5242d5"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 61-2014 |
-| Emisor | Secretaría de Estado en Descentralización |
+| Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
 | Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33474 (2014-07-09)\|La Gaceta 33474]] del 2014-07-09 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 80-2014 y 61-2014. |
@@ -41,7 +41,7 @@ COMUNÍQUESE Y PUBLÍQUESE.
 
 Dado en la Ciudad de Tegucigalpa, M.D.C., a los once días del mes de febrero del año dos mil catorce.
 
-JUAN ORLANDO HERNÁNDEZ ALVARADO PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA RIGOBERTO CHANG CASTILLO SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN [3] Solicitud de registro de: MARCA DE FÁBRICA A.- TITULAR [4] Solicitante: LUIS ROBERTO ZERÓN ANGELI [4.1] Domicilio: COL. PRADO ALTO, 23 CALLE 9 y 10 AVE. CASA No. 879, S.O. SAN PEDRO SULA.
+JUAN ORLANDO HERNÁNDEZ ALVARADO PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA RIGOBERTO CHANG CASTILLO SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN [1] Solicitud: 2014-017888 [2] Fecha de presentación: 21/05/2014 [3] Solicitud de registro de: MARCA DE FÁBRICA A.- TITULAR [4] Solicitante: LUIS ROBERTO ZERÓN ANGELI [4.1] Domicilio: COL. PRADO ALTO, 23 CALLE 9 y 10 AVE. CASA No. 879, S.O. SAN PEDRO SULA.
 
 [4.2] Organizada bajo las leyes de: HONDURAS B.- REGISTRO EXTRANJERO [5] Registro básico: NO TIENE OTROS REGISTROS C.- ESPECIFICACIONES DE LA DENOMINACIÓN [6] Denominación y [6.1] Distintivo: PELICANO Y DISEÑO [7] Clase Internacional: 16 [8] Protege y distingue:
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33384 (2014-03-20)|La Gaceta 33
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos.: 355-2013, 399-13, 430-13, A-900-13 y 1459-12."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140320-33384/download"
-extraido: "2026-11-15"
-huella: "641b37de3f47c9bc"
+extraido: "2026-12-28"
+huella: "8cec6a980e711a26"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 355-2013
@@ -27,7 +27,13 @@ huella: "641b37de3f47c9bc"
 
 ## Texto
 
-incrementar los rendimientos productivos de las zonas, mejorar la seguridad alimentaria, crear una cadena de comercialización y valor agregado para los productos y subproductos, fortalecer los Acuerdos de VEDA para las especies en peligro de extinción consensuado con las Asociaciones de Pescadores Artesanales, así como la rehabilitación y mejora de las vías de acceso para fomentar la producción pesquera en las zonas costeras del Golfo de Fonseca.
+Tegucigalpa, M.D.C., 24 de junio, 2013.
+
+EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+
+CONSIDERANDO: Que dentro del Sistema Económico regulado por nuestra Constitución, corresponde al Estado promover el desarrollo económico y social, con la participación de los Poderes del Estado y las organizaciones políticas económicas y sociales, debidamente representadas; y que la actividad agropecuaria, pesquera y acuícola, representa un patrimonio nacional y fuente generadora de alimentos, empleo e ingresos para las familias en el área rural de nuestro país y de la cual se sustenta una proporción importante de la población nacional; además de contribuir en alto grado a la generación de divisas con las exportaciones que se realizan continuamente.
+
+CONSIDERANDO: Que producto de toda la problemática del sector pesquero en la zona sur del país, los Pescadores Artesanales de los Municipios Costeros del Golfo de Fonseca, han solicitado al Gobierno de Honduras, crear un fondo, al cual puedan tener acceso mediante financiamiento crediticio que les brinde alternativas que conlleven a la generación de ingresos económicos, facilitación de ciencia y tecnología para incrementar los rendimientos productivos de las zonas, mejorar la seguridad alimentaria, crear una cadena de comercialización y valor agregado para los productos y subproductos, fortalecer los Acuerdos de VEDA para las especies en peligro de extinción consensuado con las Asociaciones de Pescadores Artesanales, así como la rehabilitación y mejora de las vías de acceso para fomentar la producción pesquera en las zonas costeras del Golfo de Fonseca.
 
 CONSIDERANDO: Que para efecto de apoyar a las Asociaciones y/u Organizaciones de Pescadores Artesanales del Golfo de Fonseca, se requiere la constitución de un Fideicomiso entre la Secretaría de Estado en el Despacho de Finanzas, la Secretaría de Estado en los Despachos de Agricultura y Ganadería
 

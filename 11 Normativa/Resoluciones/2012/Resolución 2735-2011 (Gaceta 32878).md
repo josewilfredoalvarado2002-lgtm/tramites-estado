@@ -2,30 +2,48 @@
 tipo: "norma"
 tipo_acto: "Resolución"
 numero: "2735-2011"
-titulo: "Según el sumario de La Gaceta: Resolución No. 2735-2011."
-emisor: "SECRETARÍA DE GOBERNACIÓN Y JUSTICIA"
+titulo: "RESOLUCIÓN No. 2735-2011"
+emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 32878
 gaceta_fecha: "2012-07-21"
 gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32878 (2012-07-21)|La Gaceta 32878]]"
 paginas: "A. 1 - 4"
 sumario: "Resolución No. 2735-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120721-32878/download"
-extraido: "2026-11-15"
-huella: "57028f7193d3e97e"
+extraido: "2026-12-28"
+huella: "86586e7870251d13"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Resolución No. 2735-2011.
+# RESOLUCIÓN No. 2735-2011
 
 | Dato | Valor |
 | --- | --- |
 | Tipo de acto | Resolución |
 | Número | 2735-2011 |
-| Emisor | SECRETARÍA DE GOBERNACIÓN Y JUSTICIA |
+| Emisor | Secretaría de Gobernación y Justicia |
 | Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32878 (2012-07-21)\|La Gaceta 32878]] del 2012-07-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Resolución No. 2735-2011. |
 
 ## Texto
+
+El infrascrito, Secretario General de la Secretaría de Estado en los Despachos del Interior y Población; CERTIFICA. La Resolución que literalmente dice: “RESOLUCIÓN No. 2735-2011.
+
+SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTE-
+
+RIOR Y POBLACIÓN. Tegucigalpa, municipio del Distrito Central, siete de diciembre de dos mil once.
+
+VISTA: Para resolver la solicitud presentada al Poder Ejecutivo, por medio de la Secretaría de Estado, con fecha veinte de octubre de dos mil once, misma que corre al Exp. No. PJ-20102011-1845, por el Abogado RIKI NELSON DUBÓN TURCIOS, en su carácter de Apoderado Legal de la JUNTA ADMINISTRADORA DE AGUA Y SANEAMIENTO DE LA COMUNIDAD DE NUEVA ESPERANZA, con domicilio en la comunidad de Nueva Esperanza, municipio de Teupasenti, departamento de El Paraíso, contraída a pedir el otorgamiento de la Personalidad Jurídica y aprobación de sus estatutos.
+
+RESULTA: Que el peticionario acompañó a su solicitud los documentos correspondientes.
+
+RESULTA: Que a la solicitud se le dio el trámite de Ley habiéndose mandado oír a la Unidad de Servicios Legales de esta Secretaría de Estado, quien emitió dictamen favorable No. U.S.L.
+
+4327-2011 de fecha 25 de noviembre de 2011.
+
+CONSIDERANDO: Que la JUNTA ADMINISTRADORA DE AGUA Y SANEAMIENTO DE LA COMUNIDAD DE NUEVA ESPERANZA, se crea como asociación civil de beneficio mutuo, cuyas disposiciones estatutarias no contrarían las leyes del país, el orden público, la moral y las buenas costumbres por lo que es procedente acceder a lo solicitado.
+
+CONSIDERANDO: Que el Presidente de la República emitió el Decreto Ejecutivo No. 002-2002 de fecha veintiocho de enero del año dos mil dos, por el que delega al Secretario de Estado en los Despachos de Gobernación y Justicia, competencia específica para la emisión de este acto administrativo de conformidad con los Artículos 16, 116, 119, 120 y 122 de la Ley General de la Administración Pública, Artículos.
 
 CONSIDERANDO: Que el Señor Secretario de Estado en los Despachos del Interior y Población, mediante Acuerdo Ministerial No. 4049-2011 de fecha 15 de noviembre de 2011, delegó en la ciudadana CARMEN ESPERANZA RIVERA PAGOAGA, Subsecretaria de Estado en el Despacho de Población y Participación Ciudadana, la facultad de firmar Resoluciones de Extranjería, trámites varios, Personalidad Jurídica y de Naturalización y Acuerdos dispensando la publicación de Edictos para Contraer Matrimonio Civil.
 

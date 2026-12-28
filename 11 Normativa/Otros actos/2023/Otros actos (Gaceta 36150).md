@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36150 (2023-02-08)|La Gaceta 36
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Número: 01-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230208-36150/download"
-extraido: "2026-11-14"
-huella: "b73eb31a6a82c117"
+extraido: "2026-12-28"
+huella: "03560b15546c9c3b"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo Número: 01-2022
@@ -27,9 +27,7 @@ huella: "b73eb31a6a82c117"
 
 ## Texto
 
-y Farmacodependencia
-
-IHADFA ACUERDO NÚMERO: 01-2022 LA JUNTA DIRECTIVA DEL INSTITUTO HONDUREÑO PARA LA PREVENCIÓN DEL ALCOHOLISMO, DROGADICCIÓN Y FARMACODEPENDENCIA (IHADFA).
+Instituto Hondureño para la Prevención del Alcoholismo, Drogadicción y Farmacodependencia IHADFA ACUERDO NÚMERO: 01-2022 LA JUNTA DIRECTIVA DEL INSTITUTO HONDUREÑO PARA LA PREVENCIÓN DEL ALCOHOLISMO, DROGADICCIÓN Y FARMACODEPENDENCIA (IHADFA).
 
 CONSIDERANDO: Que la protección de la Salud es función del Estado.
 

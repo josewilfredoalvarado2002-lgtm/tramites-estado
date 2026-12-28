@@ -2,32 +2,36 @@
 tipo: "norma"
 tipo_acto: "Decreto"
 numero: "89-2013"
-titulo: "Según el sumario de La Gaceta: Decreto No. 89-2013"
-emisor: "PODER LEGISLATIVO"
+titulo: "DECRETO No. 89-2013"
+emisor: "Poder Legislativo"
 gaceta_numero: 33470
 gaceta_fecha: "2014-07-04"
 gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33470 (2014-07-04)|La Gaceta 33470]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 89-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140704-33470/download"
-extraido: "2026-11-15"
-huella: "1b6e53da2eae4de5"
+extraido: "2026-12-28"
+huella: "85261bb4ad58b333"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Decreto No. 89-2013
+# DECRETO No. 89-2013
 
 | Dato | Valor |
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 89-2013 |
-| Emisor | PODER LEGISLATIVO |
+| Emisor | Poder Legislativo |
 | Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33470 (2014-07-04)\|La Gaceta 33470]] del 2014-07-04 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 89-2013 |
 
 ## Texto
 
-que lleven exenciones, incentivos y concesiones fiscales o cualquier otro contrato que haya de producir o prolongar sus efectos al siguiente período de Gobierno de la República.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que de conformidad con el Artículo 213 de la Constitución de la República, el Poder Ejecutivo a través de la Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente, somete a la consideración del Pleno del Congreso Nacional, el CONTRATO DE OPERACIÓN PARA LA GENERACIÓN, TRANSMISIÓN Y COMERCIALIZACIÓN DE ENERGÍA ELÉCTRICA, ENTRE LA SECRETARÍA DE RECURSOS NATURALES Y AMBIENTE Y LA EMPRESA GENERADORA EL RETO, S.A. DE C.V., para operar el PROYECTO HIDROELÉCTRICO LOS LAURELES, ubicado en río Molombo u Omoa, en la aldea de Los Laureles, en el municipio de Omoa, departamento de Cortés.
+
+CONSIDERANDO: Que con fundamento del Artículo 205 atribución 19) de la Constitución de la República, corresponde a este Congreso Nacional, aprobar o improbar los Contratos que lleven exenciones, incentivos y concesiones fiscales o cualquier otro contrato que haya de producir o prolongar sus efectos al siguiente período de Gobierno de la República.
 
 POR TANTO,
 

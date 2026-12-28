@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34460 (2017-10-06)|La Gaceta 34
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo 011-2017.; Acuerdo s.d.n.no. 008-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171006-34460/download"
-extraido: "2026-11-15"
-huella: "880afb16391fc6b5"
+extraido: "2026-12-28"
+huella: "9e83e5a4d3ffe241"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo Ejecutivo 011-2017.; Acuerdo s.d.n.no. 008-2017.
@@ -27,9 +27,7 @@ huella: "880afb16391fc6b5"
 
 ## Texto
 
-acuerdo ejecutivo 011-2017
-
-EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA,
+Secretaría de Seguridad acuerdo ejecutivo 011-2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA,
 
 CONSIDERANDO: Que en el Cuadragésimo Quinto periodo ordinario de sesiones de la Asamblea General de la Organización de los Estados Americanos (OEA) Honduras aceptó ser sede de la “Sexta Reunión de Ministros en Materia de Seguridad Pública (MISPA-VI), comprometiéndose a proporcionar las instalaciones adecuadas y en consonancia con los estándares internacionales, trasporte local, personal, materiales, servicio operativos y logística y equipos que sean necesarios para la realización de la reunión a través de la Secretaría de Estado en el Despacho de Seguridad.
 

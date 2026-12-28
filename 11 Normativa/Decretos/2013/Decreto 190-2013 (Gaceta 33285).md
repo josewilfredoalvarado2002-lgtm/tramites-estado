@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33285 (2013-11-22)|La Gaceta 33
 paginas: "A. 1 - 3"
 sumario: "Decreta: Reformar los Artículos 1 y 4 del190-2013 Decreto Legislativo No. 63-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131122-33285/download"
-extraido: "2026-11-15"
-huella: "604a745b7f5a2afb"
+extraido: "2026-12-28"
+huella: "299b89337cf59632"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 190-2013
@@ -26,6 +26,18 @@ huella: "604a745b7f5a2afb"
 | Según el sumario de La Gaceta | Decreta: Reformar los Artículos 1 y 4 del190-2013 Decreto Legislativo No. 63-2013. |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que mediante Decreto Legislativo No. 99-2012, de fecha 20 de julio de 2012, publicado en el Diario Oficial La Gaceta en fecha 26 de septiembre de 2012, se aprobó el Contrato de Fideicomisos del Proyecto “Construcción Carretera El Obispo - Empalme con Carretera a La Esperanza;
+
+Rehabilitación San Miguelito - San Juan; Bacheo del Tramo San Juan- Gracias –Santa Rosa de Copán y Mantenimiento de la Carretera desde La Esperanza hasta Santa Rosa de Copán”.
+
+CONSIDERANDO: Que mediante Decreto Legislativo No. 63-2013, publicado en el Diario Oficial La Gaceta en fecha 04 de junio de 2013, se aprobó reformas al Decreto Legislativo No. 99-2012 del 20 de julio de 2012.
+
+CONSIDERANDO: Que es atribución del Congreso Nacional aprobar o improbar las contrataciones, incluyendo sus modificaciones que hayan de prolongar sus efectos al siguiente período de Gobierno.
+
+CONSIDERANDO: Que según el Artículo 205 atribución 1) de la Constitución de y la República, corresponde al Congreso Nacional crear, decretar, interpretar, reformar y derogar las leyes.
 
 POR TANTO,
 

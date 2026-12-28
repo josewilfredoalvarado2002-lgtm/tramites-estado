@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "066-SEDIS-2016"
 titulo: "ACUERDO EJECUTIVO No. 066-SEDIS-2016"
-emisor: "Instituto de Desarrollo Saneamiento"
+emisor: "Instituto de Desarrollo Comunitario, Agua y Saneamiento"
 gaceta_numero: 34176
 gaceta_fecha: "2016-11-02"
 gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34176 (2016-11-02)|La Gaceta 34176]]"
 paginas: "A. 31 - 32"
 sumario: "Acuerdo No. 46-2016; CUERPO DE BOMBEROS: Acuerdos Nos. CG/HBCBH/CR No. 001-2016CG/HBCBH/CR No. 002-2016, CG/HBCBH/CR No. 003-2016, CG/HBCBH/CR No.004-2016; PODER LEGISLATIVO: Decreto No. 60-2016; SECRETARÍA DE FINANZAS: Acuerdo No. 469-A-2016; INSTITUTO DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO: Acuerdo Ejecutivo No. 066-SEDIS-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161102-34176/download"
-extraido: "2026-11-15"
-huella: "7dbe3544b193c9bc"
+extraido: "2026-12-28"
+huella: "f92e5becb1db0778"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 066-SEDIS-2016
@@ -20,7 +20,7 @@ huella: "7dbe3544b193c9bc"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 066-SEDIS-2016 |
-| Emisor | Instituto de Desarrollo Saneamiento |
+| Emisor | Instituto de Desarrollo Comunitario, Agua y Saneamiento |
 | Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34176 (2016-11-02)\|La Gaceta 34176]] del 2016-11-02 |
 | Páginas | A. 31 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. 46-2016; CUERPO DE BOMBEROS: Acuerdos Nos. CG/HBCBH/CR No. 001-2016CG/HBCBH/CR No. 002-2016, CG/HBCBH/CR No. 003-2016, CG/HBCBH/CR No.004-2016; PODER LEGISLATIVO: Decreto No. 60-2016; SECRETARÍA DE FINANZAS: Acuerdo No. 469-A-2016; INSTITUTO DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO: Acuerdo Ejecutivo No. 066-SEDIS-2016 |
@@ -33,7 +33,7 @@ CONSIDERANDO: Que el Presidente de la República tiene a su cargo la Administrac
 
 CONSIDERANDO: Que es atribución del Presidente de la República, conforme al artículo 245 de la Constitución de la República administrar la hacienda pública, dictar medidas extraordinarias en materia económica y financiera cuando así lo requiera el interés nacional, dirigir la política económica y financiera del Estado, crear .y mantener los servicios públicos y tomar medidas necesarias para el buen funcionamiento de los mismos.
 
-CONSIDERANDO: Que mediante Decreto Ejecutivo número PCM 001-2014 se crea la nueva estructura de gobierno, implantando en el mismo, el Gabinete Sectorial de Desarrollo e Inclusión Social, el cual está integrado entre otras Saneamiento (IDECOAS).
+CONSIDERANDO: Que mediante Decreto Ejecutivo número PCM 001-2014 se crea la nueva estructura de gobierno, implantando en el mismo, el Gabinete Sectorial de Desarrollo e Inclusión Social, el cual está integrado entre otras instituciones, por el Instituto de Desarrollo Comunitario, Agua y Saneamiento (IDECOAS).
 
 CONSIDERANDO: Que mediante Decreto Ejecutivo número PCM 013-2014 se crea el Instituto de Desarrollo Comunitario, Agua y Saneamiento (IDECOAS), integrado por el Programa Nacional de Desarrollo Rural y Urbano Sostenible (PRONADERS), el Fondo Hondureño de Inversión Social (FHIS) y el Servicio Autónomo de Servicios y Alcantarillados (SANAA).
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34925 (2019-04-22)|La Gaceta 34
 paginas: "A. 3 - 8"
 sumario: "Acuerdo número 005-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190422-34925/download"
-extraido: "2026-11-15"
-huella: "e9e3a766787e42d3"
+extraido: "2026-12-28"
+huella: "e8c736e07c46eb55"
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 005-2019
@@ -35,7 +35,7 @@ CONSIDERANDO: Que la Ley de Propiedad (Decreto No. 82-2004) declara prioridad na
 
 CONSIDERANDO: Que la Ley de Reforma Agraria en su artículo 13 inciso d), dispone que los parques y bosques nacionales, las reservas forestales y las zonas protegidas y las superficies sujetas a procesos de reforestación, no se destinarán a la realización de la Reforma Agraria.
 
-CONSIDERANDO: Que el artículo 7 de la Ley Forestal, Áreas Protegidas y Vida Silvestre, establece que las áreas
+CONSIDERANDO: Que el artículo 7 de la Ley Forestal, Áreas Protegidas y Vida Silvestre, establece que las áreas forestales en ningún caso se consideran tierras incultas u ociosas y no podrán ser objeto de afectación o titulación con fines de Reforma Agraria.
 
 CONSIDERANDO: Que la Ley Forestal, Áreas Protegidas y Vida Silvestre, en su artículo 62 establece claramente:
 
@@ -53,7 +53,7 @@ CONSIDERANDO: Que es facultad del ICF, con el apoyo de otras dependencias del se
 
 POR TANTO
 
-La Dirección Ejecutiva del Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF), en uso de las facultades que la Ley le confiere y con fundamento en los artículos 103, 255, 340 y 341 la Constitución de la República; artículos 51 al 59, 109,
+La Dirección Ejecutiva del Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF), en uso de las facultades que la Ley le confiere y con fundamento en los artículos 103, 255, 340 y 341 la Constitución de la República; artículos 51 al 59, 109, 178 de la Ley Forestal, Áreas Protegidas y Vida Silvestre (Decreto No. 98-2007) y 102, 108, 109, 112 al 139 de su Reglamento (Acuerdo No. 031-2010); 70 y 71 de la Ley de Propiedad; 23, 24, 25, 26, 27 de la Ley de Procedimiento Administrativo.
 
 SEGUNDO: REQUERIR formalmente mediante este acto, a todas las personas naturales o jurídicas que pretendieren derechos de propiedad, así como a los ocupantes o poseedores a cualquier título de predios ubicados dentro de los límites del área arriba mencionada para que en el plazo de TRES
 

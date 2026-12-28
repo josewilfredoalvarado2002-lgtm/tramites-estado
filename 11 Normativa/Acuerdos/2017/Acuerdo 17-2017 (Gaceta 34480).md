@@ -5,12 +5,12 @@ numero: "17-2017"
 titulo: "ACUERDO No. 17-2017"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 34480
-gaceta_fecha: "2017-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34480 (2017-10-01)|La Gaceta 34480]]"
+gaceta_fecha: "2017-11-01"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34480 (2017-11-01)|La Gaceta 34480]]"
 paginas: "A. 13 - 16"
 sumario: "Decreto No. 67-2017; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo número 636-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdos Números 16-2017 y 17-2017; CONGRESO NACIONALFE DE ERRATA"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171001-34480/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "853950b056904429"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "853950b056904429"
 | Tipo de acto | Acuerdo |
 | Número | 17-2017 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34480 (2017-10-01)\|La Gaceta 34480]] del 2017-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34480 (2017-11-01)\|La Gaceta 34480]] del 2017-11-01 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 67-2017; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo número 636-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdos Números 16-2017 y 17-2017; CONGRESO NACIONALFE DE ERRATA |
 
@@ -125,7 +125,7 @@ La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus client
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34480 del 2017-10-01, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171001-34480/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34480 del 2017-11-01, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171001-34480/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

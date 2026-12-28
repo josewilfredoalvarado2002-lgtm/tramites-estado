@@ -19,7 +19,7 @@ tipo: "normativa_mes"
 | 2015-02-19 | [[11 Normativa/La Gaceta/2015/La Gaceta 33662 (2015-02-19)\|La Gaceta 33662]] | 1 |
 | 2015-02-18 | [[11 Normativa/La Gaceta/2015/La Gaceta 33661 (2015-02-18)\|La Gaceta 33661]] | 2 |
 | 2015-02-17 | [[11 Normativa/La Gaceta/2015/La Gaceta 33660 (2015-02-17)\|La Gaceta 33660]] | 2 |
-| 2015-02-16 | [[11 Normativa/La Gaceta/2015/La Gaceta 33659 (2015-02-16)\|La Gaceta 33659]] | 1 |
+| 2015-02-16 | [[11 Normativa/La Gaceta/2015/La Gaceta 33659 (2015-02-16)\|La Gaceta 33659]] | 2 |
 | 2015-02-14 | [[11 Normativa/La Gaceta/2015/La Gaceta 33658 (2015-02-14)\|La Gaceta 33658]] | 2 |
 | 2015-02-13 | [[11 Normativa/La Gaceta/2015/La Gaceta 33657 (2015-02-13)\|La Gaceta 33657]] | 2 |
 | 2015-02-12 | [[11 Normativa/La Gaceta/2015/La Gaceta 33656 (2015-02-12)\|La Gaceta 33656]] | 2 |

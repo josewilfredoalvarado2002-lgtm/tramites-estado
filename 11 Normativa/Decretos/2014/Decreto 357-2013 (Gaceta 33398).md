@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33398 (2014-04-05)|La Gaceta 33
 paginas: "A. 1 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140405-33398/download"
-extraido: "2026-11-15"
-huella: "ef0f773cd60469de"
+extraido: "2026-12-28"
+huella: "e0586f9d0cfd774c"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 357-2013
@@ -27,7 +27,15 @@ huella: "ef0f773cd60469de"
 
 ## Texto
 
-asegurando la perpetuidad de su funcionamiento y garantizando el otorgamiento de prestaciones dignas para todos sus participantes.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que la Constitución de la República garantiza el derecho que toda persona tiene a la seguridad de sus medios económicos de subsistencia en caso de incapacidad para trabajar u obtener trabajo retribuido.
+
+CONSIDERANDO: Que en el año de 1971 se emitió el Decreto No. 138 de fecha 7 de Abril de 1971, contentivo de la Ley de Jubilaciones y Pensiones de los Empleados y Funcionarios del Poder Ejecutivo, creándose el INJUPEMP para que mediante la percepción de los aportes patronales y cotizaciones individuales, la administración e inversión de sus recursos económicos, otorgue las prestaciones de invalidez, vejez y muerte a los participantes de El Instituto.
+
+CONSIDERANDO: Que los servidores públicos y sus patronos, y en su caso el mismo Estado, realizan las cotizaciones y aportes con el fin primordial de financiar las prestaciones que otorga el INJUPEMP, otorgando una cobertura previsional a los participantes que dejan de laborar por edad avanzada u otra causa que le obligue a retirarse del servicio activo.
+
+CONSIDERANDO: Que los estudios actuariales realizados por la Comisión Nacional de Bancos y Seguros (CNBS), como ente regulador, recomiendan que es necesaria y urgente una adecuación técnica a la Ley del INJUPEMP, para que se restablezca el equilibrio actuarial de El Instituto, asegurando la perpetuidad de su funcionamiento y garantizando el otorgamiento de prestaciones dignas para todos sus participantes.
 
 CONSIDERANDO: Que el 2 de noviembre de 2012, Honduras ratificó, ante la Organización Internacional del Trabajo (OIT), el Convenio 102 sobre normas mínimas de seguridad social, donde el Estado de Honduras se compromete a aplicar las disposiciones en el establecidas, a partir de noviembre de 2013, para garantizar un nivel mínimo de protección y seguridad social en materia de: asistencia médica; prestación monetaria de enfermedad; prestaciones de desempleo; prestaciones de vejez; prestaciones en caso de accidentes de trabajo y de enfermedades profesionales; prestaciones familiares; prestaciones de maternidad; prestaciones de invalidez; prestaciones de sobrevivientes, tanto en la ley como en la práctica y acepta el control internacional por los órganos de control de la OIT.
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33149 (2013-06-13)|La Gaceta 33
 paginas: "A. 1 - 12"
 sumario: "PODER LEGISLATIVO38-2011 Decreta: LEY MARCO DE POLÍTICASPÚBLICAS EN MATERIA SOCIAL."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130613-33149/download"
-extraido: "2026-11-15"
-huella: "e7b1aa1a36eea090"
+extraido: "2026-12-28"
+huella: "5ecf2b64766f8a77"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 38-2011
@@ -26,6 +26,18 @@ huella: "e7b1aa1a36eea090"
 | Según el sumario de La Gaceta | PODER LEGISLATIVO38-2011 Decreta: LEY MARCO DE POLÍTICASPÚBLICAS EN MATERIA SOCIAL. |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que conforme al Artículo 59 de la Constitución de la República, la persona humana es el fin supremo de la sociedad y del Estado.
+
+CONSIDERANDO: Que los derechos humanos son atributos de toda persona e inherentes a su dignidad, así como que el Estado está en el deber de respetar y garantizar.
+
+CONSIDERANDO: Que es impostergable y apremiante establecer un nuevo marco legal, institucional y de políticas públicas en materia social, en consonancia con los fines y objetivos de la Ley para el Establecimiento de una Visión de País y la Adopción de un Plan de Nación para Honduras.
+
+CONSIDERANDO: Que las condiciones de pobreza y pobreza extrema afectan a la mayoría de la población, especialmente a la localizada en las zonas rural y urbano marginal, por lo que se debe asegurarse que la inversión social contribuya efectivamente al fortalecimiento de los procesos de transformación social, por medio de la integración y la articulación de los mecanismos de participación social comunitaria, requiriendo que de igual manera, la organización tanto de la oferta institucional como de la demanda de la población en general, inclusive con la participación ciudadana, que garantice sostenibilidad local y nacional.
+
+CONSIDERANDO: Que mediante Decreto No. 193-2009 de fecha 11 de septiembre de 2009, se reformaron los
 
 Artículos 28 y 29 de la Ley General de la Administración Pública, creando la Secretaría de Estado en el Despacho de Desarrollo Social inclusive su competencia en materia social y reducción de la pobreza, siendo necesario crear el marco legal que regule las políticas públicas en materia social.
 

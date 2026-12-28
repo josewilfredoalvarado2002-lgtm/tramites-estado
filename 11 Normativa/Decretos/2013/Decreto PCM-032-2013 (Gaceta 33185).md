@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33185 (2013-07-25)|La Gaceta 33
 paginas: "A. 60 - 64"
 sumario: "Decreto Ejecutivo Número PCM-031-2013.Decreto Ejecutivo Número PCM-032-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130725-33185/download"
-extraido: "2026-11-15"
-huella: "ef4dea45a119189c"
+extraido: "2026-12-28"
+huella: "3bcf5d05b2fa6be4"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-032-2013
@@ -97,7 +97,7 @@ Responsable del manejo de estadísticas educativas, colaboración en recopilaci�
 
 Artículo 6.- La Unidad del Sistema Nacional de Información Educativa de Honduras (USINIEH) operará bajo el siguiente esquema organizativo u organigrama:
 
-Secretario(a) de Estado en el Despacho de Educación Otras Dependencias ---- Coordinación General de la USINIEH Coordinación de Programa Ampliando Horizontes Educación PROMESE Coordinación de ---- ---- Infotecnología Unidades Departamentales del SINIEH
+Secretario(a) de Estado en el Despacho de Educación Otras Dependencias ---- Coordinación General de de la Secretaría de la USINIEH Coordinación de Programa Ampliando Horizontes Educación PROMESE Coordinación de Coordinación de ---- ---- Infotecnología Unidades Departamentales del SINIEH
 
 #### Artículo 7
 

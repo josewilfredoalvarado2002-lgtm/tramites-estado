@@ -5,12 +5,12 @@ numero: "SAR-036-2017"
 titulo: "ACUERDO EJECUTIVO No. SAR-036-2017"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 34485
-gaceta_fecha: "2017-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34485 (2017-10-07)|La Gaceta 34485]]"
+gaceta_fecha: "2017-11-07"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34485 (2017-11-07)|La Gaceta 34485]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo No. 179-2017Acuerdo Ejecutivo No. SAR-036-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171007-34485/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "c217989aefa0fec1"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "c217989aefa0fec1"
 | Tipo de acto | Acuerdo |
 | Número | SAR-036-2017 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34485 (2017-10-07)\|La Gaceta 34485]] del 2017-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34485 (2017-11-07)\|La Gaceta 34485]] del 2017-11-07 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 179-2017Acuerdo Ejecutivo No. SAR-036-2017 |
 
@@ -85,7 +85,7 @@ MIRIAM ESTELA GUZMÁN BONILLA MINISTRA DIRECTORA DEL SERVICIO DE ADMINISTRACIÓN
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34485 del 2017-10-07, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171007-34485/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34485 del 2017-11-07, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171007-34485/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

@@ -114,7 +114,7 @@ def armar(ed, paginas, impresa, sin_texto, cfg, hoy, hechas):
         ruta = T.ruta_acto(ed, a, usadas)
         notas[ruta] = R.reparar_nota(T.nota_acto(ed, a, hoy), cfg.get("_voc", frozenset()))
         rutas.append(ruta)
-    ruta_ed = T.ruta_edicion(ed)
+    ruta_ed = T.ruta_edicion(ed, "pdf_de_otra" in reg)
     notas[ruta_ed] = R.reparar_nota(T.nota_edicion(ed, actos, rutas, resumen, hoy), frozenset())
     reg.update({"resultado": "ok", "version": VERSION, "notas": rutas, "ruta": ruta_ed, "actos": len(actos),
                 "paginas": len(paginas), "paginas_a": resumen["paginas_a"], "paginas_sin_texto": sin_texto, "extraido": hoy})

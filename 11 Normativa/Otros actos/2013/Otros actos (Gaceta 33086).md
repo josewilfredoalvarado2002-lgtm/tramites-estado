@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33086 (2013-03-27)|La Gaceta 33
 paginas: "A. 1 - 8"
 sumario: "Decreta: Ratificar el DECRETO No.237- 2012 de fecha 23 de enero de 2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130327-33086/download"
-extraido: "2026-11-15"
-huella: "d0c1a29ba6136991"
+extraido: "2026-12-28"
+huella: "deb33355b313843e"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Decreta: Ratificar el DECRETO No.237- 2012 de fecha 23 de enero de 2013.
@@ -29,7 +29,13 @@ huella: "d0c1a29ba6136991"
 
 Poder Legislativo
 
-DECRETO No. 10-2013 entre el precepto constitucional y el tratado continúe persistiendo, es necesario reformar el Artículo 17 de la Constitución en el mismo sentido para que ordene, de manera coetánea, la reforma de la norma constitucional afectada. CONSIDERANDO: Que la modernización del sistema de justicia requiere la inclusión de nuevas acciones o recursos de nuevo tipo, como lo es el de Hábeas Data cuya finalidad última es resguardar el honor, la imagen, la intimidad personal y familiar de toda persona por abusos en el manejo de datos o información violentan sus derechos fundamentales. CONSIDERANDO: Que por una parte no es lógico ni correcto que la garantía de Amparo invada la materia de la inconstitucionalidad de las leyes que la propia Constitución tiene regulada con acierto.
+DECRETO No. 10-2013 El Congreso Nacional,
+
+DECRETA:
+
+ARTÌCULO 1.- Ratificar el DECRETO No. 237-2012 de fecha 23 de enero de 2013, que literalmente dice:
+
+“DECRETO No. 237-2012.CONGRESO NACIONAL, CONSIDERANDO: Que la modernización y el fortalecimiento del Estado de Derecho demanda la adecuación de su Ley fundamental hacia una justicia constitucional real y efectiva. CONSIDERANDO: Que la Ley fundamental de la República tiene previsto en caso de haberse suscrito un Tratado Internacional y que éste afecte disposiciones constitucionales, que éste debe ser aprobado por el Congreso Nacional siguiendo el mismo procedimiento que rige la reforma de la Constitución, antes de ser ratificado por el Poder Ejecutivo. No obstante para evitar que el conflicto entre el precepto constitucional y el tratado continúe persistiendo, es necesario reformar el Artículo 17 de la Constitución en el mismo sentido para que ordene, de manera coetánea, la reforma de la norma constitucional afectada. CONSIDERANDO: Que la modernización del sistema de justicia requiere la inclusión de nuevas acciones o recursos de nuevo tipo, como lo es el de Hábeas Data cuya finalidad última es resguardar el honor, la imagen, la intimidad personal y familiar de toda persona por abusos en el manejo de datos o información violentan sus derechos fundamentales. CONSIDERANDO: Que por una parte no es lógico ni correcto que la garantía de Amparo invada la materia de la inconstitucionalidad de las leyes que la propia Constitución tiene regulada con acierto.
 
 CONSIDERANDO: Que desde el punto de vista técnico jurídico las sentencias firmes en materia civil deben tener un tiempo limitado para ser objeto de revisión. CONSIDERANDO: Que es producente reformar los artículos 309 numeral 3), 313 numeral
 

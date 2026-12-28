@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32574 (2011-07-22)|La Gaceta 32
 paginas: "A. 1 - 5"
 sumario: "PODER LEGISLATIVO112-2011 Decreta: Reformar el Artículo 38 y el literal g) del Artículo 44 de la LEY MARCO DELSECTOR DE TELECOMUNICACIONES."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110722-32574/download"
-extraido: "2026-11-15"
-huella: "9056eb9d9aaf342c"
+extraido: "2026-12-28"
+huella: "2550ec51180ae164"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 112-2011
@@ -26,6 +26,14 @@ huella: "9056eb9d9aaf342c"
 | Según el sumario de La Gaceta | PODER LEGISLATIVO112-2011 Decreta: Reformar el Artículo 38 y el literal g) del Artículo 44 de la LEY MARCO DELSECTOR DE TELECOMUNICACIONES. |
 
 ## Texto
+
+El Congreso Nacional:
+
+CONSIDERANDO: Que mediante Decreto No. 185-95 de fecha 31 de Octubre de 1995, se aprobó la LEY MARCO DEL SECTOR DE TELECOMUNICACIONES, misma que fue reformada mediante Decreto No. 118-97 de fecha 26 de Agosto de 1997, estableciéndose con ella las normas para regular los servicios de telecomunicaciones, y creándose la Comisión Nacional de Telecomunicaciones (CONATEL), a quien le corresponde regular y fiscalizar la explotación y operación de las telecomunicaciones en el país.
+
+CONSIDERANDO: Que las telecomunicaciones constituyen un aporte esencial para el desarrollo de las diferentes actividades económicas y sociales del Estado de Honduras, por lo que, la robustez de este mercado es fundamental para promover la libre competencia y la inversión privada, las que a su vez derivarán en el desarrollo económico nacional, con el consecuente bienestar de los consumidores y de la población en general.
+
+CONSIDERANDO: Que es responsabilidad del Estado crear las mejores condiciones para que los usuarios disfruten de la mayor cantidad de servicios de telecomunicaciones posibles, con óptimos estándares de calidad, tarifas justas y equitativas, siendo posible alcanzar dicho objetivo a través de la promoción de una libre competencia en el mercado, en la que operadores de redes y proveedores de servicios inviertan sus capitales, adoptado las tecnologías más modernas y las formas de negocio más convenientes, para beneficio de los usuarios.
 
 CONSIDERANDO: Que para propiciar la existencia de un mercado de libre competencia se requiere: la creación de un marco legal adecuado que elimine las barreras de acceso al mercado que constituyen limitantes de la inversión y el desarrollo; y, un marco que establezca los parámetros para la promoción y desarrollo de una libre y leal competencia y que genere seguridad jurídica a fin de promover las inversiones. Por lo que se hace necesario dotar a la Comisión Nacional de Telecomunicaciones (CONATEL), como ente regulador y organismo técnico especializado dentro del sector de telecomunicaciones, de los principios y herramientas legales necesarias que le permitan cumplir eficaz, eficiente y efectivamente con las facultades y atribuciones de promover la competencia en la prestación de los servicios de telecomunicaciones y de promover la inversión privada con el fin de desarrollar el sector de las telecomunicaciones.
 

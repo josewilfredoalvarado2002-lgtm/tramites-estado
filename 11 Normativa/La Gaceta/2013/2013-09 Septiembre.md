@@ -11,7 +11,7 @@ tipo: "normativa_mes"
 | 2013-09-30 | [[11 Normativa/La Gaceta/2013/La Gaceta 33242 (2013-09-30)\|La Gaceta 33242]] | 4 |
 | 2013-09-28 | [[11 Normativa/La Gaceta/2013/La Gaceta 33241 (2013-09-28)\|La Gaceta 33241]] | 1 |
 | 2013-09-27 | [[11 Normativa/La Gaceta/2013/La Gaceta 33240 (2013-09-27)\|La Gaceta 33240]] | 3 |
-| 2013-09-26 | [[11 Normativa/La Gaceta/2013/La Gaceta 33239 (2013-09-26)\|La Gaceta 33239]] | 4 |
+| 2013-09-26 | [[11 Normativa/La Gaceta/2013/La Gaceta 33239 (2013-09-26)\|La Gaceta 33239]] | 5 |
 | 2013-09-25 | [[11 Normativa/La Gaceta/2013/La Gaceta 33238 (2013-09-25)\|La Gaceta 33238]] | 1 |
 | 2013-09-23 | [[11 Normativa/La Gaceta/2013/La Gaceta 33236 (2013-09-23)\|La Gaceta 33236]] | 1 |
 | 2013-09-21 | [[11 Normativa/La Gaceta/2013/La Gaceta 33235 (2013-09-21)\|La Gaceta 33235]] | 2 |

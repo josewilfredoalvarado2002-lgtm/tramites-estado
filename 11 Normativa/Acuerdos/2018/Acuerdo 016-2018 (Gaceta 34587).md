@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "016-2018"
 titulo: "ACUERDO NÚMERO - 016-2018"
-emisor: "No consta en la fuente"
+emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34587
 gaceta_fecha: "2018-03-08"
 gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34587 (2018-03-08)|La Gaceta 34587]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180308-34587/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "25a0a2bd2ad15a1a"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "25a0a2bd2ad15a1a"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 016-2018 |
-| Emisor | No consta en la fuente |
+| Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
 | Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34587 (2018-03-08)\|La Gaceta 34587]] del 2018-03-08 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |

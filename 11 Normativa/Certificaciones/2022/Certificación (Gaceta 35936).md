@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Certificación"
 numero: "No consta en la fuente"
 titulo: "CERTIFICACIÓN"
-emisor: "No consta en la fuente"
+emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35936
 gaceta_fecha: "2022-05-30"
 gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35936 (2022-05-30)|La Gaceta 35936]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220530-35936/download"
-extraido: "2026-11-14"
+extraido: "2026-12-28"
 huella: "c8c11cdfc96b14d1"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "c8c11cdfc96b14d1"
 | --- | --- |
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
-| Emisor | No consta en la fuente |
+| Emisor | Secretaría de Gobernación, Justicia y Descentralización |
 | Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35936 (2022-05-30)\|La Gaceta 35936]] del 2022-05-30 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |

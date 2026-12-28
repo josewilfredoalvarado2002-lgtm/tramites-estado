@@ -13,7 +13,7 @@ tipo: "normativa_mes"
 | 2026-10-29 | [[11 Normativa/La Gaceta/2026/La Gaceta 37281 (2026-10-29)\|La Gaceta 37281]] | 3 |
 | 2026-10-28 | [[11 Normativa/La Gaceta/2026/La Gaceta 37280 (2026-10-28)\|La Gaceta 37280]] | 1 |
 | 2026-10-27 | [[11 Normativa/La Gaceta/2026/La Gaceta 37279 (2026-10-27)\|La Gaceta 37279]] | 8 |
-| 2026-10-26 | [[11 Normativa/La Gaceta/2026/La Gaceta 37278 (2026-10-26)\|La Gaceta 37278]] | 9 |
+| 2026-10-26 | [[11 Normativa/La Gaceta/2026/La Gaceta 37278 (2026-10-26)\|La Gaceta 37278]] | 7 |
 | 2026-10-24 | [[11 Normativa/La Gaceta/2026/La Gaceta 37277 (2026-10-24)\|La Gaceta 37277]] | 1 |
 | 2026-10-23 | [[11 Normativa/La Gaceta/2026/La Gaceta 37276 (2026-10-23)\|La Gaceta 37276]] | 0 |
 | 2026-10-22 | [[11 Normativa/La Gaceta/2026/La Gaceta 37275 (2026-10-22)\|La Gaceta 37275]] | 9 |

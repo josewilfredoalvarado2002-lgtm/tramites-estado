@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37037 (2026-01-07)|La Gaceta 37
 paginas: "A. 13 - 17"
 sumario: "Acuerdos Institucionales Nos. ICF-113-2025, ICF-116-2025, ICF-117-2025, ICF-119-2025, ICF-120-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260107-37037/download"
-extraido: "2026-11-09"
-huella: "ff79a3d57cddfee9"
+extraido: "2026-12-28"
+huella: "3c7a446298fc07da"
 ---
 <!-- portal:inicio -->
 # ACUERDO INSTITUCIONAL No. ICF-119-2025
@@ -75,7 +75,9 @@ WGS-84
 
 Municipio Depto.
 
-X Y 305019 1649573 Veracruz Copan 87 17.263656
+No.
+
+Nombre X Y Área (ha) Beneficiarias 305019 1649573 Veracruz Copan 87 17.263656 1 Los Madriles
 
 SEGUNDO: El beneficio a las comunidades y a la población en general es un objetivo de la Ley Forestal, Áreas Protegidas y Vida Silvestre, a través de la declaratoria de microcuencas como zonas de protección forestal, ya que al protegerlas se les garantiza la captación, filtración y almacenamiento de agua, con un flujo constante y la calidad del recurso, mejorando la salud y las condiciones de vida de estás.
 
@@ -92,6 +94,12 @@ SÉPTIMO: El presente Acuerdo Institucional es de ejecución inmediata y deberá
 Dado en Comayagüela, municipio del Distrito Central, a los trece (13) días del mes de noviembre del año dos mil veinticinco.
 
 LUIS EDGARDO SOLÍS LOBO DIRECTOR EJECUTIVO ICF RODOLFO ANTONIO ZAMORA GALEAS SECRETARIO GENERAL ICF
+
+ACUERDO INSTITUCIONAL No. ICF-119-2025
+
+DE FECHA TRECE DE NOVIEMBRE DEL 2025
+
+(Última Línea)
 
 ## Fuente
 

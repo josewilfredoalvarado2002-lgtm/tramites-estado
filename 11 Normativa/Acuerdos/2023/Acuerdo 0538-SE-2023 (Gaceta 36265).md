@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36265 (2023-06-26)|La Gaceta 36
 paginas: "A. 20 - 28"
 sumario: "Acuerdo Ministerial No. 0466-SE-2023, Acuerdo No. 0538-SE-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230626-36265/download"
-extraido: "2026-11-14"
-huella: "700aca374c193770"
+extraido: "2026-12-28"
+huella: "5165a6aa7e43465b"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 0538-SE-2023
@@ -163,7 +163,7 @@ Módulo Horas semanales (45mn/ hora clase) Horas anuales
 
 10. Fundamentos de Psicologia 2 80
 
-11. Educacion Fisica y Deportes 2 80 Total 36 1440 UNDÉCIMO GRADO Módulo Horas semanales (45mn/ hora Horas anuales clase) 40 semanas
+11. Educacion Fisica y Deportes 2 80 Total 36 1440 UNDÉCIMO GRADO Módulo 40semanas Horas semanales (45mn/ hora Horas anuales clase) 40 semanas
 
 1. Matemática aplicada 3 120
 
@@ -221,7 +221,7 @@ DÉCIMO GRADO
 
 No.
 
-Módulo (45mn/ hora Horas anuales clase) 40 semanas
+Módulo Horas semanales (45mn/ hora Horas anuales clase) 40 semanas
 
 1. Matemática 5 200
 
@@ -243,9 +243,9 @@ Módulo (45mn/ hora Horas anuales clase) 40 semanas
 
 10. Fundamentos de Psicologia 2 80
 
-11. Educacion Fisica y Deportes 2 80 Total 36 Jornada extendida Módulo Horas anuales Agricultura Orgánica 180 Cultivos I 180 Mecanización Agrícola 180 Tecnologías De La Información Y La Comunicación Aplicadas A Las Actividades UNDÉCIMO GRADO No .
+11. Educacion Fisica y Deportes 2 80 Total 36 Jornada extendida Módulo Horas anuales Agricultura Orgánica 180 Cultivos I 180 Mecanización Agrícola 180 Tecnologías De La Información Y La Comunicación Aplicadas A Las Actividades Agropecuarias UNDÉCIMO GRADO No .
 
-Módulo Horas semanales (45mn/ hora Horas anuales clase) 40 semanas
+Módulo 180 Horas semanales (45mn/ hora Horas anuales clase) 40 semanas
 
 1. Matemática aplicada 3 120
 
@@ -291,11 +291,13 @@ Módulo Horas semanales (45mn/ hora Horas anuales clase) 40 semanas
 
 9. Habilidades para la vida 2 80
 
-10. Filosofía 2 80 Total 36 1440 Requisitos de graduación (no contabilizan las horas como lectivas, son horas extracurriculares) Trabajo educativo Social (TES) 4 horas semanales total 144 horas Práctica profesional 4 horas semanales total 176 horas Jornada Extendida Módulo Horas anuales Procesamiento Agroalimentario 240 Buenas Prácticas Pecuarias II 240 Comercialización de productos UNDECIMO: Los Programas educativos de las modalidades alternativas podrán implementar las carreras del Bachillerato Técnico Profesional del Sector Administrativo y de Servicios, haciendo las respectivas adecuaciones curriculares según la forma de entrega.
+10. Filosofía 2 80 Total 36 1440 Requisitos de graduación (no contabilizan las horas como lectivas, son horas extracurriculares) Trabajo educativo Social (TES) 4 horas semanales total 144 horas Práctica profesional 4 horas semanales total 176 horas Jornada Extendida Módulo Horas anuales Procesamiento Agroalimentario 240 Buenas Prácticas Pecuarias II 240 Comercialización de productos agropecuarios UNDECIMO: Los Programas educativos de las modalidades alternativas podrán implementar las carreras del Bachillerato Técnico Profesional del Sector Administrativo y de Servicios, haciendo las respectivas adecuaciones curriculares según la forma de entrega.
 
 DÉCIMO SEGUNDO: Es competencia de las Direcciones Departamentales de Educación en aplicación a la normativa general definida por la Secretaría de Estado en el Despacho de Educación, aprobar la creación o modificación de carreras de nivel medio, asimismo autorizar jornadas y horarios de acuerdo a las estructuras presupuestarias asignadas a su Departamento.
 
 DÉCIMO TERCERO: Lo no previsto en el presente Acuerdo será resuelto por la Secretaría de Educación a través de la Dirección General de Educación Media, de conformidad con las Leyes y Reglamentos vigentes.
+
+240
 
 DÉCIMO CUARTO: El Presente Acuerdo entrará en vigencia el día de su aprobación, debiendo ser publicado en el Diario Oficial La Gaceta.
 

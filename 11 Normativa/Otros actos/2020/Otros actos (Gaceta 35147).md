@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35147 (2020-01-13)|La Gaceta 35
 paginas: "A. 1 - 32"
 sumario: "Acuerdo CREE-028"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200113-35147/download"
-extraido: "2026-11-14"
-huella: "f88fd8bb975c81cc"
+extraido: "2026-12-28"
+huella: "3a9b427039fa5c2a"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo CREE-028
@@ -27,7 +27,7 @@ huella: "f88fd8bb975c81cc"
 
 ## Texto
 
-Energía Eléctrica CREE
+Comisión Reguladora de Energía Eléctrica CREE
 
 ACUERDO CREE-028
 

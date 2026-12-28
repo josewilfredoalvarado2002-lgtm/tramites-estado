@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "053-2011"
 titulo: "ACUERDO No. 053-2011"
-emisor: "Secretaría de Estado en"
+emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32701
 gaceta_fecha: "2011-12-22"
 gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32701 (2011-12-22)|La Gaceta 32701]]"
 paginas: "A. 138"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111222-32701/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "2320ff1a9c92a69c"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "2320ff1a9c92a69c"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 053-2011 |
-| Emisor | Secretaría de Estado en |
+| Emisor | Secretaría de Estado en los Despachos del Interior y Población |
 | Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32701 (2011-12-22)\|La Gaceta 32701]] del 2011-12-22 |
 | Páginas | A. 138 |
 | Según el sumario de La Gaceta | No consta en la fuente |

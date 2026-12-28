@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37255 (2026-09-25)|La Gaceta 37
 paginas: "A. 1 - 52"
 sumario: "Reglamento Interno de Trabajo"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260925-37255/download"
-extraido: "2026-11-14"
-huella: "67a86e890c9d9e3a"
+extraido: "2026-12-28"
+huella: "7ac35ed8f4fd954e"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Reglamento Interno de Trabajo
@@ -1581,7 +1581,7 @@ Artículo 157. En caso de retiro voluntario, se reconocerá a los trabajadores e
 
 La liquidación del cien por ciento (100%) de las indemnizaciones descritas en el párrafo anterior se sujetará al cálculo siguiente:
 
-Años de servicio Porcentaje (%) del pago a la fecha del cese o retiro voluntario en tres (3) pagos mensuales a partir de la fecha del cese o retiro voluntario.
+Años de servicio Porcentaje (%) del pago a la Porcentaje (%) del pago fecha del cese o retiro voluntario restante, deberá efectuarse en tres (3) pagos mensuales a partir de la fecha del cese o retiro voluntario.
 
 1 - 5* 60 40 6-10** 70 30 11-15 80 20 * Para efectos de la aplicación de los porcentajes del pago de las indemnizaciones, las fracciones en días y/o meses, deberán entenderse así: Los cinco (05) años de servicio comprende hasta cinco años y seis meses. En caso de que los años de servicio sumen o sobrepasen cinco años, seis meses y un día, éstos deberán aproximarse a los seis años de servicio.
 

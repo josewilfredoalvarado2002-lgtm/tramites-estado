@@ -5,12 +5,12 @@ numero: "017-2017"
 titulo: "ACUERDO 017-2017"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34498
-gaceta_fecha: "2017-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34498 (2017-10-22)|La Gaceta 34498]]"
+gaceta_fecha: "2017-11-22"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34498 (2017-11-22)|La Gaceta 34498]]"
 paginas: "A. 4"
 sumario: "Decreto Ejecutivo número PCM-077-2017; INSTITUTO DE CONSERVACIÓN FORESTAL: Acuerdos 017-2017, 021-2017, 029-2016,033-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171022-34498/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "f4c7884fbcb25ffe"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "f4c7884fbcb25ffe"
 | Tipo de acto | Acuerdo |
 | Número | 017-2017 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34498 (2017-10-22)\|La Gaceta 34498]] del 2017-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34498 (2017-11-22)\|La Gaceta 34498]] del 2017-11-22 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-077-2017; INSTITUTO DE CONSERVACIÓN FORESTAL: Acuerdos 017-2017, 021-2017, 029-2016,033-2017 |
 
@@ -63,7 +63,7 @@ SECRETARIA GENERAL
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34498 del 2017-10-22, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171022-34498/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34498 del 2017-11-22, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171022-34498/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

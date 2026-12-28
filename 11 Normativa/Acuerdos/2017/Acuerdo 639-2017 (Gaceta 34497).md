@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "639-2017"
 titulo: "ACUERDO No. 639-2017"
-emisor: "SECRETARÍA DE FINANZAS"
+emisor: "Secretaría de Finanzas"
 gaceta_numero: 34497
-gaceta_fecha: "2017-10-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-10-21)|La Gaceta 34497]]"
+gaceta_fecha: "2017-11-21"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21)|La Gaceta 34497]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 639-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo No. 055-2017 SECRETARÍA DE TRABAJO Y SEGURIDAD SOCIAL: Certificación del Acuerdo No. STSS-159-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-075-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171021-34497/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "ce8fb51ae93daf4f"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "ce8fb51ae93daf4f"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 639-2017 |
-| Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-10-21)\|La Gaceta 34497]] del 2017-10-21 |
+| Emisor | Secretaría de Finanzas |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21)\|La Gaceta 34497]] del 2017-11-21 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 639-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo No. 055-2017 SECRETARÍA DE TRABAJO Y SEGURIDAD SOCIAL: Certificación del Acuerdo No. STSS-159-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-075-2017 |
 
@@ -67,7 +67,7 @@ Secretario Coordinador General de Gobierno Acuerdo Ejecutivo de Delegación No. 
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34497 del 2017-10-21, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171021-34497/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34497 del 2017-11-21, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171021-34497/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

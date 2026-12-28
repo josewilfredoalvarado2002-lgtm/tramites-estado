@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34410 (2017-08-07)|La Gaceta 34
 paginas: "A. 1 - 17"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170807-34410/download"
-extraido: "2026-11-15"
-huella: "317050d6b56500d6"
+extraido: "2026-12-28"
+huella: "25001c9e20cfa267"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,9 +27,7 @@ huella: "317050d6b56500d6"
 
 ## Texto
 
-DECRETO ejecutivo número pcm-028-2017
-
-EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA EN CONSEJO DE SECRETARIOS DE ESTADO,
+Poder Ejecutivo DECRETO ejecutivo número pcm-028-2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA EN CONSEJO DE SECRETARIOS DE ESTADO,
 
 CONSIDERANDO: Que de conformidad al Artículo 245, numeral 11 de la Constitución de la República de Honduras, corresponde al Presidente Constitucional la Administración General del Estado, siendo entre otras sus atribuciones la de emitir Acuerdos, Decretos y expedir Reglamentos y Resoluciones conforme a la Ley.
 

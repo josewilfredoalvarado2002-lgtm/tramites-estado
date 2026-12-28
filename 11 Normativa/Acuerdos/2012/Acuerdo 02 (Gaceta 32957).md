@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "02"
 titulo: "ACUERDO No. 02"
-emisor: "Corte Suprema de"
+emisor: "Corte Suprema de Justicia"
 gaceta_numero: 32957
 gaceta_fecha: "2012-10-25"
 gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32957 (2012-10-25)|La Gaceta 32957]]"
 paginas: "A. 19"
 sumario: "Acuerdos Nos.: 02 y 04-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121025-32957/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "80b93cf469bf33eb"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "80b93cf469bf33eb"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 02 |
-| Emisor | Corte Suprema de |
+| Emisor | Corte Suprema de Justicia |
 | Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32957 (2012-10-25)\|La Gaceta 32957]] del 2012-10-25 |
 | Páginas | A. 19 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 02 y 04-2012. |

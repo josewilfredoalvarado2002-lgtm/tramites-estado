@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34454 (2017-09-28)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-063-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170928-34454/download"
-extraido: "2026-11-15"
-huella: "1607c15c111abb6d"
+extraido: "2026-12-28"
+huella: "93b359aae1f9286a"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM-063-2017
@@ -27,9 +27,7 @@ huella: "1607c15c111abb6d"
 
 ## Texto
 
-decreto ejecutivo número pcm-063-2017
-
-EL PRESIDENTE DE LA REPÚBLICA EN CONSEJO DE SECRETARIOS DE ESTADO,
+Poder Ejecutivo decreto ejecutivo número pcm-063-2017 EL PRESIDENTE DE LA REPÚBLICA EN CONSEJO DE SECRETARIOS DE ESTADO,
 
 CONSIDERANDO: Que de conformidad al Artículo 245 de la Constitución de la República, corresponde al Presidente Constitucional de la República la Administración General del Estado, siendo entre otras sus atribuciones la de emitir Acuerdos, Decretos y expedir Reglamentos y Resoluciones conforme a la Ley.
 

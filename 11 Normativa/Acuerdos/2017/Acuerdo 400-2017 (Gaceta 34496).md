@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "400-2017"
 titulo: "ACUERDO No. 400-2017"
-emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
+emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34496
-gaceta_fecha: "2017-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34496 (2017-10-20)|La Gaceta 34496]]"
+gaceta_fecha: "2017-11-20"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34496 (2017-11-20)|La Gaceta 34496]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 400-2017; PODER EJECUTIVO: Decreto Ejecutivo PCM-074-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171020-34496/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "00e3fcff104162ea"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "00e3fcff104162ea"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 400-2017 |
-| Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34496 (2017-10-20)\|La Gaceta 34496]] del 2017-10-20 |
+| Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34496 (2017-11-20)\|La Gaceta 34496]] del 2017-11-20 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 400-2017; PODER EJECUTIVO: Decreto Ejecutivo PCM-074-2017 |
 
@@ -67,7 +67,7 @@ JACOBO PAZ BODDEN SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADER
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34496 del 2017-10-20, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171020-34496/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34496 del 2017-11-20, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171020-34496/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

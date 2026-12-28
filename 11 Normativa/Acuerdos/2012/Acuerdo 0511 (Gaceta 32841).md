@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32841 (2012-06-08)|La Gaceta 32
 paginas: "A. 4"
 sumario: "Acuerdos Nos.: 0391, 0511 y Acuerdo Ejecutivo No. 0488."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120608-32841/download"
-extraido: "2026-11-15"
-huella: "45363b561eeb59cf"
+extraido: "2026-12-28"
+huella: "6e9a554aa54d020c"
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 0511
@@ -39,7 +39,7 @@ CONSIDERANDO: Que corresponde a los Secretarios de Estado emitir Acuerdos y Reso
 
 CONSIDERANDO: Que mediante Decreto Ejecutivo PCM-017-2011 del 22 marzo de 2011, se creó la Dirección General de control de Franquicias Aduaneras, responsable de conocer y registrar los asuntos relacionados con todas las exenciones y exoneraciones fiscales que se deban otorgar conforme a los convenios, tratados internacionales y las leyes vigentes, sin perjuicio de las atribuciones que por ley corresponde a cada Secretaría de Estado; y éstas adscritas a la Subsecretaría de Finanzas y Presupuesto.
 
-CONSIDERANDO: Que el Titular de esta dependencia ha delegado en el(la) funcionario(a) que ejerza la titularidad de la Dirección General de Control de Franquicias Aduaneras de esta Secretaría de Estado el conocer, registrar y resolver los asuntos relacionados con las exenciones y exoneraciones y otras franquicias fiscales, a través de la emisión de providencias, resoluciones y demás actos administrativos y también dé respuesta así a las solicitudes de libre registro de los artículos y materiales que se importen al amparo de los convenios o tratados internacionales, leyes vigentes, concesiones o contratos
+CONSIDERANDO: Que el Titular de esta dependencia ha delegado en el(la) funcionario(a) que ejerza la titularidad de la Dirección General de Control de Franquicias Aduaneras de esta Secretaría de Estado el conocer, registrar y resolver los asuntos relacionados con las exenciones y exoneraciones y otras franquicias fiscales, a través de la emisión de providencias, resoluciones y demás actos administrativos y también dé respuesta así a las solicitudes de libre registro de los artículos y materiales que se importen al amparo de los convenios o tratados internacionales, leyes vigentes, concesiones o contratos especiales que otorguen franquicias aduaneras, sin perjuicio de las atribuciones que por Ley corresponde a otras Secretarías de Estado; conozca y resuelva lo relacionado a la inscripción y registro de organizaciones privadas voluntarias y les extienda el respectivo carné; resuelva lo concerniente a la autorización de venta de los vehículos automotores introducidos con exoneración de impuestos (dispensados).
 
 CONSIDERANDO: Que la actual Titular de la Dirección General de Control de Franquicias Aduaneras Abogada ALEJANDRA DE DIOS CHANG VIDES, realizará misión oficial encomendada por esta Secretaría de Estado en la ciudad de Atlanta Georgia en el II Taller de ONGs de Estados Unidos, durante el período comprendido del 17 al 21 de abril de 2012.
 

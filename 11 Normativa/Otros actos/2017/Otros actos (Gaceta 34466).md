@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34466 (2017-10-14)|La Gaceta 34
 paginas: "A. 1 - 8"
 sumario: "Acuerdos Ministeriales Nos. 095-2017,096-2017, 097-2017 y 098-2017.; Acuerdo Número: 565; Acuerdo No. 01-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171014-34466/download"
-extraido: "2026-11-15"
-huella: "9af3670b02717ca3"
+extraido: "2026-12-28"
+huella: "e7d2b441b885a5d2"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos Ministeriales Nos. 095-2017,096-2017, 097-2017 y 098-2017.; Acuerdo Número: 565; Acuerdo No. 01-2017
@@ -27,7 +27,7 @@ huella: "9af3670b02717ca3"
 
 ## Texto
 
-Económico acuerdo ministerial no.095-2017 LA SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INDUSTRIA Y COMERCIO
+Secretaría de Desarrollo Económico acuerdo ministerial no.095-2017 LA SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INDUSTRIA Y COMERCIO
 
 CONSIDERANDO: Que de conformidad con la Ley de Procedimiento Administrativo, la competencia puede ser delegada del órgano superior a un órgano inferior en determinadas materias.
 

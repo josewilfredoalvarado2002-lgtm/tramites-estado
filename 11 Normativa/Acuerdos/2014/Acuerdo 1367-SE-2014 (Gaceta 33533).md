@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33533 (2014-09-17)|La Gaceta 33
 paginas: "A. 101 - 103"
 sumario: "Acuerdo Ejecutivo No. 1358-SE-2014.Acuerdo Ejecutivo No. 1359-SE-2014.Acuerdo Ejecutivo No. 1360-SE-2014.Acuerdo Ejecutivo No. 1362-SE-2014.Acuerdo Ejecutivo No. 1363-SE-2014.Acuerdo Ejecutivo No. 1364-SE-2014.Acuerdo Ejecutivo No. 1365-SE-2014.Acuerdo Ejecutivo No. 1366-SE-2014.Acuerdo Ejecutivo No. 1367-SE-2014.Acuerdo Ejecutivo No. 1368-SE-2014.Acuerdo Ejecutivo No. 1369-SE-2014.Acuerdo Ejecutivo No. 1370-SE-2014.Acuerdo Ejecutivo No. 1371-SE-2014.Acuerdo Ejecutivo No. 1372-SE-2014.Acuerdo Ejecutivo No. 1373-SE-2014.Acuerdo Ejecutivo No. 1374-SE-2014.Acuerdo Ejecutivo No. 1376-SE-2014.Acuerdo Ejecutivo No. 1377-SE-2014.Acuerdo Ejecutivo No. 1378-SE-2014.Acuerdo Ejecutivo No. 1379-SE-2014.Acuerdo Ejecutivo No. 1361-SE-2014.CONSEJO DE LA JUDICATURA Y DE LA CARRERA JUDICIAL: Acuerdo No. 05-2014.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. 593-14."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140917-33533/download"
-extraido: "2026-11-15"
-huella: "03fd2269a0d2fa86"
+extraido: "2026-12-28"
+huella: "6c00135689373c34"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 1367-SE-2014
@@ -48,6 +48,8 @@ ACUERDA:
 PRIMERO: APROBAR EL SIGUIENTE:
 
 REGLAMENTO DE LA EDUCACIÓN EN CASA
+
+TÍTULO I GENERALIDADES
 
 CAPÍTULO I FINALIDAD Y ALCANCES
 

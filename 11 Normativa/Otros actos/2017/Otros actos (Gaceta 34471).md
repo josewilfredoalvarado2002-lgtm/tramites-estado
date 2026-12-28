@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34471 (2017-10-20)|La Gaceta 34
 paginas: "A. 1 - 20"
 sumario: "Decretos Nos. 12-2017, 44-2017, 56-2017, 64-2017, 93-2017; Decreto Ejecutivo PCM-068-2017.; SECRETARIA EJECUTIVA DEL CONSEJO DE MINISTROSFE DE ERRATA"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171020-34471/download"
-extraido: "2026-11-15"
-huella: "51a9ac31dff31481"
+extraido: "2026-12-28"
+huella: "07dc4d3ddb0171b9"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Decretos Nos. 12-2017, 44-2017, 56-2017, 64-2017, 93-2017; Decreto Ejecutivo PCM-068-2017.; SECRETARIA EJECUTIVA DEL CONSEJO DE MINISTROSFE DE ERRATA
@@ -27,7 +27,7 @@ huella: "51a9ac31dff31481"
 
 ## Texto
 
-decreto No. 12-2017
+Poder Legislativo decreto No. 12-2017
 
 EL CONGRESO NACIONAL,
 

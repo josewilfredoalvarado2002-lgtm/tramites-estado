@@ -2,30 +2,40 @@
 tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "01/2017"
-titulo: "Según el sumario de La Gaceta: Acuerdo No. 01/2017"
-emisor: "BANCO CENTRAL DE HONDURAS"
+titulo: "ACUERDO No.01/2017.- Sesión No.3657 del 12 de enero"
+emisor: "Banco Central de Honduras"
 gaceta_numero: 34247
 gaceta_fecha: "2017-01-24"
 gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34247 (2017-01-24)|La Gaceta 34247]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 01/2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170124-34247/download"
-extraido: "2026-11-15"
-huella: "9d0e82740e2cabed"
+extraido: "2026-12-28"
+huella: "d6b843b38b0deb67"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Acuerdo No. 01/2017
+# ACUERDO No.01/2017.- Sesión No.3657 del 12 de enero
 
 | Dato | Valor |
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 01/2017 |
-| Emisor | BANCO CENTRAL DE HONDURAS |
+| Emisor | Banco Central de Honduras |
 | Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34247 (2017-01-24)\|La Gaceta 34247]] del 2017-01-24 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 01/2017 |
 
 ## Texto
+
+de 2017.- EL DIRECTORIO DEL BANCO CENTRAL DE HONDURAS,
+
+CONSIDERANDO:
+
+Que conforme con la ley corresponde al Banco Central de Honduras formular, desarrollar y ejecutar la política monetaria, crediticia y cambiaria del país.
+
+CONSIDERANDO:
+
+Que mediante la Resolución No. 470-12/ 2006 del 14 de diciembre de 2006 se aprobó el Reglamento para el Manejo de Cuentas de Depósito en Moneda Extranjera, reformado mediante los acuerdos números: 05/2008, 02/2009 y 02/2012 del 30 de mayo de 2008, 12 de febrero de 2009 y 8 de marzo de 2012, respectivamente.
 
 CONSIDERANDO:
 

@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "184-2018"
 titulo: "ACUERDO No. 184-2018"
-emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA"
+emisor: "Dirección de Niñez Adolescencia y Familia"
 gaceta_numero: 34685
 gaceta_fecha: "2018-07-06"
 gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34685 (2018-07-06)|La Gaceta 34685]]"
 paginas: "A. 1 - 15"
 sumario: "Acuerdos Nos. 184-2018, 244-2018; PODER EJECUTIVO: Decretos Ejecutivos números PCM-024-2018, 037-2018 y 045-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180706-34685/download"
-extraido: "2026-11-15"
-huella: "4e244389586ea891"
+extraido: "2026-12-28"
+huella: "1aa24ec96b6d93f8"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 184-2018
@@ -20,7 +20,7 @@ huella: "4e244389586ea891"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 184-2018 |
-| Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA |
+| Emisor | Dirección de Niñez Adolescencia y Familia |
 | Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34685 (2018-07-06)\|La Gaceta 34685]] del 2018-07-06 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 184-2018, 244-2018; PODER EJECUTIVO: Decretos Ejecutivos números PCM-024-2018, 037-2018 y 045-2018. |
@@ -125,6 +125,10 @@ No.
 
 Oficina Monto
 
+(HNL)
+
+Administrador
+
 1. Oficina Central Hasta 100,000.00 Administración Central
 
 2. Oficina Regional Atlántica Hasta 100,000.00 Jefatura Regional
@@ -225,23 +229,25 @@ CAPÍTULO IV DE LA UTILIZACIÓN DEL FONDO DE CAJA CHICA
 
 Artículo 14.- Pagos y Gastos Elegibles. Los pagos y gastos elegibles para realizarse a través del Fondo de Caja Chica son: j Objeto Descripción Observaciones Servicio de conservación y reparación de inmuebles, tales como oficinas, escuelas, hospitales, cuarteles, cárceles, etc., a fin de mantenerlos en condiciones adecuadas de funcionamiento sin aumento de su vida útil (como pintura y mantenimiento menores).
 
-Incluye el pago de gastos comunes en edificios o locales en propiedad horizontal Servicio de conservación y reparación de vehículos y medios de transporte en general.
+Incluye el pago de gastos comunes en edificios o locales en propiedad horizontal 23100 Mantenimiento y Reparación de Edificios y Locales Servicio de conservación y reparación de vehículos y medios de transporte en general.
 
-Fletes terrestres, marítimos y aéreos, así como los gastos derivados del embalaje de mercaderías. Incluye el servicio de mudanza y otros gastos originados por el transporte de efectos personales de funcionarios y empleados del gobierno desde y hacia el exterior, de acuerdo con la normativa vigente y el transporte urbano de personas como empleados, testigos, enfermos, deportistas y otros.
+23200 Mantenimiento y Reparación de Equipos y Medios de Transporte Fletes terrestres, marítimos y aéreos, así como los gastos derivados del embalaje de mercaderías. Incluye el servicio de mudanza y otros gastos originados por el transporte de efectos personales de funcionarios y empleados del gobierno desde y hacia el exterior, de acuerdo con la normativa vigente y el transporte urbano de personas como empleados, testigos, enfermos, deportistas y otros.
 
-Otros servicios comerciales y financieros no tipificados en las cuentas anteriores.
+25100 Servicio de Transporte Otros servicios comerciales y financieros no tipificados en las cuentas anteriores.
 
-Pasajes pagados a empresas de transporte (terrestre, aéreo, fluvial y marítimo) por el traslado del personal de las instituciones gubernamentales.
+25900 Otros Servicios Comerciales y Financieros Pasajes pagados a empresas de transporte (terrestre, aéreo, fluvial y marítimo) por el traslado del personal de las instituciones gubernamentales.
+
+26110 Pasajes Nacionales
 
 1. Se pagarán hasta una noche por beneficiario.
 
 2. Se utilizará este rubro para cubrir hospedaje de niños en casos particulares.
 
-3. En lo demás, se estará a lo dispuesto en el Acuerdo 696 del 27 de octubre de 2008 emitido por la Secretaría de Estado en el Objeto Descripción Observaciones Despacho de Finanzas1 y a lo que las Disposiciones Presupuestarias establezcan para cada Ejercicio Fiscal.
+3. En lo demás, se estará a lo dispuesto en el Acuerdo 696 del 27 de octubre de 2008 emitido por la Secretaría de Estado en el 26210 Viáticos Nacionales Objeto Descripción Observaciones Despacho de Finanzas1 y a lo que las Disposiciones Presupuestarias establezcan para cada Ejercicio Fiscal.
 
 Tasa: Es la suma de dinero que el Estado o alguno de sus organismos descentralizados, percibe por la prestación efectiva de un servicio público a una persona determinada, natural o jurídica, cuyo monto debe corresponder al costo o mantenimiento del servicio.
 
-Comidas y bebidas consumidas por los establecimientos hospitalarios, penitenciarios, de orfandad, cuarteles, etc.
+27210 Tasas Comidas y bebidas consumidas por los establecimientos hospitalarios, penitenciarios, de orfandad, cuarteles, etc.
 
 Comprende además, los gastos eventuales para el refrigerio al personal, almuerzos o cenas de trabajo, debidamente autorizados por autoridad competente. Incluye los gastos realizados por suministro de desayuno escolar. Estará sujeto a las siguientes reglas:
 
@@ -249,23 +255,25 @@ Comprende además, los gastos eventuales para el refrigerio al personal, almuerz
 
 2. En el caso de los niños atendidos por la DINAF en las distintas sedes administrativas de la Institución, se estará a lo dispuesto en el Artículo 83 del Código de la Niñez y Adolescencia, y no se pagará a ellos un tiempo de comida por niño con valor mayor a ochenta lempiras exactos (L. 80.00) 32310 Prendas de Vestir No incluye la compra de calzados.
 
-Papel de escritorio en sus diferentes variedades de uso común en oficinas, como ser: papel bond, papel cebolla, papel mimeógrafo, etc.
+31100 Alimentos y Bebidas para Personas Papel de escritorio en sus diferentes variedades de uso común en oficinas, como ser: papel bond, papel cebolla, papel mimeógrafo, etc.
 
-Preparados farmacéuticos para uso médico, preparados genéricos y de marca registrada presentados en ampollas, cápsulas, tabletas, ungüentos. Incluye oxigeno de uso médico, productos botánicos pulverizados o molidos o preparados de otra forma. Asimismo, comprende sustancias químicas utilizadas en la preparación de productos farmacéuticos, como reactivos de análisis médicos, apósitos quirúrgicos, láminas de algodón medicinal, vendajes para fracturas, productos de sutura, etc.
+33100 Papel de Escritorio Preparados farmacéuticos para uso médico, preparados genéricos y de marca registrada presentados en ampollas, cápsulas, tabletas, ungüentos. Incluye oxigeno de uso médico, productos botánicos pulverizados o molidos o preparados de otra forma. Asimismo, comprende sustancias químicas utilizadas en la preparación de productos farmacéuticos, como reactivos de análisis médicos, apósitos quirúrgicos, láminas de algodón medicinal, vendajes para fracturas, productos de sutura, etc.
 
 En principio, los niños atendidos por la DINAF deberán recibir sus medicamentos y atención médica a través del sistema de salud pública.
 
-Tintas para escribir, dibujar e imprenta. Incluye pinturas, barnices, esmaltes y lacas, pigmentos y colores preparados, masillas y preparados similares no refractarios, para relleno y enlucido, disolventes, diluyentes y removedores de pintura. No incluye cartuchos de tinta de fotocopiadoras e impresoras.
+35210 Productos Farmacéuticos y Medicinales Varios Tintas para escribir, dibujar e imprenta. Incluye pinturas, barnices, esmaltes y lacas, pigmentos y colores preparados, masillas y preparados similares no refractarios, para relleno y enlucido, disolventes, diluyentes y removedores de pintura. No incluye cartuchos de tinta de fotocopiadoras e impresoras.
 
-35650 Aceites y Grasas Lubricantes No incluye aceite de cocina 35800 Productos de Material Plástico No incluye los artículos de cocina y comedor 36930 Elementos de Ferretería
+35650 Aceites y Grasas Lubricantes No incluye aceite de cocina 35500 Tintas, Pinturas y Colorantes 35800 Productos de Material Plástico No incluye los artículos de cocina y comedor 36930 Elementos de Ferretería
 
 Artículos varios de ferretería como tuercas, tornillos, clavos, roldanas, argollas.
 
 Jabones, detergentes y cloro en todas sus formas; betunes, ceras y cremas para calzado, pisos, carrocerías, vidrios y metal; preparados para desodorizar ambientes. Incluye elementos de uso personal como pañales, toallas sanitarias, etc. y utensilios de limpieza tales como cepillos, trapos en sus diversas formas, secadores, escobillones, baldes, palanganas, panas, etc. No Incluye preparados químicos para maquillaje e higiene personal.
 
-1 Reglamento de Viáticos y Otros Gastos de Viaje para Funcionarios y Empleados del Poder Ejecutivo. La Gaceta, 18 de noviembre de 2008.
+39100 Elementos de Limpieza y Aseo Personal 1 Reglamento de Viáticos y Otros Gastos de Viaje para Funcionarios y Empleados del Poder Ejecutivo. La Gaceta, 18 de noviembre de 2008.
 
-Objeto Descripción Observaciones Lápices, lapiceros, carpetas, reglas, punteros, broches, alfileres, engrapadoras, perforadoras, pegamentos, borradores, sellos, tizas, marcadores, etc. y demás elementos de uso común en oficinas y establecimientos de enseñanza Repuestos y accesorios menores considerados como instrumental complementarios de máquinas y equipos. Comprende repuestos para máquinas de oficina en general, equipos de tracción, transporte y elevación, maquinarias y equipos de producción, equipos de computación (cartuchos de tinta para impresoras y fotocopiadoras, diskettes, discos compactos, unidades USB, mouse, etc.), casete (audio y audiovisual), etc.
+Objeto Descripción Observaciones Lápices, lapiceros, carpetas, reglas, punteros, broches, alfileres, engrapadoras, perforadoras, pegamentos, borradores, sellos, tizas, marcadores, etc. y demás elementos de uso común en oficinas y establecimientos de enseñanza 39200 Útiles de Escritorio, Oficina y Enseñanza Repuestos y accesorios menores considerados como instrumental complementarios de máquinas y equipos. Comprende repuestos para máquinas de oficina en general, equipos de tracción, transporte y elevación, maquinarias y equipos de producción, equipos de computación (cartuchos de tinta para impresoras y fotocopiadoras, diskettes, discos compactos, unidades USB, mouse, etc.), casete (audio y audiovisual), etc.
+
+39600 Otros Repuestos y Accesorios Menores
 
 #### Artículo 15
 
@@ -439,13 +447,15 @@ CAPÍTULO VII DISPOSICIONES TRANSITORIAS Y FINALES
 
 Artículo 38.- Para efectos del Ejercicio Fiscal 2018 y por esta única vez, la elegibilidad de pagos se hará conforme a la siguiente tabla global:
 
-Objeto Descripción Observaciones Servicio de conservación y reparación de inmuebles, tales como oficinas, escuelas, hospitales, cuarteles, cárceles, etc., a fin de mantenerlos en condiciones adecuadas de funcionamiento sin aumento de su vida útil (como pintura y mantenimiento menores). Incluye el pago de gastos comunes en edificios o locales en propiedad horizontal Servicio de conservación y reparación de vehículos y medios de transporte en general.
+Objeto Descripción Observaciones Servicio de conservación y reparación de inmuebles, tales como oficinas, escuelas, hospitales, cuarteles, cárceles, etc., a fin de 23100 Mantenimiento y Reparación de mantenerlos en condiciones adecuadas de funcionamiento sin Edificios y Locales aumento de su vida útil (como pintura y mantenimiento menores). Incluye el pago de gastos comunes en edificios o locales en propiedad horizontal Servicio de conservación y reparación de vehículos y medios de 23200 Mantenimiento y Reparación de transporte en general.
 
-Fletes terrestres, marítimos y aéreos, así como los gastos derivados del embalaje de mercaderías. Incluye el servicio de mudanza y otros gastos originados por el transporte de efectos Objeto Descripción Observaciones personales de funcionarios y empleados del gobierno desde y hacia el exterior, de acuerdo con la normativa vigente y el transporte urbano de personas como empleados, testigos, enfermos, deportistas y otros.
+Equipos y Medios de Transporte Fletes terrestres, marítimos y aéreos, así como los gastos 25100 Servicio de Transporte derivados del embalaje de mercaderías. Incluye el servicio de mudanza y otros gastos originados por el transporte de efectos Objeto Descripción Observaciones personales de funcionarios y empleados del gobierno desde y hacia el exterior, de acuerdo con la normativa vigente y el transporte urbano de personas como empleados, testigos, enfermos, deportistas y otros.
 
-25900 Otros Servicios Comerciales y Financieros Otros servicios comerciales y financieros no tipificados en las cuentas anteriores.
+Otros servicios comerciales y financieros no tipificados en las cuentas anteriores.
 
-Pasajes pagados a empresas de transporte (terrestre, aéreo, fluvial y marítimo) por el traslado del personal de las instituciones gubernamentales.
+25900 Otros Servicios Comerciales y Financieros Pasajes pagados a empresas de transporte (terrestre, aéreo, fluvial y marítimo) por el traslado del personal de las instituciones gubernamentales.
+
+26110 Pasajes Nacionales
 
 1. Se pagarán hasta dos noches por beneficiario si este es funcionario o empleado de la DINAF.
 
@@ -453,31 +463,31 @@ Pasajes pagados a empresas de transporte (terrestre, aéreo, fluvial y marítimo
 
 3. Se estará a lo dispuesto en el Acuerdo 696 del 27 de octubre de 2008 emitido por la Secretaría de Estado en el Despacho de Finanzas2 y a lo que las Disposiciones Presupuestarias establezcan para cada Ejercicio Fiscal.
 
-Tasa es la suma de dinero que el Estado o alguno de sus organismos descentralizados, percibe por la prestación efectiva de un servicio público a una persona determinada, natural o jurídica, cuyo monto debe corresponder al costo o mantenimiento del servicio.
+26210 Viáticos Nacionales Tasa es la suma de dinero que el Estado o alguno de sus organismos descentralizados, percibe por la prestación efectiva de un servicio público a una persona determinada, natural o jurídica, cuyo monto debe corresponder al costo o mantenimiento del servicio.
 
-Comidas y bebidas consumidas por los establecimientos hospitalarios, penitenciarios, de orfandad, cuarteles, etc.
+27210 Tasas Comidas y bebidas consumidas por los establecimientos hospitalarios, penitenciarios, de orfandad, cuarteles, etc.
 
 Comprende además, los gastos eventuales para el refrigerio al personal, almuerzos o cenas de trabajo, debidamente autorizados por autoridad competente. Incluye los gastos realizados por suministro de desayuno escolar.
 
 32310 Prendas de Vestir No incluye la compra de calzados.
 
-Papel de escritorio en sus diferentes variedades de uso común en oficinas, como ser: papel bond, papel cebolla, papel mimeógrafo, etc.
+31100 Alimentos y Bebidas para Personas Papel de escritorio en sus diferentes variedades de uso común en oficinas, como ser: papel bond, papel cebolla, papel mimeógrafo, etc.
 
-Preparados farmacéuticos para uso médico, preparados genéricos y de marca registrada presentados en ampollas, cápsulas, tabletas, ungüentos. Incluye oxigeno de uso médico, productos botánicos pulverizados o molidos o preparados de otra forma. Asimismo, comprende sustancias químicas utilizadas en la preparación de productos farmacéuticos, como reactivos de análisis médicos, apósitos quirúrgicos, láminas de algodón medicinal, vendajes para fracturas, productos de sutura, etc.
+33100 Papel de Escritorio Preparados farmacéuticos para uso médico, preparados genéricos y de marca registrada presentados en ampollas, cápsulas, tabletas, ungüentos. Incluye oxigeno de uso médico, productos botánicos pulverizados o molidos o preparados de otra forma. Asimismo, comprende sustancias químicas utilizadas en la preparación de productos farmacéuticos, como reactivos de análisis médicos, apósitos quirúrgicos, láminas de algodón medicinal, vendajes para fracturas, productos de sutura, etc.
 
 En principio, los niños atendidos por la DINAF deberán recibir sus medicamentos y atención médica a través del sistema de salud pública.
 
-Tintas para escribir, dibujar e imprenta. Incluye pinturas, barnices, esmaltes y lacas, pigmentos y colores preparados, masillas y preparados similares no refractarios, para relleno y enlucido, disolventes, diluyentes y removedores de pintura. No incluye cartuchos de tinta de fotocopiadoras e impresoras.
+35210 Productos Farmacéuticos y Medicinales Varios Tintas para escribir, dibujar e imprenta. Incluye pinturas, barnices, esmaltes y lacas, pigmentos y colores preparados, masillas y preparados similares no refractarios, para relleno y enlucido, disolventes, diluyentes y removedores de pintura. No incluye cartuchos de tinta de fotocopiadoras e impresoras.
 
-35610 Gasolina Uso debidamente justificado. Aplicable solo a los meses de mayo y junio de 2018 35620 Diesel Uso debidamente justificado. Aplicable solo a los meses de mayo y junio de 2018 35650 Aceites y Grasas Lubricantes No incluye aceite de cocina. Aplicable solo a los meses de mayo y junio de 2018 35800 Productos de Material Plástico No incluye los artículos de cocina y comedor 36930 Elementos de Ferretería
+35500 Tintas, Pinturas y Colorantes 35610 Gasolina Uso debidamente justificado. Aplicable solo a los meses de mayo y junio de 2018 35620 Diesel Uso debidamente justificado. Aplicable solo a los meses de mayo y junio de 2018 35650 Aceites y Grasas Lubricantes No incluye aceite de cocina. Aplicable solo a los meses de mayo y junio de 2018 35800 Productos de Material Plástico No incluye los artículos de cocina y comedor 36930 Elementos de Ferretería
 
 Artículos varios de ferretería como tuercas, tornillos, clavos, roldanas, argollas 2 Reglamento de Viáticos y Otros Gastos de Viaje para Funcionarios y Empleados del Poder Ejecutivo. La Gaceta, 18 de noviembre de 2008.
 
-Objeto Descripción Observaciones Jabones, detergentes y cloro en todas sus formas; betunes, ceras y cremas para calzado, pisos, carrocerías, vidrios y metal; preparados para desodorizar ambientes. Incluye elementos de uso personal como pañales, toallas sanitarias, etc. Y utensilios de limpieza tales como cepillos, trapos en sus diversas formas, secadores, escobillones, baldes, palanganas, panas, etc. No Incluye preparados químicos para maquillaje e higiene personal.
+Objeto Descripción Observaciones Jabones, detergentes y cloro en todas sus formas; betunes, ceras y cremas para calzado, pisos, carrocerías, vidrios y metal; preparados para desodorizar ambientes. Incluye elementos de uso personal como pañales, toallas sanitarias, etc. Y utensilios de limpieza tales como cepillos, trapos en sus diversas formas, 39100 Elementos de Limpieza y Aseo Personal secadores, escobillones, baldes, palanganas, panas, etc. No Incluye preparados químicos para maquillaje e higiene personal.
 
-Lápices, lapiceros, carpetas, reglas, punteros, broches, alfileres, engrapadoras, perforadoras, pegamentos, borradores, sellos, tizas, marcadores, etc. Y demás elementos de uso común en oficinas y establecimientos de enseñanza Repuestos y accesorios menores considerados como instrumental complementarios de máquinas y equipos.
+Lápices, lapiceros, carpetas, reglas, punteros, broches, alfileres, engrapadoras, perforadoras, pegamentos, borradores, sellos, 39200 Útiles de Escritorio, Oficina y tizas, marcadores, etc. Y demás elementos de uso común en Enseñanza oficinas y establecimientos de enseñanza Repuestos y accesorios menores considerados como instrumental complementarios de máquinas y equipos.
 
-Comprende repuestos para máquinas de oficina en general, equipos de tracción, transporte y elevación, maquinarias y equipos de producción, equipos de computación (cartuchos de tinta para impresoras y fotocopiadoras, diskettes, discos compactos, unidades USB, mouse, etc.), casetes (audio y audiovisual), etc.
+Comprende repuestos para máquinas de oficina en general, equipos de tracción, transporte y elevación, maquinarias y equipos de producción, equipos de computación (cartuchos de 39600 Otros Repuestos y Accesorios Menores tinta para impresoras y fotocopiadoras, diskettes, discos compactos, unidades USB, mouse, etc.), casetes (audio y audiovisual), etc.
 
 #### Artículo 39
 
@@ -521,7 +531,7 @@ ANEXO B DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA SOLICITUD PARA COMPRA POR C
 
 Favor suministrar lo descrito a continuación:
 
-OBJETO DEL GASTO:
+LUGAR DIA MES AÑO OBJETO DEL GASTO:
 
 No.
 

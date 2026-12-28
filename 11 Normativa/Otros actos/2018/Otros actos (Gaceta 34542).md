@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34542 (2018-01-15)|La Gaceta 34
 paginas: "A. 1 - 68"
 sumario: "La Regulación de Aeronáutica Civil RAC-9 FACILITACIÓN DEL TRANSPORTE AÉREO."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180115-34542/download"
-extraido: "2026-11-15"
-huella: "598d530393daefae"
+extraido: "2026-12-28"
+huella: "0c51d847213ccb0f"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: La Regulación de Aeronáutica Civil RAC-9 FACILITACIÓN DEL TRANSPORTE AÉREO.
@@ -27,7 +27,7 @@ huella: "598d530393daefae"
 
 ## Texto
 
-Aeronáutica Civil resolución no. 012-17 APROBACIÓN DE LA REGULACIÓN DE AERONÁUTICA CIVIL RAC-9 FACILITACIÓN DEL TRANSPORTE AÉREO AGENCIA HONDUREÑA DE AERONAUTICA CIVIL (AHAC).- Comayagüela, municipio del Distrito Central, veintiocho (28) de diciembre de dos mil diecisiete (2017).
+Agencia Hondureña de Aeronáutica Civil resolución no. 012-17 APROBACIÓN DE LA REGULACIÓN DE AERONÁUTICA CIVIL RAC-9 FACILITACIÓN DEL TRANSPORTE AÉREO AGENCIA HONDUREÑA DE AERONAUTICA CIVIL (AHAC).- Comayagüela, municipio del Distrito Central, veintiocho (28) de diciembre de dos mil diecisiete (2017).
 
 VISTAS: Las diligencias conformadas de oficio para la aprobación de LA REGULACIÓN DE AERONÁUTICA CIVIL RAC-9 FACILITACION DEL TRANSPORTE AEREO. CONSIDERANDO (1): Que mediante Decreto Legislativo No. 89 de fecha dieciocho (18) de febrero de mil novecientos cuarenta y cuatro (1944), el Estado de Honduras ratificó el Convenio de Aviación Civil Internacional, mismo que fue depositado el siete (07) de mayo de ese mismo año; y como tal, debe dar cumplimiento a dicho Convenio y a las normas contenidas en sus anexos técnicos. CONSIDERANDO (2): Que de conformidad con lo previsto en el Artículo 37 del mencionado Convenio Internacional, los Estados Parte se comprometieron a colaborar a fin de lograr el más alto grado de uniformidad posible en sus reglamentaciones, normas, procedimientos y organización relativos a las aeronaves, personal, aerovías y servicios auxiliares y en todas las cuestiones en que tal uniformidad facilite y mejore la navegación aérea; para lo cual, la Organización de Aviación Civil Internacional (OACI) adopta y enmienda las normas, métodos recomendados y procedimientos internacionales correspondientes, contenidos en los Anexos técnicos a dicho Convenio. CONSIDERANDO (3): Que el Anexo 9 al mencionado Convenio sobre Aviación Civil Internacional, denominado “FACILITACIÓN” contiene una serie de pautas encaminadas a estandarizar internacionalmente los procedimientos y las medidas para agilizar los trámites requeridos a aeronaves, pasajeros y sus equipajes, tripulación, carga, correo y suministros en el tránsito internacional, favoreciendo la eficacia y eficiencia de los controles fronterizos. CONSIDERANDO (4): Que al tenor legal de la Ley de Aeronáutica Civil, el Estado de Honduras podrá adoptar cualesquiera normas, procedimientos o métodos técnicos de navegación aérea o de aviación aprobados y recomendados por la Organización de Aviación Civil Internacional. CONSIDERANDO (5):
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21)|La Gaceta 35
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220121-35828/download"
-extraido: "2026-11-14"
-huella: "e3d74dc49f43a57e"
+extraido: "2026-12-28"
+huella: "fab574cc44ea1f4e"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -26,6 +26,8 @@ huella: "e3d74dc49f43a57e"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Poder Judicial
 
 CERTIFICACIÓN
 

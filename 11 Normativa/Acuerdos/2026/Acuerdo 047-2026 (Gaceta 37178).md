@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37178 (2026-06-26)|La Gaceta 37
 paginas: "A. 60 - 144"
 sumario: "Acuerdo SDN No. 046-2026, SDN No. 047-2026, SDN No. 050-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260626-37178/download"
-extraido: "2026-11-09"
-huella: "2873585d64ea2490"
+extraido: "2026-12-28"
+huella: "5a872425d251f3b1"
 ---
 <!-- portal:inicio -->
 # ACUERDO SDN No. 047-2026
@@ -1927,9 +1927,9 @@ HORAS DE EJERCICIO
 
 No.
 
-DESCRIPCIÓN DE LA FALTA DEMÉRITOS
+DESCRIPCIÓN DE LA FALTA DEMÉRITOS FÍSICO
 
-1 No reportar su llega al lugar de destino o domicilio durante la salida de fin de semana y permisos especiales 2 Descuidar la presentación y apariencia personal
+1 No reportar su llega al lugar de destino o domicilio durante la salida de fin de semana y permisos especiales 1 2 Descuidar la presentación y apariencia personal
 
 9. Del Uniforme
 
@@ -1937,9 +1937,9 @@ HORAS DE EJERCICIO
 
 No.
 
-DESCRIPCIÓN DE LA FALTA DEMÉRITOS
+DESCRIPCIÓN DE LA FALTA DEMÉRITOS FÍSICO
 
-1 No tener marcados (claves) sus uniformes, equipos y prendas personales 2 Portar paquetes o bultos que desentonen con el uniforme 1 3 No pulir los accesorios de sus uniformes 1
+1 No tener marcados (claves) sus uniformes, equipos y prendas personales 1 2 Portar paquetes o bultos que desentonen con el uniforme 1 3 No pulir los accesorios de sus uniformes 1
 
 #### Artículo 90
 
@@ -1953,29 +1953,47 @@ No
 
 DESCRIPCIÓN DE LA FALTA DEMÉRITOS AUTORIDAD QUE
 
-2 No cumplir correctamente una sanción de ejercicio físico 10 Juzgado de Instrucción Militar 10 Juzgado de Instrucción Militar 3 Desenvainar espadín sin motivo 10 Juzgado de Instrucción Militar 4 Dormir en lugares y en horarios no autorizados 10 Juzgado de Instrucción Militar 5 Recibir visita en lugares no autorizados 10 Juzgado de Instrucción Militar 6 Escribir en paredes o muebles 10 Juzgado de Instrucción Militar 8 No cumplir con las asignaciones del cine, club o cafetería 9 No estar preparado para el cumplimiento de la misión 10 Juzgado de Instrucción Militar 10 Juzgado de Instrucción Militar 10 Juzgado de Instrucción Militar 10 No seguir la cadena de mando 10 Juzgado de Instrucción Militar FALTA DEMÉRITOS AUTORIDAD QUE 10 Juzgado de Instrucción Militar 12 Retrasar una misión o comisión 10 Juzgado de Instrucción Militar 13 Solicitar permiso mediante engaño 10 Juzgado de Instrucción Militar 14 10 Juzgado de Instrucción Militar 15 Recibir visitas sin autorización 10 Juzgado de Instrucción Militar 10 Juzgado de Instrucción Militar 17 Promover rifas no autorizadas 15 Juzgado de Instrucción Militar 18 15 Juzgado de Instrucción Militar 19 Evadirse de una formación 15 Juzgado de Concurrir y deambular lugares no autorizados, que no van con la categoría del Estudiante 20 15 Juzgado de Instrucción Militar 21 Evadirse de deportes y educación física 15 Juzgado de 22 Faltar, abandonar o evadirse de una actividad programada;
+1 Acostarse en lugares no autorizados y en horas no establecidas 2 No cumplir correctamente una sanción de ejercicio físico CONOCERÁ 10 Juzgado de Instrucción Militar 10 Juzgado de Instrucción Militar 3 Desenvainar espadín sin motivo 10 Juzgado de Instrucción Militar 4 Dormir en lugares y en horarios no autorizados 10 Juzgado de Instrucción Militar 5 Recibir visita en lugares no autorizados 10 Juzgado de Instrucción Militar 6 Escribir en paredes o muebles 10 Juzgado de Instrucción Militar 7 Hacer o atender llamadas telefónicas sin autorización 8 No cumplir con las asignaciones del cine, club o cafetería 9 No estar preparado para el cumplimiento de la misión 10 Juzgado de Instrucción Militar 10 Juzgado de Instrucción Militar 10 Juzgado de Instrucción Militar 10 No seguir la cadena de mando 10 Juzgado de Instrucción Militar FALTA DEMÉRITOS AUTORIDAD QUE No DESCRIPCIÓN DE LA 11 Omitir honores a la Bandera o Himno Nacional CONOCERÁ 10 Juzgado de Instrucción Militar 12 Retrasar una misión o comisión 10 Juzgado de Instrucción Militar 13 Solicitar permiso mediante engaño 10 Juzgado de Instrucción Militar Estando uniformado, sentarse en lugares no prescritos, que pongan en precario el prestigio de la Institución 14 10 Juzgado de Instrucción Militar 15 Recibir visitas sin autorización 10 Juzgado de Instrucción Militar 16 No estar preparado para realizar prueba física sin causa justificada 10 Juzgado de Instrucción Militar 17 Promover rifas no autorizadas 15 Juzgado de Instrucción Militar Permitir o violar las disposiciones establecidas en el PON del Cuerpo, Ala o Cubierta de Estudiantes 18 15 Juzgado de Instrucción Militar 19 Evadirse de una formación 15 Juzgado de Concurrir y deambular lugares no autorizados, que no van con la categoría del Estudiante 20 Instrucción Militar 15 Juzgado de Instrucción Militar 21 Evadirse de deportes y educación física 15 Juzgado de 22 Faltar, abandonar o evadirse de una actividad programada;
 
-Inexactitud en el cumplimiento de sus obligaciones reglamentarias estipuladas en este reglamento 23 15 Juzgado de Instrucción Militar 15 Juzgado de Instrucción Militar FALTA DEMÉRITOS AUTORIDAD QUE 24 Dar o solicitar préstamo con intereses 15 Juzgado de 25 Contraer enfermedades por transmisión sexual 15 Juzgado de
+Inexactitud en el cumplimiento de sus obligaciones reglamentarias estipuladas en este reglamento 23 Instrucción Militar 15 Juzgado de Instrucción Militar 15 Juzgado de Instrucción Militar FALTA DEMÉRITOS AUTORIDAD QUE No DESCRIPCIÓN DE LA CONOCERÁ 24 Dar o solicitar préstamo con intereses 15 Juzgado de Instrucción Militar 25 Contraer enfermedades por transmisión sexual 15 Juzgado de
 
 b. De la educación y cortesía:
+
+Instrucción Militar
 
 AUTORIDAD
 
 No
 
-DESCRIPCIÓN DE LA FALTA DEMÉRIT
+DESCRIPCIÓN DE LA FALTA DEMÉRIT QUE CONOCERÁ
 
-1 Abandonar el salón de clases sin autorización del Instructor Militar o Docente.
+OS 1 Abandonar el salón de clases sin autorización del Instructor Militar o Docente.
 
-2 Omitir un saludo.
+10 Juzgado de Instrucción Militar 2 Omitir un saludo.
 
-10 Juzgado de Instrucción 3 Permitir ser tratado de "vos o de tú" por un subalterno.
+10 Juzgado de Instrucción Militar 3 Permitir ser tratado de "vos o de tú" por un subalterno.
 
-10 Juzgado de Instrucción 4 Hacer comentarios inapropiados contra el país de un Estudiante extranjero.
+10 Juzgado de Instrucción Militar 4 Hacer comentarios inapropiados contra el país de un Estudiante extranjero.
 
-5 Abusar de la confianza de un superior.
+10 Juzgado de Instrucción Militar 5 Abusar de la confianza de un superior.
 
-10 Juzgado de Instrucción 6 Irrespetar a las visitas de los Estudiantes.
+10 Juzgado de Instrucción Militar 6 Irrespetar a las visitas de los Estudiantes.
+
+10 Juzgado de Instrucción Militar
+
+c. De la limpieza y el orden:
+
+AUTORIDAD
+
+No
+
+DESCRIPCIÓN DE LA FALTA DEMÉRIT QUE CONOCERÁ
+
+OS 1 Introducir alimentos a la Escuela.
+
+10 Juzgado de Instrucción Militar 2 Satisfacer necesidades fisiológicas en lugares inapropiados.
+
+10 Juzgado de Instrucción Militar 3 Tener alimentos en la cómoda y en cualquier otro lugar de la Escuela.
 
 10 Juzgado de Instrucción Militar
 
@@ -1983,23 +2001,9 @@ AUTORIDAD
 
 No
 
-DESCRIPCIÓN DE LA FALTA DEMÉRIT
+DESCRIPCIÓN DE LA FALTA DEMÉRIT QUE CONOCERÁ
 
-1 Introducir alimentos a la Escuela.
-
-10 Juzgado de Instrucción 2 Satisfacer necesidades fisiológicas en lugares inapropiados.
-
-10 Juzgado de Instrucción 3 Tener alimentos en la cómoda y en cualquier otro lugar de la Escuela.
-
-10 Juzgado de Instrucción
-
-AUTORIDAD
-
-No
-
-DESCRIPCIÓN DE LA FALTA DEMÉRIT
-
-4 Uniforme roto.
+OS 4 Uniforme roto.
 
 10 Juzgado de Instrucción Militar
 
@@ -2009,45 +2013,49 @@ AUTORIDA
 
 No
 
-DESCRIPCIÓN DE LA FALTA DEMÉRITO
+DESCRIPCIÓN DE LA FALTA DEMÉRITO D QUE CONOCERÁ
 
-1 Ausentarse de la hora de estudio sin autorización.
+S 1 Ausentarse de la hora de estudio sin autorización.
 
-10 Juzgado de Instrucción 2 Dañar bienes del Estado (muebles, inmuebles, material didáctico, libros entre otros) 3 No cumplir con sus tareas académicas.
+10 Juzgado de Instrucción Militar 2 Dañar bienes del Estado (muebles, inmuebles, material didáctico, libros entre otros) 10 Juzgado de Instrucción Militar 3 No cumplir con sus tareas académicas.
 
-10 Juzgado de Instrucción Ingresar a redes sociales sin autorización, dentro de las instalaciones de la Escuela de Formación.
+10 Juzgado de Instrucción Militar Ingresar a redes sociales sin autorización, dentro de las instalaciones de la Escuela de Formación.
 
-5 Reprobar una asignatura en cualquier período académico.
+4 10 Juzgado de Instrucción Militar 5 Reprobar una asignatura en cualquier período académico.
 
 10 Juzgado de Instrucción
 
 e. Del servicio:
 
-AUTORIDA
-
-No
-
-DESCRIPCIÓN DE LA FALTA DEMÉRITO
-
-1 Tomarse atribuciones que no corresponden.
-
-10 Juzgado de Instrucción 2 Manchar los libros autorizados para uso de servicio.
-
-10 Juzgado de Instrucción 3 No cumplir con el Procedimiento Operativo Normal (PON) del servicio de guardia.
+Militar
 
 AUTORIDA
 
 No
 
-DESCRIPCIÓN DE LA FALTA DEMÉRITO
+DESCRIPCIÓN DE LA FALTA DEMÉRITO D QUE CONOCERÁ
 
-Familiarizarse con el interés de obtener u otorgar beneficios con personal de Cadetes, Tropa, Auxiliares y Personal Civil.
+S 1 Tomarse atribuciones que no corresponden.
 
-No entregar/recibir servicio de conformidad a las disposiciones Reglamentarias de la Escuela de Formación de Suboficiales.
+10 Juzgado de Instrucción Militar 2 Manchar los libros autorizados para uso de servicio.
 
-6 Tratar de sorprender o engañar a un superior al reportar novedades.
+10 Juzgado de Instrucción Militar 3 No cumplir con el Procedimiento Operativo Normal (PON) del servicio de guardia.
 
-10 Juzgado de Instrucción
+10 Juzgado de Instrucción Militar
+
+AUTORIDA
+
+No
+
+DESCRIPCIÓN DE LA FALTA DEMÉRITO D QUE CONOCERÁ
+
+S Familiarizarse con el interés de obtener u otorgar beneficios con personal de Cadetes, Tropa, Auxiliares y Personal Civil.
+
+4 10 Juzgado de Instrucción Militar No entregar/recibir servicio de conformidad a las disposiciones Reglamentarias de la Escuela de Formación de Suboficiales.
+
+5 10 Juzgado de Instrucción Militar 6 Tratar de sorprender o engañar a un superior al reportar novedades.
+
+10 Juzgado de Instrucción Militar
 
 b. Del cumplimiento de sanciones:
 
@@ -2055,21 +2063,21 @@ AUTORIDA
 
 No
 
-DESCRIPCIÓN DE LA FALTA DEMÉRITO
+DESCRIPCIÓN DE LA FALTA DEMÉRITO D QUE CONOCERÁ
 
-1 Evadir una sanción.
+S 1 Evadir una sanción.
 
-10 Juzgado de Instrucción 2 Hacer reclamos antes de cumplir una sanción.
+10 Juzgado de Instrucción Militar 2 Hacer reclamos antes de cumplir una sanción.
 
 10 Juzgado de Instrucción Militar
 
-c. Del comportamiento fuera de las instalaciones AUTORIDA No DESCRIPCIÓN DE LA FALTA DEMÉRITO 1 No atender el llamado en casos de emergencia nacional durante su fin de semana libre o permiso especial.
+c. Del comportamiento fuera de las instalaciones AUTORIDA No DESCRIPCIÓN DE LA FALTA DEMÉRITO D QUE CONOCERÁ S 1 No atender el llamado en casos de emergencia nacional durante su fin de semana libre o permiso especial.
 
-2 Transportarse en motocicletas.
+10 Juzgado de Instrucción Militar 2 Transportarse en motocicletas.
 
-10 Juzgado de Instrucción 3 Conducir cualquier tipo de automotores.
+10 Juzgado de Instrucción Militar 3 Conducir cualquier tipo de automotores.
 
-10 Juzgado de Instrucción
+10 Juzgado de Instrucción Militar
 
 d. Del uniforme
 
@@ -2077,61 +2085,63 @@ AUTORIDA
 
 No
 
-DESCRIPCIÓN DE LA FALTA DEMÉRITO
+DESCRIPCIÓN DE LA FALTA DEMÉRITO D QUE CONOCERÁ
 
-1 Usar el uniforme para actos no reglamentarios.
+S 1 Usar el uniforme para actos no reglamentarios.
 
-10 Juzgado de Instrucción 2 Modificar la talla del uniforme sin la debida autorización.
+10 Juzgado de Instrucción Militar 2 Modificar la talla del uniforme sin la debida autorización.
 
-10 Juzgado de Instrucción 3 Daños leves por negligencia al armamento asignado.
+10 Juzgado de Instrucción Militar 3 Daños leves por negligencia al armamento asignado.
 
-10 Juzgado de Instrucción 4 Daños por negligencia, a su equipo individual 10 Juzgado de Instrucción 5 No reportar desperfectos o averías en su armamento asignado.
+10 Juzgado de Instrucción Militar 4 Daños por negligencia, a su equipo individual 10 Juzgado de Instrucción Militar 5 No reportar desperfectos o averías en su armamento asignado.
 
-10 Juzgado de Instrucción 6 Intentar sacar prendas o equipo de uso militar de las instalaciones.
+10 Juzgado de Instrucción Militar 6 Intentar sacar prendas o equipo de uso militar de las instalaciones.
 
 10 Juzgado de Instrucción
 
-2. En su grado medio
+2. En su grado medio Militar
 
-a. Del porte, la conducta militar y la moral AUTORIDA No DESCRIPCIÓN DE LA FALTA DEMÉRITO Extralimitarse de permiso, o salida de fin de semana por un periodo de uno (1) a treinta (30) minutos, sin justificación debidamente comprobada.
+a. Del porte, la conducta militar y la moral AUTORIDA No DESCRIPCIÓN DE LA FALTA DEMÉRITO D QUE CONOCERÁ S Extralimitarse de permiso, o salida de fin de semana por un periodo de uno (1) a treinta (30) minutos, sin justificación debidamente comprobada.
 
-2 Dar declaraciones a los medios escritos y hablados sin autorización.
+1 20 Juzgado de Instrucción Militar 2 Dar declaraciones a los medios escritos y hablados sin autorización.
 
-Utilizar subalternos para realizar actividades personales tales como: planchar, lavar uniformes, pulir el equipo asignado, entre otros.
+20 Juzgado de Instrucción Militar Utilizar subalternos para realizar actividades personales tales como: planchar, lavar uniformes, pulir el equipo asignado, entre otros.
 
-4 Mentirle a un Superior.
+3 20 Juzgado de Instrucción Militar 4 Mentirle a un Superior.
 
-20 Juzgado de Instrucción
+20 Juzgado de Instrucción Militar
 
 AUTORIDA
 
 No
 
-DESCRIPCIÓN DE LA FALTA DEMÉRITO
+DESCRIPCIÓN DE LA FALTA DEMÉRITO D QUE CONOCERÁ
 
-Manifestar disgusto a las órdenes dadas en el cumplimiento del servicio o en el cumplimiento de sus deberes y obligaciones.
+S Manifestar disgusto a las órdenes dadas en el cumplimiento del servicio o en el cumplimiento de sus deberes y obligaciones.
 
-6 Discutir disposiciones de un superior 20 Juzgado de Instrucción 7 No acudir al llamado de un superior.
+5 20 Juzgado de Instrucción Militar 6 Discutir disposiciones de un superior 20 Juzgado de Instrucción Militar 7 No acudir al llamado de un superior.
 
-20 Juzgado de Instrucción 8 Infringir una orden militar.
+20 Juzgado de Instrucción Militar 8 Infringir una orden militar.
 
-20 Juzgado de Instrucción 9 Abrir sin autorización o no entregar correspondencia en tiempo y forma.
+20 Juzgado de Instrucción Militar 9 Abrir sin autorización o no entregar correspondencia en tiempo y forma.
 
-10 Negarse a declarar al ser citado para testificar.
+20 Juzgado de Instrucción Militar 10 Negarse a declarar al ser citado para testificar.
 
 20 Juzgado de Instrucción
 
 b. De la educación y cortesía.
 
+Militar
+
 AUTORIDA
 
 No
 
-DESCRIPCIÓN DE LA FALTA DEMÉRITO
+DESCRIPCIÓN DE LA FALTA DEMÉRITO D QUE CONOCERÁ
 
-1 Fumar dentro o fuera de la Escuela de Formación de Suboficiales.
+S 1 Fumar dentro o fuera de la Escuela de Formación de Suboficiales.
 
-20 Juzgado de Instrucción 2 Irrespeto al Jefe de Curso.
+20 Juzgado de Instrucción Militar 2 Irrespeto al Jefe de Curso.
 
 20 Juzgado de Instrucción Militar 3 Irrespetar a los símbolos patrios.
 
@@ -2139,7 +2149,7 @@ DESCRIPCIÓN DE LA FALTA DEMÉRITO
 
 c. Del estudio No
 
-DESCRIPCIÓN DE LA AUTORIDAD FALTA DEMÉRITOS autorización.
+DESCRIPCIÓN DE LA AUTORIDAD FALTA DEMÉRITOS QUE CONOCERÁ autorización.
 
 20 Juzgado de Instrucción 1 Ausentarse de un examen sin
 
@@ -2149,37 +2159,37 @@ AUTORIDA
 
 No
 
-DESCRIPCIÓN DE LA FALTA DEMÉRITO
+DESCRIPCIÓN DE LA FALTA DEMÉRITO D QUE CONOCERÁ
 
-1 Abuso de autoridad que no constituya delito.
+S 1 Abuso de autoridad que no constituya delito.
 
-15-20 Juzgado de Instrucción 2 Ocultar, encubrir o falsear la verdad en cualquier acto del servicio.
+15-20 Juzgado de Instrucción Militar 2 Ocultar, encubrir o falsear la verdad en cualquier acto del servicio.
 
-20 Juzgado de Instrucción 3 No presentarse a recibir servicio, sin justificación.
+20 Juzgado de Instrucción Militar 3 No presentarse a recibir servicio, sin justificación.
 
-20 Juzgado de Instrucción 4 Alterar turno de servicio, sin autorización.
+20 Juzgado de Instrucción Militar 4 Alterar turno de servicio, sin autorización.
+
+20 Juzgado de Instrucción Militar
+
+e. Del comportamiento fuera de las instalaciones AUTORIDAD No DESCRIPCIÓN DE LA FALTA DEMÉRITO QUE CONOCERÁ S 1 Visitar lugares de dudosa reputación.
 
 20 Juzgado de Instrucción
 
-e. Del comportamiento fuera de las instalaciones AUTORIDAD No DESCRIPCIÓN DE LA FALTA DEMÉRITO 1 Visitar lugares de dudosa reputación.
-
-20 Juzgado de Instrucción
-
-f. Del uniforme
+f. Del uniforme Militar
 
 AUTORIDA
 
 No
 
-DESCRIPCIÓN DE LA FALTA DEMÉRITO
+DESCRIPCIÓN DE LA FALTA DEMÉRITO D QUE CONOCERÁ
 
-20 Juzgado de Instrucción 1 Sacar prendas o equipo de uso militar de las instalaciones de la Escuela 2 Utilizar uniformes militares, para actividades fuera de las establecidas en las Escuela
+S 20 Juzgado de Instrucción 1 Sacar prendas o equipo de uso militar de las instalaciones de la Escuela Militar 2 Utilizar uniformes militares, para actividades fuera de las establecidas en las Escuela
 
 #### Artículo 91
 
 ARTÍCULO 91.- FALTAS GRAVES:
 
-1. De la conducta militar y moral
+1. De la conducta militar y moral 20 Juzgado de Instrucción Militar
 
 a. Juzgado de Instrucción Militar
 
@@ -2187,57 +2197,59 @@ AUTORIDA
 
 No
 
-DESCRIPCIÓN DE LA FALTA DEMÉRITO
+DESCRIPCIÓN DE LA FALTA DEMÉRITO D QUE CONOCERÁ
 
-1 Hacer insinuaciones o gestos en provocación de una relación amorosa.
+S 1 Hacer insinuaciones o gestos en provocación de una relación amorosa.
 
-2 Participar en riñas dentro de la Escuela de Formación de Suboficiales.
+26 Juzgado de Instrucción Militar 2 Participar en riñas dentro de la Escuela de Formación de Suboficiales.
 
-3 Faltarle el respeto a un Superior.
+30 Juzgado de Instrucción Militar 3 Faltarle el respeto a un Superior.
 
-30 Juzgado de Instrucción Contraer deudas fuera de la Escuela de Formación de Suboficiales, cuyos reclamos pongan en mal predicado de la misma.
+30 Juzgado de Instrucción Militar Contraer deudas fuera de la Escuela de Formación de Suboficiales, cuyos reclamos pongan en mal predicado de la misma.
 
-Subir videos y fotografías a las redes sociales, usando uniforme o realizando las actividades diarias denigrando la imagen de la institución.
+4 30 Juzgado de Instrucción Militar Subir videos y fotografías a las redes sociales, usando uniforme o realizando las actividades diarias denigrando la imagen de la institución.
 
-6 Viajar al extranjero sin autorización.
+5 30 Juzgado de Instrucción Militar 6 Viajar al extranjero sin autorización.
 
-30 Juzgado de Instrucción Quebrantar las normas de seguridad personal y de otros cuando se manipulen armas, municiones o explosivos.
+30 Juzgado de Instrucción Militar Quebrantar las normas de seguridad personal y de otros cuando se manipulen armas, municiones o explosivos.
 
-8 Uso de celulares o medios de comunicación sin autorización.
+7 30 Juzgado de Instrucción Militar 8 Uso de celulares o medios de comunicación sin autorización.
 
-30 Juzgado de 9 La pérdida de cursos militares especializados dentro de la formación militar.
+30 Juzgado de Instrucción Militar 9 La pérdida de cursos militares especializados dentro de la formación militar.
+
+30 Juzgado de Instrucción Militar
 
 AUTORIDA
 
 No
 
-DESCRIPCIÓN DE LA FALTA DEMÉRITO
+DESCRIPCIÓN DE LA FALTA DEMÉRITO D QUE CONOCERÁ
 
-10 Dar falso testimonio al ser testigo.
+S 10 Dar falso testimonio al ser testigo.
 
 30 Juzgado de
 
-b. Consejo Disciplinario
+b. Consejo Disciplinario Instrucción Militar AUTORIDA N
 
-AUTORIDA
+o. DESCRIPCIÓN DE LA FALTA DEMÉRITO
 
-N
+D QUE CONOCER
 
-o. DESCRIPCIÓN DE LA FALTA DEMÉRITO Á Forzar llavines, candados, puertas o ventanas, con el fin de ingresar a una instalación de la Escuela de Formación de Suboficiales.
+S Á Forzar llavines, candados, puertas o ventanas, con el fin de ingresar a una instalación de la Escuela de Formación de Suboficiales.
 
-2 Mantener una amistad manifiesta u otro tipo de relación con personas de dudosa reputación.
+1 N/A Consejo Disciplinario 2 Mantener una amistad manifiesta u otro tipo de relación con personas de dudosa reputación.
 
-Espiar personal de sexo opuesto, cuando se encuentre realizando actividades de aseo personal o cambio de vestuario.
+N/A Consejo Disciplinario Espiar personal de sexo opuesto, cuando se encuentre realizando actividades de aseo personal o cambio de vestuario.
 
-4 Participar en riñas fuera de la Escuela de Formación de Suboficiales.
+3 N/A Consejo Disciplinario 4 Participar en riñas fuera de la Escuela de Formación de Suboficiales.
 
-5 Abandonar las instalaciones de la Escuela sin autorización.
+N/A Consejo Disciplinario 5 Abandonar las instalaciones de la Escuela sin autorización.
 
 N/A Consejo Disciplinario Salir con fin de semana, habiéndosele notificado verbal o por escrito, la suspensión de la misma; aunque El Estudiante se encuentre en la lista de fin de semana.
 
-Compartir o publicar, por cualquier medio televisivo, escrito, redes sociales o dispositivos electrónicos; información relacionada con actos, disposiciones o novedades propias de las Fuerzas Armadas.
+6 N/A Consejo Disciplinario Compartir o publicar, por cualquier medio televisivo, escrito, redes sociales o dispositivos electrónicos; información relacionada con actos, disposiciones o novedades propias de las Fuerzas Armadas.
 
-8 Abuso de autoridad en contra del personal subalterno.
+7 N/A Consejo Disciplinario 8 Abuso de autoridad en contra del personal subalterno.
 
 N/A Consejo Disciplinario
 
@@ -2245,27 +2257,31 @@ AUTORIDA
 
 N
 
-o. DESCRIPCIÓN DE LA FALTA DEMÉRITO Á 9 Desobediencia o insubordinación manifiesta.
+o. DESCRIPCIÓN DE LA FALTA DEMÉRITO
+
+D QUE CONOCER
+
+S Á 9 Desobediencia o insubordinación manifiesta.
 
 N/A Consejo Disciplinario Recibir o escribir cartas o mensajes amorosos a compañeros (as), subalternos, superiores y demás personal de la Institución Militar.
 
-Sustraer de los departamentos / divisiones/secciones, oficinas administrativas de la Escuela, cualquier información, documentos, celulares, USB y cualquier aparato electrónico Prestar o donar uniformes a personas de la Escuela de Formación de Suboficiales o ajeno a la misma.
+10 N/A Consejo Disciplinario Sustraer de los departamentos / divisiones/secciones, oficinas administrativas de la Escuela, cualquier información, documentos, celulares, USB y cualquier aparato electrónico 11 N/A Consejo Disciplinario Prestar o donar uniformes a personas de la Escuela de Formación de Suboficiales o ajeno a la misma.
 
-13 Visitar (Entrar) al dormitorio del sexo opuesto, sin justificación.
+12 N/A Consejo Disciplinario 13 Visitar (Entrar) al dormitorio del sexo opuesto, sin justificación.
 
 N/A Consejo Disciplinario 14 Proferir insultos o amenazas en contra de un superior N/A Consejo Disciplinario 15 Portar armas dentro y fuera de La Escuela de Formación de Suboficiales.
 
-Realizar cualquier tipo de amenazas a muerte, dentro y fuera de la Escuela de Formación de Suboficiales.
+N/A Consejo Disciplinario Realizar cualquier tipo de amenazas a muerte, dentro y fuera de la Escuela de Formación de Suboficiales.
 
-17 Hostigamiento sexual debidamente comprobado.
+16 N/A Consejo Disciplinario 17 Hostigamiento sexual debidamente comprobado.
 
 N/A Consejo Disciplinario Cometer cualquier falta grave, estando condicionado, conforme a Acta de Condicionamiento firmada por las partes.
 
-19 Cometer tratos crueles, inhumanos o degradantes que vulnere la integridad física, psíquica o moral.
+18 N/A Consejo Disciplinario 19 Cometer tratos crueles, inhumanos o degradantes que vulnere la integridad física, psíquica o moral.
 
-Contraer matrimonio o unión de hecho, antes o durante sus años de formación en la Escuela para Formación.
+N/A Consejo Disciplinario Contraer matrimonio o unión de hecho, antes o durante sus años de formación en la Escuela para Formación.
 
-21 Cometer robo, hurto o ser cómplice de ello.
+20 N/A Consejo Disciplinario 21 Cometer robo, hurto o ser cómplice de ello.
 
 N/A Consejo Disciplinario
 
@@ -2275,31 +2291,31 @@ N
 
 o. DESCRIPCIÓN DE LA FALTA
 
-DEMÉRITO
+DEMÉRITO D QUE CONOCER
 
-Á Destruir o perder intencionalmente propiedad del Estado (material de Seguridad Nacional).
+S Á Destruir o perder intencionalmente propiedad del Estado (material de Seguridad Nacional).
 
-Difamar a un superior o subalterno, dentro y fuera de La Escuela de Formación de Suboficiales, previa confirmación.
+22 N/A Consejo Disciplinario Difamar a un superior o subalterno, dentro y fuera de La Escuela de Formación de Suboficiales, previa confirmación.
 
-Establecer relaciones amorosas con cualquier miembro de las Fuerzas Armadas o personal docente dentro o fuera de Escuela de Formación.
+23 N/A Consejo Disciplinario Establecer relaciones amorosas con cualquier miembro de las Fuerzas Armadas o personal docente dentro o fuera de Escuela de Formación.
 
-25 Embarazar a una mujer, dentro o fuera de La Escuela de Formación de Suboficiales.
+24 N/A Consejo Disciplinario 25 Embarazar a una mujer, dentro o fuera de La Escuela de Formación de Suboficiales.
 
-26 Formar parte o asistir a reuniones de partidos políticos.
+N/A Consejo Disciplinario 26 Formar parte o asistir a reuniones de partidos políticos.
 
 N/A Consejo Disciplinario 27 Haber sido sometido a dos (02) Tribunales de Honor.
 
 N/A Consejo Disciplinario 28 Introducir o consumir drogas dentro o fuera de la Escuela de Formación de Suboficiales.
 
-29 Inducir al consumo de drogas dentro o fuera de la Escuela de Formación de Suboficiales Ingresar y/o consumir bebidas alcohólicas, cigarrillos o cualquier tipo de estupefacientes, alucinógenos y sustancias psicotrópicas dentro y fuera de las instalaciones.
+N/A Consejo Disciplinario 29 Inducir al consumo de drogas dentro o fuera de la Escuela de Formación de Suboficiales N/A Consejo Disciplinario Ingresar y/o consumir bebidas alcohólicas, cigarrillos o cualquier tipo de estupefacientes, alucinógenos y sustancias psicotrópicas dentro y fuera de las instalaciones.
 
-31 Hacer y ser objeto de videos o fotos pornográficas.
+30 N/A Consejo Disciplinario 31 Hacer y ser objeto de videos o fotos pornográficas.
 
 N/A Consejo Disciplinario 32 Paternidad o Maternidad biológicamente comprobada.
 
 N/A Consejo Disciplinario 33 Participar como autor, cómplice o encubridor en la comisión de un delito.
 
-34 Sobrepasar el límite en deméritos autorizados.
+N/A Consejo Disciplinario 34 Sobrepasar el límite en deméritos autorizados.
 
 N/A Consejo Disciplinario
 
@@ -2307,55 +2323,69 @@ AUTORIDA D QUE CONOCER
 
 N
 
-o. DESCRIPCIÓN DE LA FALTA DEMÉRITO Á Adulterar, falsificar, facilitar documentos de uso exclusivo de las Escuelas de Formación para Suboficiales.
+o. DESCRIPCIÓN DE LA FALTA DEMÉRITO S Á Adulterar, falsificar, facilitar documentos de uso exclusivo de las Escuelas de Formación para Suboficiales.
 
-36 Dar positivo a una prueba de alcoholemia o toxicológico N/A Consejo Disciplinario El homosexualismo, lesbianismo y variantes en cualquiera de sus manifestaciones comprobadas dentro y fuera de la Escuela para Formación.
+35 N/A Consejo Disciplinario 36 Dar positivo a una prueba de alcoholemia o toxicológico N/A Consejo Disciplinario El homosexualismo, lesbianismo y variantes en cualquiera de sus manifestaciones comprobadas dentro y fuera de la Escuela para Formación.
 
-Manifestaciones, relaciones o insinuaciones amorosas y/o sexuales con personas del mismo sexo o del sexo opuesto.
+37 N/A Consejo Disciplinario Manifestaciones, relaciones o insinuaciones amorosas y/o sexuales con personas del mismo sexo o del sexo opuesto.
 
-Escalamiento de muralla de las Escuelas, Unidades, Bases Militares o del lugar donde se pernocte conforme a lo estipulado 40 Realizarse tatuajes durante el período de formación.
+38 N/A Consejo Disciplinario Escalamiento de muralla de las Escuelas, Unidades, Bases Militares o del lugar donde se pernocte conforme a lo estipulado 39 N/A Consejo Disciplinario 40 Realizarse tatuajes durante el período de formación.
 
 N/A Consejo Disciplinario 41 Realizarse perforaciones durante su período de formación para el personal masculino.
 
-Realizarse otras perforaciones que no estén aprobadas para el personal femenino durante su período de formación.
+N/A Consejo Disciplinario Realizarse otras perforaciones que no estén aprobadas para el personal femenino durante su período de formación.
 
-Ejecutar actos en deshonra del uniforme que hayan tenido consecuencia en la opinión pública.
+42 N/A Consejo Disciplinario Ejecutar actos en deshonra del uniforme que hayan tenido consecuencia en la opinión pública.
 
-44 Informar a personas ajenas a la institución sobre asuntos de seguridad nacional.
+43 N/A Consejo Disciplinario 44 Informar a personas ajenas a la institución sobre asuntos de seguridad nacional.
 
-Haber cometido vejamen debidamente comprobado o causar daños físicos, psicológicos y morales a compañeros o subalternos.
+N/A Consejo Disciplinario Haber cometido vejamen debidamente comprobado o causar daños físicos, psicológicos y morales a compañeros o subalternos.
 
-46 Extralimitarse de permiso, o salida de fin de semana por un período N/A Consejo Disciplinario AUTORIDA N
+45 N/A Consejo Disciplinario 46 Extralimitarse de permiso, o salida de fin de semana por un período N/A Consejo Disciplinario AUTORIDA N
 
-o. DESCRIPCIÓN DE LA FALTA DEMÉRITO Á mayor a seis (6) horas sin justificación.
+o. DESCRIPCIÓN DE LA FALTA DEMÉRITO
+
+D QUE CONOCER
+
+S Á mayor a seis (6) horas sin justificación.
 
 Ser parte de un proceso judicial penal dentro y fuera de la Escuela de Formación de Suboficiales, ya sea como autor o cómplice, por denuncia interpuesta y haberse decretado auto de formal procesamiento, que le impida asistir o permanecer en la Escuela de Formación.
 
-48 Hurtar o robar prendas u objetos, o ser cómplice de ello.
+47 N/A Consejo Disciplinario 48 Hurtar o robar prendas u objetos, o ser cómplice de ello.
 
 N/A Consejo Disciplinario 49 Imprudencia temeraria o tentativa de delito.
 
-N/A Consejo Disciplinario Mantener relaciones sexuales o amorosas debidamente comprobadas con los Oficiales, Suboficiales, Cadetes, Estudiantes, Tropa, Auxiliares y Docentes, dentro y fuera de las instalaciones de las Fuerzas Armadas Estar o haber sido involucrado como autor o cómplice en actos de escándalo público o riña; el cual sea del conocimiento de las autoridades de la Escuela de Formación.
+N/A Consejo Disciplinario Mantener relaciones sexuales o amorosas debidamente comprobadas con los Oficiales, Suboficiales, Cadetes, Estudiantes, Tropa, Auxiliares y Docentes, dentro y fuera de las instalaciones de las Fuerzas Armadas 50 N/A Consejo Disciplinario Estar o haber sido involucrado como autor o cómplice en actos de escándalo público o riña; el cual sea del conocimiento de las autoridades de la Escuela de Formación.
 
-52 Embarazo o aborto, comprobado por el Hospital Militar o Centros Médicos autorizados.
+51 N/A Consejo Disciplinario 52 Embarazo o aborto, comprobado por el Hospital Militar o Centros Médicos autorizados.
 
-Ejecutar actos de carácter deshonroso que vayan en detrimento de la ética profesional, decoro militar, dignidad y honor que lesionen la buena reputación, imagen y prestigio de las Fuerza Armadas.
+N/A Consejo Disciplinario Ejecutar actos de carácter deshonroso que vayan en detrimento de la ética profesional, decoro militar, dignidad y honor que lesionen la buena reputación, imagen y prestigio de las Fuerza Armadas.
 
-54 Cometer actos vandálicos o daños contra la propiedad privada y propiedad del Estado.
+53 N/A Consejo Disciplinario 54 Cometer actos vandálicos o daños contra la propiedad privada y propiedad del Estado.
+
+N/A Consejo Disciplinario
 
 AUTORIDA
 
 N
 
-o. DESCRIPCIÓN DE LA FALTA DEMÉRITO Á Incurrir en la acumulación máxima anual de 175 deméritos, los cuales serán acumulativos siempre y cuando sea menor a 175 deméritos.
+o. DESCRIPCIÓN DE LA FALTA DEMÉRITO
 
-Incurrir en la acumulación máxima total de deméritos 523 deméritos, durante su permanencia en la Escuela de Formación.
+D QUE CONOCER
 
-Haber sido sancionado en el período de un año con cuatro arrestos en su grado medio o máximo; contándose el período de éste a partir de la primera sanción impuesta.
+S Á Incurrir en la acumulación máxima anual de 175 deméritos, los cuales serán acumulativos siempre y cuando sea menor a 175 deméritos.
 
-58 Cometer dos faltas disciplinarias menos graves después de haber sido postergado.
+55 N/A Consejo Disciplinario Incurrir en la acumulación máxima total de deméritos 523 deméritos, durante su permanencia en la Escuela de Formación.
 
-Quedarse faltista por espacio de 12 horas sin causa justificada y que no se haya comunicado por ningún medio.
+56 N/A Consejo Disciplinario Haber sido sancionado en el período de un año con cuatro arrestos en su grado medio o máximo; contándose el período de éste a partir de la primera sanción impuesta.
+
+57 N/A Consejo Disciplinario 58 Cometer dos faltas disciplinarias menos graves después de haber sido postergado.
+
+N/A Consejo Disciplinario Quedarse faltista por espacio de 12 horas sin causa justificada y que no se haya comunicado por ningún medio.
+
+59
+
+2. De la educación y la cortesía N/A Consejo Disciplinario
 
 a. Juzgado de Instrucción Militar
 
@@ -2383,11 +2413,13 @@ o. DESCRIPCIÓN DE LA FALTA
 
 DEMÉRIT
 
-OS Á
+OS
 
-1 Discriminación por sexo, raza, color, idioma, origen social o religión.
+D QUE CONOCER
 
-3. Del estudio
+Á 1 Discriminación por sexo, raza, color, idioma, origen social o religión.
+
+3. Del estudio Consejo Disciplinario
 
 a. Juzgado de Instrucción Militar
 
@@ -2399,7 +2431,9 @@ o. DESCRIPCIÓN DE LA FALTA
 
 DEMÉRIT
 
-Á 1 No presentarse a un examen sin autorización.
+OS Á
+
+1 No presentarse a un examen sin autorización.
 
 25 Juzgado de Instrucción Militar 2 Intento de fraude académico.
 
@@ -2421,7 +2455,9 @@ TIPO DE SANCIÓN
 
 Expulsión Consejo Académico 2 Reprobar la recuperación de una clase militar dentro de un espacio curricular/bloque/modulo.
 
-3 Plagio de un documento parcial o total, para utilizarlo como trabajo de estudio.
+Separación Consejo Académico 3 Plagio de un documento parcial o total, para utilizarlo como trabajo de estudio.
+
+Separación Consejo Académico
 
 AUTORIDA
 
@@ -2429,35 +2465,41 @@ N
 
 o. DESCRIPCIÓN DE LA FALTA
 
-TIPO DE SANCIÓN
+TIPO DE SANCIÓN D QUE CONOCER
 
 Á 4 Hurtar, robar o comprar exámenes. Expulsión Consejo Académico Comprar o sobornar al personal administrativo, académico, docentes e instructores para obtener información para su beneficio.
 
-6 Haber reprobado cuatro clases en el transcurso del año educativo.
+5 Expulsión Consejo Académico 6 Haber reprobado cuatro clases en el transcurso del año educativo.
 
 Separación Consejo Académico 7 Reprobar dos pruebas físicas evaluadas en el período de un año.
 
 Separación Consejo Académico Estudiantes que acumulen al año 60 días en reposo relativo o absoluto (alternos o consecutivos) por actividades que no sean producto de su formación militar.
 
-Estudiantes que acumulen al año 150 días de reposo en el término de un año por actividades propias de la Escuela de Formación 10 Reprobar la recuperación de una asignatura distinta a la formación militar.
+8 Separación Consejo Académico Estudiantes que acumulen al año 150 días de reposo en el término de un año por actividades propias de la Escuela de Formación 9 Separación Consejo Académico 10 Reprobar la recuperación de una asignatura distinta a la formación militar.
 
-11 Reprobar la recuperación de una asignatura habiendo sido postergado.
+Separación Consejo Académico 11 Reprobar la recuperación de una asignatura habiendo sido postergado.
 
-Reprobar cuatro parciales de las asignaturas distintas a la formación militar en el transcurso del año educativo de acuerdo a las normativas de la Secretaría de Educación.
+Separación Consejo Académico Reprobar cuatro parciales de las asignaturas distintas a la formación militar en el transcurso del año educativo de acuerdo a las normativas de la Secretaría de Educación.
+
+12 Separación Consejo Académico
 
 13. Autolesión o tendencia suicida Separación Consejo Académico Del servicio AUTORIDA N
 
 o. DESCRIPCIÓN DE LA FALTA
 
-DEMÉRIT
+DEMÉRIT D QUE CONOCER
 
-Á 1 Dormirse en servicio.
+OS Á
+
+1 Dormirse en servicio.
 
 30 Juzgado de Instrucción Militar 2 Negarse a realizar servicio o las obligaciones dentro de ella, sin justificación.
 
-3 Abandonar el servicio o función para lo que haya sido nombrado.
+30 Juzgado de Instrucción Militar 3 Abandonar el servicio o función para lo que haya sido nombrado.
 
-30 Juzgado de Instrucción Omitir novedades verbales o escritas durante el servicio con perjuicio mayor para la Escuela de Formación de Suboficiales.
+30 Juzgado de Instrucción Militar Omitir novedades verbales o escritas durante el servicio con perjuicio mayor para la Escuela de Formación de Suboficiales.
+
+4 30 Juzgado de Instrucción Militar
 
 4. Del armamento, municiones, equipo militar y explosivos
 
@@ -2469,25 +2511,29 @@ N
 
 o. DESCRIPCIÓN DE LA FALTA
 
-DEMÉRIT
+DEMÉRIT D QUE CONOCER
 
-Á 1 Descuidar o dañar su equipo individual.
+OS Á
 
-25 Juzgado de Instrucción 2 Extraviar su equipo individual y/o sus accesorios.
+1 Descuidar o dañar su equipo individual.
 
-25 Juzgado de Instrucción 3 Perder o extraviar piezas de su arma asignada.
+25 Juzgado de Instrucción Militar 2 Extraviar su equipo individual y/o sus accesorios.
 
-30 Juzgado de Instrucción 4 Dañar armamento asignado.
+25 Juzgado de Instrucción Militar 3 Perder o extraviar piezas de su arma asignada.
+
+30 Juzgado de Instrucción Militar 4 Dañar armamento asignado.
 
 30 Juzgado de Instrucción Militar 5 Extraviar o dañar cualquier tipo de municiones.
 
-30 Juzgado de Instrucción 6 No reportar desperfectos o averías en su armamento.
+30 Juzgado de Instrucción Militar 6 No reportar desperfectos o averías en su armamento.
 
-30 Juzgado de Instrucción 7 Dañar cualquier tipo de explosivos.
+30 Juzgado de Instrucción Militar 7 Dañar cualquier tipo de explosivos.
 
 30 Juzgado de Instrucción Militar 8 Imprudencia y manejo descuidado en el uso de las armas, municiones y explosivos.
 
-Militar
+30 Juzgado de Instrucción Militar
+
+b. Consejo Disciplinario
 
 AUTORIDA
 
@@ -2495,13 +2541,15 @@ N
 
 o. DESCRIPCIÓN DE LA FALTA
 
-DEMÉRIT
+DEMÉRIT D QUE CONOCER
 
-Á 1 Perder o extraviar su arma asignada.
+OS Á
+
+1 Perder o extraviar su arma asignada.
 
 Consejo Disciplinario 2 Portar armas no reglamentarias dentro y fuera de la Escuela de Formación.
 
-3 Extraviar cualquier tipo de explosivos.
+Consejo Disciplinario 3 Extraviar cualquier tipo de explosivos.
 
 Consejo Disciplinario
 
@@ -2515,11 +2563,13 @@ N
 
 o. DESCRIPCIÓN DE LA FALTA
 
-DEMÉRIT
+DEMÉRIT D QUE CONOCER
 
-Á 1 Dañar o maltratar mobiliario asignado.
+OS Á
 
-25 Juzgado de Instrucción
+1 Dañar o maltratar mobiliario asignado.
+
+25 Juzgado de Instrucción Militar
 
 AUTORIDA
 
@@ -2527,17 +2577,19 @@ N
 
 o. DESCRIPCIÓN DE LA FALTA
 
-DEMÉRIT
+DEMÉRIT D QUE CONOCER
 
-Á 2 Dañar o maltratar equipo y/o herramientas de trabajo.
+OS Á
 
-25 Juzgado de Instrucción 3 Extraviar equipo y/o herramientas de trabajo.
+2 Dañar o maltratar equipo y/o herramientas de trabajo.
 
-25 Juzgado de Instrucción 4 Sustraer equipos y/o herramientas de los talleres sin autorización.
+25 Juzgado de Instrucción Militar 3 Extraviar equipo y/o herramientas de trabajo.
+
+25 Juzgado de Instrucción Militar 4 Sustraer equipos y/o herramientas de los talleres sin autorización.
 
 25 Juzgado de Instrucción
 
-b. Consejo Disciplinario
+b. Consejo Disciplinario Militar
 
 AUTORIDA D QUE CONOCER
 
@@ -2565,15 +2617,13 @@ ARTÍCULO 93.- Se le computará a cada estudiante ciento setenta y cinco (175) d
 
 ARTÍCULO 94.- Las sentencias que emita el Juzgado de Instrucción Militar para el cómputo de deméritos serán conforme a la tabla siguiente:
 
-FALTA TIPO DE ARRESTO DEMÉRITOS PENA PRINCIPAL/ LEVES
-
-1-9 Horas de Ejercicio físico 01 a 20 días en su grado mínimo.
+FALTA TIPO DE ARRESTO DEMÉRITOS PENA PRINCIPAL/ TIPO DE ACCESORIA LEVES 1-9 Horas de Ejercicio físico 01 a 20 días en su grado mínimo.
 
 10-15 Suspensión de privilegios
 
-GRAVES
+MENOS GRAVES
 
-21 a 40 en su grado Caminata con equipo de campaña y suspensión de medio 16-25 Caminata con equipo de GRAVES 41 a 60 26-30
+21 a 40 en su grado Caminata con equipo de campaña y suspensión de medio 16-25 privilegios Caminata con equipo de GRAVES 41 a 60 26-30
 
 #### Artículo 95
 
@@ -2581,7 +2631,7 @@ ARTÍCULO 95.- El arresto por una falta menos grave en su grado mínimo, medio y
 
 #### Artículo 96
 
-ARTÍCULO 96.- El arresto por una falta menos grave, en su grado medio y graves tendrá como pena accesoria, la suspensión de privilegios debiendo realizar caminata con equipo de campaña autorizado y mochila la cual no deberá contener un peso mayor de 20 libras para hombres y 15 libras para mujeres, caminará desde la diana hasta la retreta; exceptuando el horario de clases. privilegios Así mismo cuando un Estudiante, estando sancionado y con pena accesoria de mochila y equipo de campaña, pase a la situación de reposo, la sanción se suspenderá por el tiempo que dure el reposo y se retomará al cumplirlo previa recomendación del Departamento Médico.
+ARTÍCULO 96.- El arresto por una falta menos grave, en su grado medio y graves tendrá como pena accesoria, la suspensión de privilegios debiendo realizar caminata con equipo de campaña autorizado y mochila la cual no deberá contener un peso mayor de 20 libras para hombres y 15 libras para mujeres, caminará desde la diana hasta la retreta; exceptuando el horario de clases. campaña y suspensión de privilegios Así mismo cuando un Estudiante, estando sancionado y con pena accesoria de mochila y equipo de campaña, pase a la situación de reposo, la sanción se suspenderá por el tiempo que dure el reposo y se retomará al cumplirlo previa recomendación del Departamento Médico.
 
 #### Artículo 97
 
@@ -2987,7 +3037,7 @@ ENRIQUE RODRÍGUEZ BURCHARD SECRETARIO DE ESTADO EN EL DESPACHO DE DEFENSA NACIO
 
 SEGUNDO LUGAR TERCER LUGAR FUERZA AÉREA HONDUREÑA EGRESADO PRIMER LUGAR
 
-SEGUNDO LUGAR TERCER LUGAR FUERZA NAVAL DE HONDURAS EGRESADO PRIMER LUGAR
+SEGUNDO LUGAR TERCER LUGAR EFSOFAH FUERZA NAVAL DE HONDURAS EGRESADO PRIMER LUGAR
 
 SEGUNDO LUGAR TERCER LUGAR
 

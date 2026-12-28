@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "SCGG-00468-2018"
 titulo: "ACUERDO No. SCGG-00468-2018"
-emisor: "SECRETARÍA DE COORDINACIÓN GENERAL DE GOBIERNO"
+emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 34778
 gaceta_fecha: "2018-10-26"
 gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34778 (2018-10-26)|La Gaceta 34778]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo No. SCGG-00468-2018; SECRETARÍA DE DESARROLLO DE INCLUSIÓN SOCIAL: Acuerdo Ministerial número 079-SEDIS-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181026-34778/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "88dc1361dc54beb4"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "88dc1361dc54beb4"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | SCGG-00468-2018 |
-| Emisor | SECRETARÍA DE COORDINACIÓN GENERAL DE GOBIERNO |
+| Emisor | Secretaría de Coordinación General de Gobierno |
 | Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34778 (2018-10-26)\|La Gaceta 34778]] del 2018-10-26 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. SCGG-00468-2018; SECRETARÍA DE DESARROLLO DE INCLUSIÓN SOCIAL: Acuerdo Ministerial número 079-SEDIS-2018 |

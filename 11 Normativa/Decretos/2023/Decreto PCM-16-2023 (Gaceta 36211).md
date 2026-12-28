@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "PCM-16-2023"
 titulo: "DECRETO EJECUTIVO NÚMERO PCM 16-2023"
-emisor: "No consta en la fuente"
+emisor: "Poder Ejecutivo"
 gaceta_numero: 36211
 gaceta_fecha: "2023-04-24"
 gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36211 (2023-04-24)|La Gaceta 36211]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230424-36211/download"
-extraido: "2026-11-14"
+extraido: "2026-12-28"
 huella: "8eb49d9e1ee82728"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "8eb49d9e1ee82728"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | PCM-16-2023 |
-| Emisor | No consta en la fuente |
+| Emisor | Poder Ejecutivo |
 | Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36211 (2023-04-24)\|La Gaceta 36211]] del 2023-04-24 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |

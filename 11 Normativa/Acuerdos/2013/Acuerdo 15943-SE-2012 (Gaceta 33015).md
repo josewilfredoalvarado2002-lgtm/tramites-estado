@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33015 (2013-01-03)|La Gaceta 33
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130103-33015/download"
-extraido: "2026-11-15"
-huella: "cd91c66cd778191a"
+extraido: "2026-12-28"
+huella: "712ed05a537ebf83"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 15943-SE-2012
@@ -27,7 +27,17 @@ huella: "cd91c66cd778191a"
 
 ## Texto
 
-estableciendo como fin primordial de la educación el desarrollo al máximo de sus potencialidades y su personalidad.
+Comayagüela, M. D. C., 17 de diciembre de 2012 EL SECRETARIO DE ESTADO EN EL DESPACHO DE EDUCACIÓN
+
+CONSIDERANDO: Que el Estado tiene la obligación de ofrecer a todas las personas en edad escolar o no, la posibilidad de acceso al Sistema Educativo Nacional, para universalizar la Educación Básica.
+
+CONSIDERANDO: Que la educación en todos los niveles del Sistema Educativo formal, excepto el nivel superior, será autorizada, organizada, dirigida y supervisada, exclusivamente por el Poder Ejecutivo por medio de la Secretaría de Estado en el Despacho de Educación.
+
+CONSIDERANDO: Que los hondureños y hondureñas en situación de analfabetismo, se consideran la manifestación extrema de la ausencia de capacidades, para enfrentar de manera apropiada los retos y desafíos de una sociedad humana cada vez más asentada en el conocimiento.
+
+CONSIDERANDO: Que la erradicación del analfabetismo es tarea primordial del Estado. Es deber de todos los hondureños cooperar para el logro de este fin.
+
+CONSIDERANDO: Que la Ley Fundamental de Educación garantiza el derecho humano a la Educación, garantizando el acceso equitativo de todas las personas sin discriminación, a una educación integral de calidad y reconoce al Educando como titular del derecho y actor principal, estableciendo como fin primordial de la educación el desarrollo al máximo de sus potencialidades y su personalidad.
 
 CONSIDERANDO: Que mediante Acuerdo Nº. 2475- SE-03 de fecha 8 de Julio de 2003, se aprobó el Reglamento del Trabajo Educativo Social 2003-2015 como requisito previo para optar al grado de cualquier modalidad de estudio del Nivel Medio del Sistema Educativo Nacional en Centros Educativos Oficiales, Semioficiales y Privados.
 

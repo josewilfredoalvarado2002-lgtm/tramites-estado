@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "64-2021"
 titulo: "ACUERDO No. 64-2021"
-emisor: "SECRETARIA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
+emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35631
 gaceta_fecha: "2021-06-18"
 gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35631 (2021-06-18)|La Gaceta 35631]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. 64-2021, Certificación No. 1074-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210618-35631/download"
-extraido: "2026-11-14"
+extraido: "2026-12-28"
 huella: "86ffabebce42714a"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "86ffabebce42714a"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 64-2021 |
-| Emisor | SECRETARIA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
+| Emisor | Secretaría de Gobernación, Justicia y Descentralización |
 | Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35631 (2021-06-18)\|La Gaceta 35631]] del 2021-06-18 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. 64-2021, Certificación No. 1074-2020 |

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36107 (2022-12-20)|La Gaceta 36
 paginas: "A. 5 - 28"
 sumario: "Acuerdo No. 037-2022,Acuerdo Institucional No. 039-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221220-36107/download"
-extraido: "2026-11-14"
-huella: "f7d08ef6a7747056"
+extraido: "2026-12-28"
+huella: "332221eccae61f62"
 ---
 <!-- portal:inicio -->
 # ACUERDO INSTITUCIONAL No. 039-2022
@@ -48,6 +48,8 @@ La Dirección Ejecutiva, en uso de las atribuciones que le confiere el artículo
 ACUERDA:
 
 APROBAR en todas y cada uno de sus partes el Reglamento para la Operatividad del TÉCNICO FORESTAL CALIFICADO, que literalmente dice:
+
+INDICE
 
 Capı́tulo I.- De las Abreviaturas y del Objeto …......................
 
@@ -809,59 +811,65 @@ Dado en la ciudad de Comayagüela, municipio del Distrito Central, a los treinta
 
 COMUNÍQUESE Y PUBLÍQUESE ING. LUIS EDGARDO SOLIZ LOBO DIRECTOR EJECUTIVO ICF ABG. DANIA MARIA RAMIREZ NAJERA SECRETARÍA GENERAL ICF ANEXO UNO (1) "LISTADO DE FALTAS FORESTALES ADMINISTRATIVAS PARA EFECTOS DEL TFC" No.
 
-FALTA GRAVEDAD
+FALTA GRAVEDAD OBSERVACIONES
 
 1 Efectuar aprovechamientos forestales diferentes a la prescripción silvícola aprobada.
 
-Muy grave 2 Daño o corte de árboles semilleros y/o selectos y árboles remanentes para la corta final.
+Muy grave Dependera si se determina que fue por un mal control en las operaciones, pasaria a ser Leve, si 2 Daño o corte de árboles semilleros y/o selectos y árboles remanentes para la corta final.
 
-Grave debe de ser notificado inmediatamente si se produce el 3 Daño a árboles hospederos de vida silvestre .
+Grave se realiza el cambio del arbol(es) dañados o cortados y la notificaión en tiempo y debida forma debe de ser notificado inmediatamente si se produce el 3 Daño a árboles hospederos de vida silvestre .
 
-Leve 4 Corte de árboles con marcas de límites de Plan de manejo Y Límites de Protección Muy graves 5 Corte de arboles Limites de Plan Operativo, Limite de Unidad de Corte, o Bacadilla.
+Leve daño. por ningún motivo se deben 4 Corte de árboles con marcas de límites de Plan de manejo Y Límites de Protección Muy graves cortar este tipo de árboles Se debe justificar el corte de estos 5 Corte de arboles Limites de Plan Operativo, Limite de Unidad de Corte, o Bacadilla.
 
-Leve 6 Construcción de caminos sin autorización del ICF.
+Leve arboles, si no pasa a ser grave fiscalia 6 Construcción de caminos sin autorización del ICF.
 
-Muy grave 7 Daños al suelo por el uso o la construcción de vías de saca sin autorización del ICF Leve funcionario o tecnico administrador de ICF, realizar la 8 Omisión total o parcial en el manejo de los residuos Leve Notificación, esta responsabilidad es del contratista, por lo tanto el 9 Incumplimiento de cierre de las vías de saca según la normativa técnica vigente.
+Muy grave las vias de saca, se definen en función de la operatividad del poa y es función del TFC, realizar 7 Daños al suelo por el uso o la construcción de vías de saca sin autorización del ICF Leve el diseño y posterior cierre de estas al omitirse, es obligación del funcionario o tecnico administrador de ICF, realizar la 8 Omisión total o parcial en el manejo de los residuos Leve notificación para su pronta ejecución.
 
-Leve 10 Incumplimiento de cierre de bacadillas según la normativa técnica vigente.
+Notificación, esta responsabilidad es del contratista, por lo tanto el 9 Incumplimiento de cierre de las vías de saca según la normativa técnica vigente.
 
-Leve 11 Utilizar guías de movilización, contraviniendo lo establecidos en el artículo 249 del Reglamento de la Ley Forestal y/o las normas técnicas vigentes. la investigacion demuestra la justificacion del extravio perdida., 12 Extravío o pérdida total o parcial de las guías de movilización.
+Leve TFC, debe notificar y exigir su cumplimiento.
 
-Grave guias, si despues de 6 meses de finalizado el poa la falta se convertira en grave, si despues de 13 La falta de devolución de las copias de las guías de movilización utilizadas Leve Se debe notificar y realizar informe de ubicación de las bacadillas siempre que estas esten ubicadas de acuerdo a la 14 La no ubicación de alcantarillas conforme a lo planificado en el Plan Operativo o lo autorizado por el ICF.
+10 Incumplimiento de cierre de bacadillas según la normativa técnica vigente.
 
-Leve 15 Incumplimiento en la construcción de alcantarillas conforme a lo planificado en el plan operativo.
+Leve igual al anterior 11 Utilizar guías de movilización, contraviniendo lo establecidos en el artículo 249 del Reglamento de la Ley Forestal y/o las normas técnicas vigentes. denuncia ante la fiscalia Muy grave investigación sobre la perdida, denuncias ante MP, notificaciones, recibo de entrega etc., puede cambiar la categoria si la investigacion demuestra la justificacion del extravio perdida., 12 Extravío o pérdida total o parcial de las guías de movilización.
 
-Grave 16 La falta de mantenimiento de caminos forestales antes de iniciar el aprovechamiento forestal de conformidad a lo especificado en el Plan Operativo.
+Grave asi mismo puede cambiar a leve o a muy grave si se demuestra un delito debe de ser notificado inmediatamente y darle un plazo perentorio para la entrega de las guias, si despues de 6 meses de finalizado el poa la falta se convertira en grave, si despues de 13 La falta de devolución de las copias de las guías de movilización utilizadas Leve ese periodo el ICF, solicita su devolucion y no lo hace, se convertira en una muy grave y pasara a la fiscalia del medio ambiente Se debe notificar y realizar informe de ubicación de las bacadillas siempre que estas esten ubicadas de acuerdo a la 14 La no ubicación de alcantarillas conforme a lo planificado en el Plan Operativo o lo autorizado por el ICF.
 
-17 Incumplimiento del compromiso de reposición de plantas del tres por uno.
+Leve normativa. no deberia de ocurrir, en caso de 15 Incumplimiento en la construcción de alcantarillas conforme a lo planificado en el plan operativo.
 
-Muy grave 18 La operación de una industria forestal primaria, secundaria o un plantel de venta de productos forestales, sin la respectiva licencia de operaciones emitida por el registro del ICF.
+Grave reincidencia se convertira en 16 La falta de mantenimiento de caminos forestales antes de iniciar el aprovechamiento forestal de conformidad a lo especificado en el Plan Operativo. generalmente esto no se da.
 
-19 El cambio de local de un establecimiento forestal (industria, plantel de venta u otros) sin haberse realizado la respectiva notificación ante el ICF.
+Leve Esto es un decreto, que actualmente tiene nueva 17 Incumplimiento del compromiso de reposición de plantas del tres por uno.
 
-La falta de notificación del aumento de la maquinaria de producción por una industria o establecimiento forestal o la omisión del trámite de reclasificación de la industria cuando así procediera, sin la correspondiente autorización del ICF.
+Muy grave normativa.
 
-La falta de notificación al ICF de continuidad o paro de operaciones, cambio de propietario, arrendamiento, o la constitución de otro derecho real sobre la industria, establecimiento o explotación forestal autorizada, así como del giro o la paralización de la misma.
+18 La operación de una industria forestal primaria, secundaria o un plantel de venta de productos forestales, sin la respectiva licencia de operaciones emitida por el registro del ICF.
 
-La omisión de la notificación ante el ICF por parte de los beneficiarios o ejecutores de Planes de Manejo u Operativos del registro de la tenencia y adquisición de su equipo e instalaciones utilizadas para el aprovechamiento, transporte e industrialización de productos forestales, así como el registro e identificación de su personal calificado y los cambios en el mismo.
+No corresponde al TFC 19 El cambio de local de un establecimiento forestal (industria, plantel de venta u otros) sin haberse realizado la respectiva notificación ante el ICF.
 
-La falta de presentación mensual o presentación tardía de los informes mensuales de producción, transformación y/o venta, por parte de la industria primaria, secundaria o de venta de productos forestales según sea el caso, dentro de los cinco días hábiles siguientes a la fecha de terminación del mes a que corresponde el informe.
+No corresponde al TFC La falta de notificación del aumento de la maquinaria de producción por una industria o establecimiento forestal o la omisión del trámite de reclasificación de la industria cuando así procediera, sin la correspondiente autorización del ICF.
 
-24 La falta del registro de las motosierras.
+20 No corresponde al TFC La falta de notificación al ICF de continuidad o paro de operaciones, cambio de propietario, arrendamiento, o la constitución de otro derecho real sobre la industria, establecimiento o explotación forestal autorizada, así como del giro o la paralización de la misma.
+
+21 No corresponde al TFC La omisión de la notificación ante el ICF por parte de los beneficiarios o ejecutores de Planes de Manejo u Operativos del registro de la tenencia y adquisición de su equipo e instalaciones utilizadas para el aprovechamiento, transporte e industrialización de productos forestales, así como el registro e identificación de su personal calificado y los cambios en el mismo.
+
+22 Leve La falta de presentación mensual o presentación tardía de los informes mensuales de producción, transformación y/o venta, por parte de la industria primaria, secundaria o de venta de productos forestales según sea el caso, dentro de los cinco días hábiles siguientes a la fecha de terminación del mes a que corresponde el informe.
+
+23 No corresponde al TFC 24 La falta del registro de las motosierras.
 
 Leve 25 Inicio de operaciones de aprovechamiento sin haberse efectuado la discusión pre-operacional.
 
-Muy grave Inicio de operaciones en otra unidad de corte, sin la debida autorización del técnico del ICF. Siempre que lo haya solicitado por escrito y el ICF no le haya resuelto en un plazo MAXIMO de CINCO DIAS HABILES La falta de cumplimiento de la presentación del respectivo plan de protección forestal por parte del titular del predio, exista o no plan de manejo, excepto cuando habiendo plan de manejo aprobado, lo haya incluido en el mismo.
+Muy grave generalmente esto no se da.
 
-28 Incumplimiento en las medidas de prevención contra incendios forestales (rondas y quemas) de conformidad al plan o programa de protección.
+Inicio de operaciones en otra unidad de corte, sin la debida autorización del técnico del ICF. Siempre que lo haya solicitado por escrito y el ICF no le haya resuelto en un plazo MAXIMO de CINCO DIAS HABILES 26 Leve La falta de cumplimiento de la presentación del respectivo plan de protección forestal por parte del titular del predio, exista o no plan de manejo, excepto cuando habiendo plan de manejo aprobado, lo haya incluido en el mismo.
 
-29 El incumplimiento de las medidas preventivas o combativas de brotes de plagas forestales, de parte de los propietarios de las áreas respectivas.
+27 Muy grave 28 Incumplimiento en las medidas de prevención contra incendios forestales (rondas y quemas) de conformidad al plan o programa de protección.
 
-30 La posesión de vida silvestre en peligro de extinción, amenazada o de preocupación especial sin el correspondiente registro ante el ICF.
+Muy grave 29 El incumplimiento de las medidas preventivas o combativas de brotes de plagas forestales, de parte de los propietarios de las áreas respectivas.
 
-31 Alterar marcas, cambio de limites, etc.
+Dentro del POA en ejecucion Muy grave 30 La posesión de vida silvestre en peligro de extinción, amenazada o de preocupación especial sin el correspondiente registro ante el ICF. si esto ocurre dentro del plan Muy grave operativo Notificar a la fiscalia del medio 31 Alterar marcas, cambio de limites, etc.
 
-Muy grave 32 No colocacion del rotulo de poa Leve 33 Aprovechamiento fuera de los limites de poa Muy grave 34 Aprovechamiento despues de la fecha de vencimiento del poa Muy grave 35 Alteracion de las guias de movilización Muy grave 37 No tener actualizada la bitacora del plan de manejo Leve
+Muy grave ambiente 32 No colocacion del rotulo de poa Leve Notificar a la fiscalia del medio 33 Aprovechamiento fuera de los limites de poa Muy grave ambiente Notificar a la fiscalia del medio 34 Aprovechamiento despues de la fecha de vencimiento del poa Muy grave ambiente Notificar a la fiscalia del medio 35 Alteracion de las guias de movilización Muy grave 36 Aprovechamiento de arboles dentro de las areas de proteccion hidrica (articulo 123 Ley Forestal) ambiente ICF, Fiscalia Muy grave 37 No tener actualizada la bitacora del plan de manejo Leve
 
 ## Fuente
 

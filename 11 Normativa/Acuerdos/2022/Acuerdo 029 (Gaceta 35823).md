@@ -5,13 +5,13 @@ numero: "029"
 titulo: "Según el sumario de La Gaceta: Certificación, Acuerdo No. 029"
 emisor: "ALCALDIA MUNICIPAL DEL DISTRITO CENTRAL"
 gaceta_numero: 35823
-gaceta_fecha: "2022-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35823 (2022-01-14)|La Gaceta 35823]]"
+gaceta_fecha: "2022-01-15"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35823 (2022-01-15)|La Gaceta 35823]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Acuerdo No. 029"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220114-35823/download"
-extraido: "2026-11-14"
-huella: "b22de918abc461eb"
+extraido: "2026-12-28"
+huella: "1fa539ee9b9938d8"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Certificación, Acuerdo No. 029
@@ -21,13 +21,13 @@ huella: "b22de918abc461eb"
 | Tipo de acto | Acuerdo |
 | Número | 029 |
 | Emisor | ALCALDIA MUNICIPAL DEL DISTRITO CENTRAL |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35823 (2022-01-14)\|La Gaceta 35823]] del 2022-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35823 (2022-01-15)\|La Gaceta 35823]] del 2022-01-15 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. 029 |
 
 ## Texto
 
-Distrito Central
+Alcaldía Municipal del Distrito Central
 
 CERTIFICACIÓN LA INFRASCRITA SECRETARIA MUNICIPAL DEL DISTRITO CENTRAL, CERTIFICA: EL ACUERDO No. 029 CONTENIDO EN EL ACTA No. 016 DE FECHA VEINTE DE DICIEMBRE DEL AÑO DOS MIL VEINTIUNO, EL CUAL LITERALMENTE DICE:
 
@@ -123,11 +123,17 @@ M³/Mes
 
 TARIFA L.
 
-COSTO FIJO POR CONEXIÓN
+COSTO FIJO POR CONEXIÓN CONSUMO AGUA
 
-0-20 31.80 1.59 PARA UN CONSUMO DE 20 m3 SEGMENTO 1 21-30 3.17 RANGO DE (0-20) L. 1.59 cada m3 31-40 5.23 Agua potable 20 m3 X L. 1,59=
+M³/Mes
 
-L. 31.80 41-50 9.10 Alcantarillado Sanitario L. 31,80 X 25%=
+MINIMO POR SEGMENTO L./M³ EJEMPLO DE CALCULO CATEGORIA DOMESTICA POR SEGMENTO 0-20 31.80 1.59 PARA UN CONSUMO DE 20 m3 SEGMENTO 1 21-30 3.17 RANGO DE (0-20) L. 1.59 cada m3 31-40 5.23 Agua potable 20 m3 X L. 1,59=
+
+L. 31.80
+
+EXCENTOS SEGMENTO 1
+
+41-50 9.10 Alcantarillado Sanitario L. 31,80 X 25%=
 
 L. 7.95 51-55 12.92 Mantenimiento de medidor
 
@@ -135,7 +141,7 @@ L. 1.50 56-Mas 16.11 Costo Fijo Por Conexión (EXENTOS)
 
 L. 0.00 0-20 65.80 3.28 Total a pagar
 
-L. 41.25 21-30 4.05 PARA UN CONSUMO DE 25 m3 SEGMENTO 2 31-40 6.18 RANGO DE (21-30) L. 4.05 cada m3 41-50 10.54 Agua potable 25 m3 X L. 4.05=
+L. 41.25 21-30 4.05 PARA UN CONSUMO DE 25 m3 SEGMENTO 2 31-40 6.18 RANGO DE (21-30) L. 4.05 cada m3 SEGMENTO 2 25.00 41-50 10.54 Agua potable 25 m3 X L. 4.05=
 
 L. 101.25 51-55 13.12 Alcantarillado Sanitario L. 101.25 X 25%=
 
@@ -145,7 +151,7 @@ L. 1.50 0-20 88.40 4.42 Costo Fijo Por Conexión
 
 L. 25.00 21-30 5.23 Total a pagar
 
-L. 153.06 31-40 7.37 PARA UN CONSUMO DE 35 m3 SEGMENTO 3 41-50 11.4 RANGO DE (31-40) L. 7.37 cada m3 51-55 14.42 Agua potable 35 m3 X L. 7.37=
+L. 153.06 31-40 7.37 PARA UN CONSUMO DE 35 m3 SEGMENTO 3 SEGMENTO 3 70.00 41-50 11.4 RANGO DE (31-40) L. 7.37 cada m3 51-55 14.42 Agua potable 35 m3 X L. 7.37=
 
 L. 257.95 56-Más 18.24 Alcantarillado Sanitario L. 257.95 X 25%= 0-20 141.60 7.08 Mantenimiento de medidor
 
@@ -153,17 +159,25 @@ L. 1.50 21-30 8.90 Costo Fijo Por Conexión
 
 L. 70.00 31-40 10.93 Total a pagar
 
-L. 393.94 41-50 13.58 PARA UN CONSUMO DE 50 m3 SEGMENTO 4 51-55 16.86 RANGO DE (41-50) L. 13.58 cada m3 56-Más 19.42 Agua potable 50 m3 X L. 13.58=
+L. 393.94
+
+SEGMENTO 4
+
+150.00 41-50 13.58 PARA UN CONSUMO DE 50 m3 SEGMENTO 4 51-55 16.86 RANGO DE (41-50) L. 13.58 cada m3 56-Más 19.42 Agua potable 50 m3 X L. 13.58=
 
 L. 679.00 0-20 119.00 5.95 Alcantarillado Sanitario L. 679.00 X 25%=
 
 L. 169.75 21-30 7.96 Mantenimiento de medidor
 
-L. 1.50 31-40 12.17 Costo Fijo Por Conexión
+L. 1.50 175.00
+
+CATEGORIA COMERCIAL
+
+31-40 12.17 Costo Fijo Por Conexión
 
 L. 150.00 41-50 16.03 Total a pagar
 
-L. 1,000.25 51-Mas 22.48 0-20 299.60 14.98 21-30 19.67 31-Mas 29.12 0-20 299.60 14.98 21-30 19.67 31-Mas 29.12 0-40 116.00 2.90 41-Más 2.90 EXCENTOS SEGMENTO 1 SEGMENTO 2 25.00 SEGMENTO 3 70.00 SEGMENTO 4 150.00 175.00 CATEGORIA COMERCIAL CATEGORIA INDUSTRIAL 250.00 CATEGORIA GOBIERNO 250.00 CATEGORIA PATRONATOS Y JUNTAS DE AGUA EXCENTOS Para el cálculo del valor a facturar mensualmente, adicional al valor del agua se suma lo siguiente:
+L. 1,000.25 51-Mas 22.48 0-20 299.60 14.98 21-30 19.67 31-Mas 29.12 0-20 299.60 14.98 21-30 19.67 31-Mas 29.12 0-40 116.00 2.90 41-Más 2.90 CATEGORIA INDUSTRIAL 250.00 CATEGORIA GOBIERNO 250.00 CATEGORIA PATRONATOS Y JUNTAS DE AGUA EXCENTOS Para el cálculo del valor a facturar mensualmente, adicional al valor del agua se suma lo siguiente:
 
 1.- Alcantarillado Sanitario se cobra de acuerdo al 25% sobre el valor de la factura de agua 2.- Mantenimiento del medidor: se cobra L. 1.50 por mes, cuando existe medidor 3.- Costo fijo de Conexión, aplicable a cada segmento.
 
@@ -221,7 +235,7 @@ La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus client
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 35823 del 2022-01-14, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20220114-35823/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 35823 del 2022-01-15, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20220114-35823/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

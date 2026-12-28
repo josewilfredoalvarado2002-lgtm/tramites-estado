@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34452 (2017-09-26)|La Gaceta 34
 paginas: "A. 1 - 8"
 sumario: "Acuerdo DGMM No. 006-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170926-34452/download"
-extraido: "2026-11-15"
-huella: "ce446aa6550241c5"
+extraido: "2026-12-28"
+huella: "4f2c98fab9e361f8"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo DGMM No. 006-2017.
@@ -27,7 +27,7 @@ huella: "ce446aa6550241c5"
 
 ## Texto
 
-Marina Mercante acuerdo dgmm no. 006-2017 Tegucigalpa, municipio del Distrito Central, siendo 22 de septiembre de 2017 La Dirección General de la Marina Mercante,
+Dirección General de la Marina Mercante acuerdo dgmm no. 006-2017 Tegucigalpa, municipio del Distrito Central, siendo 22 de septiembre de 2017 La Dirección General de la Marina Mercante,
 
 CONSIDERANDO: Que de conformidad al artículo 118, numeral 2 de la Ley General de la Administración Pública, se emitirán por Acuerdo los actos de carácter general que se dictaren en el ejercicio de la potestad reglamentaria.
 

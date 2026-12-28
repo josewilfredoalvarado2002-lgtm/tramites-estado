@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32590 (2011-08-10)|La Gaceta 32
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 016-2010, 017-2010,012-2010, 018-2010, 019-2010, y 020-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110810-32590/download"
-extraido: "2026-11-15"
-huella: "d109b4ca383e81fc"
+extraido: "2026-12-28"
+huella: "1416da8a7bf4bb1d"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 020-2010
@@ -38,6 +38,8 @@ Dispensar la publicación de Edictos para contraer Matrimonio Civil a:
 AMÍLCAR PAZ MEJÍA y
 
 CARLA PATRICIA MONGE ARITA
+
+Vecinos de Santa Rosa, municipio del departamento de Copán.
 
 Previo entero de (Lps. 150.00) CIENTO CINCUENTA LEMPIRAS EXACTOS, en la Tesorería General de la República.
 

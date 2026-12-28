@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33056 (2013-02-20)|La Gaceta 33
 paginas: "A. 1 - 24"
 sumario: "Acuerda: Reglamento de Personal para los Miembros de las Fuerzas Armadas de Honduras,2012.; Otros; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130220-33056/download"
-extraido: "2026-11-15"
-huella: "18baa007dffa06be"
+extraido: "2026-12-28"
+huella: "25f1bfdd7efc5a7c"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerda: Reglamento de Personal para los Miembros de las Fuerzas Armadas de Honduras,2012.; Otros; AVANCE
@@ -31,13 +31,15 @@ Fuerzas Armadas de Honduras
 
 ACUERDO No. S.D.N.-0201
 
-REGLAMENTO DE PERSONAL PARA LOS MIEMBROS DE LAS FUERZAS ARMADAS DE HONDURAS 2012
+REGLAMENTO DE PERSONAL PARA LOS MIEMBROS DE LAS FUERZAS ARMADAS DE HONDURAS 2012 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA.
 
-CONSIDERANDO: Que el artículo 34 numeral 4 de la Ley Constitutiva de las Fuerzas Armadas, establece como atribución de la Auditoría Jurídico Militar de las Fuerzas Armadas, elaborar o dictaminar los Anteproyectos de Leyes Militares o las Reformas y Derogatorias que le soliciten.
+CONSIDERANDO: Que la Constitución de la República en el Título V, Capítulo X de las Fuerzas, en su artículo 274, expresa: “Las Fuerzas Armadas estarán sujetas a las disposiciones de su Ley Constitutiva y a las demás Leyes y Reglamentos que regulen su funcionamiento”.
 
 CONSIDERANDO: Que es atribución del señor Comandante General de las Fuerzas Armadas, según el artículo 23, numeral 12, de la Ley Constitutiva de las Fuerzas Armadas, “Aprobar los Reglamentos de la presente Ley por conducto de la Secretaría de Estado en el Despacho de Defensa Nacional”.
 
 CONSIDERANDO: Que los avances profesionales operados en la Institución Armada, hacen necesaria la emisión de un nuevo Reglamento de Personal para los Miembros de las Fuerzas Armadas, que responda a las actuales exigencias y se adapte a las nuevas normativas jurídicas.
+
+CONSIDERANDO: Que el artículo 34 numeral 4 de la Ley Constitutiva de las Fuerzas Armadas, establece como atribución de la Auditoría Jurídico Militar de las Fuerzas Armadas, elaborar o dictaminar los Anteproyectos de Leyes Militares o las Reformas y Derogatorias que le soliciten.
 
 CONSIDERANDO: Que la Auditoría Jurídico Militar de las Fuerzas Armadas, dictaminó favorablemente para que se emita el nuevo Reglamento de Personal para los Miembros de las Fuerzas Armadas.
 

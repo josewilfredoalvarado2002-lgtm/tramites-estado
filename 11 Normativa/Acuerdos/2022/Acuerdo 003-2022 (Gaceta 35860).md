@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35860 (2022-02-28)|La Gaceta 35
 paginas: "A. 6 - 27"
 sumario: "Acuerdos C.D. SENASA 001-2022, C.D. SENASA 002-2022, C.D. SENASA 003-2022, SENASA N°. 185-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220228-35860/download"
-extraido: "2026-11-14"
-huella: "86d585a1b0343aea"
+extraido: "2026-12-28"
+huella: "8f4851f3440b4efa"
 ---
 <!-- portal:inicio -->
 # ACUERDO C.D. SENASA 003-2022
@@ -95,13 +95,15 @@ DETERMINACIÓN DE CATEGORÍAS, ZONAS, PERÍODOS DE LAS MISIONES, LÍMITES PARA V
 
 ARTÍCULO 8. Para los efectos de este Reglamento, los viáticos se asignarán con base a: las categorías, las zonas geográficas y periodo de la misión, de acuerdo con el detalle siguiente:
 
-1. CATEGORÍA DEL PERSONAL GRUPO PUESTOS QUE COMPRENDE
+1. CATEGORÍA DEL PERSONAL GRUPO PUESTOS QUE COMPRENDE CATEGORÍA OCUPACIONAL Miembros del Consejo Directivo del SENASA;
 
-Miembros del Consejo Directivo del SENASA;
+I
 
-Director General y Subdirector general Directores Técnicos de Inocuidad Agroalimentaria, Salud Animal, Cuarentena Agropecuaria y Sanidad Vegetal; Director de Administración y Finanzas, Director de Recursos Humanos y Capacitación, Director Legal Jefes Regionales, Secretario General, Auditor Interno, Jefe de Unidad de Planificación, Proyectos y Estudios, Unidad de Modernización; Unidad de Infotecnología; Unidad de Comunicaciones; Unidad de Laboratorios.
+FUNCIONARIOS
 
-Gerentes Técnicos, jefes de departamento o unidad y auditores técnicos de las Direcciones Técnicas y Administrativas Secretaría Técnica de Comité Nacional de Medidas Sanitarias y Fitosanitarias, Jefes de Unidad, Coordinador de Proyectos, Secretaría Técnica del Comité Códex Alimentarios,. Personal no clasificado con salarios mensual igual o mayor a L. 22,000.00 Supervisores e inspectores de las direcciones de inocuidad agroalimentaria, salud animal, cuarentena agropecuaria y sanidad vegetal; personal técnico de laboratorios, encargados de secciones. Asesores legales. Personal no clasificado con salarios mensuales entre L.10,000.00 a L. 21,999.99 Demás personal no clasificado en los niveles anteriores
+Director General y Subdirector general Directores Técnicos de Inocuidad Agroalimentaria, Salud Animal, Cuarentena Agropecuaria y Sanidad Vegetal; Director de Administración y Finanzas, II DIRECTIVOS Director de Recursos Humanos y Capacitación, Director Legal Jefes Regionales, Secretario General, Auditor Interno, Jefe de Unidad de Planificación, Proyectos y Estudios, Unidad de Modernización; Unidad de Infotecnología; Unidad de Comunicaciones; Unidad de Laboratorios.
+
+Gerentes Técnicos, jefes de departamento o unidad y auditores técnicos de las III EJECUTIVOS Direcciones Técnicas y Administrativas Secretaría Técnica de Comité Nacional de Medidas Sanitarias y Fitosanitarias, Jefes de Unidad, Coordinador de Proyectos, Secretaría Técnica del Comité Códex Alimentarios,. Personal no clasificado con salarios mensual igual o mayor a L. 22,000.00 Supervisores e inspectores de las direcciones de inocuidad agroalimentaria, salud animal, cuarentena agropecuaria y sanidad vegetal; personal técnico de IV TÉCNICO laboratorios, encargados de secciones. Asesores legales. Personal no clasificado con salarios mensuales entre L.10,000.00 a L. 21,999.99 Demás personal no clasificado en los niveles APOYO V anteriores TÉCNICO
 
 2. ZONAS GEOGRAFICAS
 
@@ -125,9 +127,9 @@ La Ceiba, Tela, Trujillo, Comayagua, Santa Rosa de Copan, Copan Ruinas, San Pedr
 
 DENTRO DEL PAIS
 
-Zona 1 Zona 2 Zona 3 Periodo Corto Periodo Corto Periodo Largo I 2,375.00 2,275.00 2,062.50 1,975.00 1,750.00 1,675.00 II 2,062.50 1,975.00 1,750.00 1,675.00 1,437.50 1,375.00 III 1,750.00 1,675.00 1,437.50 1,375.00 1,125.00 1,075.00 IV 1,437.50 1,375.00 1,125.00 1,075.00 812.50 775.00 V 1,125.00 1,075.00 812.50 775.00 775.00 750.00 4.2 FUERA DEL PAÍS Valores en Dólares para las Zonas 1, Zona 2 y Zona 3 y Valor en Euros para la Zona 4 (o su equivalente en Dólares al cambio oficial).
+Zona 1 Zona 2 Zona 3 Periodo Corto Categoría Periodo Corto Periodo Largo I 2,375.00 2,275.00 2,062.50 1,975.00 1,750.00 1,675.00 Periodo Largo Periodo Largo Periodo Corto II 2,062.50 1,975.00 1,750.00 1,675.00 1,437.50 1,375.00 III 1,750.00 1,675.00 1,437.50 1,375.00 1,125.00 1,075.00 IV 1,437.50 1,375.00 1,125.00 1,075.00 812.50 775.00 V 1,125.00 1,075.00 812.50 775.00 775.00 750.00 4.2 FUERA DEL PAÍS Valores en Dólares para las Zonas 1, Zona 2 y Zona 3 y Valor en Euros para la Zona 4 (o su equivalente en Dólares al cambio oficial).
 
-Zona 1 Zona 2 Zona 3 Periodo Corto Periodo Largo I
+Zona 1 Zona 2 Zona 3 Periodo Corto Categoría Periodo Largo I
 
 287.50 264.50 339.25 316.25 437.00 408.25 437.00 408.25 II
 
@@ -137,7 +139,7 @@ Zona 1 Zona 2 Zona 3 Periodo Corto Periodo Largo I
 
 184.00 166.75 235.75 218.50 316.25 293.25 316.25 293.25 V
 
-161.00 149.50 207.00 189.75 276.00 253.00 276.00 253.00
+161.00 149.50 207.00 189.75 276.00 253.00 276.00 253.00 Periodo Largo Periodo Corto
 
 #### Artículo 9
 
@@ -150,6 +152,8 @@ ARTÍCULO 10. Todo viaje dentro del país será previamente autorizado por el Di
 #### Artículo 11
 
 ARTÍCULO 11. Los viajes fuera del país de los funcionarios y empleados que viajen con fondos nacionales deberán ser aprobados por Resolución del SENASA.
+
+Periodo Largo Periodo Corto Periodo Largo Periodo Corto
 
 #### Artículo 12
 

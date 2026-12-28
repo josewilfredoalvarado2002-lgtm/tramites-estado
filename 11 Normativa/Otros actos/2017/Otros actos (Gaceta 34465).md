@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34465 (2017-10-13)|La Gaceta 34
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM-064-2017.; Acuerdo Número: 540"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171013-34465/download"
-extraido: "2026-11-15"
-huella: "b9cd28fc4d898f6a"
+extraido: "2026-12-28"
+huella: "b3a02e769ee1e366"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM-064-2017.; Acuerdo Número: 540
@@ -27,9 +27,7 @@ huella: "b9cd28fc4d898f6a"
 
 ## Texto
 
-decreto ejecutivo número pcm-064-2017
-
-EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA EN CONSEJO DE SECRETARIOS DE ESTADO,
+Poder Ejecutivo decreto ejecutivo número pcm-064-2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA EN CONSEJO DE SECRETARIOS DE ESTADO,
 
 CONSIDERANDO: Que de conformidad con el Artículo 174 de la Constitución de la República, el Estado propiciará la afición y el ejercicio de la cultura física y los deportes.
 

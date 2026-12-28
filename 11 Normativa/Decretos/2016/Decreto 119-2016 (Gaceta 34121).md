@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34121 (2016-08-25)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 119-2016; SECRETARÍA DE FINANZAS: Acuerdo Número 236-A-2016; SECRETARÍA DE SEGURIDAD AVANCE Acuerdos Ejecutivos Nos. 001-2016, 002-2016,Decreto 009-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160825-34121/download"
-extraido: "2026-11-15"
-huella: "e628acd79da22deb"
+extraido: "2026-12-28"
+huella: "d112415b3c4aee5f"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 119-2016
@@ -27,7 +27,13 @@ huella: "e628acd79da22deb"
 
 ## Texto
 
-tributaria del País, con el fin de promover un desarrollo económico y social integral, principalmente en el sector agroalimentario y empleo.
+EL CONGRESO NACIONAL.
+
+CONSIDERANDO: Que de conformidad al Artículo 351 de la Constitución de la República, el Sistema Tributario Nacional se regirá por los principios de legalidad, proporcionalidad, generalidad y equidad, de acuerdo con la capacidad económica del contribuyente.
+
+CONSIDERANDO: Que en fecha 27 de Diciembre de 1963, se aprobó el Decreto Ley No. 24, contentivo de la LEY DEL IMPUESTO SOBRE VENTAS y sus reformas, en la cual bajo su Artículo 15 contempla la exención por la compra de bienes y servicios.
+
+CONSIDERANDO: Que corresponde al Gobierno de la República de Honduras reorientar la política tributaria del País, con el fin de promover un desarrollo económico y social integral, principalmente en el sector agroalimentario y empleo.
 
 CONSIDERANDO: Que corresponde al Gobierno de la República, promover la facilitación y simplificación sobre la administración de los impuestos, en aras de orientar una política fiscal que permita el cumplimiento voluntario de los contribuyentes.
 

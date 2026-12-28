@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "0466-SE-2023"
 titulo: "ACUERDO MINISTERIAL No. 0466-SE-2023"
-emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE EDUCACIÓN"
+emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36265
 gaceta_fecha: "2023-06-26"
 gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36265 (2023-06-26)|La Gaceta 36265]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Ministerial No. 0466-SE-2023, Acuerdo No. 0538-SE-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230626-36265/download"
-extraido: "2026-11-14"
+extraido: "2026-12-28"
 huella: "b28cd4a0166faf36"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "b28cd4a0166faf36"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 0466-SE-2023 |
-| Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE EDUCACIÓN |
+| Emisor | Secretaría de Estado en el Despacho de Educación |
 | Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36265 (2023-06-26)\|La Gaceta 36265]] del 2023-06-26 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 0466-SE-2023, Acuerdo No. 0538-SE-2023 |

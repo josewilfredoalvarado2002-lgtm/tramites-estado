@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34510 (2017-12-06)|La Gaceta 34
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171206-34510/download"
-extraido: "2026-11-15"
-huella: "8226ae5372e67c15"
+extraido: "2026-12-28"
+huella: "49aeb4fd51bebf96"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,7 +27,7 @@ huella: "8226ae5372e67c15"
 
 ## Texto
 
-Públicos
+Secretaría de Infraestructura y Servicios Públicos
 
 ACUERDO 0341
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34448 (2017-09-21)|La Gaceta 34
 paginas: "A. 1 - 24"
 sumario: "ECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo Ejecutivo Número 011-2017.; Acuerdo No. 15-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170921-34448/download"
-extraido: "2026-11-15"
-huella: "54887b429f5ea952"
+extraido: "2026-12-28"
+huella: "3fa8d87c433463e1"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: ECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo Ejecutivo Número 011-2017.; Acuerdo No. 15-2017.
@@ -27,7 +27,7 @@ huella: "54887b429f5ea952"
 
 ## Texto
 
-Recursos Naturales, Ambiente y Minas acuerdo ejecutivo número no. 011-2017 APROBACIÓN DEL REGLAMENTO DEL CIERRE DE MINAS EL PRESIDENTE DE LA REPÚBLICA,
+Secretaría de Energía, Recursos Naturales, Ambiente y Minas acuerdo ejecutivo número no. 011-2017 APROBACIÓN DEL REGLAMENTO DEL CIERRE DE MINAS EL PRESIDENTE DE LA REPÚBLICA,
 
 CONSIDERANDO: Que el Artículo 245 de la Constitución de la República, en su numeral 11, establece que “Es atribución del Presidente de la República emitir Acuerdos y Decretos y expedir Reglamentos y Resoluciones conforme a Ley”; asimismo, el Artículo 11 de la Ley General de la Administración Pública, señala que “El Presidente de la República tiene a su cargo la suprema dirección y coordinación de la Administración Pública, Centralizada y Descentralizada”.
 

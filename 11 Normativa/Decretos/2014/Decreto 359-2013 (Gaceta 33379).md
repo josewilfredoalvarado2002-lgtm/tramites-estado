@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33379 (2014-03-14)|La Gaceta 33
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140314-33379/download"
-extraido: "2026-11-15"
-huella: "30dde69e7b50e79b"
+extraido: "2026-12-28"
+huella: "7e0ba67b1137029a"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 359-2013
@@ -26,6 +26,14 @@ huella: "30dde69e7b50e79b"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que de conformidad con el
+
+Artículo 8 numeral 1) de la Ley de Control de Armas de Fuego, Municiones, Explosivos y Otros Similares, contenida en el Decreto Legislativo No. 30-2000 del 11 de abril de 2000 y publicado en el Diario Oficial La Gaceta el 29 de junio de ese mismo año, las armas de cualquier calibre y funcionamiento automático, las silenciadas o de alta precisión son de uso reservado a las Fuerzas Armadas y Policía Nacional y estarán sujetas a una reglamentación especial.
+
+CONSIDERANDO: Que mediante Decreto Legislativo No. 67-2008 de fecha 12 de junio de 2008, publicado en el Diario Oficial La Gaceta el 31 de octubre de 2008, se aprobó la Ley Orgánica de la Policía Nacional de Honduras, la cual en su Artículo 3 dispone que corresponde a la Secretaría de Estado en el Despacho de Seguridad, entre otras 1a regulación y control de los servicios privados de seguridad” y “el registro y control de armas, explosivos y similares”; asimismo, en el Título IV, Capítulo único, de los servicios privados de seguridad, artículos 135 al 154 de la citada Ley, se desarrolló la regulación de los mismos.
 
 CONSIDERANDO: Que el Presidente de la República aprobó mediante Acuerdo Ejecutivo No. 013-2009, de fecha 21 de septiembre de 2009, el “REGLAMENTO PARA EL CONTROL DE LOS SERVICIOS PRIVADOS DE SEGURIDAD”, publicado en el Diario Oficial La Gaceta el 11 de enero de 2010, el cual señala que en ningún caso se puede utilizar armas de uso exclusivo de la Policía Nacional de Honduras, ni de las Fuerzas Armadas y que la contravención a dicha disposición dará lugar a la sanción que establece el indicado Reglamento y la Ley que regula la portación de armas de fuego.
 

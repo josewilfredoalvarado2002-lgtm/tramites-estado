@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14)|La Gaceta 33
 paginas: "A. 12 - 14"
 sumario: "Acuerdos Ejecutivos Números: 041-DP-2013 y 041-A-DP-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130614-33150/download"
-extraido: "2026-11-15"
-huella: "365df386c629a152"
+extraido: "2026-12-28"
+huella: "30e413b5c3fdbc00"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO NÚMERO 041-DP-2013
@@ -45,7 +45,7 @@ ACUERDA:
 
 PRIMERO: Aprobar el siguiente:
 
-NUTRICIONAL (CONASAN)”
+“REGLAMENTO INTERNO DEL CONSEJO NACIONAL DE SEGURIDAD ALIMENTARIA Y NUTRICIONAL (CONASAN)”
 
 #### Artículo 1
 

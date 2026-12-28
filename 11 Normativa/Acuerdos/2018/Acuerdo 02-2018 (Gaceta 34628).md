@@ -3,15 +3,16 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "02/2018"
 titulo: "ACUERDO No.02/2018.- Sesión No.3724 del 20 de abril de"
-emisor: "BANCO CENTRAL DE HONDURAS"
+emisor: "Banco Central de Honduras"
 gaceta_numero: 34628
 gaceta_fecha: "2018-04-30"
 gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34628 (2018-04-30)|La Gaceta 34628]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos. 02/2018, 03/2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180430-34628/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "4ff99a883c9d2d98"
+aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo."
 ---
 <!-- portal:inicio -->
 # ACUERDO No.02/2018.- Sesión No.3724 del 20 de abril de
@@ -20,10 +21,12 @@ huella: "4ff99a883c9d2d98"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 02/2018 |
-| Emisor | BANCO CENTRAL DE HONDURAS |
+| Emisor | Banco Central de Honduras |
 | Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34628 (2018-04-30)\|La Gaceta 34628]] del 2018-04-30 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 02/2018, 03/2018 |
+
+> [!warning] El PDF de estas páginas es una imagen. El texto se obtuvo con reconocimiento óptico y puede tener errores de lectura: cotejalo con el PDF antes de citarlo.
 
 ## Texto
 

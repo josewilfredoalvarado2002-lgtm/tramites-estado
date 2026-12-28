@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34157 (2016-10-08)|La Gaceta 34
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 91-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161008-34157/download"
-extraido: "2026-11-15"
-huella: "e4f313885da8d5fd"
+extraido: "2026-12-28"
+huella: "cf3ee1b9644932e2"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 91-2016
@@ -26,6 +26,16 @@ huella: "e4f313885da8d5fd"
 | Según el sumario de La Gaceta | Decreto No. 91-2016. |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que la infraestructura vial es de vital importancia para el desarrollo del país, lo que obliga a realizar constantemente obras de ese tipo.
+
+CONSIDERANDO: Que con fecha 31 de julio de 2015, la Secretaría de Estado en los Despachos de Infraestructura y Servicios Públicos (INSEP) suscribió con la Corporación de Ingeniero Consultores, S. de R.L (CODINCO, S. de R.L) la Modificación No. 1 al Contrato de Supervisión del Proyecto:
+
+Construcción y Pavimentación de la carretera Cololaca- Valladolid, en los departamentos de Ocotepeque y Lempira.
+
+CONSIDERANDO: Que de conformidad con el Artículo 205, Atribución 19) de la Constitución de la República, corresponde al Congreso Nacional, aprobar o improbar los contratos que lleven involucrados exenciones, incentivos y concesiones fiscales, o cualquier otro contrato que haya de producir o prolongar sus efectos al siguientes período de Gobierno de la República.
 
 POR TANTO, D EC R E T A:
 

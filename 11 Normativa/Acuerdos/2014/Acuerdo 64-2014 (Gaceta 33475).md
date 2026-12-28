@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33475 (2014-07-10)|La Gaceta 33
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos.: 62-2014, 63-2014, 64-2014, 65-2014, 66-2014, 67-2014, 68-2014, 69-2014, 70-2014, 71-2014, 72-2014, 73-2014, 74-2014, 75-2014 y 76-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140710-33475/download"
-extraido: "2026-11-15"
-huella: "3ac0db255a9dda79"
+extraido: "2026-12-28"
+huella: "a87ac438a65ae71b"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 64-2014
@@ -27,7 +27,7 @@ huella: "3ac0db255a9dda79"
 
 ## Texto
 
-EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA, En uso de sus facultades de que está investido, y en aplicación de los artículos 235 y 245 atribuciones 5 y 11 de la Constitución de la
+EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA, En uso de sus facultades de que está investido, y en aplicación de los artículos 235 y 245 atribuciones 5 y 11 de la Constitución de la República; 11, 116, 118, 119 y 122 de la Ley General de la Administración Pública.
 
 ACUERDA:
 

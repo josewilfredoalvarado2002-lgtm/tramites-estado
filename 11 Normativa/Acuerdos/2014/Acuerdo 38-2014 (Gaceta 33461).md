@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "38-2014"
 titulo: "ACUERDO No. 38-2014"
-emisor: "Instituto Hondureño de"
+emisor: "Instituto Hondureño de Turismo"
 gaceta_numero: 33461
 gaceta_fecha: "2014-06-24"
 gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33461 (2014-06-24)|La Gaceta 33461]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos.: 036-2014, 037-2014 y 38-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140624-33461/download"
-extraido: "2026-11-15"
-huella: "343042bdb9733315"
+extraido: "2026-12-28"
+huella: "0cbac47588cb74c3"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 38-2014
@@ -20,7 +20,7 @@ huella: "343042bdb9733315"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 38-2014 |
-| Emisor | Instituto Hondureño de |
+| Emisor | Instituto Hondureño de Turismo |
 | Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33461 (2014-06-24)\|La Gaceta 33461]] del 2014-06-24 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 036-2014, 037-2014 y 38-2014. |
@@ -43,7 +43,7 @@ CONSIDERANDO: Que la Administración y Representación del Instituto Hondureño 
 
 CONSIDERANDO: Que mediante Acuerdo Ejecutivo Número 053-2014 del 10 de febrero de 2014, se nombró al Ciudadano ERNIE EMILIO SILVESTRI THOMPSON, como Director y Representante Legal del Instituto Hondureño de Turismo.
 
-CONSIDERANDO: Que mediante Acuerdo Ejecutivo Número 057-2014 del 21 de mayo de 2014, el Secretario de
+CONSIDERANDO: Que mediante Acuerdo Ejecutivo Número 057-2014 del 21 de mayo de 2014, el Secretario de Estado en el Despacho de Desarrollo Económico y Coordinador del Gabinete Sectorial de Desarrollo Económico, delegó la firma para la suscripción de todo tipo de documentos para la adopción de compromisos y formalización de pagos en representación del Instituto Hondureño de Turismo, así como para emitir y firmar acuerdos y resoluciones que deban adoptarse en ejecución de sus leyes y reglamentos cuya aplicación competa al instituto, en el Ciudadano ERNIE EMILIO SILVESTRI THOMPSON, Director del Instituto Hondureño de Turismo.
 
 CONSIDERANDO: Que el Reglamento de Organización, Funcionamiento y Competencias del Poder Ejecutivo, dispone que los Secretarios Generales son fedatarios y entre sus atribuciones está la de autorizar la firma de los titulares de las instituciones del Estado en las providencias, acuerdos o resoluciones que dicten.
 

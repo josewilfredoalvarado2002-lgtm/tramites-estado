@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36303 (2023-08-09)|La Gaceta 36
 paginas: "A. 5 - 28"
 sumario: "Acuerdo 02-PROASOL-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230809-36303/download"
-extraido: "2026-11-14"
-huella: "2580450619dc6a76"
+extraido: "2026-12-28"
+huella: "65b1d1e83e1ab27b"
 ---
 <!-- portal:inicio -->
 # ACUERDO 02-PROASOL-2023
@@ -2874,6 +2874,8 @@ No
 NUMERO DNI PRIMER NOMBRE
 
 SEGUNDONOMBRE PRIMER APELLIDO
+
+SEGUNDO APELLIDO
 
 1 0207192100024
 

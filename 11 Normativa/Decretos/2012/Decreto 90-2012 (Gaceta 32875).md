@@ -2,30 +2,40 @@
 tipo: "norma"
 tipo_acto: "Decreto"
 numero: "90-2012"
-titulo: "Según el sumario de La Gaceta: Decreto No. 90-2012."
-emisor: "PODER LEGISLATIVO"
+titulo: "DECRETO No. 90-2012"
+emisor: "Poder Legislativo"
 gaceta_numero: 32875
 gaceta_fecha: "2012-07-18"
 gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32875 (2012-07-18)|La Gaceta 32875]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 90-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120718-32875/download"
-extraido: "2026-11-15"
-huella: "920003aea2dc8f70"
+extraido: "2026-12-28"
+huella: "61beac6d536826b6"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Decreto No. 90-2012.
+# DECRETO No. 90-2012
 
 | Dato | Valor |
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 90-2012 |
-| Emisor | PODER LEGISLATIVO |
+| Emisor | Poder Legislativo |
 | Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32875 (2012-07-18)\|La Gaceta 32875]] del 2012-07-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 90-2012. |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que es función del Congreso Nacional crear oportunidades de empleo e impulsar la inversión nacional y extranjera, mediante el establecimiento de un régimen jurídico especial que permita la operación y funcionamiento de los Centros de Atención de Llamadas (Call Centers) y los Centros de Tercerización de Servicios Empresariales (BPO’S), que estimulen la economía nacional y asegurará beneficios económicos especialmente para los jóvenes desempleados del país.
+
+CONSIDERANDO: Que está comprobado que el comercio de servicios a nivel nacional e internacional manifiesta un estable y robusto crecimiento, lo que trae como consecuencia un crecimiento significativo en el intercambio comercial a nivel mundial.
+
+CONSIDERANDO: Que corresponde al Congreso Nacional crear, decretar, interpretar, reformar y derogar las leyes.
+
+POR TANTO,
 
 DECRETA:
 

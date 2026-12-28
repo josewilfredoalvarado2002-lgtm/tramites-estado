@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27)|La Gaceta 33
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 08-2013 y No. 09-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130227-33062/download"
-extraido: "2026-11-15"
-huella: "bb5146728e1db3ba"
+extraido: "2026-12-28"
+huella: "0f196c898ed7b69f"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 08-2013
@@ -27,7 +27,17 @@ huella: "bb5146728e1db3ba"
 
 ## Texto
 
-condiciones que sean más favorables para el desarrollo nacional sobre una base de justicia social, procurando el equilibrio entre su actuación y los derechos e intereses legítimos de los particulares.
+Tegucigalpa, M.D.C., 12 de febrero de 2013 La Dirección General de la Marina Mercante:
+
+CONSIDERANDO: Que mediante Decreto Nº 167-94 del cuatro de noviembre de mil novecientos noventa y cuatro, se creó la Dirección General de la Marina Mercante.
+
+CONSIDERANDO: Que la Ley Orgánica de la Marina Mercante Nacional tiene por objeto establecer el marco normativo de la Institución, y en general de las actividades marítimas, así como la de regular la administración a la cual está sujeta.
+
+CONSIDERANDO: Que la Ley Orgánica de la Marina Mercante establece que la Dirección General de la Marina Mercante tendrá como atribución cumplir y hacer cumplir la Constitución de la República, los Convenios Internacionales de los que Honduras forme parte, la Ley y demás disposiciones legales y Reglamentarias que guarden relación con sus cometidos.
+
+CONSIDERANDO: Que la Dirección General de la Marina Mercante está a cargo de la administración, control y coordinación de todas las actividades relacionadas con la Marina Mercante, el transporte marítimo, la seguridad marítima y la protección del medio ambiente marino.
+
+CONSIDERANDO: Que Ley General de la Administración Pública, dentro de sus principios establece que, la Administración pública tiene por objeto promover las condiciones que sean más favorables para el desarrollo nacional sobre una base de justicia social, procurando el equilibrio entre su actuación y los derechos e intereses legítimos de los particulares.
 
 CONSIDERANDO: Que el artículo3 del Reglamento de la Organización, Funcionamiento y Competencia del Poder Ejecutivo, define que la actividad y funcionamiento de la administración pública está sujeta a los principios de legalidad, responsabilidad, eficiencia, racionalización, coordinación y simplificación.
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36396 (2023-11-29)|La Gaceta 36
 paginas: "A. 1 - 8"
 sumario: "Acuerdos Números J.D. 001-15-06-2023, J.D. 001-16-03-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231129-36396/download"
-extraido: "2026-11-14"
-huella: "af64003920192fdc"
+extraido: "2026-12-28"
+huella: "7598a64c18e143a7"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos Números J.D. 001-15-06-2023, J.D. 001-16-03-2023
@@ -27,7 +27,7 @@ huella: "af64003920192fdc"
 
 ## Texto
 
-CONSUCOOP
+Consejo Nacional Supervisor de Cooperativas CONSUCOOP
 
 ACUERDO NÚMERO J.D. 001-15-06-2023
 

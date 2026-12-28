@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34468 (2017-10-17)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos. 185-2017 y 220-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171017-34468/download"
-extraido: "2026-11-15"
-huella: "3d3e1dac934c8ab6"
+extraido: "2026-12-28"
+huella: "33c64aa216be587f"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos Nos. 185-2017 y 220-2017
@@ -27,7 +27,7 @@ huella: "3d3e1dac934c8ab6"
 
 ## Texto
 
-en los Despachos de Agricultura y Ganadería acuerdo no. 185-2017 República de Honduras, C.A.
+Secretaría de Estado en los Despachos de Agricultura y Ganadería acuerdo no. 185-2017 República de Honduras, C.A.
 
 Tegucigalpa, M.D.C., 12 junio 2017.
 
@@ -49,7 +49,15 @@ PRIMERO: En el marco del Convenio de Compra Venta de Maíz, Sorgo y Soya, Acuerd
 
 e) del referido Convenio, a las siguientes empresas:
 
-Importaciones de Maiz Amarillo en base a las Compras del 01 marzo al 31 de mayo 2017 /Cosecha Nacional 2016-2017/ Tercer Corte Maiz Blanco QQ Maiz Amarillo Sorgo Importacion Importar TM.
+Importaciones de Maiz Amarillo en base a las Compras del 01 marzo al 31 de mayo 2017 /Cosecha Nacional 2016-2017/ Tercer Corte No.
+
+RTN EMPRESA
+
+Maiz Blanco QQ Derecho a Derecho a
+
+PRODUCTO COMPRADO
+
+Maiz Amarillo Sorgo Importacion Importar TM.
 
 TOTAL QQ
 

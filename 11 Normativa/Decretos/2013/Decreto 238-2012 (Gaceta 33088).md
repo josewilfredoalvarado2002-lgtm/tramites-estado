@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33088 (2013-04-02)|La Gaceta 33
 paginas: "A. 1 - 23"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130402-33088/download"
-extraido: "2026-11-15"
-huella: "efb53d7fc60f020a"
+extraido: "2026-12-28"
+huella: "d2a46195ed7d79e5"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 238-2012
@@ -27,7 +27,13 @@ huella: "efb53d7fc60f020a"
 
 ## Texto
 
-éste, a través de una ley especial, dispone su utilización y explotación de forma que resulte mejor al país.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que constitucionalmente se declara de utilidad y necesidad pública la explotación técnica y racional de los Recursos Naturales, asimismo la reglamentación de su aprovechamiento, de acuerdo con el interés social, fijando las condiciones de su otorgamiento a los particulares.
+
+CONSIDERANDO: Que en consonancia con lo establecido en el considerando precedente, mediante Decreto Ejecutivo No. PCM 044-2012 de 27 de Noviembre 2012, publicado en el Diario Oficial La Gaceta No. 33,012 de 29 de Diciembre 2012, Honduras decidió adherirse a la Iniciativa para la Transparencia de las Industrias Extractivas (ITIE, por sus siglas en español; EITI, en inglés) para garantizar la transparencia, rendición de cuentas y responsable aplicación fehaciente de todos los pagos provenientes de la extracción minera al desarrollo humano sostenible de la población hondureña, conforme a lo dispuesto en la Ley para el Establecimiento de una Visión de País y la Adopción de un Plan de Nación para Honduras.
+
+CONSIDERANDO: Que los yacimientos de minerales que se encuentren en el territorio nacional, son bienes del Estado y éste, a través de una ley especial, dispone su utilización y explotación de forma que resulte mejor al país.
 
 CONSIDERANDO: Que se hace indispensable contar con una legislación que regule la actividad minera, capaz de asegurar la defensa del ser humano como centro, razón y fin supremo de la sociedad y del Estado, que se traduzca en desarrollo del país y mejoramiento de la calidad de vida del hondureño.
 

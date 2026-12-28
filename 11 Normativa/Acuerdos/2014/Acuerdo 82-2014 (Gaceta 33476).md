@@ -7,11 +7,11 @@ emisor: "SECRETARÍA DE ESTADO EN LOSDESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOB
 gaceta_numero: 33476
 gaceta_fecha: "2014-07-11"
 gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33476 (2014-07-11)|La Gaceta 33476]]"
-paginas: "A. 4"
+paginas: "A. 4 - 5"
 sumario: "Acuerdos Nos.: 77-2014, 78-2014, 79-2014, 81-2014, 81-A-2014, 82-2014, 82-A-2014, 113-2014,14-2014, 131-2014, 223-2014, 224-2014, 225-2014, 226-2014, 227-2014 y 228-2014.PODER EJECUTIVO: Decretos Ejecutivos Nos.: PCM-33-2014 y PCM 35-2014.PODER LEGISLATIVO: Decreto No. 348-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140711-33476/download"
-extraido: "2026-11-15"
-huella: "7a5ae5c3f2fd692d"
+extraido: "2026-12-28"
+huella: "c67187ad4136f7fc"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 82-2014
@@ -22,7 +22,7 @@ huella: "7a5ae5c3f2fd692d"
 | Número | 82-2014 |
 | Emisor | SECRETARÍA DE ESTADO EN LOSDESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
 | Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33476 (2014-07-11)\|La Gaceta 33476]] del 2014-07-11 |
-| Páginas | A. 4 |
+| Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 77-2014, 78-2014, 79-2014, 81-2014, 81-A-2014, 82-2014, 82-A-2014, 113-2014,14-2014, 131-2014, 223-2014, 224-2014, 225-2014, 226-2014, 227-2014 y 228-2014.PODER EJECUTIVO: Decretos Ejecutivos Nos.: PCM-33-2014 y PCM 35-2014.PODER LEGISLATIVO: Decreto No. 348-2013 |
 
 ## Texto
@@ -43,7 +43,7 @@ COMUNÍQUESE Y PUBLÍQUESE.
 
 Dado en Casa Presidencial, en la Ciudad de Tegucigalpa, M.D.C., a los once días del mes de febrero del año dos mil catorce.
 
-JUAN ORLANDO HERNÁNDEZ ALVARADO PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA RIGOBERTO CHANG CASTILLO SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN
+JUAN ORLANDO HERNÁNDEZ ALVARADO PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA RIGOBERTO CHANG CASTILLO SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización
 
 ## Fuente
 

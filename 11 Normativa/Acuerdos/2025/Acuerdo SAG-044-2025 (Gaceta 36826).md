@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36826 (2025-04-30)|La Gaceta 36
 paginas: "A. 12"
 sumario: "Acuerdos Nos. SAG-020-2025, SAG-022-2025, SAG-044-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250430-36826/download"
-extraido: "2026-11-14"
-huella: "eb3d4ea2188b44ed"
+extraido: "2026-12-28"
+huella: "60fb249ba5fdd535"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. SAG-044-2025
@@ -54,6 +54,10 @@ TERCERO: El presente Acuerdo es de ejecución inmediata y deberá ser publicado 
 CÚMPLASE Y COMUNÍQUESE.
 
 ING. JOSE ANGEL ACOSTA ZAVALA SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA, POR LEY
+
+ACUERDO DE DELEGACION No. SAG-020-2025
+
+ABG. ROGER EMILIO MEDINA ORELLANA SECRETARIO GENERAL
 
 ## Fuente
 

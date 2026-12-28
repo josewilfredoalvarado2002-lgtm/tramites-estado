@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32736 (2012-02-01)|La Gaceta 32
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120201-32736-2/download"
-extraido: "2026-11-15"
-huella: "efc2c4b2d92e39e0"
+extraido: "2026-12-28"
+huella: "0d89122cc746876a"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 269
@@ -41,7 +41,7 @@ CONSIDERANDO: Que la Contaduría General de la República, como órgano Técnico
 
 CONSIDERANDO: Que de acuerdo a las Normas Internacionales de Contabilidad para el Sector Público, (NICSP), éstas se deberán aplicar a todas las Instituciones del Sector Público, excepto a las Empresas Públicas Gubernamentales, y que para que la adopción se realice en un plazo no mayor a 3 años es necesario la creación de un Comité de Aplicación de las NICSP que le coordine y le de seguimiento a su implementación.
 
-POR TANTO: En aplicación de los Artículos 9', 3, 96 de la Ley Orgánica del Presupuesto; 36, numeral 8, de la Ley General de la Administración Pública; 60, numeral 2, del Reglamento de
+POR TANTO: En aplicación de los Artículos 9', 3, 96 de la Ley Orgánica del Presupuesto; 36, numeral 8, de la Ley General de la Administración Pública; 60, numeral 2, del Reglamento de Organización, Funciones y Competencias del Poder Ejecutivo; y, el Acuerdo Ejecutivo 269 del 08 de febrero de 2012, emitido por esta Secretaría de Estado,
 
 ACUERDA:
 

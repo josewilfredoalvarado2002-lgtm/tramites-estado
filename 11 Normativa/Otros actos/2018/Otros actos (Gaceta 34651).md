@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34651 (2018-05-28)|La Gaceta 34
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180528-34651/download"
-extraido: "2026-11-15"
-huella: "be7f139f41e7bdf8"
+extraido: "2026-12-28"
+huella: "f1b4c555c33f7375"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,7 +27,7 @@ huella: "be7f139f41e7bdf8"
 
 ## Texto
 
-Aeronáutica Civil
+Agencia Hondureña de Aeronáutica Civil
 
 RESOLUCIÓN AHAC- TUA 015-17-PO/2018 AGENCIA HONDUREÑA DE AERONÁUTICA CIVIL (AHAC).- Comayagüela, municipio del Distrito Central, nueve (09) de abril de dos mil dieciocho (2018).-
 

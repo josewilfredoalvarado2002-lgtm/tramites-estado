@@ -25,9 +25,9 @@ tipo: "normativa_mes"
 | 2017-02-11 | [[11 Normativa/La Gaceta/2017/La Gaceta 34263 (2017-02-11)\|La Gaceta 34263]] | 10 |
 | 2017-02-10 | [[11 Normativa/La Gaceta/2017/La Gaceta 34262 (2017-02-10)\|La Gaceta 34262]] | 3 |
 | 2017-02-09 | [[11 Normativa/La Gaceta/2017/La Gaceta 34261 (2017-02-09)\|La Gaceta 34261]] | 2 |
-| 2017-02-07 | [[11 Normativa/La Gaceta/2017/La Gaceta 34260 (2017-02-07)\|La Gaceta 34260]] | 2 |
+| 2017-02-08 | [[11 Normativa/La Gaceta/2017/La Gaceta 34260 (2017-02-08)\|La Gaceta 34260]] | 2 |
 | 2017-02-06 | [[11 Normativa/La Gaceta/2017/La Gaceta 34259 (2017-02-06)\|La Gaceta 34259]] | 1 |
-| 2017-02-05 | [[11 Normativa/La Gaceta/2017/La Gaceta 34258 (2017-02-05)\|La Gaceta 34258]] | 4 |
+| 2017-02-06 | [[11 Normativa/La Gaceta/2017/La Gaceta 34258 (2017-02-06)\|La Gaceta 34258]] | 4 |
 | 2017-02-04 | [[11 Normativa/La Gaceta/2017/La Gaceta 34257 (2017-02-04)\|La Gaceta 34257]] | 4 |
 | 2017-02-03 | [[11 Normativa/La Gaceta/2017/La Gaceta 34256 (2017-02-03)\|La Gaceta 34256]] | 2 |
 | 2017-02-02 | [[11 Normativa/La Gaceta/2017/La Gaceta 34255 (2017-02-02)\|La Gaceta 34255]] | 1 |

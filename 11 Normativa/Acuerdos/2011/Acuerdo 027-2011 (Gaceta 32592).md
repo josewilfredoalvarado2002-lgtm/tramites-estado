@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "027-2011"
 titulo: "ACUERDO NÚMERO 027-2011"
-emisor: "Secretaría de Estado en Seguridad"
+emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 32592
 gaceta_fecha: "2011-08-12"
 gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32592 (2011-08-12)|La Gaceta 32592]]"
 paginas: "A. 7 - 26"
 sumario: "Decreto Ejecutivo No. 0584-2011 Resolución Número A. L. 135-2011.SECRETARÍA TÉCNICA DE PLANIFICACIÓN Y COOPERACIÓN EXTERNA: Acuerdo Ejecutivo No. 00044-2011.SECRETARÍA DE ESTADO EN EL DESPACHO DE SEGURIDAD: Acuerdo Número 027-2011. (Reglamento Especial para el Funcionamiento del Sistema Penitenciario Nacional).SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD: Acuerdo Ejecutivo Número 08-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: GDO-020-2011, GDO-0232010, GDO-024-2010, GDO-160-2010.(GDO-111-2010, GDO-112-2010, 013-2010,B-28).DIRECCIÓN GENERAL DE LA MARINA MERCANTE: Acuerdo No. 032-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110812-32592/download"
-extraido: "2026-11-15"
-huella: "e6826aeb9b6b497b"
+extraido: "2026-12-28"
+huella: "efa97b64d0e819a5"
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 027-2011
@@ -20,7 +20,7 @@ huella: "e6826aeb9b6b497b"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 027-2011 |
-| Emisor | Secretaría de Estado en Seguridad |
+| Emisor | Secretaría de Estado en el Despacho de Seguridad |
 | Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32592 (2011-08-12)\|La Gaceta 32592]] del 2011-08-12 |
 | Páginas | A. 7 - 26 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. 0584-2011 Resolución Número A. L. 135-2011.SECRETARÍA TÉCNICA DE PLANIFICACIÓN Y COOPERACIÓN EXTERNA: Acuerdo Ejecutivo No. 00044-2011.SECRETARÍA DE ESTADO EN EL DESPACHO DE SEGURIDAD: Acuerdo Número 027-2011. (Reglamento Especial para el Funcionamiento del Sistema Penitenciario Nacional).SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD: Acuerdo Ejecutivo Número 08-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: GDO-020-2011, GDO-0232010, GDO-024-2010, GDO-160-2010.(GDO-111-2010, GDO-112-2010, 013-2010,B-28).DIRECCIÓN GENERAL DE LA MARINA MERCANTE: Acuerdo No. 032-2011. |
@@ -41,7 +41,7 @@ CONSIDERANDO: Que es atribución de la Secretaría de Estado en el Despacho de S
 
 CONSIDERANDO: Que corresponde a la Secretaría de Estado en el Despacho de Seguridad dirigir y coordinar las distintas dependencias y servicios conforme lo dispuesto en la Ley Orgánica de la Policía Nacional de Honduras, los Reglamentos, Manuales e Instructivos que se crean para tal fin; asimismo tiene la responsabilidad de administrar, controlar y vigilar el Sistema Penitenciarios del País.
 
-CONSIDERANDO: Que el presente Reglamento tiene como propósito regular la normativa aplicable al Sistema
+CONSIDERANDO: Que el presente Reglamento tiene como propósito regular la normativa aplicable al Sistema Penitenciario Nacional, particularmente la Ley Orgánica de la Policía Nacional de conformidad a lo establecido en el artículo 165 de dicha Ley.
 
 CONSIDERANDO: Que el proyecto de Reglamento General del Sistema Penitenciario Nacional., fue sometido para dictamen a la Procuraduría General de la República, de conformidad a lo establecido en el Artículo 41 de la Ley de Procedimiento Administrativo y 165 de la Ley Orgánica de la Policía Nacional de Honduras.
 

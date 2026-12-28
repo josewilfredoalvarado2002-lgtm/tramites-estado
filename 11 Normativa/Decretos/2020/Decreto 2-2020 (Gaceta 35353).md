@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "2-2020"
 titulo: "DECRETO No. 2-2020"
-emisor: "PODER LEGISLATIVO"
+emisor: "Poder Legislativo"
 gaceta_numero: 35353
 gaceta_fecha: "2020-08-25"
 gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35353 (2020-08-25)|La Gaceta 35353]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos. 2-2020, 99-2020, 101-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200825-35353/download"
-extraido: "2026-11-14"
-huella: "7c475151294f5ab0"
+extraido: "2026-12-28"
+huella: "5693bdeed81947b6"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 2-2020
@@ -20,7 +20,7 @@ huella: "7c475151294f5ab0"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 2-2020 |
-| Emisor | PODER LEGISLATIVO |
+| Emisor | Poder Legislativo |
 | Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35353 (2020-08-25)\|La Gaceta 35353]] del 2020-08-25 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos. 2-2020, 99-2020, 101-2020 |
@@ -35,7 +35,7 @@ CONSIDERANDO: Que en Honduras existen aproximadamente un millón de personas con
 
 CONSIDERANDO: Que el acceso temprano a la lengua de señas y a los servicios en este lenguaje, incluida una educación de calidad, es vital para el crecimiento y el desarrollo de las personas sordomudas y decisivo para el logro de los objetivos de desarrollo sostenible. Resalta también la importancia de preservar las lenguas de señas como parte de la diversidad lingüística y cultural.
 
-CONSIDERANDO: Que de conformidad al Artículo 205 Atribución 1) de la Constitución de la República se establece Sección A Decretos y Acuerdos PODER LEGISLATIVO Decretos Nos. 2-2020, 99-2020, 101-2020 A. 1 - 15 SECRETARÍA DE FINANZAS Acuerdos Números 444-2020, 445-2020, 446-2020, 447-2020 A.16 - 20 que es de Potestad del Congreso Nacional: Crear, decretar, interpretar, reformar y derogar las leyes.
+CONSIDERANDO: Que de conformidad al Artículo 205 Atribución 1) de la Constitución de la República se establece SUMARIO Sección A Decretos y Acuerdos PODER LEGISLATIVO Decretos Nos. 2-2020, 99-2020, 101-2020 A. 1 - 15 SECRETARÍA DE FINANZAS Acuerdos Números 444-2020, 445-2020, 446-2020, 447-2020 A.16 - 20 que es de Potestad del Congreso Nacional: Crear, decretar, interpretar, reformar y derogar las leyes.
 
 POR TANTO,
 

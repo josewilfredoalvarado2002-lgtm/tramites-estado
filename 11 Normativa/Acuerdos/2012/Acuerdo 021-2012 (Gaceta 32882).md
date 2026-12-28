@@ -2,30 +2,46 @@
 tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "021-2012"
-titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo No. 021-2012"
-emisor: "SECRETARÍA DE INDUSTRIA Y COMERCIO"
+titulo: "ACUERDO EJECUTIVO No. 021-2012"
+emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32882
 gaceta_fecha: "2012-07-26"
 gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32882 (2012-07-26)|La Gaceta 32882]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ejecutivo No. 021-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120726-32882/download"
-extraido: "2026-11-15"
-huella: "84c6c149c1d445e2"
+extraido: "2026-12-28"
+huella: "184e0a3e727af3c3"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Acuerdo Ejecutivo No. 021-2012
+# ACUERDO EJECUTIVO No. 021-2012
 
 | Dato | Valor |
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 021-2012 |
-| Emisor | SECRETARÍA DE INDUSTRIA Y COMERCIO |
+| Emisor | Secretaría de Industria y Comercio |
 | Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32882 (2012-07-26)\|La Gaceta 32882]] del 2012-07-26 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 021-2012 |
 
 ## Texto
+
+Tegucigalpa, M.D.C., 27 de junio de 2012.
+
+EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+
+CONSIDERANDO: Que mediante Decreto N°. 135-2008, el Soberano Congreso Nacional, en fecha treinta y uno
+
+(31) de octubre de 2008, aprobó la Ley para el Fomento y Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa.
+
+CONSIDERANDO: Que de conformidad al artículo 330 de la Constitución de la República, se expresa que la economía nacional se sustenta en la coexistencia democrática y armónica de diversas formas de propiedad y de empresa, donde las micro, pequeñas y medianas empresas no son la excepción.
+
+CONSIDERANDO: Que la Constitución de la República reconoce que la industria y el comercio en pequeña escala, constituyen un patrimonio de los hondureños, la cual representa un alto porcentaje en la generación de empleo y contribución al Producto Interno Bruto.
+
+CONSIDERANDO: Que es una necesidad reglamentar la Ley para el Fomento y Desarrollo a la Competitividad de la MIPYME, con el propósito de garantizar su vigencia e impulsar el desarrollo de estas formas empresariales.
+
+CONSIDERANDO: Que de conformidad con el artículo 41 de la Ley de Procedimiento Administrativo, la Procuraduría General de la República emitió dictamen favorable respecto del presente proyecto de reglamento.
 
 POR TANTO: En uso de las facultades que le confiere el artículo 245, numeral 11 de la Constitución de la República y el Decreto N°. 135-2008 de fecha 31 de octubre de 2008, artículo 41 de la Ley de Procedimiento Administrativo.
 

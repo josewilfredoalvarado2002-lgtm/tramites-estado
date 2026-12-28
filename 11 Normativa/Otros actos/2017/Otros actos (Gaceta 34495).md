@@ -5,12 +5,12 @@ numero: "No consta en la fuente"
 titulo: "Según el sumario de La Gaceta: Acuerdos números 013-2017, 036-2016"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF"
 gaceta_numero: 34495
-gaceta_fecha: "2017-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34495 (2017-10-18)|La Gaceta 34495]]"
+gaceta_fecha: "2017-11-18"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34495 (2017-11-18)|La Gaceta 34495]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos números 013-2017, 036-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171018-34495/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "13c0e3a200933b1c"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "13c0e3a200933b1c"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34495 (2017-10-18)\|La Gaceta 34495]] del 2017-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34495 (2017-11-18)\|La Gaceta 34495]] del 2017-11-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos números 013-2017, 036-2016 |
 
@@ -133,7 +133,7 @@ La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus client
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34495 del 2017-10-18, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171018-34495/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34495 del 2017-11-18, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171018-34495/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

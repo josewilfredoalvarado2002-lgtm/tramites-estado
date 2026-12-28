@@ -10,7 +10,7 @@ tipo: "normativa_mes"
 | --- | --- | --- |
 | 2024-10-31 | [[11 Normativa/La Gaceta/2024/La Gaceta 36677 (2024-10-31)\|La Gaceta 36677]] | 3 |
 | 2024-10-30 | [[11 Normativa/La Gaceta/2024/La Gaceta 36676 (2024-10-30)\|La Gaceta 36676]] | 2 |
-| 2024-10-29 | [[11 Normativa/La Gaceta/2024/La Gaceta 36675 (2024-10-29)\|La Gaceta 36675]] | 3 |
+| 2024-10-29 | [[11 Normativa/La Gaceta/2024/La Gaceta 36675 (2024-10-29)\|La Gaceta 36675]] | 5 |
 | 2024-10-28 | [[11 Normativa/La Gaceta/2024/La Gaceta 36674 (2024-10-28)\|La Gaceta 36674]] | 2 |
 | 2024-10-26 | [[11 Normativa/La Gaceta/2024/La Gaceta 36673 (2024-10-26)\|La Gaceta 36673]] | 4 |
 | 2024-10-25 | [[11 Normativa/La Gaceta/2024/La Gaceta 36672 (2024-10-25)\|La Gaceta 36672]] | 1 |

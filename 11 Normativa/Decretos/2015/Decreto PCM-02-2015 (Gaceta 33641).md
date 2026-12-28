@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33641 (2015-01-26)|La Gaceta 33
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150126-33641/download"
-extraido: "2026-11-15"
-huella: "e4c62121f7c0a1bf"
+extraido: "2026-12-28"
+huella: "aa5595da4fc8b87c"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM 02-2015
@@ -31,7 +31,11 @@ EL PRESIDENTE DE LA REPÚBLICA EN CONSEJO DE MINISTROS
 
 CONSIDERANDO: Que Honduras, es un Estado de Derecho en donde la transparencia y la rendición de cuentas, son garantías para un mejor desempeño del servidor público y del gobierno en general y, además, condiciones necesarias para una efectiva participación ciudadana en la consolidación de la auténtica democracia.
 
-CONSIDERANDO: Que el Gobierno de la República, avanza hacia la consecución de los objetivos y metas perfilados en su Plan de Gobierno, que prevén, entre otros, el establecimiento de un Estado moderno, transparente, responsable, eficiente y competitivo; promoviendo la Contratación del Estado y la Ley de Transparencia y Acceso a la Información Pública.
+CONSIDERANDO: Que el Gobierno de la República, avanza hacia la consecución de los objetivos y metas perfilados en su Plan de Gobierno, que prevén, entre otros, el establecimiento de un Estado moderno, transparente, responsable, eficiente y competitivo; promoviendo la implementación de mecanismos de gestión pública fundamentados en el principio de publicidad de sus procesos y actuaciones y, de acceso de los ciudadanos a dicha información, a través del uso de los medios electrónicos, con el fin de asegurar mayor eficiencia y eficacia de la inversión y gasto público, fomentar la confianza de la ciudadanía en la función gubernamental y generar la cultura de transparencia y rendición de cuentas.
+
+CONSIDERANDO: Que todas las instituciones públicas y los particulares, están obligados a regir sus relaciones de contratación de obra pública, suministro de bienes y servicios y contratos de consultoría, por los principios, de eficiencia, publicidad y transparencia e igualdad y libre competencia, cuando participen en procesos de licitación, contrataciones, concesiones, ventas, subastas de obra o concurso; así como a cumplir con las condiciones de contratación, uso de formatos de pliegos de condiciones y términos de referencia, establecidos en la Ley de Contratación del Estado y su Reglamento.
+
+CONSIDERANDO: Que para alcanzar la equidad en la competencia por los contratos y aumentar significativamente el flujo de inversiones extranjeras directas y la cooperación para el desarrollo del sector de infraestructura productiva del país, es preciso modernizar el sistema de información sobre la contratación y seguimiento de obras y contratos de supervisión gestionados por la Secretaría de Infraestructura y Servicios Públicos, a través de la Dirección General de Carreteras, el Fondo Vial y otras entidades que conforman el Gabinete de Infraestructura Productiva fortaleciendo las capacidades institucionales para el cumplimiento de la Ley de Contratación del Estado y la Ley de Transparencia y Acceso a la Información Pública.
 
 CONSIDERANDO: Que el 14 de julio de 2014 Honduras fue admitida, después de un proceso de aplicación voluntaria, en la Iniciativa de Transparencia del Sector de la Construcción (CoST por sus siglas en inglés), la cual requiere de herramientas de gestión de información para cumplir con el estándar de datos de infraestructura pública y los posteriores procesos de aseguramiento.
 

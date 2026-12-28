@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "085-SJDDHH-2011"
 titulo: "ACUERDO EJECUTIVO NÚMERO 085-SJDDHH-2011"
-emisor: "Secretaría de Estado en Humanos"
+emisor: "Secretaría de Estado en los Despachos de Justicia y Derechos Humanos"
 gaceta_numero: 32808
 gaceta_fecha: "2012-04-30"
 gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30)|La Gaceta 32808]]"
 paginas: "A. 3"
 sumario: "Acuerdos Ejecutivos Números82-SJDDHH-2011, 085-SJDDHH-2011,088-SJDDHH-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120430-32808/download"
-extraido: "2026-11-15"
-huella: "9cfba4badc2eee03"
+extraido: "2026-12-28"
+huella: "5cb72b78a4c44f16"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO NÚMERO 085-SJDDHH-2011
@@ -20,7 +20,7 @@ huella: "9cfba4badc2eee03"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 085-SJDDHH-2011 |
-| Emisor | Secretaría de Estado en Humanos |
+| Emisor | Secretaría de Estado en los Despachos de Justicia y Derechos Humanos |
 | Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30)\|La Gaceta 32808]] del 2012-04-30 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números82-SJDDHH-2011, 085-SJDDHH-2011,088-SJDDHH-2011. |
@@ -37,7 +37,7 @@ CONSIDERANDO: Que el peticionario, a la fecha ha cumplido más de la mitad de la
 
 CONSIDERANDO: Que es responsabilidad indelegable del Poder Ejecutivo, otorgar la Gracia del Indulto, que encuentra su fundamento en razones de justicia, equidad, utilidad y en virtud de lo anterior, afrontar el compromiso histórico que implica esta decisión política de orden constitucional.
 
-CONSIDERANDO: Que la presente disposición se dicta en uso de las atribuciones conferidas por la Constitución de la
+CONSIDERANDO: Que la presente disposición se dicta en uso de las atribuciones conferidas por la Constitución de la República, y que mediante ella no se decide una controversia, ni se declara el derecho con relación al proceso del juicio, sino que se ejerce una facultad propia del Poder Ejecutivo y, en consecuencia, se considera procedente el indulto respecto del condenado.
 
 POR TANTO:
 

@@ -5,12 +5,12 @@ numero: "354-2017"
 titulo: "ACUERDO No. 354-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34503
-gaceta_fecha: "2017-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34503 (2017-10-28)|La Gaceta 34503]]"
+gaceta_fecha: "2017-11-28"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34503 (2017-11-28)|La Gaceta 34503]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Nos. 352-2017, 354-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171028-34503/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "42810f0e7bed8795"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "42810f0e7bed8795"
 | Tipo de acto | Acuerdo |
 | Número | 354-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34503 (2017-10-28)\|La Gaceta 34503]] del 2017-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34503 (2017-11-28)\|La Gaceta 34503]] del 2017-11-28 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 352-2017, 354-2017 |
 
@@ -89,7 +89,7 @@ Secretario de Estado Coordinador General de Gobierno Por Delegación del Preside
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34503 del 2017-10-28, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171028-34503/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34503 del 2017-11-28, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171028-34503/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

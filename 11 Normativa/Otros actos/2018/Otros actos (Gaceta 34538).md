@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34538 (2018-01-10)|La Gaceta 34
 paginas: "A. 1 - 12"
 sumario: "Guía de Procesos y Procedimientos del Sistema Regulatorio de Organismos Genéticamente Modificados para la Toma de Decisiones."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180110-34538/download"
-extraido: "2026-11-15"
-huella: "5eaf8a52c63217fb"
+extraido: "2026-12-28"
+huella: "900b8b73a58de8f5"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Guía de Procesos y Procedimientos del Sistema Regulatorio de Organismos Genéticamente Modificados para la Toma de Decisiones.
@@ -27,7 +27,9 @@ huella: "5eaf8a52c63217fb"
 
 ## Texto
 
-Agroalimentaria El Servicio Nacional de Sanidad e Inocuidad Agroalimentaria (SENASA) ponen a disposición el siguiente documento de procedimientos para la autorización de organismos genéticamente modificados o transgénicos agropecuarios destinados a: Uso confinado, Ensayo Experimental, Reproducción de Semillas, Uso semicomercial, Uso comercial, Uso comercial de Eventos Apilados y Alimentación humana, animal y procesamiento, con el objetivo de comunicar y orientar a los usuarios de los pasos a seguir para obtener el permiso correspondiente.
+SAG-SENASA
+
+Servicio Nacional de Sanidad e Inocuidad Agroalimentaria El Servicio Nacional de Sanidad e Inocuidad Agroalimentaria (SENASA) ponen a disposición el siguiente documento de procedimientos para la autorización de organismos genéticamente modificados o transgénicos agropecuarios destinados a: Uso confinado, Ensayo Experimental, Reproducción de Semillas, Uso semicomercial, Uso comercial, Uso comercial de Eventos Apilados y Alimentación humana, animal y procesamiento, con el objetivo de comunicar y orientar a los usuarios de los pasos a seguir para obtener el permiso correspondiente.
 
 1. FUNDAMENTO LEGAL
 

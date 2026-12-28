@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16)|La Gaceta 32
 paginas: "A. 8 - 9"
 sumario: "Acuerdo No. 072-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120316-32774/download"
-extraido: "2026-11-15"
-huella: "ae1e22fe86444b22"
+extraido: "2026-12-28"
+huella: "53a892a0cd7c4765"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 072-2012
@@ -29,7 +29,9 @@ huella: "ae1e22fe86444b22"
 
 Tegucigalpa, M.D.C., 24 de enero de 2012 EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA
 
-CONSIDERANDO: Que la Constitución de la República, en su Artículo 340 declara “de utilidad y necesidad pública, la El Estado reglamentará su aprovechamiento, de acuerdo con el interés social y fijará las condiciones de su otorgamiento a los particulares”.
+CONSIDERANDO: Que la Constitución de la República, en su Artículo 340 declara “de utilidad y necesidad pública, la explotación técnica y racional de los recursos naturales de la nación.
+
+El Estado reglamentará su aprovechamiento, de acuerdo con el interés social y fijará las condiciones de su otorgamiento a los particulares”.
 
 CONSIDERANDO: Que el Poder Ejecutivo a través de la Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG), es la autoridad encargada de reglamentar el aprovechamiento, protección, conservación y explotación de los recursos marinos del país.
 

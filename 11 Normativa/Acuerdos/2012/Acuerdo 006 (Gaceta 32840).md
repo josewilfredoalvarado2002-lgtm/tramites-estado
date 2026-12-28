@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07)|La Gaceta 32
 paginas: "A. 4"
 sumario: "Acuerdos Nos.: 334, 335, 001, 002, 003, 005 y 006."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120607-32840/download"
-extraido: "2026-11-15"
-huella: "f47a4a527fce2742"
+extraido: "2026-12-28"
+huella: "21fb8e329667b329"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 006
@@ -46,8 +46,6 @@ Previo entero de (Lps. 10.00) DIEZ LEMPIRAS, en la Oficina que la Secretaría de
 F) SECRETARIO GENERAL.
 
 SECRETARIO GENERAL
-
-Despacho de Seguridad
 
 ## Fuente
 

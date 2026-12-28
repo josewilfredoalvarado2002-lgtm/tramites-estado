@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34314 (2017-04-12)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 48-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170412-34314/download"
-extraido: "2026-11-15"
-huella: "d807b4f4e804d405"
+extraido: "2026-12-28"
+huella: "83e5a4de7a63aad3"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 48-2017
@@ -27,7 +27,13 @@ huella: "d807b4f4e804d405"
 
 ## Texto
 
-No. 3771/BL-HO, destinado a financiar la ejecución del “Programa Ciudad Mujer” por un monto de Veinte Millones de Dólares de los Estados Unidos de América (USD 20,000,000.00), siendo Inversión Estratégica de Honduras (INVEST-H) el organismo coejecutor de los componentes (2), Atención Integral en Salud Sexual y Reproductiva para las Mujeres, y (5) Ampliación y Fortalecimiento del Programa Ciudad Mujer del referido programa.
+EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA DE HONDURAS
+
+CONSIDERANDO: Que en fecha 16 de diciembre 2015, se celebró entre la República de Honduras y el Banco Interamericano de Desarrollo, el Contrato de Préstamo No. 2470/BLHO-2 y Contrato Modificatorio del Contrato de Préstamo 2470/BL-HO, destinado a financiar la ejecución del “Programa de Integración Vial Regional”, el primero por el monto de Veinte Millones de Dólares (USD 20,000,000.00); y, el segundo, por Ciento Treinta y Cuatro Millones de Dólares de los Estados Unidos de América (USD134,000,000.00), siendo Inversión Estratégica de Honduras (INVEST-H), el organismo ejecutor designado en el Convenio del referido programa.
+
+CONSIDERANDO: Que en el mes de febrero 2017, mediante oficio DGCP-DEM 56/2017, la Secretaría de Finanzas solicitó a INVEST-H, realizar pago al Banco Centroamericano de Integración Económica (BCIE), en concepto de Estudios de Preinversión del tramo IV “Choluteca-El Espino” del Programa de Integración Vial Regional BID 2470/BL-HO-1, por un monto total de DOSCIENTOS SETENTA Y CINCO MIL SESENTA DÓLARES (USD 275,060.00), monto que no estuvo incluido en la formulación 2017 y cuyo pago debe efectuarse con cargo al objeto de gasto 24200. Teniendo en consideración que el techo del grupo 20000 fue recortado durante la formulación, actualmente no se dispone de presupuesto en el objeto correspondiente, para el pago de los mencionados diseños.
+
+CONSIDERANDO: Que en fecha 23 de diciembre 2016, se celebró entre la República de Honduras y el Banco Interamericano de Desarrollo (BID), el Contrato de Préstamo No. 3771/BL-HO, destinado a financiar la ejecución del “Programa Ciudad Mujer” por un monto de Veinte Millones de Dólares de los Estados Unidos de América (USD 20,000,000.00), siendo Inversión Estratégica de Honduras (INVEST-H) el organismo coejecutor de los componentes (2), Atención Integral en Salud Sexual y Reproductiva para las Mujeres, y (5) Ampliación y Fortalecimiento del Programa Ciudad Mujer del referido programa.
 
 CONSIDERANDO: Que durante la formulación del año 2017, se reservó un bolsón de fondos en el grupo 40000, en el Programa de Integración Vial Regional Préstamo BID 2470/BLHO, para cubrir los gastos del Programa Ciudad Mujer BID 3771/BL-HO, para los componentes de dicho préstamo ejecutados por INVEST-H, pero no se asignó presupuesto para los grupos 20000 y 30000.
 
@@ -158,6 +164,12 @@ LA CEIBA SAN PEDRO SULA CHOLUTECA
 La Ceiba, Atlántida, Salida a Puerto Cortés, Centro Comercial Choluteca, Choluteca, barrio Solares Nuevos, Ave. Colón, “Los Castaños”. barrio La Esperanza, calle edificio Pina, 2a. planta, Aptos.
 
 Teléfono: 25519910. principal, costado Oeste A-8 y A-9 del Campo AGACH Tel.: 443-4484 Tel.: 782-0881 La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus clientes el servicio en versión digital a nivel nacional e internacional en su página web www.lagaceta.hn Para mayor información llamar al Tel.: 2230-1339 o al correo: gacetadigitalhn@gmail.com Contamos con:
+
+1. Suscripción por seis meses Lps. 1,000.00
+
+2. Suscripción por 1 año Lps. 2,000.00
+
+3. Servicio de consulta en línea.
 
 ## Fuente
 

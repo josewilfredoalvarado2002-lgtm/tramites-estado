@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35127 (2019-12-18)|La Gaceta 35
 paginas: "A. 1 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191218-35127/download"
-extraido: "2026-11-15"
-huella: "b80f66604cc7028c"
+extraido: "2026-12-28"
+huella: "58c315435e7e702e"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,7 +27,7 @@ huella: "b80f66604cc7028c"
 
 ## Texto
 
-Públicos
+Secretaría de Infraestructura y Servicios Públicos
 
 ACUERDO 0543
 

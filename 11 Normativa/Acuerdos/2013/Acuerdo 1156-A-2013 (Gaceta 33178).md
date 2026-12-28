@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33178 (2013-07-17)|La Gaceta 33
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 1156-A-2013, 1166-A-2013, 1436-2013,1445-A-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130717-33178/download"
-extraido: "2026-11-15"
-huella: "d54a95a800a61ca7"
+extraido: "2026-12-28"
+huella: "4d36aa40d576c4f2"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 1156-A-2013
@@ -26,6 +26,16 @@ huella: "d54a95a800a61ca7"
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1156-A-2013, 1166-A-2013, 1436-2013,1445-A-2013. |
 
 ## Texto
+
+EL SECRETARIO DE ESTADO EN LOS DESPACHOS DELINTERIOR Y POBLACIÓN
+
+CONSIDERANDO: Que corresponde a los Secretarios de Estado las atribuciones comunes previstas en la Constitución de la República; asimismo, el conocimiento y resolución de los asuntos del Ramo de conformidad con la Ley pudiendo delegar en los Subsecretarios, Secretarios Generales y Directores Generales, el ejercicio de atribuciones específicas.
+
+CONSIDERANDO: Que con el objeto de agilizar la Administración Pública los Secretarios de Estado, podrán delegar en los Secretarios Generales, sus Asistentes, el ejercicio de la potestad de decidir en determinadas materias o en casos concretos mediante la firma de ciertos documentos jurídicos.
+
+CONSIDERANDO: Que las Secretarías Generales son los órganos de comunicación de las Secretarías de Estado, sus titulares tienen funciones de fedatarios correspondiéndoles entre otras las atribuciones de resolver en los asuntos que le delegue el Secretario de Estado.
+
+CONSIDERANDO: Que la Ley General de la Administración Pública establece que los Secretarios Generales por un acto de delegación del Señor Secretario de Estado del Ramo, podrán conocer y resolver sobre asuntos determinados o específicos.
 
 CONSIDERANDO: Que mediante Acuerdo Presidencial número 02-2010 de fecha 27 de enero del 2010, se nombró como Secretario de Estado en los Despachos de Gobernación y Justicia al ciudadano CARLOS ÁFRICO MADRID HART.
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33439 (2014-05-29)|La Gaceta 33
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ministeriales Nos.: 046-2014 y 047-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140529-33439/download"
-extraido: "2026-11-15"
-huella: "506cc5eede76e821"
+extraido: "2026-12-28"
+huella: "6987be47a6712237"
 ---
 <!-- portal:inicio -->
 # ACUERDO MINISTERIAL No. 047-2014
@@ -95,7 +95,9 @@ Artículo 88 de la Ley de Propiedad Industrial.
 
 [11] Fecha de emisión: 4 de abril del año 2014.
 
-[12] Reservas: No tiene reservas Abogada EDA SUYAPA ZELAYA VALLADARES Registrador(a) de la Propiedad Industrial 28 A., 14 y 29 M. 2014 _________ _________ [1] Solicitud: 2014-012662 [2] Fecha de presentación: 08/04/2014 [3] Solicitud de registro de: MARCA DE FÁBRICA A.- TITULAR [4] Solicitante: EFRAN IMPORT, S. DE R.L. DE C.V.
+[12] Reservas: No tiene reservas Abogada EDA SUYAPA ZELAYA VALLADARES Registrador(a) de la Propiedad Industrial 28 A., 14 y 29 M. 2014 _________ _________ 28 A., 14 y 29 M. 2014.
+
+[1] Solicitud: 2014-012662 [2] Fecha de presentación: 08/04/2014 [3] Solicitud de registro de: MARCA DE FÁBRICA A.- TITULAR [4] Solicitante: EFRAN IMPORT, S. DE R.L. DE C.V.
 
 [4.1] Domicilio: SAN PEDRO SULA, CORTÉS.
 

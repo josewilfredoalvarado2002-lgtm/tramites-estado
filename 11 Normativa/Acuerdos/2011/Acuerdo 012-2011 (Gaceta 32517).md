@@ -7,11 +7,11 @@ emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEG
 gaceta_numero: 32517
 gaceta_fecha: "2011-05-17"
 gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32517 (2011-05-17)|La Gaceta 32517]]"
-paginas: "A. 6"
+paginas: "A. 6 - 7"
 sumario: "Acuerdos Nos.: 013-2011 y 012-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110517-32517/download"
-extraido: "2026-11-15"
-huella: "6e5531a121c49375"
+extraido: "2026-12-28"
+huella: "9dc0ac0379fc011e"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 012-2011
@@ -22,7 +22,7 @@ huella: "6e5531a121c49375"
 | Número | 012-2011 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
 | Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32517 (2011-05-17)\|La Gaceta 32517]] del 2011-05-17 |
-| Páginas | A. 6 |
+| Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 013-2011 y 012-2011. |
 
 ## Texto
@@ -47,7 +47,7 @@ SEGUNDO: El presente Acuerdo de delegación surtirá efectos una vez que se publ
 
 Tegucigalpa, M. D. C., 14 de abril del 2011.
 
-JOSÉ TRINIDAD SUAZO DIRECTOR EJECUTIVO MARTHA GUADALUPE TERUEL SECRETARIA GENERAL
+JOSÉ TRINIDAD SUAZO DIRECTOR EJECUTIVO MARTHA GUADALUPE TERUEL SECRETARIA GENERAL Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre
 
 ## Fuente
 

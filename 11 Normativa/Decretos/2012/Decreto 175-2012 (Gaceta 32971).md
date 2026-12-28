@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32971 (2012-11-10)|La Gaceta 32
 paginas: "A. 11 - 12"
 sumario: "Decretos Nos.: 102-2012, 124-2012, 147-2012 y 175-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121110-32971/download"
-extraido: "2026-11-15"
-huella: "d5b5ab11e34867f6"
+extraido: "2026-12-28"
+huella: "8a2112562ede47d9"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 175-2012
@@ -41,7 +41,7 @@ DECRETA:
 
 #### Artículo 1
 
-ARTÍCULO 1.- Conceder por el término de seis (6) meses amnistía en el pago de los intereses acumulados, calculados a las cantidades adeudadas por concepto de consumo de energía eléctrica, únicamente en el Sector Residencial hasta por un monto de CIEN MIL LEMPIRAS (L.100,000.00) de consumo sin incluir los intereses acumulados y los Proyectos Comunitarios de Agua por Bombeo, para lo cual se faculta a la Empresa Nacional de Energía Eléctrica (ENEE) proceda a realizar las gestiones de cobro y los arreglos de pago entre las partes sobre las cantidades suscrito acuerdos de pago con la referida Empresa. Los arreglos de pago podrán suscribirse hasta por un período de tres (3) años.
+ARTÍCULO 1.- Conceder por el término de seis (6) meses amnistía en el pago de los intereses acumulados, calculados a las cantidades adeudadas por concepto de consumo de energía eléctrica, únicamente en el Sector Residencial hasta por un monto de CIEN MIL LEMPIRAS (L.100,000.00) de consumo sin incluir los intereses acumulados y los Proyectos Comunitarios de Agua por Bombeo, para lo cual se faculta a la Empresa Nacional de Energía Eléctrica (ENEE) proceda a realizar las gestiones de cobro y los arreglos de pago entre las partes sobre las cantidades adeudadas por consumo, incluyendo los abonados que hayan suscrito acuerdos de pago con la referida Empresa. Los arreglos de pago podrán suscribirse hasta por un período de tres (3) años.
 
 #### Artículo 2
 

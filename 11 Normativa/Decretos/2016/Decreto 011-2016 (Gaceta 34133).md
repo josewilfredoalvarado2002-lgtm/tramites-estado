@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34133 (2016-09-08)|La Gaceta 34
 paginas: "A. 1 - 2"
 sumario: "Decreto Ejecutivo Número 011-2016,PCM-067-2016, PCM-070-2016 y PCM-072-2016.SECRETARÍA DE FINANZAS: Acuerdo Número. 322"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160908-34133/download"
-extraido: "2026-11-15"
-huella: "5188a79622f8b95d"
+extraido: "2026-12-28"
+huella: "5834cf8396709214"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO 011-2016
@@ -26,6 +26,18 @@ huella: "5188a79622f8b95d"
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 011-2016,PCM-067-2016, PCM-070-2016 y PCM-072-2016.SECRETARÍA DE FINANZAS: Acuerdo Número. 322 |
 
 ## Texto
+
+EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+
+CONSIDERANDO: Que la Administración Centralizada y Descentralizada requiere mecanismos más ágiles a efecto de prestar los servicios públicos de la mejor manera posible en el marco de la Ley.
+
+CONSIDERANDO: Que el artículo 15 reformado de la Ley General de la Administración Pública establece que el Presidente de la República puede auxiliarse de un funcionario del más alto rango de las Secretarías de Estado para coordinar todo lo relativo a la conducción estratégica de la Administración Pública.
+
+CONSIDERANDO: Que mediante Decreto No. 266-2013 del 16 de diciembre de 2013, publicado en el Diario Oficial “La Gaceta” en fecha veintitrés de enero del dos mil catorce, se reforma el artículo 29 de la Ley General de la Administración Pública y se crea la Secretaría de Coordinación General de Gobierno, asignándole entre otras la competencia de auxiliar al Presidente de la República en la coordinación de la Administración Pública.
+
+CONSIDERANDO: Que para hacer más operativas las funciones asignadas al Secretario Coordinador General de Gobierno en apoyo al Presidente de la República se requiere contar con una oficina permanente y con presupuesto que respalde las actividades que realice en el desempeño de su cargo.
+
+CONSIDERANDO: Que es potestad del Presidente de la República de acuerdo a lo establecido en el artículo 37, numeral 2 reformado de la Ley Orgánica del Presupuesto realizar las adecuaciones presupuestarias entre Secretarías de Estado, Instituciones Descentralizadas y entre ambas, con el fin de obtener una ejecución eficiente y efectiva entre los órganos y actividades estatales.
 
 CONSIDERANDO: Que mediante Acuerdo Ejecutivo No. 031-2015 publicado en el Diario Oficial La Gaceta del 25 de noviembre de 2015, el Presidente de la República delegó en el Secretario de Estado en el Despacho de Coordinación General de Gobierno, la firma de los Acuerdos Ejecutivos, que según la Ley General de la Administración Pública sean Potestad del Presidente de la República.
 

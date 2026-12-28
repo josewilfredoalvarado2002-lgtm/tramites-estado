@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32944 (2012-10-09)|La Gaceta 32
 paginas: "A. 1 - 16"
 sumario: "PODER LEGISLATIVO146-2012 Decreta: Aprobar en todas y cada una desus partes el Convenio de Facilidad de Crédito, para la ExportaciónNo. 231.960, suscrito el 14 de junio del 2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121009-32944/download"
-extraido: "2026-11-15"
-huella: "e71c65bb04ba8eed"
+extraido: "2026-12-28"
+huella: "fde0aa0684709dc7"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 146-2012
@@ -27,7 +27,11 @@ huella: "e71c65bb04ba8eed"
 
 ## Texto
 
-Corredor del Canal Seco, se ampara en el Artículo 70 del Decreto 17-2010.
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que el Congreso Nacional de la República, mediante Decreto No. 17-2010 de fecha 21 de Abril de 2010, en su Artículo 70, autoriza al Poder Ejecutivo para que suscriba los convenios sobre los empréstitos que considere necesario en virtud del estado de emergencia actual de las Finanzas Públicas, y que deben de ser financiados con capital externo; aprobándose para tal efecto los proyectos de convenio correspondientes, sin perjuicio de su posterior ratificación por parte del Congreso Nacional una vez firmados los mismos por el Poder Ejecutivo y el Organismo de Crédito Externo de que se trate.
+
+CONSIDERANDO: Que el Convenio de Facilidad de Crédito para la Exportación No. 231.960, suscrito el 14 de Junio de 2012 entre el UNICREDIT BANK AUSTRIA AG, en su Condición de Prestamista y el GOBIERNO DE LA REPÚBLICA DE HONDURAS, en su Condición de Prestatario del financiamiento de hasta un monto de Cinco Millones Setecientos Ochenta y Cuatro Mil Cuatrocientos Noventa y Un Euros (EUR 5,784,491.00), fondos destinados a financiar la ejecución del Proyecto Equipamiento de las Estaciones de Bomberos de Omoa y Villanueva – Cortés, El Porvenir – Atlántida, Ocotepeque – Ocotepeque, Aramecina – Valle, Tegucigalpa – Francisco Morazán y Corredor del Canal Seco, se ampara en el Artículo 70 del Decreto 17-2010.
 
 CONSIDERANDO: Que el objetivo del Proyecto es brindar una mayor protección y seguridad a la población de Honduras, fortaleciendo los servicios de prevención, seguridad y control de incendios estructurales y forestales y ampliando la cobertura de los servicios especializados de rescate, mediante el equipamiento adecuado de las estaciones de bomberos priorizadas.
 

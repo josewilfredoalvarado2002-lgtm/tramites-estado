@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32842 (2012-06-09)|La Gaceta 32
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 22-2012 y 63-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120609-32842/download"
-extraido: "2026-11-15"
-huella: "a6f3b24c4d492076"
+extraido: "2026-12-28"
+huella: "0cc172a10c685fef"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 22-2012
@@ -26,6 +26,18 @@ huella: "a6f3b24c4d492076"
 | Según el sumario de La Gaceta | Decreto No. 22-2012 y 63-2012. |
 
 ## Texto
+
+El Congreso Nacional:
+
+CONSIDERANDO: Que mediante el Decreto No. 115-2010, de fecha 17 de Septiembre de 2010, se aprobó la LEY SOBRE LA EJECUCIÓN DE OBRAS DE INFRAESTRUCTURA CIVIL Y VIAL, denominado “PROYECTO BOULEVARD OESTE”, el cual tiene por objeto la ejecución del “Proyecto Boulevard Oeste” salida a Tela en la Ciudad de La Ceiba, Departamento de Atlántida.
+
+CONSIDERANDO: Que el referido Decreto es el instrumento jurídico que le otorga a la Corporación Municipal de la Ciudad de La Ceiba, la facultad de realizar las obras de infraestructura asegurando el mayor grado de transparencia en las diferentes etapas del proceso de selección, ejecución, operación, control, fiscalización y regulación de las obras viales a desarrollarse.
+
+CONSIDERANDO: Que diversos ordenamientos legales aprobados en el actual período de Gobierno permiten la declaratoria de interés nacional de un proyecto con el fin de promover, incentivar y facilitar el desarrollo de nuevos proyectos de alto impacto en las comunidades en que se desarrollen, facilitando el otorgamiento de los permisos y autorizaciones necesarias para su puesta en marcha.
+
+CONSIDERANDO: Que resulta necesario comple-mentar los alcances del Decreto No. 115-2010, a fin de que los objetivos y fines del mismo puedan ser ejecutados de forma ágil y pronta para satisfacer el bienestar común de los pobladores de la Ciudad de La Ceiba y de los turistas que la visitan, con un mecanismo como la expropiación de bienes inmuebles por necesidad o interés público calificado por la Ley deberá efectuarse mediante previa indemnización justipreciada, conforme al Artículo 106 de la Constitución de la República.
+
+CONSIDERANDO: Que corresponde al Congreso Nacional crear, decretar, interpretar, reformar y derogar leyes.
 
 POR TANTO,
 

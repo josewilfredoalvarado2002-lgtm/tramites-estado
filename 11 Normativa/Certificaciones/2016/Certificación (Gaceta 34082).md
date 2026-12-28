@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34082 (2016-07-11)|La Gaceta 34
 paginas: "A. 20 - 60"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160711-34082/download"
-extraido: "2026-11-15"
-huella: "e3493a95406890ec"
+extraido: "2026-12-28"
+huella: "ae1f11a4b45e64a1"
 ---
 <!-- portal:inicio -->
 # CERTIFICACIÓN
@@ -55,13 +55,13 @@ Licenciado SALOMON LOPEZ GOMEZ
 
 COMISIONADO SECRETARIO
 
-República de Honduras
-
-PROPUESTA DE TARIFAS DEL SERVICIO ELÉCTRICO PERÍODO 2014-2019 CON SUS FÓRMULAS DE AJUSTE AUTOMÁTICO Roatan Septiembre de 2014 Roatan Electric Company Cálculo de las Tarifas del Servicio Eléctrico para el Período 2014-2019
+República de Honduras Roatan Electric Company PROPUESTA DE TARIFAS DEL SERVICIO ELÉCTRICO PERÍODO 2014-2019 CON SUS FÓRMULAS DE AJUSTE AUTOMÁTICO Roatan Septiembre de 2014 Roatan Electric Company Cálculo de las Tarifas del Servicio Eléctrico para el Período 2014-2019
 
 I. Introducción RECO ha elaborado la presente propuesta tarifaria esforzándose por hacerla coherente con el Acuerdo de Inversión aprobado por el Decreto Legislativo No. 345-2013, excepto donde se señala específicamente en el texto. Los términos del Acuerdo de Inversión se deberán considerar incorporados en esta propuesta. RECO ha elaborado la propuesta con base en costos de inversión y de operación eficientes para las actividades de generación y de distribución. La aprobación de tarifas que reflejen esos costos permitirá a RECO realizar una inversión del orden de los 30 millones de dólares para la instalación de una nueva central generadora (que se prevé usará gas propano o etano como combustible), y de otros activos relacionados o requeridos para generación o para la entrega de la energía a los usuarios, que asegurará una capacidad adecuada del sistema eléctrico para satisfacer la demanda esperada hasta 2019 y más allá de esa fecha, a un costo más bajo que el actual. En coherencia con el Acuerdo de Inversión, las tarifas que se proponen son similares a las aplicadas por RECO a sus clientes al 1 de Junio de 2012.
 
-Los costos de generación reflejados en las tarifas corresponden a generación térmica utilizando unidades diesel, pero teniendo en cuenta el impacto de la entrada en servicio al final de 2014 de 3.9 MW de generación con viento. Como se establece en la ley, el costo de generación será actualizado cada año. La construcción de la nueva central de gas tomará entre 24 y 30 meses contados a partir de la fecha en que entren en vigencia para RECO tarifas que reflejen los costos y que la empresa haya obtenido todos los permisos y licencias aplicables. De conformidad con el Acuerdo de Inversión, una vez que la central de gas inicie operaciones, inicio de operación de la central de gas, una reducción de las tarifas del 10 por ciento en lugar del 20 por ciento, hasta recobrar el costo de la reducción tarifaria durante el período previo a la operación. RECO acreditará las reducciones tarifarias directamente en las facturas emitidas a los clientes, lo cual se considera que constituye el “mecanismo aceptable para las Partes” a que se refiere el Acuerdo de Inversión.
+Los costos de generación reflejados en las tarifas corresponden a generación térmica utilizando unidades diesel, pero teniendo en cuenta el impacto de la entrada en servicio al final de 2014 de 3.9 MW de generación con viento. Como se establece en la ley, el costo de generación será actualizado cada año. La construcción de la nueva central de gas tomará entre 24 y 30 meses contados a partir de la fecha en que entren en vigencia para RECO tarifas que reflejen los costos y que la empresa haya obtenido todos los permisos y licencias aplicables. De conformidad con el Acuerdo de Inversión, una vez que la central de gas inicie operaciones, RECO reducirá sus tarifas en un 20 por ciento en promedio sobre una base anual, sujeto a las condiciones del Acuerdo de Inversión.
+
+Sin embargo, una vez que la entidad reguladora haya aprobado tarifas que reflejen los costos, RECO está dispuesta a financiar una reducción inmediata del diez por ciento de las tarifas para todas las categorías de consumo – a un costo estimado de US$6,500,000 para los primeros dos años – a condición de que se le permita recuperar esa inversión manteniendo, después del inicio de operación de la central de gas, una reducción de las tarifas del 10 por ciento en lugar del 20 por ciento, hasta recobrar el costo de la reducción tarifaria durante el período previo a la operación. RECO acreditará las reducciones tarifarias directamente en las facturas emitidas a los clientes, lo cual se considera que constituye el “mecanismo aceptable para las Partes” a que se refiere el Acuerdo de Inversión.
 
 La propuesta tarifaria incluye las fórmulas de ajuste que permitirán a RECO modificar sus tarifas en función de dos parámetro económicos externos: (a) el precio del diesel (para los años previos a la entrada en servicio de la central de gas), y (b) la tasa de cambio del lempira con respecto al dólar de los Estados Unidos de América. Las tarifas propuestas incluyen además un subsidio cruzado dentro de la categoría residencial que hace posible una reducción del 30 por ciento en el precio para los consumidores que usen hasta 150 kWh por mes. Esta reducción se financia con un recargo de aproximadamente el 2.2 por ciento aplicado solamente a consumidores residenciales que usan más de 150 kWh por mes.
 

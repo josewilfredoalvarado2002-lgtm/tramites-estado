@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36950 (2025-09-24)|La Gaceta 36
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250924-36950/download"
-extraido: "2026-11-14"
-huella: "0c9b124d7c092b58"
+extraido: "2026-12-28"
+huella: "260bb08f7e230280"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -33,7 +33,15 @@ AÑO CXLVII TEGUCIGALPA, M. D. C., HONDURAS, C. A.
 
 MIÉRCOLES 24 DE SEPTIEMBRE DEL 2025. M. 36,950
 
-Administrativa y Operativa del Talento Humano”, remitido por la Dirección Ejecutiva mediante Memorando ADUANASDE-508-2023, se concluye que resulta necesaria una nueva estructura organizacional, más eficiente y adaptada a las actuales demandas del servicio aduanero.
+Sección A Administración Aduanera de Honduras ACUERDO NÚMERO: ADUANAS-DE-075-2025 Tegucigalpa, M.D.C., 31 de julio del 2025.
+
+CONSIDERANDO: Que mediante el Decreto Legislativo No. 170-2016, que contiene el Código Tributario, se crea la Administración Aduanera de Honduras como una entidad desconcentrada de la Presidencia de la República, con personalidad jurídica propia y autonomía funcional, técnica, administrativa y de seguridad nacional, con competencia a nivel nacional, siendo dirigida por un(a) Director(a) Ejecutivo(a) con rango ministerial.
+
+CONSIDERANDO: Que el referido Código Tributario establece que una atribución de la Dirección Ejecutiva, aprobar los acuerdos que contengan las normas internas de la institución, incluyendo aquellos instrumentos, normas y manuales que regulan la estructura organizacional y funcional, su régimen laboral y de remuneraciones y contrataciones.
+
+CONSIDERANDO: Que mediante Acuerdo ADUANASDE-002-2022, de fecha 10 de enero de 2022, se aprobó la estructura organizacional vigente de la Administración Aduanera de Honduras, la cual, tras su implementación, ha evidenciado deficiencias en la distribución del recurso humano, presentando un déficit operativo y un exceso administrativo, según diagnóstico realizado por CAPTAC-DR y el BID.
+
+CONSIDERANDO: Que, en virtud del análisis técnico contenido en el informe “Reestructuración y Distribución Administrativa y Operativa del Talento Humano”, remitido por la Dirección Ejecutiva mediante Memorando ADUANASDE-508-2023, se concluye que resulta necesaria una nueva estructura organizacional, más eficiente y adaptada a las actuales demandas del servicio aduanero.
 
 CONSIDERANDO: Que el Tribunal Superior de Cuentas
 
@@ -121,13 +129,13 @@ SECCIÓN DE SUSPENSIVO
 
 SECCIÓN DE REGÍMENES (REGIONAL DEL NORTE) ESPECIALES
 
-31 de julio del 2025 Director Ejecutivo Administración Aduanera de Honduras LEGAL GERENCIA NACIONAL UNIDAD DE COORDINACIÓN UNIDAD DE PLANEAMIENTO Y EVALUACIÓN DE LA GESTIÓN EXTERNA Y PROYECTOS GESTIÓN DEL CAMBIO GESTIÓN TALENTO HUMANO GERENCIA NACIONAL DEPARTAMENTO TÉCNICO PROCURACIÓN JUDICIAL IMPUGNACIONES
+31 de julio del 2025 Director Ejecutivo Administración Aduanera de Honduras LEGAL GERENCIA NACIONAL UNIDAD DE COORDINACIÓN UNIDAD DE PLANEAMIENTO Y EVALUACIÓN DE LA GESTIÓN EXTERNA Y PROYECTOS GESTIÓN DEL CAMBIO GERENCIA NACIONAL DEPARTAMENTO TÉCNICO PROCURACIÓN JUDICIAL IMPUGNACIONES
 
 SECCIÓN LEGAL DEPARTAMENTO DE
 
 SECCIÓN DE REGIONAL LEGAL CLÍNICA PSICOLÓGICA CLÍNICA MÉDICA DEPARTAMENTO ESTRATÉGICO
 
-SECCIÓN DE RECLUTAMIENTO UNIDAD DE GÉNERO DE TALENTO HUMANO Y SELECCIÓN GESTIONES LABORALES DEPARTAMENTO DE DE TECNOLOGÍA GERENCIA NACIONAL DE NÓMINA Obtén acceso al documento escaneando el CÓDIGO QR
+SECCIÓN DE RECLUTAMIENTO UNIDAD DE GÉNERO DE TALENTO HUMANO Y SELECCIÓN GESTIONES LABORALES DEPARTAMENTO DE GESTIÓN TALENTO HUMANO DE TECNOLOGÍA GERENCIA NACIONAL DE NÓMINA Obtén acceso al documento escaneando el CÓDIGO QR
 
 SECCIÓN DE ADMINISTRACIÓN Y GESTIÓN DEL PERSONAL DEPARTAMENTO DE CONCILIACIONES
 

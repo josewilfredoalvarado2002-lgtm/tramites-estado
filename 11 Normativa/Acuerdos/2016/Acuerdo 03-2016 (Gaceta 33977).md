@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "03-2016"
 titulo: "ACUERDO DGMM No. 03-2016"
-emisor: "Dirección General de la"
+emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 33977
 gaceta_fecha: "2016-03-05"
 gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33977 (2016-03-05)|La Gaceta 33977]]"
 paginas: "A. 99 - 100"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160305-33977/download"
-extraido: "2026-11-15"
-huella: "9583be48d134e763"
+extraido: "2026-12-28"
+huella: "a8a5ece89e5f91ab"
 ---
 <!-- portal:inicio -->
 # ACUERDO DGMM No. 03-2016
@@ -20,7 +20,7 @@ huella: "9583be48d134e763"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 03-2016 |
-| Emisor | Dirección General de la |
+| Emisor | Dirección General de la Marina Mercante |
 | Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33977 (2016-03-05)\|La Gaceta 33977]] del 2016-03-05 |
 | Páginas | A. 99 - 100 |
 | Según el sumario de La Gaceta | No consta en la fuente |
@@ -35,7 +35,9 @@ CONSIDERANDO: Que la Ley Orgánica de la Marina Mercante Nacional tiene por obje
 
 CONSIDERANDO: Que la Ley Orgánica de la Marina Mercante establece que la Dirección General de la Marina Mercante tendrá como atribución cumplir y hacer cumplir la Constitución de la República, los Convenios Internacionales de los que Honduras forme parte, la Ley y demás disposiciones legales Reglamentarias que guarden relación con sus cometidos.
 
-CONSIDERANDO: Que la Dirección General está en un procesos de promover una nueva etapa de reestructuración administrativa y operacional, en coincidencia con los requerimientos de un país en constante evolución, concordando así con las disposiciones establecidas en el contexto internacional, de donde emanan una serie de tratados y convenios que la República de Honduras ha ratificado, y en cumplimiento con las políticas de la Organización Marítima Internacional (OMI). de Buques, la Dirección General de la Marina Mercante tiene la misión de prestar servicios marítimos de calidad a nivel internacional ante un mercado altamente competitivo, a fin de competir en la búsqueda de la prosperidad, asegurando un servicio expedito y eficiente en apego de las necesidades del comercio marítimo internacional y normativa nacional e internacional.
+CONSIDERANDO: Que la Dirección General está en un procesos de promover una nueva etapa de reestructuración administrativa y operacional, en coincidencia con los requerimientos de un país en constante evolución, concordando así con las disposiciones establecidas en el contexto internacional, de donde emanan una serie de tratados y convenios que la República de Honduras ha ratificado, y en cumplimiento con las políticas de la Organización Marítima Internacional (OMI).
+
+CONSIDERANDO: Que por la naturaleza de Registro Abierto de Buques, la Dirección General de la Marina Mercante tiene la misión de prestar servicios marítimos de calidad a nivel internacional ante un mercado altamente competitivo, a fin de competir en la búsqueda de la prosperidad, asegurando un servicio expedito y eficiente en apego de las necesidades del comercio marítimo internacional y normativa nacional e internacional.
 
 CONSIDERANDO: Que de conformidad a la Constitución de la República uno de los símbolos nacionales es la bandera.
 

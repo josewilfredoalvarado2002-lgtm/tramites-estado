@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Certificación"
 numero: "No consta en la fuente"
 titulo: "CERTIFICACIÓN"
-emisor: "No consta en la fuente"
+emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34751
 gaceta_fecha: "2018-09-22"
 gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34751 (2018-09-22)|La Gaceta 34751]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180922-34751/download"
-extraido: "2026-11-15"
-huella: "5426d12e40a8bc3f"
+extraido: "2026-12-28"
+huella: "aec398b976d8b0c2"
 ---
 <!-- portal:inicio -->
 # CERTIFICACIÓN
@@ -20,7 +20,7 @@ huella: "5426d12e40a8bc3f"
 | --- | --- |
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
-| Emisor | No consta en la fuente |
+| Emisor | Secretaría de Gobernación, Justicia y Descentralización |
 | Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34751 (2018-09-22)\|La Gaceta 34751]] del 2018-09-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
@@ -33,7 +33,7 @@ CERTIFICA: La Resolución que literalmente dice: RESOLUCIÓN No. 1177-2018. SECR
 
 VISTA: Para resolver la solicitud presentada al Poder Ejecutivo, por medio de esta Secretaría de Estado, en fecha doce de julio de dos mil dieciocho, la cual corre agregada al expediente administrativo No. PJ-12072018-420, por los Abogados JORGE ENRIQUE VALLADARES ARGEÑAL y la abogada SILVIA SARAI GARCIA ALMENDAREZ, en su condición de a Apoderados Legales de la JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DEL CASERIO SAN BARTOLO, ALDEA LA TRINIDAD, con domicilio en el municipio de Sabanagrande, departamento de Francisco Morazán; contraída a solicitar la Personalidad Jurídica a favor de su representada. ANTECEDENTE DE HECHO En fecha doce de julio de dos mil dieciocho, comparecieron ante esta Secretaría de Estado, los Abogados JORGE ENRIQUE VALLADARES ARGEÑAL y la Abogada SILVIA SARAI GARCIA ALMENDAREZ, en su condición de Apoderados Legales de la JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DEL CASERIO SAN BARTOLO, ALDEA LA TRINIDAD, a solicitar la Personalidad Jurídica a favor de su representada. MOTIVACIÓN FÁCTICA Y JURÍDICA PRIMERO: Resulta que en el caso que nos ocupa, la petición formulada por la impetrante, esta contraída a pedir la Personalidad Jurídica, de la JUNTA ADMINISTRADORA DE AGUA POTABLE Y SANEAMIENTO DEL CASERIO SAN BARTOLO, ALDEA LA TRINIDAD para lo cual, acompaño los documentos que se requieren para casos como el indicado y que a nuestro juicio justifican la petición por el formulada.
 
-SEGUNDO: En este sentido y según el análisis realizado, se logra apreciar que corren agregados a los folios seis al siete, veintitrés, treinta y uno al treinta y cinco y treinta y seis (6-7, 23, 31-35 y 36), los documentos referentes a listado de asistencia de los abonados, certificación de acta de constitución, certificación de discusión y aprobación de estatutos,
+SEGUNDO: En este sentido y según el análisis realizado, se logra apreciar que corren agregados a los folios seis al siete, veintitrés, treinta y uno al treinta y cinco y treinta y seis (6-7, 23, 31-35 y 36), los documentos referentes a listado de asistencia de los abonados, certificación de acta de constitución, certificación de discusión y aprobación de estatutos, autorización al presidente para la contratación de un abogado, enunciados en su respectivo orden, así como también, las copias de las Tarjetas de Identidad de cada uno de los miembros que integran su Junta Directiva.
 
 TERCERO: La Constitución de la República, dispone en el artículo 78, que: "...Se garantizan las libertades de asociación y de reunión siempre que no sean contrarias al orden público y a las buenas costumbres...” Según lo dispone la norma constitucional antes reproducida, la Libertad de Asociación es un derecho protegido por nuetra constitución en su artículo 78, derecho que posibilita o permite que los ciudadanos constituyamos todo tipo de asociaciones sin importar las tendencias; siempre y cuando estas no sean contrarias a la Ley, procurando con ello mejorar y defender las condiciones de los grupos de interés con distintas tendencias ideológicas, políticas o religiosas para el fortalecimiento de la sociedad civil y la voz de la opinión pública, necesarias e indispensables en un país democrático.
 

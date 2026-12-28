@@ -7,11 +7,11 @@ emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, G
 gaceta_numero: 34308
 gaceta_fecha: "2017-04-05"
 gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34308 (2017-04-05)|La Gaceta 34308]]"
-paginas: "A. 6"
+paginas: "A. 6 - 7"
 sumario: "Acuerdos Nos. 10-2017, 11-2017, 33-2017, 34-2017, 35-2017, 36-2017, 37-2017, 38-2017,39-2017, 39-A-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170405-34308/download"
-extraido: "2026-11-15"
-huella: "e5779e644a16fcc0"
+extraido: "2026-12-28"
+huella: "2d33c038910026da"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 39-2017
@@ -22,7 +22,7 @@ huella: "e5779e644a16fcc0"
 | Número | 39-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN |
 | Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34308 (2017-04-05)\|La Gaceta 34308]] del 2017-04-05 |
-| Páginas | A. 6 |
+| Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 10-2017, 11-2017, 33-2017, 34-2017, 35-2017, 36-2017, 37-2017, 38-2017,39-2017, 39-A-2017 |
 
 ## Texto
@@ -39,7 +39,7 @@ COMUNÍQUESE Y PUBLÍQUESE.
 
 Dado en la ciudad de Tegucigalpa, municipio del Distrito Central, a los diez (10) días del mes de febrero del año dos mil diecisiete (2017).
 
-REINALDO ANTONIO SÁNCHEZ RIVERA SECRETARIO DE ESTADO EN EL DESPACHO DE LA SECRETARÍA DE LA PRESIDENCIA CLARISA EVELIN MORALES REYES SUBSECRETARIA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y DESCENTRALIZACIÓN
+REINALDO ANTONIO SÁNCHEZ RIVERA SECRETARIO DE ESTADO EN EL DESPACHO DE LA SECRETARÍA DE LA PRESIDENCIA CLARISA EVELIN MORALES REYES SUBSECRETARIA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y DESCENTRALIZACIÓN Secretaría de Estado en los Despachos de Derechos Humanos, Justicia Gobernación y Descentralización
 
 ## Fuente
 

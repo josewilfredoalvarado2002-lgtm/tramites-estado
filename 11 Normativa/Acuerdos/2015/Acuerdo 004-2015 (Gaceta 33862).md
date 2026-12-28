@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33862 (2015-10-20)|La Gaceta 33
 paginas: "A. 50 - 61"
 sumario: "Acuerdos Nos.: 399-2015, 417-2015 y 710-2014.SECRETARÍA DE ENERGÍA,RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdos Ejecutivos Nos.: 003-2015, 004-2015 y 005-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151020-33862/download"
-extraido: "2026-11-15"
-huella: "85a350d60e8751ea"
+extraido: "2026-12-28"
+huella: "61a7255fd83e2682"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 004-2015
@@ -259,7 +259,7 @@ Dado en la ciudad de Tegucigalpa, municipio del Distrito Central a los veintinue
 
 COMUNÍQUESE Y PUBLÍQUESE.
 
-JUAN ORLANDO HERNÁNDEZ PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA JOSÉ ANTONIO GALDAMES SECRETARIO DE ESTADO EN LOS DESPACHOS DE ENERGÍA RECURSOS NATURALES, AMBIENTE Y MINAS Secretaría de Energía, Ambiente y Minas
+JUAN ORLANDO HERNÁNDEZ PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA JOSÉ ANTONIO GALDAMES SECRETARIO DE ESTADO EN LOS DESPACHOS DE ENERGÍA RECURSOS NATURALES, AMBIENTE Y MINAS Secretaría de Energía, Recursos Naturales, Ambiente y Minas
 
 ## Fuente
 

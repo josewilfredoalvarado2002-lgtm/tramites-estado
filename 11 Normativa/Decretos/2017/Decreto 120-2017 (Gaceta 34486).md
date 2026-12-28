@@ -5,12 +5,12 @@ numero: "120-2017"
 titulo: "DECRETO No. 120-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34486
-gaceta_fecha: "2017-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34486 (2017-10-08)|La Gaceta 34486]]"
+gaceta_fecha: "2017-11-08"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34486 (2017-11-08)|La Gaceta 34486]]"
 paginas: "A. 5"
 sumario: "Decretos Nos. 104-2017, 117-2017, 119-2017, 120-2017, 121-2017, 124-2017; SECRETARÍA DE DEFENSA: Acuerdo Ejecutivo No. C.G. 038-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 618-A-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171008-34486/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "d95f2d485f3c2400"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "d95f2d485f3c2400"
 | Tipo de acto | Decreto |
 | Número | 120-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34486 (2017-10-08)\|La Gaceta 34486]] del 2017-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34486 (2017-11-08)\|La Gaceta 34486]] del 2017-11-08 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 104-2017, 117-2017, 119-2017, 120-2017, 121-2017, 124-2017; SECRETARÍA DE DEFENSA: Acuerdo Ejecutivo No. C.G. 038-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 618-A-2017 |
 
@@ -59,7 +59,7 @@ Por Tanto, Publíquese.
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34486 del 2017-10-08, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171008-34486/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34486 del 2017-11-08, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171008-34486/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

@@ -308,8 +308,10 @@ def ruta_mes(fecha):
     return f"{CARPETA}/La Gaceta/{fecha[:4]}/{fecha[:7]} {MESES[int(fecha[5:7]) - 1]}.md"
 
 
-def ruta_edicion(ed):
-    return f"{CARPETA}/La Gaceta/{ed['fecha'][:4]}/La Gaceta {ed['numero']} ({ed['fecha']}).md"
+def ruta_edicion(ed, repetida=False):
+    """repetida: el portal enlaza el PDF de otra edición. Lleva otro nombre para no ocupar el de la edición verdadera."""
+    extra = " - Enlace repetido del portal" if repetida else ""
+    return f"{CARPETA}/La Gaceta/{ed['fecha'][:4]}/La Gaceta {ed['numero']} ({ed['fecha']}){extra}.md"
 
 
 def ruta_acto(ed, a, usadas):

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34262 (2017-02-10)|La Gaceta 34
 paginas: "A. 6 - 20"
 sumario: "Acuerdos Nos. FGR-001-2017, 002-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170210-34262/download"
-extraido: "2026-11-15"
-huella: "f7698574e1492531"
+extraido: "2026-12-28"
+huella: "fb039263e065b30e"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. FGR-001-2017
@@ -37,7 +37,7 @@ SEGUNDO: Que todas las actuaciones que bajo la esfera de su competencia desarrol
 
 TERCERO: Que para garantizar el efectivo cumplimiento de las atribuciones constitucionales y legales, otorgadas al Ministerio Público, es necesario que cada director a cargo de dirigir un órgano de la institución, o fiscal jefe a cargo de dirigir una unidad especializada, proceda en cumplimiento de su deber, garantizando el estricto apego a los principios de delegación, dependencia jerárquica y unidad de actuaciones; siendo indispensable, definir los principios fundamentales para la adecuada gestión institucional, en cada actividad, para brindar una adecuada respuesta a la sociedad.
 
-CUARTO: Que con fecha dieciocho de enero de 2017, se firmó un “MECANISMO INTERINSTITUCIONAL DE COOPERACIÓN BILATERAL ENTRE EL MINISTERIO PÚBLICO DE LA REPÚBLICA DE HONDURAS Y LA SECRETARÍA GENERAL DE LA ORGANIZACIÓN DE LOS ESTADOS AMERICANOS A TRAVÉS DE
+CUARTO: Que con fecha dieciocho de enero de 2017, se firmó un “MECANISMO INTERINSTITUCIONAL DE COOPERACIÓN BILATERAL ENTRE EL MINISTERIO PÚBLICO DE LA REPÚBLICA DE HONDURAS Y LA SECRETARÍA GENERAL DE LA ORGANIZACIÓN DE LOS ESTADOS AMERICANOS A TRAVÉS DE LA MISIÓN DE APOYO CONTRA LA CORRUPCIÓN Y LA IMPUNIDAD EN HONDURAS (MACCIH-OEA)”, cuyo objetivo es desarrollar un mecanismo de cooperación, que permita un proceso efectivo de labor conjunta y coordinada, que propicie la investigación imparcial, el procesamiento, la aplicación de la justicia y el castigo a los responsables de la comisión de los delitos de corrupción. Aplicando para ello todas las medidas que dentro del marco determinado por el Convenio HONDURAS/OEAMACCIH, permitan aumentar, a través de la experticia del personal de la MACCIH-OEA, y la fuerza operativa del Ministerio Público, una Investigación y Persecución Penal Integrada que desarrolle la capacidad institucional, consolidando tanto el cumplimiento de la función encomendada a la MACCIH-OEA, como el de la carrera fiscal del Ministerio Público, para asegurar la Defensa y Protección de los Intereses Generales de la Sociedad.
 
 QUINTO: Que conforme se establece en el mecanismo, el Ministerio Público creará una Unidad Fiscal Especial Contra la Impunidad de la Corrupción que estará dedicada a la Investigación y Persecución Penal Integrada, cuya finalidad será el cumplimiento del objetivo relacionado y deberá asumir de forma exclusiva los casos que hubiesen sido seleccionados por la MACCIH-OEA; tendrá competencia en todo el territorio nacional y dependerá directamente del Fiscal General de la República, quien podrá designar a los delegados a cargo de comunicar sus criterios de política de persecución criminal a su jefatura, debiendo seleccionar y conformar la unidad en consenso con la MACCIH-OEA, de entre un grupo de fiscales, agentes de investigación, analistas criminales, auditores forenses, forenses informáticos y demás personal de apoyo, proveyéndoles de las instalaciones, vehículos, sistemas informáticos, material literario, equipos de oficina, demás elementos de la infraestructura y servicios necesarios, para su buen funcionamiento.
 

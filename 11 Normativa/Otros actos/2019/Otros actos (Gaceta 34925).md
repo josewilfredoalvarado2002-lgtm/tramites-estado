@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34925 (2019-04-22)|La Gaceta 34
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190422-34925/download"
-extraido: "2026-11-15"
-huella: "da12d35e81f70154"
+extraido: "2026-12-28"
+huella: "636a429d2ed542f2"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,7 +27,7 @@ huella: "da12d35e81f70154"
 
 ## Texto
 
-Distrito Central
+Alcaldía Municipal del Distrito Central
 
 CERTIFICACIÓN LA INFRASCRITA, SECRETARIA MUNICIPAL DEL DISTRITO CENTRAL, CERTIFICA: EL ACUERDO No. 010 CONTENIDO EN EL ACTA No. 009 DE FECHA TRES DE ABRIL DEL AÑO DOS MIL DIECINUEVE Y QUE CORRESPONDE A LA ORDENANZA SOBRE LA IDENTIFICACIÓN VISUAL DE PROCESOS CONSTRUCTIVOS INTERVENIDOS EN EL DISTRITO CENTRAL, LA CUAL LITERALMENTE DICE:
 

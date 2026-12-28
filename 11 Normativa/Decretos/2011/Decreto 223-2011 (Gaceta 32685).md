@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32685 (2011-12-03)|La Gaceta 32
 paginas: "A. 13 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111203-32685/download"
-extraido: "2026-11-15"
-huella: "6876f2cd26f7ca66"
+extraido: "2026-12-28"
+huella: "d78599255a517151"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 223-2011
@@ -39,7 +39,7 @@ CONSIDERANDO: Que vivimos un Estado de Derecho con respeto al imperio de la Ley;
 
 CONSIDERANDO: Que para hacer efectiva la participación de las Fuerzas Armadas en sus actuaciones deben hacerse acompañar de un Fiscal del Ministerio Público o poner a éste de inmediato en conocimiento de dichas acciones como lo establece la Ley Procesal Penal.
 
-CONSIDERANDO: Que para otorgar legalidad a las actuaciones de las Fuerzas Armadas haciendo función policial, debe entenderse que sus actuaciones
+CONSIDERANDO: Que para otorgar legalidad a las actuaciones de las Fuerzas Armadas haciendo función policial, debe entenderse que sus actuaciones temporales durante el período de la emergencia, gozan de los mismos derechos y se les imponen las mismas obligaciones que tienen los miembros de la Policía Nacional.
 
 CONSIDERANDO: Que el Artículo 274 de la Constitución de la República establece que las Fuerzas Armadas participarán y colaborarán en forma temporal con personal y medios para hacerle frente a situaciones de emergencia que afecten a las personas y los bienes; y además, en forma permanente deben cooperar con las instituciones de seguridad pública, a petición de la Secretaría de Estado en el Despacho de Seguridad, para combatir el terrorismo, tráfico de armas y el crimen organizado.
 

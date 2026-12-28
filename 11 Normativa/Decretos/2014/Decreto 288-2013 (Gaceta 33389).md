@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33389 (2014-03-26)|La Gaceta 33
 paginas: "A. 3 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140326-33389/download"
-extraido: "2026-11-15"
-huella: "e162f869125c8858"
+extraido: "2026-12-28"
+huella: "e9d0e370660b6f66"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 288-2013
@@ -37,7 +37,7 @@ CONSIDERANDO: Que Honduras ha alcanzado logros sustantivos y sostenidos acredita
 
 CONSIDERANDO: Que para la sostenibilidad ineludible de los logros relacionados en los considerandos anteriores, que reafirman los compromisos del Estado para preservar la salud de las personas, hacer efectivo el goce del derecho a la salud, la protección, y evitar las muertes innecesarias o discapacidad de los pobladores de Honduras a causa de enfermedades prevenibles por vacuna, es necesario contar con un instrumento legal que garantice el suministro adecuado de vacunas, mediante acciones administrativas de la Secretaría de Estado en el Despacho de Salud.
 
-CONSIDERANDO: Que conforme al Artículo 205 Atribución 1 de la Constitución de la República
+CONSIDERANDO: Que conforme al Artículo 205 Atribución 1 de la Constitución de la República corresponde al Soberano Congreso Nacional, crear, decretar, interpretar, reformar y derogar las leyes.
 
 POR TANTO,
 

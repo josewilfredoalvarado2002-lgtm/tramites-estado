@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34875 (2019-02-19)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Acuerdos números 152, 153, 818"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190219-34875/download"
-extraido: "2026-11-15"
-huella: "a59b12b7c3f4cd6c"
+extraido: "2026-12-28"
+huella: "15610a01fe99b92a"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos números 152, 153, 818
@@ -26,6 +26,8 @@ huella: "a59b12b7c3f4cd6c"
 | Según el sumario de La Gaceta | Acuerdos números 152, 153, 818 |
 
 ## Texto
+
+Secretaría de Finanzas
 
 ACUERDO NÚMERO: 152
 

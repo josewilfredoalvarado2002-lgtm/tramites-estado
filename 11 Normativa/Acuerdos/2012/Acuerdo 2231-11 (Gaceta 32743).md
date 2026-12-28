@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32743 (2012-02-09)|La Gaceta 32
 paginas: "A. 4 - 20"
 sumario: "Acuerdo No. 2231-11"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120209-32743/download"
-extraido: "2026-11-15"
-huella: "71a9d2f3c4dc3727"
+extraido: "2026-12-28"
+huella: "a3aef0bbf1ab267c"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 2231-11
@@ -167,7 +167,7 @@ Departamento Grupo o Asociación Apícola existentes Atlántida
 
 9. INFOP
 
-10. La Nueva Visión Agroforestal
+10. La Nueva Visión Colón Agroforestal
 
 11. E.C. Nuestra Señora del Carmen
 

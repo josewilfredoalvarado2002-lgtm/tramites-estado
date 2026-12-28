@@ -2,32 +2,44 @@
 tipo: "norma"
 tipo_acto: "Decreto"
 numero: "95-2012"
-titulo: "Según el sumario de La Gaceta: Decreto No. 95-2012."
-emisor: "PODER LEGISLATIVO"
+titulo: "DECRETO No. 95-2012"
+emisor: "Poder Legislativo"
 gaceta_numero: 32876
 gaceta_fecha: "2012-07-19"
 gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32876 (2012-07-19)|La Gaceta 32876]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 95-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120719-32876/download"
-extraido: "2026-11-15"
-huella: "bb84749f0b035d52"
+extraido: "2026-12-28"
+huella: "2acc9262692e818b"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Decreto No. 95-2012.
+# DECRETO No. 95-2012
 
 | Dato | Valor |
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 95-2012 |
-| Emisor | PODER LEGISLATIVO |
+| Emisor | Poder Legislativo |
 | Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32876 (2012-07-19)\|La Gaceta 32876]] del 2012-07-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 95-2012. |
 
 ## Texto
 
-Despacho de Relaciones Exteriores, mismo que contiene el “CONVENIO MARCO DE COOPERACIÓN ENTRE EL GOBIERNO DE LA REPÚBLICA DE HONDURAS Y EL GOBIERNO DE LA REPÚBLICA ITALIANA” de fecha 17 de Agosto de 2009, suscrito en la Ciudad de Tegucigalpa M.D.C., a los 28 días del mes de Octubre del 2008 y que literalmente dice:
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que el Acuerdo No. 29-DT, de fecha 17 de Agosto del 2009, aprueba el “CONVENIO MARCO DE COOPERACIÓN ENTRE EL GOBIERNO DE LA REPÚBLICA DE HONDURAS Y EL GOBIERNO DE LA REPÚBLICA ITALIANA”.
+
+CONSIDERANDO: Que de conformidad a la Atribución 30 del Artículo 205 de la Constitución de la República es competencia del Congreso Nacional aprobar o improbar los Tratados y Convenios Internacionales que haya celebrado el Poder Ejecutivo.
+
+POR TANTO,
+
+DECRETA:
+
+#### Artículo 1
+
+ARTÍCULO 1.- Aprobar en todas y cada una de las partes el Acuerdo No. 29-DT de fecha 17 de Agosto del 2009, enviado por el Poder Ejecutivo a través de la Secretaría de Estado en el Despacho de Relaciones Exteriores, mismo que contiene el “CONVENIO MARCO DE COOPERACIÓN ENTRE EL GOBIERNO DE LA REPÚBLICA DE HONDURAS Y EL GOBIERNO DE LA REPÚBLICA ITALIANA” de fecha 17 de Agosto de 2009, suscrito en la Ciudad de Tegucigalpa M.D.C., a los 28 días del mes de Octubre del 2008 y que literalmente dice:
 
 “SECRETARÍA DE ESTADO EN EL DESPACHO DE
 

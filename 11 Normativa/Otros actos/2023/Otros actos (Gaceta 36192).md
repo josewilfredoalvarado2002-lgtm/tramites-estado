@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36192 (2023-03-29)|La Gaceta 36
 paginas: "A. 1 - 36"
 sumario: "Acuerdos DNII-No. 015-2023, DNII-No. 040-202"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230329-36192/download"
-extraido: "2026-11-14"
-huella: "aae3e2826601ec18"
+extraido: "2026-12-28"
+huella: "a6c7276797adac84"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos DNII-No. 015-2023, DNII-No. 040-202
@@ -27,7 +27,7 @@ huella: "aae3e2826601ec18"
 
 ## Texto
 
-de Investigación e Inteligencia ACUERDO DNII-No. 015-2023 Consejo Nacional de Defensa y Seguridad (CNDS) Estatuto de la Carrera de Empleados y Funcionarios de la Dirección Nacional de Investigación e Inteligencia (DNII) Tegucigalpa, M.D.C., 13 de febrero, 2023 LA DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA (DNII)
+Dirección Nacional de Investigación e Inteligencia ACUERDO DNII-No. 015-2023 Consejo Nacional de Defensa y Seguridad (CNDS) Estatuto de la Carrera de Empleados y Funcionarios de la Dirección Nacional de Investigación e Inteligencia (DNII) Tegucigalpa, M.D.C., 13 de febrero, 2023 LA DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA (DNII)
 
 CONSIDERANDO: En aplicación del Artículo 287 de la Constitución de la República, se creó el Consejo Nacional de Defensa y Seguridad, ordenando al mismo tiempo que se emitiera una Ley Especial que regulará su funcionamiento, misma que fue creada por el Congreso Nacional mediante el Decreto No. 239-2011.
 

@@ -29,9 +29,9 @@ tipo: "normativa_mes"
 | 2025-10-10 | [[11 Normativa/La Gaceta/2025/La Gaceta 36963 (2025-10-10)\|La Gaceta 36963]] | 1 |
 | 2025-10-09 | [[11 Normativa/La Gaceta/2025/La Gaceta 36962 (2025-10-09)\|La Gaceta 36962]] | 4 |
 | 2025-10-08 | [[11 Normativa/La Gaceta/2025/La Gaceta 36961 (2025-10-08)\|La Gaceta 36961]] | 3 |
-| 2025-10-07 | [[11 Normativa/La Gaceta/2025/La Gaceta 36960 (2025-10-07)\|La Gaceta 36960]] | 2 |
+| 2025-10-07 | [[11 Normativa/La Gaceta/2025/La Gaceta 36960 (2025-10-07)\|La Gaceta 36960]] | 3 |
 | 2025-10-06 | [[11 Normativa/La Gaceta/2025/La Gaceta 36959 (2025-10-06)\|La Gaceta 36959]] | 1 |
 | 2025-10-04 | [[11 Normativa/La Gaceta/2025/La Gaceta 36958 (2025-10-04)\|La Gaceta 36958]] | 6 |
-| 2025-10-02 | [[11 Normativa/La Gaceta/2025/La Gaceta 36957 (2025-10-02)\|La Gaceta 36957]] | 3 |
+| 2025-10-02 | [[11 Normativa/La Gaceta/2025/La Gaceta 36957 (2025-10-02)\|La Gaceta 36957]] | 5 |
 | 2025-10-01 | [[11 Normativa/La Gaceta/2025/La Gaceta 36956 (2025-10-01)\|La Gaceta 36956]] | 0 |
 <!-- portal:fin -->

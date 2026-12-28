@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34845 (2019-01-15)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190115-34845/download"
-extraido: "2026-11-15"
-huella: "9415a727abcdcec2"
+extraido: "2026-12-28"
+huella: "019991fa9420b6d8"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -26,6 +26,8 @@ huella: "9415a727abcdcec2"
 | Según el sumario de La Gaceta | No consta en la fuente |
 
 ## Texto
+
+Secretaría de Finanzas
 
 ACUERDO NÚMERO: 839-A-2018
 

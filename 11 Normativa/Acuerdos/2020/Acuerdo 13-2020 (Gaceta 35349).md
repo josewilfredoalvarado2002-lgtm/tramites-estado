@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "13/2020"
 titulo: "ACUERDO No. 13/2020. Sesión No. 3851 del 20 de agosto"
-emisor: "BANCO CENTRAL DE HONDURAS"
+emisor: "Banco Central de Honduras"
 gaceta_numero: 35349
 gaceta_fecha: "2020-08-21"
 gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35349 (2020-08-21)|La Gaceta 35349]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. 13/2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200821-35349/download"
-extraido: "2026-11-14"
-huella: "3013eac18bef18b5"
+extraido: "2026-12-28"
+huella: "408cf40fce776b3c"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 13/2020. Sesión No. 3851 del 20 de agosto
@@ -20,7 +20,7 @@ huella: "3013eac18bef18b5"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 13/2020 |
-| Emisor | BANCO CENTRAL DE HONDURAS |
+| Emisor | Banco Central de Honduras |
 | Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35349 (2020-08-21)\|La Gaceta 35349]] del 2020-08-21 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 13/2020 |
@@ -29,7 +29,7 @@ huella: "3013eac18bef18b5"
 
 de 2020. EL DIRECTORIO DEL BANCO CENTRAL DE HONDURAS.
 
-CONSIDERANDO: Que el Congreso Nacional, mediante el Decreto Legislativo No. 38-2020 del 30 de abril de 2020, instruyó al Banco Central de Honduras (BCH) para que con los fondos provenientes y dentro del destino de los recursos estipulados en el Contrato de Línea de Crédito No. 2246, suscrito el 25 de abril de 2020 entre el Banco Centroamericano de Integración Económica (BCIE) y el BCH, constituyera cualquier tipo de fondos de garantía para los sectores prioritarios de la economía, para lo cual, el BCH deberá emitir los reglamentos que considere necesarios; facultándolo además para constituir en el Banco Hondureño para la Producción y Vivienda (Banhprovi) o en cualquier otra institución del sistema financiero los fideicomisos que Sección A Decretos y Acuerdos BANCO CENTRAL DE HONDURAS Acuerdo No. 13/2020 A. 1 - 20 considere necesarios para la correcta administración de los referidos fondos de garantía.
+CONSIDERANDO: Que el Congreso Nacional, mediante el Decreto Legislativo No. 38-2020 del 30 de abril de 2020, instruyó al Banco Central de Honduras (BCH) para que con los fondos provenientes y dentro del destino de los recursos estipulados en el Contrato de Línea de Crédito No. 2246, suscrito el 25 de abril de 2020 entre el Banco Centroamericano de Integración Económica (BCIE) y el BCH, constituyera cualquier tipo de fondos de garantía para los sectores prioritarios de la economía, para lo cual, el BCH deberá emitir los reglamentos que considere necesarios; facultándolo además para constituir en el Banco Hondureño para la Producción y Vivienda (Banhprovi) o en cualquier otra institución del sistema financiero los fideicomisos que SUMARIO Sección A Decretos y Acuerdos BANCO CENTRAL DE HONDURAS Acuerdo No. 13/2020 A. 1 - 20 considere necesarios para la correcta administración de los referidos fondos de garantía.
 
 CONSIDERANDO: Que el Directorio del BCH, mediante el Acuerdo No. 06/2020 del 20 de mayo de 2020, aprobó el Reglamento del Fondo de Garantía para la Reactivación de las Mipymes Afectadas por la Pandemia Provocada por el Covid-19; posteriormente, mediante los acuerdos No. 07/2020 del 28 de mayo de 2020 y No. 12/2020 del 24 de julio de 2020, reformó el precitado reglamento.
 
@@ -849,13 +849,13 @@ Monto del Préstamo en L____________________Cod de Préstamo (IFI)____________ P
 
 2. INFORMACIÓN DE GARANTÍAS COMPLEMENTARIAS
 
-Monto del préstamo L Estructura de las Garantías Presentadas Tipo de Garantía Garantías provistas Préstamo % Factor cobertura Monto en lempiras Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total Estructura Garantías L % Monto del Certificado de Garantía de Cobertura a Emitir L.
+Monto del préstamo L Estructura de las Garantías Presentadas Tipo de Garantía Garantías provistas Valor crediticio % s/Monto Préstamo % Factor cobertura Monto en lempiras Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total Estructura Garantías L % Monto del Certificado de Garantía de Cobertura a Emitir L.
 
 % La vigencia de la garantía inicia en la fecha de desembolso de la obligación y su valor y efecto se extingue por la ocurrencia de los eventos indicados en el Artículo 31 del Reglamento del Fondo de Garantía para la Reactivación de las Mipymes afectadas por la pandemia provocada por el Covid-
 
 19. Fecha de expiración del Certificado de Garantía de Cobertura _____ de ______ 20_____ Para hacer efectivo el presente Certificado de Garantía de Cobertura, (Nombre de la IFI) deberá cumplir con los requisitos descritos en el Reglamento del Fondo de Garantía para la Reactivación de las Mipymes afectadas por la pandemia provocada por el Covid-19. Nota este documento no es negociable.
 
-Tegucigalpa, MDC ______de _____de 20______ ANEXO II FORMATO DE SOLICITUD DE GARANTÍA COMPLEMENTARIA AL CRÉDITO RESPALDADO CON RECURSOS DEL FONDO DE GARANTÍA PARA LA REACTIVACIÓN DE LAS MIPYMES AFECTADAS POR LA PANDEMIA PROVOCADA POR EL COVID-19 Institución _______________________________ Formulario solicitud_______ No. de solicitud_______ Cod Prestatario_______
+Tegucigalpa, MDC ______de _____de 20______ Firma Autorizada Firma Autorizada ANEXO II FORMATO DE SOLICITUD DE GARANTÍA COMPLEMENTARIA AL CRÉDITO RESPALDADO CON RECURSOS DEL FONDO DE GARANTÍA PARA LA REACTIVACIÓN DE LAS MIPYMES AFECTADAS POR LA PANDEMIA PROVOCADA POR EL COVID-19 Institución _______________________________ Formulario solicitud_______ No. de solicitud_______ Cod Prestatario_______
 
 1. PRESTATARIO O REPRESENTANTE LEGAL
 
@@ -867,7 +867,7 @@ Monto del Préstamo L____________________Cod. de Préstamo (IFI)____________ Pla
 
 3. INFORMACION DE GARANTIAS COMPLEMENTARIAS
 
-Estructura de las Garantías Complementarias Tipo de Garantía Garantías provistas Préstamo % Factor cobertura Monto en lempiras Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total estructura garantías L % Monto de Certificado de Garantía de Cobertura a emitir L.
+Estructura de las Garantías Complementarias Tipo de Garantía Garantías provistas Valor crediticio % s/Monto Préstamo % Factor cobertura Monto en lempiras Hipotecaria L L Mobiliaria L L Fiduciaria L L Liquida L L Total estructura garantías L % Monto de Certificado de Garantía de Cobertura a emitir L.
 
 %
 

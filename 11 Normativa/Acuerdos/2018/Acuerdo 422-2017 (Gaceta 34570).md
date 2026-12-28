@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34570 (2018-02-16)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 422-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180216-34570/download"
-extraido: "2026-11-15"
-huella: "d8c555bb3fec6007"
+extraido: "2026-12-28"
+huella: "3125c7d93529053a"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo No. 422-2017
@@ -27,7 +27,7 @@ huella: "d8c555bb3fec6007"
 
 ## Texto
 
-y Ganadería acuerdo No. 422-2017 Tegucigalpa, M.D.C., 13 Nov. 2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+Secretaría de Agricultura y Ganadería acuerdo No. 422-2017 Tegucigalpa, M.D.C., 13 Nov. 2017 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
 
 CONSIDERANDO: Que el Presidente de la República en Consejo de Secretarios de Estado, en fecha veintinueve de mayo del año dos mil diecisiete emitió el Decreto Ejecutivo Número PCM-041-2017, publicado en el Diario Oficial “La Gaceta” No. 34, 368 de fecha 19 de junio del 2017, mediante el cual declaró Situación de Emergencia en el sector productivo agrícola nacional.
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36175 (2023-03-09)|La Gaceta 36
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 2620-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230309-36175/download"
-extraido: "2026-11-14"
-huella: "021277beddfcaf38"
+extraido: "2026-12-28"
+huella: "4d642bc4107f4d69"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Certificación, Resolución No. 2620-2022
@@ -27,7 +27,7 @@ huella: "021277beddfcaf38"
 
 ## Texto
 
-en los Despachos de Gobernación, Justicia y Descentralización
+Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización
 
 CERTIFICACIÓN, RESOLUCIÓN No. 2620-2021 El infrascrito, Secretario General de la Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización, Certifica: La Resolución que literalmente dice: “RESOLUCIÓN No. 2620-2021 SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN. Tegucigalpa, municipio del Distrito Central, departamento de Francisco Morazán, veinte de diciembre del año dos mil veintiuno.
 

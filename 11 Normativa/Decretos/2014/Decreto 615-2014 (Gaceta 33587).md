@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33587 (2014-11-21)|La Gaceta 33
 paginas: "A. 9 - 12"
 sumario: "Acuerdos Ejecutivos: 611-2014, 626-2014,435-2014 y Decreto Ejecutivo No. 615-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141121-33587/download"
-extraido: "2026-11-15"
-huella: "1752f3e10130bd56"
+extraido: "2026-12-28"
+huella: "b62f0e244e10d4a7"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO 615-2014
@@ -37,7 +37,7 @@ CONSIDERANDO: Que el Presidente de la República tiene a su cargo la Administrac
 
 CONSIDERANDO: Que varias instituciones requieren utilizar recursos provenientes de préstamos adicionales al Presupuesto Aprobado para 2014 y que de acuerdo a las Disposiciones Generales de Presupuesto para el año 2014, en su
 
-Artículo 30 párrafo segundo literalmente expresa: “que en el caso de los recursos de préstamos (Fuente 21) deberán contar previamente con el Dictamen Favorable del Comité definido por la Secretaría de Finanzas”, mismo que ha procedido a analizar y dictaminar favorablemente las solicitudes propuestas por las instituciones identificando los recursos de esta fuente en otras instituciones que no utilizarán la totalidad de los mismos y que
+Artículo 30 párrafo segundo literalmente expresa: “que en el caso de los recursos de préstamos (Fuente 21) deberán contar previamente con el Dictamen Favorable del Comité definido por la Secretaría de Finanzas”, mismo que ha procedido a analizar y dictaminar favorablemente las solicitudes propuestas por las instituciones identificando los recursos de esta fuente en otras instituciones que no utilizarán la totalidad de los mismos y que servirán para financiar lo solicitado. Según Memorando No. 5 y Nota Técnica No. 5.
 
 CONSIDERANDO: Que con el propósito de eficientar el uso de los recursos y no incrementar innecesariamente el Presupuesto de Crédito Externo Aprobado por el Congreso Nacional y tomando en cuenta lo establecido en las Normas Técnicas del Subsistema de Presupuesto, se efectuarán traslados para la Administración Central por L.363,754,328 (TRESCIENTOS SESENTA Y TRES MILLONES SETECIENTOS CINCUENTA Y CUATRO MIL TRESCIENTOS VEINTE OCHO LEMPIRAS EXACTOS) y traslados para el Resto del Sector Púbico conformada por las Instituciones de la Administración Descentralizada L.151,029,131 (CIENTO CINCUENTA Y UN MILLONES VEINTE NUEVE MIL CIENTO TREINTA Y UN LEMPIRAS EXACTOS), para ser ejecutados por diferentes programas y proyectos de la Administración Pública.
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36603 (2024-08-03)|La Gaceta 36
 paginas: "A. 1 - 272"
 sumario: "AGENCIA HONDUREÑA DE AERONÁUTICA CIVILRESOLUCIÓN, RAC-03"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240803-36603/download"
-extraido: "2026-11-14"
-huella: "5641631e7a7dfb70"
+extraido: "2026-12-28"
+huella: "d2a6ec1b13f63595"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: AGENCIA HONDUREÑA DE AERONÁUTICA CIVILRESOLUCIÓN, RAC-03
@@ -1149,6 +1149,8 @@ Esa información contendrá todos los detalles necesarios para el planeamiento d
 
 (1) aeródromo de salida y hora prevista de salida;
 
+(2) destino y hora prevista de llegada;
+
 (3) ruta por la que ha de volar y hora prevista de llegada a, y de salida de, cualquier aeródromo intermedio;
 
 (4) los aeródromos de alternativa necesarios para completar el plan operacional de vuelo, tomados de la lista pertinente contenida en el plan regional de navegación aérea;
@@ -1197,7 +1199,7 @@ SECCIÓN 1 RAC - 03 SUBPARTE B SISTEMAS MUNDIALES, CENTROS DE APOYO Y OFICINAS M
 
 (2) Preparará u obtendrá pronósticos de las condiciones meteorológicas locales;
 
-(3) Mantendrá una vigilancia meteorológica continua en los aeródromos para los cuales haya
+(3) Mantendrá una vigilancia meteorológica continua en los aeródromos para los cuales haya sido designado para preparar pronósticos;
 
 (4) Suministra exposiciones verbales, consultas y documentación de vuelo a los miembros de las tripulaciones de vuelo o a otro personal de operaciones de vuelo;
 
@@ -1219,7 +1221,9 @@ SECCIÓN 1 RAC - 03
 
 (1) El proveedor de servicios designa una o más oficinas meteorológicas para que proporcionen la información meteorológica que se necesite; y
 
-(2) El proveedor de servicios competente determinará los medios para proporcionar dicha RAC 03.035 Oficinas de Vigilancia Meteorológica (OVM).
+(2) El proveedor de servicios competente determinará los medios para proporcionar dicha información a los aeródromos de que se trate.
+
+RAC 03.035 Oficinas de Vigilancia Meteorológica (OVM).
 
 (a) El proveedor de servicios de meteorología aeronáutica que tiene la responsabilidad de suministrar servicios de tránsito aéreo dentro de una región de información de vuelo (FIR) o un área de control (CTA), establecerá, de conformidad con un acuerdo regional de navegación aérea, una o más oficina de vigilancia meteorológica (OVM).
 
@@ -1235,11 +1239,13 @@ SECCIÓN 1 RAC - 03
 
 (4) Difundir la información SIGMET;
 
-(5) En el caso de que el acuerdo regional de navegación aérea lo requiera, de conformidad
+(5) En el caso de que el acuerdo regional de navegación aérea lo requiera, de conformidad con RAC 03.120 (a) :
 
 (i) Prepararán información AIRMET relativa a su zona de responsabilidad;
 
-(ii) Proporcionarán información AIRMET a las dependencias de los servicios de tránsito
+(ii) Proporcionarán información AIRMET a las dependencias de los servicios de tránsito aéreo asociadas; y
+
+(iii) Difundirán la información AIRMET;
 
 (6) Proporcionar la información recibida sobre actividad volcánica precursora de erupciones, erupciones volcánicas y nubes de cenizas volcánicas respecto a las cuales todavía no se haya expedido un mensaje SIGMET, a sus ACC/FIC asociados, según lo convenido entre las autoridades meteorológicas y ATS interesadas, y al VAAC correspondiente según lo determinado por acuerdo regional de navegación aérea; y
 
@@ -1301,7 +1307,7 @@ SECCIÓN 1 RAC - 03 visibilidad, el alcance visual en la pista, la altura de la 
 
 RAC 03.045 Acuerdo entre las autoridades meteorológicas y las autoridades de servicios de tránsito aéreo
 
-(a) Los acuerdos entre la autoridad meteorológica y la autoridad ATS competente, como mínimo
+(a) Los acuerdos entre la autoridad meteorológica y la autoridad ATS competente, como mínimo deben establecer lo siguiente:
 
 (1) La provisión, en las dependencias de los servicios de tránsito aéreo, de presentaciones visuales relacionadas con los sistemas automáticos integrados;
 
@@ -1315,7 +1321,7 @@ RAC 03.045 Acuerdo entre las autoridades meteorológicas y las autoridades de se
 
 (6) Si la hay, la información meteorológica obtenida del radar meteorológico terrestre.
 
-11 de Noviembre 2022 1-C-2 Cuarta Edición
+(VER CCA 03.045 (a)) 11 de Noviembre 2022 1-C-2 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
@@ -1349,7 +1355,7 @@ RAC 03.055 Observaciones e informes especiales.
 
 RAC 03.060 Contenido de los informes.
 
-(a) Los informes locales ordinarios, informes locales especiales, los METAR y SPECI contendrán los
+(a) Los informes locales ordinarios, informes locales especiales, los METAR y SPECI contendrán los siguientes elementos en el orden indicado:
 
 (1) Identificación del tipo de informe;
 
@@ -1364,6 +1370,8 @@ SECCIÓN 1 RAC - 03
 (4) Identificación de un informe automatizado o perdido, de ser aplicable;
 
 (5) Dirección y velocidad del viento en la superficie;
+
+(6) Visibilidad;
 
 (7) Alcance visual en la pista, cuando proceda;
 
@@ -1397,15 +1405,21 @@ RAC 03.065 Observación y notificación de elementos meteorológicos.
 
 SECCIÓN 1 RAC - 03
 
-(1) La visibilidad según lo definido el Se medirá u observará, y se debe notificar en kilómetros o (Ver CCA 03.65(a))
+(1) La visibilidad según lo definido el Se medirá u observará, y se debe notificar en kilómetros o metros según Corresponda.
+
+(Ver CCA 03.65(a))
 
 (2) Cuando se usen informes locales ordinarios y especiales para las aeronaves que salen, las observaciones de la visibilidad deben ser representativas de las condiciones a lo largo de la pista; cuando se usen informes locales ordinarios y especiales para las aeronaves que llegan, las observaciones de la visibilidad para estos informes deben ser representativas de la zona de Toma de contacto con la pista.
 
-(3) Las observaciones de la visibilidad efectuadas para los METAR y SPECI, deben ser (Ver CCA 03.065(b))
+(3) Las observaciones de la visibilidad efectuadas para los METAR y SPECI, deben ser representativas del aeródromo.
+
+(c) Alcance visual en la pista (Ver CCA 03.065(b))
 
 (1) Se debe evaluar el alcance visual en la pista, en todas las pistas destinadas a operaciones de aproximación y aterrizaje por instrumentos de las Categorías II y III.
 
-(2) Debe evaluarse el alcance visual en la pista en todas las pistas que se prevea utilizar durante (i) Las pistas para aproximaciones de precisión destinadas a operaciones de aproximación y aterrizaje por instrumentos de Categoría I.
+(2) Debe evaluarse el alcance visual en la pista en todas las pistas que se prevea utilizar durante Períodos de visibilidad reducida, incluyendo:
+
+(i) Las pistas para aproximaciones de precisión destinadas a operaciones de aproximación y aterrizaje por instrumentos de Categoría I.
 
 (ii) Las pistas utilizadas para despegue y dotadas de luces de borde o de eje de pista de alta intensidad.
 
@@ -1449,7 +1463,11 @@ Cuando el cielo está oscurecido, se deben hacer observaciones y notificar, cuan
 
 (2) Las observaciones de la temperatura del aire y de la temperatura del punto de rocío para informes locales ordinarios y especiales y para METAR y SPECI deben ser representativas de todo el complejo de las pistas.
 
-(1) Se debe medir la presión atmosférica y los valores QNH y QFE se deben calcular y notificar
+(g) Presión Atmosférica.
+
+(1) Se debe medir la presión atmosférica y los valores QNH y QFE se deben calcular y notificar en pulgadas de mercurio y/o hectopascales.
+
+(h) Información suplementaria.
 
 (1) Las observaciones efectuadas en los aeródromos deben incluir la información suplementaria de que se disponga en lo concerniente a las condiciones meteorológicas significativas, especialmente las correspondientes a las áreas de aproximación y ascenso inicial. Cuando sea posible, la información debe indicar el lugar de la condición meteorológica.
 
@@ -1475,6 +1493,8 @@ RAC 03.075 Observaciones e informes de actividad volcánica.
 
 (2) Identificador de la estación, indicador de lugar o nombre de la estación;
 
+(3) Fecha/hora del mensaje;
+
 (4) Emplazamiento del volcán y nombre, si se conociera; y
 
 (5) Descripción concisa del suceso, incluso, según corresponda, el grado de intensidad de la actividad volcánica, el hecho de una erupción, con su fecha y hora, y la existencia en la zona de una nube de cenizas volcánicas junto con el sentido de su movimiento y su altura.
@@ -1495,7 +1515,9 @@ RAC 03.081 Tipos de observaciones de aeronave
 
 (1) observaciones ordinarias de aeronave durante las fases en ruta y de ascenso inicial del vuelo; y
 
-(2) observaciones especiales y otras observaciones extraordinarias de aeronave durante RAC 03.082 Observaciones ordinarias de aeronave — designación
+(2) observaciones especiales y otras observaciones extraordinarias de aeronave durante cualquier fase del vuelo.
+
+RAC 03.082 Observaciones ordinarias de aeronave — designación
 
 (a) Cuando se utilice el enlace de datos aire-tierra y se aplique la vigilancia dependiente automática — contrato (ADS-C) o el radar secundario de vigilancia (SSR) en Modo S, deberían efectuarse observaciones ordinarias automatizadas cada 15 minutos durante la fase en ruta, y cada 30 segundos en la fase de ascenso inicial en los 10 primeros minutos del vuelo.
 
@@ -1515,7 +1537,7 @@ SECCIÓN 1 RAC - 03
 
 RAC 03.084 Observaciones especiales de aeronave
 
-(a) Todas las aeronaves harán observaciones especiales cuando se encuentren o se observen
+(a) Todas las aeronaves harán observaciones especiales cuando se encuentren o se observen las siguientes condiciones:
 
 (1) Turbulencia moderada o fuerte; o
 
@@ -1535,7 +1557,9 @@ RAC 03.084 Observaciones especiales de aeronave
 
 (Ver CCA 03.084 (a))
 
-(9) a partir del 4 de noviembre de 2021la eficacia de frenado en la pista no es tan buena RAC 03.085 Otras observaciones extraordinarias de aeronave.
+(9) a partir del 4 de noviembre de 2021la eficacia de frenado en la pista no es tan buena como la notificada.
+
+RAC 03.085 Otras observaciones extraordinarias de aeronave.
 
 (a) Cuando se encuentren otras condiciones meteorológicas no incluidas en RAC 03.084 eje: cizalladura del viento, que el piloto al mando estime pueden afectar a la seguridad operacional o perjudicar seriamente la eficacia de las operaciones de otras aeronaves, el piloto al mando advertirá a la dependencia de servicios de tránsito aéreo correspondiente tan pronto como sea posible.
 
@@ -1607,7 +1631,9 @@ RAC 03.095 Pronósticos de aeródromo.
 
 (10) Nubes; y
 
-(11) Cambios significativos previstos de uno o más de estos elementos durante el período de 11 de Noviembre 2022 1-E-1 Cuarta Edición
+(11) Cambios significativos previstos de uno o más de estos elementos durante el período de validez.
+
+11 de Noviembre 2022 1-E-1 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
@@ -1619,7 +1645,9 @@ En los TAF se incluirán otros elementos opcionales de conformidad con un acuerd
 
 (f) El período de validez de los TAF ordinarios no debe ser menor de 6 horas ni mayor de 30 horas; el período de validez debe determinarse por acuerdo regional de navegación aérea. Los TAF ordinarios válidos para menos de 12 horas debe expedirse cada 3 horas, y los válidos para 12 hasta 30 horas cada 6 horas.
 
-(g) Al expedir TAF, las oficinas meteorológicas de aeródromo se aseguran de que en todo momento RAC 03.100 Pronósticos de aterrizaje.
+(g) Al expedir TAF, las oficinas meteorológicas de aeródromo se aseguran de que en todo momento no más de un TAF sea válido en un aeródromo.
+
+RAC 03.100 Pronósticos de aterrizaje.
 
 (a) Los pronósticos de aterrizaje debe prepararlos la oficina meteorológica de aeródromo designada por la autoridad meteorológica interesada, según se determine por acuerdo regional de navegación aérea; tales pronósticos tienen por objeto satisfacer las necesidades de los usuarios locales y de las aeronaves que se encuentren aproximadamente a una hora de vuelo del aeródromo.
 
@@ -1707,7 +1735,9 @@ RAC 03.125 Avisos de aeródromo.
 
 (a) La oficina meteorológica de aeródromo designada por la autoridad meteorológica competente emitirá avisos de aeródromo con información concisa acerca de las condiciones meteorológicas que puede tener un efecto adverso en las aeronaves en tierra, inclusive las aeronaves estacionadas, y en las instalaciones y servicios del aeródromo.
 
-(b) Debe cancelarse los avisos de aeródromo cuando ya no ocurran tales condiciones o cuando ya RAC 03.130 Avisos y alertas de cizalladura del viento.
+(b) Debe cancelarse los avisos de aeródromo cuando ya no ocurran tales condiciones o cuando ya no se espere que ocurran en el aeródromo.
+
+RAC 03.130 Avisos y alertas de cizalladura del viento.
 
 (Ver CCA 03.130)
 
@@ -1773,11 +1803,15 @@ SECCIÓN 1 RAC - 03 SUBPARTE H SERVICIO PARA EXPLOTADORES Y MIEMBROS DE LAS TRIP
 
 (3) Uso de los miembros de la tripulación de vuelo antes de la salida; y
 
+(4) Las aeronaves en vuelo.
+
 (b) El proveedor de servicios de meteorología aeronáutica debe proporcionar la información meteorológica al usuario y a los miembros de las tripulaciones de vuelo debe tener en cuenta la hora, la altitud y la extensión geográfica. En consecuencia, la información será válida para la hora fijada o para un período apropiado y se extenderá hasta el aeródromo de aterrizaje previsto abarcando además las condiciones meteorológicas previstas entre el aeródromo de aterrizaje previsto y los aeródromos de alternativa designados por el explotador.
 
 (c) La información meteorológica proporcionada por el proveedor de servicios de meteorología aeronáutica a los usuarios y a los miembros de las tripulaciones de vuelo debe estar actualizada e incluirá la siguiente información, según lo convenido entre la autoridad meteorológica y los explotadores de que se trate:
 
 (1) Pronósticos de:
+
+(i) Viento y temperatura en altitud;
 
 (ii) Humedad en altitud;
 
@@ -1786,6 +1820,8 @@ SECCIÓN 1 RAC - 03 SUBPARTE H SERVICIO PARA EXPLOTADORES Y MIEMBROS DE LAS TRIP
 (iv) Altitud y temperatura de la tropopausa;
 
 (v) Dirección, velocidad y Altitud del viento máximo;
+
+(vi) Fenómenos SIGWX; y
 
 (vii) Nubes cumulonimbus, engelamiento y turbulencia.
 
@@ -1799,17 +1835,23 @@ SECCIÓN 1 RAC - 03
 
 (3) TAF o enmiendas de los mismos para los aeródromos de salida y de aterrizaje previstos, y para los de alternativa posdespegue, en ruta y de destino;
 
-(5) Información SIGMET y Aero notificaciones especiales apropiadas relacionadas con toda la
+(4) Pronósticos para el despegue;
 
-(6) Información de asesoramiento sobre cenizas volcánicas y ciclones tropicales relevante a toda
+(5) Información SIGMET y Aero notificaciones especiales apropiadas relacionadas con toda la ruta;
+
+(Ver CCA 03.155(c))
+
+(6) Información de asesoramiento sobre cenizas volcánicas y ciclones tropicales relevante a toda la ruta;
 
 (7) Según se determine mediante acuerdo regional de navegación aérea, pronóstico de área GAMET y/o pronósticos de área para vuelos a poca altura preparados en forma cartográfica como complemento a la expedición de información AIRMET, así como información AIRMET para vuelos a poca altura relacionados con toda la ruta;
+
+(8) Avisos de aeródromo para el aeródromo local;
 
 (9) Imágenes meteorológicas de satélite;
 
 (10) Información de radar meteorológico terrestre si existiere o tuviere acceso a esta información;
 
-(11) Información de asesoramiento sobre las condiciones meteorológicas espaciales de relevancia
+y. (11) Información de asesoramiento sobre las condiciones meteorológicas espaciales de relevancia para toda la ruta.
 
 (d) El proveedor de servicios de meteorología aeronáutica hará uso de los pronósticos enumerados en 03 155 ((c) (1)) que se generarán de los pronósticos digitales proporcionados por los WAFC, cuando estos pronósticos cubran la trayectoria de vuelo prevista respecto al tiempo, la altitud y la extensión geográfica, a menos que se convenga otra cosa entre la autoridad meteorológica y el explotador interesado.
 
@@ -2059,7 +2101,9 @@ Las oficinas meteorológicas de aeródromo que usan datos WAFS cifrados en BUFR 
 
 (i) Engelamiento, turbulencia, nubes cumulonimbus obscurecidas, frecuentes, inmersas o que tienen lugar en líneas de turbonada y tormentas de arena o de polvo; y
 
-(ii) Erupciones volcánicas o liberación de materiales radiactivos a la atmósfera, de importancia El WAFC que reciba el mensaje dará acuse de recibo del mismo al originador junto con un comentario breve sobre el informe y las medidas adoptadas utilizándose los mismos medios de comunicaciones empleados por el originador.
+(ii) Erupciones volcánicas o liberación de materiales radiactivos a la atmósfera, de importancia para las operaciones de la aeronave.
+
+El WAFC que reciba el mensaje dará acuse de recibo del mismo al originador junto con un comentario breve sobre el informe y las medidas adoptadas utilizándose los mismos medios de comunicaciones empleados por el originador.
 
 • En el Manual de métodos meteorológicos aeronáuticos (Doc 8896) se presenta orientación sobre la notificación de discrepancias significativas.
 
@@ -2117,7 +2161,7 @@ ACC/FIC, OVM y VAAC asociados. El formato VONA se incluye en el Manual sobre la 
 
 (1) Formatos y claves Los centros mundiales de pronósticos de área (WAFC) adoptarán formatos y claves uniformes para el suministro de pronósticos.
 
-(i) Los pronósticos de viento en altitud; temperaturas en altitud; humedad; dirección, velocidad y nivel de vuelo de viento máximo; nivel de vuelo y temperatura de la tropopausa, zonas de nubes cumulonimbus, engelamiento, turbulencia, y altitud geopotencial de los niveles de vuelo se prepararán cuatro veces al día en un WAFC y 11 de Noviembre, 2022 1-AP2-3 Cuarta Edición
+(2) Pronósticos reticulares en altitud (i) Los pronósticos de viento en altitud; temperaturas en altitud; humedad; dirección, velocidad y nivel de vuelo de viento máximo; nivel de vuelo y temperatura de la tropopausa, zonas de nubes cumulonimbus, engelamiento, turbulencia, y altitud geopotencial de los niveles de vuelo se prepararán cuatro veces al día en un WAFC y 11 de Noviembre, 2022 1-AP2-3 Cuarta Edición
 
 SECCIÓN 1 RAC - 03 tendrán vigencia para plazos de validez fijos de 6, 9, 12, 15, 18, 21, 24, 27, 30, 33 y 36 horas a partir de la hora de observación (0000, 0600, 1200 y 1800 UTC) de los datos sinópticos en que se basaban los pronósticos. Cada pronóstico se difundirá tan pronto como sea técnicamente posible, pero a más tardar 5 horas después de la hora normal de observación.
 
@@ -2173,7 +2217,7 @@ PRONÓSTICOS DEL TIEMPO SIGNIFICATIVO (SIGWX
 
 • El lenguaje de marcado geográfico (GML) es una norma de codificación del Consorcio Geoespacial Abierto (OGC).
 
-(i) Los pronósticos SIGWX se expedirán como pronósticos SIGWX de alto nivel para niveles de vuelo entre 250 y 630.
+(2) Tipos de pronósticos SIGWX (i) Los pronósticos SIGWX se expedirán como pronósticos SIGWX de alto nivel para niveles de vuelo entre 250 y 630.
 
 • Los pronósticos SIGWX de nivel medio para los niveles de vuelo entre 100 y 250 en zonas geográficas limitadas seguirán expidiéndose hasta el momento en que la documentación de vuelo que ha de generarse a partir de los pronósticos reticulares de nubes cumulonimbus, engelamiento y turbulencia satisface plenamente los requisitos del usuario.
 
@@ -2191,11 +2235,15 @@ SECCIÓN 1 RAC - 03
 
 (iii) Turbulencia moderada o fuerte (en nubes o aire claro);
 
+(iv) Engelamiento moderado o fuerte;
+
 (v) Tormentas extensas de arena o polvo;
 
 (vi) Nubes cumulonimbus asociadas a tormentas y a los elementos de (i) a (v);
 
 • En los pronósticos SIGWX deben incluirse zonas de nubes no convectivas con turbulencia moderada o fuerte dentro de las nubes y/o engelamiento moderado o fuerte.
+
+(vii) Nivel de vuelo de la tropopausa;
 
 (viii) Corrientes en chorro;
 
@@ -2215,11 +2263,11 @@ SECCIÓN 1 RAC - 03
 
 SECCIÓN 1 RAC - 03
 
-(ii) La abreviatura “CB” se incluirá sólo cuando se refiera a la presencia o posible presencia de
+(ii) La abreviatura “CB” se incluirá sólo cuando se refiera a la presencia o posible presencia de nubes cumulonimbus:
 
-(iii) Que afecten una zona que tenga una cobertura espacial máxima de 50% o más en el área
+(iii) Que afecten una zona que tenga una cobertura espacial máxima de 50% o más en el área de que se trate;
 
-(iv) Que estén a lo largo de una línea en la que haya poco o ningún espacio entre cada una de
+(iv) Que estén a lo largo de una línea en la que haya poco o ningún espacio entre cada una de las nubes; o
 
 (v) Que estén inmersas en las capas de otras nubes u ocultas por la calima;
 
@@ -2297,29 +2345,51 @@ EXER TEST DTG: nnnnnnnn/nnnnZ
 
 DTG:
 
-20080923/0130Z
-
-VAAC: nnnnnnnnnnnn
-
-VAAC:
+20080923/0130Z 3 Hora de origen (M) Año, mes, día y hora en UTC VAAC: nnnnnnnnnnnn VAAC:
 
 TOKYO
 
+4 Nombre del
+
+VAAC (M)
+
+Nombre del
+
+VAAC
+
 5 Nombre del volcán (M) Nombre y número
 
-IAVCEI2 de volcán
+IAVCEI2 VOLCANO:
 
-VOLCANO:
-
-KARYMSKY 300130 VOLCANO: nnnnnnnnnnnnnnnnnnnnnn [nnnnnn] o UNKNOWN or UNNAMED UNKNOWN PSN:
+KARYMSKY 300130 VOLCANO: nnnnnnnnnnnnnnnnnnnnnn [nnnnnn] o UNKNOWN or UNNAMED de volcán UNNAMED UNKNOWN PSN:
 
 Nnnnn o Snnnn Wnnnnn o Ennnnn o
+
+UNKNOWN
+
+6 Lugar del volcán (M) Lugar del volcán en grados y minutos PSN:
+
+N5403 E15927
 
 UNKNOWN AREA:
 
 Nnnnnnnnnnnnnnnn o
 
-UNKNOWN SUMMIT ELEV: nnnnM (o nnnnnFT) o SFC o UNKNOWN 9 Número de Año completo y ADVISORY NR: nnnn/[n][n][n][n] ADVISORY NR:
+UNKNOWN
+
+7 Estado o región (M) Estado o región si no se notifican cenizas por encima de un Estado AREA:
+
+RUSSIA UNKNOWN SUMMIT ELEV: nnnnM (o nnnnnFT) o SFC o UNKNOWN 8 Elevación de la cumbre (M) Elevación de la cumbre en m (o ft) SUMMIT ELEV:
+
+1536M
+
+SFC
+
+9 Número de Año completo y
+
+ADVISORY NR: nnnn/[n][n][n][n]
+
+ADVISORY NR:
 
 2008/4 aviso (M) número de mensaje (secuencia separada para cada volcán) INFO SOURCE:
 
@@ -2329,17 +2399,23 @@ INFO SOURCE:
 
 HIMAWARI-8 KVERT KEMSD
 
-11 de Noviembre, 2022 1-AP2-9 Cuarta Edición
+10 Fuente de información (M) Fuente de información en texto libre 11 de Noviembre, 2022 1-AP2-9 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Elementos Plantillas Contenid o detallado Ejemplos RED o ORANGE o YELLOW o GREEN o UNKNOWN o NOT GIVEN o NIL ERUPTION DETAILS:
+Elementos Plantillas Contenid o detallado Ejemplos RED o ORANGE o YELLOW o GREEN o UNKNOWN o NOT GIVEN o NIL 11 Clave de colores (O) Clave aeronáutica de colores AVIATION COLOUR CODE:
+
+AVIATION COLOUR CODE:
+
+RED ERUPTION DETAILS:
 
 Texto libre hasta 64 caracteres o
 
-UNKNOWN NO ERUPTION – RESUSPENDED VA6 UNKNOWN
+UNKNOWN
 
-13 Hora de Día y hora (en UTC) OBS (o EST) VA DTG nn/nnnnZ OBS VA DTG:
+12 Detalles de la erupción (M) Detalles de la erupción (incluida fecha/hora de la erupción) ERUPTION DETAILS:
+
+ERUPTION 20080923/0000Z FL300 REPORTED NO ERUPTION – RESUSPENDED VA6 UNKNOWN 13 Hora de Día y hora (en UTC) OBS (o EST) VA DTG nn/nnnnZ OBS VA DTG:
 
 23/0100Z observación de observación (o estimación) (o estimación) de de cenizas (M) cenizas volcánicas 14 Nube de cenizas Horizontal (en grados OBS VA CLD o TOP FLnnn o SFC/FLnnn o OBS VA CLD:
 
@@ -2353,7 +2429,11 @@ N5230 E16230 – N5230 E16130 MOV SE 15KT observada o y minutos) y EST VA CLD:
 
 FLnnn/nnn prevista (M) extensión vertical al [nnKM WID LINE3 BTN momento de (nnNM WID LINE BTN)] observación de la Nnn[nn] o Snn[nn] Wnnn[nn] o nube de cenizas Ennn[nn] – observada o prevista Nnn[nn] o Snn[nn] Wnnn[nn] o o, si se desconoce la Ennn[nn][ – base, el tope de la Nnn[nn] o Snn[nn] Wnnn[nn] o nube de cenizas Ennn[nn] – observada o Nnn[nn] o Snn[nn] Wnnn[nn] o prevista;
 
-Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Movimiento de la Ennn[nn]] nube de cenizas MOV N nnKMH (o KT) o observada o MOV NE nnKMH (o KT) o prevista MOV E nnKMH (o KT) o MOV SE nnKMH (o KT) o MOV S nnKMH (o KT) o MOV SW nnKMH (o KT) o MOV W nnKMH (o KT) o MOV NW nnKMH (o KT)4 VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FLnnn/nnn nnn/nn[n] MPS (o KT)5 o WIND FLnnn/nnn VRBnnMPS(o KT) o WIND SFC/FLnnn nnn/nn[n]MPS (o KT) o WIND SFC/FLnnn VRBnnMPS(o KT) 15 Altura y posición Día y hora (en UTC) FCST VA CLD +6 HR:
+Ennn[nn] –
+
+TOP FL240 MOV W 40KMH
+
+Nnn[nn] o Snn[nn] Wnnn[nn] o Movimiento de la Ennn[nn]] nube de cenizas MOV N nnKMH (o KT) o observada o MOV NE nnKMH (o KT) o prevista MOV E nnKMH (o KT) o VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FL050/070 180/12MPS MOV SE nnKMH (o KT) o MOV S nnKMH (o KT) o MOV SW nnKMH (o KT) o MOV W nnKMH (o KT) o MOV NW nnKMH (o KT)4 o VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FLnnn/nnn nnn/nn[n] MPS (o KT)5 o WIND FLnnn/nnn VRBnnMPS(o KT) o WIND SFC/FLnnn nnn/nn[n]MPS (o KT) o WIND SFC/FLnnn VRBnnMPS(o KT) 15 Altura y posición Día y hora (en UTC) FCST VA CLD +6 HR:
 
 23/0700Z FL250/350
 
@@ -2365,11 +2445,15 @@ N4830 E16330 – N4830 E16630 –
 
 N5130 E16630 – N5130 E16330 FCST VA CLD
 
-+6 HR: nn/nnnnZ SFC o FLnnn/[FL]nnn [nnKM WID LINE3 BTN (nnNM WID LINE BTN)] Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn][ – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – 11 de Noviembre, 2022 1-AP2-10 Cuarta Edición
++6 HR: nn/nnnnZ SFC o FLnnn/[FL]nnn [nnKM WID LINE3 BTN (nnNM WID LINE BTN)] Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn][ – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – de las nubes (6 horas de ceniza desde la “hora pronosticadas de observación (+6 HR) (M) (o estimación) de cenizas” indicada en el rubro 13);
+
+Altura y posición (en grados y minutos) de cada masa de nubes pronosticadas para el tiempo fijo 11 de Noviembre, 2022 1-AP2-10 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Elementos Plantillas Contenid o detallado Ejemplos de validez Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]]4 o NO VA EXP o NOT AVBL o NOT PROVIDED FCST VA CLD nn/nnnnZ +12 HR: SFC o FLnnn/[FL]nnn 16 Altura y posición de las nubes de ceniza pronosticadas (+12 HR) (M) Día y hora (en UTC) (12 horas desde la “hora de observación (o estimación) de cenizas” indicada en el rubro 13);
+Elementos Plantillas Contenid o detallado Ejemplos de validez Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]]4 NO VA EXP NOT AVBL o NO VA EXP o NOT AVBL o NOT PROVIDED FCST VA CLD nn/nnnnZ +12 HR: SFC o FLnnn/[FL]nnn 16 Altura y posición de las nubes de ceniza pronosticadas (+12 HR) (M) Día y hora (en UTC) (12 horas desde la “hora de observación (o estimación) de cenizas” indicada en el rubro 13);
+
+NOT PROVIDED
 
 23/1300Z
 
@@ -2385,7 +2469,7 @@ N5300 E16600 – N5300 E16130 FCST VA CLD
 
 LINE BTN)]
 
-Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn][ – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]]4 o NO VA EXP o NOT AVBL o NOT PROVIDED FCST VA CLD nn/nnnnZ +18 HR: SFC o FLnnn/[FL]nnn 17 Altura y posición de las nubes de ceniza pronosticadas (+18 HR) (M) Día y hora (en UTC) (18 horas desde la “Hora de observación (o estimación) de cenizas” indicada en el rubro 13);
+Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn][ – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]]4 Altura y posición (en grados y minutos) de cada masa de nubes pronosticada para el tiempo fijo de validez NO VA EXP NOT AVBL NOT PROVIDED o NO VA EXP o NOT AVBL o NOT PROVIDED FCST VA CLD nn/nnnnZ +18 HR: SFC o FLnnn/[FL]nnn 17 Altura y posición de las nubes de ceniza pronosticadas (+18 HR) (M) Día y hora (en UTC) (18 horas desde la “Hora de observación (o estimación) de cenizas” indicada en el rubro 13);
 
 23/1900Z
 
@@ -2399,13 +2483,15 @@ NO VA EXP
 
 WID LINE BTN)]
 
-Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn][ – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]]4 o NO VA EXP o NOT AVBL o NOT PROVIDED RMK: Texto libre de hasta 256 caracteres RE-SUSPENDED VA6, 7 NIL 11 de Noviembre, 2022 1-AP2-11 Cuarta Edición
+Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn][ – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]]4 Altura y posición (en grados y minutos) de cada masa de nubes pronosticada para el tiempo fijo de validez NOT AVBL NOT PROVIDED o NO VA EXP o NOT AVBL o NOT PROVIDED RMK: Texto libre de hasta 256 caracteres 18 Observaciones (M) Observaciones, si corresponde o NIL RMK:
+
+LATEST REP FM KVERT (0120Z) INDICATES ERUPTION HAS CEASED. TWO DISPERSING VA CLD ARE EVIDENT ON SATELLITE IMAGERY RE-SUSPENDED VA6, 7 NIL 11 de Noviembre, 2022 1-AP2-11 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
 Elementos Plantillas Contenid o detallado Ejemplos NXT ADVISORY:
 
-20080923/0730Z NXT ADVISORY: nnnnnnnn/nnnnZ o NO LATER THAN nnnnnnnn/nnnnZ o NO FURTHER ADVISORIES o WILL BE ISSUED BY nnnnnnnn/nnnnZ WILL BE ISSUED BY nnnnnnnn/nnnnZ Notas:
+20080923/0730Z NXT ADVISORY: nnnnnnnn/nnnnZ 19 Siguiente aviso (M) Año, mes, día y hora en UTC o NO LATER THAN nnnnnnnn/nnnnZ o NO FURTHER ADVISORIES o WILL BE ISSUED BY nnnnnnnn/nnnnZ NO LATER THAN nnnnnnnn/nnnnZ NO FURTHER ADVISORIES WILL BE ISSUED BY nnnnnnnn/nnnnZ Notas:
 
 (1) Se utiliza sólo cuando el mensaje se expidió para indicar que está teniendo lugar una pruebo o un ejercicio. Cuando se incluye la palabra “TEST” o la abreviatura “EXER”, el mensaje puede contener información que no debería utilizarse para fines operacionales y finalizará inmediatamente después de la palabra “TEST”. [Aplicable el 7 de noviembre de 2019].
 
@@ -2415,7 +2501,9 @@ Elementos Plantillas Contenid o detallado Ejemplos NXT ADVISORY:
 
 (4) Hasta cuatro capas seleccionadas.
 
-(5) Si las cenizas se notificaron (p. ej., AIREP) pero no son identificables a partir de datos por 11 de Noviembre, 2022 1-AP2-12 Cuarta Edición
+(5) Si las cenizas se notificaron (p. ej., AIREP) pero no son identificables a partir de datos por satélite.
+
+11 de Noviembre, 2022 1-AP2-12 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
@@ -2485,65 +2573,95 @@ O= inclusión facultativa == una línea doble indica que el texto que sigue debe
 
 SECCIÓN 1 RAC - 03
 
-Contenido detallado Elementos Plantillas Ejemplos Tipo de mensaje TC ADVISORY TC ADVISORY 2 Indicador de estado (C)1 STATUS:
+Contenido detallado Elementos Plantillas Ejemplos Tipo de mensaje TC ADVISORY TC ADVISORY 1 Identificación del tipo de mensaje (M) 2 Indicador de estado (C)1 STATUS:
 
 TEST o EXER
 
 STATUS:
 
-TEST DTG: nnnnnnnn/nnnnZ
+TEST
+
+Indicador de prueba o ejercicio
+
+EXER DTG: nnnnnnnn/nnnnZ
 
 DTG:
 
-20040925/1900Z 4 Nombre del
-
-TCAC (M)
-
-Nombre del TCAC (indicador de lugar o nombre completos) TCAC: nnnn o nnnnnnnnnn TCAC:
+20040925/1900Z 3 Hora de origen (M) Año, mes, día y hora en UTC de expedición 4 Nombre del TCAC (M) Nombre del TCAC (indicador de lugar o nombre completos) TCAC: nnnn o nnnnnnnnnn TCAC:
 
 YUFO2 MIAMI
 
 TC: nnnnnnnnnnnn o NN TC:
 
-GLORIA ADVISORY NR: nnnn/[n][n][n]n
+GLORIA
 
-ADVISORY NR:
+5 Nombre del ciclón tropical (M) Nombre del ciclón tropical o “NN” para uno sin nombre ADVISORY NR: nnnn/[n][n][n]n ADVISORY NR:
 
-2004/13
+2004/13 6 Número de aviso (M) Año completo y número de mensaje (secuencia por separado para cada ciclón) OBS PSN: nn/nnnnZ Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] 7 Posición observada del centro (M) Día y hora en UTC y posición del centro del ciclón tropical (en grados y minutos) 8 Nube CB observada3 (O) OBS PSN:
 
-OBS PSN: nn/nnnnZ Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] 8 Nube CB observada3 (O) CB:
+25/1800Z N2706 W07306
+
+CB:
 
 WI nnnKM (o nnnNM) OF TC
 
-CENTRE o WI4 Nnn[nn] oSnn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] or Ennn[nn] – [Nnn[nn] oSnn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] y TOP [ABV o BLW] FLnnn NIL MOV:
+CENTRE o WI4 Nnn[nn] oSnn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] or Ennn[nn] – [Nnn[nn] oSnn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] y TOP [ABV o BLW] FLnnn NIL Lugar de la nube CB [indicando latitud y longitud (en grados y minutos)] y extensión vertical (nivel de vuelo) CB:
 
-N nnKMH (o KT) o NNE nnKMH (o KT) o NE nnKMH (o KT) o ENE nnKMH (o KT) o E nnKMH (o KT) o ESE nnKMH (o KT) o SE nnKMH (o KT) o SSE nnKMH (o KT) o S nnKMH (o KT) o SSW nnKMH (o KT) o SW nnKMH (o KT) o WSW nnKMH (o KT) o W nnKMH (o KT) o WNW nnKMH (o KT) o NW nnKMH (o KT) o NNW nnKMH (o KT) o STNR INTST CHANGE:
+WI 250NM OF TC CENTRE TOP
 
-INTSF o WKN o NC 11 Presión central (M) Presión central (en hPa) C: nnnHPA C: 965HPA 11 de Noviembre, 2022 1-AP2-14 Cuarta Edición
+FL500
+
+NIL MOV:
+
+N nnKMH (o KT) o NNE nnKMH (o KT) o NE nnKMH (o KT) o ENE nnKMH (o KT) o E nnKMH (o KT) o ESE nnKMH (o KT) o SE nnKMH (o KT) o SSE nnKMH (o KT) o S nnKMH (o KT) o SSW nnKMH (o KT) o SW nnKMH (o KT) o WSW nnKMH (o KT) o W nnKMH (o KT) o WNW nnKMH (o KT) o NW nnKMH (o KT) o NNW nnKMH (o KT) o STNR Dirección y velocidad del movimiento dadas en 16 puntos de la brújula y en km/h (o kt), respectivamente o en estado estacionario [&lt; 2 km/h (1 kt)] 9 Dirección y velocidad del movimiento (M) MOV:
+
+NW 20KMH INTST CHANGE:
+
+INTSF o WKN o NC 10 Cambios de intensidad (M) Cambios de velocidad máxima del viento en la superficie al momento de la observación INTST CHANGE: INTSF 11 Presión central (M) Presión central (en hPa) C: nnnHPA C: 965HPA 11 de Noviembre, 2022 1-AP2-14 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Contenido detallado Plantillas 12 Viento máximo en la superficie (M) MAX WIND: nn[n]MPS (o nn[n]KT) Día y hora (en UTC) (6 horas desde la “DTG” dado en el rubro 3);
+Contenido detallado Plantillas Elementos 12 Viento máximo en la superficie (M) Ejemplos MAX WIND: nn[n]MPS (o nn[n]KT) Viento máximo en la superficie cerca del centro [valor medio en 10 minutos, en m/s (o kt)] Día y hora (en UTC) (6 horas desde la “DTG” dado en el rubro 3);
 
 13 Pronóstico de la posición del centro
 
-(+6 HR) (M) FCST PSN +6 HR: nn/nnnnZ Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] Posición pronosticada (en grados y minutos) del centro del ciclón tropical 14 Pronóstico del viento máximo en la superficie (+6 HR) (M) Pronóstico del viento máximo en la superficie (6 horas después de la “DTG” dado en el rubro 3) FCST MAX WIND +6 HR:
+(+6 HR) (M) MAX WIND: 22 MPS FCST PSN +6 HR: nn/nnnnZ Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] Posición pronosticada (en grados y minutos) del centro del ciclón tropical 14 Pronóstico del viento máximo en la superficie (+6 HR) (M) Pronóstico del viento máximo en la superficie (6 horas después de la “DTG” dado en el rubro 3) FCST MAX WIND +6 HR:
 
 15 Pronóstico de la posición del centro
 
 (+12 HR) (M)
 
-Día y hora (en UTC) (12 horas desde la “DTG” dado en el rubro 3); nn[n]MPS (o nn[n]KT)] FCST MAX WIND 22 MPS +6 HR:
+Día y hora (en UTC) (12 horas desde la “DTG” dado en el rubro 3);
 
-FCST PSN +12 HR: nn/nnnnZ Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] Posición pronosticada (en grados y minutos) del centro del ciclón tropical 16 Pronóstico del viento máximo en la superficie (+12 HR) (M) Pronóstico del viento máximo en la superficie (12 horas después del “DTG” dado en el rubro 3) FCST MAX WIND +12 HR: nn[n]MPS (o nn[n]KT) FCST MAX WIND 22 MPS +12 HR:
+FCST PSN 25/2200Z +6 HR: N2748 W07350 nn[n]MPS (o nn[n]KT)] FCST MAX WIND 22 MPS +6 HR:
 
-FCST PSN 26/1000Z +18 HR: N2852 W07500 FCST PSN +18 HR: nn/nnnnZ Nnn[nn] o Snn[nn]Wnnn[nn] o Ennn[nn] Posición pronosticada (en grados y minutos) del centro del ciclón tropical 18 Pronóstico del viento máximo en la superficie (+18 HR) (M) Pronóstico del viento máximo en la superficie (18 horas después del “DTG” dado en el rubro 3) FCST MAX WIND +18 HR: nn[n]MPS (o nn[n]KT) FCST MAX WIND 21 MPS +18 HR:
+FCST PSN +12 HR: nn/nnnnZ Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] Posición pronosticada (en grados y minutos) del centro del ciclón tropical 16 Pronóstico del viento máximo en la superficie (+12 HR) (M) Pronóstico del viento máximo en la superficie (12 horas después del “DTG” dado en el rubro 3) FCST MAX WIND +12 HR:
 
-FCST PSN 26/1600Z +24 HR: N2912 W07530 FCST PSN +24 HR: nn/nnnnZ Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] Posición pronosticada (en grados y minPutos) del centro del ciclón tropical 20 Pronóstico del viento máximo en la superficie (+24 HR) (M) Pronóstico del viento máximo en la superficie (24 horas después del “DTG” dado en el rubro 3) FCST MAX WIND +24 HR: nn[n]MPS (o nn[n]KT) FCST MAX WIND 20 MPS +24 HR:
+FCST PSN 26/0400Z +12 HR: N2830 W07430 nn[n]MPS (o nn[n]KT) FCST MAX WIND 22 MPS +12 HR:
+
+FCST PSN 26/1000Z +18 HR: N2852 W07500 FCST PSN +18 HR: nn/nnnnZ Nnn[nn] o Snn[nn]Wnnn[nn] o Ennn[nn] Día y hora (en UTC) (18 horas desde el “DTG” dado en el rubro 3);
+
+17 Pronóstico de la posición del centro
+
+(+18 HR) (M)
+
+Posición pronosticada (en grados y minutos) del centro del ciclón tropical 18 Pronóstico del viento máximo en la superficie (+18 HR) (M) Pronóstico del viento máximo en la superficie (18 horas después del “DTG” dado en el rubro 3) FCST MAX WIND +18 HR: nn[n]MPS (o nn[n]KT) FCST MAX WIND 21 MPS +18 HR:
+
+FCST PSN 26/1600Z +24 HR: N2912 W07530 FCST PSN +24 HR: nn/nnnnZ Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] Día y hora (en UTC) (24 horas desde el “DTG” dado en el rubro 3);
+
+19 Pronóstico de la posición del centro
+
+(+24 HR) (M)
+
+Posición pronosticada (en grados y minPutos) del centro del ciclón tropical 20 Pronóstico del viento máximo en la superficie (+24 HR) (M) Pronóstico del viento máximo en la superficie (24 horas después del “DTG” dado en el rubro 3) FCST MAX WIND +24 HR: nn[n]MPS (o nn[n]KT) FCST MAX WIND 20 MPS +24 HR:
 
 RMK:
 
 Texto libre de hasta 256 caracteres o
+
+NIL
+
+21 Observaciones (M) Observaciones, si corresponde RMK:
 
 NIL NXT MSG:
 
@@ -2551,7 +2669,9 @@ NIL NXT MSG:
 
 NO MSG EXP
 
-11 de Noviembre, 2022 1-AP2-15 Cuarta Edición
+Año, mes, día y hora previstos (en UTC) de expedición del próximo aviso 22 Hora prevista de expedición del siguiente aviso (M) NXT MSG:
+
+20040925/2000Z 11 de Noviembre, 2022 1-AP2-15 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
@@ -2631,7 +2751,7 @@ C = inclusión condicional, se incluye cuando sea pertinente;
 
 (4) Nota 4. Se incluyen solamente para fines de claridad los números 1 a 14 y no forman parte del mensaje de aviso, según lo indicado en el ejemplo.
 
-Contenido detallado Plantillas Ejemplos Tipo de mensaje SWX ADVISORY SWX ADVISORY STATUS:
+Contenido detallado Plantillas Ejemplos Elemento Tipo de mensaje SWX ADVISORY SWX ADVISORY 1 Identificación del tipo de mensaje (M) STATUS:
 
 TEST o EXER
 
@@ -2639,7 +2759,7 @@ STATUS:
 
 TEST EXER
 
-3 Hora de origen (M) Año, mes, día y hora en UTC DTG: nnnnnnnn/nnnnZ DTG:
+3 Hora de origen (M) Año, mes, día y hora en UTC 2 Indicador de estado (C)* Indicador de prueba o ejercicio DTG: nnnnnnnn/nnnnZ DTG:
 
 20161108/0100Z Nombre del SWXC
 
@@ -2649,29 +2769,35 @@ Nnnnnnnnnnnn
 
 SWXC:
 
-DONLON2 ADVISORY NR: nnnn/[n][n][n]n
+DONLON2
+
+4 Nombre del SWXC (M)
+
+ADVISORY NR: nnnn/[n][n][n]n
 
 ADVISORY NR:
 
-2016/1 6 Número del aviso Número del aviso NR RPLC: nnnn/[n][n][n]n NR RPLC:
+2016/1 5 Número de aviso (M) Año completo y número único de mensaje 6 Número del aviso Número del aviso NR RPLC: nnnn/[n][n][n]n NR RPLC:
 
 2016/1 que se está emitido previamente reemplazando (C) que se está reemplazando SWX EFFECT:
 
-HF COM MOD o SEV [AND]3 o SATCOM MOD o SEV [AND]3 o GNSS MOD o SEV [AND]3 o RADIATION4 MOD o SEV HF COM MOD AND SATCOM MOD AND GNSS MOD RADIATION MOD SATCOM SEV 8 Fenómenos Día y hora (en UTC) OBS (o FCST) SWX:
+HF COM MOD o SEV [AND]3 o SATCOM MOD o SEV [AND]3 o GNSS MOD o SEV [AND]3 o RADIATION4 MOD o SEV 7 Efecto meteorológico espacial y su intensidad (M) Efecto e intensidad de los fenómenos meteorológicos espaciales SWX EFFECT:
+
+HF COM MOD SATCOM SEV GNSS SEV HF COM MOD AND SATCOM MOD AND GNSS MOD RADIATION MOD SATCOM SEV 8 Fenómenos Día y hora (en UTC) OBS (o FCST) SWX:
 
 OBS SWX:
 
-08/0100Z DAYLIGHT meteorológicos del fenómeno SIDE espaciales observados o previstos (M) que ocurrir);
+08/0100Z DAYLIGHT meteorológicos del fenómeno SIDE espaciales observados o previstos (M) observado (o pronosticado si el fenómeno aún tiene nn/nnnnZ DAYLIGHT SIDE o HNH y/o MNH y/o EQN y/o EQS y/o MSH y/o HSH Wnnn(nn) o Ennn(nn) – Wnnn(nn) o Ennn(nn) y/o ABV FLnnn o FLnnn–nnn y/ o Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] 08/0100Z HNH HSH E18000- W18000 que ocurrir);
 
 08/0100 Z HNH HSH
 
-Extensión horizontal 3 (bandas de latitud y longitud en 08/0100Z S2000 grados) y/o altitud del W17000 – S2000 fenómeno W13000 – S1000 meteorológico W13000 – S1000 11 de Noviembre, 2022 1-AP2-17 Cuarta Edición
+Extensión horizontal 3 (bandas W18000-W09000 ABV FL350 de latitud y longitud en 08/0100Z S2000 grados) y/o altitud del W17000 – S2000 fenómeno W13000 – S1000 meteorológico W13000 – S1000 11 de Noviembre, 2022 1-AP2-17 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Contenido detallado Plantillas espacial
+Contenido detallado Plantillas Elemento Ejemplos espacial
 
-– [Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] o NO SWX EXP NO SWX EXP FCST SWX +6 HR:
+– [Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] o NO SWX EXP W17000 – S2000 W17000 NO SWX EXP FCST SWX +6 HR:
 
 9 Pronóstico de fenómenos
 
@@ -2721,11 +2847,25 @@ E18000-W18000
 
 NO SWX EXP NOT AVBL y/o Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – [Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] o NO SWX EXP o NOT AVBL RMK:
 
+SWX EVENT HAS CEASED RMK:
+
 Texto libre de hasta 256 caracteres o
 
-NIL WWW.SPACEWEATHER PROVIDER.GOV NIL
+NIL
 
-14 Siguiente aviso (M) Año, mes, día y hora en UTC NXT nnnnnnnn/nnnnZ ADVISORY: o 11 de Noviembre, 2022 1-AP2-19 Cuarta Edición
+13 Observaciones (M) Observaciones, si corresponde.
+
+WWW.SPACEWEATHER PROVIDER.GOV NIL
+
+14 Siguiente aviso (M) Año, mes, día y hora en UTC NXT nnnnnnnn/nnnnZ ADVISORY: o NXT 20161108/0700Z ADVISORY:
+
+NO FURTHER ADVISORIES o
+
+WILL BE ISSUED BY nnnnnnnn/nnnnZ
+
+NO FURTHER ADVISORIES WILL BE ISSUED BY 20210726/1800Z
+
+11 de Noviembre, 2022 1-AP2-19 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
@@ -2737,7 +2877,9 @@ Notas:
 
 (3) Podría combinarse uno o más efectos de la misma intensidad.
 
-(4) Podría incluirse uno o más intervalos de latitud en la información de asesoramiento sobre las Ejemplo A2-3. Mensaje de aviso sobre las condiciones meteorológicas espaciales (efectos GNSS y HF COM) SWX ADVISORY DTG:
+(4) Podría incluirse uno o más intervalos de latitud en la información de asesoramiento sobre las condiciones meteorológicas.
+
+Ejemplo A2-3. Mensaje de aviso sobre las condiciones meteorológicas espaciales (efectos GNSS y HF COM) SWX ADVISORY DTG:
 
 20161108/0100Z
 
@@ -2959,7 +3101,9 @@ SECCIÓN 1 RAC - 03
 
 (iii) Cuando el alcance visual en la pista esté mejorando y cambie a, o pase por uno o más de los siguientes valores, o cuando el alcance visual en la pista esté empeorando y pase por uno o más de los siguientes valores: 50, 175, 300, 550 u 800 m;
 
-(iv) Cuando irrumpa, cese o cambie de intensidad cualquiera de los siguientes fenómenos − Tempestad de polvo − Tempestad de arena − Nubes de embudo (tornado o tromba marina);
+(iv) Cuando irrumpa, cese o cambie de intensidad cualquiera de los siguientes fenómenos meteorológicos:
+
+− Tempestad de polvo − Tempestad de arena − Nubes de embudo (tornado o tromba marina);
 
 (v) Cuando irrumpa o cese cualquiera de los siguientes fenómenos:
 
@@ -2971,7 +3115,7 @@ SECCIÓN 1 RAC - 03 de la base de la capa de nubes más baja de extensión BKN u
 
 (A) 30, 60, 150 o 300 m (100, 200, 500 o 1 000 ft); y
 
-(B) 450 m (1 500 ft), en los casos en que un número importante de vuelos se realice
+(B) 450 m (1 500 ft), en los casos en que un número importante de vuelos se realice conforme a las reglas de vuelo visual;
 
 (vii) Cuando el cielo se oscurezca, y la visibilidad vertical esté mejorando y cambie a, o pase por uno o más de los siguientes valores o cuando la visibilidad vertical esté empeorando y pase por uno o más de los siguientes valores: 30, 60, 150 o 300 m (100, 200, 500 o 1 000 ft); y (viii) Cualquier otro criterio que se base en los mínimos de utilización del aeródromo local convenidos entre las autoridades meteorológicas y los usuarios interesados.
 
@@ -2988,6 +3132,8 @@ SECCIÓN 1 RAC - 03 de la base de la capa de nubes más baja de extensión BKN u
 (iii) Se difundirá un SPECI relativo al empeoramiento de las condiciones, inmediatamente después de la observación. Se difundirá un SPECI relativo a un empeoramiento de uno de los elementos meteorológicos y a un mejoramiento de otro de los elementos, inmediatamente después de la observación.
 
 (iv) Debe difundirse un SPECI relativo a un mejoramiento de las condiciones, únicamente si dicho mejoramiento ha persistido 10 minutos; si fuese necesario, debe enmendarse antes de su difusión para indicar las condiciones prevalecientes al terminar ese período de 10 minutos.
+
+(2) Informes locales ordinarios y especiales.
 
 11 de Noviembre, 2022 1-AP3-5 Cuarta Edición
 
@@ -3067,7 +3213,7 @@ SECCIÓN 1 RAC - 03
 
 (i) 2,5 m/s (5 kt) o más en los informes locales ordinarios y especiales cuando se apliquen procedimientos de atenuación del ruido de acuerdo con los PANS-ATM (Doc. 4444); o (ii) 5 m/s (10 kt) o más en otros casos;
 
-(4) Cuando se notifique una velocidad del viento de menos de 0,5 m/s (1 kt), se indicará como
+(4) Cuando se notifique una velocidad del viento de menos de 0,5 m/s (1 kt), se indicará como calmo;
 
 (5) Cuando se notifique una velocidad del viento de 50 m/s (100 kt) o más, se indicará que es superior a 49 m/s (99 kt); y
 
@@ -3207,11 +3353,15 @@ SECCIÓN 1 RAC - 03 valor observado que no se ajuste a la escala de notificació
 
 (D) En los informes locales ordinarios y especiales:
 
+(1) Se incluirán las unidades de medida utilizadas;
+
 (2) Si el alcance visual en la pista se observa únicamente desde un punto situado a lo largo de la pista, es decir, la zona de toma de contacto, se incluirá sin ninguna indicación de emplazamiento;
 
 (3) Si el alcance visual en la pista se observa desde más de un punto a lo largo de la pista, se notificará primero el valor representativo de la zona de toma de contacto, seguido de los valores representativos del punto medio y del extremo de parada y se indicarán los lugares en los que estos valores son representativos; y
 
 (4) Cuando haya más de una pista en servicio, se notificarán los valores disponibles del alcance visual en la pista para cada una de ellas, y se indicarán las pistas a que se refieren esos valores.
+
+(E) En METAR y SPECI:
 
 (1) Debe notificarse solamente el valor representativo de la zona de toma de contacto y no debe incluirse ninguna indicación de emplazamiento en la pista; y
 
@@ -3243,7 +3393,9 @@ Niebla FG Notificada si la visibilidad es inferior a 1,000 m, excepto si se cali
 
 Neblina BR Notificada si la visibilidad es al menos de 1 000 m pero no superior a 5 000 m.
 
-(3) Oscurecimiento (litometeoros) Las descripciones siguientes debe utilizar solamente si el oscurecimiento se debe predominantemente a litometeoros y si la visibilidad es de 5 000 m o inferior, salvo en el caso de “SA” con el calificativo de “DR” (AP3 (f), (4), (ii), (F)) y cenizas volcánicas Arena SA Polvo (extendido) DU Calima HZ Humo FU Ceniza volcánica VA Remolinos de polvo o arena PO Turbonada SQ Nubes de embudo(Tornado o tromba marina) FC Tempestad de polvo DS Tempestad de arena SS.
+(3) Oscurecimiento (litometeoros) Las descripciones siguientes debe utilizar solamente si el oscurecimiento se debe predominantemente a litometeoros y si la visibilidad es de 5 000 m o inferior, salvo en el caso de “SA” con el calificativo de “DR” (AP3 (f), (4), (ii), (F)) y cenizas volcánicas Arena SA Polvo (extendido) DU Calima HZ Humo FU Ceniza volcánica VA
+
+(4) Otros fenómenos Remolinos de polvo o arena PO Turbonada SQ Nubes de embudo(Tornado o tromba marina) FC Tempestad de polvo DS Tempestad de arena SS.
 
 (D) En los informes locales ordinarios y especiales y en los METAR y SPECI automáticos, además de los tipos de precipitación indicados en AP3 ((f), (4), (ii), (C), (1)) debe utilizarse la abreviatura UP para la precipitación no identificada cuando no pueda determinar el tipo de precipitación mediante el sistema automático de observación.
 
@@ -3295,7 +3447,7 @@ Parcial PR
 
 SECCIÓN 1 RAC - 03
 
-(Informes locales ordinarios y especiales) Ligera FBL -- Moderada MOD (No identificación) Fuerte HVY + Utilizadas con los tipos de fenómenos del tiempo presente de acuerdo con las plantillas que figuran en las Tablas A3-1 y A3-2. La intensidad luminosa debe indicar sólo para la precipitación.
+(Informes locales ordinarios y especiales) (METAR y SPECI) Ligera FBL -- Moderada MOD (No identificación) Fuerte HVY + Utilizadas con los tipos de fenómenos del tiempo presente de acuerdo con las plantillas que figuran en las Tablas A3-1 y A3-2. La intensidad luminosa debe indicar sólo para la precipitación.
 
 Proximidad VC
 
@@ -3339,11 +3491,13 @@ Cuando esté en servicio una pista para aproximaciones de precisión cuyo umbral
 
 (1) La cantidad de nubes debe notificarse mediante las abreviaturas “FEW” (de 1 a 2 octas), “SCT” (de 3 a 4 octas), “BKN” (de 5 a 7 octas) u “OVC” (8 octas);
 
-(2) Nubes cumulonimbus y nubes cumulus en forma de torre debe indicarse como “CB” y “TCU”, 11 de Noviembre, 2022 1-AP3-18 Cuarta Edición
+(2) Nubes cumulonimbus y nubes cumulus en forma de torre debe indicarse como “CB” y “TCU”, respectivamente;
+
+11 de Noviembre, 2022 1-AP3-18 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-(3) La visibilidad vertical debe notificarse en incrementos de 30 m (100 ft) hasta 600 m (2 000
+(3) La visibilidad vertical debe notificarse en incrementos de 30 m (100 ft) hasta 600 m (2 000 ft);
 
 (4) Si no hay nubes de importancia para las operaciones y ninguna restricción sobre visibilidad vertical y no es apropiada la abreviatura “CAVOK”, debe emplearse la abreviatura “NSC”;
 
@@ -3363,6 +3517,8 @@ Cumulus en forma de torre indica nubes cumulus congestus de gran extensión vert
 
 (D) Todo valor observado en AP3 ((f), (5), (iii),(A)), (AP3 (f), (5), (iii),(B)) y (AP3 (f), (5), (iii),(C), (3)) que no se corresponda a la escala de notificación utilizada se redondeará al escalón inferior más próximo de la escala.
 
+(E) En los informes locales ordinarios y especiales:
+
 (1) Se indicarán las unidades de medida utilizadas para la altura de la base de las nubes y la visibilidad vertical; y (2) Cuando haya más de una pista en servicio y se observan por instrumentos las alturas de la base de las nubes respecto a tales pistas, se notificarán las alturas disponibles de la base de las nubes para cada pista, y se indicarán las pistas a las que corresponden los valores.
 
 (F) En los informes locales ordinarios, informes locales especiales, los METAR y SPECI automáticos:
@@ -3373,7 +3529,7 @@ Cumulus en forma de torre indica nubes cumulus congestus de gran extensión vert
 
 SECCIÓN 1 RAC - 03
 
-(2) Cuando mediante el sistema automático de observación no se detecten nubes, esto debe
+(2) Cuando mediante el sistema automático de observación no se detecten nubes, esto debe indicarse utilizando la abreviatura “NCD”;
 
 (3) Cuando mediante el sistema automático de observación se detecten nubes cumulonimbus o cumulus en forma de torre y la cantidad de nubes y la altura de su base no puedan observarse, la cantidad de nubes y/o la altura de su base debe remplazarse por “///”; y
 
@@ -3389,7 +3545,7 @@ SECCIÓN 1 RAC - 03
 
 (A) En los informes locales ordinarios, informes locales especiales, los METAR y SPECI, la temperatura del aire y la temperatura del punto de rocío debe notificarse en forma escalonada en grados Celsius enteros. Todo valor observado que no se ajuste a la escala de notificación en uso se debe redondear al grado Celsius más próximo, y si el valor observado corresponde a 0,5º, debe redondearse al grado Celsius inmediatamente superior.
 
-(B) En los informes locales ordinarios, informes locales especiales, los METAR y SPECI, se
+(B) En los informes locales ordinarios, informes locales especiales, los METAR y SPECI, se identificarán las temperaturas por debajo de 0°C.
 
 (7) Presión atmosférica.
 
@@ -3411,6 +3567,8 @@ SECCIÓN 1 RAC - 03
 
 (B) En los informes locales ordinarios y especiales:
 
+(1) Se incluirá el QNH;
+
 (2) Se incluirá la QFE, si lo requieren los usuarios según lo convenido entre la autoridad meteorológica y la autoridad ATS y los explotadores interesados, en forma regular;
 
 (3) Se incluirán las unidades de medida empleadas para valores de QNH y QFE; y
@@ -3425,7 +3583,7 @@ SECCIÓN 1 RAC - 03
 
 (A) En los informes locales ordinarios, informes locales especiales, los METAR y SPECI, los siguientes fenómenos meteorológicos recientes, es decir, fenómenos meteorológicos observados en el aeródromo durante el período transcurrido a partir del último informe expedido o de la última hora, tomándose de ambos el período más breve, pero que no se perciben a la hora de la observación, debe notificarse, hasta un máximo de tres grupos, de acuerdo con las plantillas que figuran en las Tablas A3-1 y A3-2, en la información suplementaria:
 
-(2) Precipitación moderada o fuerte (incluyendo chubascos) (4) Tempestad de polvo, tempestad de arena (6) Nubes de embudo (tornado o tromba marina) 11 de Noviembre, 2022 1-AP3-21 Cuarta Edición
+(1) Precipitación engelante (2) Precipitación moderada o fuerte (incluyendo chubascos) (3) Ventisca alta (4) Tempestad de polvo, tempestad de arena (5) Tormenta (6) Nubes de embudo (tornado o tromba marina) 11 de Noviembre, 2022 1-AP3-21 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
@@ -3471,13 +3629,15 @@ BLSN
 
 12. Nubes de embudo (tornado o tromba marina) FC
 
-(C) Debe indicarse el lugar de la condición. De ser necesaria, debe incluirse información adicional en
+(C) Debe indicarse el lugar de la condición. De ser necesaria, debe incluirse información adicional en lenguaje claro abreviado.
 
 (D) En los informes locales ordinarios, informes locales especiales, los METAR y SPECI automáticos, además de los fenómenos meteorológicos que se enumeran en (AP3 (f), (8), (i), (A)), debe notificarse la precipitación desconocida reciente de acuerdo con la plantilla que figura en la Tabla A3-2 cuando el sistema automático de observación no pueda identificarla.
 
 (E) La Agencia Hondureña de Aeronáutica Civil, en consulta con los usuarios, puede convenir en no proporcionar información meteorológica reciente donde se expidan SPECI.
 
-(F) En METAR y SPECI, cuando las circunstancias locales lo exijan, debe añadirse información sobre Las circunstancias locales a las que se refiere en AP3 ((f), (8), (i), (F)) comprenden, pero no necesariamente con exclusividad, la cizalladura del viento de naturaleza no transitoria tal como la que 11 de Noviembre, 2022 1-AP3-22 Cuarta Edición
+(F) En METAR y SPECI, cuando las circunstancias locales lo exijan, debe añadirse información sobre la cizalladura del viento.
+
+Las circunstancias locales a las que se refiere en AP3 ((f), (8), (i), (F)) comprenden, pero no necesariamente con exclusividad, la cizalladura del viento de naturaleza no transitoria tal como la que 11 de Noviembre, 2022 1-AP3-22 Cuarta Edición
 
 SECCIÓN 1 RAC - 03 puede estar relacionada con inversiones de temperatura a poca altura o condiciones topográficas locales
 
@@ -3513,11 +3673,11 @@ Las explicaciones de las abreviaturas pueden consultarse en los Procedimientos p
 
 SECCIÓN 1 RAC - 03
 
-Elementos especificados en Contenido detallado el Capítulo 4 Plantilla Ejemplo s s Tipo de informe MET REPORT o SPECIAL MET REPORT SPECIAL Indicador de lugar (M) Indicador de lugar OACI (M) nnnn YUDO1 nnnnnnZ 221630Z AUTO AUTO Nombre del elemento (M) WIND WIND 240/4MPS (WIND 240/8KT) Pista (O)2 RWY nn[L] o RWY nn[C] o RWY nn[R] Sección de la pista (O)3 TDZ WIND RWY 18 TDZ 190/6MPS (WIND RWY 18 TDZ 190/12KT) Dirección del viento (M) nnn/ VRB BTN nnn/ AND nnn/ o VRB CALM Velocidad del viento (M) [ABV]n[n][n]MPS (o [ABV]n[n]KT) Variaciones significativas de la velocidad (C)4 MAX[ABV]nn[n] MNMn[n] Variaciones significativas de dirección (C)5 VRB BTN nnn/ AND nnn/ — Sección de la pista (O)3 MID WIND 270/ABV49MPS (WIND 270/ABV99KT) WIND 120/3MPS MAX9 MNM2 (WIND 120/6KT MAX18 MNM4) Dirección del viento (O)3 nnn/ VRB BTN nnn/ AND nnn/ o VRB CALM Velocidad del viento (O)3 [ABV]n[n][n]MPS (o [ABV]n[n]KT) Variaciones significativas de velocidad (C)4 MAX[ABV]nn[n] MNMn[n] Variaciones significativas de dirección (C)5 VRB BTN nnn/ AND nnn/ — Sección de la pista (O)3 END WIND RWY 14R MID 140/6MPS (WIND RWY 14R MID 140/12KT) WIND RWY 27 TDZ 240/8MPS MAX14 MNM5 END 250/7MPS (WIND RWY 27 TDZ 240/16KT MAX28 MNM10 END 250/14KT) Dirección del viento(O)3 nnn/ VRB BTN nnn/ AND nnn/ o VRB CALM Velocidad del viento (O)3 [ABV]n[n][n]MPS (o [ABV]n[n]KT) DZ o RA o SN o SG o PL o DS o SS o FZDZ o FZRA o SHGR o SHGS o SHRA o SHSN o TSGR o TSGS o TSRA o TSSN Fenómeno meteorológico: características y tipo (C)9, 10, 11 FG o BR o SA o DU o HZ o FU o VA o SQ o PO o FC o TS o BCFG o BLDU o BLSA o BLSN o DRDU o DRSA o DRSN o FZFG o MIFG o PRFG TREND TEMPO FM0300 TL0430 MOD FZRA TREND BECMG FM1900 VIS 500M HVY SNRA TREND BECMG FM1100 MOD SN TEMPO FM1130 BLSN TREND BECMG AT1130 CLD OVC 300M (TREND BECMG AT1130 CLD OVC 1000FT) TREND TEMPO TL1530 HVY SHRA CLD BKN CB 360M (TREND TEMPO TL1530 HVY SHRA CLD BKN CB 1200FT) 11 de Noviembre, 2022 1-AP3-24 Cuarta Edición
+Elementos especificados en Contenido detallado el Capítulo 4 Plantilla Ejemplo s s Tipo de informe MET REPORT o SPECIAL MET REPORT SPECIAL Identificación del tipo de informe (M) Indicador de lugar (M) Indicador de lugar OACI (M) nnnn YUDO1 nnnnnnZ 221630Z Hora de la observación (M) Día y hora real de la observación en UTC AUTO AUTO Identificación de un informe automático (C) Identificación de un informe automático (C) Nombre del elemento (M) WIND WIND 240/4MPS (WIND 240/8KT) Viento en la superficie(M) Pista (O)2 RWY nn[L] o RWY nn[C] o RWY nn[R] Sección de la pista (O)3 TDZ WIND RWY 18 TDZ 190/6MPS (WIND RWY 18 TDZ 190/12KT) Dirección del viento (M) nnn/ VRB BTN nnn/ AND nnn/ o VRB CALM Velocidad del viento (M) [ABV]n[n][n]MPS (o [ABV]n[n]KT) Variaciones significativas de la velocidad (C)4 MAX[ABV]nn[n] MNMn[n] Variaciones significativas de dirección (C)5 VRB BTN nnn/ AND nnn/ — Sección de la pista (O)3 MID WIND VRB1MPS WIND CALM (WIND VRB2KT) WIND VRB BTN 350/ AND 050/1MPS (WIND VRB BTN 350/ AND 050/2KT) WIND 270/ABV49MPS (WIND 270/ABV99KT) WIND 120/3MPS MAX9 MNM2 (WIND 120/6KT MAX18 MNM4) Dirección del viento (O)3 nnn/ VRB BTN nnn/ AND nnn/ o VRB CALM Velocidad del viento (O)3 [ABV]n[n][n]MPS (o [ABV]n[n]KT) Variaciones significativas de velocidad (C)4 MAX[ABV]nn[n] MNMn[n] Variaciones significativas de dirección (C)5 VRB BTN nnn/ AND nnn/ — Sección de la pista (O)3 END WIND 020/5MPS VRB BTN 350/ AND 070/ (WIND 020/10KT VRB BTN 350/ AND 070/) WIND RWY 14R MID 140/6MPS (WIND RWY 14R MID 140/12KT) WIND RWY 27 TDZ 240/8MPS MAX14 MNM5 END 250/7MPS (WIND RWY 27 TDZ 240/16KT MAX28 MNM10 END 250/14KT) Dirección del viento(O)3 nnn/ VRB BTN nnn/ AND nnn/ o VRB CALM Velocidad del viento (O)3 [ABV]n[n][n]MPS (o [ABV]n[n]KT) DZ o RA o SN o SG o PL o DS o SS o FZDZ o FZRA o SHGR o SHGS o SHRA o SHSN o TSGR o TSGS o TSRA o TSSN Fenómeno meteorológico: características y tipo (C)9, 10, 11 FG o BR o SA o DU o HZ o FU o VA o SQ o PO o FC o TS o BCFG o BLDU o BLSA o BLSN o DRDU o DRSA o DRSN o FZFG o MIFG o PRFG TREND TEMPO FM0300 TL0430 MOD FZRA TREND BECMG FM1900 VIS 500M HVY SNRA TREND BECMG FM1100 MOD SN TEMPO FM1130 BLSN TREND BECMG AT1130 CLD OVC 300M (TREND BECMG AT1130 CLD OVC 1000FT) TREND TEMPO TL1530 HVY SHRA CLD BKN CB 360M (TREND TEMPO TL1530 HVY SHRA CLD BKN CB 1200FT) 11 de Noviembre, 2022 1-AP3-24 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Elementos especificados en Contenido detallado Plantilla s el Capítulo 4 Ejemplo s Nombre de elemento (C)9 CLD OBSC NSC — Altura de la base de las nubes o valor de la visibilidad vertical (C)9,14 n[n][n][n] M (o n[n][n][n] FT) [VER VIS n[n][n]M (o VER VIS n[n][n][n] FT)] Notas
+Elementos especificados en Contenido detallado Plantilla s el Capítulo 4 Ejemplo s Nombre de elemento (C)9 CLD OBSC NSC Cantidad de nubes y visibilidad vertical (C)9,14 FEW o SCT o BKN o OVC — Tipo de nubes (C)9,14 CB o TCU Altura de la base de las nubes o valor de la visibilidad vertical (C)9,14 n[n][n][n] M (o n[n][n][n] FT) [VER VIS n[n][n]M (o VER VIS n[n][n][n] FT)] Notas
 
 1. Lugar ficticio.
 
@@ -3561,19 +3721,21 @@ Tabla A3-2. Plantilla para METAR y SPECI (Aplicable hasta el 3 de noviembre de 2
 
 M = inclusión obligatoria, parte de cada mensaje;
 
-C = inclusión condicional, dependiendo de las condiciones meteorológicas o del
+C = inclusión condicional, dependiendo de las condiciones meteorológicas o del método de Observación;
+
+O = inclusión facultativa.
 
 • En la Tabla A3-5 de este apéndice se indican las gamas de valores y la resolución de los elementos numéricos incluidos en METAR y SPECI.
 
 • Las explicaciones de las abreviaturas pueden consultarse en los PANS-ABC (Doc. 8400).
 
-Plantillas Ejemplos el Capítulo 4 Tipo de informe (M) METAR, METAR COR, SPECI o SPECI COR METAR METAR COR SPECI Indicador de lugar (M) Indicador de lugar OACI (M) nnnn YUDO1 11 de Noviembre, 2022 1-AP3-26 Cuarta Edición
+Elementos especificados en Plantillas Ejemplos Contenido detallado el Capítulo 4 Tipo de informe (M) METAR, METAR COR, SPECI o SPECI COR METAR METAR COR SPECI Identificación del tipo de informe (M) Indicador de lugar (M) Indicador de lugar OACI (M) nnnn YUDO1 11 de Noviembre, 2022 1-AP3-26 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Elementos especificados en Contenido detallado Plantillas Ejemplos el Capítulo 4 nnnnnnZ 221630Z Identificador de informe automático o perdido (C) AUTO o NIL AUTO NIL FIN DEL METAR SI FALTA EL INFORME Dirección del viento (M) nnn VRB 24004MPS VRB01MPS (24008KT) (VRB02KT) 19006MPS (19012KT) 00000MPS (00000KT) 140P149MPS (140P99KT) G[P]nn[n] Variaciones significativas de la velocidad (C)3 Unidades de medición (M) MPS (o KT) 12003G09MPS (12006G18KT) 24008G14MPS (24016G28KT) nnnVnnn — Visibilidad (M) Visibilidad reinante o mínima (M)5 nnnn CAVOK nnnn[N] o nnnn[NE] o nnnn[E] o nnnn[SE] o nnnn[S] o nnnn[SW] o nnnn[W] o nnnn[NW] Nombre del elemento (M) R R32/0400 R12R/1700 R10/M0050 R14L/P2000 Alcance visual en la pista (M) [P o M]nnnn R16L/0650 R16C/0500 R16R/0450 R17L/0450 Tendencia pasada a alcance visual en la pista (C)8 U, D o N R12/1100U R26/0550N R20/0800D R12/0700 Intensidad o proximidad del tiempo presente (C)10
+Elementos especificados en Contenido detallado Plantillas Ejemplos el Capítulo 4 nnnnnnZ 221630Z Hora de la observación (M) Día y hora real de la observación en UTC (M) Identificador de informe automático o perdido (C) AUTO o NIL AUTO NIL Identificación de un informe automático o perdido (C)2 FIN DEL METAR SI FALTA EL INFORME Dirección del viento (M) nnn VRB 24004MPS VRB01MPS (24008KT) (VRB02KT) 19006MPS (19012KT) 00000MPS (00000KT) 140P149MPS (140P99KT) Viento en la superficie (M) Velocidad del viento (M) [P]nn[n] G[P]nn[n] Variaciones significativas de la velocidad (C)3 Unidades de medición (M) MPS (o KT) 12003G09MPS (12006G18KT) 24008G14MPS (24016G28KT) nnnVnnn — Variaciones direccionales significativas (C)4 02005MPS 350V070 (02010KT 350V070) Visibilidad (M) Visibilidad reinante o mínima (M)5 nnnn CAVOK 0350 CAVOK 7000 9999 0800 nnnn[N] o nnnn[NE] o nnnn[E] o nnnn[SE] o nnnn[S] o nnnn[SW] o nnnn[W] o nnnn[NW] Visibilidad mínima y dirección de la visibilidad mínima (C)6 2000 1200NW 6000 2800E 6000 2800 Nombre del elemento (M) R R32/0400 R12R/1700 R10/M0050 R14L/P2000 Alcance visual en la pista (C)7 Pista (M) nn[L]/o nn[C]/o nn[R]/ Alcance visual en la pista (M) [P o M]nnnn R16L/0650 R16C/0500 R16R/0450 R17L/0450 Tendencia pasada a alcance visual en la pista (C)8 U, D o N R12/1100U R26/0550N R20/0800D R12/0700 Intensidad o proximidad del tiempo presente (C)10
 
-– o + — VC 11 de Noviembre, 2022 1-AP3-27 Cuarta Edición
+– o + — VC Tiempo presente (C)2,9 11 de Noviembre, 2022 1-AP3-27 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
@@ -3581,13 +3743,17 @@ Elementos especificados en Contenido detallado Plantillas el Capítulo 4 Caracte
 
 1. DU o HZ o FU o VA o SQ
 
-2. P O o TS o BCFG o BLDU o BLSA o BLSN o DRDU o DRSA o DRSN o FZFG o MIFG o PRFG o //12 Nubes (M)14 Cantidad de nubes y altura de la base de las nubes o visibilidad vertical (M) FEWnnn o SCTnnn o BKNnnn o OVCnnn o FEW///12 o SCT///12 o BKN///12 o OVC///12 o ///nnn12 o //////12 VVnnn o VV///12 VV005 VV/// NSC o NCD12 FEW015 OVC030 NSC ///015 SCT010 OVC020 BKN/// — BKN009TCU NCD SCT008 BKN025CB //////CB Temperaturas del aire y del punto de rocío (M) Temperatura del aire y del punto de rocío (M) [M]nn/[M]nn 17/10 02/M08 M01/M10 Valores de la presión Nombre del elemento (M) Q Q0995 (M) Q1009 Q1022 QNH (M) nnnn Q0987 Información Tiempo reciente (C)2, 9 RERASN o REFZDZ o REFZRA o REDZ o RE[SH]RA o REFZRA suplementaria (C) RE[SH]SN o RESG o RESHGR o RESHGS o REBLSN o RETSRA RESS o REDS o RETSRA o RETSSN o RETSGR o RETSGS o RETS o REFC o REVA o REPL o REUP12 o REFZUP12 o RETSUP12 o RESHUP12 Cizalladura del viento (C)2 WS Rnn[L] o WS Rnn[C] o WS Rnn[R] o WS ALL RWY WS R03 WS ALL RWY WS R18C Temperatura de la superficie del mar y estado del mar o altura significativa de las olas (C)15 W[M]nn/Sn o W[M]nn/Hn[n][n] W15/S2 W12/H75 Estado de la R nn[L]/ o Rnn[C]/ o Rnn[R]/ R/SNOCLO R99/421594 11 de Noviembre, 2022 1-AP3-28 Cuarta Edición
+2. P O o TS o BCFG o BLDU o BLSA o BLSN o DRDU o DRSA o DRSN o FZFG o MIFG o PRFG o //12 Nubes (M)14 Cantidad de nubes y altura de la base de las nubes o visibilidad vertical (M) FEWnnn o SCTnnn o BKNnnn o OVCnnn o FEW///12 o SCT///12 o BKN///12 o OVC///12 o ///nnn12 o //////12 VVnnn o VV///12 RA HZ +TSRA FG +DZ VA –SN MIFG +TSRASN –SNRA DZ FG +SHSN BLSN UP FZUP TSUP FZUP // VV005 VV/// NSC o NCD12 FEW015 OVC030 NSC ///015 SCT010 OVC020 BKN/// — BKN009TCU NCD Tipo de nubes (C)2 CB o TCU o ///12 SCT008 BKN025CB //////CB Temperaturas del aire y del punto de rocío (M) Temperatura del aire y del punto de rocío (M) BKN025/// [M]nn/[M]nn 17/10 02/M08 M01/M10 Valores de la presión Nombre del elemento (M) Q Q0995 (M) Q1009 Q1022 QNH (M) nnnn Q0987 Información Tiempo reciente (C)2, 9 RERASN o REFZDZ o REFZRA o REDZ o RE[SH]RA o REFZRA suplementaria (C) RE[SH]SN o RESG o RESHGR o RESHGS o REBLSN o RETSRA RESS o REDS o RETSRA o RETSSN o RETSGR o RETSGS o RETS o REFC o REVA o REPL o REUP12 o REFZUP12 o RETSUP12 o RESHUP12 Cizalladura del viento (C)2 WS Rnn[L] o WS Rnn[C] o WS Rnn[R] o WS ALL RWY WS R03 WS ALL RWY WS R18C Temperatura de la superficie del mar y estado del mar o altura significativa de las olas (C)15 W[M]nn/Sn o W[M]nn/Hn[n][n] W15/S2 W12/H75 Estado de la R nn[L]/ o Rnn[C]/ o Rnn[R]/ R/SNOCLO R99/421594 Designador de la pista (M) R/SNOCLO R14L/CLRD// 11 de Noviembre, 2022 1-AP3-28 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Elementos especificados en Contenido detallado Plantillas el Capítulo 4 pista (C)16 Depósitos en la pista (M) Ejemplos n o / CLRD// Grado de contaminación de la pista (M) n o / Profundidad del depósito (M) nn o // Coeficiente de rozamiento o acción de frenado (M) nn o // Pronóstico tipo tendencia (O)17 Indicador de cambio (M)18 NOSIG BECMG o TEMPO NOSIG BECMG FEW020 BECMG FM1030 TL1130 CAVOK Viento (C)2 nnn[P]nn[n][G[P]nn[n]]MPS (o nnn[P]nn[G[P]nn]KT) BECMG TL1700 0800 FG Visibilidad reinante (C)2 nnnn CAVOK
+Elementos especificados en Contenido detallado Plantillas el Capítulo 4 pista (C)16 Ejemplos n o / CLRD// Depósitos en la pista (M) Grado de contaminación de la pista (M) n o / Profundidad del depósito (M) nn o // Coeficiente de rozamiento o acción de frenado (M) nn o // Pronóstico tipo tendencia (O)17 Indicador de cambio (M)18 NOSIG BECMG o TEMPO NOSIG BECMG FEW020 Período de cambio (C)2 FMnnnn y/o TLnnnn o ATnnnn TEMPO 25018G25MPS (TEMPO 25036G50KT) BECMG FM1030 TL1130 CAVOK Viento (C)2 nnn[P]nn[n][G[P]nn[n]]MPS (o nnn[P]nn[G[P]nn]KT) BECMG TL1700 0800 FG Visibilidad reinante (C)2 nnnn CAVOK Fenómeno meteorológico: intensidad (C)10 BECMG AT1800 9000 NSW
 
-– o + — N S W Cantidad de nubes y altura de la base de las nubes o visibilidad vertical (C)2, 14 FEWnnn o SCTnnn o BKNnnn o OVCnnn TEMPO FM0330 TL0430 FZRA TEMPO TL1200 0600 BECMG AT1200 8000 NSW NSC BECMG AT1130 OVC010 TEMPO TL1530 +SHRA BKN012CB VVnnn o VV/// N S C Tipo de nubes (C)2, 14 CB o TCU — Notas
+– o + — N S W Fenómeno meteorológico: características y tipo (C)2, 9,11 DZ o RA o SN
+
+3. S G o PL o DS o SS o FZDZ o FZRA
+
+4. S HGR o SHGS o SHRA o SHSN o TSGR o TSGS o TSRA o TSSN Cantidad de nubes y altura de la base de las nubes o visibilidad vertical (C)2, 14 FEWnnn o SCTnnn o BKNnnn o OVCnnn BECMG FM1900 0500 +SNRA BECMG FM1100 SN TEMPO FM1130 BLSN FG o BR o SA o DU o HZ o FU o VA o SQ o PO o FC o TS o BCFG o BLDU o BLSA o BLSN o DRDU o DRSA o DRSN o FZFG o MIFG o PRFG TEMPO FM0330 TL0430 FZRA TEMPO TL1200 0600 BECMG AT1200 8000 NSW NSC BECMG AT1130 OVC010 TEMPO TL1530 +SHRA BKN012CB VVnnn o VV/// N S C Tipo de nubes (C)2, 14 CB o TCU — Notas
 
 1. Lugar ficticio.
 
@@ -3631,7 +3797,11 @@ SECCIÓN 1 RAC - 03
 
 Tabla A3-2. Plantilla para METAR y SPECI (aplicable a partir del 4 de noviembre de 2021) Clave: M = inclusión obligatoria, parte de cada mensaje;
 
-C = inclusión condicional, dependiendo de las condiciones meteorológicas o del método 11 de Noviembre, 2022 1-AP3-30 Cuarta Edición
+C = inclusión condicional, dependiendo de las condiciones meteorológicas o del método de observación;
+
+O = inclusión facultativa.
+
+11 de Noviembre, 2022 1-AP3-30 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
@@ -3639,27 +3809,27 @@ En la Tabla A3-5 de este apéndice se indican las gamas de valores y la resoluci
 
 Las explicaciones de las abreviaturas pueden consultarse en los PANS-ABC (Doc 8400).
 
-Contenido detallado Plantillas el Capítulo 4 Ejemplos Tipo de informe (M) METAR, METAR COR, SPECI o SPECI COR METAR METAR COR SPECI Indicador de lugar (M) Indicador de lugar OACI (M) nnnn YUDO1 nnnnnnZ 221630Z Identificador de informe automático o perdido (C) AUTO o NIL AUTO NIL FIN DEL METAR SI FALTA EL INFORME Dirección del viento (M) nnn o ///12 VRB 24004MPS VRB01MPS ///10MPS (24008KT) (VRB02KT) 19006MPS (19012KT) 00000MPS (00000KT) 140P49MPS (140P99KT) 240//KT /////KT Velocidad del viento (M) [P]nn[n] o ///12 Variaciones significativas de la velocidad (C)3 G[P]nn[n] 12003G09MPS (12006G18KT) 24008G14MPS (24016G28KT) Variaciones direccionales significativas (C)4 nnnVnnn — 02005MPS 350V070 (02010KT 350V070) 0350 //// CAVOK 7000 9999 0800 Visibilidad (M) Visibilidad reinante o mínima (M)5 Nnnn o ///12 CAVOK nnnn[N] o nnnn[NE] o nnnn[E] o nnnn[SE] o nnnn[S] o nnnn[SW] o nnnn[W] o nnnn[NW] Nombre del elemento (M) R R32/0400 R12R/1700 R10/M0050 R14L/P2000 Alcance visual en la pista (M) [P o M]nnnn o ///12 R16L/0650 R16C/0500 R16L///// R10///// R16R/0450 R17L/0450 Tendencia pasada a alcance visual en la pista (C)8 U, D o N R12/1100U R26/0550N R20/0800D R12/0700
+Contenido detallado Plantillas Elementos especificados en el Capítulo 4 Ejemplos Tipo de informe (M) METAR, METAR COR, SPECI o SPECI COR METAR METAR COR SPECI Identificación del tipo de informe (M) Indicador de lugar (M) Indicador de lugar OACI (M) nnnn YUDO1 nnnnnnZ 221630Z Hora de la observación (M) Día y hora real de la observación en UTC (M) Identificador de informe automático o perdido (C) AUTO o NIL AUTO NIL Identificación de un informe automático o perdido (C)2 FIN DEL METAR SI FALTA EL INFORME Dirección del viento (M) nnn o ///12 VRB 24004MPS VRB01MPS ///10MPS (24008KT) (VRB02KT) 19006MPS (19012KT) 00000MPS (00000KT) 140P49MPS (140P99KT) Viento en la superficie (M) 240//KT /////KT Velocidad del viento (M) [P]nn[n] o ///12 Variaciones significativas de la velocidad (C)3 G[P]nn[n] 12003G09MPS (12006G18KT) 24008G14MPS (24016G28KT) Unidades de medición (M) MPS (o KT) Variaciones direccionales significativas (C)4 nnnVnnn — 02005MPS 350V070 (02010KT 350V070) 0350 //// CAVOK 7000 9999 0800 Visibilidad (M) Visibilidad reinante o mínima (M)5 Nnnn o ///12 CAVOK nnnn[N] o nnnn[NE] o nnnn[E] o nnnn[SE] o nnnn[S] o nnnn[SW] o nnnn[W] o nnnn[NW] Visibilidad mínima y dirección de la visibilidad mínima (C)6 2000 1200NW 6000 2800E 6000 2800 Nombre del elemento (M) R R32/0400 R12R/1700 R10/M0050 R14L/P2000 Alcance visual en la pista (C)7 Pista (M) nn[L]/o nn[C]/o nn[R]/ Alcance visual en la pista (M) [P o M]nnnn o ///12 R16L/0650 R16C/0500 R16L///// R10///// R16R/0450 R17L/0450 Tendencia pasada a alcance visual en la pista (C)8 U, D o N R12/1100U R26/0550N R20/0800D R12/0700
 
-– o + — VC 11 de Noviembre, 2022 1-AP3-31 Cuarta Edición
+– o + — VC Intensidad o proximidad del tiempo presente (C)10 Tiempo presente (C)2,9 11 de Noviembre, 2022 1-AP3-31 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Plantillas el Capítulo 4 Características y tipo del tiempo presente (M)11 DZ o RA o SN o SG o PL o DS o SS o FZDZ o FZRA o FZUP12 o FC13 o SHGR o SHGS o SHRA o SHSN o SHUP12 o TSGR o TSGS o TSRA o TSSN o TSUP12 o UP12 VCFG VCSH VCTS VCBLSA FG o PO o FC o DS o SS o TS o SH o BLSN o BLSA o BLDU o VA FG o BR o SA
+Plantillas Contenido detallado Elementos especificados en el Capítulo 4 Características y tipo del tiempo presente (M)11 DZ o RA o SN o SG o PL o DS o SS o FZDZ o FZRA o FZUP12 o FC13 o SHGR o SHGS o SHRA o SHSN o SHUP12 o TSGR o TSGS o TSRA o TSSN o TSUP12 o UP12 Ejemplos VCFG VCSH VCTS VCBLSA FG o PO o FC o DS o SS o TS o SH o BLSN o BLSA o BLDU o VA FG o BR o SA
 
 5. DU o HZ o FU o VA o SQ
 
-6. P O o TS o BCFG o BLDU o BLSA o BLSN o DRDU o DRSA o DRSN o FZFG o MIFG o PRFG o //12 Nubes (M)14 Cantidad de nubes y altura de la base de las nubes o visibilidad vertical (M) VVnnn o VV///12 FEWnnn o SCTnnn o BKNnnn o OVCnnn o FEW///12 o SCT///12 o BKN///12 o OVC///12 o ///nnn12 o //////12,19 VV005 VV/// NSC o NCD12 FEW015 OVC030 NSC ///015 SCT010 OVC020 BKN/// — BKN009TCU NCD SCT008 BKN025CB //////CB Temperaturas del aire y del punto de rocío (M) ///////// BKN///TCU [M]nn/[M]nn o ///[M]nn12 o [M]nn///12 o /////12 17/10 ///10 17/// 02/M08 M01/M10 Valores de la presión Nombre del elemento (M) Q Q0995 (M) Q1009 Q1022 QNH (M) nnnn o ///12 Q0987 Información suplementaria (C) Tiempo reciente (C)2, 9 RERASN o REFZDZ o REFZRA o REDZ o RE[SH]RA o RE[SH]SN o RESG o RESHGR o RESHGS o REBLSN o RESS o REDS o RETSRA o RETSSN o RETSGR o RETSGS o RETS o REFC o REVA o REPL o REUP12 o REFZUP12 o RETSUP12 o RESHUP12 o RE//12 Cizalladura del viento (C)2 WS Rnn[L] o WS Rnn[C] o WS Rnn[R] o WS ALL RWY WS R03 WS ALL RWY WS R18C 11 de Noviembre, 2022 1-AP3-32 Cuarta Edición
+6. P O o TS o BCFG o BLDU o BLSA o BLSN o DRDU o DRSA o DRSN o FZFG o MIFG o PRFG o //12 Nubes (M)14 Cantidad de nubes y altura de la base de las nubes o visibilidad vertical (M) VVnnn o VV///12 FEWnnn o SCTnnn o BKNnnn o OVCnnn o FEW///12 o SCT///12 o BKN///12 o OVC///12 o ///nnn12 o //////12,19 RA HZ +TSRA FG +DZ VA –SN MIFG +TSRASN –SNRA DZ FG +SHSN BLSN UP FZUP TSUP FZUP // VV005 VV/// NSC o NCD12 FEW015 OVC030 NSC ///015 SCT010 OVC020 BKN/// — BKN009TCU NCD Tipo de nubes (C)2 CB o TCU o ///12 SCT008 BKN025CB //////CB Temperaturas del aire y del punto de rocío (M) BKN025/// ///////// BKN///TCU [M]nn/[M]nn o ///[M]nn12 o [M]nn///12 o /////12 17/10 ///10 17/// 02/M08 M01/M10 Temperatura del aire y del punto de rocío (M) ///// Valores de la presión Nombre del elemento (M) Q Q0995 (M) Q1009 Q1022 QNH (M) nnnn o ///12 Q0987 Información suplementaria (C) Tiempo reciente (C)2, 9 RERASN o REFZDZ o REFZRA o REDZ o RE[SH]RA o RE[SH]SN o RESG o RESHGR o RESHGS o REBLSN o RESS o REDS o RETSRA o RETSSN o RETSGR o RETSGS o RETS o REFC o REVA o REPL o REUP12 o REFZUP12 o RETSUP12 o RESHUP12 o RE//12 REFZRA RETSRA Cizalladura del viento (C)2 WS Rnn[L] o WS Rnn[C] o WS Rnn[R] o WS ALL RWY WS R03 WS ALL RWY WS R18C 11 de Noviembre, 2022 1-AP3-32 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Contenido detallado Plantillas Elementos especificados en el Capítulo 4 Temperatura de la superficie del mar y estado del mar o altura significativa de las olas (C)15 Ejemplos W15/S2 W12/H75 W///S3 WM01/S/ W///H104 W17/H/// W///H/// W///S/ W[M]nn/Sn o W///Sn o W[M]nn/S/ o W[M]nn/Hn[n][n] o W///Hn[n][n] o W[M]nn/H/// Pronóstico tipo tendencia (O)16 Indicador de cambio (M)17 NOSIG BECMG o TEMPO NOSIG BECMG FEW020 BECMG FM1030 TL1130 CAVOK Viento (C)2 nnn[P]nn[n][G[P]nn[n]]MPS (o nnn[P]nn[G[P]nn]KT) BECMG TL1700 0800 FG Visibilidad reinante (C)2 nnnn CAVOK BECMG AT1800 9000 NSW Fenómeno meteorológico: intensidad (C)10
+Contenido detallado Plantillas Elementos especificados en el Capítulo 4 Temperatura de la superficie del mar y estado del mar o altura significativa de las olas (C)15 Ejemplos W15/S2 W12/H75 W///S3 WM01/S/ W///H104 W17/H/// W///H/// W///S/ W[M]nn/Sn o W///Sn o W[M]nn/S/ o W[M]nn/Hn[n][n] o W///Hn[n][n] o W[M]nn/H/// Pronóstico tipo tendencia (O)16 Indicador de cambio (M)17 NOSIG BECMG o TEMPO NOSIG BECMG FEW020 Período de cambio (C)2 FMnnnn y/o TLnnnn o ATnnnn TEMPO 25018G25MPS (TEMPO 25036G50KT) BECMG FM1030 TL1130 CAVOK Viento (C)2 nnn[P]nn[n][G[P]nn[n]]MPS (o nnn[P]nn[G[P]nn]KT) BECMG TL1700 0800 FG Visibilidad reinante (C)2 nnnn CAVOK BECMG AT1800 9000 NSW Fenómeno meteorológico: intensidad (C)10
 
-– o + — N S W DZ o RA o SN
+– o + — N S W Fenómeno meteorológico: características y tipo (C)2, 9,11 BECMG FM1900 0500 +SNRA BECMG FM1100 SN TEMPO FM1130 BLSN DZ o RA o SN
 
 7. S G o PL o DS o SS o FZDZ o FZRA
 
-8. S HGR o SHGS o SHRA o SHSN o TSGR o TSGS o TSRA o TSSN FEWnnn o SCTnnn o BKNnnn o OVCnnn VVnnn o VV/// N S C Tipo de nubes (C)2, 14 CB o TCU — Notas
+8. S HGR o SHGS o SHRA o SHSN o TSGR o TSGS o TSRA o TSSN Cantidad de nubes y altura de la base de las nubes o visibilidad vertical (C)2, 14 FEWnnn o SCTnnn o BKNnnn o OVCnnn FG o BR o SA o DU o HZ o FU o VA o SQ o PO o FC o TS o BCFG o BLDU o BLSA o BLSN o DRDU o DRSA o DRSN o FZFG o MIFG o PRFG TEMPO FM0330 TL0430 FZRA TEMPO TL1200 0600 BECMG AT1200 8000 NSW NSC BECMG AT1130 OVC010 TEMPO TL1530 +SHRA BKN012CB VVnnn o VV/// N S C Tipo de nubes (C)2, 14 CB o TCU — Notas
 
 1. Lugar ficticio.
 
@@ -3739,7 +3909,9 @@ M 90 – 3 000 30 FT
 
 0 – 250** 50 FT 300 – 10 000 100 °C
 
-−80 – +60 1 de
+−80 – +60 1 Temperatura del aire;
+
+Temperatura del punto rocío: de
 
 QNH; QFE: hPa 0500 – 1 100 1 * No existe un requisito aeronáutico para notificar velocidades del viento en la superficie de 50 m/s (100 kt) o más; sin embargo, se han tomado medidas para notificar velocidades del viento de hasta 99 m/s (199 kt) para fines no aeronáuticos, si es necesario.
 
@@ -3749,7 +3921,7 @@ QNH; QFE: hPa 0500 – 1 100 1 * No existe un requisito aeronáutico para notifi
 
 SECCIÓN 1 RAC - 03
 
-Tabla A3-5. Intervalos de valores y resoluciones de los elementos numéricos Incluidos en METAR y SPECI Elementos especificados en el Capítulo 4 Intervalo de Pista:
+Tabla A3-5. Intervalos de valores y resoluciones de los elementos numéricos Incluidos en METAR y SPECI Elementos especificados en el Capítulo 4 Intervalo de Resolución valores Pista:
 
 (ninguna unidad) 01 – 36 1 Dirección del viento: verdadera 000 – 360 10 Velocidad del viento:
 
@@ -3771,7 +3943,7 @@ M M M
 
 Temperatura del punto de rocío:
 
-C –80 – +60
+C –80 – +60 1
 
 QNH: hPa 0850 – 1 100 1 Temperatura de la superficie del mar:
 
@@ -3779,7 +3951,7 @@ C –10 – +40 1 Estado del mar:
 
 (ninguna unidad) 0 – 9 1 Altura significativa de las olas:
 
-M 0 – 999 0,1 Designador de la pista: (ninguna unidad) 01 – 36; 88; 99 1 Depósitos en la pista: (ninguna unidad) 0 – 9 1 Grado de contaminación de la pista: (ninguna unidad) 1; 2; 5; 9 Profundidad del depósito:(ninguna unidad) 00 – 90; 92 – 99 1 Coeficiente de rozamiento/ eficacia de frenado: (ninguna unidad) 00 – 95; 99 * No existe un requisito aeronáutico para notificar velocidades del viento de 50 m/s (100 kt) o más; sin embargo, se han tomado medidas para notificar velocidades del viento de hasta 99 m/s (199 kt) para fines no aeronáuticos, si es necesario.
+M 0 – 999 0,1 Designador de la pista: (ninguna unidad) 01 – 36; 88; 99 1 Estado de la pista [Hasta el 4 de noviembre de 2020] Depósitos en la pista: (ninguna unidad) 0 – 9 1 Grado de contaminación de la pista: (ninguna unidad) 1; 2; 5; 9 — Profundidad del depósito:(ninguna unidad) 00 – 90; 92 – 99 1 Coeficiente de rozamiento/ eficacia de frenado: (ninguna unidad) 00 – 95; 99 1 * No existe un requisito aeronáutico para notificar velocidades del viento de 50 m/s (100 kt) o más; sin embargo, se han tomado medidas para notificar velocidades del viento de hasta 99 m/s (199 kt) para fines no aeronáuticos, si es necesario.
 
 11 de Noviembre, 2022 1-AP3-37 Cuarta Edición
 
@@ -3959,7 +4131,7 @@ SECCIÓN 1 RAC - 03
 
 (iv) Cuando se requiera la difusión suplementaria de Aero notificaciones para satisfacer necesidades aeronáuticas o meteorológicas especiales, tal difusión debe ser objeto de arreglos entre las autoridades meteorológicas interesadas y hacerse según lo convenido entre las mismas.
 
-El intercambio de Aero notificaciones se hará en la forma en que se reciban.
+(4) Formato de las Aero notificaciones El intercambio de Aero notificaciones se hará en la forma en que se reciban.
 
 (d) DISPOSICIONES ESPECÍFICAS RELATIVAS A LA NOTIFICACIÓN DE CIZALLADURA DEL VIENTO Y CENIZAS VOLCÁNICAS.
 
@@ -3987,7 +4159,9 @@ SECCIÓN 1 RAC - 03
 
 C = inclusión condicional; se incluye siempre que esté disponible.
 
-Nota. — Mensaje a instancia del piloto al mando. En la actualidad solamente la condición “SEV TURB” Elementos especificados en el Capítulo 5 Contenido detallado Plantillas Ejemplos Designador de tipo de mensaje (M) Tipo de aeronotificación (M) ARS ARS Identificación de aeronave (M) Distintivo de llamada radiotelefónica de aeronave (M) nnnnnn VA812 BLOQUE DE DATOS 1 Latitud (M) Latitud en grados y minutos (M) Nnnnn o Snnnn S4506 Longitud (M) Longitud en grados y minutos (M) Wnnnnn o Ennnnn E01056 Nivel (M) Nivel de vuelo (M) FLnnn o FLnnn a FLnnn FL330 FL280 a FL310 Hora (M) Hora de acaecimiento en horas y minutos (M) OBS AT nnnnZ OBS AT 1216Z BLOQUE DE DATOS 2 Dirección del viento (M) Dirección del viento en grados geográficos (M) nnn/ 262/ Velocidad del viento (M) Dirección del viento en metros por segundo (o nudos) (M) nnnMPS (o nnnKT ) 40 MPS (080KT) Bandera de calidad del viento (M) Bandera de calidad del viento (M) n 1 Temperatura del aire (M) Temperatura del aire en décimas de grados C (M) T[M]nnn T127 TM455 Turbulencia (C) Turbulencia en centésimas de m2/3 s-1 y hora de acaecimiento del valor máximo ( C)1 EDRnnn/nn EDR064/08 Humedad (C) Humedad relativa en porcentaje (C) RHnnn RH054 BLOQUE DE DATOS 3 Condición que insta a expedir una aeronotificación especial (M) Notas. — SEV TURB [EDRnnn]2 o SEV TURB EDR076 VA CLD FL050/100 SEV ICE o SEV MTW o TS GR3 o TS3 o HVY DS4 o HVY SS4 o VA CLD [FLnnn/nnn] o VA 5 [MT nnnnnnnnnnnnnnnnnnnn] o MOD TURB [EDRnnn]2 o MOD ICE
+Nota. — Mensaje a instancia del piloto al mando. En la actualidad solamente la condición “SEV TURB” puede estar automatizada véase AP4 ((b),(iii)).
+
+Elementos especificados en el Capítulo 5 Contenido detallado Plantillas Ejemplos Designador de tipo de mensaje (M) Tipo de aeronotificación (M) ARS ARS Identificación de aeronave (M) Distintivo de llamada radiotelefónica de aeronave (M) nnnnnn VA812 BLOQUE DE DATOS 1 Latitud (M) Latitud en grados y minutos (M) Nnnnn o Snnnn S4506 Longitud (M) Longitud en grados y minutos (M) Wnnnnn o Ennnnn E01056 Nivel (M) Nivel de vuelo (M) FLnnn o FLnnn a FLnnn FL330 FL280 a FL310 Hora (M) Hora de acaecimiento en horas y minutos (M) OBS AT nnnnZ OBS AT 1216Z BLOQUE DE DATOS 2 Dirección del viento (M) Dirección del viento en grados geográficos (M) nnn/ 262/ Velocidad del viento (M) Dirección del viento en metros por segundo (o nudos) (M) nnnMPS (o nnnKT ) 40 MPS (080KT) Bandera de calidad del viento (M) Bandera de calidad del viento (M) n 1 Temperatura del aire (M) Temperatura del aire en décimas de grados C (M) T[M]nnn T127 TM455 Turbulencia (C) Turbulencia en centésimas de m2/3 s-1 y hora de acaecimiento del valor máximo ( C)1 EDRnnn/nn EDR064/08 Humedad (C) Humedad relativa en porcentaje (C) RHnnn RH054 BLOQUE DE DATOS 3 Condición que insta a expedir una aeronotificación especial (M) Notas. — SEV TURB [EDRnnn]2 o SEV TURB EDR076 VA CLD FL050/100 SEV ICE o SEV MTW o TS GR3 o TS3 o HVY DS4 o HVY SS4 o VA CLD [FLnnn/nnn] o VA 5 [MT nnnnnnnnnnnnnnnnnnnn] o MOD TURB [EDRnnn]2 o MOD ICE
 
 1. La hora de acaecimiento que ha de notificarse de conformidad con la Tabla A4-2.
 
@@ -4015,9 +4189,13 @@ Intervalo de valores Dirección del viento:
 
 MPS
 
-00 – 125 1 KT 00 – 250 1 (índice)* 0 – 1 1 Temperatura del aire:
+00 – 125 1 KT 00 – 250 1 (índice)* 0 – 1 1 Bandera de calidad del viento:
 
-°C −80 – +60 0,1 Turbulencia: aeronotificación ordinaria: m2/3 s-1 0 – 2 0,01 (hora de acaecimiento)* 0 – 15 1 m2/3 s-1 0 – 2 0,01 Humedad: % 0 – 100 1 * Sin dimensiones 11 de Noviembre, 2022 1-AP4-8 Cuarta Edición
+Temperatura del aire:
+
+°C −80 – +60 0,1 Turbulencia: aeronotificación ordinaria: m2/3 s-1 0 – 2 0,01 (hora de acaecimiento)* 0 – 15 1 m2/3 s-1 0 – 2 0,01 Turbulencia: aeronotificación especial:
+
+Humedad: % 0 – 100 1 * Sin dimensiones 11 de Noviembre, 2022 1-AP4-8 Cuarta Edición
 
 SECCIÓN 1 RAC - 03 APÉNDICE 5.
 
@@ -4033,9 +4211,9 @@ ESPECIFICACIONES TÉCNICAS RELATIVAS A PRONÓSTICOS
 
 • La forma de clave TAF figura en el Manual de claves (OMM núm. 306), Volumen I.1, Parte A — Claves alfanuméricas.
 
-(ii) Hasta el 4 de noviembre de 2020, los TAF deben difundirse en forma digital, además de su difusión
+(ii) Hasta el 4 de noviembre de 2020, los TAF deben difundirse en forma digital, además de su difusión de acuerdo con (i).
 
-(iii) A partir del 5 de noviembre de 2020, los TAF se difundirán en formato IWXXM GML, además de su
+(iii) A partir del 5 de noviembre de 2020, los TAF se difundirán en formato IWXXM GML, además de su difusión de acuerdo con (i).
 
 • En el Manual de Códigos (núm. 306 de la OMM), Volumen 1.3, Parte D – Representación derivada de modelos de datos, figuran especificaciones técnicas para el IWXXM. En el Manual de la OACI sobre el Modelo de intercambio de información meteorológica (IWXXM) (Doc 10003), figura orientación acerca de la aplicación del IWXXM.
 
@@ -4067,6 +4245,8 @@ Si se prevé que ocurran en el aeródromo, se pronosticarán uno o más, hasta u
 
 3. Precipitación moderada o fuerte (incluyendo chubascos)
 
+4. Ventisca baja de polvo, arena o nieve
+
 5. Ventisca alta de polvo, arena o nieve
 
 6. Tempestad de polvo
@@ -4089,13 +4269,15 @@ La cantidad de nubes debe pronosticarse mediante las abreviaturas “FEW”, “
 
 SECCIÓN 1 RAC - 03 pronosticarse en la forma “VV” seguida del valor pronosticado de la visibilidad vertical. Si se pronosticaran diversas capas o masas de nubes, debe incluirse su cantidad y altura en el orden siguiente:
 
-(A) La capa o masa más baja cualquiera que sea la cantidad de nubes, debiendo pronosticarse como
+(A) La capa o masa más baja cualquiera que sea la cantidad de nubes, debiendo pronosticarse como FEW, SCT, BKN u OVC, según corresponda;
 
 (B) La próxima capa o masa inmediatamente superior que cubra más de 2/8, debiendo pronosticarse como SCT, BKN u OVC, según corresponda;
 
-(C) La próxima capa inmediatamente superior que cubra más de 4/8, debiendo pronosticarse como
+(C) La próxima capa inmediatamente superior que cubra más de 4/8, debiendo pronosticarse como BKN u OVC, según corresponda; y
 
-(D) Las nubes cumulonimbos y/o las nubes cúmulos en forma de torre, si no están ya indicados en (A) La información sobre nubes debe limitarse a las que sean de importancia para las operaciones; cuando no se pronostiquen nubes de esta índole y no resulte apropiada la abreviatura “CAVOK”, debe utilizarse la abreviatura “NSC”.
+(D) Las nubes cumulonimbos y/o las nubes cúmulos en forma de torre, si no están ya indicados en (A) a (C).
+
+La información sobre nubes debe limitarse a las que sean de importancia para las operaciones; cuando no se pronostiquen nubes de esta índole y no resulte apropiada la abreviatura “CAVOK”, debe utilizarse la abreviatura “NSC”.
 
 (v) Temperatura:
 
@@ -4139,19 +4321,27 @@ SECCIÓN 1 RAC - 03
 
 (E) Si se pronostica que la visibilidad mejora y cambia a, o pasa por uno o más de los siguientes valores o si se pronostica que la visibilidad empeora y pasa por uno o más de los siguientes valores:
 
-(2) 5 000 m cuando un número importante de vuelos se realizan de conformidad con las reglas de
+(1) 150, 350, 600, 800, 1 500 o 3 000 m; o
 
-(F) Cuando se pronostique cualquiera de los siguientes fenómenos meteorológicos o una combinación (2) Ventisca alta de polvo, arena o nieve (3) Turbonada (4) Nubes de embudo (tornado o tromba marina);
+(2) 5 000 m cuando un número importante de vuelos se realizan de conformidad con las reglas de vuelo visual;
+
+(F) Cuando se pronostique cualquiera de los siguientes fenómenos meteorológicos o una combinación de los mismos para el principio o el fin:
+
+(1) Ventisca baja de polvo, arena o nieve (2) Ventisca alta de polvo, arena o nieve (3) Turbonada (4) Nubes de embudo (tornado o tromba marina);
 
 (G) Si se pronostica que la altura de la base de la capa o de la masa de nubes más baja de extensión BKN u OVC se levanta y cambia a, o pasa por uno o más de los siguientes valores, o si se pronostica que la altura de la base de la capa o de la masa de nubes más baja de extensión BKN u OVC trasciende y pasa por uno o más de los siguientes valores:
 
 (1) 30, 60, 150 o 300 m (100, 200, 500 o 1 000 ft); o
 
-(2) 450 m (1 500 ft) si un número importante de vuelos se realizan de conformidad con las reglas de 11 de Noviembre, 2022 1-AP5-4 Cuarta Edición
+(2) 450 m (1 500 ft) si un número importante de vuelos se realizan de conformidad con las reglas de vuelo visual;
+
+11 de Noviembre, 2022 1-AP5-4 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-(H) Si se pronostica que la cantidad de una capa o masa de nubes por debajo de 450 m (1 500 ft)
+(H) Si se pronostica que la cantidad de una capa o masa de nubes por debajo de 450 m (1 500 ft) cambia en la forma siguiente:
+
+(1) De NSC, FEW o SCT a BKN u OVC; o
 
 (2) De BKN u OVC a NSC, FEW o SCT;
 
@@ -4179,7 +4369,7 @@ SECCIÓN 1 RAC - 03
 
 (5) Números de grupos de probabilidad y cambio (i) El número de grupos de probabilidad y cambio debería mantenerse al mínimo y normalmente debería ser inferior a cinco grupos.
 
-(i) Se difundirán los TAF y las enmiendas de los mismos a los bancos internacionales de datos OPMET y a los centros designados por acuerdo de navegación aérea para el funcionamiento del sistema de distribución por satélite del servicio fijo aeronáutico y los servicios basados en Internet, de conformidad con un acuerdo regional de navegación aérea.
+(6) Difusión de los TAF (i) Se difundirán los TAF y las enmiendas de los mismos a los bancos internacionales de datos OPMET y a los centros designados por acuerdo de navegación aérea para el funcionamiento del sistema de distribución por satélite del servicio fijo aeronáutico y los servicios basados en Internet, de conformidad con un acuerdo regional de navegación aérea.
 
 (b) CRITERIOS RELATIVOS A LOS PRONÓSTICOS DE TIPO TENDENCIA
 
@@ -4188,6 +4378,8 @@ SECCIÓN 1 RAC - 03
 En el Apéndice 3 figuran ejemplos de pronósticos de tipo tendencia.
 
 (2) Inclusión de elementos meteorológicos en los pronósticos de tipo tendencia.
+
+(i) Disposiciones generales.
 
 En los pronósticos de tipo tendencia se indicarán los cambios significativos respecto a uno o más de los elementos: viento en la superficie, visibilidad, condiciones meteorológicas y nubes. Se incluirán solamente aquellos elementos respecto a los cuales se prevé un cambio significativo. Sin embargo, en caso de cambios significativos de las nubes, se indicarán todos los grupos de nubes, incluidas las capas o masas de nubes que no se prevé que cambien. En el caso de un cambio significativo de la visibilidad, se indicará también el fenómeno causante de la reducción de la visibilidad. Cuando no se prevé que ocurra ningún cambio, esto se indicará mediante el término “NOSIG”.
 
@@ -4199,13 +4391,17 @@ SECCIÓN 1 RAC - 03
 
 En los pronósticos de tipo tendencia se indicarán los cambios del viento en la superficie que supongan:
 
-(A) Un cambio en la dirección media del viento de 60° o más, siendo la velocidad media de 5 m/s (10
+(A) Un cambio en la dirección media del viento de 60° o más, siendo la velocidad media de 5 m/s (10 kt) o más, antes o después del cambio;
 
 (B) Un cambio en la velocidad media del viento de 5 m/s (10 kt) o más; y
 
 (C) Cambios en el viento pasando por valores de importancia para las operaciones. La autoridad meteorológica debe establecer los valores límites en consulta con la autoridad ATS competente y con los explotadores interesados, teniendo en cuenta los cambios del viento que:
 
+(1) Requerirían un cambio en las pistas en uso; y
+
 (2) indicarían que los componentes de cola y transversal del viento en la pista cambiarán pasando por valores que representan los principales límites de utilización para las operaciones de aeronaves típicas que operan en el aeródromo.
+
+(iii) Visibilidad.
 
 Cuando se prevea que la visibilidad mejore o pase por uno o más de los siguientes valores, o cuando se prevea que la visibilidad empeore y pase por uno o más de los siguientes valores: 150, 350, 600, 800, 1 500 o 3 000 m, en los pronósticos de tipo tendencia se indicará el cambio. Cuando se efectúa un número significativo de vuelos de conformidad con las reglas de vuelo visual, el pronóstico indicará además los cambios que lleguen a, o pasen por 5 000 m.
 
@@ -4245,7 +4441,7 @@ SECCIÓN 1 RAC - 03
 
 (D) El cese previsto de esos fenómenos se indicará mediante la abreviatura “NSW”.
 
-Cuando se prevea que la altura de la base de una capa de nubes de extensión BKN u OVC aumente y cambie a, o pase por uno o más de los siguientes valores o cuando se prevea que la altura de la base de una capa de nubes de extensión BKN u OVC descienda y pase por uno o más de los siguientes valores:
+(v) Nubes Cuando se prevea que la altura de la base de una capa de nubes de extensión BKN u OVC aumente y cambie a, o pase por uno o más de los siguientes valores o cuando se prevea que la altura de la base de una capa de nubes de extensión BKN u OVC descienda y pase por uno o más de los siguientes valores:
 
 30, 60, 150, 300 y 450 m (100, 200, 500, 1 000 y 1 500 ft), en los pronósticos de tipo tendencia se indicarán los cambios. Cuando se prevea que la altura de la base de una capa de nubes descienda por debajo o suba por encima de 450 m (1 500 ft), en los pronósticos de tipo tendencia se indicarán también los cambios en la cantidad de nubes de FEW, o SCT aumentando a BKN u OVC, o cambios de BKN u OVC disminuyendo a FEW o SCT. Cuando no se pronostiquen nubes de importancia para las operaciones y no corresponda utilizar “CAVOK”, e utilizará la abreviatura “NSC”.
 
@@ -4303,6 +4499,8 @@ En el caso de que los fenómenos meteorológicos peligrosos para los vuelos a ba
 
 (A) los fenómenos que justifiquen la expedición de un mensaje SIGMET según se establece en el Apéndice 6 y que se prevea afectarán a los vuelos a poca altura; y (B) los elementos que figuran en los pronósticos de área para los vuelos a poca altura como se establece en la Tabla A5-3, a excepción de los elementos relativos a:
 
+(1) Vientos en altitud y temperaturas en altitud; y
+
 (2) QNH previsto.
 
 • En el Apéndice 6 figura orientación sobre el uso de los términos “ISOL”, “OCNL” y “FRQ” en referencia a las nubes cumulonimbus y cumulus en forma de torre y a las tormentas.
@@ -4325,13 +4523,13 @@ O = inclusión facultativa.
 
 • Las explicaciones de las abreviaturas pueden consultarse en los Procedimientos para los servicios de navegación aérea — Abreviaturas y códigos de la OACI (PANS-ABC, Doc 8400).
 
-Elementos especificados en el Capítulo 6 Contenido detallado Plantillas Ejemplos Tipo de pronóstico (M) TAF o TAF AMD o TAF COR TAF TAF AMD Indicador de lugar (M) Indicador de lugar OACI (M) nnnn YUDO1 nnnnnnZ 160000Z NIL NIL FIN DEL TAF SI EL PRONÓSTICO SE HA PERDIDO. nnnn/nnnn 0812/0918 CNL CNL FIN DEL TAF SI EL PRONÓSTICO SE HA CANCELADO.
+Elementos especificados en el Capítulo 6 Contenido detallado Plantillas Ejemplos Tipo de pronóstico (M) TAF o TAF AMD o TAF COR TAF TAF AMD Identificación del tipo de pronóstico (M) Indicador de lugar (M) Indicador de lugar OACI (M) nnnn YUDO1 nnnnnnZ 160000Z Hora de emisión del pronóstico (M) Día y hora de emisión del pronóstico en UTC (M) NIL NIL Identificación de un informe perdido (C) Identificador de un informe perdido (C) FIN DEL TAF SI EL PRONÓSTICO SE HA PERDIDO. nnnn/nnnn 0812/0918 Días y período de validez del pronóstico (M) Días y período de validez del pronóstico en UTC (M) CNL CNL Identificación de un informe cancelado (C) Identificador de un pronóstico cancelado (C) FIN DEL TAF SI EL PRONÓSTICO SE HA CANCELADO.
 
-Viento en la superficie (M) Dirección del viento (M) nnn o VRB2 24004MPS;VRB01MPS (24008KT); (VRB02KT) 19005MPS (19010KT) 00000MPS (00000KT) 140P49MPS (140P99KT) 12003G09MPS (12006G18KT) 24008G14MPS (24016G28KT) 11 de Noviembre, 2022 1-AP5-11 Cuarta Edición
+Viento en la superficie (M) Dirección del viento (M) nnn o VRB2 24004MPS;VRB01MPS (24008KT); (VRB02KT) 19005MPS (19010KT) 00000MPS (00000KT) 140P49MPS (140P99KT) 12003G09MPS (12006G18KT) 24008G14MPS (24016G28KT) Velocidad del viento (M) [P]nn[n] Variaciones significativas de la velocidad (C)3 G[P]nn[n] Unidades de medida (M) MPS (o KT) 11 de Noviembre, 2022 1-AP5-11 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Elementos especificados en el Capítulo 6 Contenido detallado Plantillas Ejemplos 0350 CAVOK 7000 9000 9999 Visibilidad (M) Visibilidad reinante (M) nnnn CAVOK − o + — RA HZ +TSRA FG –FZDZ PRFG +TSRASN SNRA FG Características y tipo de los fenómenos meteorológicos (C)7 DZ o RA o SN o SG o PL o DS o SS o FZDZ o FZRA o SHGR o SHGS o SHRA o SHSN o TSGR o TSGS o TSRA o TSSN FEWnnn o SCTnnn o BKNnnn o OVCnnn Nubes (M)8 Cantidad de nubes y altura de la base o visibilidad vertical (M) FG o BR o SA o DU o HZ o FU o VA o SQ o PO o FC o TS o BCFG o BLDU o BLSA o BLSN o DRDU o DRSA o DRSN o FZFG o MIFG o PRFG VVnnn o VV/// NSC FEW010 VV005 OVC020 VV/// NSC SCT005 BKN012 Tipo de nubes (C)4 CB o TCU — SCT008 BKN025CB Temperatura (O)9 Nombre del elemento (M) TX TX25/1013Z TN09/1005Z TX05/2112Z TNM02/2103Z Temperatura máxima (M) [M]nn/ Día y hora de acaecimiento de la temperatura máxima (M) nnnnZ Nombre del elemento (M) TN Temperatura mínima (M) [M]nn/ Día y hora de acaecimiento de la temperatura mínima (M) nnnnZ PROB30 [TEMPO] o PROB40 [TEMPO] o BECMG o TEMPO o FM Período de acaecimiento o cambio (M) nnnn/nnnn o nnnnnn11 TEMPO 2212/2214 17006G13MPS 1000 TSRA SCT010CB BKN020 (TEMPO 2212/2214 17012G26KT 1000 TSRA SCT010CB BKN020) Viento (C)4 nnn[P]nn[n][G[P]nn[n]]MPS o VRBnnMPS (o nnn[P]nn[G[P]nn]KT o VRBnnKT) Visibilidad reinante (C)4 nnnn CAVOK Fenómeno meteorológico: intensidad (C)6 − o + — NSW 11 de Noviembre, 2022 1-AP5-12 Cuarta Edición
+Elementos especificados en el Capítulo 6 Contenido detallado Plantillas Ejemplos 0350 CAVOK 7000 9000 9999 Visibilidad (M) Visibilidad reinante (M) nnnn CAVOK − o + — RA HZ +TSRA FG –FZDZ PRFG Condiciones meteorológicas (C)4, 5 Intensidad del fenómeno meteorológico (C)6 +TSRASN SNRA FG Características y tipo de los fenómenos meteorológicos (C)7 DZ o RA o SN o SG o PL o DS o SS o FZDZ o FZRA o SHGR o SHGS o SHRA o SHSN o TSGR o TSGS o TSRA o TSSN FEWnnn o SCTnnn o BKNnnn o OVCnnn Nubes (M)8 Cantidad de nubes y altura de la base o visibilidad vertical (M) FG o BR o SA o DU o HZ o FU o VA o SQ o PO o FC o TS o BCFG o BLDU o BLSA o BLSN o DRDU o DRSA o DRSN o FZFG o MIFG o PRFG VVnnn o VV/// NSC FEW010 VV005 OVC020 VV/// NSC SCT005 BKN012 Tipo de nubes (C)4 CB o TCU — SCT008 BKN025CB Temperatura (O)9 Nombre del elemento (M) TX TX25/1013Z TN09/1005Z TX05/2112Z TNM02/2103Z Temperatura máxima (M) [M]nn/ Día y hora de acaecimiento de la temperatura máxima (M) nnnnZ Nombre del elemento (M) TN Temperatura mínima (M) [M]nn/ Día y hora de acaecimiento de la temperatura mínima (M) nnnnZ PROB30 [TEMPO] o PROB40 [TEMPO] o BECMG o TEMPO o FM Cambios significativos previstos de uno o más de los elementos anteriores durante el período de validez (C)4, 10 Indicador de cambio o de probabilidad (M) Período de acaecimiento o cambio (M) nnnn/nnnn o nnnnnn11 TEMPO 0815/0818 25017G25MPS (TEMPO 0815/0818 25034G50KT) TEMPO 2212/2214 17006G13MPS 1000 TSRA SCT010CB BKN020 (TEMPO 2212/2214 17012G26KT 1000 TSRA SCT010CB BKN020) Viento (C)4 nnn[P]nn[n][G[P]nn[n]]MPS o VRBnnMPS (o nnn[P]nn[G[P]nn]KT o VRBnnKT) Visibilidad reinante (C)4 nnnn CAVOK Fenómeno meteorológico: intensidad (C)6 BECMG 3010/3011 00000MPS 2400 OVC010 (BECMG 3010/3011 00000KT 2400 OVC010) − o + — NSW 11 de Noviembre, 2022 1-AP5-12 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
@@ -4363,7 +4561,7 @@ Tabla A5-2. Uso de indicadores de cambio y de hora en los TAF 11 de Noviembre, 2
 
 SECCIÓN 1 RAC - 03
 
-Indicador de cambio o de hora Período de tiempo Significado FM ndndnhnhnmnm utilizado para indicar un cambio significativo en la mayoría de los elementos meteorológicos que ocurran el día ndnd a las nhnh horas y nmnm minutos (UTC); todos los elementos indicados antes de “FM” han de incluirse después de “FM” (es decir, han de ser sustituidos por estos que siguen a la abreviatura) BECMG nd1nd1nh1nh1/nd2n d2nh2nh2 pronostica que el cambio se inicia el día nd1nd1 a las nh1nh1 horas (UTC) y se completa el día nd2nd2 a las nh2nh2 horas (UTC); solamente aquellos elementos respecto a los que se pronostica un cambio han de indicarse después de “BECMG”; el período de tiempo nd1nd1nh1nh1/nd2nd2nh2nh2 debería normalmente ser inferior a 2 horas y en ningún caso debería exceder de 4 horas TEMPO nd1nd1nh1nh1/nd2n d2nh2nh2 las fluctuaciones temporales se pronostica que comienzan el día nd1nd1 a las nh1nh1 horas (UTC) y cesan el día nd2nd2 a las nh2nh2 horas (UTC); solamente los elementos respecto a los que se pronostican fluctuaciones se presentan después de “TEMPO”; las fluctuaciones temporales no deberían ser de una duración superior a una hora en cada caso y, en conjunto, se extienden a menos de la mitad del período nd1nd1nh1nh1/nd2nd2nh2nh2 PROBnn — nd1nd1nh1nh1/nd2n d2nh2nh2 probabilidad de acaecimiento (en %) de un valor de alternativa de un elemento o elementos de pronósticos; nn = 30 o nn = 40 solamente; por colocar después del elemento(s) en cuestión Clave M = inclusión obligatoria, parte de cada mensaje;
+Indicador de cambio o de hora Período de tiempo Significado FM ndndnhnhnmnm utilizado para indicar un cambio significativo en la mayoría de los elementos meteorológicos que ocurran el día ndnd a las nhnh horas y nmnm minutos (UTC); todos los elementos indicados antes de “FM” han de incluirse después de “FM” (es decir, han de ser sustituidos por estos que siguen a la abreviatura) BECMG nd1nd1nh1nh1/nd2n d2nh2nh2 pronostica que el cambio se inicia el día nd1nd1 a las nh1nh1 horas (UTC) y se completa el día nd2nd2 a las nh2nh2 horas (UTC); solamente aquellos elementos respecto a los que se pronostica un cambio han de indicarse después de “BECMG”; el período de tiempo nd1nd1nh1nh1/nd2nd2nh2nh2 debería normalmente ser inferior a 2 horas y en ningún caso debería exceder de 4 horas TEMPO nd1nd1nh1nh1/nd2n d2nh2nh2 las fluctuaciones temporales se pronostica que comienzan el día nd1nd1 a las nh1nh1 horas (UTC) y cesan el día nd2nd2 a las nh2nh2 horas (UTC); solamente los elementos respecto a los que se pronostican fluctuaciones se presentan después de “TEMPO”; las fluctuaciones temporales no deberían ser de una duración superior a una hora en cada caso y, en conjunto, se extienden a menos de la mitad del período nd1nd1nh1nh1/nd2nd2nh2nh2 PROBnn — nd1nd1nh1nh1/nd2n d2nh2nh2 probabilidad de acaecimiento (en %) de un valor de alternativa de un elemento o elementos de pronósticos; nn = 30 o nn = 40 solamente; por colocar después del elemento(s) en cuestión TEMPO nd1nd1nh1nh1/nd2n d2nh2nh2 Tabla A5-3. Plantilla para GAMET — probabilidad de acaecimiento de fluctuaciones temporales Clave M = inclusión obligatoria, parte de cada mensaje;
 
 11 de Noviembre, 2022 1-AP5-14 Cuarta Edición
 
@@ -4375,7 +4573,7 @@ O inclusión facultativa;
 
 = una línea doble indica que el texto que sigue debe colocarse en la línea subsiguiente.
 
-Ejemplos Identificador Indicador de lugar OACI de la dependencia ATS al servicio de la FIR o CTA a la que se refiere el GAMET (M) nnnn YUCC1 Identificación (M) Identificación del mensaje (M) GAMET GAMET Período de validez (M) Grupos de día-hora indicando el período de validez en UTC (M) VALID nnnnnn/nnnnnn VALID 220600/221200 Indicador de lugar de la oficina meteorológica de aeródromo o de la oficina de vigilancia meteorológica (M) Indicador de lugar de la oficina meteorológica de aeródromo o de la oficina de vigilancia meteorológica que origina el mensaje con un guión de separación (M) nnnn– YUDO–1 Nombre de la FIR/CTA o parte de éste (M) Indicador de lugar y nombre de la FIR/CTA, o parte del mismo, para la cual se expide el GAMET (M) YUCC AMSWELL FIR/2 BLW FL120 nnnn nnnnnnnnnn FIR[/n] [BLW FLnnn] o nnnn nnnnnnnnnn CTA[/n] [BLW FLnnn] Indicador para identificar el inicio de la Sección I (M) SECN I SFC WIND:
+Plantillas Ejemplos Identificador Elementos Contenido detallado y hora Indicador de lugar OACI de la dependencia ATS al servicio de la FIR o CTA a la que se refiere el GAMET (M) Lugar Contenido nnnn YUCC1 Indicador de lugar de FIR/CTA (M) Identificación (M) Identificación del mensaje (M) GAMET GAMET Período de validez (M) Grupos de día-hora indicando el período de validez en UTC (M) VALID nnnnnn/nnnnnn VALID 220600/221200 Indicador de lugar de la oficina meteorológica de aeródromo o de la oficina de vigilancia meteorológica (M) Indicador de lugar de la oficina meteorológica de aeródromo o de la oficina de vigilancia meteorológica que origina el mensaje con un guión de separación (M) nnnn– YUDO–1 Nombre de la FIR/CTA o parte de éste (M) Indicador de lugar y nombre de la FIR/CTA, o parte del mismo, para la cual se expide el GAMET (M) YUCC AMSWELL FIR/2 BLW FL120 nnnn nnnnnnnnnn FIR[/n] [BLW FLnnn] o nnnn nnnnnnnnnn CTA[/n] [BLW FLnnn] YUCC AMSWELL FIR Indicador para identificar el inicio de la Sección I (M) SECN I Indicador del comienzo de la Sección I (M) SFC WIND:
 
 [nn/nn] Viento en la superficie (C) Velocidad generalizada del viento en la superficie superior a 15 m/s (30 kt) Visibilidad en la superficie (C) Zonas extensas donde la SFC VIS:
 
@@ -4383,39 +4581,41 @@ Ejemplos Identificador Indicador de lugar OACI de la dependencia ATS al servicio
 
 [nn/nn] Oscurecimiento de las montañas (C) Oscurecimiento de las montañas MT OBSC:
 
-[nn/nn] [N OF Nnn o Snn] o [S OF Nnn o Snn] o [W OF Wnnn o Ennn] o [E OF Wnnn o Ennn] o [nnnnnnnnnn]2 nnn/[n]nnMPS (o nnn/[n]nnKT) SFC WIND: 10/12 310/16MPS SFC WIND: E OF W110 050/40KT SFC VIS: 06/08 N OF N51 3000M BR nnnnM FG o BR o SA o DU o HZ o FU o VA o PO o DS o SS o DZ o RA o SN o SG o FC o GR o GS o PL o SQ SIGWX: 11/12 ISOL TS ISOL TS o OCNL TS o FRQ TS o OBSC TS o EMBD TS o HVY DS o HVY SS o SQL TS o ISOL TSGR o OCNL TSGR o FRQ TSGR o OBSC TSGR o EMBD TSGR o SQL TSGR o VA SIGWX: 12/14 S OF N35 HVY SS nnnnnnnnnn2 MT OBSC: S OF N48 MT PASSES 11 de Noviembre, 2022 1-AP5-15 Cuarta Edición
+[nn/nn]
+
+SECN I
+
+[N OF Nnn o Snn] o [S OF Nnn o Snn] o [W OF Wnnn o Ennn] o [E OF Wnnn o Ennn] o [nnnnnnnnnn]2 nnn/[n]nnMPS (o nnn/[n]nnKT) SFC WIND: 10/12 310/16MPS SFC WIND: E OF W110 050/40KT SFC VIS: 06/08 N OF N51 3000M BR nnnnM FG o BR o SA o DU o HZ o FU o VA o PO o DS o SS o DZ o RA o SN o SG o FC o GR o GS o PL o SQ SIGWX: 11/12 ISOL TS ISOL TS o OCNL TS o FRQ TS o OBSC TS o EMBD TS o HVY DS o HVY SS o SQL TS o ISOL TSGR o OCNL TSGR o FRQ TSGR o OBSC TSGR o EMBD TSGR o SQL TSGR o VA SIGWX: 12/14 S OF N35 HVY SS nnnnnnnnnn2 MT OBSC: S OF N48 MT PASSES 11 de Noviembre, 2022 1-AP5-15 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Plantillas Ejemplos Identificador
+Plantillas Ejemplos Identificador Elementos Contenido detallado y hora SIG CLD:
 
-SIG CLD:
-
-[nn/nn] Nubes (C) Zonas extensas de nubes fragmentadas o de cielo cubierto con altura de la base de las nubes a menos de 300 m (1 000 ft) sobre el nivel del terreno (AGL) o sobre el nivel medio del mar (AMSL) y/o todo acaecimiento de cumulonimbus (CB) o cumulus en forma de torre (TCU) BKN o OVC [n]nnn/[n]nnnM (o [n]nnn/[n]nnnFT) AGL o AMSL ISOL o OCNL o FRQ o OBSC o EMBD CB3 o TCU3 [n]nnn/[n]nnnM (o [n]nnn/[n]nnnFT) AGL o AMSL SIG CLD: 06/09 N OF N51 OVC 800/1100FT AGL 10/12 ISOL TCU 1200/8000FT AGL ICE: MOD FL050/080 ICE: [nn/nn] MOD FLnnn/nnn o MOD ABV FLnnn o SEV FLnnn/nnn o SEV ABV FLnnn TURB: MOD ABV FL090 TURB: [nn/nn] MOD FLnnn/nnn o MOD ABV FLnnn o SEV FLnnn/nnn o SEV ABV FLnnn MTW: N OF N63 MOD ABV FL080 MTW: [nn/nn] MOD FLnnn/nnn o MOD ABV FLnnn o SEV FLnnn/nnn o SEV ABV FLnnn SIGMET (C) Mensajes SIGMET para la FIR/CTA de que se trate o la subzona de ésta para la cual tiene validez el pronóstico de área SIGMET APPLICABLE:
+[nn/nn] Nubes (C) Zonas extensas de nubes fragmentadas o de cielo cubierto con altura de la base de las nubes a menos de 300 m (1 000 ft) sobre el nivel del terreno (AGL) o sobre el nivel medio del mar (AMSL) y/o todo acaecimiento de cumulonimbus (CB) o cumulus en forma de torre (TCU) Lugar Contenido BKN o OVC [n]nnn/[n]nnnM (o [n]nnn/[n]nnnFT) AGL o AMSL ISOL o OCNL o FRQ o OBSC o EMBD CB3 o TCU3 SIG CLD: 06/09 N OF N51 OVC 800/1100FT AGL 10/12 ISOL TCU 1200/8000FT AGL [n]nnn/[n]nnnM (o [n]nnn/[n]nnnFT) AGL o AMSL ICE: MOD FL050/080 ICE: [nn/nn] MOD FLnnn/nnn o MOD ABV FLnnn o SEV FLnnn/nnn o SEV ABV FLnnn Engelamiento (C) Engelamiento (excepto el que ocurre en nubes convectivas y los engelamientos fuertes respecto a los cuales ya se ha expedido un mensaje SIGMET) TURB: MOD ABV FL090 TURB: [nn/nn] MOD FLnnn/nnn o MOD ABV FLnnn o SEV FLnnn/nnn o SEV ABV FLnnn Turbulencia (C) Turbulencia (excepto la que se produzca en nubes convectivas y la turbulencia fuerte respecto a la cual ya se ha expedido un mensaje SIGMET) MTW: N OF N63 MOD ABV FL080 MTW: [nn/nn] MOD FLnnn/nnn o MOD ABV FLnnn o SEV FLnnn/nnn o SEV ABV FLnnn Onda orográfica (C) Onda orográfica (excepto las ondas orográficas fuertes respecto a las cuales ya se ha expedido un mensaje SIGMET) SIGMET (C) Mensajes SIGMET para la FIR/CTA de que se trate o la subzona de ésta para la cual tiene validez el pronóstico de área SIGMET APPLICABLE:
 
 — [n][n]n4
 
-SIGMET APPLICABLE: 3, A5, B06 o PELIGROSOS WX NIL (C)5 PELIGROSOS WX NIL PELIGROSOS WX NIL Indicador del comienzo de la Sección II (M) Indicador para identificar el inicio de la Sección II (M) SECN II SECN II PSYS: 06 N5130 E01000 L 1004HPA MOV NE 25KT WKN PSYS: [nn] Nnnnn o Snnnn Wnnnnn o Ennnnn o Nnnnn o Snnnn Wnnnnn o Ennnnn TO Nnnnn o Snnnn Wnnnnn o Ennnnn Viento y temperatura en altitud para por lo menos las siguientes altitudes: 600, 1 500 y 3 000 m (2 000, 5 000 y 10 000 ft) — MOV N o MOV NE o MOV E o MOV SE o MOV S o MOV SW o MOV W o MOV NW nnKMH (o nnKT) WKN o NC o INTSF WIND/T:
+SIGMET APPLICABLE: 3, A5, B06 o PELIGROSOS WX NIL (C)5 PELIGROSOS WX NIL PELIGROSOS WX NIL Indicador del comienzo de la Sección II (M) Indicador para identificar el inicio de la Sección II (M) SECN II SECN II PSYS: 06 N5130 E01000 L 1004HPA MOV NE 25KT WKN PSYS: [nn] Nnnnn o Snnnn Wnnnnn o Ennnnn o Nnnnn o Snnnn Wnnnnn o Ennnnn TO Nnnnn o Snnnn Wnnnnn o Ennnnn Centros y frentes de presión (M) Centros y frentes de presión y sus movimientos y evolución previstos Viento y temperatura en altitud para por lo menos las siguientes altitudes: 600, 1 500 y 3 000 m (2 000, 5 000 y 10 000 ft) L [n]nnnHPA o H [n]nnnHPA o FRONT o NIL — MOV N o MOV NE o MOV E o MOV SE o MOV S o MOV SW o MOV W o MOV NW nnKMH (o nnKT) WKN o NC o INTSF WIND/T:
 
-Nnnnn o Snnnn Wnnnnn o Ennnnn 11 de Noviembre, 2022 1-AP5-16 Cuarta Edición
+Nnnnn o Snnnn Wnnnnn o Ennnnn Vientos y temperaturas en altitud (M) [n]nnnM (o [n]nnnFT) nnn/[n]nnMPS (o nnn/[n]nnKT) PSnn o MSnn WIND/T: 2000FT N5500 W01000 270/18MPS PS03 5000FT N5500 W01000 250/20MPS MS02 10000FT N5500 W01000 240/22MPS MS11 o 11 de Noviembre, 2022 1-AP5-16 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Plantillas Ejemplos Identificador CLD: [nn/nn] Nubes (M) Información sobre nubes que no figura en la Sección I, indicando el tipo y la altura de la base y cima sobre el nivel del terreno (AGL) o sobre el nivel medio del mar (AMSL) CLD: BKN SC 2500/8000FT AGL FEW o SCT o BKN o OVC ST o SC o CU o AS o AC o NS [n]nnn/[n]nnnM (o [n]nnn/[n]nnnFT) AGL o AMSL o NIL [N OF Nnn o Snn] o [S OF Nnn o Snn] o [W OF Wnnn o Ennn] o [E OF Wnnn o Ennn] o [nnnnnnnnnn]2 CLD: NIL FZLVL:
+Plantillas Ejemplos Identificador Elementos Contenido detallado y hora CLD: [nn/nn] Nubes (M) Información sobre nubes que no figura en la Sección I, indicando el tipo y la altura de la base y cima sobre el nivel del terreno (AGL) o sobre el nivel medio del mar (AMSL) Lugar Contenido CLD: BKN SC 2500/8000FT AGL FEW o SCT o BKN o OVC ST o SC o CU o AS o AC o NS [n]nnn/[n]nnnM (o [n]nnn/[n]nnnFT) AGL o AMSL o NIL [N OF Nnn o Snn] o [S OF Nnn o Snn] o [W OF Wnnn o Ennn] o [E OF Wnnn o Ennn] o [nnnnnnnnnn]2 CLD: NIL FZLVL:
 
-[ABV] [n]nnnFT AGL o AMSL
-
-MNM QNH:
+[ABV] [n]nnnFT AGL o AMSL Nivel de congelación (M) Indicación de la altura del nivel (niveles) de 0°C sobre el nivel del terreno (AGL) o por encima del nivel medio del mar (AMSL), si quedan por debajo del límite superior del espacio aéreo respecto del cual se proporciona el pronóstico FZLVL: 3000FT AGL MNM QNH:
 
 [n]nnnHPA
 
-MNM QNH: 1004HPA SEA:
+MNM QNH: 1004HPA
+
+QNH previsto (M) QNH mínimo previsto durante el período de validez SEA:
 
 Tnn HGT [n]nM
 
 SEA: T15 HGT 5M
 
-Erupciones volcánicas (M) Nombre del volcán VA: nnnnnnnnnn o NIL VA: ETNA VA: NIL
+Temperatura de la superficie del mar y estado del mar (O) Temperatura de la superficie del mar y estado del mar si lo requiere el acuerdo regional de navegación aérea Erupciones volcánicas (M) Nombre del volcán VA: nnnnnnnnnn o NIL VA: ETNA VA: NIL Notas
 
 1. Lugar ficticio.
 
@@ -4435,13 +4635,13 @@ Elementos especificados en el Capítulo 6 Intervalo de valores Resolución Direc
 
 ° verdadera 000 – 360 10 Velocidad del viento:
 
-MP T
+MP 00 – 99* 00 – 199* 1 1 S
 
-0000 – 0750 0800 – 4 900 5 000 – 9 000 10 000 – Visibilidad:
+K T 0000 – 0750 0800 – 4 900 5 000 – 9 000 10 000 – Visibilidad:
 
 M M M
 
-M Visibilidad vertical:
+M 50 100 1 000 0 (valor fijo 9 999) Visibilidad vertical:
 
 30's M (100's FT) 000 – 020 1 Nubes: altura de la base de las nubes:
 
@@ -4500,6 +4700,8 @@ NIL
 Significado: Pronóstico de área para vuelos a poca altura (GAMET) expedido respecto de la subzona dos de la región de información de vuelo Amswell* (identificada por el centro de control de área YUCC Amswell), para alturas inferiores a 120 pies, de la oficina meteorológica de aeródromo Donlon/Internacional* (YUDO); el mensaje es válido desde las 0600 UTC a las 1200 UTC del día 22 del mes.
 
 Sección I:
+
+• velocidad de los vientos en la superficie:
 
 Entre las 1000 UTC y las 1200 UTC dirección del viento en la superficie 310 grados; velocidad del viento 16 metros por segundo;
 
@@ -4645,7 +4847,7 @@ SECCIÓN 1 RAC - 03
 
 (iv) De conformidad con la plantilla de la Tabla A6-1A, solamente se incluirá uno de los siguientes fenómenos en un mensaje AIRMET, utilizándose las abreviaturas indicadas a continuación:
 
-(A) A niveles de crucero por debajo de 100 pies (o por debajo de 150 pies en zonas montañosas, o
+(A) A niveles de crucero por debajo de 100 pies (o por debajo de 150 pies en zonas montañosas, o más, de ser necesario):
 
 • Velocidad del viento en la superficie.
 
@@ -4653,7 +4855,13 @@ Velocidad media generalizada del viento
 
 SFC WSPD
 
-En la superficie superior a 15 m/s (30 kt) (+ Velocidad del viento, dirección y unidades) Zonas extensas donde la visibilidad haya SFC VIS Quedado reducida a menos de 5 000 m, (+ visibilidad) Comprendido el fenómeno meteorológico (+ uno de los siguientes fenómenos meteorológicos o una combinación de ellos: BR, DS, DU, DZ, FC, FG, FU, GR, GS, HZ, PL, PO, RA, SA, SG, SN, SQ, SS o VA) Que produce la reducción de visibilidad 11 de Noviembre, 2022 1-AP6-3 Cuarta Edición
+En la superficie superior a 15 m/s (30 kt) (+ Velocidad del viento, dirección y unidades)
+
+• Visibilidad en la superficie.
+
+Zonas extensas donde la visibilidad haya SFC VIS Quedado reducida a menos de 5 000 m, (+ visibilidad) Comprendido el fenómeno meteorológico (+ uno de los siguientes fenómenos meteorológicos o una combinación de ellos: BR, DS, DU, DZ, FC, FG, FU, GR, GS, HZ, PL, PO, RA, SA, SG, SN, SQ, SS o VA) Que produce la reducción de visibilidad
+
+• Tormentas 11 de Noviembre, 2022 1-AP6-3 Cuarta Edición
 
 SECCIÓN 1 RAC - 03 aisladas sin granizo
 
@@ -4705,6 +4913,8 @@ SECCIÓN 1 RAC - 03
 
 • El lenguaje de marcado geográfico (GML) es una norma de codificación del Consorcio Geoespacial Abierto
 
+(2) Difusión de mensajes AIRMET.
+
 (i) Los mensajes AIRMET deben difundirse a las oficinas de vigilancia meteorológica de las FIR adyacentes y a otras oficinas de vigilancia meteorológica u oficinas meteorológicas de aeródromo, según lo convenido entre las autoridades meteorológicas pertinentes.
 
 (ii) Los mensajes AIRMET deben transmitirse a los bancos internacionales de datos meteorológicos operacionales y a los centros designados por acuerdo regional de navegación aérea para el funcionamiento del servicio fijo aeronáutico y los servicios basados en Internet, de conformidad con un acuerdo regional de navegación aérea.
@@ -4713,7 +4923,7 @@ SECCIÓN 1 RAC - 03
 
 Este apéndice trata del envío en enlace ascendente de Aero notificaciones especiales. Las especificaciones generales relativas a las Aero notificaciones especiales figuran en el Apéndice 4.
 
-(i) Debe enviarse en enlace ascendente las Aero notificaciones especiales para 60 minutos después
+(i) Debe enviarse en enlace ascendente las Aero notificaciones especiales para 60 minutos después de su expedición.
 
 (ii) No debe enviarse en enlace ascendente a otras aeronaves en vuelo la información sobre vientos y temperaturas incluidas en las Aero notificaciones automáticas especiales.
 
@@ -4729,13 +4939,13 @@ Este apéndice trata del envío en enlace ascendente de Aero notificaciones espe
 
 SECCIÓN 1 RAC - 03
 
-(2) Criterios respecto a fenómenos incluidos en los mensajes SIGMET y AIRMET y en las Aero
+(2) Criterios respecto a fenómenos incluidos en los mensajes SIGMET y AIRMET y en las Aero notificaciones especiales (enlace ascendente)
 
 (i) En un área las tormentas y nubes cumulonimbus debe considerarse como:
 
-(A) Oscurecidas (OBSC) si están oscurecidas por calima o humo o no pueden observarse
+(A) Oscurecidas (OBSC) si están oscurecidas por calima o humo o no pueden observarse fácilmente debido a la oscuridad;
 
-(B) inmersas (EMBD) si están intercaladas dentro de las capas de nubes y no pueden reconocerse
+(B) inmersas (EMBD) si están intercaladas dentro de las capas de nubes y no pueden reconocerse fácilmente;
 
 (C) aisladas (ISOL) si constan de características particulares que afectan o se pronostica que afectarán a un área con una cobertura espacial máxima inferior al 50% del área de interés (a una hora fija o durante el período de validez); y
 
@@ -4743,11 +4953,13 @@ SECCIÓN 1 RAC - 03
 
 (ii) Debe considerarse un área como de tormentas frecuentes (FRQ) si dentro de esa área hay poca o ninguna separación entre tormentas adyacentes con una cobertura espacial máxima superior al 75% del área afectada o que se pronostica que estará afectada por el fenómeno (a una hora fija o durante el período de validez).
 
-(iii) La línea de turbonada (SQL) debe indicar una tormenta a lo largo de una línea con poco o ningún
+(iii) La línea de turbonada (SQL) debe indicar una tormenta a lo largo de una línea con poco o ningún espacio entre las nubes.
 
 (iv) Debe utilizarse granizo (GR) como descripción ulterior de la tormenta, de ser necesario.
 
 (v) Debe mencionarse solamente la turbulencia fuerte y moderada (TURB) para: turbulencia a poca altura asociada con vientos fuertes en la superficie; corriente rotativa; o turbulencia ya sea en la nube o no en la nube (CAT). No debe utilizarse la turbulencia en relación con nubes convectivas.
+
+(vi) Se considerará la turbulencia como:
 
 (A) fuerte cuando el valor máximo del EDR sea igual o mayor que 0,45; y
 
@@ -4767,7 +4979,11 @@ SECCIÓN 1 RAC - 03
 
 (A) fuertes cuando la visibilidad sea inferior a 200 m y el cielo esté oscurecido; y
 
+(B) moderadas cuando la visibilidad:
+
 (1) sea inferior a 200 m y el cielo no esté oscurecido; o
+
+(2) esté entre 200 m y 600 m.
 
 (e) ESPECIFICACIONES RELATIVAS A AVISOS DE AERÓDROMO.
 
@@ -4781,9 +4997,13 @@ SECCIÓN 1 RAC - 03
 
 1. ciclón tropical [se ha de incluir el ciclón tropical si la velocidad media del viento en la superficie en un período de 10 minutos en el aeródromo se prevé que sea de 17 m/s (34 kt) o más]
 
+2. Tormenta
+
 3. Granizo
 
 4. Nieve (incluida acumulación de nieve prevista u observada)
+
+5. Precipitación engelante
 
 6. Escarcha o cencellada blanca
 
@@ -4875,17 +5095,17 @@ M = inclusión obligatoria, parte de cada mensaje;
 
 C = inclusión condicional, incluido de ser aplicable;
 
-= = una línea doble indica que el texto que sigue debe colocarse en la línea
+= = una línea doble indica que el texto que sigue debe colocarse en la línea subsiguiente.
 
 • En la Tabla A6-4 del presente apéndice se indican los valores y las resoluciones de los elementos numéricos incluidos en los mensajes SIGMET/AIRMET.
 
 • De conformidad con AP6 ((a),(v)) y AP6 ((b),(v)), no debe incluirse el engelamiento fuerte o moderado ni la turbulencia fuerte o moderada (SEV ICE, MOD ICE, SEV TURB, MOD TURB) asociados a tormentas, nubes cumulonimbus o ciclones tropicales.
 
-Elementos Contenido detallado Plantilla SIGMET Plantilla AIRMET Mensaje SIGMET Indicador de lugar OACI de la dependencia ATS al servicio de la FIR o CTA a la que se refiere el SIGMET/AIRMET nnnn YUCC2 YUDD2 Identificación (M) Identificación y número secuencial del mensaje3 SIGMET [n][n]n AIRMET [n][n]n SIGMET 1 SIGMET 01 SIGMET A01 11 de Noviembre, 2022 1-AP6-10 Cuarta Edición
+Elementos Contenido detallado Plantilla SIGMET Plantilla AIRMET Mensaje SIGMET Indicador de lugar OACI de la dependencia ATS al servicio de la FIR o CTA a la que se refiere el SIGMET/AIRMET Mensaje AIRMET Ejemplos Ejemplos nnnn YUCC2 Indicador de lugar de FIR/CTA (M)1 Identificación (M) Identificación y número secuencial del mensaje3 YUDD2 SIGMET [n][n]n AIRMET [n][n]n SIGMET 1 SIGMET 01 SIGMET A01 AIRMET 9 AIRMET 19 AIRMET B19 11 de Noviembre, 2022 1-AP6-10 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Elementos Contenido detallado Plantilla SIGMET Plantilla AIRMET Mensaje SIGMET Período de validez (M) Grupos de día-hora indicando el período de validez en UTC VALID nnnnnn/nnnnnn VALID 010000/010400 VALID 221215/221600 VALID 101520/101800 VALID 251600/252200 VALID 152000/160000 VALID 192300/200300 Indicador de lugar de la OVM originadora del mensaje con un guion de separación Indicador de lugar de OVM (M) nnnn– YUDO–2 YUSO–2 Nombre de la FIR/CTA (M) Indicador de lugar y nnnn nnnnnnnnnn FIR o UIR o FIR/UIR o nnnn nnnnnnnnnn CTA nombre de la FIR/CTA4 para la cual se expide el SIGMET/AIRMET YUCC AMSWELL FIR/22 YUDD SHANLON FIR2 nnnn nnnnnnnnnn FIR[/n] YUCC AMSWELL FIR2 YUDD SHANLON2 FIR/UIR2 UIR FIR/UIR YUDD SHANLON CTA2 SI HA DE CANCELARSE EL SIGMET, VÉANSE LOS DETALLES AL FINAL DE LA PLANTILLA Indicador de estado (C)5 Indicador de prueba o ejercicio TEST o EXER Fenómeno (M)6 Descripción del fenómeno que lleva a expedir el SIGMET/AIRMET OBSC7 TS[GR8] EMBD9 TS[GR8] FRQ10 TS[GR8] SQL11 TS[GR8] TC nnnnnnnnnn PSN Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] CB
+Elementos Contenido detallado Plantilla SIGMET Plantilla AIRMET Mensaje SIGMET Período de validez (M) Grupos de día-hora indicando el período de validez en UTC Mensaje AIRMET Ejemplos Ejemplos VALID nnnnnn/nnnnnn VALID 010000/010400 VALID 221215/221600 VALID 101520/101800 VALID 251600/252200 VALID 152000/160000 VALID 192300/200300 Indicador de lugar de la OVM originadora del mensaje con un guion de separación Indicador de lugar de OVM (M) nnnn– YUDO–2 Nombre de la FIR/CTA (M) Indicador de lugar y nnnn nnnnnnnnnn FIR o UIR o FIR/UIR o nnnn nnnnnnnnnn CTA nombre de la FIR/CTA4 para la cual se expide el SIGMET/AIRMET YUSO–2 YUCC AMSWELL FIR/22 nnnn nnnnnnnnnn FIR[/n] YUCC AMSWELL FIR2 YUDD SHANLON2 YUDD SHANLON FIR2 FIR/UIR2 UIR FIR/UIR YUDD SHANLON CTA2 SI HA DE CANCELARSE EL SIGMET, VÉANSE LOS DETALLES AL FINAL DE LA PLANTILLA Indicador de estado (C)5 Indicador de prueba o ejercicio TEST o EXER Fenómeno (M)6 Descripción del fenómeno que lleva a expedir el SIGMET/AIRMET OBSC7 TS[GR8] EMBD9 TS[GR8] FRQ10 TS[GR8] SQL11 TS[GR8] TC nnnnnnnnnn PSN Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] CB
 
 9. TC NN12 PSN
 
@@ -4911,15 +5131,15 @@ SEV TURB SEV ICE SEV ICE (FZRA) SEV MTW HVY DS HVY SS VA ERUPTION MT ASHVAL2 PSN
 
 SECCIÓN 1 RAC - 03
 
-Elementos Contenido detallado Plantilla SIGMET Plantilla AIRMET Mensaje SIGMET Ejemplos ISOL17 TCU19 OCNL18 TCU19 FRQ10 TCU19 MOD TURB MOD ICE MOD MTW MOD TURB13 MOD ICE14 MOD MTW15 Fenómeno observado o Indicación de si se observa OBS [AT nnnnZ] o OBS pronosticado (M) 20, 21 la información y se prevé FCST [AT nnnnZ] OBS AT 1210Z que continúe, o se FCST pronostica FCST AT 1815Z Nnn[nn] Wnnn[nn] o Nnn[nn] Ennn[nn] o Snn[nn] Wnnn[nn] o Snn[nn] Ennn[nn] o N OF Nnn[nn] o S OF Nnn[nn] o N OF Snn[nn] o S OF Snn[nn] [AND] W OF Wnnn[nn] o E OF Wnnn[nn] o W OF Ennn[nn] o E OF Ennn[nn] o N OF Nnn[nn] o N OF Snn[nn] AND S OF Nnn[nn] o S OF Snn[nn] o W OF Wnnn[nn] o W OF Ennn[nn] AND E OF Wnnn[nn] o E OF Ennn[nn] o N OF LINE22 o NE OF LINE22 o E OF LINE22 o SE OF LINE22 o S OF LINE22 o SW OF LINE22 o W OF LINE22 o NW OF LINE22 Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]
+Elementos Contenido detallado Plantilla SIGMET Plantilla AIRMET Mensaje SIGMET Mensaje AIRMET Ejemplos Ejemplos ISOL TCU OCNL TCU FRQ TCU ISOL17 TCU19 OCNL18 TCU19 FRQ10 TCU19 MOD TURB MOD ICE MOD MTW MOD TURB13 MOD ICE14 MOD MTW15 Fenómeno observado o Indicación de si se observa OBS [AT nnnnZ] o OBS pronosticado (M) 20, 21 la información y se prevé FCST [AT nnnnZ] OBS AT 1210Z que continúe, o se FCST pronostica FCST AT 1815Z Nnn[nn] Wnnn[nn] o Nnn[nn] Ennn[nn] o Snn[nn] Wnnn[nn] o Snn[nn] Ennn[nn] o N OF Nnn[nn] o S OF Nnn[nn] o N OF Snn[nn] o S OF Snn[nn] [AND] W OF Wnnn[nn] o E OF Wnnn[nn] o W OF Ennn[nn] o E OF Ennn[nn] o N OF Nnn[nn] o N OF Snn[nn] AND S OF Nnn[nn] o S OF Snn[nn] o W OF Wnnn[nn] o W OF Ennn[nn] AND E OF Wnnn[nn] o E OF Ennn[nn] o N OF LINE22 o NE OF LINE22 o E OF LINE22 o SE OF LINE22 o S OF LINE22 o SW OF LINE22 o W OF LINE22 o NW OF LINE22 Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]
 
-– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] [– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] [– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] [AND N OF LINE22 o NE OF LINE22 o E OF LINE22 o SE OF LINE22 o S OF LINE22 o SW OF LINE22 o W OF LINE22 o NW OF LINE22 Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] [– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] [– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]]] o WI22, 23 Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – [Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] o APRX nnKM WID LINE22 BTN (o nnNM WID LINE22 BTN) Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]
+– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] [– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] [– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] [AND N OF LINE22 o NE OF LINE22 o E OF LINE22 o SE OF LINE22 o S OF LINE22 o SW OF LINE22 o W OF LINE22 o NW OF LINE22 Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] [– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] [– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]]] o Lugar (C)20, 21,33 Lugar, [indicando latitud y longitud (en grados y minutos)] N2020 W07005 N48 E010 S60 W160 S0530 E16530 N OF N50 S OF N5430 N OF S10 S OF S4530 W OF W155 E OF W45 W OF E15540 E OF E09015 N OF N1515 AND W OF E13530 S OF N45 AND N OF N40 N OF LINE S2520 W11510 – S2520 W12010 SW OF LINE N50 W005 – N60 W020 SW OF LINE N50 W020 – N45 E010 AND NE OF LINE N45 W020 – N40 E010 WI N6030 E02550 – N6055 E02500 – N6050 E02630 – N6030 E02550 APRX 50KM WID LINE BTN N64 W017 – N60 W010 – N57 E010 WI22, 23 Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – [Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] o APRX nnKM WID LINE22 BTN (o nnNM WID LINE22 ENTIRE FIR ENTIRE UIR ENTIRE FIR/UIR ENTIRE CTA WI 400KM OF TC CENTRE WI 250NM OF TC CENTRE WI 30KM OF N6030 E02550 BTN) Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]
 
 – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] [– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] [– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] o ENTIRE UIR o ENTIRE FIR o 11 de Noviembre, 2022 1-AP6-12 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Elementos Contenido detallado Plantilla SIGMET Plantilla AIRMET Mensaje SIGMET Ejemplos ENTIRE FIR/UIR o ENTIRE CTA o24 WI nnnKM (o nnnNM) OF TC CENTRE o25 WI nnKM (o nnNM) OF Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] Nivel (C)20, 21 Nivel de vuelo o altitud [SFC/]FLnnn o [SFC/]nnnnM (o [SFC/][n]nnnnFT) o FLnnn/nnn o TOP FLnnn o [TOP] ABV FLnnn o (o [TOP] ABV [n]nnnnFT) [nnnn/]nnnnM (o [[n]nnnn/][n]nnnnFT) o [nnnnM/]FLnnn (o [[n]nnnnFT/]FLnnn) o24 TOP [ABV o BLW] FLnnn TOP FL500 TOP ABV FL500 TOP BLW FL450 Movimiento o movimiento previsto (dirección y velocidad) con referencia a uno de los dieciséis puntos de la brújula, o estacionario MOV N [nnKMH] o MOV NNE [nnKMH] o MOV NE [nnKMH] o MOV ENE [nnKMH] o MOV E [nnKMH] o MOV ESE [nnKMH] o MOV SE [nnKMH] o MOV SSE [nnKMH] o MOV S [nnKMH] o MOV SSW [nnKMH] o MOV SW [nnKMH] o MOV WSW [nnKMH] o MOV W [nnKMH] o MOV WNW [nnKMH] o MOV NW [nnKMH] o MOV NNW [nnKMH] (o MOV N [nnKT] o MOV NNE [nnKT] o MOV NE [nnKT] o MOV ENE [nnKT] o MOV E [nnKT] o MOV ESE [nnKT] o MOV SE [nnKT] o MOV SSE [nnKT] o MOV S [nnKT] o MOV SSW [nnKT] o MOV SW [nnKT] o MOV WSW [nnKT] o MOV W [nnKT] o MOV WNW [nnKT] o MOV NW [nnKT] o MOV NNW [nnKT]) o STNR Cambios de intensidad (C)20 Cambios de intensidad previstos INTSF o WKN o NC INTSF WKN NC FCST AT nnnnZ — FCST AT 2200Z — Posición pronosticada del centro TC al final del período de validez del mensaje SIGMET Posición pronosticada TC (C)23 TC CENTRE PSN Nnn[nn]
+Elementos Contenido detallado Plantilla SIGMET Plantilla AIRMET Mensaje SIGMET Mensaje AIRMET Ejemplos ENTIRE FIR/UIR o ENTIRE CTA o24 Ejemplos WI nnnKM (o nnnNM) OF TC CENTRE o25 WI nnKM (o nnNM) OF Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] Nivel (C)20, 21 Nivel de vuelo o altitud [SFC/]FLnnn o [SFC/]nnnnM (o [SFC/][n]nnnnFT) o FLnnn/nnn o TOP FLnnn o [TOP] ABV FLnnn o (o [TOP] ABV [n]nnnnFT) [nnnn/]nnnnM (o [[n]nnnn/][n]nnnnFT) o [nnnnM/]FLnnn (o [[n]nnnnFT/]FLnnn) o24 TOP [ABV o BLW] FLnnn Movimiento o movimiento previsto (dirección y velocidad) con referencia a uno de los dieciséis puntos de la brújula, o estacionario FL180 SFC/FL070 SFC/3000M SFC/10000FT FL050/080 TOP FL390 ABV FL250 TOP ABV FL100 ABV 7000FT TOP ABV 9000FT TOP ABV 10000FT 3000M 2000/3000M 8000FT 6000/12000FT 2000M/FL150 10000FT/FL250 TOP FL500 TOP ABV FL500 TOP BLW FL450 MOV N [nnKMH] o MOV NNE [nnKMH] o MOV NE [nnKMH] o MOV ENE [nnKMH] o MOV E [nnKMH] o MOV ESE [nnKMH] o MOV SE [nnKMH] o MOV SSE [nnKMH] o MOV S [nnKMH] o MOV SSW [nnKMH] o MOV SW [nnKMH] o MOV WSW [nnKMH] o MOV W [nnKMH] o MOV WNW [nnKMH] o MOV NW [nnKMH] o MOV NNW [nnKMH] (o MOV N [nnKT] o MOV NNE [nnKT] o MOV NE [nnKT] o MOV ENE [nnKT] o MOV E [nnKT] o MOV ESE [nnKT] o MOV SE [nnKT] o MOV SSE [nnKT] o Movimiento o movimiento previsto (C)20, 26,34 MOV SE MOV NNW MOV E 40KMH MOV E 20KT MOV WSW 20KT STNR MOV S [nnKT] o MOV SSW [nnKT] o MOV SW [nnKT] o MOV WSW [nnKT] o MOV W [nnKT] o MOV WNW [nnKT] o MOV NW [nnKT] o MOV NNW [nnKT]) o STNR Cambios de intensidad (C)20 Cambios de intensidad previstos INTSF o WKN o NC INTSF WKN NC FCST AT nnnnZ — FCST AT 2200Z — Hora pronosticada (C)20,21,26 Indicación de la hora pronosticada del fenómeno Posición pronosticada del centro TC al final del período de validez del mensaje SIGMET Posición pronosticada TC (C)23 TC CENTRE PSN Nnn[nn]
 
 14. Snn[nn] Wnnn[nn]
 
@@ -4929,11 +5149,13 @@ SECCIÓN 1 RAC - 03
 
 Elementos Contenido detallado Plantilla SIGMET Plantilla AIRMET Mensaje SIGMET
 
-16. Snn[nn] Wnnn[nn] o Ennn[nn] CB Posición pronosticada (C)20, 21, 26, 27, 33 Posición pronosticada del fenómeno al final del período de validez del mensaje SIGMET Nnn[nn] Wnnn[nn] o Nnn[nn] Ennn[nn] o Snn[nn] Wnnn[nn] o Snn[nn] Ennn[nn] o N OF Nnn[nn] o S OF Nnn[nn] o N OF Snn[nn] o S OF Snn[nn] [AND] W OF Wnnn[nn] o E OF Wnnn[nn] o W OF Ennn[nn] o E OF Ennn[nn] o N OF Nnn[nn] o N OF Snn[nn] AND S OF Nnn[nn] o S OF Snn[nn] — N30 W170 — N OF N30 S OF S50 AND W OF E170 S OF N46 AND N OF N39 NE OF LINE N35 W020 – N45 W040 SW OF LINE N48 W020 – N43 E010 AND NE OF LINE N43 W020 – N38 E010 WI N20 W090 – N05 W090 – N10 W100 – N20 W100 – N20 W090 o W OF Wnnn[nn] o W OF Ennn[nn] AND E OF Wnnn[nn] o E OF Ennn[nn] APRX 50KM WID LINE BTN N64 W017 – N57 W005 – N55 E010 – N55 E030 o N OF LINE22 o NE OF LINE22 o E OF LINE22 o SE OF LINE22 o S OF LINE22 o SW OF LINE22 o W OF LINE22 o NW OF LINE22 Nnn[nn] 11 de Noviembre, 2022 1-AP6-14 Cuarta Edición
+16. Snn[nn] Wnnn[nn] o Ennn[nn] CB Posición pronosticada (C)20, 21, 26, 27, 33 Posición pronosticada del fenómeno al final del período de validez del mensaje SIGMET Nnn[nn] Wnnn[nn] o Nnn[nn] Ennn[nn] o Snn[nn] Wnnn[nn] o Snn[nn] Ennn[nn] o N OF Nnn[nn] o S OF Nnn[nn] o N OF Snn[nn] o S OF Snn[nn] [AND] W OF Wnnn[nn] o E OF Wnnn[nn] o W OF Ennn[nn] o E OF Ennn[nn] o N OF Nnn[nn] o N OF Snn[nn] AND S OF Nnn[nn] o S OF Snn[nn] Mensaje AIRMET Ejemplos Ejemplos — N30 W170 — N OF N30 S OF S50 AND W OF E170 S OF N46 AND N OF N39 NE OF LINE N35 W020 – N45 W040 SW OF LINE N48 W020 – N43 E010 AND NE OF LINE N43 W020 – N38 E010 WI N20 W090 – N05 W090 – N10 W100 – N20 W100 – N20 W090 o W OF Wnnn[nn] o W OF Ennn[nn] AND E OF Wnnn[nn] o E OF Ennn[nn] APRX 50KM WID LINE BTN N64 W017 – N57 W005 – N55 E010 – N55 E030 o N OF LINE22 o NE OF LINE22 o E OF LINE22 o SE OF LINE22 o S OF LINE22 o SW OF LINE22 o W OF LINE22 o NW OF LINE22 Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] [– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] [AND N OF LINE22 o NE OF LINE22 o E OF LINE22 o SE OF LINE22 o S OF LINE22 o SW OF LINE22 o W OF LINE22 o NW OF LINE22 Nnn[nn] Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]
+
+– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] [– Nnn[nn] o Snn[nn] ENTIRE FIR ENTIRE UIR ENTIRE FIR/UIR ENTIRE CTA NO VA EXP WI 30KM OF N6030 E02550 WI 150NM OF TC CENTRE 11 de Noviembre, 2022 1-AP6-14 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Elementos Contenido detallado Plantilla SIGMET Plantilla AIRMET Mensaje SIGMET Ejemplos Wnnn[nn] o Ennn[nn]]] o WI22, 23 Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] o APRX nnKM WID LINE22 BTN (nnNM WID LINE22 BTN) Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] [– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] [ – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] o ENTIRE FIR o ENTIRE UIR o ENTIRE FIR/UIR o ENTIRE CTA o28 NO VA EXP o25 WI nnKM (o nnNM) OF Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] o24 WI nnnKM (nnnNM) OF TC CENTRE Mensaje Mensaje Contenido detallado Plantilla SIGMET Plantilla AIRMET [AND]29 — AND — O 11 de Noviembre, 2022 1-AP6-15 Cuarta Edición
+Elementos Contenido detallado Plantilla SIGMET Plantilla AIRMET Mensaje SIGMET Mensaje AIRMET Ejemplos Wnnn[nn] o Ennn[nn]]] o WI22, 23 Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] o APRX nnKM WID LINE22 BTN (nnNM WID LINE22 BTN) Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] [– Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] [ – Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn]] o ENTIRE FIR o ENTIRE UIR o ENTIRE FIR/UIR o ENTIRE CTA o28 NO VA EXP o25 WI nnKM (o nnNM) OF Nnn[nn] o Snn[nn] Wnnn[nn] o Ennn[nn] o24 WI nnnKM (nnnNM) OF TC CENTRE Ejemplos Mensaje Mensaje Contenido detallado Plantilla SIGMET Plantilla AIRMET Elementos SIGMET Ejemplos AIRMET Ejemplos [AND]29 — AND — Repetición de elementos (C)29 Repetición de elementos incluidos en un mensaje SIGMET para nubes de cenizas volcánicas o ciclones tropicales O 11 de Noviembre, 2022 1-AP6-15 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
@@ -5023,11 +5245,11 @@ C = inclusión condicional, incluido de ser aplicable;
 
 • En la Tabla A6-4 del presente apéndice se indican los valores y las resoluciones de los elementos numéricos incluidos en las Aero notificaciones especiales.
 
-Elementos Contenido detallado Plantilla1,2 Ejemplos Identificación (M) Identificación del mensaje ARS ARS Identificación de aeronave (M) Distintivo de llamada radiotelefónica de aeronave Fenómeno observado (M) Descripción del fenómeno observado que lleva a expedir la aeronotificación especial4 nnnnnn VA8123 TS TSGR TS TSGR SEV TURB SEV ICE SEV MTW SEV MTW HVY DS HVY DS HVY SS HVY SS 11 de Noviembre, 2022 1-AP6-17 Cuarta Edición
+Elementos Contenido detallado Plantilla1,2 Ejemplos Identificación (M) Identificación del mensaje ARS ARS Identificación de aeronave (M) Distintivo de llamada radiotelefónica de aeronave Fenómeno observado (M) Descripción del fenómeno observado que lleva a expedir la aeronotificación especial4 nnnnnn VA8123 TS TSGR TS TSGR SEV TURB SEV ICE SEV TURB SEV ICE SEV MTW SEV MTW HVY DS HVY DS HVY SS HVY SS 11 de Noviembre, 2022 1-AP6-17 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Elementos Contenido detallado Hora de observación (M) Hora de observación del fenómeno observado Lugar observado (C) Lugar [indicando latitud y longitud (en grados y minutos)] del fenómeno observado Plantilla1,2 Ejemplos VA CLD VA [MT nnnnnnnnnn] VA CLD VA VA MT ASHVAL5 MOD TURB MOD ICE MOD TURB MOD ICE OBS AT nnnnZ OBS AT 1210Z NnnnnWnnnnn o NnnnnEnnnnn o SnnnnWnnnnn o SnnnnEnnnnn N2020W07005 S4812E01036 FL390 FL180/210 3000M 12000FT Notas
+Elementos Contenido detallado Hora de observación (M) Hora de observación del fenómeno observado Lugar observado (C) Lugar [indicando latitud y longitud (en grados y minutos)] del fenómeno observado Nivel observado (C) Nivel de vuelo o altitud del fenómeno observado (C) Notas Plantilla1,2 Ejemplos VA CLD VA [MT nnnnnnnnnn] VA CLD VA VA MT ASHVAL5 MOD TURB MOD ICE MOD TURB MOD ICE OBS AT nnnnZ OBS AT 1210Z NnnnnWnnnnn o NnnnnEnnnnn o SnnnnWnnnnn o SnnnnEnnnnn N2020W07005 S4812E01036 FLnnn o FLnnn/nnn o nnnnM (o [n]nnnnFT) FL390 FL180/210 3000M 12000FT
 
 1. Vientos y temperaturas no han de remitirse en enlace ascendente a otras aeronaves en vuelo de conformidad con AP6 ((c), (ii)).
 
@@ -5051,7 +5273,7 @@ Elementos Contenido detallado Plantillas Ejemplos Indicador de lugar del aeródr
 
 SECCIÓN 1 RAC - 03
 
-Fenómeno (M)2 Descripción del fenómeno que causa la expedición del aviso de aeródromo Fenómeno observado o pronosticado (M) Indicación de si se observó la información y si se espera que continúe o se pronostica que continúe TC3 nnnnnnnnnn o [HVY] TS o GR o [HVY] SN [nnCM]3 o [HVY] FZRA o [HVY] FZDZ o RIME4 o [HVY] SS o [HVY] DS o SA o DU o SFC WSPD nn[n]MPS MAX nn[n] (SFC WSPD nn[n]KT MAX nn[n]) o SFC WIND nnn/nn[n]MPS MAX nn[n] (SFC WIND nnn/nn[n]KT MAX nn[n]) o SQ o FROST o TSUNAMI o VA [DEPO] o TOX CHEM o Texto libre de hasta 32 caracteres 5 TC ANDREW HVY SN 25CM SFC WSPD 20MPS MAX 30 VA TSUNAMI OBS [AT nnnnZ] o FCST OBS AT 1200Z OBS Cambios de intensidad (C) Cambios previstos de intensidad INTSF o WKN o NC O Cancelación del aviso de aeródromo6 Cancelación del aviso de aeródromo mencionando su identificación CNL AD WRNG [n]n nnnnnn/nnnnnn CNL AD WRNG 2 211230/2115306
+Fenómeno (M)2 Descripción del fenómeno que causa la expedición del aviso de aeródromo Fenómeno observado o pronosticado (M) Indicación de si se observó la información y si se espera que continúe o se pronostica que continúe TC3 nnnnnnnnnn o [HVY] TS o GR o [HVY] SN [nnCM]3 o [HVY] FZRA o [HVY] FZDZ o RIME4 o [HVY] SS o [HVY] DS o SA o DU o SFC WSPD nn[n]MPS MAX nn[n] (SFC WSPD nn[n]KT MAX nn[n]) o SFC WIND nnn/nn[n]MPS MAX nn[n] (SFC WIND nnn/nn[n]KT MAX nn[n]) o SQ o FROST o TSUNAMI o VA [DEPO] o TOX CHEM o Texto libre de hasta 32 caracteres 5 TC ANDREW HVY SN 25CM SFC WSPD 20MPS MAX 30 VA TSUNAMI OBS [AT nnnnZ] o FCST OBS AT 1200Z OBS Cambios de intensidad (C) Cambios previstos de intensidad INTSF o WKN o NC O Cancelación del aviso de aeródromo6 Cancelación del aviso de aeródromo mencionando su identificación WKN CNL AD WRNG [n]n nnnnnn/nnnnnn CNL AD WRNG 2 211230/2115306
 
 1. Lugar ficticio.
 
@@ -5075,13 +5297,17 @@ C = inclusión condicional, incluido de ser aplicable.
 
 • En los PANS-ABC (Doc. 8400), figuran las explicaciones de las abreviaturas.
 
-Elementos Contenido detallado Plantillas Ejemplo Indicador de lugar del aeródromo (M) Indicador de lugar del aeródromo nnnn YUCC1 Identificador del tipo de mensaje (M) Tipo de mensaje y número secuencial WS WRNG [n]n WS WRNG 1 Hora de origen y período de validez (M) Día y hora de expedición y, de ser aplicable, período de validez en UTC nnnnnn [VALID TL nnnnnn] o [VALID nnnnnn/nnnnnn] 211230 VALID TL 211330 221200 VALID 221215/221315 SI HA DE CANCELARSE EL AVISO DE CIZALLADURA DEL VIENTO, VÉANSE LOS DETALLES AL FINAL DE LA PLANTILLA Fenómeno (M) Identificación del fenómeno y su lugar [MOD] o [SEV] WS IN APCH o [MOD] o [SEV] WS [APCH] RWYnnn 11 de Noviembre, 2022 1-AP6-19 Cuarta Edición
+Elementos Contenido detallado Plantillas Ejemplo Indicador de lugar del aeródromo (M) Indicador de lugar del aeródromo nnnn YUCC1 Identificador del tipo de mensaje (M) Tipo de mensaje y número secuencial WS WRNG [n]n WS WRNG 1 Hora de origen y período de validez (M) Día y hora de expedición y, de ser aplicable, período de validez en UTC nnnnnn [VALID TL nnnnnn] o [VALID nnnnnn/nnnnnn] 211230 VALID TL 211330 221200 VALID 221215/221315 SI HA DE CANCELARSE EL AVISO DE CIZALLADURA DEL VIENTO, VÉANSE LOS DETALLES AL FINAL DE LA PLANTILLA Fenómeno (M) Identificación del fenómeno y su lugar [MOD] o [SEV] WS IN APCH o WS APCH RWY12 MOD WS RWY34 [MOD] o [SEV] WS [APCH] RWYnnn 11 de Noviembre, 2022 1-AP6-19 Cuarta Edición
 
-SECCIÓN 1 RAC - 03 o [MOD] o [SEV] WS IN CLIMB-OUT o [MOD] o [SEV] WS CLIMB-OUT RWYnnn o MBST IN APCH o MBST [APCH] RWYnnn o MBST IN CLIMB-OUT o MBST CLIMB-OUT RWYnnn Fenómeno observado, notificado o pronosticado (M) Detalles del fenómeno (C)2 Descripción del fenómeno que causa la expedición del aviso de cizalladura del viento O Cancelación del aviso de cizalladura del viento3 Cancelación del aviso de cizalladura del viento mencionando su identificación Notas
+SECCIÓN 1 RAC - 03 o [MOD] o [SEV] WS IN CLIMB-OUT o [MOD] o [SEV] WS CLIMB-OUT RWYnnn o MBST IN APCH o MBST [APCH] RWYnnn WS IN CLIMB-OUT MBST APCH RWY26 MBST IN CLIMB-OUT o MBST IN CLIMB-OUT o MBST CLIMB-OUT RWYnnn Fenómeno observado, notificado o pronosticado (M) Identificación de si el fenómeno se observa o se notifica y si se espera que continúe o se pronostica Detalles del fenómeno (C)2 Descripción del fenómeno que causa la expedición del aviso de cizalladura del viento O Cancelación del aviso de cizalladura del viento3 Cancelación del aviso de cizalladura del viento mencionando su identificación Notas
 
 1. Lugar ficticio.
 
 2. Disposiciones adicionales en AP6 ((f), (2), (iii).
+
+REP AT nnnn nnnnnnnn o OBS [AT nnnn] o
+
+FCST REP AT 1510 B747 OBS AT 1205 FCST
 
 SFC WIND: nnn/nnMPS (o nnn/nnKT) nnnM (nnnFT)- WIND: nnn/nnMPS (o nnn/nnKT) o nnKMH (o nnKT) LOSS nnKM (o nnNM) FNA RWYnn o nnKMH (o nnKT) GAIN nnKM (o nnNM) FNA RWYnn SFC WIND: 320/5MPS 60M-WIND:
 
@@ -5123,7 +5349,7 @@ M 000 – 2 970 30 M 3 000 – 20 000 300 FT
 
 KMH
 
-0 – 300 10 KT 0 – 150 5 * Sin dimensiones Ejemplo A6-1. Mensaje SIGMET y AIRMET y cancelaciones correspondientes SIGMET Cancelación de la información SIGMET YUDD SIGMET 2 VALID 101200/101600 YUSO – YUDD SHANLON FIR/UIR OBSC TS FCST S DE N54 AND E OF W012 TOP FL390 MOV E 20KT WKN AIRMET YUDD AIRMET 1 VALID 151520/151800 YUSO – YUDD SHANLON FIR ISOL TS OBS N DE S50 TOP ABV FL100 STNR WKN Cancelación de un AIRMET YUDD AIRMET 2 VALID 151650/151800 YUSO – YUDD SHANLON FIR CNL AIRMET 1 151520/151800 Ejemplo A6-2. Mensaje SIGMET para ciclones tropicales YUCC SIGMET 3 VALID 251600/252200 YUDO – YUCC AMSWELL FIR TC GLORIA PSN N2706 W07306 CB OBS AT 1600Z WI 250NM OF TC CENTRE TOP FL500 NC FCST AT 2200Z TC CENTRE PSN N2740 W07345 Significado:
+0 – 300 10 KT 0 – 150 5 * Sin dimensiones Ejemplo A6-1. Mensaje SIGMET y AIRMET y cancelaciones correspondientes SIGMET Cancelación de la información SIGMET YUDD SIGMET 2 VALID 101200/101600 YUSO – YUDD SHANLON FIR/UIR OBSC TS FCST S DE N54 AND E OF W012 TOP FL390 MOV E 20KT WKN AIRMET YUDD AIRMET 1 VALID 151520/151800 YUSO – YUDD SHANLON FIR ISOL TS OBS N DE S50 TOP ABV FL100 STNR WKN YUDD SIGMET 3 VALID 101345/101600 YUSO – YUDD SHANLON FIR/UIR CNL SIGMET 2 101200/101600 Cancelación de un AIRMET YUDD AIRMET 2 VALID 151650/151800 YUSO – YUDD SHANLON FIR CNL AIRMET 1 151520/151800 Ejemplo A6-2. Mensaje SIGMET para ciclones tropicales YUCC SIGMET 3 VALID 251600/252200 YUDO – YUCC AMSWELL FIR TC GLORIA PSN N2706 W07306 CB OBS AT 1600Z WI 250NM OF TC CENTRE TOP FL500 NC FCST AT 2200Z TC CENTRE PSN N2740 W07345 Significado:
 
 El tercer mensaje SIGMET para la región de información de vuelo AMSWELL* (identificada por el centro de control de área YUCC Amswell), expedido por la oficina de vigilancia meteorológica Donlon/Internacional* (YUDO) desde las 0001 UTC; el mensaje es válido desde las 1600 UTC hasta las 2200 UTC el día 25 del mes; el ciclón tropical Gloria a 27 grados 6 minutos norte y 73 grados 6 minutos oeste; cumulonimbus fue observado a las 1600 UTC hasta una distancia de 250 millas marinas del centro del ciclón tropical con una cima alcanzando 050 pies; no se esperan cambios en intensidad; a las 2200 UTC el centro del ciclón tropical se pronostica que se localice a 27 grados 40 minutos norte y 73 grados 45 minutos oeste.
 
@@ -5189,19 +5415,23 @@ ESPECIFICACIONES TÉCNICAS RELATIVAS A INFORMACIÓN CLIMATOLÓGICA AERONÁUTICA 
 
 (ii) Las tablas climatológicas de aeródromo deben incluir la información requerida para la preparación de los resúmenes climatológicos de aeródromo, de conformidad con RAC 03.140.
 
+(2) Resúmenes climatológicos de aeródromo.
+
 (i) Los resúmenes climatológicos de aeródromo debe abarcar lo siguiente:
 
 (A) Frecuencia de casos en que el alcance visual en la pista/la visibilidad o la altura de la base de la capa de nubes más baja de extensión BKN u OVC sean inferiores a determinados valores, a horas determinadas;
 
-(B) Frecuencia de casos en que la visibilidad sea inferior a determinados valores, a horas 11 de Noviembre, 2022 1-AP7-1 Cuarta Edición
+(B) Frecuencia de casos en que la visibilidad sea inferior a determinados valores, a horas determinadas;
+
+11 de Noviembre, 2022 1-AP7-1 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
 (C) Frecuencia de casos en que la altura de la base de la capa de nubes más baja de extensión BKN u OVC sea inferior a determinados valores, a horas determinadas;
 
-(D) Frecuencia de casos en que la dirección y la velocidad del viento concurrentes estén dentro de
+(D) Frecuencia de casos en que la dirección y la velocidad del viento concurrentes estén dentro de determinada gama de valores;
 
-(E) Frecuencia de casos en que la temperatura en la superficie esté comprendida en determinados
+(E) Frecuencia de casos en que la temperatura en la superficie esté comprendida en determinados intervalos de 5°C, a horas determinadas; y
 
 (F) Valor medio y variaciones respecto a la media, incluso los valores máximo y mínimo de los elementos meteorológicos, cuando sean necesarios para planificación operacional, incluso para los cálculos de performance de despegue.
 
@@ -5219,6 +5449,8 @@ ESPECIFICACIONES TÉCNICAS RELATIVAS A SERVICIOS PRESTADOS A EXPLOTADORES Y MIEM
 
 1. textos escritos o impresos, incluidos mapas y formularios especificados;
 
+2. datos en forma digital;
+
 3. exposición verbal;
 
 4. consulta;
@@ -5235,7 +5467,7 @@ ESPECIFICACIONES TÉCNICAS RELATIVAS A SERVICIOS PRESTADOS A EXPLOTADORES Y MIEM
 
 (3) A petición del explotador, la información meteorológica proporcionada para la planificación de los vuelos debe incluir datos para determinar la altitud más bajo utilizable.
 
-(b) ESPECIFICACIONES RELATIVAS A LA INFORMACIÓN PARA LA PLANIFICACIÓN PREVIA AL
+(b) ESPECIFICACIONES RELATIVAS A LA INFORMACIÓN PARA LA PLANIFICACIÓN PREVIA AL VUELO Y NUEVA PLANIFICACIÓN EN VUELO
 
 (1) Formato de la información reticular en altitud.
 
@@ -5265,7 +5497,7 @@ SECCIÓN 1 RAC - 03
 
 (1) Información por presentar
 
-(i) La información presentada debe ser fácilmente accesible a los miembros de la tripulación de vuelo
+(i) La información presentada debe ser fácilmente accesible a los miembros de la tripulación de vuelo u otro personal de operaciones de vuelo.
 
 (d) ESPECIFICACIONES RELATIVAS A LA DOCUMENTACIÓN DE VUELO.
 
@@ -5291,7 +5523,9 @@ SECCIÓN 1 RAC - 03 modelos y métodos de preparación basándose en requisitos 
 
 (2) Mapas de la documentación de vuelo:
 
-(A) Los mapas incluidos en la documentación de vuelo deben ser sumamente claros y legibles y tener
+(i) Características de los mapas:
+
+(A) Los mapas incluidos en la documentación de vuelo deben ser sumamente claros y legibles y tener las siguientes características físicas:
 
 (1) Para mayor comodidad, los mapas deben tener unos 42 × 30 cm (tamaño normalizado A3) como máximo y unos 21 × 30 cm (tamaño normalizado A4) como mínimo. La elección entre estos tamaños dependerá de la extensión de las rutas y del número de detalles que sea preciso indicar en los mapas, de acuerdo con lo convenido entre las autoridades meteorológicas y los usuarios interesados;
 
@@ -5307,13 +5541,15 @@ SECCIÓN 1 RAC - 03
 
 (5) Debe presentarse una retícula geográfica con los meridianos y los paralelos representados por líneas de puntos cada 10° de latitud y longitud; la separación entre puntos debe ser de 1°;
 
-(6) Los valores de latitud y longitud debe indicarse en varios puntos en todo el mapa (es decir, no
+(6) Los valores de latitud y longitud debe indicarse en varios puntos en todo el mapa (es decir, no solamente en los márgenes); y
 
 (7) las marcas en los mapas para la documentación de vuelo deben ser claras y sencillas e indicar de manera inequívoca, el nombre del centro mundial de pronósticos de área o para información no elaborada por el sistema mundial de pronósticos de área (WAFS), el tipo de mapa, la fecha y el período de validez y, de ser necesario, los tipos de unidades utilizados de forma inequívoca.
 
 • Al trazar formas sobre mapas, en particular polígonos, es necesario hacer las debidas correcciones si se trazan sobre proyecciones distintas de aquellas utilizadas en la producción de un área de pronóstico original.
 
-(B) La información meteorológica que figura en la documentación de vuelo se representará en la forma (1) Los vientos se indicarán en los mapas mediante flechas con plumas y banderolas sombreadas sobre una retícula suficientemente densa;
+(B) La información meteorológica que figura en la documentación de vuelo se representará en la forma siguiente.
+
+(1) Los vientos se indicarán en los mapas mediante flechas con plumas y banderolas sombreadas sobre una retícula suficientemente densa;
 
 (2) Las temperaturas se indicarán mediante cifras sobre una retícula suficientemente densa;
 
@@ -5329,6 +5565,8 @@ SECCIÓN 1 RAC - 03
 
 SECCIÓN 1 RAC - 03 tiempo, la altitud y la extensión geográfica, a menos que se convenga otra cosa entre la autoridad meteorológica y el explotador interesado.
 
+(iii) Indicaciones de altura.
+
 En la documentación de vuelo, las indicaciones de altura se darán del modo siguiente:
 
 (A) Todas las referencias a las condiciones meteorológicas en ruta, tales como indicaciones de altura de vientos en altitud, turbulencia o bases y cimas de nubes, se expresarán, de preferencia, en niveles de vuelo, pero puede también expresarse en presión, altitud o, para los vuelos a poca altura, en altura por encima del nivel del terreno; y
@@ -5336,6 +5574,8 @@ En la documentación de vuelo, las indicaciones de altura se darán del modo sig
 (B) Todas las referencias a las condiciones meteorológicas de aeródromo, tales como indicaciones de altura de las bases de nubes, se expresarán como altura sobre la elevación del aeródromo.
 
 (3) Especificaciones relativas a los vuelos a poca altura.
+
+(i) En forma de mapa.
 
 (A) Cuando se proporcionen pronósticos en forma de mapa, la documentación para vuelos a poca altura, incluso los realizados de conformidad con las reglas de vuelo visual, que se efectúen hasta 100 pies (o hasta 150 pies en zonas montañosas, o más, de ser necesario), debe contener la siguiente información pertinente al vuelo:
 
@@ -5345,9 +5585,13 @@ En la documentación de vuelo, las indicaciones de altura se darán del modo sig
 
 (3) Los mapas del tiempo significativo según se indica en el AP5 ((d), (3),(ii)).
 
+(ii) En lenguaje claro abreviado.
+
 (A) Cuando los pronósticos no se proporcionan en forma de mapa, la documentación para vuelos a poca altura, incluso los realizados de conformidad con las reglas de vuelo visual, que se efectúen hasta 100 pies (hasta 150 pies en zonas montañosas, o más, de ser necesario), debe contener la siguiente información pertinente al vuelo:
 
 (1) La información SIGMET y AIRMET; y
+
+(2) Los pronósticos de área GAMET.
 
 • En el Apéndice 5 figura un ejemplo de pronóstico de área GAMET.
 
@@ -5360,6 +5604,8 @@ En la documentación de vuelo, las indicaciones de altura se darán del modo sig
 SECCIÓN 1 RAC - 03
 
 (i) Los sistemas de información automatizada previa al vuelo que ofrecen dispositivos de información por autoservicio proporcionarán acceso a los explotadores y miembros de la tripulación de vuelo para que realicen consultas, de ser necesario, con una oficina meteorológica de aeródromo por teléfono u otro medio adecuado de telecomunicación.
+
+(2) Especificaciones detalladas de los sistemas.
 
 (i) Los sistemas de información automatizada previa al vuelo que proporcionen información meteorológica para auto información, planificación previa al vuelo y documentación de vuelo deben:
 
@@ -5383,7 +5629,9 @@ Las abreviaturas y códigos de la OACI y los indicadores de lugar figuran respec
 
 (i) La información meteorológica para la planificación por el explotador destinada a aeronaves en vuelo debe proporcionarse durante el transcurso del vuelo y, por lo general, contener todos o algunos de los siguientes elementos:
 
-(A) METAR y SPECI (incluidos los pronósticos de tendencias expedidos según acuerdos regionales 11 de Noviembre, 2022 1-AP8-6 Carta Edición
+(A) METAR y SPECI (incluidos los pronósticos de tendencias expedidos según acuerdos regionales de navegación aérea);
+
+11 de Noviembre, 2022 1-AP8-6 Carta Edición
 
 SECCIÓN 1 RAC - 03
 
@@ -5529,7 +5777,7 @@ SECCIÓN 1 RAC - 03 APÉNDICE 9.
 
 ESPECIFICACIONES TÉCNICAS RELATIVAS A LA INFORMACIÓN PARA LOS SERVICIOS DE TRÁNSITO AÉREO, LOS SERVICIOS DE BÚSQUEDA Y SALVAMENTO Y LOS SERVICIOS DE INFORMACIÓN AERONÁUTICA (Véase SUB PARTE I de este RAC)
 
-(a) INFORMACIÓN QUE HA DE PROPORCIONARSE A LAS DEPENDENCIAS DE LOS SERVICIOS DE
+(a) INFORMACIÓN QUE HA DE PROPORCIONARSE A LAS DEPENDENCIAS DE LOS SERVICIOS DE TRÁNSITO AÉREO.
 
 (1) Lista de información para la torre de control de aeródromo.
 
@@ -5591,7 +5839,7 @@ SECCIÓN 1 RAC - 03
 
 (ii) Cuando se pongan a disposición de las dependencias de los servicios de tránsito aéreo datos en altitud tratados mediante computadora, relativos a puntos reticulares en forma digital, para utilizarse en las computadoras de los servicios de tránsito aéreo, el contenido, formato y arreglos para su transmisión debe ser los convenidos entre la autoridad meteorológica y la autoridad ATS competente. Normalmente los datos deben proporcionarse tan pronto como sea posible después de terminado el tratamiento de los pronósticos.
 
-(b) INFORMACIÓN QUE HA DE PROPORCIONARSE A LAS DEPENDENCIAS DE LOS SERVICIOS
+(b) INFORMACIÓN QUE HA DE PROPORCIONARSE A LAS DEPENDENCIAS DE LOS SERVICIOS DE BÚSQUEDA Y SALVAMENTO.
 
 (1) Lista de información.
 
@@ -5603,9 +5851,11 @@ La información que haya de proporcionarse a los centros coordinadores de salvam
 
 (iii) Visibilidad y fenómenos que reduzcan la visibilidad;
 
+(iv) Viento en la superficie y viento en altitud;
+
 (v) Estado del suelo; en particular, todo el suelo nevado o inundado;
 
-(vi) La temperatura de la superficie del mar, el estado del mar, la capa de hielo, si la hubiere, y las corrientes oceánicas, si es pertinente para el área de búsqueda; y
+(vi) La temperatura de la superficie del mar, el estado del mar, la capa de hielo, si la hubiere, y las corrientes oceánicas, si es pertinente para el área de búsqueda; y (vii) Datos sobre la presión al nivel del mar.
 
 (2) Información que ha de proporcionarse a solicitud.
 
@@ -5617,13 +5867,13 @@ SECCIÓN 1 RAC - 03
 
 (ii) Para facilitar las operaciones de búsqueda y salvamento, la oficina meteorológica de aeródromo o la OVM designada debe proporcionar, a petición:
 
-(A) Información completa y detallada acerca de las condiciones meteorológicas actuales y previstas
+(A) Información completa y detallada acerca de las condiciones meteorológicas actuales y previstas en el área de búsqueda; y
 
 (B) Condiciones actuales y previstas en ruta, relativas a los vuelos de la aeronave de búsqueda de ida y regreso al aeródromo desde la cual se realizan las operaciones de búsqueda.
 
 (iii) A petición del centro coordinador de salvamento, la oficina meteorológica de aeródromo o la oficina de vigilancia meteorológica designada debe proporcionar, o hacer arreglos para que se proporcione, la información meteorológica que los barcos que intervengan en las operaciones de búsqueda y salvamento necesiten en relación con tales actividades.
 
-(c) INFORMACIÓN QUE HA DE PROPORCIONARSE A LAS DEPENDENCIAS DE LOS SERVICIOS
+(c) INFORMACIÓN QUE HA DE PROPORCIONARSE A LAS DEPENDENCIAS DE LOS SERVICIOS DE INFORMACIÓN AERONÁUTICA.
 
 (1) Lista de información.
 
@@ -5637,6 +5887,8 @@ De ser necesario, se proporcionarán los siguientes datos a las dependencias de 
 
 (A) El establecimiento, la eliminación o las modificaciones de importancia en el funcionamiento de los servicios meteorológicos aeronáuticos. Es necesario proporcionar estos datos a la dependencia de los servicios de información aeronáutica con suficiente antelación a su fecha de entrada en vigor para que pueda expedirse un NOTAM de conformidad con lo previsto en el Anexo 15, 6.3.2.2 y 6.3.2.3;
 
+(B) El acaecimiento de actividad volcánica; y
+
 • La información necesaria se indica en el RAC 03.030 (b) y en el RAC 03.075
 
 (C) Información recibida sobre la liberación de materiales radiactivos a la atmósfera, según lo convenido entre la autoridad meteorológica y las autoridades de aviación civil competentes interesadas; y
@@ -5649,7 +5901,7 @@ De ser necesario, se proporcionarán los siguientes datos a las dependencias de 
 
 SECCIÓN 1 RAC - 03
 
-(A) Las modificaciones importantes previstas en los procedimientos, servicios e instalaciones
+(A) Las modificaciones importantes previstas en los procedimientos, servicios e instalaciones meteorológicos aeronáuticos disponibles; y
 
 (B) Los efectos de determinados fenómenos meteorológicos en las operaciones de las aeronaves.
 
@@ -5673,7 +5925,7 @@ ESPECIFICACIONES TÉCNICAS RELATIVAS A LAS NECESIDADES Y UTILIZACIÓN DE LAS COM
 
 (ii) Cuando se proporcionen los datos en altitud relativos a puntos reticulares en forma digital, para ser utilizados en las computadoras de los servicios de tránsito aéreo, los arreglos para su transmisión debe ser los convenidos entre las autoridades meteorológicas y la autoridad ATS competente.
 
-(b) USO DE LAS COMUNICACIONES DEL SERVICIO FIJO AERONÁUTICO Y DE INTERNET
+(b) USO DE LAS COMUNICACIONES DEL SERVICIO FIJO AERONÁUTICO Y DE INTERNET PÚBLICA.
 
 (1) Boletines meteorológicos en formato alfanumérico.
 
@@ -5694,6 +5946,8 @@ Los boletines meteorológicos que contengan información meteorológica para las
 SECCIÓN 1 RAC - 03
 
 (B) El indicador de lugar de cuatro letras de la OACI, correspondiente a la ubicación geográfica de la oficina meteorológica que expide o compila el boletín meteorológico;
+
+(C) Un grupo día-hora; y
 
 (D) De ser necesario, un indicador de tres letras.
 
@@ -5797,7 +6051,7 @@ SECCIÓN 1 RAC - 03 ADJUNTO A. PRECISIÓN DE LA MEDICIÓN U OBSERVACIÓN OPERACI
 
 • La orientación contenida en esta tabla se refiere al RAC 03. 03.015, en particular a RAC 03.015 (g), y a la Sub parte C.
 
-Elementos que hay que observar Precisión de la medición u observación Viento medio en la superficie Variaciones respecto al viento medio en la superficie Visibilidad Alcance visual en la pista Dirección: ± 10º Velocidad: ± 0,5 m/s (1 kt) hasta 5 m/s (10 kt) ± 10% cuando pase de 5 m/s (10 kt) ± 1 m/s (2 kt), en términos de componentes longitudinales y laterales ± 50 m hasta 600 m ± 10% entre 600 m y 1 500 m ± 20% cuando pase de 1 500 m ± 10 m hasta 400 m ± 25 m entre 400 m y 800 m ± 10% cuando pase de 800 m Cantidad de nubes ± 1 octa Altura de las nubes Temperatura del aire y punto de rocío ± 1°C Valor de la presión (QNH, QFE) ± 0,5 hPa En la Guía de instrumentos y métodos de observación meteorológicos (núm. 8 de la OMM), se encuentra orientación sobre las incertidumbres de medición u observación.
+Elementos que hay que observar Precisión de la medición u observación Viento medio en la superficie Variaciones respecto al viento medio en la superficie Visibilidad Alcance visual en la pista operacionalmente conveniente* Dirección: ± 10º Velocidad: ± 0,5 m/s (1 kt) hasta 5 m/s (10 kt) ± 10% cuando pase de 5 m/s (10 kt) ± 1 m/s (2 kt), en términos de componentes longitudinales y laterales ± 50 m hasta 600 m ± 10% entre 600 m y 1 500 m ± 20% cuando pase de 1 500 m ± 10 m hasta 400 m ± 25 m entre 400 m y 800 m ± 10% cuando pase de 800 m Cantidad de nubes ± 1 octa Altura de las nubes ± 10 m (33 ft) hasta 100 m (330 ft) ± 10% cuando pase de 100 m (330 ft) Temperatura del aire y punto de rocío ± 1°C Valor de la presión (QNH, QFE) ± 0,5 hPa En la Guía de instrumentos y métodos de observación meteorológicos (núm. 8 de la OMM), se encuentra orientación sobre las incertidumbres de medición u observación.
 
 • En la Guía de instrumentos y métodos de observación meteorológicos (núm. 8 de la OMM), se encuentra orientación sobre las incertidumbres de medición u observación.
 
@@ -5821,11 +6075,11 @@ SECCIÓN 1 RAC - 03 ADJUNTO B. PRECISIÓN DE LOS PRONÓSTICOS OPERACIONALMENTE C
 
 • Si la precisión de los pronósticos permanece dentro de la gama operacionalmente conveniente indicada en la segunda columna, para el porcentaje de casos que figura en la tercera columna, el efecto de los errores en los pronósticos no se considera grave en comparación con los efectos de los errores de navegación y de otras incertidumbres operacionales.
 
-Porcentaje mínimo de Precisión de los pronósticos operacionalmente Dirección del viento ± 20° gama TAF 80% de los casos Velocidad del viento ± 2,5 m/s (5 kt) 80% de los casos ± 200 m hasta 800 m ± 30% entre 800 m y 10 km Acaecimiento o no acaecimiento 80% de los casos Una categoría por debajo de 450 m (1 500 ft) Acaecimiento o no acaecimiento de BKN u OVC entre 450 m (1 500 ft) y 3 000 m (10 000 ft) ± 30 m (100 ft) hasta 300 m (1 000 ft) ± 30% entre 300 m (1 000 ft) y 3 000 m (10 000 ft) Temperatura ± 1°C 70% de los casos Pronostico de tendencia Dirección del viento ± 20° 90% de los casos ± 2,5 m/s (5 kt) 90% de los casos ± 200 m hasta 800 m ± 30% entre 800 m y 10 km Precipitación Acaecimiento o no acaecimiento 90% de los casos Una categoría por debajo de 450 m (1 500 ft) Acaecimiento o no acaecimiento de BKN u OVC entre 450 m (1 500 ft) y 3 000 m (10 000 ft) Altura de las nubes ± 30 m (100 ft) hasta 300 m (1 000 ft) ± 30% entre 300 m (1 000 ft) y 3 000 m (10 000 ft) PRONÓSTICO DE DESPEGUE ± 20° 90% de los casos ± 2,5 m/s (5 kt) hasta 12,5 m/s (25 kt) 90% de los casos 11 de Noviembre, 2022 1-ADJ-B-1 Cuarta Edición
+Porcentaje mínimo de Precisión de los pronósticos operacionalmente Elementos que han de pronosticarse Dirección del viento ± 20° casos dentro de la conveniente gama TAF 80% de los casos Velocidad del viento ± 2,5 m/s (5 kt) 80% de los casos ± 200 m hasta 800 m ± 30% entre 800 m y 10 km Visibilidad 80% de los casos Acaecimiento o no acaecimiento 80% de los casos Precipitación Una categoría por debajo de 450 m (1 500 ft) Acaecimiento o no acaecimiento de BKN u OVC entre 450 m (1 500 ft) y 3 000 m (10 000 ft) Cantidad de nubes 70% de los casos ± 30 m (100 ft) hasta 300 m (1 000 ft) ± 30% entre 300 m (1 000 ft) y 3 000 m (10 000 ft) Altura de las nubes 70% de los casos Temperatura ± 1°C 70% de los casos Pronostico de tendencia Dirección del viento ± 20° 90% de los casos ± 2,5 m/s (5 kt) 90% de los casos Velocidad del viento ± 200 m hasta 800 m ± 30% entre 800 m y 10 km Visibilidad 90% de los casos Precipitación Acaecimiento o no acaecimiento 90% de los casos Una categoría por debajo de 450 m (1 500 ft) Acaecimiento o no acaecimiento de BKN u OVC entre 450 m (1 500 ft) y 3 000 m (10 000 ft) Cantidad de nubes 90% de los casos Altura de las nubes ± 30 m (100 ft) hasta 300 m (1 000 ft) ± 30% entre 300 m (1 000 ft) y 3 000 m (10 000 ft) PRONÓSTICO DE DESPEGUE 90% de los casos ± 20° 90% de los casos Dirección del viento ± 2,5 m/s (5 kt) hasta 12,5 m/s (25 kt) 90% de los casos Velocidad del viento 11 de Noviembre, 2022 1-ADJ-B-1 Cuarta Edición
 
 SECCIÓN 1 RAC - 03
 
-Temperatura del aire ± 1°C 90% de los casos Valor de la presión (QNH) ± 1 hPa 90% de los casos PRONÓSTICOS DE ÁREA, DE VUELO Y DE RUTA Temperatura en altitud ± 2°C [media para 900 km (500 NM)] 90% de los casos ± 20% 90% de los casos ± 5 m/s (10 kt) [Módulo de la diferencia vectorial para 900 km (500 NM)] Acaecimiento o no acaecimiento Lugar: ± 100 km (60 NM) Extensión vertical: ± 300 m (1 000 ft) Nivel de vuelo de la tropopausa: ± 300 m (1 000 ft) Nivel máximo del viento: ± 300 m (1 000 ft) 11 de Noviembre, 2022 1-ADJ-B-2 Cuarta Edición
+Temperatura del aire ± 1°C 90% de los casos Valor de la presión (QNH) ± 1 hPa 90% de los casos PRONÓSTICOS DE ÁREA, DE VUELO Y DE RUTA Temperatura en altitud ± 2°C [media para 900 km (500 NM)] 90% de los casos ± 20% 90% de los casos Humedad relativa ± 5 m/s (10 kt) [Módulo de la diferencia vectorial para 900 km (500 NM)] Vientos en altitud 90% de los casos Acaecimiento o no acaecimiento Lugar: ± 100 km (60 NM) Extensión vertical: ± 300 m (1 000 ft) Nivel de vuelo de la tropopausa: ± 300 m (1 000 ft) Nivel máximo del viento: ± 300 m (1 000 ft) Fenómenos meteorológicos significativos en ruta y nubes 11 de Noviembre, 2022 1-ADJ-B-2 Cuarta Edición
 
 9. N/A = no aplicable.
 
@@ -5897,11 +6151,11 @@ Cuarta Edición
 
 SECCIÓN 2 RAC - 03
 
-Tabla D-1. Escalones de umbral de iluminación Condición Umbral de iluminación Noche 8 × 10−7 ≤ 50 Valor intermedio 10−5 51 – 999 Día normal 10−4 1 000 – 12 000 Día luminoso (niebla con sol) 10−3 > 12 000 Figura D-1. Relación entre el umbral de iluminación ET (lx) y la luminancia de fondo B (cd/m2) 10 2 10 3 Umbra l de ilumin ación (lx) 10 4 10 5 10 6 10 7 log (ET) = 0,57 log (B) + 0,05 [log(B)] 2 – 6,66 1 10 100 1000 10 00 100 000 Luminancia de fondo (cd/m2) 11 de Noviembre 2022 1-ADJ-D-2 Cuarta Edición
+Tabla D-1. Escalones de umbral de iluminación Condición Umbral de iluminación (lx) Luminancia de fondo (cd/m2) Noche 8 × 10−7 ≤ 50 Valor intermedio 10−5 51 – 999 Día normal 10−4 1 000 – 12 000 Día luminoso (niebla con sol) 10−3 > 12 000 Figura D-1. Relación entre el umbral de iluminación ET (lx) y la luminancia de fondo B (cd/m2) 10 2 10 3 Umbra l de ilumin ación (lx) 10 4 10 5 10 6 10 7 log (ET) = 0,57 log (B) + 0,05 [log(B)] 2 – 6,66 1 10 100 1000 10 00 100 000 Luminancia de fondo (cd/m2) 11 de Noviembre 2022 1-ADJ-D-2 Cuarta Edición
 
 SECCIÓN 1 RAC - 03 ADJUNTO E. INTERVALOS ESPACIALES Y RESOLUCIONES PARA LA INFORMACIÓN DE ASESORAMIENTO SOBRE LAS CONDICIONES METEOROLÓGICAS ESPACIALES (Véase el Apéndice 2 ((g), (1)) de este RAC) Elementos que han de pronosticarse Intervalo Resolución Nivel de vuelo afectado por la radiación:
 
-250-600 10 Longitudes para los avisos:(grados) 000 – 180 15 Latitudes para los avisos:(grados) 00 – 90 10 Latitudes altas del hemisferio norte (HNH) N9000 - N6000 latitud para los Latitudes medias del hemisferio norte (MNH) N6000 - N3000 avisos:
+250-600 10 Longitudes para los avisos:(grados) 000 – 180 15 Latitudes para los avisos:(grados) 00 – 90 10 Latitudes altas del hemisferio norte (HNH) N9000 - N6000 Bandas de latitud para los 30 Latitudes medias del hemisferio norte (MNH) N6000 - N3000 avisos:
 
 Latitudes ecuatoriales del hemisferio norte (EQN) N3000 - N0000 Latitudes ecuatoriales del hemisferio sur (EQS) S0000 - S3000 Latitudes medias del hemisferio sur (MSH) S3000 - S6000 Latitudes altas del hemisferio sur (HSH) S6000 - S9000 11 de Noviembre 2022 1-ADJ-E-1 Cuarta Edición
 
@@ -5959,7 +6213,23 @@ CCA 03.010 Formación e instrucción del personal meteorológico.
 
 (Ver RAC 03.011) El manual de funciones y responsabilidades del personal de meteorología aeronáutica como mínimo debe de contener la siguiente estructura:
 
-(a) Datos de identificación del puesto 11 de Noviembre, 2022 2-A-1 Cuarta Edición
+(a) Datos de identificación del puesto
+
+1. Título del puesto
+
+2. Nombre Alternativo (si aplica)
+
+3. Código (si aplica)
+
+4. Departamento al que pertenece
+
+5. Unidad a la que pertenece
+
+6. De quién depende
+
+7. A quién supervisa
+
+(b) Descripción y función del puesto 11 de Noviembre, 2022 2-A-1 Cuarta Edición
 
 SECCIÓN 2 RAC - 03
 
@@ -6035,9 +6305,9 @@ Ver (RAC 03.015 )
 
 (c) Los requisitos relativos al intercambio de información meteorológica operacional se presentan en el la subparte J y en el Apéndice 10 de este RAC.
 
-(d) En el Adjunto A se da orientación sobre la precisión de la medición u observación operacionalmente
+(d) En el Adjunto A se da orientación sobre la precisión de la medición u observación operacionalmente conveniente.
 
-(e) En el Adjunto B figura orientación sobre la precisión de los pronósticos operacionalmente (f) Los textos de orientación sobre la aplicación de los principios relativos a factores humanos pueden encontrarse en el Manual de instrucción sobre factores humanos (Doc 9683).
+(e) En el Adjunto B figura orientación sobre la precisión de los pronósticos operacionalmente conveniente (f) Los textos de orientación sobre la aplicación de los principios relativos a factores humanos pueden encontrarse en el Manual de instrucción sobre factores humanos (Doc 9683).
 
 11 de Noviembre, 2022 2-A-3 Cuarta Edición
 
@@ -6103,7 +6373,9 @@ CCA 03.060 Contenido de los informes.
 
 (Ver RAC 03.060 )
 
-(a) Los indicadores de lugar citados en (2) y sus significados están publicados en Indicadores de lugar CCA 03.065 Observación y notificación de elementos meteorológicos.
+(a) Los indicadores de lugar citados en (2) y sus significados están publicados en Indicadores de lugar (Doc 7910).
+
+CCA 03.065 Observación y notificación de elementos meteorológicos.
 
 (Ver RAC 03.065)
 
@@ -6111,7 +6383,7 @@ CCA 03.060 Contenido de los informes.
 
 (b) El Manual de métodos para la observación y la información del alcance visual en la pista (Doc 9328), contiene orientación relativa al alcance visual en la pista.
 
-(c) Pista para aproximaciones de precisión está definida en el Anexo 14, Volumen I, Capítulo 1, bajo CCA 03.070 Notificación de la información meteorológica a partir de sistemas automáticos de observación.
+(c) Pista para aproximaciones de precisión está definida en el Anexo 14, Volumen I, Capítulo 1, bajo el título “Pista de vuelo por instrumentos” CCA 03.070 Notificación de la información meteorológica a partir de sistemas automáticos de observación.
 
 (Ver RAC 03.070)
 
@@ -6187,7 +6459,9 @@ CCA 03.135 Disposiciones generales.
 
 (a) Cuando no sea posible satisfacer las necesidades de información climatológica aeronáutica a nivel nacional, la recopilación, procesamiento y almacenamiento de los datos de observaciones beben llevarse a cabo mediante instalaciones computadorizadas disponibles para uso internacional, y la responsabilidad de preparar la información climatológica aeronáutica necesaria bebe delegarse según lo convenido entre las autoridades meteorológicas interesadas.
 
-(b) La información climatológica necesaria a efectos de planificación de aeródromos figura en el Anexo 11 de Noviembre, 2022 2 G-1 Cuarta Edición
+(b) La información climatológica necesaria a efectos de planificación de aeródromos figura en el Anexo 14, Volumen I, 3.1.4 y en el Adjunto A.
+
+11 de Noviembre, 2022 2 G-1 Cuarta Edición
 
 SECCIÓN 2 RAC - 03 INTENCIONALMENTE EN BLANCO
 
@@ -6201,7 +6475,9 @@ SECCIÓN 2 RAC - 03 SUBPARTE H SERVICIO PARA EXPLOTADORES Y MIEMBROS DE LAS TRIP
 
 (b) Se prevé procesar y, de ser necesario, visualizar los pronósticos de nubes cumulonimbus, el engelamiento y la turbulencia, conforme a umbrales específicos según las operaciones de los usuarios.
 
-(c) Las aeronotificaciones especiales apropiadas serán aquellas que no se hayan utilizado ya en la CCA 03.160 Exposición verbal, consulta y presentación de la información.
+(c) Las aeronotificaciones especiales apropiadas serán aquellas que no se hayan utilizado ya en la preparación de SIGMET.
+
+CCA 03.160 Exposición verbal, consulta y presentación de la información.
 
 (Ver RAC 03.160)
 

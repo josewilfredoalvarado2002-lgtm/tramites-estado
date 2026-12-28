@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34363 (2017-06-13)|La Gaceta 34
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170613-34363/download"
-extraido: "2026-11-15"
-huella: "4e514c7f21ca874b"
+extraido: "2026-12-28"
+huella: "3ccd879880899f80"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,9 +27,7 @@ huella: "4e514c7f21ca874b"
 
 ## Texto
 
-y Ganadería acuerdo no. 161-2017
-
-EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA Tegucigalpa, M.D.C., 18 mayo 2017
+Secretaría de Agricultura y Ganadería acuerdo no. 161-2017 EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA Tegucigalpa, M.D.C., 18 mayo 2017
 
 CONSIDERANDO:
 

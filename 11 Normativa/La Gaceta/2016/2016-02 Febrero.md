@@ -16,7 +16,7 @@ tipo: "normativa_mes"
 | 2016-02-23 | [[11 Normativa/La Gaceta/2016/La Gaceta 33967 (2016-02-23)\|La Gaceta 33967]] | 1 |
 | 2016-02-22 | [[11 Normativa/La Gaceta/2016/La Gaceta 33966 (2016-02-22)\|La Gaceta 33966]] | 4 |
 | 2016-02-20 | [[11 Normativa/La Gaceta/2016/La Gaceta 33965 (2016-02-20)\|La Gaceta 33965]] | 2 |
-| 2016-02-19 | [[11 Normativa/La Gaceta/2016/La Gaceta 33964 (2016-02-19)\|La Gaceta 33964]] | 0 |
+| 2016-02-19 | [[11 Normativa/La Gaceta/2016/La Gaceta 33964 (2016-02-19)\|La Gaceta 33964]] | 1 |
 | 2016-02-18 | [[11 Normativa/La Gaceta/2016/La Gaceta 33963 (2016-02-18)\|La Gaceta 33963]] | 3 |
 | 2016-02-17 | [[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17)\|La Gaceta 33962]] | 4 |
 | 2016-02-16 | [[11 Normativa/La Gaceta/2016/La Gaceta 33961 (2016-02-16)\|La Gaceta 33961]] | 2 |

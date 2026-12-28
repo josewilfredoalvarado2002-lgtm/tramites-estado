@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33375 (2014-03-10)|La Gaceta 33
 paginas: "A. 159 - 173"
 sumario: "Decretos Ejecutivos Nos.: PCM-001-2014, PCM-002-2014, PCM-003-2014, PCM-004-2014, PCM-005-2014, PCM-006-2014, PCM-007-2014, PCM-008-2014, PCM-013-2014 y PCM-014-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140310-33375/download"
-extraido: "2026-11-15"
-huella: "19d946c8d3320ef1"
+extraido: "2026-12-28"
+huella: "0fec225cfef0a8a6"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-007-2014
@@ -41,7 +41,7 @@ POR TANTO;
 
 En aplicación de lo establecido en los Artículos 245 numeral 11) y 252 de la Constitución de la República;
 
-Artículos 1, 4, 5 y 11 de la Ley de Promoción de la Alianza
+Artículos 1, 4, 5 y 11 de la Ley de Promoción de la Alianza Público-Privada; y Artículo 49 de la Ley para la Promoción y Protección de las Inversiones.
 
 DECRETA:
 

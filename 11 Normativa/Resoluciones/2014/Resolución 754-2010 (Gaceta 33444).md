@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33444 (2014-06-04)|La Gaceta 33
 paginas: "A. 1 - 8"
 sumario: "Resolución No. 754-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140604-33444/download"
-extraido: "2026-11-15"
-huella: "1c1bda67dfb8adf8"
+extraido: "2026-12-28"
+huella: "cca233177900264a"
 ---
 <!-- portal:inicio -->
 # RESOLUCIÓN No. 754-2010
@@ -27,15 +27,7 @@ huella: "1c1bda67dfb8adf8"
 
 ## Texto
 
-SUMARIO
-
-Sección A Decretos y Acuerdos
-
-SECRETARÍA DE GOBERNACIÓN Y JUSTICIA
-
-Resolución No. 754-2010.
-
-1-7 El infrascrito, Secretario General de la Secretaría de Estado en los Despachos del Interior y Población.
+El infrascrito, Secretario General de la Secretaría de Estado en los Despachos del Interior y Población.
 
 CERTIFICA. La Resolución que literalmente dice:
 

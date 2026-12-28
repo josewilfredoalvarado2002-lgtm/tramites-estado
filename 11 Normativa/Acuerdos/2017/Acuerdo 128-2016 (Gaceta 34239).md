@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34239 (2017-01-14)|La Gaceta 34
 paginas: "A. 8 - 12"
 sumario: "Acuerdo Ministerial No. 128-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170114-34239/download"
-extraido: "2026-11-15"
-huella: "a87bebccf42bff3a"
+extraido: "2026-12-28"
+huella: "d9876a0c85c4981b"
 ---
 <!-- portal:inicio -->
 # ACUERDO MINISTERIAL No. 128-2016
@@ -63,9 +63,9 @@ ARNALDO CASTILLO
 
 Secretario de Estado en el Despacho de Desarrollo Económico y Coordinador del Gabinete Sectorial de Desarrollo Económico DUNIA GRISEL FUENTEZ CÁRCAMO Secretaría General La EMPRESA NACIONAL DE ARTES GRÁFICAS le ofrece los siguientes servicios:
 
-24 17
+13 24 17
 
-TARJETAS DE PRESENTACIÓN FOLLETOS TRIFOLIOS FORMAS CONTINUAS AFICHES FACTURAS CARÁTULAS DE ESCRITURAS CALENDARIOS EMPASTES DE LIBROS REVISTAS.
+TARJETAS DE PRESENTACIÓN LIBROS FOLLETOS TRIFOLIOS FORMAS CONTINUAS AFICHES FACTURAS CARÁTULAS DE ESCRITURAS CALENDARIOS EMPASTES DE LIBROS REVISTAS.
 
 Avance Próxima Edición Suplementos ACUERDO: Aprueba en todas y cada una de sus partes el “Acuerdo Complementario al Convenio Cultural entre el Gobierno de la República de Honduras para la Equiparación o Equivalencia y Reconocimiento de Estudios de los Niveles de Enseñanza Básico Primaria y Media o sus denominaciones equivalentes entre el Gobierno de la República de Honduras y el Gobierno de la República de Chile” que literal dice:
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32648 (2011-10-20)|La Gaceta 32
 paginas: "A. 6 - 7"
 sumario: "Decreto Ejecutivo Número PCM-067-2011.Decreto Ejecutivo Número PCM-068-2011.Decreto Ejecutivo Número 003-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111020-32648/download"
-extraido: "2026-11-15"
-huella: "49e7f1e05ed972f6"
+extraido: "2026-12-28"
+huella: "3f39d031b418e6ac"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO 003-2011
@@ -37,7 +37,7 @@ CONSIDERANDO: Que mediante Decreto Ejecutivo PCM-057-2011 de fecha seis (6) de s
 
 POR TANTO;
 
-En aplicación de los Artículos 245 numerales 1, 2, 4, 11 de la Constitución de la República; 5, numeral 1 del Artículo 10, 11, 116, 117 y 119 de la Ley General de la Administración Pública; Decreto Ejecutivo PCM-057-2011 de fecha seis (6) de septiembre de dos mil once (2011) y, publicado en “La Gaceta” Diario Oficial de la República en fecha uno (1) de octubre de dos mil once (2011); Numeral 5.2 de la Política Integral de Convivencia y Seguridad Ciudadana 2011-2022 publicada igualmente en “La Gaceta” Diario Oficial de la República en fecha uno (1) de octubre de dos mil once (2011)
+En aplicación de los Artículos 245 numerales 1, 2, 4, 11 de la Constitución de la República; 5, numeral 1 del Artículo 10, 11, 116, 117 y 119 de la Ley General de la Administración Pública; Decreto Ejecutivo PCM-057-2011 de fecha seis (6) de septiembre de dos mil once (2011) y, publicado en “La Gaceta” Diario Oficial de la República en fecha uno (1) de octubre de dos mil once (2011); Numeral 5.2 de la Política Integral de Convivencia y Seguridad Ciudadana 2011-2022 publicada igualmente en “La Gaceta” Diario Oficial de la República en fecha uno (1) de octubre de dos mil once (2011) y que aparece contenida como Anexo I del Decreto Ejecutivo PCM-057-2011.
 
 DECRETA:
 

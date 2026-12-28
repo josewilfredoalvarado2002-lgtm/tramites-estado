@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32781 (2012-03-24)|La Gaceta 32
 paginas: "A. 3 - 4"
 sumario: "Decretos Nos.: 6-2012, 7-2012 y 13-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120324-32781/download"
-extraido: "2026-11-15"
-huella: "22e10e0edc4e24ef"
+extraido: "2026-12-28"
+huella: "34d8e1393752dd13"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 13-2012
@@ -41,7 +41,7 @@ DECRETA:
 
 ARTÍCULO 1.- Reformar el numeral 12.2 del Artículo 187 de las DISPOSICIONES GENERALES DEL PRESUPUESTO GENERAL DE INGRESOS Y EGRESOS DE LA REPÚBLICA Y DE LAS INSTITUCIONES DESCENTRALIZADAS, para el EJERCICIO FISCAL del 2012, contenidas en el Decreto 255-2011 de fecha 22 de Diciembre de 2011, el cual quedará de la manera siguiente:
 
-ARTÍCULO 187 numeral 12.2. Del Proyecto Construcción de Banda Norte, Isla de Roatán, con una asignación de SESENTA Y OCHO MILLONES, SETECIENTOS CINCUENTA Y TRES MIL, DOSCIENTOS NOVENTA Y DOS LEMPIRAS, (L.68,753,292.00), quedará con una asignación de CUARENTA Y CINCO MILLONES DE LEMPIRAS (L.45,000,000.00); y se West End Flower Bay Coxen Hole desvío West End Bay la cantidad de VEINTITRÉS MILLONES, SETECIENTOS CINCUENTA Y TRES MIL, DOSCIENTOS NOVENTA y DOS LEMPIRAS (L.23,753,292.00).
+ARTÍCULO 187 numeral 12.2. Del Proyecto Construcción de Banda Norte, Isla de Roatán, con una asignación de SESENTA Y OCHO MILLONES, SETECIENTOS CINCUENTA Y TRES MIL, DOSCIENTOS NOVENTA Y DOS LEMPIRAS, (L.68,753,292.00), quedará con una asignación de CUARENTA Y CINCO MILLONES DE LEMPIRAS (L.45,000,000.00); y se asignará a la Construcción y Pavimentación de la Carretera West End Flower Bay Coxen Hole desvío West End Bay la cantidad de VEINTITRÉS MILLONES, SETECIENTOS CINCUENTA Y TRES MIL, DOSCIENTOS NOVENTA y DOS LEMPIRAS (L.23,753,292.00).
 
 #### Artículo 2
 

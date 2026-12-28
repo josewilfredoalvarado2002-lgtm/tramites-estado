@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34239 (2017-01-14)|La Gaceta 34
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170114-34239/download"
-extraido: "2026-11-15"
-huella: "665c7984116d325a"
+extraido: "2026-12-28"
+huella: "f23788b2ac851c24"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,7 +27,17 @@ huella: "665c7984116d325a"
 
 ## Texto
 
-Secretaría de Infraestructura y Servicios Públicos Infraestructura Pública, establece que los dueños de terrenos continuos o cercanos a cualquier obra de infraestructura pública, cuyos predios hayan sido identificados por la respectiva unidad ejecutora a cargo del proyecto como idóneos para servir como bancos de materiales, están obligados a facilitar y permitir la extracción de todo el material que sea necesario para la apertura, construcción, mantenimiento del proyecto, sin costo alguno para el Estado o sus contratistas, previa notificación al propietario.
+Secretaría de Infraestructura y Servicios Públicos
+
+ACUERDO 00469
+
+26 de diciembre del 2016
+
+EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y SERVICIOS PUBLICOS (INSEP) Y COORDINADOR DEL GABINETE SECTORIAL DE INFRAESTRUCTURA PRODUCTIVA
+
+CONSIDERANDO: Que mediante Decreto Legislativo No. 58-2011, publicado en el Diario Oficial La Gaceta en fecha 13 de Julio 2011, fue aprobada la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, la cual tiene por objeto simplificar y agilizar los procedimientos de ejecución de proyectos de infraestructura pública, con el propósito de generar empleo y lograr mayor crecimiento económico a través de la modernización de la infraestructura nacional, las normas y procedimientos establecidos en esta Ley serán aplicables a las unidades ejecutoras de la Administración Pública Centralizada y Descentralizada a cargo de proyectos de infraestructura pública de cualquier naturaleza.
+
+CONSIDERANDO: Que el artículo 22 de la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, establece que los dueños de terrenos continuos o cercanos a cualquier obra de infraestructura pública, cuyos predios hayan sido identificados por la respectiva unidad ejecutora a cargo del proyecto como idóneos para servir como bancos de materiales, están obligados a facilitar y permitir la extracción de todo el material que sea necesario para la apertura, construcción, mantenimiento del proyecto, sin costo alguno para el Estado o sus contratistas, previa notificación al propietario.
 
 CONSIDERANDO: Que de conformidad al Artículo 24 de la Ley Especial para la Simplificación de los Procedimientos de Inversión en Infraestructura Pública, para que el Estado realice el aprovechamiento racional de los materiales requeridos, la Secretaría de Estado en los Despachos de Infraestructura y Servicios Públicos (INSEP), podrá otorgar autorizaciones a los órganos estatales, encargados de la ejecución de los diferentes proyectos de infraestructura pública y/o a las empresas constructoras por dichos órganos ejecutores, para que procedan a la extracción y acarreo de los materiales, de conformidad con los respectivos contratos de obra pública.
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11)|La Gaceta 35
 paginas: "A. 1 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220111-35819/download"
-extraido: "2026-11-14"
-huella: "3d46101019ffeb4f"
+extraido: "2026-12-28"
+huella: "58a52047e8dbddfc"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,9 +27,7 @@ huella: "3d46101019ffeb4f"
 
 ## Texto
 
-Internacional
-
-LA COMISIÓN DE ESCALAFÓN DIPLOMÁTICO Y CONSULAR
+Secretaría de Relaciones Exteriores y Cooperación Internacional LA COMISIÓN DE ESCALAFÓN DIPLOMÁTICO Y CONSULAR
 
 CONSIDERANDO: Que la Ley del Servicio Diplomático y Consular de Honduras es el instrumento legal para la aplicación de la Política Exterior de Honduras, coadyuvando a la preservación de la soberanía y seguridad nacional, mantener y asegurar la paz, la estabilidad política y la prosperidad económica y social de todos sus habitantes. Estos propósitos se ejecutarán a través de la Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional. Asimismo, es el instrumento que le permite regular la organización y funcionamiento del Servicio Diplomático y Consular de Honduras, de conformidad con los intereses nacionales y de acuerdo con las normas y principios establecidos en la Constitución de la República, Tratados, Convenios internacionales y demás leyes vigentes. De igual manera, establece el Escalafón Diplomático y Consular y a su vez, la creación de la respectiva Comisión.
 
@@ -355,17 +353,21 @@ Fase 1. Pruebas de conocimiento. El valor total de la fase es de 60%.
 
 Prueba Objetivo Metodología Valor Idiomas: español e Evaluar capacidad de inglés. argumentar, síntesis, vocabulario, ortografía.
 
-Temas nacionales Evaluar conocimiento de aspectos constitucionales, Ensayo 15% Examen escrito 15% elaborado por la historia, geografía, política, cultura y economía hondureña.
+Temas nacionales Evaluar conocimiento de aspectos constitucionales, Ensayo 15% Examen escrito 15% elaborado por la historia, geografía, política, Academia cultura y economía hondureña.
 
-Evaluar conocimiento de la Internacionales agenda Internacional de elaborado por la Honduras, Política Exterior, Historia Universal, Diplomática.
+Diplomática.
+
+Evaluar conocimiento de la Temas Internacionales agenda Internacional de Examen escrito 30% elaborado por la Honduras, Política Exterior, Historia Universal, Academia Diplomática.
 
 Cooperación Internacional, Asuntos Consulares y Migratorios, SICA, Comercio Internacional, Coyuntura Política y cultura general.
 
 Fase 2. Evaluaciones. El valor total de la fase de evaluaciones es de 40%.
 
-Prueba Objetivo Metodología Valor Psicométrica Evaluar competencias y habilidades. impartido por una Institución certificada.
+Prueba Objetivo Metodología Valor Psicométrica Evaluar competencias y habilidades.
 
-Entrevista Evaluar la capacidad de expresión, facilidad de comunicación de ideas y conocimiento generales o de los temas antes mencionados.
+Examen 15% impartido por una Institución certificada.
+
+Entrevista Evaluar la capacidad de Reunión con 25% expresión, facilidad de terna evaluadora comunicación de ideas y conocimiento generales o de los temas antes mencionados.
 
 Estas evaluaciones y pruebas deberán ser integradas a los expedientes de mérito que al efecto custodia el secretario de la Comisión. Los procesos de selección deben programarse antes del inicio de formulación presupuestaria del siguiente año, con el objeto de incorporar los movimientos del personal aprobado al presupuesto de la Secretaría.
 

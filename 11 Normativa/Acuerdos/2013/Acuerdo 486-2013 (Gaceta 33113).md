@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02)|La Gaceta 33
 paginas: "A. 130"
 sumario: "Acuerdos Nos.: 486-2013, 507-2013,922-2013 y 923-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130502-33113/download"
-extraido: "2026-11-15"
-huella: "01c1e0a71d11f3ec"
+extraido: "2026-12-28"
+huella: "e8618f37c3ad593a"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 486-2013
@@ -45,7 +45,9 @@ Artículo primero literal b) del Decreto Ejecutivo 002-2002 de fecha 28 de enero
 
 ACUERDA:
 
-PRIMERO: Nombrar al ciudadano ZACARÍAS ASDRUBAL HERNÁNDEZ SÁNCHEZ, con Identidad No. 0304-1963-000172, como Alcalde del municipio de Esquías, departamento de Comayagua, en sustitución del ciudadano WENRRIS EDELIS HERNÁNDEZ ESCOTO, quien falleció
+PRIMERO: Nombrar al ciudadano ZACARÍAS ASDRUBAL HERNÁNDEZ SÁNCHEZ, con Identidad No. 0304-1963-000172, como Alcalde del municipio de Esquías, departamento de Comayagua, en sustitución del ciudadano WENRRIS EDELIS HERNÁNDEZ ESCOTO, quien falleció trágicamente el día 19 de enero del 2013, extremo que se acredita según Certificación de Acta de Defunción adjunta a folio cuatro
+
+(04) de las presentes diligencias.
 
 SEGUNDO: Instruir a la Señora Gobernadora Departamental de Comayagua, para que proceda a la juramentación correspondiente.
 

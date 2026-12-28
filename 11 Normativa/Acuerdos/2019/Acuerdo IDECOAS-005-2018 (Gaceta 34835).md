@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "IDECOAS-005-2018"
 titulo: "ACUERDO DE DELEGACIÓN No. IDECOAS-005-2018"
-emisor: "INSTITUTO DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO"
+emisor: "Instituto de Desarrollo Comunitario, Agua y Saneamiento"
 gaceta_numero: 34835
 gaceta_fecha: "2019-01-03"
 gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34835 (2019-01-03)|La Gaceta 34835]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos de Delegación Nos. IDECOAS-005-2018, IDECOAS-006-2018, IDECOAS-07-2018, IDECOAS-009-2018 y IDECOAS-010-2018; IDECOAS 017-2018 y IDECOAS-018-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190103-34835/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "4b9f9959231bdbbf"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "4b9f9959231bdbbf"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | IDECOAS-005-2018 |
-| Emisor | INSTITUTO DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO |
+| Emisor | Instituto de Desarrollo Comunitario, Agua y Saneamiento |
 | Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34835 (2019-01-03)\|La Gaceta 34835]] del 2019-01-03 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos de Delegación Nos. IDECOAS-005-2018, IDECOAS-006-2018, IDECOAS-07-2018, IDECOAS-009-2018 y IDECOAS-010-2018; IDECOAS 017-2018 y IDECOAS-018-2018 |

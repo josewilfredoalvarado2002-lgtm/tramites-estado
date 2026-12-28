@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35322 (2020-07-23)|La Gaceta 35
 paginas: "A. 13 - 16"
 sumario: "Acuerdos Ministeriales Nos. 111-2020, 149-2020, 151-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200723-35322/download"
-extraido: "2026-11-14"
-huella: "56fb36c6c46a86d4"
+extraido: "2026-12-28"
+huella: "a7ef10ea0d30d2f8"
 ---
 <!-- portal:inicio -->
 # ACUERDO MINISTERIAL No. 151-2020
@@ -62,6 +62,10 @@ TERCERO: El presente Acuerdo es de ejecución inmediata y deberá publicarse en 
 COMUNÍQUESE Y PUBLÍQUESE.
 
 DAVID ANTONIO ALVARADO HERNÁNDEZ SECRETARIO DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO, POR LEY
+
+ACUERDO No. 111-2020
+
+DUNIA GRISEL FUENTEZ CÁRCAMO SECRETARIA GENERAL
 
 ## Fuente
 

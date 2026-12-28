@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33287 (2013-11-25)|La Gaceta 33
 paginas: "A. 1 - 8"
 sumario: "Acuerda: REGLAMENTO DEL CONSEJO ASESOR MARÍTIMO."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131125-33287/download"
-extraido: "2026-11-15"
-huella: "56ef6d3a08d22ff3"
+extraido: "2026-12-28"
+huella: "9656bdfb94458ce8"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerda: REGLAMENTO DEL CONSEJO ASESOR MARÍTIMO.
@@ -29,7 +29,19 @@ huella: "56ef6d3a08d22ff3"
 
 Dirección General de la Marina Mercante
 
-ACUERDO DGMM No. 041-2013
+ACUERDO DGMM No. 041-2013 Tegucigalpa, municipio del Distrito Central, 7 de noviembre del 2013 La Dirección General de la Marina Mercante en uso de las facultades que le confieren los artículos 1, 91 reformado y 92 numerales 1 y 18 de la Ley Orgánica de la Marina Mercante, así como el Artículo 118 numeral 2 de la Ley General de la Administración Pública; Acuerdo Nº. 010-2002, publicado en la Gaceta en fecha diez de agosto del dos mil dos y Acuerdo DGMM Nº. 005/05 publicado en la Gaceta número 30, 917 de fecha 1 de febrero del 2006.
+
+ACUERDA:
+
+El siguiente, REGLAMENTO DEL CONSEJO
+
+ASESOR MARÍTIMO
+
+#### Artículo 1
+
+ARTÍCULO 1.- DEL CONSEJO.
+
+El Consejo Asesor Marítimo, es un órgano consultivo de la Dirección General de la Marina Mercante (DGMM), en todas las materias vinculadas con la actividad marítima, de conformidad al Acuerdo Nº. 010-2002, publicado en La Gaceta, en fecha diez de agosto del dos mil dos y Acuerdo DGMM Nº. 005/05, publicado en La Gaceta número 30, 917 de fecha 1 de febrero del 2006.
 
 #### Artículo 2
 

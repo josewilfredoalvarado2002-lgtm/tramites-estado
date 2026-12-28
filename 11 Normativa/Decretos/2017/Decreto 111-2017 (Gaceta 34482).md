@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "111-2017"
 titulo: "DECRETO No. 111-2017"
-emisor: "PODER LEGISLATIVO"
+emisor: "Poder Legislativo"
 gaceta_numero: 34482
-gaceta_fecha: "2017-10-03"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34482 (2017-10-03)|La Gaceta 34482]]"
+gaceta_fecha: "2017-11-03"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34482 (2017-11-03)|La Gaceta 34482]]"
 paginas: "A. 1 - 32"
 sumario: "Decreto No. 111-2017; PODER EJECUTIVO: Acuerdo Ejecutivo Número 030-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171003-34482/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "ec44eead1fa10664"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "ec44eead1fa10664"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 111-2017 |
-| Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34482 (2017-10-03)\|La Gaceta 34482]] del 2017-10-03 |
+| Emisor | Poder Legislativo |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34482 (2017-11-03)\|La Gaceta 34482]] del 2017-11-03 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Decreto No. 111-2017; PODER EJECUTIVO: Acuerdo Ejecutivo Número 030-2014 |
 
@@ -335,7 +335,7 @@ La Gaceta está a la vanguardia de la tecnología, ahora ofreciendo a sus client
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34482 del 2017-10-03, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171003-34482/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34482 del 2017-11-03, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171003-34482/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

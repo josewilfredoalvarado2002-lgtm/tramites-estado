@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33725 (2015-05-09)|La Gaceta 33
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150509-33725/download"
-extraido: "2026-11-15"
-huella: "d417bd3669246157"
+extraido: "2026-12-28"
+huella: "0a1115557684059f"
 ---
 <!-- portal:inicio -->
 # ACUERDO DGMM No. 015-2015
@@ -27,7 +27,19 @@ huella: "d417bd3669246157"
 
 ## Texto
 
-exige a todos los Estados miembros, el otorgamiento de documentos de identidad para gente de mar conforme a las disposiciones de dicho Convenio.
+Tegucigalpa, M.D.C., 28 de abril de 2015 La Dirección General de la Marina Mercante:
+
+CONSIDERANDO: Que mediante Decreto Nº. 167-94, del cuatro de noviembre de mil novecientos noventa y cuatro, se creó la Dirección General de la Marina Mercante.
+
+CONSIDERANDO: Que la Ley Orgánica de la Marina Mercante Nacional, tiene por objeto establecer el marco normativo de la Institución, y en general de las actividades marítimas, así como la de regular la administración a la cual está sujeta.
+
+CONSIDERANDO: Que la Ley Orgánica de la Marina Mercante establece que la Dirección General de la Marina Mercante tendrá como atribución cumplir y hacer cumplir la Constitución de la República, los Convenios Internacionales de los que Honduras forme parte, la Ley y demás disposiciones legales Reglamentarias que guarden relación con sus cometidos.
+
+CONSIDERANDO: Que la Dirección General de la Marina Mercante está a cargo de la administración, control y coordinación de todas las actividades relacionadas con la marina mercante y el transporte marítimo, la seguridad marítima y la protección del medio ambiente marino.
+
+CONSIDERANDO: Que mediante Decreto N° 00242 de fecha 29 de marzo de 1960, se aprobó el Convenio relativo a los documentos de identidad de la Gente de Mar, 1958 (núm.
+
+\108) de la Organización Internacional del Trabajo (OIT), el cual exige a todos los Estados miembros, el otorgamiento de documentos de identidad para gente de mar conforme a las disposiciones de dicho Convenio.
 
 CONSIDERANDO: Que la Organización Internacional del Trabajo (OIT), y la Organización Marítima Internacional
 

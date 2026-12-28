@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34571 (2018-02-17)|La Gaceta 34
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180217-34571/download"
-extraido: "2026-11-15"
-huella: "e4b01832b089f952"
+extraido: "2026-12-28"
+huella: "33473facc205ec95"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,11 +27,7 @@ huella: "e4b01832b089f952"
 
 ## Texto
 
-Consejo de Ministros
-
-FE DE ERRATA
-
-En La Gaceta Edición 34,446 de fecha 19 de Septiembre del año 2017, específicamente en el Decreto Ejecutivo Número PCM 057-2017, relacionado a la creación del Proyecto “Código Verde Más”;
+Secretaría Ejecutiva del Consejo de Ministros FE DE ERRATA En La Gaceta Edición 34,446 de fecha 19 de Septiembre del año 2017, específicamente en el Decreto Ejecutivo Número PCM 057-2017, relacionado a la creación del Proyecto “Código Verde Más”;
 
 En La Gaceta Edición 34,465 de fecha 13 de Octubre del año 2017, específicamente en el Decreto Ejecutivo Número PCM 064-2017, relacionado a la Comisión Nacional Pro Instalaciones Deportivas y Mejoramiento del Deporte (CONAPID);
 

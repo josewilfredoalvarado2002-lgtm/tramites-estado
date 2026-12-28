@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32853 (2012-06-22)|La Gaceta 32
 paginas: "A. 7"
 sumario: "Acuerdos Nos.: 02, 03 y 04"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120622-32853/download"
-extraido: "2026-11-15"
-huella: "ec2e3c6ccd8413b5"
+extraido: "2026-12-28"
+huella: "9ab1e8dc3eedc26f"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 03
@@ -30,6 +30,8 @@ huella: "ec2e3c6ccd8413b5"
 Tegucigalpa, M.D.C., 15 de febrero del 2012.
 
 El señor Rubén Raudales Rubio, Gobernador Departamental de La Paz, en aplicación del Acuerdo Interno No. 633-A-2007, de fecha 28 de diciembre de 2007, emitido por el señor Secretario de Estado en los Despachos de la Secretaría del Interior y Población.
+
+ACUERDA:
 
 Dispensar la publicación de Edictos para contraer Matrimonio Civil a:
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33641 (2015-01-26)|La Gaceta 33
 paginas: "A. 8 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150126-33641/download"
-extraido: "2026-11-15"
-huella: "71b6ceb008cd055a"
+extraido: "2026-12-28"
+huella: "c8bb2aa21521f708"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM 04-2015
@@ -33,7 +33,7 @@ CONSIDERANDO: Que la generación de empleo digno es imprescindible para lograr u
 
 CONSIDERANDO: Que es de interés del Gobierno de la República a través del Programa Presidencial Con Chamba Vivís Mejor (PPCCVM) y el Servicio Nacional de Empleo de Honduras (SENAEH), de la Secretaría de Trabajo y Seguridad Social (STSS) y el Instituto Nacional de Formación Profesional, generar alternativas diferenciadas que permitan formular estrategias de promoción del empleo, emprendedurismo, autoempleo, inserción laboral, y formación profesional, que favorezcan a hondureños que por sus condiciones de vulnerabilidad social no son capaces de insertarse en las oportunidades que ofrece el mercado laboral actual.
 
-CONSIDERANDO: Que es de interés del Gobierno de la República a través del Programa Presidencial de Empleo con Chamba Vivís Mejor (PPCCVM), el Servicio Nacional de Empleo de Honduras (SENAEH), la Secretaría de Trabajo y Seguridad Social (STSS), la Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización y el Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre formular estrategias de promoción del empleo, inserción laboral, desarrollo comunitario y desarrollo forestal que favorezcan a hondureños que por sus condiciones de vulnerabilidad social no son capaces de insertarse en las oportunidades que ofrece el mercado laboral.
+CONSIDERANDO: Que es de interés del Gobierno de la República a través del Programa Presidencial de Empleo con Chamba Vivís Mejor (PPCCVM), el Servicio Nacional de Empleo de Honduras (SENAEH), la Secretaría de Trabajo y Seguridad Social (STSS), la Secretaría de Derechos Humanos, Justicia, Gobernación y Descentralización y el Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF), generar alternativas diferenciadas que permitan formular estrategias de promoción del empleo, inserción laboral, desarrollo comunitario y desarrollo forestal que favorezcan a hondureños que por sus condiciones de vulnerabilidad social no son capaces de insertarse en las oportunidades que ofrece el mercado laboral.
 
 CONSIDERANDO: Que estas alternativas responden en función de las condiciones y necesidades de los hondureños, creando alianzas estratégicas con Corporaciones Municipales y Mancomunidades a nivel nacional, entidades públicas y privadas, con el fin de vincular las oportunidades que actualmente se están ofreciendo en el Mercado Laboral y que demandan una pronta acción del Estado para evitar el crecimiento de los índices de desempleo en el país.
 

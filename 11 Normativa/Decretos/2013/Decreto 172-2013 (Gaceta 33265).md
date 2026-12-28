@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33265 (2013-10-30)|La Gaceta 33
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 172-2013, 213-2013, 227-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131030-33265/download"
-extraido: "2026-11-15"
-huella: "45f4a6710151fd97"
+extraido: "2026-12-28"
+huella: "14c027f1049de051"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 172-2013
@@ -26,6 +26,22 @@ huella: "45f4a6710151fd97"
 | Según el sumario de La Gaceta | Decretos Nos.: 172-2013, 213-2013, 227-2013. |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que mediante Decreto No. 240-89 de fecha 15 de Diciembre de 1989, este Congreso Nacional instituyó la Condecoración de Honor para ciudadanos hondureños y extranjeros que se hayan hecho acreedores de una exaltación y reconocimiento amplio del pueblo hondureño.
+
+CONSIDERANDO: Que el Congreso Nacional tiene la facultad según la Constitución de la República, de crear y suprimir empleos y decretar honores y pensiones por relevantes servicios prestados a la patria.
+
+CONSIDERANDO: Que manteniendo la tradición y el otorgamiento de los reconocimientos relacionados con el considerando primero, deben hacerse dentro de una alta inspiración patriótica y acorde con las normas constitucionales.
+
+POR TANTO,
+
+DECRETA:
+
+#### Artículo 1
+
+ARTÍCULO 1.- Otorgar al ciudadano MONSEÑOR JUAN JOSÉ PINEDA FASQUELLE CMF, la Condecoración de Honor del Soberano Congreso Nacional, en su Grado de “LA GRAN CRUZ CON PLACA DE ORO”, por su destacada trayectoria, labor y aportes religiosos en beneficio de nuestro pueblo y de pueblos de otros países.
 
 #### Artículo 2
 

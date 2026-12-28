@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34463 (2017-10-10)|La Gaceta 34
 paginas: "A. 1 - 104"
 sumario: "Acuerdos Ministeriales 0434-2017 y 0467-2017.; Decretos Nos. 18-2017 y 69-2017; Acuerdo Número-027-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171010-34463/download"
-extraido: "2026-11-15"
-huella: "514007234557376b"
+extraido: "2026-12-28"
+huella: "a143e0bee83f44aa"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos Ministeriales 0434-2017 y 0467-2017.; Decretos Nos. 18-2017 y 69-2017; Acuerdo Número-027-2017
@@ -27,7 +27,7 @@ huella: "514007234557376b"
 
 ## Texto
 
-Recursos Naturales, Ambiente y Minas acuerdo MINISTERIAL No. 0434-2017 SECRETARÍA DE ESTADO EN LOS DESPACHOS DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS (MIAMBIENTE)
+Secretaría de Energía, Recursos Naturales, Ambiente y Minas acuerdo MINISTERIAL No. 0434-2017 SECRETARÍA DE ESTADO EN LOS DESPACHOS DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS (MIAMBIENTE)
 
 CONSIDERANDO: Que es atribución de los Secretarios de Estado emitir los Acuerdos y Resoluciones en los asuntos de su competencia y aquellos que le delegue el Presidente de la República.
 

@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "002-12"
 titulo: "ACUERDO No. 002-12"
-emisor: "Secretaría de Estado Agricultura y Ganadería"
+emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32856
 gaceta_fecha: "2012-06-26"
 gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32856 (2012-06-26)|La Gaceta 32856]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo No. 002-12"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120626-32856/download"
-extraido: "2026-11-15"
-huella: "dcd2c588b1106af4"
+extraido: "2026-12-28"
+huella: "c0f719a0254eb9fd"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 002-12
@@ -20,7 +20,7 @@ huella: "dcd2c588b1106af4"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 002-12 |
-| Emisor | Secretaría de Estado Agricultura y Ganadería |
+| Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
 | Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32856 (2012-06-26)\|La Gaceta 32856]] del 2012-06-26 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 002-12 |
@@ -37,7 +37,7 @@ CONSIDERANDO: Que la Secretaría de Estado en los Despachos de Agricultura y Gan
 
 CONSIDERANDO: Que es responsabilidad del Servicio Nacional de Sanidad Agropecuaria (SENASA), vigilar la aplicación de la Ley Fitozoosanitaria, sus Reglamentos y cumplimiento en el país, así como también controlar los aspectos fitosanitarios e inocuidad de la producción, industrialización, comercialización y movilización de vegetales, sus productos, vehículos de transporte, materiales, maquinaria y equipos agrícolas o forestales.
 
-CONSIDERANDO: Que las Alcaldías Municipales son el órgano de gobierno y administración local, y existen para lograr
+CONSIDERANDO: Que las Alcaldías Municipales son el órgano de gobierno y administración local, y existen para lograr el bienestar de sus habitantes, equilibrando el desarrollo económico y social interno, en busca de elevar su nivel de vida, fomentando y regulando la actividad comercial.
 
 CONSIDERANDO: Que es necesario ejercer medidas de control a nivel nacional para evitar el contrabando de productos hortofrutícolas, como ser la identificación de toda carga de hortalizas y frutas que transiten por el territorio nacional, para que la comercialización de estos productos sea justa y equitativa.
 

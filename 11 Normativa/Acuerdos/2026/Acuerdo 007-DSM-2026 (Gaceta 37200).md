@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37200 (2026-07-22)|La Gaceta 37
 paginas: "A. 1 - 5"
 sumario: "Acuerdo Ejecutivo Número 007-DSM-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260722-37200/download"
-extraido: "2026-11-09"
-huella: "97ed64376a8cab92"
+extraido: "2026-12-28"
+huella: "0059c42d743806f2"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO NÚMERO 007-DSM-2026
@@ -30,8 +30,6 @@ huella: "97ed64376a8cab92"
 LA SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL,
 
 CONSIDERANDO: Que el Artículo 246 de la Constitución de la República establece que las Secretarías de Estado son órganos de la administración general del país y dependen directamente del Presidente de la República y, a su vez, el Artículo 247 establece que los Secretarios de Estado son colaboradores del Presidente de la República en la orientación, coordinación, dirección y supervisión de los órganos y entidades de la administración pública nacional, en el área de su competencia.
-
-AVANCE
 
 CONSIDERANDO: Que el Artículo 33 de la Ley General de la Administración Pública establece que los Secretarios de Estado son colaboradores del Presidente de la República en el Despacho de los asuntos públicos y en la orientación, coordinación, dirección y supervisión de los órganos de la Administración Pública Centralizada y la coordinación de las entidades y órganos desconcentrados o de las instituciones descentralizadas, en las áreas de su competencia.
 

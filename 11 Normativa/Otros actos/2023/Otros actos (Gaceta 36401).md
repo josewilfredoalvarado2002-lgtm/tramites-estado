@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36401 (2023-12-05)|La Gaceta 36
 paginas: "A. 1 - 8"
 sumario: "Acuerdan; Fe de Errata"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231205-36401/download"
-extraido: "2026-11-14"
-huella: "b346476072aac264"
+extraido: "2026-12-28"
+huella: "631a2d0bc2c50681"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdan; Fe de Errata
@@ -27,7 +27,7 @@ huella: "b346476072aac264"
 
 ## Texto
 
-Forestales de Honduras (COLPROFORH) y Colegio de Ingenieros Forestales de Honduras (CIFH)
+Colegio de Profesionales Forestales de Honduras (COLPROFORH) y Colegio de Ingenieros Forestales de Honduras (CIFH)
 
 ACUERDAN
 

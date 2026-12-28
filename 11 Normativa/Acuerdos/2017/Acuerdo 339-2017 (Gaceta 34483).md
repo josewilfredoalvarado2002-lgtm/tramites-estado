@@ -5,12 +5,12 @@ numero: "339-2017"
 titulo: "ACUERDO No. 339-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34483
-gaceta_fecha: "2017-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34483 (2017-10-04)|La Gaceta 34483]]"
+gaceta_fecha: "2017-11-04"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34483 (2017-11-04)|La Gaceta 34483]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdos Nos. 74-A-2017, 74-B-2017, 74-C-2017, 74-D-2017; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdos Nos. 338-2017, 339-2017, 340-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales 102-2017, 103-2017, 104-2017, 105-2017, 106-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171004-34483/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "dea1eedc6a1af6a2"
 ---
 <!-- portal:inicio -->
@@ -21,7 +21,7 @@ huella: "dea1eedc6a1af6a2"
 | Tipo de acto | Acuerdo |
 | Número | 339-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34483 (2017-10-04)\|La Gaceta 34483]] del 2017-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34483 (2017-11-04)\|La Gaceta 34483]] del 2017-11-04 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 74-A-2017, 74-B-2017, 74-C-2017, 74-D-2017; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdos Nos. 338-2017, 339-2017, 340-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales 102-2017, 103-2017, 104-2017, 105-2017, 106-2017 |
 
@@ -89,7 +89,7 @@ Secretario de Estado Coordinador General de Gobierno por Delegación del Preside
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34483 del 2017-10-04, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171004-34483/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34483 del 2017-11-04, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171004-34483/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

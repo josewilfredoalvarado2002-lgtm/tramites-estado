@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33454 (2014-06-16)|La Gaceta 33
 paginas: "A. 1 - 13"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140616-33454/download"
-extraido: "2026-11-15"
-huella: "640474d048430689"
+extraido: "2026-12-28"
+huella: "4aa131390c6d91b0"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -75,7 +75,7 @@ CONSIDERANDO: Que mediante Decreto Ejecutivo PCM-001-2014 se realizaron modifica
 
 CONSIDERANDO: Que es prioridad del Gobierno de la República, el fortalecimiento de las Finanzas Públicas para lo cual está obligado a tomar medidas orientadas a controlar el gasto y realizar una distribución equitativa de los ingresos con el propósito de fortalecer la ejecución de programas y proyectos sociales prioritarios que demanda la población hondureña, por lo cual es necesario realizar las modificaciones presupuestarias descritas a continuación, sin incrementar el monto del presupuesto aprobado por el Congreso Nacional.
 
-República de acuerdo a lo establecido en el Artículo 37, numeral 2 de la Ley Orgánica del Presupuesto realizar las adecuaciones presupuestarias entre las Secretarías de Estado, Instituciones Descentralizadas con el fin de optimizar los recursos, generar empleo y satisfacer las necesidades de la población que coadyuven a la disminución de la problemática y a la seguridad alimentaria.
+CONSIDERANDO: Que es potestad del Presidente de la República de acuerdo a lo establecido en el Artículo 37, numeral 2 de la Ley Orgánica del Presupuesto realizar las adecuaciones presupuestarias entre las Secretarías de Estado, Instituciones Descentralizadas con el fin de optimizar los recursos, generar empleo y satisfacer las necesidades de la población que coadyuven a la disminución de la problemática y a la seguridad alimentaria.
 
 POR TANTO:
 

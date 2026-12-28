@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34623 (2018-04-24)|La Gaceta 34
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número: 427, 429"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180424-34623/download"
-extraido: "2026-11-15"
-huella: "aeec4f0701ec0615"
+extraido: "2026-12-28"
+huella: "124740f614565dac"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo número: 427, 429
@@ -26,6 +26,8 @@ huella: "aeec4f0701ec0615"
 | Según el sumario de La Gaceta | Acuerdo número: 427, 429 |
 
 ## Texto
+
+Secretaría de Finanzas
 
 ACUERDO NÚMERO: 427
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32971 (2012-11-10)|La Gaceta 32
 paginas: "A. 6"
 sumario: "Decretos Nos.: 102-2012, 124-2012, 147-2012 y 175-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121110-32971/download"
-extraido: "2026-11-15"
-huella: "40360d1c18309c0b"
+extraido: "2026-12-28"
+huella: "f2ac864766a6f9ff"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 124-2012
@@ -50,6 +50,8 @@ Dado en la Ciudad de Tegucigalpa, Municipio del Distrito Central, en el Salón d
 MAURICIO OLIVA HERRERA PRESIDENTE RIGOBERTO CHANG CASTILLO SECRETARIO GLADIS AURORA LÓPEZ CALDERÓN SECRETARIA Al Poder Ejecutivo
 
 Por Tanto: Ejecútese.
+
+Tegucigalpa, M.D.C., 20 de Septiembre de 2012.
 
 PORFIRIO LOBO SOSA PRESIDENTE DE LA REPÚBLICA EL SECRETARIO DE ESTADO EN EL DESPACHO DE FINANZAS.
 

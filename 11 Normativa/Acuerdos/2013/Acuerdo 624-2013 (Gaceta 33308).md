@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33308 (2013-12-19)|La Gaceta 33
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número 624-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131219-33308/download"
-extraido: "2026-11-15"
-huella: "d07509daa011e9e5"
+extraido: "2026-12-28"
+huella: "d3cec08abae5769c"
 ---
 <!-- portal:inicio -->
 # ACUERDO NÚMERO 624-2013
@@ -27,7 +27,15 @@ huella: "d07509daa011e9e5"
 
 ## Texto
 
-creó la Dirección General de control de Franquicias Aduaneras, responsable de conocer y registrar los asuntos relacionados con todas las exenciones y exoneraciones fiscales que se deban otorgar conforme los convenios, tratados internacionales y las leyes vigentes, sin perjuicio de las atribuciones que por ley corresponde a cada Secretaría de Estado; y éstas adscritas a la Subsecretaría de Finanzas y Presupuesto.
+Tegucigalpa, M.D.C., 18 de noviembre de 2013 EL SECRETARIO DE ESTADO EN EL DESPACHO DE FINANZAS
+
+CONSIDERANDO: Que los Secretarios de Estado son colaboradores del Presidente de la República en la orientación, coordinación, dirección y supervisión de los órganos y entidades de la administración pública nacional, en el área de su competencia.
+
+CONSIDERANDO: Que los citados funcionarios les corresponde el conocimiento y resolución de los asuntos competentes a su ramo, de conformidad con la Ley, pudiendo delegar en los Subsecretarios de Estado, Secretario General y Directores Generales, el ejercicio de atribuciones específicas.
+
+CONSIDERANDO: Que corresponde a los Secretarios de Estado emitir Acuerdos y Resoluciones en los asuntos de su competencia y en aquellos que les delegue el Presidente de la República y que la firma de esos actos será autorizado por el Secretario General respectivo.
+
+CONSIDERANDO: Que mediante Decreto Ejecutivo PCM-017-2011 del 22 marzo de 2011, se creó la Dirección General de control de Franquicias Aduaneras, responsable de conocer y registrar los asuntos relacionados con todas las exenciones y exoneraciones fiscales que se deban otorgar conforme los convenios, tratados internacionales y las leyes vigentes, sin perjuicio de las atribuciones que por ley corresponde a cada Secretaría de Estado; y éstas adscritas a la Subsecretaría de Finanzas y Presupuesto.
 
 CONSIDERANDO: Que el Titular de esta dependencia ha delegado en el(la) funcionario(a) que ejerza la titularidad de la Dirección General de Control de Franquicias Aduaneras de esta Secretaría de Estado el conocer, registrar y resolver los asuntos relacionados con las exenciones y exoneraciones y otras franquicias fiscales, a través de la emisión de providencias, resoluciones y demás actos administrativos y también dé respuesta así a las solicitudes de libre registro de los artículos y materiales que se importen al amparo de los convenios o tratados internacionales, leyes vigentes, concesiones o contratos especiales que otorguen franquicias aduaneras, sin perjuicio de las atribuciones que por Ley corresponde a otras Secretarías de Estado; conozca y resuelva lo relacionado a la inscripción y registro de organizaciones privadas voluntarias y les extienda el respectivo carné; resuelva lo concerniente al a autorización de venta de los vehículos automotores introducidos con exoneración de impuestos (dispensados).
 

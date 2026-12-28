@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "67-2014"
 titulo: "DECRETO No. 67-2014"
-emisor: "PODER LEGISLATIVO"
+emisor: "Poder Legislativo"
 gaceta_numero: 34494
-gaceta_fecha: "2017-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34494 (2017-10-17)|La Gaceta 34494]]"
+gaceta_fecha: "2017-11-17"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34494 (2017-11-17)|La Gaceta 34494]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 67-2014; REGISTRO NACIONAL DE LAS PERSONAS: Acuerdo número 290-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171017-34494/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "cab31fb03b2e5e5d"
 ---
 <!-- portal:inicio -->
@@ -20,8 +20,8 @@ huella: "cab31fb03b2e5e5d"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 67-2014 |
-| Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34494 (2017-10-17)\|La Gaceta 34494]] del 2017-10-17 |
+| Emisor | Poder Legislativo |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34494 (2017-11-17)\|La Gaceta 34494]] del 2017-11-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 67-2014; REGISTRO NACIONAL DE LAS PERSONAS: Acuerdo número 290-2017 |
 
@@ -77,7 +77,7 @@ Tegucigalpa, M.D.C., 03 de octubre de 2014 JUAN ORLANDO HERNÁNDEZ ALVARADO PRES
 
 ## Fuente
 
-Texto extraído del PDF de La Gaceta No. 34494 del 2017-10-17, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171017-34494/download. Copia de consulta; el texto oficial es el del PDF.
+Texto extraído del PDF de La Gaceta No. 34494 del 2017-11-17, publicado por la ENAG: https://enag.gob.hn/index.php/gaceta-digital/20171017-34494/download. Copia de consulta; el texto oficial es el del PDF.
 <!-- portal:fin -->
 
 ## Notas propias

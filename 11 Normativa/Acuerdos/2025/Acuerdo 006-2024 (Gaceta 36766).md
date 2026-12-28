@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36766 (2025-02-14)|La Gaceta 36
 paginas: "A. 17 - 20"
 sumario: "Acuerdos Nos. 001-2024, 006-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250214-36766/download"
-extraido: "2026-11-14"
-huella: "f7b6040e2d598fad"
+extraido: "2026-12-28"
+huella: "0897f3cbe8380aba"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 006-2024
@@ -55,11 +55,11 @@ TÍTULO IV.- CAPÍTULO II.- SANCIONES Y MULTAS ADMINISTRATIVAS.- Artículo No 79
 
 FALTA
 
-SANCION 1ra VEZ SANCION 2da VEZ SANCION 3ra VEZ Lps.200.00/m3 Lps.500.00/m3 Cancelación del permiso autorización, para comercializarla. por un año Lps 100.00/m3 Lps 150.00/m3 Lps.200.00/m3 autorización para uso domestico Lps.100.00/m3 Lps.200.00/m3 Lps 300.00/m3 para comercializarla.
+SANCION 1ra VEZ SANCION 2da VEZ SANCION 3ra VEZ Lps.200.00/m3 Lps.500.00/m3 Cancelación del permiso Extracción y transporte de arena graba y piedra sin autorización, para comercializarla. por un año Lps 100.00/m3 Lps 150.00/m3 Lps.200.00/m3 Extracción y transporte de arena graba y piedra sin autorización para uso domestico Lps.100.00/m3 Lps.200.00/m3 Lps 300.00/m3 Extracción y transporte de material selecto sin autorización, para comercializarla.
 
-Lps. 10,000.00 propietario del pozo 15,000.00 A la empresa A la empresa perforadora perforadora perforadora Lps. 10,000.00 Lps.15,000.00 Cancelación del permiso de autorización, para comercializarla. operación por un año Lps.500.00/árbol Lps.1,000.00/ árbol Lps.1,500.00/ árbol por cada uno de los autorizados y cortados art.84 L.M.
+Lps. 10,000.00 La perforación y construcción de pozo de agua potable sin Lps. 15,000.00 Lps. 20,000.00 propietario del pozo autorización. propietario del pozo propietario del pozo 15,000.00 20,000.00 cancelación del permiso A la empresa A la empresa perforadora de operación, a la empresa perforadora perforadora Lps. 10,000.00 Lps.15,000.00 Cancelación del permiso de Extracción y transporte de arena graba y piedra sin autorización, para comercializarla. operación por un año Lps.500.00/árbol Lps.1,000.00/ árbol Lps.1,500.00/ árbol No cumplir con la responsabilidad de plantar tres arboles por cada uno de los autorizados y cortados art.84 L.M.
 
-164 R.L.M. zona urbana Descargar aguas residuales domésticas, aguas negras, 5,000.00 10,000.00 15,000.00 Domésticos 10,000.00 comerciales
+164 R.L.M. zona urbana Descargar aguas residuales domésticas, aguas negras, 5,000.00 10,000.00 15,000.00 Domésticos aguas mieles a Ríos, quebradas, lagunas y otros Domésticos Domésticos 10,000.00 15,000.00 20,000.00 comerciales comerciales comerciales
 
 SEGUNDO: Instruir al Secretario Municipal Abg. Daniel Humberto Méndez Sevilla, realizar la respectiva publicación en la Gaceta Municipal y en los diferentes medios de comunicación local a través del Depto. de Relaciones Públicas y oportunamente en el Diario Oficial La Gaceta o en un medio de circulación en el Término Municipal, conforme lo estipulado en el Artículo 150 del Reglamento de la Ley de Municipalidades vigente.- NOTIFÍQUESE Y CÚMPLASE.
 

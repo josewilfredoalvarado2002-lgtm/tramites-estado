@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34467 (2017-10-16)|La Gaceta 34
 paginas: "A. 1 - 72"
 sumario: "Decreto No. 46-2017; Fe de Errata; Decreto Ejecutivo Número PCM-065-2017; Certiﬁcación del Acuerdo No. 020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171016-34467/download"
-extraido: "2026-11-15"
-huella: "3f9ee8e70a3c3fb7"
+extraido: "2026-12-28"
+huella: "603f11f65e1a1b6d"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Decreto No. 46-2017; Fe de Errata; Decreto Ejecutivo Número PCM-065-2017; Certiﬁcación del Acuerdo No. 020
@@ -27,7 +27,7 @@ huella: "3f9ee8e70a3c3fb7"
 
 ## Texto
 
-decreto no. 46-2017
+Poder Legislativo decreto no. 46-2017
 
 EL CONGRESO NACIONAL,
 

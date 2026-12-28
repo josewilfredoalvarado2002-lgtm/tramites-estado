@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32503 (2011-04-30)|La Gaceta 32
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: GDO-132-2010, GDO133-2010, GDO-137-2010, GDO-138-2010, GDO -157-2010, GDO -158-2010,GDO -136-2010 y 256-2011 (B-12)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110430-32503-2/download"
-extraido: "2026-11-15"
-huella: "f94b5a264b8f8742"
+extraido: "2026-12-28"
+huella: "676ed18aa8f896cc"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. GDO-158-2010
@@ -34,6 +34,10 @@ El suscrito Gobernador Departamental de Olancho, en aplicación del Acuerdo Inte
 ACUERDA:
 
 Dispensar la publicación de Edictos para contraer Matrimonio Civil a:
+
+LEONIDAS ROMERO TORRES y
+
+EVA ANGELINA MEZA FLORES
 
 Vecinos de: Juticalpa, Olancho.
 

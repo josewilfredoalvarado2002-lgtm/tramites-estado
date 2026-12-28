@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35733 (2021-09-30)|La Gaceta 35
 paginas: "A. 1 - 3"
 sumario: "Acuerdo C.D. SENASA 004-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210930-35733/download"
-extraido: "2026-11-14"
-huella: "15b1a3592435004b"
+extraido: "2026-12-28"
+huella: "67c519bf912237af"
 ---
 <!-- portal:inicio -->
 # ACUERDO C.D. SENASA 004-2021
@@ -73,7 +73,7 @@ c) De 30,001 a 60,000 aves 2,500 14
 
 d) De 60,001 a 90,000 aves 3,500 15
 
-e) De 90,001 en adelante 4,000 16 Certificado de granja libre 800 17 Identificación individual Bovina y Registro en el Sistema de Nacional de Rastreabilidad 18 Emisión de talonarios de Guía Única de Movilización y Control Sanitario (Talonario de 10 Guías) 19 Movilización Bovina (por Animal) 25 20 Movilización Porcina (por Animal) 10 Registro de Corrales de Engorde de Ganado Bovino 5,000
+e) De 90,001 en adelante 4,000 16 Certificado de granja libre 800 17 Identificación individual Bovina y Registro en el Sistema de Nacional de Rastreabilidad 65 18 Emisión de talonarios de Guía Única de Movilización y Control Sanitario (Talonario de 10 Guías) 115 19 Movilización Bovina (por Animal) 25 20 Movilización Porcina (por Animal) 10 Registro de Corrales de Engorde de Ganado Bovino 5,000
 
 Dado en la ciudad de Tegucigalpa, M.D.C., a los veinticinco días del mes de agosto del dos mil veintiuno.
 

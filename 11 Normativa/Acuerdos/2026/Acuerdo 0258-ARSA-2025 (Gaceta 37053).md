@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37053 (2026-01-26)|La Gaceta 37
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 0258-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260126-37053/download"
-extraido: "2026-11-09"
-huella: "54b18613b9c65ef5"
+extraido: "2026-12-28"
+huella: "82e912d1728022e2"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 0258-ARSA-2025
@@ -31,7 +31,7 @@ COMAYAGÜELA, M.D.C., 08 DE DICIEMBRE DEL AÑO 2025 LA COMISIONADA PRESIDENTA DE
 
 CONSIDERANDO: Que Honduras es un Estado de derecho, soberano, constituido como República libre, democrática e independiente, para asegurar a sus habitantes el goce de la justicia, la libertad, la cultura y el bienestar económico y social, garantizando a los hondureños y a los extranjeros residentes en el país el derecho a la inviolabilidad de la vida, a la seguridad individual, a la libertad, a la igualdad ante la ley y a la propiedad, reconociendo el derecho a la protección de la salud.
 
-CONSIDERANDO: Que por mandato Constitucional, el Estado de Honduras tiene la obligación ineludible de proteger la salud de las personas, correspondiéndole por medio AVANCE de sus dependencias y de los organismos constituidos de conformidad con la Ley, la regulación, supervisión y control de los productos químicos, farmacéuticos y biológicos.
+CONSIDERANDO: Que por mandato Constitucional, el Estado de Honduras tiene la obligación ineludible de proteger la salud de las personas, correspondiéndole por medio de sus dependencias y de los organismos constituidos de conformidad con la Ley, la regulación, supervisión y control de los productos químicos, farmacéuticos y biológicos.
 
 CONSIDERANDO: Que la Agencia de Regulación Sanitaria creada mediante Decreto Ejecutivo PCM-032-2017, publicado en Diario Oficial “La Gaceta” número 34,342, en fecha 19 de mayo del año 2017, reformado mediante Decreto Ejecutivo Número PCM-013-2020, publicado en Diario Oficial “La Gaceta” número 35,361, en fecha 3 de septiembre del año 2020, ratificada mediante Decreto Legislativo 7-2021 de la Ley de la Agencia de Regulación Sanitaria (ARSA) de fecha 10 de febrero del 2021 publicado en Diario Oficial “La Gaceta” número 35,626, de fecha 12 de junio del 2021, como una Entidad Desconcentrada de la Secretaría de Estado en el Despacho de Salud (SESAL), con independencia funcional, técnica, financiera y administrativa y de seguridad nacional, con personalidad jurídica propia, responsable de la supervisión, revisión, verificación, control, vigilancia y fiscalización del cumplimiento de la normativa legal, técnica y administrativa de los establecimientos, proveedores, productos y servicios de interés sanitario y de los que realicen actividades o practiquen conductas que repercutan o puedan repercutir en la salud de la población; y, de la regulación, otorgamiento, renovación, modificación, suspensión o cancelación de los registros, permisos, licencias, certificaciones y otras autorizaciones sanitarias, con competencia a nivel nacional y con domicilio en el Municipio del Distrito Central.
 

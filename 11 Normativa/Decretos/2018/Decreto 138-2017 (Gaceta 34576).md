@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "138-2017"
 titulo: "DECRETO No. 138-2017"
-emisor: "PODER LEGISLATIVO"
+emisor: "Poder Legislativo"
 gaceta_numero: 34576
 gaceta_fecha: "2018-02-23"
 gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34576 (2018-02-23)|La Gaceta 34576]]"
 paginas: "A. 1 - 53"
 sumario: "Decreto No. 138-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180223-34576/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "65bac8cebf3b2a8a"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "65bac8cebf3b2a8a"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 138-2017 |
-| Emisor | PODER LEGISLATIVO |
+| Emisor | Poder Legislativo |
 | Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34576 (2018-02-23)\|La Gaceta 34576]] del 2018-02-23 |
 | Páginas | A. 1 - 53 |
 | Según el sumario de La Gaceta | Decreto No. 138-2017 |

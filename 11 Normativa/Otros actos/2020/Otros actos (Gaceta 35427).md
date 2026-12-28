@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35427 (2020-11-12)|La Gaceta 35
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Aduanas DE-050-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201112-35427/download"
-extraido: "2026-11-14"
-huella: "356d99d121f1fdf1"
+extraido: "2026-12-28"
+huella: "5e03ecbca5c2c937"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo Aduanas DE-050-2020
@@ -27,7 +27,7 @@ huella: "356d99d121f1fdf1"
 
 ## Texto
 
-de Honduras
+Administración Aduanera de Honduras
 
 ADUANAS
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16)|La Gaceta 32
 paginas: "A. 6"
 sumario: "Acuerdos Nos.: 08-2012, 09-2012, 11- 2012, 12-2012, 14-2012, 15-2012, 16-2012, 17-2012, 18-2012, 20-2012, 21- 2012, 22-2012 y 23-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120316-32774/download"
-extraido: "2026-11-15"
-huella: "ced17707a199d670"
+extraido: "2026-12-28"
+huella: "59e8dc0de0f88b23"
 ---
 <!-- portal:inicio -->
 # ACUERDO No. 17-2012
@@ -33,7 +33,7 @@ En uso de sus facultades de que está investido, y en aplicación de los Artícu
 
 ACUERDA:
 
-PRIMERO: Cancelar al Ciudadano, ROBERTO ANÍBAL MARTÍNEZ LOZANO, en el cargo de Secretario de Estado
+PRIMERO: Cancelar al Ciudadano, ROBERTO ANÍBAL MARTÍNEZ LOZANO, en el cargo de Secretario de Estado sin Despacho, Asesor en Materia de Energía, Adhonorem, en virtud de habérsele aceptado su renuncia, a quien se le rinden las gracias por los servicios prestados.
 
 SEGUNDO: El presente Acuerdo es efectivo a partir de su fecha y deberá publicarse en “La Gaceta”, Diario Oficial de la República.
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32694 (2011-12-14)|La Gaceta 32
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo Número 1489."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111214-32694/download"
-extraido: "2026-11-15"
-huella: "83916a4d50d17683"
+extraido: "2026-12-28"
+huella: "295eb4db8b31ecf9"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO NÚMERO 1489
@@ -27,7 +27,11 @@ huella: "83916a4d50d17683"
 
 ## Texto
 
-de la Contaduría General de la República, Procuraduría General de la República, representantes de la Fundación, manifestando la Comisión que actualmente la Fundación Cristo del Picacho se encuentra en posesión de este sitio brindándole mantenimiento y vigilancia permanente.
+Tegucigalpa, M.D.C, 19 de septiembre de 2011 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+
+CONSIDERANDO: Que mediante Decreto Legislativo No. 175-2006 del 29 de noviembre de 2006, y publicado en el Diario Oficial “La Gaceta” en fecha 09 de enero de dos mil siete (2007) el Congreso Nacional autorizó a la Secretaría de Estado en el Despacho de Finanzas, a ceder el uso y goce a la Fundación “CRISTO DEL PICACHO” de la fracción de un lote de terreno propiedad del Estado que se desmembra de otro de mayor extensión, ubicado en el sitio denominado “La Planada del Picacho”, municipio del Distrito Central, departamento de Francisco Morazán, con una extensión superficial de DIEZ MIL DOSCIENTOS NUEVE PUNTO OCHENTA Y OCHO METROS CUADRADOS (10,209.88 MTS.²), equivalentes a CATORCE MIL SEISCIENTOS CUARENTA Y TRES PUNTO SESENTA Y DOS VARAS CUADRADAS (14,643.62 Vrs.²), asimismo se autoriza a la Procuraduría General de la República a suscribir la Escritura Pública para ceder únicamente el uso y goce de la fracción de terreno, propiedad del Estado de Honduras.
+
+CONSIDERANDO: Que de acuerdo al Informe de Inspección de fecha 30 de septiembre de 2005, realizado por representantes de la Dirección Legal de la Secretaría de Finanzas, Tribunal Superior de Cuentas, de la Oficina de Bienes Nacionales de la Contaduría General de la República, Procuraduría General de la República, representantes de la Fundación, manifestando la Comisión que actualmente la Fundación Cristo del Picacho se encuentra en posesión de este sitio brindándole mantenimiento y vigilancia permanente.
 
 CONSIDERANDO: Que en fecha once (11) de noviembre de dos mil cinco (2005) la Asesoría Legal de la Secretaría de Estado en el Despacho de Finanzas juntamente con la Oficina de Administración de Bienes Nacionales de la Contaduría General de la República, emitió dictamen favorable para que con la autorización del Soberano Congreso Nacional se otorgue exclusivamente el uso y goce del lote de terreno propiedad del Estado de Honduras, el que tiene un área de DIEZ MIL DOSCIENTOS NUEVE PUNTO OCHENTA Y OCHO METROS CUADRADOS (10,209.88 Mts.²) equivalentes a CATORCE MIL SEISCIENTOS CUARENTA Y TRES PUNTO SESENTA Y DOS VARAS CUADRADAS (14,643.62 Vrs.²), propiedad del Estado de Honduras a la Fundación Cristo del Picacho, reservándose el dominio de dicho inmueble a favor del Estado de Honduras, con el apercibimiento de que en caso de ser disuelta dicha Fundación el predio deberá de ser restituido al Estado de Honduras y las mejoras que se realicen quedarán a favor del Estado de Honduras.
 

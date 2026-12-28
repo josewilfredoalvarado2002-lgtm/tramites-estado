@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33203 (2013-08-15)|La Gaceta 33
 paginas: "A. 1 - 12"
 sumario: "PODER LEGISLATIVO129-2013 Aprobar en todas y cada una de sus partes la Modificación No. 5, al Contrato de Consultoría para la Supervisión de la Construcción de la CARRETERA VILLA SAN ANTONIOGOASCORÁN, SECCIONES 1-A y 1-B."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130815-33203/download"
-extraido: "2026-11-15"
-huella: "b4c5a17019d9d61c"
+extraido: "2026-12-28"
+huella: "b4da1e229d612107"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 129-2013
@@ -27,7 +27,19 @@ huella: "b4c5a17019d9d61c"
 
 ## Texto
 
-de Estado en los Despachos de Obras Públicas, Transporte y Vivienda (SOPTRAVI), el Ingeniero Napoleón Bográn Idiáquez, en representación de la Empresa CONSULTORES EN INGENIERÍA, S.A. DE C.V. (CINSA); Ingeniero Pedro Pineda Cobos, en representación de la EMPRESA TÉCNICA DE INGENIERÍA, S.A. DE C.V. (TECNISA); y el Ingeniero Rodrigo Mascaró, en representación de la empresa INOCSA INGENIERÍA, S.L., actuando dichas Firmas de manera solidaria y como consorcio CINSA-TECNISA-INOCSA, con domicilio en la Ciudad de Tegucigalpa, M.D.C., que literalmente dice:
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que de conformidad con el Artículo 205, atribución 19) de la Constitución de la República, corresponde al Congreso Nacional aprobar o improbar los contratos que lleven involucrados exenciones, incentivos y concesiones fiscales, o cualquier otro contrato que haya de producir o prolongar sus efectos al siguiente período de Gobierno de la República.
+
+CONSIDERANDO: Que corresponde al Congreso Nacional crear, decretar, interpretar, reformar y derogar las leyes, según el Artículo 205, atribución 1) de la Constitución de la República.
+
+POR TANTO,
+
+DECRETA:
+
+#### Artículo 1
+
+ARTÍCULO 1.- Aprobar en todas y cada una de sus partes la Modificación No. 5 al Contrato de Consultoría para la Supervisión de la Construcción de la CARRETERA VILLA SAN ANTONIO- GOASCORÁN, SECCIONES 1-A Y 1- B, suscrito en la ciudad de Comayagüela, Municipio del Distrito Central, a los 23 días del mes de Mayo de 2013, entre el Ingeniero Miguel Ángel Gámez, en su condición de Secretario de Estado en los Despachos de Obras Públicas, Transporte y Vivienda (SOPTRAVI), el Ingeniero Napoleón Bográn Idiáquez, en representación de la Empresa CONSULTORES EN INGENIERÍA, S.A. DE C.V. (CINSA); Ingeniero Pedro Pineda Cobos, en representación de la EMPRESA TÉCNICA DE INGENIERÍA, S.A. DE C.V. (TECNISA); y el Ingeniero Rodrigo Mascaró, en representación de la empresa INOCSA INGENIERÍA, S.L., actuando dichas Firmas de manera solidaria y como consorcio CINSA-TECNISA-INOCSA, con domicilio en la Ciudad de Tegucigalpa, M.D.C., que literalmente dice:
 
 “SECRETARÍA DE ESTADO EN LOS DESPACHOS DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA (SOPTRAVI), MODIFICACIÓN No. 5 AL CONTRATO DE CONSULTORÍA PARA LA SUPERVISIÓN DE LA CONSTRUCCIÓN DE LA CARRETERA VILLA DE SAN ANTONIO- GOASCORÁN, SECCIONES I-A y IB. Nosotros, MIGUEL ÁNGEL GÁMEZ, de nacionalidad hondureña, Ingeniero Civil, mayor de edad, casado, de este domicilio, con Tarjeta de Identidad No. 1007-1954-00244, actuando como Secretario de Estado en los Despachos de Obras Públicas, Transporte y Vivienda (SOPTRAVI), y por ende Representante del Estado de Honduras, nombrado mediante Acuerdo No. 026-12 del Poder Ejecutivo el 07 de marzo de 2012, y en adelante denominado el “Contratante”, por una parte, y NAPOLEÓN BOGRÁN IDIÁQUEZ, hondureño, de este domicilio, mayor de edad, casado, Ingeniero Civil, con Tarjeta de Identidad Nº. 0801-1940-02600, Registro Tributario Nacional 17JJLP-1, Solvencia Municipal Nº. 15567, actuando en representación de la Empresa CONSULTORES EN INGENIERÍA, S.A. de C.V., (CINSA), PEDRO PINEDA COBOS, hondureño, mayor de edad, casado, Ingeniero Civil, con Tarjeta de Identidad Nº. 0301-1947-00059, Registro Tributario Nacional KQ1NFG-K, Solvencia Municipal Nº. 30986 y actuando en su condición de representante de la Empresa TÉCNICA DE INGENIERÍA, S.A. DE C.V. (TECNISA) y RODRIGO MASCARÓ, español, mayor de edad, casado, Ingeniero Civil, y en representación de la empresa INOCSA INGENIERÍA, S.L., actuando dichas Firmas de manera solidaria y como Consorcio CINSA-TECNISA-INOCSA, con domicilio en la ciudad de Tegucigalpa, M.D.C., y que en adelante se denomina “EL CONSULTOR” hemos convenido en suscribir la presente MODIFICACIÓN Nº 5 AL CONTRATO DE CONSULTORÍA PARA LA SUPERVISIÓN DE LA CONSTRUCCIÓN DE LA CARRETERA VILLA DE SAN ANTONIO-GOASCORÁN, SECCIONES I-A Y I-B, de conformidad con las siguientes estipulaciones:
 

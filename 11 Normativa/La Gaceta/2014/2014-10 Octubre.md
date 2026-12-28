@@ -18,7 +18,7 @@ tipo: "normativa_mes"
 | 2014-10-22 | [[11 Normativa/La Gaceta/2014/La Gaceta 33561 (2014-10-22)\|La Gaceta 33561]] | 3 |
 | 2014-10-20 | [[11 Normativa/La Gaceta/2014/La Gaceta 33560 (2014-10-20)\|La Gaceta 33560]] | 2 |
 | 2014-10-18 | [[11 Normativa/La Gaceta/2014/La Gaceta 33559 (2014-10-18)\|La Gaceta 33559]] | 1 |
-| 2014-10-17 | [[11 Normativa/La Gaceta/2014/La Gaceta 33558 (2014-10-17)\|La Gaceta 33558]] | 2 |
+| 2014-10-17 | [[11 Normativa/La Gaceta/2014/La Gaceta 33558 (2014-10-17)\|La Gaceta 33558]] | 3 |
 | 2014-10-16 | [[11 Normativa/La Gaceta/2014/La Gaceta 33557 (2014-10-16)\|La Gaceta 33557]] | 1 |
 | 2014-10-15 | [[11 Normativa/La Gaceta/2014/La Gaceta 33556 (2014-10-15)\|La Gaceta 33556]] | 3 |
 | 2014-10-14 | [[11 Normativa/La Gaceta/2014/La Gaceta 33555 (2014-10-14)\|La Gaceta 33555]] | 2 |

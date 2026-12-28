@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37142 (2026-05-15)|La Gaceta 37
 paginas: "A. 1 - 32"
 sumario: "Certificación, Acuerdo Nº 008-UNACIFOR-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260515-37142/download"
-extraido: "2026-11-14"
-huella: "1bd4691822ac0173"
+extraido: "2026-12-28"
+huella: "b74cb6e3732cdd86"
 ---
 <!-- portal:inicio -->
 # ACUERDO N° 008-UNACIFOR-2026
@@ -561,7 +561,7 @@ II. Evaluación científica (50 puntos). Analiza la calidad académica y técnic
 
 No.
 
-Criterio Puntos 1 Rigor metodológico, claridad en el diseño de investigación y coherencia entre objetivos, variables y métodos 1-10 2 Relevancia y pertinencia del problema de investigación en relación con las prioridades institucionales y territoriales 1-10 3 Fundamentación teórica y actualización bibliográfica 1-10 4 Factibilidad técnica y operativa del proyecto considerando tiempo, recursos disponibles y capacidades del equipo investigador 1-10 5 Impacto esperado y contribución científica, tecnológica o socioambiental para la institución, el sector forestal o el territorio 1-10
+Criterio Puntos 1 Rigor metodológico, claridad en el diseño de investigación y coherencia entre objetivos, variables y métodos 1-10 2 Relevancia y pertinencia del problema de investigación en relación con las prioridades institucionales y territoriales 1-10 3 Fundamentación teórica y actualización bibliográfica 1-10 4 Factibilidad técnica y operativa del proyecto considerando tiempo, recursos disponibles y capacidades del equipo investigador 1-10 5 Impacto esperado y contribución científica, tecnológica o socioambiental para la institución, el sector forestal o el territorio 1-10 Nota: estos aspectos son subsanables.
 
 III. Evaluación económica (50 puntos). Examina la viabilidad financiera y la correcta estructuración presupuestaria del proyecto, distribuida de la siguiente manera:
 
@@ -569,7 +569,9 @@ No.
 
 Criterio Puntos 1 Coherencia del presupuesto con los objetivos y actividades propuestas 1-10 2 Justificación técnica de las partidas presupuestarias 1-10 3 Distribución eficiente y racional de los recursos solicitados 1-10 4 La propuesta no supera el monto máximo.
 
-1-10 5 Cumplimiento de las normas institucionales y administrativas para la ejecución de los recursos 1-10 El puntaje final obtenido determinará la categorización y prelación de las propuestas, conforme a los criterios establecidos en el presente reglamento. El mínimo de puntos para ser considerado como beneficiario a FCI es de 70 puntos.
+1-10 5 Cumplimiento de las normas institucionales y administrativas para la ejecución de los recursos 1-10 Nota: estos aspectos son subsanables.
+
+El puntaje final obtenido determinará la categorización y prelación de las propuestas, conforme a los criterios establecidos en el presente reglamento. El mínimo de puntos para ser considerado como beneficiario a FCI es de 70 puntos.
 
 SECCIÓN I REVISIÓN DE CUMPLIMIENTO DOCUMENTAL
 

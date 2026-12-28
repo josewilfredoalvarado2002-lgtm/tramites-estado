@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "002-SG-2023"
 titulo: "ACUERDO No. 002-SG-2023"
-emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL"
+emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36355
 gaceta_fecha: "2023-10-10"
 gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36355 (2023-10-10)|La Gaceta 36355]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 002-SG-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231010-36355/download"
-extraido: "2026-11-14"
+extraido: "2026-12-28"
 huella: "92fb6fe9481ec9dc"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "92fb6fe9481ec9dc"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 002-SG-2023 |
-| Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL |
+| Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
 | Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36355 (2023-10-10)\|La Gaceta 36355]] del 2023-10-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 002-SG-2023 |

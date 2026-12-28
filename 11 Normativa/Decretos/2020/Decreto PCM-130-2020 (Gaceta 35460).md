@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Decreto"
 numero: "PCM-130-2020"
 titulo: "DECRETO EJECUTIVO NÚMERO PCM-130-2020"
-emisor: "PODER EJECUTIVO"
+emisor: "Poder Ejecutivo"
 gaceta_numero: 35460
 gaceta_fecha: "2020-12-15"
 gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35460 (2020-12-15)|La Gaceta 35460]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo número PCM-130-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201215-35460/download"
-extraido: "2026-11-14"
+extraido: "2026-12-28"
 huella: "3254136e3ee656e2"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "3254136e3ee656e2"
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | PCM-130-2020 |
-| Emisor | PODER EJECUTIVO |
+| Emisor | Poder Ejecutivo |
 | Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35460 (2020-12-15)\|La Gaceta 35460]] del 2020-12-15 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-130-2020 |

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32445 (2011-02-17)|La Gaceta 32
 paginas: "A. 1 - 24"
 sumario: "Decreto No.: 229-2010 y 280-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110217-32445/download"
-extraido: "2026-11-15"
-huella: "27b90f21f601dfbc"
+extraido: "2026-12-28"
+huella: "30caf4e4729f2ed5"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 229-2010
@@ -27,7 +27,23 @@ huella: "27b90f21f601dfbc"
 
 ## Texto
 
-suscrito en la ciudad de Comayagüela, municipio del Distrito Central, a los veintiocho días del mes de Agosto de 2009, entre el Ingeniero JOSÉ ROSARIO BONANNO, actuando en su condición de Secretario de Estado en los Despachos de Obras Públicas, Transporte y Vivienda (SOPTRAVI), y el Señor JULIO ALFONSO MARTÍN AMODIO MOHENO, debidamente autorizado para firmar en nombre y Representación de la Empresa Constructora CAABSA CONSTRUCTORA, S.A. de C.V., que literalmente dice:
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que de conformidad con el Artículo 205, numeral 19) de la Constitución de la República, corresponde al Congreso Nacional aprobar o improbar los contratos que lleven involucrados exenciones, incentivos y concesiones fiscales, o cualquier otro contrato que haya de producir o prolongar sus efectos al siguiente período de Gobierno de la República.
+
+CONSIDERANDO: Que corresponde al Congreso Nacional crear, decretar, interpretar, reformar y derogar las leyes, según el
+
+Artículo 205, numeral 1) de la Constitución de la República.
+
+POR TANTO,
+
+DECRETA:
+
+#### Artículo 1
+
+ARTÍCULO 1.- Aprobar en todas y cada una de sus partes la MODIFICACIÓN No. 2 al CONTRATO DE CONSTRUCCIÓN DEL PROYECTO: CONSTRUCCIÓN DE LA CARRETERA VILLA DE SAN ANTONIOGOSCARÁN, SECCIÓN I, SUB-SECCIÓN I.B: “LAMANÍ
+
+– EL QUEBRACHAL” EST.20+000 A EST.54+860, por un monto de CINCO MILLONES DOSCIENTOS TREINTA Y CINCO MIL OCHOCIENTOS DOS DÓLARES CON VEINTICUATRO CENTAVOS (US$.5.235,802.24), quedando el Contrato por un monto total de TREINTA Y OCHO MILLONES OCHOCIENTOS CINCUENTA Y TRES MIL QUINIENTOS TREINTA Y NUEVE DÓLARES CON OCHENTA Y UN CENTAVOS (US$.38.853,539.81), suscrito en la ciudad de Comayagüela, municipio del Distrito Central, a los veintiocho días del mes de Agosto de 2009, entre el Ingeniero JOSÉ ROSARIO BONANNO, actuando en su condición de Secretario de Estado en los Despachos de Obras Públicas, Transporte y Vivienda (SOPTRAVI), y el Señor JULIO ALFONSO MARTÍN AMODIO MOHENO, debidamente autorizado para firmar en nombre y Representación de la Empresa Constructora CAABSA CONSTRUCTORA, S.A. de C.V., que literalmente dice:
 
 “SECRETARÍA DE ESTADO EN LOS DESPACHOS DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA (SOPTRAVI). MODIFICACIÓN No. 2 AL CONTRATO DE CONSTRUCCIÓN PROYECTO: “CONSTRUCCIÓN DE LA CARRETERA VILLA DE SAN ANTONIO
 

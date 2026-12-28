@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27)|La Gaceta 33
 paginas: "A. 62"
 sumario: "Decretos Nos.: 3-2013, 5-2013, 6-2013, 7-2013, 8-2013, 13-2013, 60-2012, 193-2012 y 230-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130227-33062/download"
-extraido: "2026-11-15"
-huella: "f987f68c39fc999d"
+extraido: "2026-12-28"
+huella: "a4e710e47c8d3b47"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 6-2013
@@ -46,6 +46,16 @@ DECRETA:ARTÍCULO 1.-Reformar los artículos 189 y 205 Atribución 3) de la CONS
 1. …; 2. …; 3. Emitir su Ley Orgánica del Poder Legislativo y aplicar las sanciones que en ella se establezcan para quienes lo infrinjan; 4. …; 5. …; 6. …; 7. …; 8. …; 9. …; 10. …;
 
 11. …; 12. …; 13. …; 14. …; 15. …; 16. …; 17. …;
+
+18. …; 19. …; 20. …; 21. …; 22. …; 23. …; 24. …; 25.
+
+…; 26. …; 27. …; 28. …; 29. …; 30. …; 31. …; 32. …;
+
+33. …; 34. …; 35. …; 36. …; 37. …; 38. …; 39. …; 40.
+
+…; 41. …; 42. …; 43. …; 44. …; y, 45. …” “ARTÍCULO 2.-El presente Decreto debe ser ratificado constitucionalmente por este Congreso Nacional en la subsiguiente Legislatura Ordinaria y entrará en vigencia a partir del día de su publicación en el Diario Oficial La Gaceta. Dado en la ciudad de Tegucigalpa, Municipio del Distrito Central, en el Salón de Sesiones del Congreso Nacional, a los veintitrés días del mes de enero de dos mil trece. (F.S.)MAURICIO OLIVA HERRERA,PRESIDENTE. (F.S.) RIGOBERTO CHANG CASTILLO, SECRETARIO. (F.S.) ELISEO NOEL MEJÍA CASTILLO, SECRETARIO.
+
+Al Poder Ejecutivo. Por Tanto: Publíquese.Tegucigalpa, M.D.C., 24 de enero de 2013. (F) PORFIRIO LOBO SOSA, PRESIDENTE DE LA REPÚBLICA. EL SECRETARIO DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN, (F) CARLOS ÀFRICO MADRID HART”.
 
 #### Artículo 2
 

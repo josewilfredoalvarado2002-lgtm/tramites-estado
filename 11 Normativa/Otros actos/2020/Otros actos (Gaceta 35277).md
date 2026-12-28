@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35277 (2020-06-08)|La Gaceta 35
 paginas: "A. 1 - 12"
 sumario: "Acuerdo CREE-058"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200608-35277/download"
-extraido: "2026-11-14"
-huella: "cd40436a14be3bfd"
+extraido: "2026-12-28"
+huella: "9d5989cf5aad08fd"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdo CREE-058
@@ -27,13 +27,13 @@ huella: "cd40436a14be3bfd"
 
 ## Texto
 
-Energía Eléctrica
-
-CREE
+Comisión Reguladora de Energía Eléctrica CREE
 
 ACUERDO CREE-058 COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA. TEGUCIGALPA, MUNICIPIO DEL DISTRITO CENTRAL A LOS VEINTIDÓS DÍAS DE MAYO DE DOS MIL VEINTE RESULTANDO Que la Comisión Reguladora de Energía Eléctrica (CREE) aprobó el Reglamento de Tarifas mediante Resolución CREE-148 del 24 de junio de 2019, dicho reglamento tiene como objeto establecer las metodologías, criterios y procedimientos necesarios para el cálculo tarifario en cumplimiento de lo dispuesto en la Ley General de la Industria Eléctrica. En particular, este Reglamento establece la manera como se han de calcular los costos de generación, transmisión, operación del sistema y distribución que entran en el cálculo de las tarifas a usuarios finales y los cargos por el uso de redes.
 
 Que uno de los componentes para el cálculo de las tarifas es el denominado Valor Agregado de Distribución o VAD, el cual se calcula como el valor de los Costos Controlables inherentes a las actividades de distribución y comercialización, referenciado a una empresa eficiente, que corresponde ser reconocido en las tarifas y en los cargos por el uso de la red de distribución.
+
+SUMARIO
 
 Sección A Decretos y Acuerdos
 

@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35357 (2020-08-29)|La Gaceta 35
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200829-35357/download"
-extraido: "2026-11-14"
-huella: "0403673898058ac2"
+extraido: "2026-12-28"
+huella: "bebe64ede135d527"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-084-2020
@@ -34,6 +34,8 @@ CONSIDERANDO: Que de conformidad al Artículo 245 de la Constitución de la Rep�
 CONSIDERANDO: Que con fundamento a lo establecido en los Artículos 11 y 17 de la Ley General de la Administración Pública, el Presidente de la República tiene a su cargo la suprema dirección y coordinación de la Administración Pública Centralizada y Descentralizada, quien en el ejercicio de sus funciones, podrá actuar por sí o en Consejo de Ministros de conformidad con lo establecido en la Constitución de la República y las leyes.
 
 CONSIDERANDO: Que es deber ineludible del Estado promover el desarrollo e ingreso de la inversión privada, tanto nacional como extranjera como mecanismos para generar crecimiento económico y fuentes de empleo para los hondureños.
+
+SUMARIO
 
 Sección A Decretos y Acuerdos
 

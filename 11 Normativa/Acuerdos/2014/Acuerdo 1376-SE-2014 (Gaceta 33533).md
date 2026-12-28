@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33533 (2014-09-17)|La Gaceta 33
 paginas: "A. 148 - 152"
 sumario: "Acuerdo Ejecutivo No. 1358-SE-2014.Acuerdo Ejecutivo No. 1359-SE-2014.Acuerdo Ejecutivo No. 1360-SE-2014.Acuerdo Ejecutivo No. 1362-SE-2014.Acuerdo Ejecutivo No. 1363-SE-2014.Acuerdo Ejecutivo No. 1364-SE-2014.Acuerdo Ejecutivo No. 1365-SE-2014.Acuerdo Ejecutivo No. 1366-SE-2014.Acuerdo Ejecutivo No. 1367-SE-2014.Acuerdo Ejecutivo No. 1368-SE-2014.Acuerdo Ejecutivo No. 1369-SE-2014.Acuerdo Ejecutivo No. 1370-SE-2014.Acuerdo Ejecutivo No. 1371-SE-2014.Acuerdo Ejecutivo No. 1372-SE-2014.Acuerdo Ejecutivo No. 1373-SE-2014.Acuerdo Ejecutivo No. 1374-SE-2014.Acuerdo Ejecutivo No. 1376-SE-2014.Acuerdo Ejecutivo No. 1377-SE-2014.Acuerdo Ejecutivo No. 1378-SE-2014.Acuerdo Ejecutivo No. 1379-SE-2014.Acuerdo Ejecutivo No. 1361-SE-2014.CONSEJO DE LA JUDICATURA Y DE LA CARRERA JUDICIAL: Acuerdo No. 05-2014.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. 593-14."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140917-33533/download"
-extraido: "2026-11-15"
-huella: "ae30bbf20c8e2dc5"
+extraido: "2026-12-28"
+huella: "f79c06ca20fbb24a"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO No. 1376-SE-2014
@@ -53,7 +53,9 @@ CAPÍTULO I OBJETIVO Y FINALIDAD
 
 #### Artículo 1
 
-Artículo 1: El presente Reglamento contiene las disposiciones legales, administrativas y técnicas que regulan la aplicación del Decreto Legislativo No. 262-2012 de fecha 19 de enero de 2012,
+Artículo 1: El presente Reglamento contiene las disposiciones legales, administrativas y técnicas que regulan la aplicación del Decreto Legislativo No. 262-2012 de fecha 19 de enero de 2012, “Ley Fundamental de Educación”, en el nivel de Educación Prebásica en conformidad con el artículo veintiuno (21) de dicha ley.
+
+Tiene como objetivo establecer la normativa para regular la organización y funcionamiento de los procesos educativos y actividades de la Educación Pre-básica, que ofrece el Estado de Honduras a nivel nacional, a través de la Secretaría de Estado en el Despacho de Educación, en los Centros Educativos Oficiales y No Gubernamentales, en sus diferentes modalidades regulares y alternativas, programas y proyectos; regula las obligaciones del Estado relacionadas con este nivel y el ejercicio de los derechos y responsabilidades de la comunidad educativa y de la sociedad en su función educadora.
 
 CAPÍTULO II DE LA GRATUIDAD Y OBLIGATORIEDAD DE LA EDUCACION PRE-BÁSICA
 

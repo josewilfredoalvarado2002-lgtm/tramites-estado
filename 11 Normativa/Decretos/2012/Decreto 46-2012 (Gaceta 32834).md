@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32834 (2012-05-31)|La Gaceta 32
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 46-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120531-32834/download"
-extraido: "2026-11-15"
-huella: "0867bb47c9626b45"
+extraido: "2026-12-28"
+huella: "8729ec53f3123d33"
 ---
 <!-- portal:inicio -->
 # DECRETO No. 46-2012
@@ -26,6 +26,28 @@ huella: "0867bb47c9626b45"
 | Según el sumario de La Gaceta | Decreto No. 46-2012 |
 
 ## Texto
+
+El Congreso Nacional,
+
+CONSIDERANDO: Que el investigador Agustín Martínez Perdomo, del Centro de Investigación Científica y Tecnológica (CIBERTEC) ha realizado la invención de una máquina denominada Recolector de Agua (REDA) la cual tiene como función la Recolección de Agua.
+
+CONSIDERANDO: Que las Naciones Unidas tiene un programa mediante el cual al país que presenta una invención, recibe un aporte de Cien Mil Dólares (US$.100,000.00) anuales durante veinte (20) años, por lo cual se hace necesario que este Congreso Nacional brinde apoyo a quienes se dedican a la ciencia y a la invención, como en el caso del Inventor Agustín Martínez Perdomo.
+
+POR TANTO,
+
+DECRETA:
+
+#### Artículo 1
+
+ARTÍCULO 1.- Conceder al CENTRO DE
+
+INVESTIGACIÓN CIENTÍFICA Y TECNOLÓGICA
+
+(CIBERTEC), las mejoras o bienes muebles que se encuentran en el inmueble de las instalaciones del Instituto de Conservación Forestal, Áreas Protegidas y Vida Silvestre (ICF), ubicado en el antiguo local de CASISA, en la ciudad de Siguatepeque, departamento de Comayagua, y que a continuación se detalla.
+
+\1) Galeras Metálicas;
+
+\2) Tanque Metálica de Almacenamiento de Agua;
 
 \3) Máquina cargadora marca KOMATSU (mal estado, fundida);
 

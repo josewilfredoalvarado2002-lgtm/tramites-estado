@@ -14,7 +14,7 @@ tipo: "normativa_mes"
 | 2021-09-27 | [[11 Normativa/La Gaceta/2021/La Gaceta 35730 (2021-09-27)\|La Gaceta 35730]] | 1 |
 | 2021-09-26 | [[11 Normativa/La Gaceta/2021/La Gaceta 35729 (2021-09-26)\|La Gaceta 35729]] | 1 |
 | 2021-09-25 | [[11 Normativa/La Gaceta/2021/La Gaceta 35728 (2021-09-25)\|La Gaceta 35728]] | 2 |
-| 2021-09-24 | [[11 Normativa/La Gaceta/2021/La Gaceta 35727 (2021-09-24)\|La Gaceta 35727]] | 1 |
+| 2021-09-24 | [[11 Normativa/La Gaceta/2021/La Gaceta 35727 (2021-09-24)\|La Gaceta 35727]] | 3 |
 | 2021-09-23 | [[11 Normativa/La Gaceta/2021/La Gaceta 35726 (2021-09-23)\|La Gaceta 35726]] | 0 |
 | 2021-09-22 | [[11 Normativa/La Gaceta/2021/La Gaceta 35725 (2021-09-22)\|La Gaceta 35725]] | 2 |
 | 2021-09-21 | [[11 Normativa/La Gaceta/2021/La Gaceta 35724 (2021-09-21)\|La Gaceta 35724]] | 2 |

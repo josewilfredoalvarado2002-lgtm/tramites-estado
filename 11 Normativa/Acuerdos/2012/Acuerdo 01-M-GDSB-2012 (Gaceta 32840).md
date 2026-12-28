@@ -3,15 +3,15 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "01-M-GDSB-2012"
 titulo: "ACUERDO No.01-M-GDSB-2012"
-emisor: "Secretaría de Estado en los Despachos del Interior"
+emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32840
 gaceta_fecha: "2012-06-07"
 gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07)|La Gaceta 32840]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No.01-M-GDSB-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120607-32840/download"
-extraido: "2026-11-15"
-huella: "1af6bbbbf08fe778"
+extraido: "2026-12-28"
+huella: "6514a75fab9d8ffc"
 ---
 <!-- portal:inicio -->
 # ACUERDO No.01-M-GDSB-2012
@@ -20,7 +20,7 @@ huella: "1af6bbbbf08fe778"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 01-M-GDSB-2012 |
-| Emisor | Secretaría de Estado en los Despachos del Interior |
+| Emisor | Secretaría de Estado en los Despachos del Interior y Población |
 | Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07)\|La Gaceta 32840]] del 2012-06-07 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No.01-M-GDSB-2012 |
@@ -32,6 +32,8 @@ Santa Bárbara, S.B. 6 de febrero, 2012.
 La suscrita, Gobernadora Departamental de Santa Bárbara.
 
 CONSIDERANDO: Que en uso de las facultades de que está investida y en aplicación de los artículos 245 atribución 11) de la Constitución de la República; 119 de la Ley General de la Administración Pública, 44 numeral 5) del Reglamento de Organización, Funcionamiento y Competencia del Poder Ejecutivo.
+
+CONSIDERANDO: Que de conformidad con la Ley de Procedimiento Administrativo, la competencia puede ser delegada del órgano superior a un órgano inferior en determinadas materias.
 
 CONSIDERANDO: Que mediante Acuerdo Ministerial No. 633-A-2007 de fecha 28 de diciembre de 2007, el señor Secretario de Estado en los Despachos de Gobernación y Justicia, delegó en los Gobernadores Departamentales, emitir los Acuerdos dispensando la aplicación de los edictos para contraer matrimonio.
 

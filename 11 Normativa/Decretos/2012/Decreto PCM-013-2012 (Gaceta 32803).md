@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32803 (2012-04-24)|La Gaceta 32
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo No. PCM-013-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120424-32803/download"
-extraido: "2026-11-15"
-huella: "cc1af456a1ba52c7"
+extraido: "2026-12-28"
+huella: "7983c62260cd6d98"
 ---
 <!-- portal:inicio -->
 # DECRETO EJECUTIVO NÚMERO PCM-013-2012
@@ -27,7 +27,15 @@ huella: "cc1af456a1ba52c7"
 
 ## Texto
 
-restricciones en cuanto al ejercicio del derecho a la suspensión de labores por cuanto implica un atentado y un inminente riesgo contra la vida humana, de tal manera que inclusive en los casos de Suspensiones de Hecho de los mismos como es la costumbre y, amparándose para ese efecto en lo establecido clara y expresamente en el Artículo 556 del Código del Trabajo, el Poder Ejecutivo está autorizado para asumir la dirección y administración por el tiempo indispensable para evitar perjuicios a la comunidad y tomará todas las providencias necesarias para restablecer los servicios suspendidos y garantizar su mantenimiento, previo Decreto especial que indique los fundamentos de la medida.
+EL PRESIDENTE DE LA REPÚBLICA EN CONSEJO DE MINISTROS,
+
+CONSIDERANDO: Que la persona humana es el fin supremo de la sociedad y del Estado, consecuentemente, todos tenemos la obligación de respetarla y protegerla de tal manera que la Constitución de la República consagra el derecho a la protección de la salud de la población hondureña, la cual es una condicionante del derecho a la vida.
+
+CONSIDERANDO: Que una de los deberes constitucionales del Estado es garantizar a todos los habitantes del país, el derecho a la protección y el goce a la salud, por medio de sus dependencias y organismos constituidos de conformidad con la ley, debiendo dar prioridad a los grupos más necesitados o vulnerables.
+
+CONSIDERANDO: Que los servicios de salud están siendo afectados por una serie de acciones adoptadas por diferentes grupos que integran el sistema de salud mediante suspensiones de labores, por requerimientos estrictamente de carácter económico, que ponen en grave riesgo la prestación normal del servicio, en perjuicio de la población de escasos recursos económicos que acuden diariamente a los distintos hospitales y centros de salud a nivel nacional, y actualmente la referidas suspensiones de labores han provocado, a la fecha, entre otras, la paralización a nivel nacional de más de: 975 cirugías selectivas, 5300 consultas externas, 4000 exámenes de radiología y, 5000 exámenes de laboratorios a nivel nacional.
+
+CONSIDERANDO: Que de conformidad con el Artículo 554 y 555 del Código del Trabajo, el servicio de salud está sujeto a restricciones en cuanto al ejercicio del derecho a la suspensión de labores por cuanto implica un atentado y un inminente riesgo contra la vida humana, de tal manera que inclusive en los casos de Suspensiones de Hecho de los mismos como es la costumbre y, amparándose para ese efecto en lo establecido clara y expresamente en el Artículo 556 del Código del Trabajo, el Poder Ejecutivo está autorizado para asumir la dirección y administración por el tiempo indispensable para evitar perjuicios a la comunidad y tomará todas las providencias necesarias para restablecer los servicios suspendidos y garantizar su mantenimiento, previo Decreto especial que indique los fundamentos de la medida.
 
 POR TANTO;
 

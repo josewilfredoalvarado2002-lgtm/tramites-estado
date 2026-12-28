@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36551 (2024-06-04)|La Gaceta 36
 paginas: "A. 1 - 52"
 sumario: "Certificación, Acuerdo, Reglamento deValoración de Puestos, Escala Salarialy Política de Administración Salarialdel Personal Administrativo, Técnicoy de Servicios y de la Carrera Docentede la Universidad Nacional de CienciasForestales (UNACIFOR)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240604-36551/download"
-extraido: "2026-11-14"
-huella: "7a565d8e2532a1cb"
+extraido: "2026-12-28"
+huella: "a1170ba03552d2a7"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Certificación, Acuerdo, Reglamento deValoración de Puestos, Escala Salarialy Política de Administración Salarialdel Personal Administrativo, Técnicoy de Servicios y de la Carrera Docentede la Universidad Nacional de CienciasForestales (UNACIFOR)
@@ -1767,7 +1767,7 @@ Artículo 176. La escala de categoría base salarial es la siguiente:
 
 A. Categorías y bases salariales de docentes para docentes permanentes.
 
-Categoría Número de salarios mínimos según disciplina Docente auxiliar 1.5 Docente Titular I 2.0 100 Licenciatura o equivalente Docente Titular II 2.5 100 Maestría Docente Titular III 3.5 100 Doctorado Docente Titular IV 4.5 100 Docente Titular V 5.5 Con la entrada en vigencia del presente Reglamento, queda sin valor y efecto la CLÁUSULA No. 21 (Capitulo VIII) del Cuarto Contrato Colectivo de Condiciones de Trabajo, celebrado entre la UNACIFOR y el SITRAUESNACIFOR, relacionada con las “PRESTACIONES ECONÓMICAS”. Es decir, a partir de su vigencia los salarios que se otorguen a los docentes de la Universidad Nacional de Ciencias Forestales estarán regulados exclusivamente por el presente reglamento.
+Categoría Número de salarios mínimos según Puntos Formación en su propia categoría disciplina Docente auxiliar 1.5 Docente Titular I 2.0 100 Licenciatura o equivalente Docente Titular II 2.5 100 Maestría Docente Titular III 3.5 100 Doctorado Docente Titular IV 4.5 100 Docente Titular V 5.5 Con la entrada en vigencia del presente Reglamento, queda sin valor y efecto la CLÁUSULA No. 21 (Capitulo VIII) del Cuarto Contrato Colectivo de Condiciones de Trabajo, celebrado entre la UNACIFOR y el SITRAUESNACIFOR, relacionada con las “PRESTACIONES ECONÓMICAS”. Es decir, a partir de su vigencia los salarios que se otorguen a los docentes de la Universidad Nacional de Ciencias Forestales estarán regulados exclusivamente por el presente reglamento.
 
 Queda terminantemente prohibido negociar algo distinto a lo aquí descrito.
 

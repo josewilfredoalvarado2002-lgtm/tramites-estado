@@ -3,14 +3,14 @@ tipo: "norma"
 tipo_acto: "Acuerdo"
 numero: "058-2011"
 titulo: "ACUERDO No. 058-2011"
-emisor: "SECRETARÍA DE INDUSTRIA Y COMERCIO"
+emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32708
 gaceta_fecha: "2011-12-30"
 gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32708 (2011-12-30)|La Gaceta 32708]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos.: 106-2011, 109-2011, 110-2011, 1112011, 113-2011, 114-2011, 105-2011, 743-2011.INSTITUTO NACIONAL DE CONSERVACIÓNFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Aviso de Declaratoria.SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: 057-2011 y 058-2011. (G.D.F.M. 33-2011 y G.D.F.M. 35-2011 (B-92)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111230-32708/download"
-extraido: "2026-11-15"
+extraido: "2026-12-28"
 huella: "b06441b65a39842c"
 ---
 <!-- portal:inicio -->
@@ -20,7 +20,7 @@ huella: "b06441b65a39842c"
 | --- | --- |
 | Tipo de acto | Acuerdo |
 | Número | 058-2011 |
-| Emisor | SECRETARÍA DE INDUSTRIA Y COMERCIO |
+| Emisor | Secretaría de Estado en los Despachos del Interior y Población |
 | Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32708 (2011-12-30)\|La Gaceta 32708]] del 2011-12-30 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 106-2011, 109-2011, 110-2011, 1112011, 113-2011, 114-2011, 105-2011, 743-2011.INSTITUTO NACIONAL DE CONSERVACIÓNFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Aviso de Declaratoria.SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: 057-2011 y 058-2011. (G.D.F.M. 33-2011 y G.D.F.M. 35-2011 (B-92) |

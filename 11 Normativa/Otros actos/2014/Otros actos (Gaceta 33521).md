@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33521 (2014-09-02)|La Gaceta 33
 paginas: "A. 1 - 8"
 sumario: "Nos.: IN005/14,NR019/14 y NR020/14."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140902-33521/download"
-extraido: "2026-11-15"
-huella: "f5a9d5e960313016"
+extraido: "2026-12-28"
+huella: "882cf42f43138f69"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Nos.: IN005/14,NR019/14 y NR020/14.
@@ -363,7 +363,7 @@ O:
 
 O: La presente Resolución, por ser de carácter general y de obligatorio cumplimiento, tanto para este Ente Regulador de las Telecomunicaciones, como de las personas naturales o jurídicas obligadas en virtud de la Ley por ende deberá publicarse en el diario oficial La Gaceta y entrará en vigencia a partir del día de su publicación.
 
-LIC. RICARDO CARDONA COMISIONADO-PRESIDENTE CONATEL LIC. ELA J. RIVERA VALLADARES COMISIONADA-SECRETARIA CONATEL Comisión Nacional de
+LIC. RICARDO CARDONA COMISIONADO-PRESIDENTE CONATEL LIC. ELA J. RIVERA VALLADARES COMISIONADA-SECRETARIA CONATEL Comisión Nacional de Telecomunicaciones
 
 RESOLUCIÓN NR020/14 COMISIÓN NACIONAL DE TELECOMU-
 
@@ -383,7 +383,7 @@ Que la Unión Internacional de Telecomunicaciones (UIT) ha emitido la Recomendac
 
 CONSIDERANDO:
 
-Que de acuerdo a lo mencionado en la Sección 3, de la Recomendación UIT-R M.1036-4 (referente al arreglo de
+Que de acuerdo a lo mencionado en la Sección 3, de la Recomendación UIT-R M.1036-4 (referente al arreglo de frecuencias en la banda 1710-2200 MHz) y partiendo del hecho de que actualmente CONATEL para nuestro país en el Plan Nacional de Atribución de Frecuencias (PNAF) tiene atribuido el rango de frecuencias 1850-1990 MHz tanto para la operación de sistemas del Servicio de Comunicaciones Personales (PCS) y los sistemas del Servicio de Transmisión y Conmutación de Datos, resulta conveniente y favorable aplicar el arreglo B5 de dicha Recomendación, ya que de esta manera se permitirá maximizar el uso y reserva del espectro radioeléctrico.
 
 CONSIDERANDO:
 

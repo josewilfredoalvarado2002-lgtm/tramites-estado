@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33400 (2014-04-08)|La Gaceta 33
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140408-33400/download"
-extraido: "2026-11-15"
-huella: "8509442af46798e6"
+extraido: "2026-12-28"
+huella: "da55bf4e2e2080f3"
 ---
 <!-- portal:inicio -->
 # ACUERDO EJECUTIVO NÚMERO 191
@@ -27,7 +27,7 @@ huella: "8509442af46798e6"
 
 ## Texto
 
-191 Tegucigalpa, municipio del Distrito Central, 14 de febrero de 2014 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+Tegucigalpa, municipio del Distrito Central, 14 de febrero de 2014 EL PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
 
 CONSIDERANDO: Que el Gobierno de la República de Honduras, a través de la Secretaría de Estado en el Despacho de Finanzas (SEFIN), ha convenido suscribir con el UniCredit Bank Austria AG el Convenio de Facilidad de Crédito para la Exportación por un monto de Cinco Millones Quinientos Mil Euros (EUR5,500,000.00) fondos destinados a financiar la ejecución del “Proyecto Construcción del Área de Imagenología y Equipamiento de las Áreas Críticas del Hospital San Francisco de Juticalpa, Olancho”.
 

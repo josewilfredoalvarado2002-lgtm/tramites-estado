@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35295 (2020-06-26)|La Gaceta 35
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200626-35295/download"
-extraido: "2026-11-14"
-huella: "c719e919f035d7b6"
+extraido: "2026-12-28"
+huella: "342e7d13b446442b"
 ---
 <!-- portal:inicio -->
 # No consta en la fuente
@@ -27,9 +27,7 @@ huella: "c719e919f035d7b6"
 
 ## Texto
 
-Inclusión Social
-
-ACUERDO MINISTERIAL NÚMERO 029 -SEDIS-2020 EL SECRETARIO DE ESTADO EN EL DESPACHO DE DESARROLLO E INCLUSIÓN SOCIAL
+Secretaría de Desarrollo e Inclusión Social ACUERDO MINISTERIAL NÚMERO 029 -SEDIS-2020 EL SECRETARIO DE ESTADO EN EL DESPACHO DE DESARROLLO E INCLUSIÓN SOCIAL
 
 CONSIDERANDO: Que la Constitución de la República establece que los Secretarios de Estado son colaboradores del Presidente de la República en la orientación, coordinación, dirección y supervisión de los órganos y entidades de la administración pública nacional, en el área de su competencia.
 

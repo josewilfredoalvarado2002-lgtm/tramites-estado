@@ -10,8 +10,8 @@ gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34550 (2018-01-24)|La Gaceta 34
 paginas: "A. 1 - 24"
 sumario: "Acuerdos Nos. CD SENASA 01-2018, 02-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180124-34550/download"
-extraido: "2026-11-15"
-huella: "b90a881d6e285d90"
+extraido: "2026-12-28"
+huella: "a4766423814b31c6"
 ---
 <!-- portal:inicio -->
 # Según el sumario de La Gaceta: Acuerdos Nos. CD SENASA 01-2018, 02-2018
@@ -27,7 +27,9 @@ huella: "b90a881d6e285d90"
 
 ## Texto
 
-EL CONSEJO DIRECTIVO DEL SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA
+SAG-SENASA
+
+Servicio Nacional de Sanidad e Inocuidad Agroalimentaria ACUERDO No. CD SENASA-01-2018 EL CONSEJO DIRECTIVO DEL SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA
 
 CONSIDERANDO: Que la Constitución de la República de Honduras en su Capítulo VII de la Salud, Artículo 145, reconoce el derecho a la protección de la Salud de las personas.
 

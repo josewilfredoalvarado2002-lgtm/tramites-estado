@@ -2,30 +2,38 @@
 tipo: "norma"
 tipo_acto: "Decreto"
 numero: "96-2012"
-titulo: "Según el sumario de La Gaceta: Decreto No. 96-2012."
-emisor: "PODER LEGISLATIVO"
+titulo: "DECRETO No. 96-2012"
+emisor: "Poder Legislativo"
 gaceta_numero: 32877
 gaceta_fecha: "2012-07-20"
 gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32877 (2012-07-20)|La Gaceta 32877]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 96-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120720-32877/download"
-extraido: "2026-11-15"
-huella: "04cc1f858082641a"
+extraido: "2026-12-28"
+huella: "f3d16a015bcbedab"
 ---
 <!-- portal:inicio -->
-# Según el sumario de La Gaceta: Decreto No. 96-2012.
+# DECRETO No. 96-2012
 
 | Dato | Valor |
 | --- | --- |
 | Tipo de acto | Decreto |
 | Número | 96-2012 |
-| Emisor | PODER LEGISLATIVO |
+| Emisor | Poder Legislativo |
 | Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32877 (2012-07-20)\|La Gaceta 32877]] del 2012-07-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 96-2012. |
 
 ## Texto
+
+EL CONGRESO NACIONAL,
+
+CONSIDERANDO: Que la Constitución de la República en su Artículo 351 establece que el Sistema Tributario de la República de Honduras se regirá por los principios de Legalidad, Proporcionalidad, Generalidad y Equidad de acuerdo con la capacidad económica del contribuyente.
+
+CONSIDERANDO: Que según el Decreto Ley Número Veinticinco (25) del Veinte y Siete (27) de Diciembre de 1963, y sus Reformas fue creado el Impuesto Sobre la Renta, el cual se paga anualmente y que grava los ingresos provenientes del capital, trabajo, o de la combinación de ambos, según determina su propia Ley, el cual descansa en el principio de la habilidad o capacidad de pago del contribuyente y que se mide por medio del ingreso percibido en dinero, crédito, valores, derechos, especie o en cualquier otra forma, siempre que se pueda calcular objetivamente en términos monetarios, durante el período o año imponible.
+
+CONSIDERANDO: Tal como lo establece el Código Tributario; se busca combatir las prácticas de Evasión y Elusión Tributaria, por parte de los contribuyentes, en el pago del Impuesto Sobre la Renta
 
 CONSIDERANDO: Que el Sistema Tributario Hondureño tiene organizado los tributos y su forma de recaudación, representando una pluralidad de las relaciones jurídicas entre los ciudadanos y la Hacienda Pública, lo cual da origen al derecho del cobro de las cargas y obligaciones tributarias.
 
