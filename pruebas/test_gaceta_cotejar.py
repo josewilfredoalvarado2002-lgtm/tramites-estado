@@ -100,6 +100,13 @@ class Cotejo(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.aplicar(self.resultado(100, [acto("101-2012", "x")], {"impresa": {"numero": 101, "fecha": "2012-01-05"}}))
 
+    def test_marcar_pendiente_repetido(self):
+        for motivo in ("uno", "dos"):
+            C.marcar_pendientes({100: motivo}, "2026-12-28")
+        nota = C.leer(self.hechas["100"]["ruta"])
+        self.assertEqual((nota.count("\ncotejo_detalle:"), nota.count("\n---\n")), (1, 1))
+        self.assertIn('cotejo_detalle: "dos"', nota)
+
     def test_movidas_en_cadena(self):
         m = C.anotar_movidas([], [("a", "f", "b", "u")])
         C.anotar_movidas(m, [("b", "f", "c", "u"), ("b", "f", "z", "otra")])

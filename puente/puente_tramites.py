@@ -339,9 +339,10 @@ def actualizar_enlaces(boveda, movidas, archivos=None):
     return cambiadas, fallidas
 
 
-def archivar_reemplazadas(repo, boveda, gracia_min=10, minimo_repo=500, ahora=None):
+def archivar_reemplazadas(repo, boveda, gracia_min=10, minimo_repo=500, ahora=None, movidas=None):
     """Mueve al archivo las notas de acto de la bóveda que ya no tienen origen en el repositorio.
-    Devuelve (movidas, con_notas_propias). Si el repositorio parece incompleto no hace nada."""
+    movidas: lo que cambió de nombre en esta corrida, para que la nota archivada no quede con enlaces viejos.
+    Devuelve (cantidad, con_notas_propias). Si el repositorio parece incompleto no hace nada."""
     ahora = ahora or time.time()
     esperadas = set(mapa_normativa(os.path.join(repo, NORMATIVA)).values())
     actos_repo = sum(1 for d in esperadas if d.startswith(INSTRUMENTOS + "/"))
@@ -382,6 +383,9 @@ def archivar_reemplazadas(repo, boveda, gracia_min=10, minimo_repo=500, ahora=No
         if re.sub(r"\s|## Notas propias", "", propias):
             con_notas.append(rel)
         os.rename(ruta, destino)
+        nuevo = cambiar_enlaces(texto, movidas or {})
+        if nuevo != texto:
+            escribir_atomico(destino, nuevo)
     return len(candidatas), con_notas
 
 
@@ -440,6 +444,9 @@ def indices_normativa(boveda):
                     continue
                 notas = sorted(_nfc(a) for a in os.listdir(dir_mes) if a.endswith(".md") and not a.startswith("."))
                 if not notas:
+                    if os.path.exists(os.path.join(dir_tipo, mes + ".md")):     # se quedó sin notas al corregir una fecha
+                        cambios += _escribir_si_cambia(os.path.join(dir_tipo, mes + ".md"), cab + f"# {nombre} · {mes}\n\n"
+                                                       "No hay instrumentos con esta fecha de publicación.\n")
                     continue
                 meses.append(mes)
                 n = len(notas)
@@ -874,10 +881,11 @@ def main():
         log(f"AVISO no se pudo actualizar la Revisión de textos ({type(e).__name__}); se reintenta la próxima vez.")
         correcciones = {}
     res = None
+    renombradas = {}
     for carpeta in CARPETAS:
         if _nfc(carpeta) == NORMATIVA:
             try:
-                renombrar(repo, boveda, estado, int(cfg.get("minutos_de_gracia", 10)))
+                renombradas = renombrar(repo, boveda, estado, int(cfg.get("minutos_de_gracia", 10)))
             except (OSError, ValueError, KeyError, TypeError, IndexError) as e:
                 log(f"AVISO no se pudieron aplicar los cambios de nombre ({type(e).__name__}: {e}); la normativa se deja "
                     "como está hasta la próxima corrida.")
@@ -886,7 +894,8 @@ def main():
                         carpeta=carpeta, correcciones=correcciones)
         if _nfc(carpeta) == NORMATIVA and os.path.isdir(os.path.join(boveda, NORMATIVA)):
             falta = not os.path.exists(os.path.join(boveda, NORMATIVA, INDICE_NORMATIVA))
-            movidas, con_notas = archivar_reemplazadas(repo, boveda, int(cfg.get("minutos_de_gracia", 10)))
+            movidas, con_notas = archivar_reemplazadas(repo, boveda, int(cfg.get("minutos_de_gracia", 10)),
+                                                         movidas=renombradas)
             if movidas:
                 log(f"Normativa: {movidas} notas reemplazadas movidas a {ARCHIVO_REEMPLAZADAS}.")
             for c in con_notas:

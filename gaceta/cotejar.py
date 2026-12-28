@@ -234,6 +234,24 @@ def dictamen(res):
     return estado, ". ".join(notas) + ("." if notas else "")
 
 
+def con_cotejo(nota, datos):
+    """La misma nota de edición, con las propiedades del cotejo puestas al día."""
+    cabeza, resto = nota.split("\n---\n", 1)
+    cabeza = "\n".join(x for x in cabeza.split("\n") if x.split(":")[0] not in T.PROPS_COTEJO)
+    props = "".join(f"\n{k}: {T._yaml(datos[k])}" for k in T.PROPS_COTEJO if datos.get(k))
+    return cabeza + props + "\n---\n" + resto
+
+
+def marcar_pendientes(motivos, hoy):
+    """motivos: {número del portal: por qué no se pudo cotejar}. Solo agrega las propiedades del cotejo."""
+    estado = E.cargar(E.ESTADO, {})
+    for clave, motivo in motivos.items():
+        reg = estado["ediciones"][str(clave)]
+        E.escribir(reg["ruta"], con_cotejo(leer(reg["ruta"]), {"cotejo": "pendiente", "cotejo_detalle": motivo, "cotejo_fecha": hoy}))
+        reg["cotejo"] = "pendiente"
+    E.escribir("estado/gaceta.json", json.dumps(estado, ensure_ascii=False, indent=1, sort_keys=True))
+
+
 def aplicar(resultados, hoy):
     """Escribe en el repositorio lo que salió de cotejar(). Devuelve el informe, un registro por edición."""
     global _hechas
@@ -261,10 +279,8 @@ def aplicar(resultados, hoy):
         res["estado"], res["detalle"] = dictamen(res)
         ed2 = {**ed2, "cotejo": res["estado"], "cotejo_detalle": res["detalle"], "cotejo_fecha": hoy}
         if res["conservada"]:
-            nota_ed = leer(reg["ruta"])
             nueva_ruta = reg["ruta"]
-            props = "".join(f"{k}: {T._yaml(ed2[k])}\n" for k in T.PROPS_COTEJO if ed2.get(k))
-            nota_ed = nota_ed.replace("\n---\n", "\n" + props + "---\n", 1)
+            nota_ed = con_cotejo(leer(nueva_ruta), ed2)
         else:
             nueva_ruta = T.ruta_edicion(ed2)
             nota_ed = R.reparar_nota(T.nota_edicion(ed2, actos, rutas, res["resumen"], hoy), frozenset())

@@ -316,6 +316,18 @@ class Renombradas(unittest.TestCase):
         for n, url in ((100, "u1"), (101, "u2")):
             self.assertIn(f"mía {url}", self.ver("11 Normativa/" + self.va(n)))
 
+    def test_archivada_y_mes_vacio_no_dejan_enlaces_rotos(self):
+        """Un acto que desaparece al releer se archiva con el enlace a su edición al día, y su mes queda sin lista."""
+        suelta = "02 Instrumentos normativos/2012/05 Otros actos/2012-03 Marzo/Otros actos (Gaceta 100)"
+        self.poner(self.bov, "11 Normativa/" + suelta, norma(100, "u1", texto=f"[[11 Normativa/01 Fuente oficial/{self.e(100)}|x]]"))
+        P.indices_normativa(self.bov)
+        estado = {}
+        movidas = self.correr(estado)
+        self.assertEqual(P.archivar_reemplazadas(self.repo, self.bov, gracia_min=-1, minimo_repo=1, movidas=movidas)[0], 1)
+        P.indices_normativa(self.bov)
+        self.assertIn(f"[[11 Normativa/01 Fuente oficial/{self.e(101)}|x]]", self.ver("99 Archivo/Normativa reemplazada/" + suelta))
+        self.assertNotIn("[[", self.ver("11 Normativa/" + os.path.dirname(suelta)))
+
     def test_sin_archivo_de_movidas(self):
         os.remove(os.path.join(self.repo, "estado", "movidas.json"))
         self.assertEqual(P.renombrar(self.repo, self.bov, {}), {})
