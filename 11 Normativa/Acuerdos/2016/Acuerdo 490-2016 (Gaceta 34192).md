@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 490-2016"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34192
 gaceta_fecha: "2016-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34192 (2016-11-21)|La Gaceta 34192]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34192 (2016-11-21) - Habilitación de Transportistas Aduaneros +1|La Gaceta 34192]]"
 paginas: "A. 5 - 16"
 sumario: "Acuerdo DARA-SA-009-2016; SECRETARÍA DE FINANZAS: Acuerdo No. 490-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161121-34192/download"
@@ -21,7 +21,7 @@ huella: "563fce901ffc7692"
 | Tipo de acto | Acuerdo |
 | Número | 490-2016 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34192 (2016-11-21)\|La Gaceta 34192]] del 2016-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34192 (2016-11-21) - Habilitación de Transportistas Aduaneros +1\|La Gaceta 34192]] del 2016-11-21 |
 | Páginas | A. 5 - 16 |
 | Según el sumario de La Gaceta | Acuerdo DARA-SA-009-2016; SECRETARÍA DE FINANZAS: Acuerdo No. 490-2016 |
 

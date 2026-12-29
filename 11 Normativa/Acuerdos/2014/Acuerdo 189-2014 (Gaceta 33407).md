@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 189-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33407
 gaceta_fecha: "2014-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33407 (2014-04-21)|La Gaceta 33407]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33407 (2014-04-21) - Reglamento del Régimen de Facturación|La Gaceta 33407]]"
 paginas: "A. 1 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140421-33407/download"
@@ -21,7 +21,7 @@ huella: "6a657b2f4a530e0a"
 | Tipo de acto | Acuerdo |
 | Número | 189-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33407 (2014-04-21)\|La Gaceta 33407]] del 2014-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33407 (2014-04-21) - Reglamento del Régimen de Facturación\|La Gaceta 33407]] del 2014-04-21 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

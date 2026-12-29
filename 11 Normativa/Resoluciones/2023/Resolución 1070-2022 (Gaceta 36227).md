@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1070-2022"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36227
 gaceta_fecha: "2023-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36227 (2023-05-13)|La Gaceta 36227]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36227 (2023-05-13) - Personalidad jurídica agua El Hatillo|La Gaceta 36227]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1070-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230513-36227/download"
@@ -21,7 +21,7 @@ huella: "b4cc6f2382bb0fb7"
 | Tipo de acto | Resolución |
 | Número | 1070-2022 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36227 (2023-05-13)\|La Gaceta 36227]] del 2023-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36227 (2023-05-13) - Personalidad jurídica agua El Hatillo\|La Gaceta 36227]] del 2023-05-13 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1070-2022 |
 

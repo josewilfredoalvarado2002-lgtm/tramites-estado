@@ -6,7 +6,7 @@ titulo: "DECRETO No. 130-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36590
 gaceta_fecha: "2024-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36590 (2024-07-19)|La Gaceta 36590]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36590 (2024-07-19) - Límites del Parque Nacional Pico Bonito +2|La Gaceta 36590]]"
 paginas: "A. 20 - 21"
 sumario: "Decreto No. 64-2024, 130-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240719-36590/download"
@@ -21,7 +21,7 @@ huella: "73cc791e40471565"
 | Tipo de acto | Decreto |
 | Número | 130-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36590 (2024-07-19)\|La Gaceta 36590]] del 2024-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36590 (2024-07-19) - Límites del Parque Nacional Pico Bonito +2\|La Gaceta 36590]] del 2024-07-19 |
 | Páginas | A. 20 - 21 |
 | Según el sumario de La Gaceta | Decreto No. 64-2024, 130-2022 |
 

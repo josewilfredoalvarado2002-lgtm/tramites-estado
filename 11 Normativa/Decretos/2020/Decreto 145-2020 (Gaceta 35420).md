@@ -6,7 +6,7 @@ titulo: "DECRETO No. 145-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35420
 gaceta_fecha: "2020-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35420 (2020-11-05)|La Gaceta 35420]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35420 (2020-11-05) - Reforma Decreto 126-2020 +1|La Gaceta 35420]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto No. 145-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201105-35420/download"
@@ -21,7 +21,7 @@ huella: "345a993053bba20c"
 | Tipo de acto | Decreto |
 | Número | 145-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35420 (2020-11-05)\|La Gaceta 35420]] del 2020-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35420 (2020-11-05) - Reforma Decreto 126-2020 +1\|La Gaceta 35420]] del 2020-11-05 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 145-2020 |
 

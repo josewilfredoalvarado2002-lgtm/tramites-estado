@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos de Declaratoria zona de Protec
 emisor: "INSTITUTO DE CONSERVACIÓN Y DESARROLLO FORESTAL- ICF"
 gaceta_numero: 36020
 gaceta_fecha: "2022-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36020 (2022-09-05)|La Gaceta 36020]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36020 (2022-09-05) - Zona de Protección, Microcuenca Río Naranjo|La Gaceta 36020]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdos de Declaratoria zona de Protección Forestal DE-DCHA-015-2022, 016-2022, 017-2022, 018-2022, 019-2022, 020-2022, 021-2022, 022-2022, 023-2022, 024-2022, 025-2022, 026-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220905-36020/download"
@@ -21,7 +21,7 @@ huella: "41bc1dc8cf525866"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO DE CONSERVACIÓN Y DESARROLLO FORESTAL- ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36020 (2022-09-05)\|La Gaceta 36020]] del 2022-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36020 (2022-09-05) - Zona de Protección, Microcuenca Río Naranjo\|La Gaceta 36020]] del 2022-09-05 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdos de Declaratoria zona de Protección Forestal DE-DCHA-015-2022, 016-2022, 017-2022, 018-2022, 019-2022, 020-2022, 021-2022, 022-2022, 023-2022, 024-2022, 025-2022, 026-2022 |
 

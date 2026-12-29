@@ -6,7 +6,7 @@ titulo: "DECRETO No. 39-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33620
 gaceta_fecha: "2014-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33620 (2014-12-31)|La Gaceta 33620]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33620 (2014-12-31) - Prohibición de consolidar sueldos +2|La Gaceta 33620]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141231-33620/download"
@@ -21,7 +21,7 @@ huella: "b5eab18d16419664"
 | Tipo de acto | Decreto |
 | Número | 39-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33620 (2014-12-31)\|La Gaceta 33620]] del 2014-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33620 (2014-12-31) - Prohibición de consolidar sueldos +2\|La Gaceta 33620]] del 2014-12-31 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

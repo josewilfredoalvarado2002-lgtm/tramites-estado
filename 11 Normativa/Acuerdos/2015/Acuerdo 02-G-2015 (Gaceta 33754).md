@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 02-G-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33754
 gaceta_fecha: "2015-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12)|La Gaceta 33754]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12) - Pago de viáticos y pasajes +7|La Gaceta 33754]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 01-III-2015 y 02-G-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150612-33754/download"
@@ -21,7 +21,7 @@ huella: "c0398d8f9a9ac7e2"
 | Tipo de acto | Acuerdo |
 | Número | 02-G-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12)\|La Gaceta 33754]] del 2015-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12) - Pago de viáticos y pasajes +7\|La Gaceta 33754]] del 2015-06-12 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 01-III-2015 y 02-G-2015. |
 

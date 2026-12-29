@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 2461-2021"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36288
 gaceta_fecha: "2023-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36288 (2023-07-22)|La Gaceta 36288]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36288 (2023-07-22) - Personalidad jurídica agua Nueva Suyapa|La Gaceta 36288]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 2461-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230722-36288/download"
@@ -21,7 +21,7 @@ huella: "e155bfd535b4eb93"
 | Tipo de acto | Resolución |
 | Número | 2461-2021 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36288 (2023-07-22)\|La Gaceta 36288]] del 2023-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36288 (2023-07-22) - Personalidad jurídica agua Nueva Suyapa\|La Gaceta 36288]] del 2023-07-22 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 2461-2021 |
 

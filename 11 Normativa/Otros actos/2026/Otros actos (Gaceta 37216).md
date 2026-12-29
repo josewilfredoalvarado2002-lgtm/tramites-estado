@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos; AVANCE"
 emisor: "COLEGIO DE INGENIEROS CIVILES DE HONDURAS"
 gaceta_numero: 37216
 gaceta_fecha: "2026-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37216 (2026-08-10)|La Gaceta 37216]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37216 (2026-08-10) - Reglamento Sedes Territoriales del CICH|La Gaceta 37216]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdos; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260810-37216/download"
@@ -21,7 +21,7 @@ huella: "01d46f1910efb0bf"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COLEGIO DE INGENIEROS CIVILES DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37216 (2026-08-10)\|La Gaceta 37216]] del 2026-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37216 (2026-08-10) - Reglamento Sedes Territoriales del CICH\|La Gaceta 37216]] del 2026-08-10 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdos; AVANCE |
 

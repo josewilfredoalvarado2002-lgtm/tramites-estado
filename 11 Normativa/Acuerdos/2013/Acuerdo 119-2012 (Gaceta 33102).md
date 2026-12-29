@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 119-2012"
 emisor: "Secretaría de Estado en el Despacho de Cultura, Artes y Deportes"
 gaceta_numero: 33102
 gaceta_fecha: "2013-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33102 (2013-04-18)|La Gaceta 33102]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33102 (2013-04-18) - Igualdad entre hombres y mujeres|La Gaceta 33102]]"
 paginas: "A. 1 - 4"
 sumario: "SECRETARÍA DE CULTURA, ARTES Y DEPORTES119-2012 Acuerda: Que la Constitución de la República en su Artículo 60 párrafo segundo “declara punible toda discriminación por motivo de sexo, raza, clase y cualquier otra lesiva a la dignidad humana”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130418-33102/download"
@@ -21,7 +21,7 @@ huella: "1c446f18e5474b74"
 | Tipo de acto | Acuerdo |
 | Número | 119-2012 |
 | Emisor | Secretaría de Estado en el Despacho de Cultura, Artes y Deportes |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33102 (2013-04-18)\|La Gaceta 33102]] del 2013-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33102 (2013-04-18) - Igualdad entre hombres y mujeres\|La Gaceta 33102]] del 2013-04-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE CULTURA, ARTES Y DEPORTES119-2012 Acuerda: Que la Constitución de la República en su Artículo 60 párrafo segundo “declara punible toda discriminación por motivo de sexo, raza, clase y cualquier otra lesiva a la dignidad humana”. |
 

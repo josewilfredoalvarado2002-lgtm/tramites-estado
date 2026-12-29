@@ -6,7 +6,7 @@ titulo: "DECRETO No. 246-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37294
 gaceta_fecha: "2026-11-13"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37294 (2026-11-13)|La Gaceta 37294]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37294 (2026-11-13) - Asignación a la SIT, infraestructura vial +6|La Gaceta 37294]]"
 paginas: "A. 12 - 14"
 sumario: "Decretos Nos. 235-2026, 244-2026, 245-2026, 246-2026, 252-2026, 253-2026, 254-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261113-37294/download"
@@ -21,7 +21,7 @@ huella: "06f1a652dc80d0e1"
 | Tipo de acto | Decreto |
 | Número | 246-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37294 (2026-11-13)\|La Gaceta 37294]] del 2026-11-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37294 (2026-11-13) - Asignación a la SIT, infraestructura vial +6\|La Gaceta 37294]] del 2026-11-13 |
 | Páginas | A. 12 - 14 |
 | Según el sumario de La Gaceta | Decretos Nos. 235-2026, 244-2026, 245-2026, 246-2026, 252-2026, 253-2026, 254-2026 |
 

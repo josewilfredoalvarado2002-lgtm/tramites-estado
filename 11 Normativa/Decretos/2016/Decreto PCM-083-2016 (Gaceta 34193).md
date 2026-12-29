@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-083-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34193
 gaceta_fecha: "2016-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34193 (2016-11-22)|La Gaceta 34193]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34193 (2016-11-22) - Reforma Reglamento Ley de Aeronáutica Civil +8|La Gaceta 34193]]"
 paginas: "A. 4 - 10"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161122-34193/download"
@@ -21,7 +21,7 @@ huella: "f25b225381bc0432"
 | Tipo de acto | Decreto |
 | Número | PCM-083-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34193 (2016-11-22)\|La Gaceta 34193]] del 2016-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34193 (2016-11-22) - Reforma Reglamento Ley de Aeronáutica Civil +8\|La Gaceta 34193]] del 2016-11-22 |
 | Páginas | A. 4 - 10 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

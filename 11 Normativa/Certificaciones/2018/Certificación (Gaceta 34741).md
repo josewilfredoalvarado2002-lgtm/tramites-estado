@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "TRIBUNAL SUPERIOR DE CUENTAS"
 gaceta_numero: 34741
 gaceta_fecha: "2018-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34741 (2018-09-10)|La Gaceta 34741]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34741 (2018-09-10) - Reforma Reglamento de Sanciones|La Gaceta 34741]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180910-34741/download"
@@ -21,7 +21,7 @@ huella: "206a15533d95a556"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | TRIBUNAL SUPERIOR DE CUENTAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34741 (2018-09-10)\|La Gaceta 34741]] del 2018-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34741 (2018-09-10) - Reforma Reglamento de Sanciones\|La Gaceta 34741]] del 2018-09-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación |
 

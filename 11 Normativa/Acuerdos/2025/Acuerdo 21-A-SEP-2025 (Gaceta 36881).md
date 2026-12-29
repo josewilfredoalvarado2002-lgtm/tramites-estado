@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 21-A-SEP-2025"
 emisor: "Presidencia"
 gaceta_numero: 36881
 gaceta_fecha: "2025-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36881 (2025-07-04)|La Gaceta 36881]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36881 (2025-07-04) - Día de la Riqueza Musical Garífuna +4|La Gaceta 36881]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo No. 21-A-SEP-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250704-36881/download"
@@ -21,7 +21,7 @@ huella: "77ddd9e9307443d4"
 | Tipo de acto | Acuerdo |
 | Número | 21-A-SEP-2025 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36881 (2025-07-04)\|La Gaceta 36881]] del 2025-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36881 (2025-07-04) - Día de la Riqueza Musical Garífuna +4\|La Gaceta 36881]] del 2025-07-04 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 21-A-SEP-2025 |
 

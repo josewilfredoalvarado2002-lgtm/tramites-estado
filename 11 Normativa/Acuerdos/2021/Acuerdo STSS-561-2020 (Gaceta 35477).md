@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. STSS-561-2020"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35477
 gaceta_fecha: "2021-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35477 (2021-01-04)|La Gaceta 35477]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35477 (2021-01-04) - Ampliación presupuestaria de la Presidencia +27|La Gaceta 35477]]"
 paginas: "A. 20 - 22"
 sumario: "Acuerdo No. STSS-118-2020, 119-2020, 120-2020, 277-2020, 278-2020, 279-2020, 280-2020, 302-2020, 303-2020, 304-2020, 305-2020, 306-2020, 432-2020, 433-2020, 560-2020, (Acuerdo Ejecutivo No. STSS-561-2020), 562-2020, 563-2020, 564-2020, 565-2020, 566-2020, 567-2020, 582-2020, 585-2020, 595-2020, 575-2020, 576-2020,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210104-35477/download"
@@ -21,7 +21,7 @@ huella: "fe89c96e6a1287fb"
 | Tipo de acto | Acuerdo |
 | Número | STSS-561-2020 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35477 (2021-01-04)\|La Gaceta 35477]] del 2021-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35477 (2021-01-04) - Ampliación presupuestaria de la Presidencia +27\|La Gaceta 35477]] del 2021-01-04 |
 | Páginas | A. 20 - 22 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-118-2020, 119-2020, 120-2020, 277-2020, 278-2020, 279-2020, 280-2020, 302-2020, 303-2020, 304-2020, 305-2020, 306-2020, 432-2020, 433-2020, 560-2020, (Acuerdo Ejecutivo No. STSS-561-2020), 562-2020, 563-2020, 564-2020, 565-2020, 566-2020, 567-2020, 582-2020, 585-2020, 595-2020, 575-2020, 576-2020, |
 

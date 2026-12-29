@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 003-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 34565
 gaceta_fecha: "2018-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34565 (2018-02-10)|La Gaceta 34565]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34565 (2018-02-10) - Festival Cultural Sihkru Tara +1|La Gaceta 34565]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo número 003-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180210-34565/download"
@@ -21,7 +21,7 @@ huella: "c3ab1286cddb3edf"
 | Tipo de acto | Acuerdo |
 | Número | 003-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34565 (2018-02-10)\|La Gaceta 34565]] del 2018-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34565 (2018-02-10) - Festival Cultural Sihkru Tara +1\|La Gaceta 34565]] del 2018-02-10 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 003-2018 |
 

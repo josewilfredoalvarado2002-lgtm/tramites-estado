@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1356-M-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33842
 gaceta_fecha: "2015-09-24"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33842 (2015-09-24)|La Gaceta 33842]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33842 (2015-09-24) - Traslados de personal +15|La Gaceta 33842]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150924-33842/download"
@@ -21,7 +21,7 @@ huella: "d5834e94ad0ee865"
 | Tipo de acto | Acuerdo |
 | Número | 1356-M-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33842 (2015-09-24)\|La Gaceta 33842]] del 2015-09-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33842 (2015-09-24) - Traslados de personal +15\|La Gaceta 33842]] del 2015-09-24 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

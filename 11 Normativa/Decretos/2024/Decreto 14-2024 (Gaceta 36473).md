@@ -6,7 +6,7 @@ titulo: "DECRETO No.14-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36473
 gaceta_fecha: "2024-02-29"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36473 (2024-02-29)|La Gaceta 36473]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36473 (2024-02-29) - Préstamo BID 5832-BL-HO +1|La Gaceta 36473]]"
 paginas: "A. 1 - 84"
 sumario: "Decretos Nos. 14-2024, 21-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240229-36473/download"
@@ -21,7 +21,7 @@ huella: "dd71e37372c532b0"
 | Tipo de acto | Decreto |
 | Número | 14-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36473 (2024-02-29)\|La Gaceta 36473]] del 2024-02-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36473 (2024-02-29) - Préstamo BID 5832-BL-HO +1\|La Gaceta 36473]] del 2024-02-29 |
 | Páginas | A. 1 - 84 |
 | Según el sumario de La Gaceta | Decretos Nos. 14-2024, 21-2024 |
 

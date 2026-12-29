@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 001-2016"
 emisor: "Presidencia de la República"
 gaceta_numero: 33938
 gaceta_fecha: "2016-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33938 (2016-01-20)|La Gaceta 33938]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33938 (2016-01-20) - Reforma Reglamento Bonos Gobierno (GDH) +1|La Gaceta 33938]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 001-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160120-33938/download"
@@ -21,7 +21,7 @@ huella: "1ac839bdc031a8ab"
 | Tipo de acto | Acuerdo |
 | Número | 001-2016 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33938 (2016-01-20)\|La Gaceta 33938]] del 2016-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33938 (2016-01-20) - Reforma Reglamento Bonos Gobierno (GDH) +1\|La Gaceta 33938]] del 2016-01-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 001-2016. |
 

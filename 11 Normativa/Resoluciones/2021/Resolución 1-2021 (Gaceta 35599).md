@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN DE PLENO No. 1-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35599
 gaceta_fecha: "2021-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14)|La Gaceta 35599]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14) - Reforma Ley Elecciones Primarias 2021 +5|La Gaceta 35599]]"
 paginas: "A. 1 - 3"
 sumario: "Resolución de Pleno No. 1-2021, Decreto No. 14-2021, Decreto No. 27-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210514-35599/download"
@@ -21,7 +21,7 @@ huella: "4ae5bd1d7b931441"
 | Tipo de acto | Resolución |
 | Número | 1-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14)\|La Gaceta 35599]] del 2021-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14) - Reforma Ley Elecciones Primarias 2021 +5\|La Gaceta 35599]] del 2021-05-14 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Resolución de Pleno No. 1-2021, Decreto No. 14-2021, Decreto No. 27-2021 |
 

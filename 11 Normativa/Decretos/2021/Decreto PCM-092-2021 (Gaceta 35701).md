@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-092-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35701
 gaceta_fecha: "2021-08-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35701 (2021-08-28)|La Gaceta 35701]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35701 (2021-08-28) - Redistribución de recursos del BID +1|La Gaceta 35701]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto Ejecutivo número PCM-092-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210828-35701/download"
@@ -21,7 +21,7 @@ huella: "2ab1455c8ce3183b"
 | Tipo de acto | Decreto |
 | Número | PCM-092-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35701 (2021-08-28)\|La Gaceta 35701]] del 2021-08-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35701 (2021-08-28) - Redistribución de recursos del BID +1\|La Gaceta 35701]] del 2021-08-28 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-092-2021 |
 

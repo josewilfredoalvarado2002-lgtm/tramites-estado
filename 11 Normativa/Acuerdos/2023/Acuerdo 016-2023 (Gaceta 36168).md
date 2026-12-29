@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 016-2023"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 36168
 gaceta_fecha: "2023-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36168 (2023-03-01)|La Gaceta 36168]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36168 (2023-03-01) - Reglamento de Caja Chica, Defensa +2|La Gaceta 36168]]"
 paginas: "A. 23 - 33"
 sumario: "Acuerdo No. 0166-SE-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL: Acuerdos Nos. S.D.N-016-2023, 018-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230301-36168/download"
@@ -21,7 +21,7 @@ huella: "51f0d246140f36c7"
 | Tipo de acto | Acuerdo |
 | Número | 016-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36168 (2023-03-01)\|La Gaceta 36168]] del 2023-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36168 (2023-03-01) - Reglamento de Caja Chica, Defensa +2\|La Gaceta 36168]] del 2023-03-01 |
 | Páginas | A. 23 - 33 |
 | Según el sumario de La Gaceta | Acuerdo No. 0166-SE-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL: Acuerdos Nos. S.D.N-016-2023, 018-2023 |
 

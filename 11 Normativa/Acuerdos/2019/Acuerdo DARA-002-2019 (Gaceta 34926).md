@@ -6,7 +6,7 @@ titulo: "ACUERDO-DARA-002-2019"
 emisor: "Dirección Adjunta de Rentas Aduaneras"
 gaceta_numero: 34926
 gaceta_fecha: "2019-04-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34926 (2019-04-23)|La Gaceta 34926]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34926 (2019-04-23) - Licitación privada de Rentas Aduaneras +2|La Gaceta 34926]]"
 paginas: "A. 14 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190423-34926/download"
@@ -21,7 +21,7 @@ huella: "470f482efb8113bf"
 | Tipo de acto | Acuerdo |
 | Número | DARA-002-2019 |
 | Emisor | Dirección Adjunta de Rentas Aduaneras |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34926 (2019-04-23)\|La Gaceta 34926]] del 2019-04-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34926 (2019-04-23) - Licitación privada de Rentas Aduaneras +2\|La Gaceta 34926]] del 2019-04-23 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

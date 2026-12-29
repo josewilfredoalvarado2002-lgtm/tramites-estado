@@ -6,7 +6,7 @@ titulo: "ACUERDO 07-SG-SEDESPA-2023"
 emisor: "SECRETARÍA DE ESTADO PARA EL DESARROLLO Y SEGUIMIENTO DE PROYECTOS Y ACUERDOS (SEDESPA)"
 gaceta_numero: 36298
 gaceta_fecha: "2023-08-03"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36298 (2023-08-03)|La Gaceta 36298]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36298 (2023-08-03) - Reglamento de Organización de SEDESPA +2|La Gaceta 36298]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo 07-SG-SEDESPA-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230803-36298/download"
@@ -21,7 +21,7 @@ huella: "cf287a9365cf25cc"
 | Tipo de acto | Acuerdo |
 | Número | 07-SG-SEDESPA-2023 |
 | Emisor | SECRETARÍA DE ESTADO PARA EL DESARROLLO Y SEGUIMIENTO DE PROYECTOS Y ACUERDOS (SEDESPA) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36298 (2023-08-03)\|La Gaceta 36298]] del 2023-08-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36298 (2023-08-03) - Reglamento de Organización de SEDESPA +2\|La Gaceta 36298]] del 2023-08-03 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo 07-SG-SEDESPA-2023 |
 

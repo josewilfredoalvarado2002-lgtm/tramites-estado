@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACION No. SAG-335-2022"
 emisor: "No consta en la fuente"
 gaceta_numero: 36547
 gaceta_fecha: "2024-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36547 (2024-05-30)|La Gaceta 36547]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36547 (2024-05-30) - Convenios de Facilitación Migratoria +4|La Gaceta 36547]]"
 paginas: "A. 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240530-36547/download"
@@ -21,7 +21,7 @@ huella: "e8bb1548daa83d23"
 | Tipo de acto | Acuerdo |
 | Número | SAG-335-2022 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36547 (2024-05-30)\|La Gaceta 36547]] del 2024-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36547 (2024-05-30) - Convenios de Facilitación Migratoria +4\|La Gaceta 36547]] del 2024-05-30 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

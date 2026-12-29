@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 054-2019"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35100
 gaceta_fecha: "2019-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16)|La Gaceta 35100]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16) - Delegaciones (7)|La Gaceta 35100]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo número 054-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191116-35100/download"
@@ -21,7 +21,7 @@ huella: "64909ce967f1a037"
 | Tipo de acto | Acuerdo |
 | Número | 054-2019 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16)\|La Gaceta 35100]] del 2019-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16) - Delegaciones (7)\|La Gaceta 35100]] del 2019-11-16 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 054-2019 |
 

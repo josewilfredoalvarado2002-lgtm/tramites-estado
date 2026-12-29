@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 624-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34491
 gaceta_fecha: "2017-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34491 (2017-11-14)|La Gaceta 34491]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34491 (2017-11-14) - Reforma Ley del Impuesto sobre Ventas +4|La Gaceta 34491]]"
 paginas: "A. 5 - 10"
 sumario: "Acuerdo No. 059-2017; INSTITUTO HONDUREÑO DE TURISMO: Acuerdo No. 80-2017; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo No. 624-2017; PODER LEGISLATIVO: Decreto No. 37-2017, 47-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171014-34491/download"
@@ -21,7 +21,7 @@ huella: "6446a91780ddc47c"
 | Tipo de acto | Acuerdo |
 | Número | 624-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34491 (2017-11-14)\|La Gaceta 34491]] del 2017-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34491 (2017-11-14) - Reforma Ley del Impuesto sobre Ventas +4\|La Gaceta 34491]] del 2017-11-14 |
 | Páginas | A. 5 - 10 |
 | Según el sumario de La Gaceta | Acuerdo No. 059-2017; INSTITUTO HONDUREÑO DE TURISMO: Acuerdo No. 80-2017; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo No. 624-2017; PODER LEGISLATIVO: Decreto No. 37-2017, 47-2017 |
 

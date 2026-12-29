@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 886-A-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35825
 gaceta_fecha: "2022-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35825 (2022-01-18)|La Gaceta 35825]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35825 (2022-01-18) - Reforma Decreto 124-2021 +2|La Gaceta 35825]]"
 paginas: "A. 12"
 sumario: "Acuerdo Ejecutivo Número 886-A-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220118-35825/download"
@@ -21,7 +21,7 @@ huella: "05cf39a49442c23e"
 | Tipo de acto | Acuerdo |
 | Número | 886-A-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35825 (2022-01-18)\|La Gaceta 35825]] del 2022-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35825 (2022-01-18) - Reforma Decreto 124-2021 +2\|La Gaceta 35825]] del 2022-01-18 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 886-A-2021 |
 

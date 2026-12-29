@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 0541-A-2017"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 34519
 gaceta_fecha: "2017-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34519 (2017-12-16)|La Gaceta 34519]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34519 (2017-12-16) - Comodato de inmueble a FUNAPA +1|La Gaceta 34519]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ministeriales números 0504-2017, 0541-A-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171216-34519/download"
@@ -21,7 +21,7 @@ huella: "6bd0c68499bf8a1a"
 | Tipo de acto | Acuerdo |
 | Número | 0541-A-2017 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34519 (2017-12-16)\|La Gaceta 34519]] del 2017-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34519 (2017-12-16) - Comodato de inmueble a FUNAPA +1\|La Gaceta 34519]] del 2017-12-16 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales números 0504-2017, 0541-A-2017 |
 

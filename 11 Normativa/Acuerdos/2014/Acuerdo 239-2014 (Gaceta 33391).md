@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 239-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33391
 gaceta_fecha: "2014-03-28"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33391 (2014-03-28)|La Gaceta 33391]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33391 (2014-03-28) - Asueto de Semana Santa 2014 +2|La Gaceta 33391]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140328-33391/download"
@@ -21,7 +21,7 @@ huella: "68cfa71b8569124d"
 | Tipo de acto | Acuerdo |
 | Número | 239-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33391 (2014-03-28)\|La Gaceta 33391]] del 2014-03-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33391 (2014-03-28) - Asueto de Semana Santa 2014 +2\|La Gaceta 33391]] del 2014-03-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

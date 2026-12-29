@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 112-2017"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34305
 gaceta_fecha: "2017-04-01"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34305 (2017-04-01)|La Gaceta 34305]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34305 (2017-04-01) - Arrendamiento de terreno salino, SAG +3|La Gaceta 34305]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdo No. 111-2017, 112-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170401-34305/download"
@@ -21,7 +21,7 @@ huella: "b1af94cbdad511a0"
 | Tipo de acto | Acuerdo |
 | Número | 112-2017 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34305 (2017-04-01)\|La Gaceta 34305]] del 2017-04-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34305 (2017-04-01) - Arrendamiento de terreno salino, SAG +3\|La Gaceta 34305]] del 2017-04-01 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 111-2017, 112-2017 |
 

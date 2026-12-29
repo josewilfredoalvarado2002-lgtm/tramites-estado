@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Manual de Procedimientos del Sistema de
 emisor: "TRIBUNAL SUPERIOR DE CUENTAS"
 gaceta_numero: 32849
 gaceta_fecha: "2012-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32849 (2012-06-18)|La Gaceta 32849]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32849 (2012-06-18) - Manual Seguimiento de Recomendaciones TSC|La Gaceta 32849]]"
 paginas: "A. 1 - 8"
 sumario: "Manual de Procedimientos del Sistema de Seguimiento de Recomendaciones de Auditoría (SISERA).; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120618-32849/download"
@@ -21,7 +21,7 @@ huella: "05702666b06ba8a5"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | TRIBUNAL SUPERIOR DE CUENTAS |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32849 (2012-06-18)\|La Gaceta 32849]] del 2012-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32849 (2012-06-18) - Manual Seguimiento de Recomendaciones TSC\|La Gaceta 32849]] del 2012-06-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Manual de Procedimientos del Sistema de Seguimiento de Recomendaciones de Auditoría (SISERA).; AVANCE |
 

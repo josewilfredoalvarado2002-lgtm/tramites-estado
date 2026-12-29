@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 87-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34235
 gaceta_fecha: "2017-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34235 (2017-01-10)|La Gaceta 34235]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34235 (2017-01-10) - Convenio de Minamata sobre Mercurio +3|La Gaceta 34235]]"
 paginas: "A. 28"
 sumario: "Acuerdos Nos. 85-2016, 86-2016 y 87-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170110-34235/download"
@@ -21,7 +21,7 @@ huella: "cc4ced6eb400f3e1"
 | Tipo de acto | Acuerdo |
 | Número | 87-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34235 (2017-01-10)\|La Gaceta 34235]] del 2017-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34235 (2017-01-10) - Convenio de Minamata sobre Mercurio +3\|La Gaceta 34235]] del 2017-01-10 |
 | Páginas | A. 28 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 85-2016, 86-2016 y 87-2016 |
 

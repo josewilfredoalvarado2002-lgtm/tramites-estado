@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR-020-2022"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 35846
 gaceta_fecha: "2022-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35846 (2022-02-11)|La Gaceta 35846]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35846 (2022-02-11) - Reforma Ley Industria Eléctrica +3|La Gaceta 35846]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo No. SAR-020-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220211-35846/download"
@@ -21,7 +21,7 @@ huella: "458a89c942f030ae"
 | Tipo de acto | Acuerdo |
 | Número | SAR-020-2022 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35846 (2022-02-11)\|La Gaceta 35846]] del 2022-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35846 (2022-02-11) - Reforma Ley Industria Eléctrica +3\|La Gaceta 35846]] del 2022-02-11 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. SAR-020-2022 |
 

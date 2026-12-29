@@ -6,7 +6,7 @@ titulo: "ACUERDO SDN No. 009-2017"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34399
 gaceta_fecha: "2017-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34399 (2017-07-25)|La Gaceta 34399]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34399 (2017-07-25) - Comité de Selección de Medicamentos +1|La Gaceta 34399]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 1715-2017; SECRETARÍA DE DEFENSA NACIONAL: Acuerdo SDN- No. 009-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170725-34399/download"
@@ -21,7 +21,7 @@ huella: "4fc9a3b55a9917b5"
 | Tipo de acto | Acuerdo |
 | Número | 009-2017 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34399 (2017-07-25)\|La Gaceta 34399]] del 2017-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34399 (2017-07-25) - Comité de Selección de Medicamentos +1\|La Gaceta 34399]] del 2017-07-25 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 1715-2017; SECRETARÍA DE DEFENSA NACIONAL: Acuerdo SDN- No. 009-2017 |
 

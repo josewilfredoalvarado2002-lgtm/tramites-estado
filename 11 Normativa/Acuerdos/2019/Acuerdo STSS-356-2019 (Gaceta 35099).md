@@ -6,7 +6,7 @@ titulo: "ACUERDO N. STSS-356-2019"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35099
 gaceta_fecha: "2019-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15)|La Gaceta 35099]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15) - Emisión de Bonos Soberanos +17|La Gaceta 35099]]"
 paginas: "A. 10"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191115-35099/download"
@@ -21,7 +21,7 @@ huella: "2da06f71f5344003"
 | Tipo de acto | Acuerdo |
 | Número | STSS-356-2019 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15)\|La Gaceta 35099]] del 2019-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15) - Emisión de Bonos Soberanos +17\|La Gaceta 35099]] del 2019-11-15 |
 | Páginas | A. 10 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

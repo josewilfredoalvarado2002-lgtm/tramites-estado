@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 023-SP-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35435
 gaceta_fecha: "2020-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35435 (2020-11-20)|La Gaceta 35435]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35435 (2020-11-20) - Delegación de firma en la Presidencia +4|La Gaceta 35435]]"
 paginas: "A. 1"
 sumario: "Acuerdos números 023-SP-2020, 024-SP-2020, 025-SP-2020, Acuerdo Ejecutivo número 025-A-SP-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201120-35435/download"
@@ -21,7 +21,7 @@ huella: "dde685b89aec78de"
 | Tipo de acto | Acuerdo |
 | Número | 023-SP-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35435 (2020-11-20)\|La Gaceta 35435]] del 2020-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35435 (2020-11-20) - Delegación de firma en la Presidencia +4\|La Gaceta 35435]] del 2020-11-20 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos números 023-SP-2020, 024-SP-2020, 025-SP-2020, Acuerdo Ejecutivo número 025-A-SP-2020 |
 

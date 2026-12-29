@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 093-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37147
 gaceta_fecha: "2026-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37147 (2026-05-21)|La Gaceta 37147]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37147 (2026-05-21) - Reforma Presupuesto General 2026 +2|La Gaceta 37147]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Ejecutivos No. 080-2026, 093-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260521-37147/download"
@@ -21,7 +21,7 @@ huella: "81aa2655fe936358"
 | Tipo de acto | Acuerdo |
 | Número | 093-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37147 (2026-05-21)\|La Gaceta 37147]] del 2026-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37147 (2026-05-21) - Reforma Presupuesto General 2026 +2\|La Gaceta 37147]] del 2026-05-21 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos No. 080-2026, 093-2026 |
 

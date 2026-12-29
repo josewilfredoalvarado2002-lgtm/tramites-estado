@@ -6,7 +6,7 @@ titulo: "DECRETO No. 123-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34283
 gaceta_fecha: "2017-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07)|La Gaceta 34283]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07) - Contrato 004-2013 de Agricultura +10|La Gaceta 34283]]"
 paginas: "A. 21"
 sumario: "Decretos Nos. 74-2015, 123-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170307-34283/download"
@@ -21,7 +21,7 @@ huella: "c5ff64b5a093719c"
 | Tipo de acto | Decreto |
 | Número | 123-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07)\|La Gaceta 34283]] del 2017-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07) - Contrato 004-2013 de Agricultura +10\|La Gaceta 34283]] del 2017-03-07 |
 | Páginas | A. 21 |
 | Según el sumario de La Gaceta | Decretos Nos. 74-2015, 123-2016 |
 

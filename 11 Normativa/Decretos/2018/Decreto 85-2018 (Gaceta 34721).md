@@ -6,7 +6,7 @@ titulo: "DECRETO No. 85-2018"
 emisor: "SECRETARÍA DE RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 34721
 gaceta_fecha: "2018-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34721 (2018-08-17)|La Gaceta 34721]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34721 (2018-08-17) - Reforma Presupuesto General 2018 +5|La Gaceta 34721]]"
 paginas: "A. 6 - 13"
 sumario: "Acuerdos Ministeriales Nos. 1402-2018 y 1403-2018.SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 307-2017; PODER LEGISLATIVO: Decretos Números 48-2018, 85-2018 y 86-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180817-34721/download"
@@ -21,7 +21,7 @@ huella: "621e8ebf58385372"
 | Tipo de acto | Decreto |
 | Número | 85-2018 |
 | Emisor | SECRETARÍA DE RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34721 (2018-08-17)\|La Gaceta 34721]] del 2018-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34721 (2018-08-17) - Reforma Presupuesto General 2018 +5\|La Gaceta 34721]] del 2018-08-17 |
 | Páginas | A. 6 - 13 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 1402-2018 y 1403-2018.SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 307-2017; PODER LEGISLATIVO: Decretos Números 48-2018, 85-2018 y 86-2018 |
 

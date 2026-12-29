@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 170"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33111
 gaceta_fecha: "2013-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33111 (2013-04-29)|La Gaceta 33111]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33111 (2013-04-29) - Reglamento de Becas para Empleados Públicos +2|La Gaceta 33111]]"
 paginas: "A. 2 - 6"
 sumario: "Acuerdos Nos.: 042-2013 y 170."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130429-33111/download"
@@ -21,7 +21,7 @@ huella: "a52cf5f9253506ed"
 | Tipo de acto | Acuerdo |
 | Número | 170 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33111 (2013-04-29)\|La Gaceta 33111]] del 2013-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33111 (2013-04-29) - Reglamento de Becas para Empleados Públicos +2\|La Gaceta 33111]] del 2013-04-29 |
 | Páginas | A. 2 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 042-2013 y 170. |
 

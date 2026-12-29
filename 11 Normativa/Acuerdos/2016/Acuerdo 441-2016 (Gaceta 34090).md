@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 441-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS JUSTICIA, GOBERNACIÓN Y DESCEN -TRALIZACIÓN"
 gaceta_numero: 34090
 gaceta_fecha: "2016-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34090 (2016-07-20)|La Gaceta 34090]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34090 (2016-07-20) - Registro de Asociaciones Civiles +2|La Gaceta 34090]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos No. 441-2016, 442-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160720-34090/download"
@@ -21,7 +21,7 @@ huella: "8c95b089d0c7786e"
 | Tipo de acto | Acuerdo |
 | Número | 441-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS JUSTICIA, GOBERNACIÓN Y DESCEN -TRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34090 (2016-07-20)\|La Gaceta 34090]] del 2016-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34090 (2016-07-20) - Registro de Asociaciones Civiles +2\|La Gaceta 34090]] del 2016-07-20 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos No. 441-2016, 442-2016 |
 

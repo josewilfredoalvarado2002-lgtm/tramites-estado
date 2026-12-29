@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 006-2012"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 32822
 gaceta_fecha: "2012-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32822 (2012-05-17)|La Gaceta 32822]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32822 (2012-05-17) - Traslados y nombramientos de personal +11|La Gaceta 32822]]"
 paginas: "A. 5 - 16"
 sumario: "Acuerdo No. 006-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120517-32822/download"
@@ -21,7 +21,7 @@ huella: "11ec19bba43d7b09"
 | Tipo de acto | Acuerdo |
 | Número | 006-2012 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32822 (2012-05-17)\|La Gaceta 32822]] del 2012-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32822 (2012-05-17) - Traslados y nombramientos de personal +11\|La Gaceta 32822]] del 2012-05-17 |
 | Páginas | A. 5 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 006-2012. |
 

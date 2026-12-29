@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-013-2012"
 emisor: "Presidencia de la República"
 gaceta_numero: 32803
 gaceta_fecha: "2012-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32803 (2012-04-24)|La Gaceta 32803]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32803 (2012-04-24) - Emergencia en el sistema de salud|La Gaceta 32803]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo No. PCM-013-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120424-32803/download"
@@ -21,7 +21,7 @@ huella: "7983c62260cd6d98"
 | Tipo de acto | Decreto |
 | Número | PCM-013-2012 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32803 (2012-04-24)\|La Gaceta 32803]] del 2012-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32803 (2012-04-24) - Emergencia en el sistema de salud\|La Gaceta 32803]] del 2012-04-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. PCM-013-2012. |
 

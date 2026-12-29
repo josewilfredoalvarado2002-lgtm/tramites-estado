@@ -6,7 +6,7 @@ titulo: "ACUERDO SETUR No. 022-2021"
 emisor: "Secretaría de Estado en el Despacho de Turismo"
 gaceta_numero: 35704
 gaceta_fecha: "2021-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35704 (2021-08-31)|La Gaceta 35704]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35704 (2021-08-31) - Reglamento Ley Rutas Aéreas de Bajo Costo +2|La Gaceta 35704]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo SETUR No. 022-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210831-35704/download"
@@ -21,7 +21,7 @@ huella: "5fb6b71c1f0b8811"
 | Tipo de acto | Acuerdo |
 | Número | 022-2021 |
 | Emisor | Secretaría de Estado en el Despacho de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35704 (2021-08-31)\|La Gaceta 35704]] del 2021-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35704 (2021-08-31) - Reglamento Ley Rutas Aéreas de Bajo Costo +2\|La Gaceta 35704]] del 2021-08-31 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo SETUR No. 022-2021 |
 

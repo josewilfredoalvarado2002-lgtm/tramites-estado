@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 348-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33644
 gaceta_fecha: "2015-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33644 (2015-01-29)|La Gaceta 33644]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33644 (2015-01-29) - Acuerdo Marco Cadena de Pimienta Gorda|La Gaceta 33644]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 348-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150129-33644/download"
@@ -21,7 +21,7 @@ huella: "976ea966001b30af"
 | Tipo de acto | Acuerdo |
 | Número | 348-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33644 (2015-01-29)\|La Gaceta 33644]] del 2015-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33644 (2015-01-29) - Acuerdo Marco Cadena de Pimienta Gorda\|La Gaceta 33644]] del 2015-01-29 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 348-13. |
 

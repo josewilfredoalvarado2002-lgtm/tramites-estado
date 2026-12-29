@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 018-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37068
 gaceta_fecha: "2026-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12)|La Gaceta 37068]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12) - Ley Especial de Emergencia Vial +12|La Gaceta 37068]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdos Ejecutivos Nos. 008-2026, 013-2026, 014-2026, 015-2026, 017-2026, 018-2026, 056-2026, 085-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260212-37068/download"
@@ -21,7 +21,7 @@ huella: "63e32fc39a778557"
 | Tipo de acto | Acuerdo |
 | Número | 018-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12)\|La Gaceta 37068]] del 2026-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12) - Ley Especial de Emergencia Vial +12\|La Gaceta 37068]] del 2026-02-12 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 008-2026, 013-2026, 014-2026, 015-2026, 017-2026, 018-2026, 056-2026, 085-2026 |
 

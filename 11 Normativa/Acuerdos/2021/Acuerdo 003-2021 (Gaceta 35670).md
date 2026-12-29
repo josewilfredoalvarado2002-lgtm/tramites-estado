@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 003-2021"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 35670
 gaceta_fecha: "2021-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35670 (2021-07-28)|La Gaceta 35670]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35670 (2021-07-28) - Reglamento de Vehículos Decomisados +2|La Gaceta 35670]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo 003-2021, Acuerdo número 1159-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210728-35670/download"
@@ -21,7 +21,7 @@ huella: "af50a962251dd63d"
 | Tipo de acto | Acuerdo |
 | Número | 003-2021 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35670 (2021-07-28)\|La Gaceta 35670]] del 2021-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35670 (2021-07-28) - Reglamento de Vehículos Decomisados +2\|La Gaceta 35670]] del 2021-07-28 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 003-2021, Acuerdo número 1159-2021 |
 

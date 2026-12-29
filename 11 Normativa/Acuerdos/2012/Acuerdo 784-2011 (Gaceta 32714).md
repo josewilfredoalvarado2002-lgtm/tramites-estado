@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 784-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32714
 gaceta_fecha: "2012-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32714 (2012-01-06)|La Gaceta 32714]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32714 (2012-01-06) - Manual Operativo de DINADERS +1|La Gaceta 32714]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 784-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210106-32713/download"
@@ -21,7 +21,7 @@ huella: "bef59ebae77d490a"
 | Tipo de acto | Acuerdo |
 | Número | 784-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32714 (2012-01-06)\|La Gaceta 32714]] del 2012-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32714 (2012-01-06) - Manual Operativo de DINADERS +1\|La Gaceta 32714]] del 2012-01-06 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 784-2011. |
 

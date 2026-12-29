@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34497
 gaceta_fecha: "2017-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21)|La Gaceta 34497]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21) - Reforma Acuerdo Ejecutivo 052-2016 +3|La Gaceta 34497]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171021-34497/download"
@@ -21,7 +21,7 @@ huella: "c15de74516e94f8b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21)\|La Gaceta 34497]] del 2017-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21) - Reforma Acuerdo Ejecutivo 052-2016 +3\|La Gaceta 34497]] del 2017-11-21 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

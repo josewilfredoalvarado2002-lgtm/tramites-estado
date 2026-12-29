@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación del Acuerdo No. 024; AVA
 emisor: "ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL"
 gaceta_numero: 35493
 gaceta_fecha: "2021-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35493 (2021-01-21)|La Gaceta 35493]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35493 (2021-01-21) - Reforma Reglamento de la Zonificación|La Gaceta 35493]]"
 paginas: "A. 1 - 44"
 sumario: "Certificación del Acuerdo No. 024; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210121-35493/download"
@@ -21,7 +21,7 @@ huella: "c4b66d5d9b84cd63"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35493 (2021-01-21)\|La Gaceta 35493]] del 2021-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35493 (2021-01-21) - Reforma Reglamento de la Zonificación\|La Gaceta 35493]] del 2021-01-21 |
 | Páginas | A. 1 - 44 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo No. 024; AVANCE |
 

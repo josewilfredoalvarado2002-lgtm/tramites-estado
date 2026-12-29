@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación del Acuerdo No. 038, 041
 emisor: "ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL"
 gaceta_numero: 34828
 gaceta_fecha: "2018-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34828 (2018-12-24)|La Gaceta 34828]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34828 (2018-12-24) - Permisos de operación de negocios|La Gaceta 34828]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación del Acuerdo No. 038, 041"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181223-34828/download"
@@ -21,7 +21,7 @@ huella: "d3daf0adc71ca9b5"
 | Tipo de acto | Certificación |
 | Número | 038 |
 | Emisor | ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34828 (2018-12-24)\|La Gaceta 34828]] del 2018-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34828 (2018-12-24) - Permisos de operación de negocios\|La Gaceta 34828]] del 2018-12-24 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo No. 038, 041 |
 

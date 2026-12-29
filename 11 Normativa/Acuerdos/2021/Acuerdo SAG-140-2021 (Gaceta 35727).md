@@ -6,7 +6,7 @@ titulo: "ACUERDO N. SAG-140-2021"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35727
 gaceta_fecha: "2021-09-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35727 (2021-09-24)|La Gaceta 35727]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35727 (2021-09-24) - Reglamento Ley Orgánica del TSC +2|La Gaceta 35727]]"
 paginas: "A. 37 - 39"
 sumario: "Acuerdos Nos. SAG-140-2021, 143-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210924-35727/download"
@@ -21,7 +21,7 @@ huella: "81afb0291088eba4"
 | Tipo de acto | Acuerdo |
 | Número | SAG-140-2021 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35727 (2021-09-24)\|La Gaceta 35727]] del 2021-09-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35727 (2021-09-24) - Reglamento Ley Orgánica del TSC +2\|La Gaceta 35727]] del 2021-09-24 |
 | Páginas | A. 37 - 39 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-140-2021, 143-2021 |
 

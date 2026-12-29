@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-073-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32731
 gaceta_fecha: "2012-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32731 (2012-01-26)|La Gaceta 32731]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32731 (2012-01-26) - Ley de Fondos de Garantía Recíproca +13|La Gaceta 32731]]"
 paginas: "A. 49 - 51"
 sumario: "Decretos Nos.: PCM-073-2011, PCM-074- 2011, PCM-077-2011, PCM-078-2011 yPCM-079-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210126-32730/download"
@@ -21,7 +21,7 @@ huella: "54db9b5fd0af78be"
 | Tipo de acto | Decreto |
 | Número | PCM-073-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32731 (2012-01-26)\|La Gaceta 32731]] del 2012-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32731 (2012-01-26) - Ley de Fondos de Garantía Recíproca +13\|La Gaceta 32731]] del 2012-01-26 |
 | Páginas | A. 49 - 51 |
 | Según el sumario de La Gaceta | Decretos Nos.: PCM-073-2011, PCM-074- 2011, PCM-077-2011, PCM-078-2011 yPCM-079-2011. |
 

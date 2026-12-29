@@ -6,7 +6,7 @@ titulo: "DECRETO No. 83-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34033
 gaceta_fecha: "2016-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34033 (2016-05-14)|La Gaceta 34033]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34033 (2016-05-14) - Contrato 103-2014 de energía|La Gaceta 34033]]"
 paginas: "A. 1 - 64"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160514-34033/download"
@@ -21,7 +21,7 @@ huella: "8e42c551d737869c"
 | Tipo de acto | Decreto |
 | Número | 83-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34033 (2016-05-14)\|La Gaceta 34033]] del 2016-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34033 (2016-05-14) - Contrato 103-2014 de energía\|La Gaceta 34033]] del 2016-05-14 |
 | Páginas | A. 1 - 64 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

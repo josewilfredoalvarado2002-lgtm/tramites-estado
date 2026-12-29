@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 61-B-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34487
 gaceta_fecha: "2017-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34487 (2017-11-09)|La Gaceta 34487]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34487 (2017-11-09) - Reforma Reglamento de Medicina Forense +4|La Gaceta 34487]]"
 paginas: "A. 3"
 sumario: "Decretos Nos. 108-2017, 116-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 61-B-2017; MINISTERIO PÚBLICOFISCALÍA GENERAL DE LA REPÚBLICA: Acuerdos Nos. FGR-014-2017, FGR-015-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171009-34487/download"
@@ -21,7 +21,7 @@ huella: "31321af0ac9bdb48"
 | Tipo de acto | Acuerdo |
 | Número | 61-B-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34487 (2017-11-09)\|La Gaceta 34487]] del 2017-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34487 (2017-11-09) - Reforma Reglamento de Medicina Forense +4\|La Gaceta 34487]] del 2017-11-09 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 108-2017, 116-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 61-B-2017; MINISTERIO PÚBLICOFISCALÍA GENERAL DE LA REPÚBLICA: Acuerdos Nos. FGR-014-2017, FGR-015-2017 |
 

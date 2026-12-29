@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 09-2017"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34236
 gaceta_fecha: "2017-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34236 (2017-01-11)|La Gaceta 34236]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34236 (2017-01-11) - Autorización al Procurador General +2|La Gaceta 34236]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos. 08-2017 y 09-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170111-34236/download"
@@ -21,7 +21,7 @@ huella: "e3dc37441a88f3ca"
 | Tipo de acto | Acuerdo |
 | Número | 09-2017 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34236 (2017-01-11)\|La Gaceta 34236]] del 2017-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34236 (2017-01-11) - Autorización al Procurador General +2\|La Gaceta 34236]] del 2017-01-11 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 08-2017 y 09-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 041-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 34718
 gaceta_fecha: "2018-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34718 (2018-08-14)|La Gaceta 34718]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34718 (2018-08-14) - Gastos de representación 2018 +1|La Gaceta 34718]]"
 paginas: "A. 4"
 sumario: "Acuerdo Ministerial No.080-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo número 041-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180814-34718/download"
@@ -21,7 +21,7 @@ huella: "9ce27591b9291c65"
 | Tipo de acto | Acuerdo |
 | Número | 041-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34718 (2018-08-14)\|La Gaceta 34718]] del 2018-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34718 (2018-08-14) - Gastos de representación 2018 +1\|La Gaceta 34718]] del 2018-08-14 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No.080-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo número 041-2018 |
 

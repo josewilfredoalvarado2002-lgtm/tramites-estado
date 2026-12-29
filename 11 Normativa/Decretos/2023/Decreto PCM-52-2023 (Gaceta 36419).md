@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 52-2023"
 emisor: "No consta en la fuente"
 gaceta_numero: 36419
 gaceta_fecha: "2023-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36419 (2023-12-27)|La Gaceta 36419]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36419 (2023-12-27) - Prórroga de restricción de derechos +1|La Gaceta 36419]]"
 paginas: "A. 1 - 14"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231227-36419/download"
@@ -21,7 +21,7 @@ huella: "dc3bfb3dec480a91"
 | Tipo de acto | Decreto |
 | Número | PCM-52-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36419 (2023-12-27)\|La Gaceta 36419]] del 2023-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36419 (2023-12-27) - Prórroga de restricción de derechos +1\|La Gaceta 36419]] del 2023-12-27 |
 | Páginas | A. 1 - 14 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

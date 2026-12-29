@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Comisión Nacional de Energía"
 gaceta_numero: 34082
 gaceta_fecha: "2016-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34082 (2016-07-11)|La Gaceta 34082]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34082 (2016-07-11) - Convocatoria a partidos políticos +1|La Gaceta 34082]]"
 paginas: "A. 20 - 60"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160711-34082/download"
@@ -21,7 +21,7 @@ huella: "ae1f11a4b45e64a1"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Comisión Nacional de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34082 (2016-07-11)\|La Gaceta 34082]] del 2016-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34082 (2016-07-11) - Convocatoria a partidos políticos +1\|La Gaceta 34082]] del 2016-07-11 |
 | Páginas | A. 20 - 60 |
 | Según el sumario de La Gaceta | Certificación |
 

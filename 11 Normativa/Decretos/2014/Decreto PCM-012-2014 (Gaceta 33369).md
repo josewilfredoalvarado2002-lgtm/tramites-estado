@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-012-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33369
 gaceta_fecha: "2014-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03)|La Gaceta 33369]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03) - Ley Soberanía del Espacio Aéreo +5|La Gaceta 33369]]"
 paginas: "A. 10 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140303-33369/download"
@@ -21,7 +21,7 @@ huella: "6525f7cdf31336d6"
 | Tipo de acto | Decreto |
 | Número | PCM-012-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03)\|La Gaceta 33369]] del 2014-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03) - Ley Soberanía del Espacio Aéreo +5\|La Gaceta 33369]] del 2014-03-03 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo 0176"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34386
 gaceta_fecha: "2017-07-10"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34386 (2017-07-10)|La Gaceta 34386]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34386 (2017-07-10) - Bancos de materiales, COVIHONDURAS|La Gaceta 34386]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 0176"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170710-34386/download"
@@ -21,7 +21,7 @@ huella: "23fd15fe62e6878d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34386 (2017-07-10)\|La Gaceta 34386]] del 2017-07-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34386 (2017-07-10) - Bancos de materiales, COVIHONDURAS\|La Gaceta 34386]] del 2017-07-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo 0176 |
 

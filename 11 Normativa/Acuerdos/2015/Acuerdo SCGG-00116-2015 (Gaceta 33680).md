@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. SCGG-00116-2015"
 emisor: "Secretaría de Coordinación General del Gobierno"
 gaceta_numero: 33680
 gaceta_fecha: "2015-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33680 (2015-03-12)|La Gaceta 33680]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33680 (2015-03-12) - Reglamento Ley del Sistema Penitenciario +4|La Gaceta 33680]]"
 paginas: "A. 3 - 5"
 sumario: "Acuerdos Nos.: 107-2014, 240-2014,241-2014.SECRETARÍA DE COORDINACIÓN GENERAL DEL GOBIERNO.Acuerdo Ministerial SCGG-00116-2015; SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo Ejecutivo No. 322-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150312-33680/download"
@@ -21,7 +21,7 @@ huella: "b0ac18c96781e55a"
 | Tipo de acto | Acuerdo |
 | Número | SCGG-00116-2015 |
 | Emisor | Secretaría de Coordinación General del Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33680 (2015-03-12)\|La Gaceta 33680]] del 2015-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33680 (2015-03-12) - Reglamento Ley del Sistema Penitenciario +4\|La Gaceta 33680]] del 2015-03-12 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 107-2014, 240-2014,241-2014.SECRETARÍA DE COORDINACIÓN GENERAL DEL GOBIERNO.Acuerdo Ministerial SCGG-00116-2015; SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo Ejecutivo No. 322-2014 |
 

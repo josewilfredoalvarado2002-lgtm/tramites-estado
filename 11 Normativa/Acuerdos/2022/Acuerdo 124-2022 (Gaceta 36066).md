@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 124-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36066
 gaceta_fecha: "2022-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36066 (2022-11-02)|La Gaceta 36066]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36066 (2022-11-02) - Licencias de importación de cebolla|La Gaceta 36066]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 124-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221102-36066/download"
@@ -21,7 +21,7 @@ huella: "d7806e17d2c91994"
 | Tipo de acto | Acuerdo |
 | Número | 124-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36066 (2022-11-02)\|La Gaceta 36066]] del 2022-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36066 (2022-11-02) - Licencias de importación de cebolla\|La Gaceta 36066]] del 2022-11-02 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 124-2022 |
 

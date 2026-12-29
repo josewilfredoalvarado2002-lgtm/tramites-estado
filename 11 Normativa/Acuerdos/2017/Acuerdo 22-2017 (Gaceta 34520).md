@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 22-2017"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 34520
 gaceta_fecha: "2017-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34520 (2017-12-18)|La Gaceta 34520]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34520 (2017-12-18) - Declaratoria de Elecciones Generales 2017 +1|La Gaceta 34520]]"
 paginas: "A. 13 - 104"
 sumario: "Acuerdo 335-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 22-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171218-34520/download"
@@ -21,7 +21,7 @@ huella: "6fe5f8f3a5798d4e"
 | Tipo de acto | Acuerdo |
 | Número | 22-2017 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34520 (2017-12-18)\|La Gaceta 34520]] del 2017-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34520 (2017-12-18) - Declaratoria de Elecciones Generales 2017 +1\|La Gaceta 34520]] del 2017-12-18 |
 | Páginas | A. 13 - 104 |
 | Según el sumario de La Gaceta | Acuerdo 335-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 22-2017 |
 

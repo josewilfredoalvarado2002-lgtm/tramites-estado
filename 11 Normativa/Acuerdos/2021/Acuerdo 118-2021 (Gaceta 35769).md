@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 118-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35769
 gaceta_fecha: "2021-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35769 (2021-11-11)|La Gaceta 35769]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35769 (2021-11-11) - Autorización a Gobernación, Presupuesto 2021 +4|La Gaceta 35769]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo No. 118-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211111-35769/download"
@@ -21,7 +21,7 @@ huella: "ec823f6ead112b26"
 | Tipo de acto | Acuerdo |
 | Número | 118-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35769 (2021-11-11)\|La Gaceta 35769]] del 2021-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35769 (2021-11-11) - Autorización a Gobernación, Presupuesto 2021 +4\|La Gaceta 35769]] del 2021-11-11 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 118-2021 |
 

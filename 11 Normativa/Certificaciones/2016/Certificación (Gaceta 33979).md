@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33979
 gaceta_fecha: "2016-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33979 (2016-03-08)|La Gaceta 33979]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33979 (2016-03-08) - Dirección Policial de Investigaciones +3|La Gaceta 33979]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160308-33979/download"
@@ -21,7 +21,7 @@ huella: "b0e2a252d43343c2"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33979 (2016-03-08)\|La Gaceta 33979]] del 2016-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33979 (2016-03-08) - Dirección Policial de Investigaciones +3\|La Gaceta 33979]] del 2016-03-08 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

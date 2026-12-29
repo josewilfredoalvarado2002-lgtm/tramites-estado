@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No.271-7/2013.- Sesión No.3474 del 3"
 emisor: "No consta en la fuente"
 gaceta_numero: 33184
 gaceta_fecha: "2013-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33184 (2013-07-24)|La Gaceta 33184]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33184 (2013-07-24) - Contrato comercial Salud-VAMED 21-2012 +3|La Gaceta 33184]]"
 paginas: "A. 42 - 44"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130724-33184/download"
@@ -21,7 +21,7 @@ huella: "46ca913c5b83bac2"
 | Tipo de acto | Resolución |
 | Número | 271-7/2013 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33184 (2013-07-24)\|La Gaceta 33184]] del 2013-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33184 (2013-07-24) - Contrato comercial Salud-VAMED 21-2012 +3\|La Gaceta 33184]] del 2013-07-24 |
 | Páginas | A. 42 - 44 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

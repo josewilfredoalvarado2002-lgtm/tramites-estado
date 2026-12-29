@@ -6,7 +6,7 @@ titulo: "ACUERDO 001-DM/SG-2024"
 emisor: "Dirección de Gestión por Resultados (DIGER)"
 gaceta_numero: 36463
 gaceta_fecha: "2024-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36463 (2024-02-17)|La Gaceta 36463]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36463 (2024-02-17) - Amnistía para el IHSS +1|La Gaceta 36463]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdo 001-DM/SG-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240217-36463/download"
@@ -21,7 +21,7 @@ huella: "f71dd4b46478bb36"
 | Tipo de acto | Acuerdo |
 | Número | 001-DM/SG-2024 |
 | Emisor | Dirección de Gestión por Resultados (DIGER) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36463 (2024-02-17)\|La Gaceta 36463]] del 2024-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36463 (2024-02-17) - Amnistía para el IHSS +1\|La Gaceta 36463]] del 2024-02-17 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdo 001-DM/SG-2024 |
 

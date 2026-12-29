@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 009-2026"
 emisor: "No consta en la fuente"
 gaceta_numero: 37324
 gaceta_fecha: "2026-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37324 (2026-12-18)|La Gaceta 37324]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37324 (2026-12-18) - Reforma Presupuesto General 2026 +2|La Gaceta 37324]]"
 paginas: "A. 11 - 12"
 sumario: "SISTEMA NACIONAL DE EMERGENCIAS NUEVE, UNO, UNO (911)Acuerdo No. 009-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261218-37324/download"
@@ -21,7 +21,7 @@ huella: "c67d69677d2ab1f6"
 | Tipo de acto | Acuerdo |
 | Número | 009-2026 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37324 (2026-12-18)\|La Gaceta 37324]] del 2026-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37324 (2026-12-18) - Reforma Presupuesto General 2026 +2\|La Gaceta 37324]] del 2026-12-18 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | SISTEMA NACIONAL DE EMERGENCIAS NUEVE, UNO, UNO (911)Acuerdo No. 009-2026 |
 

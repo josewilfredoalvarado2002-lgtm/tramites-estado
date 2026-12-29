@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 2304-2019"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36229
 gaceta_fecha: "2023-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36229 (2023-05-16)|La Gaceta 36229]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36229 (2023-05-16) - Personalidad jurídica agua El Tablado|La Gaceta 36229]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 2304-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230516-36229/download"
@@ -21,7 +21,7 @@ huella: "b9e7082391c445b7"
 | Tipo de acto | Resolución |
 | Número | 2304-2019 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36229 (2023-05-16)\|La Gaceta 36229]] del 2023-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36229 (2023-05-16) - Personalidad jurídica agua El Tablado\|La Gaceta 36229]] del 2023-05-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 2304-2019 |
 

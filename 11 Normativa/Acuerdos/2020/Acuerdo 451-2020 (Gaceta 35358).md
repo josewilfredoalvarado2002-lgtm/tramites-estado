@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 451-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35358
 gaceta_fecha: "2020-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35358 (2020-08-31)|La Gaceta 35358]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35358 (2020-08-31) - Modelo de Gestión por Resultados +5|La Gaceta 35358]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdos Ejecutivos números 448-2020,449-2020, 451-2020, 452-2020Acuerdo número 453-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200831-35358/download"
@@ -21,7 +21,7 @@ huella: "75494acb8e52ec6a"
 | Tipo de acto | Acuerdo |
 | Número | 451-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35358 (2020-08-31)\|La Gaceta 35358]] del 2020-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35358 (2020-08-31) - Modelo de Gestión por Resultados +5\|La Gaceta 35358]] del 2020-08-31 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 448-2020,449-2020, 451-2020, 452-2020Acuerdo número 453-2020 |
 

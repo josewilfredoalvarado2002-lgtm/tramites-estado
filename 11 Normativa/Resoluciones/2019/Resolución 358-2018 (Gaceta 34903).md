@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Resolución No. 358-2018"
 emisor: "SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 34903
 gaceta_fecha: "2019-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34903 (2019-03-23)|La Gaceta 34903]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34903 (2019-03-23) - Personalidad agua Los Camalotes, La Paz|La Gaceta 34903]]"
 paginas: "A. 1 - 4"
 sumario: "Resolución No. 358-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190323-34903/download"
@@ -21,7 +21,7 @@ huella: "49f1cafea28595a7"
 | Tipo de acto | Resolución |
 | Número | 358-2018 |
 | Emisor | SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34903 (2019-03-23)\|La Gaceta 34903]] del 2019-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34903 (2019-03-23) - Personalidad agua Los Camalotes, La Paz\|La Gaceta 34903]] del 2019-03-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Resolución No. 358-2018 |
 

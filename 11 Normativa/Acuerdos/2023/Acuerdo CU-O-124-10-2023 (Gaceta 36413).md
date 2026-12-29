@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CU-O-124-10-2023"
 emisor: "Universidad Nacional Autónoma de Honduras"
 gaceta_numero: 36413
 gaceta_fecha: "2023-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36413 (2023-12-19)|La Gaceta 36413]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36413 (2023-12-19) - Resolución de integración centroamericana +1|La Gaceta 36413]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. CU-O-124-10-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231219-36413/download"
@@ -21,7 +21,7 @@ huella: "b6651fd0821606f2"
 | Tipo de acto | Acuerdo |
 | Número | CU-O-124-10-2023 |
 | Emisor | Universidad Nacional Autónoma de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36413 (2023-12-19)\|La Gaceta 36413]] del 2023-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36413 (2023-12-19) - Resolución de integración centroamericana +1\|La Gaceta 36413]] del 2023-12-19 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. CU-O-124-10-2023 |
 

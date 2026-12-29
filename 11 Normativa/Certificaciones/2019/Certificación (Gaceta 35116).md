@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 35116
 gaceta_fecha: "2019-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05)|La Gaceta 35116]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05) - Reforma Ley del FONAC +49|La Gaceta 35116]]"
 paginas: "A. 30 - 32"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191205-35116/download"
@@ -21,7 +21,7 @@ huella: "3bf3973d2117f58a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05)\|La Gaceta 35116]] del 2019-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05) - Reforma Ley del FONAC +49\|La Gaceta 35116]] del 2019-12-05 |
 | Páginas | A. 30 - 32 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

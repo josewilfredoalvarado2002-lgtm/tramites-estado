@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 308-2014"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33510
 gaceta_fecha: "2014-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33510 (2014-08-20)|La Gaceta 33510]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33510 (2014-08-20) - Compensación de precios de combustibles|La Gaceta 33510]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 308-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140820-33510/download"
@@ -21,7 +21,7 @@ huella: "5a64838dc5e2e40b"
 | Tipo de acto | Acuerdo |
 | Número | 308-2014 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33510 (2014-08-20)\|La Gaceta 33510]] del 2014-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33510 (2014-08-20) - Compensación de precios de combustibles\|La Gaceta 33510]] del 2014-08-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 308-2014 |
 

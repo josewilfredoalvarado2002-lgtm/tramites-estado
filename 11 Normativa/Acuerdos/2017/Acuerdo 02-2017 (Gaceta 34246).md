@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 02-2017"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 34246
 gaceta_fecha: "2017-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34246 (2017-01-23)|La Gaceta 34246]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34246 (2017-01-23) - Departamento de Control Marítimo|La Gaceta 34246]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo DGMM No. 02-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170123-34246/download"
@@ -21,7 +21,7 @@ huella: "575c875330a9f92a"
 | Tipo de acto | Acuerdo |
 | Número | 02-2017 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34246 (2017-01-23)\|La Gaceta 34246]] del 2017-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34246 (2017-01-23) - Departamento de Control Marítimo\|La Gaceta 34246]] del 2017-01-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 02-2017 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-069-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33897
 gaceta_fecha: "2015-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33897 (2015-12-01)|La Gaceta 33897]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33897 (2015-12-01) - Secretaría del Consejo de Inversiones|La Gaceta 33897]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-069-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151201-33897/download"
@@ -21,7 +21,7 @@ huella: "6fad5da9a2b4da5c"
 | Tipo de acto | Decreto |
 | Número | PCM-069-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33897 (2015-12-01)\|La Gaceta 33897]] del 2015-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33897 (2015-12-01) - Secretaría del Consejo de Inversiones\|La Gaceta 33897]] del 2015-12-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-069-2015. |
 

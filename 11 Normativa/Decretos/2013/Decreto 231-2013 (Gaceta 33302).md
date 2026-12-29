@@ -6,7 +6,7 @@ titulo: "DECRETO No. 231-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33302
 gaceta_fecha: "2013-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33302 (2013-12-12)|La Gaceta 33302]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33302 (2013-12-12) - Ley de Lactancia Materna +1|La Gaceta 33302]]"
 paginas: "A. 1 - 9"
 sumario: "PODER LEGISLATIVO 231-2013 Decreta: LEY DE FOMENTO Y PROTECCIÓN DE LA LACTANCIA MATERNA."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131212-33302/download"
@@ -21,7 +21,7 @@ huella: "f52291aba6ba4886"
 | Tipo de acto | Decreto |
 | Número | 231-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33302 (2013-12-12)\|La Gaceta 33302]] del 2013-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33302 (2013-12-12) - Ley de Lactancia Materna +1\|La Gaceta 33302]] del 2013-12-12 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO 231-2013 Decreta: LEY DE FOMENTO Y PROTECCIÓN DE LA LACTANCIA MATERNA. |
 

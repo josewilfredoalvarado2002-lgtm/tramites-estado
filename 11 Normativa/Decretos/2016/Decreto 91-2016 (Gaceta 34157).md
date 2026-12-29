@@ -6,7 +6,7 @@ titulo: "DECRETO No. 91-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34157
 gaceta_fecha: "2016-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34157 (2016-10-08)|La Gaceta 34157]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34157 (2016-10-08) - Supervisión carretera Cololaca-Valladolid|La Gaceta 34157]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 91-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161008-34157/download"
@@ -21,7 +21,7 @@ huella: "cf3ee1b9644932e2"
 | Tipo de acto | Decreto |
 | Número | 91-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34157 (2016-10-08)\|La Gaceta 34157]] del 2016-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34157 (2016-10-08) - Supervisión carretera Cololaca-Valladolid\|La Gaceta 34157]] del 2016-10-08 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 91-2016. |
 

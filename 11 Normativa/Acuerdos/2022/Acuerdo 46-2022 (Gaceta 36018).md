@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 46-2022"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36018
 gaceta_fecha: "2022-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36018 (2022-09-02)|La Gaceta 36018]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36018 (2022-09-02) - Contingente de arroz granza +4|La Gaceta 36018]]"
 paginas: "A. 5"
 sumario: "Acuerdos Nos. 46-2022, 599-2022, 664-2022, 669-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220902-36018/download"
@@ -21,7 +21,7 @@ huella: "651519b7a4b98c0a"
 | Tipo de acto | Acuerdo |
 | Número | 46-2022 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36018 (2022-09-02)\|La Gaceta 36018]] del 2022-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36018 (2022-09-02) - Contingente de arroz granza +4\|La Gaceta 36018]] del 2022-09-02 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 46-2022, 599-2022, 664-2022, 669-2022 |
 

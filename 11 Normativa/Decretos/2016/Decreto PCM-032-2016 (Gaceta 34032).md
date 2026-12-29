@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-032-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34032
 gaceta_fecha: "2016-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34032 (2016-05-13)|La Gaceta 34032]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34032 (2016-05-13) - Consejo de la Alianza para la Prosperidad|La Gaceta 34032]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto Ejecutivo Número PCM-032-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160513-34032/download"
@@ -21,7 +21,7 @@ huella: "38705f38d9e8ec74"
 | Tipo de acto | Decreto |
 | Número | PCM-032-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34032 (2016-05-13)\|La Gaceta 34032]] del 2016-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34032 (2016-05-13) - Consejo de la Alianza para la Prosperidad\|La Gaceta 34032]] del 2016-05-13 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-032-2016. |
 

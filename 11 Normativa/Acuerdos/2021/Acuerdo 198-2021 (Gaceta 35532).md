@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 198-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35532
 gaceta_fecha: "2021-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35532 (2021-03-02)|La Gaceta 35532]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35532 (2021-03-02) - Financiamiento del Banco Mundial +1|La Gaceta 35532]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número 198-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210302-35532/download"
@@ -21,7 +21,7 @@ huella: "a234d7ccd9850fc8"
 | Tipo de acto | Acuerdo |
 | Número | 198-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35532 (2021-03-02)\|La Gaceta 35532]] del 2021-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35532 (2021-03-02) - Financiamiento del Banco Mundial +1\|La Gaceta 35532]] del 2021-03-02 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 198-2021 |
 

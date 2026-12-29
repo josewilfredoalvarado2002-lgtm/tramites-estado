@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 11-2017"
 emisor: "PODER JUDICIAL"
 gaceta_numero: 34543
 gaceta_fecha: "2018-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34543 (2018-01-16)|La Gaceta 34543]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34543 (2018-01-16) - Juzgados de Paz Móviles|La Gaceta 34543]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 11-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180116-34543/download"
@@ -21,7 +21,7 @@ huella: "62f4911812da9aed"
 | Tipo de acto | Acuerdo |
 | Número | 11-2017 |
 | Emisor | PODER JUDICIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34543 (2018-01-16)\|La Gaceta 34543]] del 2018-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34543 (2018-01-16) - Juzgados de Paz Móviles\|La Gaceta 34543]] del 2018-01-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 11-2017 |
 

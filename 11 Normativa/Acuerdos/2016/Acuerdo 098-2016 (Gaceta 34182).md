@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 098-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34182
 gaceta_fecha: "2016-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34182 (2016-11-09)|La Gaceta 34182]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34182 (2016-11-09) - Transferencia presupuestaria 2016 +6|La Gaceta 34182]]"
 paginas: "A. 15 - 17"
 sumario: "Acuerdo Ejecutivo Número 062-2016; PODER LEGISLATIVO: Decreto No. 140-2016; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 095-2016, 096-2016, 097-2016, 098-2016, 099-2016; TRIBUNAL SUPREMO ELECTORAL"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161109-34182/download"
@@ -21,7 +21,7 @@ huella: "e56cdae44b91017b"
 | Tipo de acto | Acuerdo |
 | Número | 098-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34182 (2016-11-09)\|La Gaceta 34182]] del 2016-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34182 (2016-11-09) - Transferencia presupuestaria 2016 +6\|La Gaceta 34182]] del 2016-11-09 |
 | Páginas | A. 15 - 17 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 062-2016; PODER LEGISLATIVO: Decreto No. 140-2016; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 095-2016, 096-2016, 097-2016, 098-2016, 099-2016; TRIBUNAL SUPREMO ELECTORAL |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. J.D. 001-20-12-2023"
 emisor: "CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS CONSUCOOP"
 gaceta_numero: 36477
 gaceta_fecha: "2024-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36477 (2024-03-05)|La Gaceta 36477]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36477 (2024-03-05) - Normativa Lavado de Activos, Cooperativas|La Gaceta 36477]]"
 paginas: "A. 1 - 112"
 sumario: "Acuerdo No. J.D. 001-20-12-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240305-36477/download"
@@ -21,7 +21,7 @@ huella: "2b34a4b3ca07d10e"
 | Tipo de acto | Acuerdo |
 | Número | J |
 | Emisor | CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS CONSUCOOP |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36477 (2024-03-05)\|La Gaceta 36477]] del 2024-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36477 (2024-03-05) - Normativa Lavado de Activos, Cooperativas\|La Gaceta 36477]] del 2024-03-05 |
 | Páginas | A. 1 - 112 |
 | Según el sumario de La Gaceta | Acuerdo No. J.D. 001-20-12-2023 |
 

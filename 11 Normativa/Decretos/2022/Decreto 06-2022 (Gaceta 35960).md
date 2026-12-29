@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 06-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35960
 gaceta_fecha: "2022-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35960 (2022-06-27)|La Gaceta 35960]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35960 (2022-06-27) - Estabilización de precios de combustibles +4|La Gaceta 35960]]"
 paginas: "A. 7 - 12"
 sumario: "Decreto Ejecutivo número 06-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220627-35960/download"
@@ -21,7 +21,7 @@ huella: "8ee6860bf84931a3"
 | Tipo de acto | Decreto |
 | Número | 06-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35960 (2022-06-27)\|La Gaceta 35960]] del 2022-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35960 (2022-06-27) - Estabilización de precios de combustibles +4\|La Gaceta 35960]] del 2022-06-27 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número 06-2022 |
 

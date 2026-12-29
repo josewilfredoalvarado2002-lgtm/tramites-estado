@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 027-2022"
 emisor: "Instituto Nacional de Conservación Forestal ICF"
 gaceta_numero: 36053
 gaceta_fecha: "2022-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36053 (2022-10-17)|La Gaceta 36053]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36053 (2022-10-17) - Reforma Acuerdo 011-2020 +1|La Gaceta 36053]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. 027-2022, 035-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221017-36053/download"
@@ -21,7 +21,7 @@ huella: "023f87b61a559b82"
 | Tipo de acto | Acuerdo |
 | Número | 027-2022 |
 | Emisor | Instituto Nacional de Conservación Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36053 (2022-10-17)\|La Gaceta 36053]] del 2022-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36053 (2022-10-17) - Reforma Acuerdo 011-2020 +1\|La Gaceta 36053]] del 2022-10-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 027-2022, 035-2022 |
 

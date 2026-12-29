@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 018-17"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34264
 gaceta_fecha: "2017-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34264 (2017-02-13)|La Gaceta 34264]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34264 (2017-02-13) - Contratos de embalses de agua (12)|La Gaceta 34264]]"
 paginas: "A. 15 - 19"
 sumario: "Acuerdos Nos. 015-17, 016-17, 017-17, 018-17, 019-17, 020-17, 021-17, 022-17, 023-17, 024-17, 025-17, 026-17,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170213-34264/download"
@@ -21,7 +21,7 @@ huella: "7e23587418b9ed5e"
 | Tipo de acto | Acuerdo |
 | Número | 018-17 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34264 (2017-02-13)\|La Gaceta 34264]] del 2017-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34264 (2017-02-13) - Contratos de embalses de agua (12)\|La Gaceta 34264]] del 2017-02-13 |
 | Páginas | A. 15 - 19 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 015-17, 016-17, 017-17, 018-17, 019-17, 020-17, 021-17, 022-17, 023-17, 024-17, 025-17, 026-17, |
 

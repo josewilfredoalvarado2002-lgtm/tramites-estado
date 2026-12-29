@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-011-2012"
 emisor: "Instituto Nacional de Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 32767
 gaceta_fecha: "2012-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32767 (2012-03-08)|La Gaceta 32767]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32767 (2012-03-08) - Ampliación presupuestaria de DINADERS +2|La Gaceta 32767]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Número-011-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120308-32767/download"
@@ -21,7 +21,7 @@ huella: "1a4e8639fe42498a"
 | Tipo de acto | Acuerdo |
 | Número | 011-2012 |
 | Emisor | Instituto Nacional de Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32767 (2012-03-08)\|La Gaceta 32767]] del 2012-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32767 (2012-03-08) - Ampliación presupuestaria de DINADERS +2\|La Gaceta 32767]] del 2012-03-08 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número-011-2012. |
 

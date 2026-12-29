@@ -6,7 +6,7 @@ titulo: "DECRETO No. 132-2013"
 emisor: "No consta en la fuente"
 gaceta_numero: 33182
 gaceta_fecha: "2013-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33182 (2013-07-22)|La Gaceta 33182]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33182 (2013-07-22) - Reforma Disposiciones del Presupuesto 2013 +1|La Gaceta 33182]]"
 paginas: "A. 3 - 4"
 sumario: "132-2013 Decreta: Reformar el Artículo 33 del DecretoNo.223-2012, de fecha 18 de enero de 2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130722-33182/download"
@@ -21,7 +21,7 @@ huella: "c35e229217a01dce"
 | Tipo de acto | Decreto |
 | Número | 132-2013 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33182 (2013-07-22)\|La Gaceta 33182]] del 2013-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33182 (2013-07-22) - Reforma Disposiciones del Presupuesto 2013 +1\|La Gaceta 33182]] del 2013-07-22 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | 132-2013 Decreta: Reformar el Artículo 33 del DecretoNo.223-2012, de fecha 18 de enero de 2013. |
 

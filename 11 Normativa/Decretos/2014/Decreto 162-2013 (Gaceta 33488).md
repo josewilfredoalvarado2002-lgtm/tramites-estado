@@ -6,7 +6,7 @@ titulo: "DECRETO No. 162-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33488
 gaceta_fecha: "2014-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33488 (2014-07-25)|La Gaceta 33488]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33488 (2014-07-25) - Compra de terreno en Río Amarillo +11|La Gaceta 33488]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 162-2013.PODER EJECUTIVO: Acuerdo No. 013-A-2014.Acuerdo Ejecutivo No. 026-2014; SECRETARÍA DE ESTADO EN EL DESPACHO DEDEFENSA NACIONAL"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140725-33488/download"
@@ -21,7 +21,7 @@ huella: "41c83a589a365871"
 | Tipo de acto | Decreto |
 | Número | 162-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33488 (2014-07-25)\|La Gaceta 33488]] del 2014-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33488 (2014-07-25) - Compra de terreno en Río Amarillo +11\|La Gaceta 33488]] del 2014-07-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 162-2013.PODER EJECUTIVO: Acuerdo No. 013-A-2014.Acuerdo Ejecutivo No. 026-2014; SECRETARÍA DE ESTADO EN EL DESPACHO DEDEFENSA NACIONAL |
 

@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 874-2016"
 emisor: "ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL"
 gaceta_numero: 34227
 gaceta_fecha: "2016-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34227 (2016-12-31)|La Gaceta 34227]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34227 (2016-12-31) - Reforma Normas Presupuestarias de la UNAH +1|La Gaceta 34227]]"
 paginas: "A. 4 - 8"
 sumario: "Certificación SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN.Resolución No. 874-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161231-34227/download"
@@ -21,7 +21,7 @@ huella: "24e51a2ad4cac424"
 | Tipo de acto | Resolución |
 | Número | 874-2016 |
 | Emisor | ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34227 (2016-12-31)\|La Gaceta 34227]] del 2016-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34227 (2016-12-31) - Reforma Normas Presupuestarias de la UNAH +1\|La Gaceta 34227]] del 2016-12-31 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Certificación SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN.Resolución No. 874-2016. |
 

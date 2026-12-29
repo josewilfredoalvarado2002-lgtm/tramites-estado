@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 30-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34932
 gaceta_fecha: "2019-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34932 (2019-04-30)|La Gaceta 34932]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34932 (2019-04-30) - Prórroga para préstamos de BANADESA +7|La Gaceta 34932]]"
 paginas: "A. 13"
 sumario: "Acuerdos Nos. 30-2019, 30-A-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190430-34932/download"
@@ -21,7 +21,7 @@ huella: "bfeeaf7b2206fb0b"
 | Tipo de acto | Acuerdo |
 | Número | 30-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34932 (2019-04-30)\|La Gaceta 34932]] del 2019-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34932 (2019-04-30) - Prórroga para préstamos de BANADESA +7\|La Gaceta 34932]] del 2019-04-30 |
 | Páginas | A. 13 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 30-2019, 30-A-2019 |
 

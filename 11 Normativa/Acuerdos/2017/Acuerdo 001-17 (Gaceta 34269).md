@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-17"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34269
 gaceta_fecha: "2017-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34269 (2017-02-18)|La Gaceta 34269]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34269 (2017-02-18) - Período de pesca industrial|La Gaceta 34269]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 001-17"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170218-34269/download"
@@ -21,7 +21,7 @@ huella: "0dfc7159b5c86d35"
 | Tipo de acto | Acuerdo |
 | Número | 001-17 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34269 (2017-02-18)\|La Gaceta 34269]] del 2017-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34269 (2017-02-18) - Período de pesca industrial\|La Gaceta 34269]] del 2017-02-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-17 |
 

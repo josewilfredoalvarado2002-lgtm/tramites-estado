@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 267-2022"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36404
 gaceta_fecha: "2023-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36404 (2023-12-08)|La Gaceta 36404]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36404 (2023-12-08) - Ascensos en el Cuerpo de Bomberos +2|La Gaceta 36404]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 267-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231208-36404/download"
@@ -21,7 +21,7 @@ huella: "340cb27253c3471e"
 | Tipo de acto | Acuerdo |
 | Número | 267-2022 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36404 (2023-12-08)\|La Gaceta 36404]] del 2023-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36404 (2023-12-08) - Ascensos en el Cuerpo de Bomberos +2\|La Gaceta 36404]] del 2023-12-08 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 267-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1459-12"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33026
 gaceta_fecha: "2013-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33026 (2013-01-16)|La Gaceta 33026]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33026 (2013-01-16) - Contrato de arrendamiento de terreno +2|La Gaceta 33026]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 1077-2011 y 22/2011.SECRETARÍA DE ESTADO EN LOSDESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. 1459-12"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130116-33026/download"
@@ -21,7 +21,7 @@ huella: "c92b38eae3bbd503"
 | Tipo de acto | Acuerdo |
 | Número | 1459-12 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33026 (2013-01-16)\|La Gaceta 33026]] del 2013-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33026 (2013-01-16) - Contrato de arrendamiento de terreno +2\|La Gaceta 33026]] del 2013-01-16 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 1077-2011 y 22/2011.SECRETARÍA DE ESTADO EN LOSDESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. 1459-12 |
 

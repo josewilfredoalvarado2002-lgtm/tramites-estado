@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 213-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35189
 gaceta_fecha: "2020-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35189 (2020-03-02)|La Gaceta 35189]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35189 (2020-03-02) - Donación de inmuebles al Estado +1|La Gaceta 35189]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo No. 11-2020; SECRETARÍA DE FINANZAS: Acuerdo número: 212-2020, 213-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200302-35189/download"
@@ -21,7 +21,7 @@ huella: "57339845c0f3aa2f"
 | Tipo de acto | Acuerdo |
 | Número | 213-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35189 (2020-03-02)\|La Gaceta 35189]] del 2020-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35189 (2020-03-02) - Donación de inmuebles al Estado +1\|La Gaceta 35189]] del 2020-03-02 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 11-2020; SECRETARÍA DE FINANZAS: Acuerdo número: 212-2020, 213-2020 |
 

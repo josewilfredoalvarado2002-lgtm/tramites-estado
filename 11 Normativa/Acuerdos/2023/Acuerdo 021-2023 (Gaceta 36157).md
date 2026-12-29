@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 021-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36157
 gaceta_fecha: "2023-02-16"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36157 (2023-02-16)|La Gaceta 36157]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36157 (2023-02-16) - Licencia de importación de arroz +1|La Gaceta 36157]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo Ministerial No. 020-2023,Acuerdo Ministerial No. 021-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230216-36157/download"
@@ -21,7 +21,7 @@ huella: "f9d8faaaf2298fb4"
 | Tipo de acto | Acuerdo |
 | Número | 021-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36157 (2023-02-16)\|La Gaceta 36157]] del 2023-02-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36157 (2023-02-16) - Licencia de importación de arroz +1\|La Gaceta 36157]] del 2023-02-16 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 020-2023,Acuerdo Ministerial No. 021-2023 |
 

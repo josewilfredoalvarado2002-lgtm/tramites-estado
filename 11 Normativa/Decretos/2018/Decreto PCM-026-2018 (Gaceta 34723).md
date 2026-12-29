@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-026-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34723
 gaceta_fecha: "2018-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34723 (2018-08-20)|La Gaceta 34723]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34723 (2018-08-20) - Comisión Transformación Sistema de Salud +4|La Gaceta 34723]]"
 paginas: "A. 29 - 32"
 sumario: "Acuerdos Nos. 418-2017, 419-2017, 420-2017 y 423-2017.PODER EJECUTIVO: Decreto Ejecutivo número PCM-026-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180820-34723/download"
@@ -21,7 +21,7 @@ huella: "ba189bda441bcaa8"
 | Tipo de acto | Decreto |
 | Número | PCM-026-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34723 (2018-08-20)\|La Gaceta 34723]] del 2018-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34723 (2018-08-20) - Comisión Transformación Sistema de Salud +4\|La Gaceta 34723]] del 2018-08-20 |
 | Páginas | A. 29 - 32 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 418-2017, 419-2017, 420-2017 y 423-2017.PODER EJECUTIVO: Decreto Ejecutivo número PCM-026-2018 |
 

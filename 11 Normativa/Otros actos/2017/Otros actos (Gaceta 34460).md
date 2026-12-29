@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo 011-2017.; Acuerdo s.
 emisor: "SECRETARÍA DE SEGURIDAD"
 gaceta_numero: 34460
 gaceta_fecha: "2017-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34460 (2017-10-06)|La Gaceta 34460]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34460 (2017-10-06) - Contratación directa, reunión MISPA-VI|La Gaceta 34460]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo 011-2017.; Acuerdo s.d.n.no. 008-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171006-34460/download"
@@ -21,7 +21,7 @@ huella: "9e83e5a4d3ffe241"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE SEGURIDAD |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34460 (2017-10-06)\|La Gaceta 34460]] del 2017-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34460 (2017-10-06) - Contratación directa, reunión MISPA-VI\|La Gaceta 34460]] del 2017-10-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 011-2017.; Acuerdo s.d.n.no. 008-2017. |
 

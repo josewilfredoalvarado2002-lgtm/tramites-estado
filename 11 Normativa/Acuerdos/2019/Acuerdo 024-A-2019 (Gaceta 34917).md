@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 024-A-2019"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 34917
 gaceta_fecha: "2019-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34917 (2019-04-09)|La Gaceta 34917]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34917 (2019-04-09) - Gastos de representación 2019 (2)|La Gaceta 34917]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Ejecutivos números 024-2019, 024-A-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190409-34917/download"
@@ -21,7 +21,7 @@ huella: "53ec5fb38357d981"
 | Tipo de acto | Acuerdo |
 | Número | 024-A-2019 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34917 (2019-04-09)\|La Gaceta 34917]] del 2019-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34917 (2019-04-09) - Gastos de representación 2019 (2)\|La Gaceta 34917]] del 2019-04-09 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 024-2019, 024-A-2019 |
 

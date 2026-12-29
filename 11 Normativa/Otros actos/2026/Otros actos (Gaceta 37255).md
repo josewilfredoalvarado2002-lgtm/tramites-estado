@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Reglamento Interno de Trabajo"
 emisor: "COMISIÓN PARA LA DEFENSA Y PROMOCIÓN DE LA COMPETENCIA (CDPC)"
 gaceta_numero: 37255
 gaceta_fecha: "2026-09-25"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37255 (2026-09-25)|La Gaceta 37255]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37255 (2026-09-25) - Reforma Reglamento Interno de la CDPC|La Gaceta 37255]]"
 paginas: "A. 1 - 52"
 sumario: "Reglamento Interno de Trabajo"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260925-37255/download"
@@ -21,7 +21,7 @@ huella: "7ac35ed8f4fd954e"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMISIÓN PARA LA DEFENSA Y PROMOCIÓN DE LA COMPETENCIA (CDPC) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37255 (2026-09-25)\|La Gaceta 37255]] del 2026-09-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37255 (2026-09-25) - Reforma Reglamento Interno de la CDPC\|La Gaceta 37255]] del 2026-09-25 |
 | Páginas | A. 1 - 52 |
 | Según el sumario de La Gaceta | Reglamento Interno de Trabajo |
 

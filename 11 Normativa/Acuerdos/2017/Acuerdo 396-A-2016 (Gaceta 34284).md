@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 396-A-2016"
 emisor: "No consta en la fuente"
 gaceta_numero: 34284
 gaceta_fecha: "2017-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08)|La Gaceta 34284]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08) - Reforma Ley del Impuesto sobre Ventas +18|La Gaceta 34284]]"
 paginas: "A. 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170308-34284/download"
@@ -21,7 +21,7 @@ huella: "6085e7d09dbbb50c"
 | Tipo de acto | Acuerdo |
 | Número | 396-A-2016 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08)\|La Gaceta 34284]] del 2017-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08) - Reforma Ley del Impuesto sobre Ventas +18\|La Gaceta 34284]] del 2017-03-08 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

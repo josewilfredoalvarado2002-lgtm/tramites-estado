@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Nos.: IN005/14,NR019/14 y NR020/14."
 emisor: "COMISIÓN NACIONAL DE TELECOMUNICACIONESRESOLUCIONES"
 gaceta_numero: 33521
 gaceta_fecha: "2014-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33521 (2014-09-02)|La Gaceta 33521]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33521 (2014-09-02) - Delegación en la CONATEL|La Gaceta 33521]]"
 paginas: "A. 1 - 8"
 sumario: "Nos.: IN005/14,NR019/14 y NR020/14."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140902-33521/download"
@@ -21,7 +21,7 @@ huella: "882cf42f43138f69"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMISIÓN NACIONAL DE TELECOMUNICACIONESRESOLUCIONES |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33521 (2014-09-02)\|La Gaceta 33521]] del 2014-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33521 (2014-09-02) - Delegación en la CONATEL\|La Gaceta 33521]] del 2014-09-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Nos.: IN005/14,NR019/14 y NR020/14. |
 

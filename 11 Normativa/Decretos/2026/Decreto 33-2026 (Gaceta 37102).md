@@ -6,7 +6,7 @@ titulo: "DECRETO No. 33-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37102
 gaceta_fecha: "2026-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37102 (2026-03-24)|La Gaceta 37102]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37102 (2026-03-24) - Convenio de Crédito con España, ICO|La Gaceta 37102]]"
 paginas: "A. 1 - 52"
 sumario: "Decreto No. 33-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260324-37102/download"
@@ -21,7 +21,7 @@ huella: "13dd48d8e004ec14"
 | Tipo de acto | Decreto |
 | Número | 33-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37102 (2026-03-24)\|La Gaceta 37102]] del 2026-03-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37102 (2026-03-24) - Convenio de Crédito con España, ICO\|La Gaceta 37102]] del 2026-03-24 |
 | Páginas | A. 1 - 52 |
 | Según el sumario de La Gaceta | Decreto No. 33-2026 |
 

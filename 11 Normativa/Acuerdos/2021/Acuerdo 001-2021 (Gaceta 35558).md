@@ -6,7 +6,7 @@ titulo: "ACUERDO CONAPROFOR 001-2021"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF"
 gaceta_numero: 35558
 gaceta_fecha: "2021-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35558 (2021-03-29)|La Gaceta 35558]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35558 (2021-03-29) - Zonas de riesgo por plaga forestal +1|La Gaceta 35558]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Conaprofor 001-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210329-35558/download"
@@ -21,7 +21,7 @@ huella: "7cd2d7be4bf5a195"
 | Tipo de acto | Acuerdo |
 | Número | 001-2021 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35558 (2021-03-29)\|La Gaceta 35558]] del 2021-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35558 (2021-03-29) - Zonas de riesgo por plaga forestal +1\|La Gaceta 35558]] del 2021-03-29 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Conaprofor 001-2021 |
 

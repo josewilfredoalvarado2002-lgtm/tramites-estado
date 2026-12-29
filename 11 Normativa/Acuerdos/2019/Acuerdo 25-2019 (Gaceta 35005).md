@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 25-2019"
 emisor: "Presidencia"
 gaceta_numero: 35005
 gaceta_fecha: "2019-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35005 (2019-07-25)|La Gaceta 35005]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35005 (2019-07-25) - Condecoración a la UPNFM +4|La Gaceta 35005]]"
 paginas: "A. 12 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190725-35005/download"
@@ -21,7 +21,7 @@ huella: "aad1cee53f6a533e"
 | Tipo de acto | Acuerdo |
 | Número | 25-2019 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35005 (2019-07-25)\|La Gaceta 35005]] del 2019-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35005 (2019-07-25) - Condecoración a la UPNFM +4\|La Gaceta 35005]] del 2019-07-25 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

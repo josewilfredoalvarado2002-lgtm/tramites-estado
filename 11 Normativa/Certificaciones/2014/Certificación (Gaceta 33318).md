@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33318
 gaceta_fecha: "2014-01-02"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33318 (2014-01-02)|La Gaceta 33318]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33318 (2014-01-02) - Personalidad agua Brisas de La Candelaria|La Gaceta 33318]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140102-33318/download"
@@ -21,7 +21,7 @@ huella: "16680c0f28682940"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33318 (2014-01-02)\|La Gaceta 33318]] del 2014-01-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33318 (2014-01-02) - Personalidad agua Brisas de La Candelaria\|La Gaceta 33318]] del 2014-01-02 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación. |
 

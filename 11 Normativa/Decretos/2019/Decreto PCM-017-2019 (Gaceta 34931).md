@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO No. PCM-017-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34931
 gaceta_fecha: "2019-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29)|La Gaceta 34931]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29) - Reglamento Especial de Minería Artesanal +6|La Gaceta 34931]]"
 paginas: "A. 34 - 102"
 sumario: "Decreto Ejecutivo número PCM-017-2019 Marco Macro Fiscal de Mediano Plazo (MMFMP) 2020-2023Decreto Ejecutivo número PCM-018-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190429-34931/download"
@@ -21,7 +21,7 @@ huella: "70dbc41ccc2ba908"
 | Tipo de acto | Decreto |
 | Número | PCM-017-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29)\|La Gaceta 34931]] del 2019-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29) - Reglamento Especial de Minería Artesanal +6\|La Gaceta 34931]] del 2019-04-29 |
 | Páginas | A. 34 - 102 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-017-2019 Marco Macro Fiscal de Mediano Plazo (MMFMP) 2020-2023Decreto Ejecutivo número PCM-018-2019 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 212-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33278
 gaceta_fecha: "2013-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33278 (2013-11-14)|La Gaceta 33278]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33278 (2013-11-14) - Traspaso de terreno por Finanzas|La Gaceta 33278]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO212-2013 Decreta: Autorizar a la Secretaría de Estadoen el Despacho de Finanzas, a través de la Procuraduría General de la República, paraque suscriba Escritura de Traspaso de Dominio del Terreno, con Código CatastralNo. 12-29-03, localizado en el Barrio Mejía, de la ciudad de La Ceiba, departamento deAtlántida."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131114-33278/download"
@@ -21,7 +21,7 @@ huella: "0fb3e97b3c9e6201"
 | Tipo de acto | Decreto |
 | Número | 212-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33278 (2013-11-14)\|La Gaceta 33278]] del 2013-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33278 (2013-11-14) - Traspaso de terreno por Finanzas\|La Gaceta 33278]] del 2013-11-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO212-2013 Decreta: Autorizar a la Secretaría de Estadoen el Despacho de Finanzas, a través de la Procuraduría General de la República, paraque suscriba Escritura de Traspaso de Dominio del Terreno, con Código CatastralNo. 12-29-03, localizado en el Barrio Mejía, de la ciudad de La Ceiba, departamento deAtlántida. |
 

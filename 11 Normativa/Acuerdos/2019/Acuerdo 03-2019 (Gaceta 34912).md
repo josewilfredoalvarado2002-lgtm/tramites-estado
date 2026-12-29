@@ -6,7 +6,7 @@ titulo: "ACUERDO No.03/2019.- Sesión No.3773 del 21 de marzo de"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 34912
 gaceta_fecha: "2019-04-03"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34912 (2019-04-03)|La Gaceta 34912]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34912 (2019-04-03) - Reforma Reglamento del Mercado de Divisas|La Gaceta 34912]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 03/2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190403-34912/download"
@@ -21,7 +21,7 @@ huella: "1644617bd50d497c"
 | Tipo de acto | Acuerdo |
 | Número | 03/2019 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34912 (2019-04-03)\|La Gaceta 34912]] del 2019-04-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34912 (2019-04-03) - Reforma Reglamento del Mercado de Divisas\|La Gaceta 34912]] del 2019-04-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 03/2019 |
 

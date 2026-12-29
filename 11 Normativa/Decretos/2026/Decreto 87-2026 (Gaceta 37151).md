@@ -6,7 +6,7 @@ titulo: "DECRETO No. 87-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37151
 gaceta_fecha: "2026-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37151 (2026-05-26)|La Gaceta 37151]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37151 (2026-05-26) - Ratificación Decreto PCM 18-2023|La Gaceta 37151]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 87-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260526-37151/download"
@@ -21,7 +21,7 @@ huella: "3882c0b371613654"
 | Tipo de acto | Decreto |
 | Número | 87-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37151 (2026-05-26)\|La Gaceta 37151]] del 2026-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37151 (2026-05-26) - Ratificación Decreto PCM 18-2023\|La Gaceta 37151]] del 2026-05-26 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 87-2026 |
 

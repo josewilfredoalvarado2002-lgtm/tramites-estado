@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: PODER LEGISLATIVO COMUNICADO,; Informe 
 emisor: "No consta en la fuente"
 gaceta_numero: 36137
 gaceta_fecha: "2023-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36137 (2023-01-24)|La Gaceta 36137]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36137 (2023-01-24) - Informe Junta Nominadora, Magistrados CSJ|La Gaceta 36137]]"
 paginas: "A. 1 - 68"
 sumario: "PODER LEGISLATIVO COMUNICADO,; Informe Final Junta Nominadora para la proposición de Selección para candidatos a Magistrados de la Corte Suprema de Justicia 2023-2030"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230124-36137/download"
@@ -21,7 +21,7 @@ huella: "d61335f19cc688d4"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36137 (2023-01-24)\|La Gaceta 36137]] del 2023-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36137 (2023-01-24) - Informe Junta Nominadora, Magistrados CSJ\|La Gaceta 36137]] del 2023-01-24 |
 | Páginas | A. 1 - 68 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO COMUNICADO,; Informe Final Junta Nominadora para la proposición de Selección para candidatos a Magistrados de la Corte Suprema de Justicia 2023-2030 |
 

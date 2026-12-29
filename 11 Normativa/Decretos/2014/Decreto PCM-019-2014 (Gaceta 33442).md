@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-019-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33442
 gaceta_fecha: "2014-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33442 (2014-06-02)|La Gaceta 33442]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33442 (2014-06-02) - Alfabetización de alto interés nacional +1|La Gaceta 33442]]"
 paginas: "A. 5 - 8"
 sumario: "Decretos Ejecutivos Nos. PCM-015-2014 y PCM-019-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140602-33442/download"
@@ -21,7 +21,7 @@ huella: "3132ec0d6a4dcae1"
 | Tipo de acto | Decreto |
 | Número | PCM-019-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33442 (2014-06-02)\|La Gaceta 33442]] del 2014-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33442 (2014-06-02) - Alfabetización de alto interés nacional +1\|La Gaceta 33442]] del 2014-06-02 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos. PCM-015-2014 y PCM-019-2014 |
 

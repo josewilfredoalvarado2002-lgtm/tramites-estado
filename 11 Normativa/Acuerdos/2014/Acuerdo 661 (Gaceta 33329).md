@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 661"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33329
 gaceta_fecha: "2014-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33329 (2014-01-15)|La Gaceta 33329]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33329 (2014-01-15) - Exoneración de deuda con el SANAA +3|La Gaceta 33329]]"
 paginas: "A. 3"
 sumario: "Acuerdo Número 661."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140115-33329/download"
@@ -21,7 +21,7 @@ huella: "b946b6c8b0c661cf"
 | Tipo de acto | Acuerdo |
 | Número | 661 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33329 (2014-01-15)\|La Gaceta 33329]] del 2014-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33329 (2014-01-15) - Exoneración de deuda con el SANAA +3\|La Gaceta 33329]] del 2014-01-15 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo Número 661. |
 

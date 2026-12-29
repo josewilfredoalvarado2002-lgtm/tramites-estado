@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 001-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36755
 gaceta_fecha: "2025-02-01"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36755 (2025-02-01)|La Gaceta 36755]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36755 (2025-02-01) - Reforma Acuerdo 972-2010, granos básicos +3|La Gaceta 36755]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo Ejecutivo No. 001-2024,Acuerdos Ministeriales Nos. 001-2025, 002-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250201-36755/download"
@@ -21,7 +21,7 @@ huella: "c67853b5d5decc33"
 | Tipo de acto | Acuerdo |
 | Número | 001-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36755 (2025-02-01)\|La Gaceta 36755]] del 2025-02-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36755 (2025-02-01) - Reforma Acuerdo 972-2010, granos básicos +3\|La Gaceta 36755]] del 2025-02-01 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 001-2024,Acuerdos Ministeriales Nos. 001-2025, 002-2025 |
 

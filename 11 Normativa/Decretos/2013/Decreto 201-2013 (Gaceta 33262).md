@@ -6,7 +6,7 @@ titulo: "DECRETO No. 201-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33262
 gaceta_fecha: "2013-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33262 (2013-10-26)|La Gaceta 33262]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33262 (2013-10-26) - Acuerdo de Agencia Banco Mellon|La Gaceta 33262]]"
 paginas: "A. 1 - 80"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131026-33262/download"
@@ -21,7 +21,7 @@ huella: "aa808e8fea73fcee"
 | Tipo de acto | Decreto |
 | Número | 201-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33262 (2013-10-26)\|La Gaceta 33262]] del 2013-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33262 (2013-10-26) - Acuerdo de Agencia Banco Mellon\|La Gaceta 33262]] del 2013-10-26 |
 | Páginas | A. 1 - 80 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

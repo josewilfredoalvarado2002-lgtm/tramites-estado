@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-001-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33076
 gaceta_fecha: "2013-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33076 (2013-03-15)|La Gaceta 33076]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33076 (2013-03-15) - Año de la Prevención de la Violencia 2013 +1|La Gaceta 33076]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130315-33076/download"
@@ -21,7 +21,7 @@ huella: "31de766eae837913"
 | Tipo de acto | Decreto |
 | Número | PCM-001-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33076 (2013-03-15)\|La Gaceta 33076]] del 2013-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33076 (2013-03-15) - Año de la Prevención de la Violencia 2013 +1\|La Gaceta 33076]] del 2013-03-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

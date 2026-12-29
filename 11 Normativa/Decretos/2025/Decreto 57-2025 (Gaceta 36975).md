@@ -6,7 +6,7 @@ titulo: "DECRETO No. 57-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36975
 gaceta_fecha: "2025-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36975 (2025-10-24)|La Gaceta 36975]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36975 (2025-10-24) - Día Nacional Contra la Trata de Personas +1|La Gaceta 36975]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 57-2025; SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 105-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251024-36975/download"
@@ -21,7 +21,7 @@ huella: "0257f4abe36c603f"
 | Tipo de acto | Decreto |
 | Número | 57-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36975 (2025-10-24)\|La Gaceta 36975]] del 2025-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36975 (2025-10-24) - Día Nacional Contra la Trata de Personas +1\|La Gaceta 36975]] del 2025-10-24 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 57-2025; SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 105-2025 |
 

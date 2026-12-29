@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 377-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36988
 gaceta_fecha: "2025-11-08"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36988 (2025-11-08)|La Gaceta 36988]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36988 (2025-11-08) - Modificación de delegación, Exoneraciones +4|La Gaceta 36988]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Número 377-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251108-36988/download"
@@ -21,7 +21,7 @@ huella: "c6d00ff1bf272bc7"
 | Tipo de acto | Acuerdo |
 | Número | 377-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36988 (2025-11-08)\|La Gaceta 36988]] del 2025-11-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36988 (2025-11-08) - Modificación de delegación, Exoneraciones +4\|La Gaceta 36988]] del 2025-11-08 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Número 377-2025 |
 

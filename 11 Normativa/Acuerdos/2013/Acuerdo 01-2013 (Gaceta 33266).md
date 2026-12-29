@@ -6,7 +6,7 @@ titulo: "ACUERDO CONAMARH Nº. 01-2013"
 emisor: "Administración Marítima de Honduras (CONAMARH)"
 gaceta_numero: 33266
 gaceta_fecha: "2013-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33266 (2013-10-31)|La Gaceta 33266]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33266 (2013-10-31) - Renovación de arrendamiento, El Gorrión +1|La Gaceta 33266]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo CONAMARH No. 01-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131031-33266/download"
@@ -21,7 +21,7 @@ huella: "ecda4ccf3f0a46a6"
 | Tipo de acto | Acuerdo |
 | Número | 01-2013 |
 | Emisor | Administración Marítima de Honduras (CONAMARH) |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33266 (2013-10-31)\|La Gaceta 33266]] del 2013-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33266 (2013-10-31) - Renovación de arrendamiento, El Gorrión +1\|La Gaceta 33266]] del 2013-10-31 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo CONAMARH No. 01-2013 |
 

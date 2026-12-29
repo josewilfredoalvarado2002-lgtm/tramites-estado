@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 053-2026"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 37191
 gaceta_fecha: "2026-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37191 (2026-07-11)|La Gaceta 37191]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37191 (2026-07-11) - Adenda 1 Contrato SG-010, INP +3|La Gaceta 37191]]"
 paginas: "A. 24 - 28"
 sumario: "Acuerdos Ministeriales No. 048-2026, 053-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260711-37191/download"
@@ -21,7 +21,7 @@ huella: "b0175c05915efb58"
 | Tipo de acto | Acuerdo |
 | Número | 053-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37191 (2026-07-11)\|La Gaceta 37191]] del 2026-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37191 (2026-07-11) - Adenda 1 Contrato SG-010, INP +3\|La Gaceta 37191]] del 2026-07-11 |
 | Páginas | A. 24 - 28 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales No. 048-2026, 053-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0593-SE-2019"
 emisor: "Secretaría de Educación"
 gaceta_numero: 35032
 gaceta_fecha: "2019-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35032 (2019-08-26)|La Gaceta 35032]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35032 (2019-08-26) - Presupuesto 2019 de MiAmbiente +10|La Gaceta 35032]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdo No. 0593-SE-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190826-35032/download"
@@ -21,7 +21,7 @@ huella: "be5ed7d4a92c65f6"
 | Tipo de acto | Acuerdo |
 | Número | 0593-SE-2019 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35032 (2019-08-26)\|La Gaceta 35032]] del 2019-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35032 (2019-08-26) - Presupuesto 2019 de MiAmbiente +10\|La Gaceta 35032]] del 2019-08-26 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 0593-SE-2019 |
 

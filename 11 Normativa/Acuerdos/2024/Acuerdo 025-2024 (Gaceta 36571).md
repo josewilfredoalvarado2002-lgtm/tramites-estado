@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 025-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36571
 gaceta_fecha: "2024-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36571 (2024-06-27)|La Gaceta 36571]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36571 (2024-06-27) - Oficina Regional del Valle de Aguán +2|La Gaceta 36571]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdos Nos. 023-2024, 024-2024,025-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240627-36571/download"
@@ -21,7 +21,7 @@ huella: "29f9576ee1f82a6a"
 | Tipo de acto | Acuerdo |
 | Número | 025-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36571 (2024-06-27)\|La Gaceta 36571]] del 2024-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36571 (2024-06-27) - Oficina Regional del Valle de Aguán +2\|La Gaceta 36571]] del 2024-06-27 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 023-2024, 024-2024,025-2024 |
 

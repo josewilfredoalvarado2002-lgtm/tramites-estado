@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 069-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35134
 gaceta_fecha: "2019-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27)|La Gaceta 35134]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27) - Gastos de representación 2019 +4|La Gaceta 35134]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos números 068-2019, 069-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191227-35134/download"
@@ -21,7 +21,7 @@ huella: "46012fc981473eec"
 | Tipo de acto | Acuerdo |
 | Número | 069-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27)\|La Gaceta 35134]] del 2019-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27) - Gastos de representación 2019 +4\|La Gaceta 35134]] del 2019-12-27 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 068-2019, 069-2019 |
 

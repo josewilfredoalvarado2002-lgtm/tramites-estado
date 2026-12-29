@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 111-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35752
 gaceta_fecha: "2021-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35752 (2021-10-22)|La Gaceta 35752]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35752 (2021-10-22) - Reforma Ley Marco de Vivienda +4|La Gaceta 35752]]"
 paginas: "A. 6"
 sumario: "Acuerdos Nos. 109-2021, 110-2021, 111-2021, 112-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211022-35752/download"
@@ -21,7 +21,7 @@ huella: "c19e2575195ccc29"
 | Tipo de acto | Acuerdo |
 | Número | 111-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35752 (2021-10-22)\|La Gaceta 35752]] del 2021-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35752 (2021-10-22) - Reforma Ley Marco de Vivienda +4\|La Gaceta 35752]] del 2021-10-22 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 109-2021, 110-2021, 111-2021, 112-2021 |
 

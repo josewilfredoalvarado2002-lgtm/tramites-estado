@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 101-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35294
 gaceta_fecha: "2020-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35294 (2020-06-25)|La Gaceta 35294]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35294 (2020-06-25) - Precios máximos de la canasta básica +1|La Gaceta 35294]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdos Ministeriales Nos. 097-2020,101-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200625-35294/download"
@@ -21,7 +21,7 @@ huella: "17ad2d6e1248a3f5"
 | Tipo de acto | Acuerdo |
 | Número | 101-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35294 (2020-06-25)\|La Gaceta 35294]] del 2020-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35294 (2020-06-25) - Precios máximos de la canasta básica +1\|La Gaceta 35294]] del 2020-06-25 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 097-2020,101-2020 |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerda: Reglamento de Personal para lo
 emisor: "FUERZAS ARMADAS DE HONDURAS"
 gaceta_numero: 33056
 gaceta_fecha: "2013-02-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33056 (2013-02-20)|La Gaceta 33056]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33056 (2013-02-20) - Reglamento de Personal de Fuerzas Armadas|La Gaceta 33056]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerda: Reglamento de Personal para los Miembros de las Fuerzas Armadas de Honduras,2012.; Otros; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130220-33056/download"
@@ -21,7 +21,7 @@ huella: "25f1bfdd7efc5a7c"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | FUERZAS ARMADAS DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33056 (2013-02-20)\|La Gaceta 33056]] del 2013-02-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33056 (2013-02-20) - Reglamento de Personal de Fuerzas Armadas\|La Gaceta 33056]] del 2013-02-20 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerda: Reglamento de Personal para los Miembros de las Fuerzas Armadas de Honduras,2012.; Otros; AVANCE |
 

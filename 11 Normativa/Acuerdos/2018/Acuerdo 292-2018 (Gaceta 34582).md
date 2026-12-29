@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 292-2018"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34582
 gaceta_fecha: "2018-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34582 (2018-03-02)|La Gaceta 34582]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34582 (2018-03-02) - Nombramiento de integrantes, agua potable +1|La Gaceta 34582]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo No. 292-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180302-34582/download"
@@ -21,7 +21,7 @@ huella: "1eaef3a4bfbe8b35"
 | Tipo de acto | Acuerdo |
 | Número | 292-2018 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34582 (2018-03-02)\|La Gaceta 34582]] del 2018-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34582 (2018-03-02) - Nombramiento de integrantes, agua potable +1\|La Gaceta 34582]] del 2018-03-02 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 292-2018 |
 

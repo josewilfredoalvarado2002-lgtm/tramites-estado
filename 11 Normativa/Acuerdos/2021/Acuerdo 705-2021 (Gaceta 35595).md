@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 705-2021"
 emisor: "SECRETARÍA DE RECURSOS NATURALES Y AMBIENTE"
 gaceta_numero: 35595
 gaceta_fecha: "2021-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35595 (2021-05-10)|La Gaceta 35595]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35595 (2021-05-10) - Tabla de Categorización Ambiental|La Gaceta 35595]]"
 paginas: "A. 1 - 88"
 sumario: "Acuerdo Ministerial No. 705-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210510-35595/download"
@@ -21,7 +21,7 @@ huella: "b827bf9836a96179"
 | Tipo de acto | Acuerdo |
 | Número | 705-2021 |
 | Emisor | SECRETARÍA DE RECURSOS NATURALES Y AMBIENTE |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35595 (2021-05-10)\|La Gaceta 35595]] del 2021-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35595 (2021-05-10) - Tabla de Categorización Ambiental\|La Gaceta 35595]] del 2021-05-10 |
 | Páginas | A. 1 - 88 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 705-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 024-2019"
 emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 34907
 gaceta_fecha: "2019-03-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34907 (2019-03-28)|La Gaceta 34907]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34907 (2019-03-28) - Prórroga Reglamento Transitorio de ARSA +5|La Gaceta 34907]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo N. 024-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190328-34907/download"
@@ -21,7 +21,7 @@ huella: "d1d876de7df2a44e"
 | Tipo de acto | Acuerdo |
 | Número | 024-2019 |
 | Emisor | Agencia de Regulación Sanitaria (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34907 (2019-03-28)\|La Gaceta 34907]] del 2019-03-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34907 (2019-03-28) - Prórroga Reglamento Transitorio de ARSA +5\|La Gaceta 34907]] del 2019-03-28 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo N. 024-2019 |
 

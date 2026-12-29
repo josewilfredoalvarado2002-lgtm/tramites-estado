@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 082-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36340
 gaceta_fecha: "2023-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36340 (2023-09-22)|La Gaceta 36340]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36340 (2023-09-22) - Protocolo de Pepino de Mar +4|La Gaceta 36340]]"
 paginas: "A. 24 - 28"
 sumario: "Acuerdo Ministerial Número 082-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230922-36340/download"
@@ -21,7 +21,7 @@ huella: "973e9af3b5406049"
 | Tipo de acto | Acuerdo |
 | Número | 082-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36340 (2023-09-22)\|La Gaceta 36340]] del 2023-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36340 (2023-09-22) - Protocolo de Pepino de Mar +4\|La Gaceta 36340]] del 2023-09-22 |
 | Páginas | A. 24 - 28 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial Número 082-2023 |
 

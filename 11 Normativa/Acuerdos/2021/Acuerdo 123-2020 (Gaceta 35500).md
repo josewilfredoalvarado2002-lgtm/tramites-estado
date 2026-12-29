@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 123-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35500
 gaceta_fecha: "2021-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35500 (2021-01-28)|La Gaceta 35500]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35500 (2021-01-28) - Interés Nacional, Terminal de Omoa +3|La Gaceta 35500]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. 123-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210128-35500/download"
@@ -21,7 +21,7 @@ huella: "22a3858d61670995"
 | Tipo de acto | Acuerdo |
 | Número | 123-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35500 (2021-01-28)\|La Gaceta 35500]] del 2021-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35500 (2021-01-28) - Interés Nacional, Terminal de Omoa +3\|La Gaceta 35500]] del 2021-01-28 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 123-2020 |
 

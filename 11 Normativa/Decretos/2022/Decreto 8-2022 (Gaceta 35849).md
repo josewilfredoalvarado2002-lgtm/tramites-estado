@@ -6,7 +6,7 @@ titulo: "DECRETO No. 8-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35849
 gaceta_fecha: "2022-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35849 (2022-02-15)|La Gaceta 35849]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35849 (2022-02-15) - Emergencia Fiscal y Financiera +1|La Gaceta 35849]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto No. 8-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220215-35849/download"
@@ -21,7 +21,7 @@ huella: "a8035fe57ae1ae51"
 | Tipo de acto | Decreto |
 | Número | 8-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35849 (2022-02-15)\|La Gaceta 35849]] del 2022-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35849 (2022-02-15) - Emergencia Fiscal y Financiera +1\|La Gaceta 35849]] del 2022-02-15 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 8-2022 |
 

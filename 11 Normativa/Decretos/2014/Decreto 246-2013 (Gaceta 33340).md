@@ -6,7 +6,7 @@ titulo: "DECRETO No. 246-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33340
 gaceta_fecha: "2014-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33340 (2014-01-28)|La Gaceta 33340]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33340 (2014-01-28) - Convenio de Financiación I-899-HN del FIDA|La Gaceta 33340]]"
 paginas: "A. 1 - 32"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140128-33340/download"
@@ -21,7 +21,7 @@ huella: "3761c72d925fea2d"
 | Tipo de acto | Decreto |
 | Número | 246-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33340 (2014-01-28)\|La Gaceta 33340]] del 2014-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33340 (2014-01-28) - Convenio de Financiación I-899-HN del FIDA\|La Gaceta 33340]] del 2014-01-28 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

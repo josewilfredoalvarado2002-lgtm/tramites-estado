@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 005-2014"
 emisor: "Instituto Nacional de Silvestre"
 gaceta_numero: 33406
 gaceta_fecha: "2014-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33406 (2014-04-16)|La Gaceta 33406]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33406 (2014-04-16) - Precios de combustibles, vigencia semanal +2|La Gaceta 33406]]"
 paginas: "A. 4"
 sumario: "Acuerdo No.: 005-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140416-33406/download"
@@ -21,7 +21,7 @@ huella: "50ee25da4f1988de"
 | Tipo de acto | Acuerdo |
 | Número | 005-2014 |
 | Emisor | Instituto Nacional de Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33406 (2014-04-16)\|La Gaceta 33406]] del 2014-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33406 (2014-04-16) - Precios de combustibles, vigencia semanal +2\|La Gaceta 33406]] del 2014-04-16 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No.: 005-2014. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 45-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34396
 gaceta_fecha: "2017-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34396 (2017-07-21)|La Gaceta 34396]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34396 (2017-07-21) - Reforma Presupuesto General 2017 +2|La Gaceta 34396]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo No. 182-2017; PODER LEGISLATIVO: Decretos Nos. 35-2017 y 45-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170721-34396/download"
@@ -21,7 +21,7 @@ huella: "63c40816999cb2db"
 | Tipo de acto | Decreto |
 | Número | 45-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34396 (2017-07-21)\|La Gaceta 34396]] del 2017-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34396 (2017-07-21) - Reforma Presupuesto General 2017 +2\|La Gaceta 34396]] del 2017-07-21 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 182-2017; PODER LEGISLATIVO: Decretos Nos. 35-2017 y 45-2017 |
 

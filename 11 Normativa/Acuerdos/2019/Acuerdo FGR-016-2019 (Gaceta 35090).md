@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-016-2019"
 emisor: "Ministerio Público República de Honduras Fiscalía General de la República"
 gaceta_numero: 35090
 gaceta_fecha: "2019-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35090 (2019-11-05)|La Gaceta 35090]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35090 (2019-11-05) - Licitación privada de Ciudad Mujer +2|La Gaceta 35090]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo No. FGR-016-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191105-35090/download"
@@ -21,7 +21,7 @@ huella: "6bd7f8e8cc8a74d2"
 | Tipo de acto | Acuerdo |
 | Número | FGR-016-2019 |
 | Emisor | Ministerio Público República de Honduras Fiscalía General de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35090 (2019-11-05)\|La Gaceta 35090]] del 2019-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35090 (2019-11-05) - Licitación privada de Ciudad Mujer +2\|La Gaceta 35090]] del 2019-11-05 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-016-2019 |
 

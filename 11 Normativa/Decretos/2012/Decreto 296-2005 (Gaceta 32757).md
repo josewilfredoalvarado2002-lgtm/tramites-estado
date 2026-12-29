@@ -6,7 +6,7 @@ titulo: "DECRETO No. 296-2005"
 emisor: "Poder Legislativo"
 gaceta_numero: 32757
 gaceta_fecha: "2012-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32757 (2012-02-25)|La Gaceta 32757]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32757 (2012-02-25) - Contrato de auditoría de préstamo BID +4|La Gaceta 32757]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 296-2005."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120225-32758/download"
@@ -21,7 +21,7 @@ huella: "49d56c9706daaaca"
 | Tipo de acto | Decreto |
 | Número | 296-2005 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32757 (2012-02-25)\|La Gaceta 32757]] del 2012-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32757 (2012-02-25) - Contrato de auditoría de préstamo BID +4\|La Gaceta 32757]] del 2012-02-25 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 296-2005. |
 

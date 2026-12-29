@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 00410"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34187
 gaceta_fecha: "2016-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34187 (2016-11-15)|La Gaceta 34187]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34187 (2016-11-15) - Reforma Ley Fortalecimiento Ingresos +3|La Gaceta 34187]]"
 paginas: "A. 4 - 8"
 sumario: "Decreto No. 134-2016; SECRETARÍA DE FINANZAS: Acuerdo No. 469, 472,SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 00410"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161115-34187/download"
@@ -21,7 +21,7 @@ huella: "d1fd3887a99caeb5"
 | Tipo de acto | Acuerdo |
 | Número | 00410 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34187 (2016-11-15)\|La Gaceta 34187]] del 2016-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34187 (2016-11-15) - Reforma Ley Fortalecimiento Ingresos +3\|La Gaceta 34187]] del 2016-11-15 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 134-2016; SECRETARÍA DE FINANZAS: Acuerdo No. 469, 472,SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 00410 |
 

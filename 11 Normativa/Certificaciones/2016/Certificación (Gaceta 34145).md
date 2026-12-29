@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34145
 gaceta_fecha: "2016-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34145 (2016-09-23)|La Gaceta 34145]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34145 (2016-09-23) - Escritura de remedida, El Progreso +1|La Gaceta 34145]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160923-34145/download"
@@ -21,7 +21,7 @@ huella: "6c3cd1dc92764893"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34145 (2016-09-23)\|La Gaceta 34145]] del 2016-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34145 (2016-09-23) - Escritura de remedida, El Progreso +1\|La Gaceta 34145]] del 2016-09-23 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

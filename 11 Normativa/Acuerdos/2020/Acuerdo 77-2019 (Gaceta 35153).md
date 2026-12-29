@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 77-2019"
 emisor: "SECRETARÍA DE GOBERNACIÓN,JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 35153
 gaceta_fecha: "2020-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35153 (2020-01-20)|La Gaceta 35153]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35153 (2020-01-20) - Cancelación de Secretario de Estado +1|La Gaceta 35153]]"
 paginas: "A. 1"
 sumario: "Acuerdo número 77-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200120-35153/download"
@@ -21,7 +21,7 @@ huella: "77922a7d0a27e303"
 | Tipo de acto | Acuerdo |
 | Número | 77-2019 |
 | Emisor | SECRETARÍA DE GOBERNACIÓN,JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35153 (2020-01-20)\|La Gaceta 35153]] del 2020-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35153 (2020-01-20) - Cancelación de Secretario de Estado +1\|La Gaceta 35153]] del 2020-01-20 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo número 77-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-120-2023"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36569
 gaceta_fecha: "2024-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36569 (2024-06-25)|La Gaceta 36569]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36569 (2024-06-25) - Delegaciones (11)|La Gaceta 36569]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos. SEN-114-2023,SEN-120-2023, SEN-136-2023, SEN-01-2024, SEN-03-2024, SEN-17-2024, SEN-037-2024, SEN-38-2024, SEN-51-2024, SEN-54-2024, SEN-57-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240625-36569/download"
@@ -21,7 +21,7 @@ huella: "5297a97fe229a983"
 | Tipo de acto | Acuerdo |
 | Número | SEN-120-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36569 (2024-06-25)\|La Gaceta 36569]] del 2024-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36569 (2024-06-25) - Delegaciones (11)\|La Gaceta 36569]] del 2024-06-25 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SEN-114-2023,SEN-120-2023, SEN-136-2023, SEN-01-2024, SEN-03-2024, SEN-17-2024, SEN-037-2024, SEN-38-2024, SEN-51-2024, SEN-54-2024, SEN-57-2024 |
 

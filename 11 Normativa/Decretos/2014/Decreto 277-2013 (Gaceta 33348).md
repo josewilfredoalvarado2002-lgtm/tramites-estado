@@ -6,7 +6,7 @@ titulo: "DECRETO No. 277-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33348
 gaceta_fecha: "2014-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33348 (2014-02-06)|La Gaceta 33348]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33348 (2014-02-06) - Adendum No. 3 de Educación +4|La Gaceta 33348]]"
 paginas: "A. 1"
 sumario: "Decreto No. 277-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140206-33348/download"
@@ -21,7 +21,7 @@ huella: "c6124d07b06c92c3"
 | Tipo de acto | Decreto |
 | Número | 277-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33348 (2014-02-06)\|La Gaceta 33348]] del 2014-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33348 (2014-02-06) - Adendum No. 3 de Educación +4\|La Gaceta 33348]] del 2014-02-06 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Decreto No. 277-2013 |
 

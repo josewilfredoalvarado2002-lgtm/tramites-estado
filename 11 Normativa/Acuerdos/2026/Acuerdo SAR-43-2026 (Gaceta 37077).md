@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-43-2026"
 emisor: "Servicio de Administración de Rentas SAR"
 gaceta_numero: 37077
 gaceta_fecha: "2026-02-23"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37077 (2026-02-23)|La Gaceta 37077]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37077 (2026-02-23) - Descargo de créditos tributarios, SAR|La Gaceta 37077]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número SAR-43-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260223-37077/download"
@@ -21,7 +21,7 @@ huella: "edacf2000699df14"
 | Tipo de acto | Acuerdo |
 | Número | SAR-43-2026 |
 | Emisor | Servicio de Administración de Rentas SAR |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37077 (2026-02-23)\|La Gaceta 37077]] del 2026-02-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37077 (2026-02-23) - Descargo de créditos tributarios, SAR\|La Gaceta 37077]] del 2026-02-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número SAR-43-2026 |
 

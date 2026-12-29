@@ -6,7 +6,7 @@ titulo: "DECRETO No. 51-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35678
 gaceta_fecha: "2021-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35678 (2021-08-05)|La Gaceta 35678]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35678 (2021-08-05) - Reforma Decreto 32-2015, préstamo HO-P6 +3|La Gaceta 35678]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 51-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210805-35678/download"
@@ -21,7 +21,7 @@ huella: "20d32a62a52a474c"
 | Tipo de acto | Decreto |
 | Número | 51-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35678 (2021-08-05)\|La Gaceta 35678]] del 2021-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35678 (2021-08-05) - Reforma Decreto 32-2015, préstamo HO-P6 +3\|La Gaceta 35678]] del 2021-08-05 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 51-2021 |
 

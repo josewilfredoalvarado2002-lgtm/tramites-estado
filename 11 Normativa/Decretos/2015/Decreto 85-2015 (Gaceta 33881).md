@@ -6,7 +6,7 @@ titulo: "DECRETO No. 85-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33881
 gaceta_fecha: "2015-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33881 (2015-11-12)|La Gaceta 33881]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33881 (2015-11-12) - Préstamo del Banco Europeo de Inversiones +3|La Gaceta 33881]]"
 paginas: "A. 1 - 49"
 sumario: "Decretos Nos.: 85-2015 y 71-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151112-33881/download"
@@ -21,7 +21,7 @@ huella: "298bd7740b33f7b1"
 | Tipo de acto | Decreto |
 | Número | 85-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33881 (2015-11-12)\|La Gaceta 33881]] del 2015-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33881 (2015-11-12) - Préstamo del Banco Europeo de Inversiones +3\|La Gaceta 33881]] del 2015-11-12 |
 | Páginas | A. 1 - 49 |
 | Según el sumario de La Gaceta | Decretos Nos.: 85-2015 y 71-2015. |
 

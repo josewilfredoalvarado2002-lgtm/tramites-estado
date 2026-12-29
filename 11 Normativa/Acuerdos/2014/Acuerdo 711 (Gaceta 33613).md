@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 711"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33613
 gaceta_fecha: "2014-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33613 (2014-12-22)|La Gaceta 33613]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33613 (2014-12-22) - Financiamiento del BID|La Gaceta 33613]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 711."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141222-33613/download"
@@ -21,7 +21,7 @@ huella: "e1d08674487d4be6"
 | Tipo de acto | Acuerdo |
 | Número | 711 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33613 (2014-12-22)\|La Gaceta 33613]] del 2014-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33613 (2014-12-22) - Financiamiento del BID\|La Gaceta 33613]] del 2014-12-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 711. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 301-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33387
 gaceta_fecha: "2014-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33387 (2014-03-24)|La Gaceta 33387]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33387 (2014-03-24) - Contrata de aguas Cuyamel +3|La Gaceta 33387]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140324-33387/download"
@@ -21,7 +21,7 @@ huella: "c307ec0b1652c295"
 | Tipo de acto | Decreto |
 | Número | 301-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33387 (2014-03-24)\|La Gaceta 33387]] del 2014-03-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33387 (2014-03-24) - Contrata de aguas Cuyamel +3\|La Gaceta 33387]] del 2014-03-24 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0177"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34962
 gaceta_fecha: "2019-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34962 (2019-06-05)|La Gaceta 34962]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34962 (2019-06-05) - Unidad de Agricultura Familiar +6|La Gaceta 34962]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo 0177"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190605-34962/download"
@@ -21,7 +21,7 @@ huella: "c2d46326e9619b02"
 | Tipo de acto | Acuerdo |
 | Número | 0177 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34962 (2019-06-05)\|La Gaceta 34962]] del 2019-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34962 (2019-06-05) - Unidad de Agricultura Familiar +6\|La Gaceta 34962]] del 2019-06-05 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo 0177 |
 

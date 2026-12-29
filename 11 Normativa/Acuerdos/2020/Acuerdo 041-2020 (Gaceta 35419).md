@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 041-2020"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 35419
 gaceta_fecha: "2020-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35419 (2020-11-04)|La Gaceta 35419]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35419 (2020-11-04) - Protocolo de pesca de pepino de mar +2|La Gaceta 35419]]"
 paginas: "A. 8 - 20"
 sumario: "Acuerdo No. 041-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201104-35419/download"
@@ -21,7 +21,7 @@ huella: "0363caac37665a4f"
 | Tipo de acto | Acuerdo |
 | Número | 041-2020 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35419 (2020-11-04)\|La Gaceta 35419]] del 2020-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35419 (2020-11-04) - Protocolo de pesca de pepino de mar +2\|La Gaceta 35419]] del 2020-11-04 |
 | Páginas | A. 8 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 041-2020 |
 

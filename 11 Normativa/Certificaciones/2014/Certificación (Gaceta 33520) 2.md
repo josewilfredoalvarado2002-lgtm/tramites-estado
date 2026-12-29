@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 33520
 gaceta_fecha: "2014-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33520 (2014-09-01)|La Gaceta 33520]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33520 (2014-09-01) - Trabajos catastrales en siete zonas +1|La Gaceta 33520]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140901-33520/download"
@@ -21,7 +21,7 @@ huella: "e7a1748ae663006d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33520 (2014-09-01)\|La Gaceta 33520]] del 2014-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33520 (2014-09-01) - Trabajos catastrales en siete zonas +1\|La Gaceta 33520]] del 2014-09-01 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

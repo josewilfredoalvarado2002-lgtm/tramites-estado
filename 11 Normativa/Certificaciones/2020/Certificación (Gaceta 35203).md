@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 35203
 gaceta_fecha: "2020-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35203 (2020-03-18)|La Gaceta 35203]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35203 (2020-03-18) - Personalidad agua San Agustín, Yoro|La Gaceta 35203]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200318-35203/download"
@@ -21,7 +21,7 @@ huella: "39cb44b40f9afa75"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35203 (2020-03-18)\|La Gaceta 35203]] del 2020-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35203 (2020-03-18) - Personalidad agua San Agustín, Yoro\|La Gaceta 35203]] del 2020-03-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

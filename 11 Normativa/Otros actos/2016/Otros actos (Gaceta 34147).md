@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34147
 gaceta_fecha: "2016-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34147 (2016-09-26)|La Gaceta 34147]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34147 (2016-09-26) - Reglamento Interno Instituto de la Juventud +1|La Gaceta 34147]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160926-34147/download"
@@ -21,7 +21,7 @@ huella: "f0b17127c349f48f"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34147 (2016-09-26)\|La Gaceta 34147]] del 2016-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34147 (2016-09-26) - Reglamento Interno Instituto de la Juventud +1\|La Gaceta 34147]] del 2016-09-26 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

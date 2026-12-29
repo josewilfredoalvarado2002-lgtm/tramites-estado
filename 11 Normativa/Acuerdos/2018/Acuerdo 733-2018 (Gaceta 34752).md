@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 733-2018"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34752
 gaceta_fecha: "2018-09-24"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34752 (2018-09-24)|La Gaceta 34752]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34752 (2018-09-24) - Normas para el Cierre Contable 2018|La Gaceta 34752]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 733-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180924-34752/download"
@@ -21,7 +21,7 @@ huella: "896a5c5bed017911"
 | Tipo de acto | Acuerdo |
 | Número | 733-2018 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34752 (2018-09-24)\|La Gaceta 34752]] del 2018-09-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34752 (2018-09-24) - Normas para el Cierre Contable 2018\|La Gaceta 34752]] del 2018-09-24 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 733-2018 |
 

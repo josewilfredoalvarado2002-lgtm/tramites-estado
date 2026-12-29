@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL SEN-75-2019"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35140
 gaceta_fecha: "2020-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35140 (2020-01-04)|La Gaceta 35140]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35140 (2020-01-04) - Reglamento Interno de Trabajo, Energía|La Gaceta 35140]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ministerial SEN-75-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200104-35140/download"
@@ -21,7 +21,7 @@ huella: "01cab52385691f35"
 | Tipo de acto | Acuerdo |
 | Número | SEN-75-2019 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35140 (2020-01-04)\|La Gaceta 35140]] del 2020-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35140 (2020-01-04) - Reglamento Interno de Trabajo, Energía\|La Gaceta 35140]] del 2020-01-04 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial SEN-75-2019 |
 

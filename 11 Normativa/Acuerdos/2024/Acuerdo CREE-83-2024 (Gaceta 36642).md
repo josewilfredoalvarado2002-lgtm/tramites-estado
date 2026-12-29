@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-83-2024"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36642
 gaceta_fecha: "2024-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36642 (2024-09-17)|La Gaceta 36642]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36642 (2024-09-17) - Reforma Reglamento Tarifas Provisionales +1|La Gaceta 36642]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo CREE-83-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240917-36642/download"
@@ -21,7 +21,7 @@ huella: "0f08865f35854455"
 | Tipo de acto | Acuerdo |
 | Número | CREE-83-2024 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36642 (2024-09-17)\|La Gaceta 36642]] del 2024-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36642 (2024-09-17) - Reforma Reglamento Tarifas Provisionales +1\|La Gaceta 36642]] del 2024-09-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo CREE-83-2024 |
 

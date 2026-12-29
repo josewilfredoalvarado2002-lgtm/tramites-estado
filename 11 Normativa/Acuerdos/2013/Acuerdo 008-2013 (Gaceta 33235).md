@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 008-2013"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 33235
 gaceta_fecha: "2013-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33235 (2013-09-21)|La Gaceta 33235]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33235 (2013-09-21) - Reglamento de Propaganda Electoral +1|La Gaceta 33235]]"
 paginas: "A. 1 - 6"
 sumario: "TRIBUNAL SUPREMO ELECTORAL008-2013 Acuerda: Aprobar el siguiente REGLAMENTO QUE REGULA LA PROPAGANDA ELECTORAL, LASENCUESTAS, LAS REUNIONES PÚBLICAS Y MANIFESTACIONES POLÍTICAS, PARA LAS ELECCIONES GENERALES DE 2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130921-33235/download"
@@ -21,7 +21,7 @@ huella: "772a32d298d289cd"
 | Tipo de acto | Acuerdo |
 | Número | 008-2013 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33235 (2013-09-21)\|La Gaceta 33235]] del 2013-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33235 (2013-09-21) - Reglamento de Propaganda Electoral +1\|La Gaceta 33235]] del 2013-09-21 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | TRIBUNAL SUPREMO ELECTORAL008-2013 Acuerda: Aprobar el siguiente REGLAMENTO QUE REGULA LA PROPAGANDA ELECTORAL, LASENCUESTAS, LAS REUNIONES PÚBLICAS Y MANIFESTACIONES POLÍTICAS, PARA LAS ELECCIONES GENERALES DE 2013. |
 

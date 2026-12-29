@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33411
 gaceta_fecha: "2014-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33411 (2014-04-25)|La Gaceta 33411]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33411 (2014-04-25) - Reforma normas de Portabilidad Numérica +1|La Gaceta 33411]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140425-33411/download"
@@ -21,7 +21,7 @@ huella: "46fbfd1b5982db89"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33411 (2014-04-25)\|La Gaceta 33411]] del 2014-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33411 (2014-04-25) - Reforma normas de Portabilidad Numérica +1\|La Gaceta 33411]] del 2014-04-25 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

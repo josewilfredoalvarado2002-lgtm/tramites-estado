@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 468-2016"
 emisor: "Secretaría de Derechos Gobernación y Descentralización"
 gaceta_numero: 34283
 gaceta_fecha: "2017-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07)|La Gaceta 34283]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07) - Contrato 004-2013 de Agricultura +10|La Gaceta 34283]]"
 paginas: "A. 24"
 sumario: "Acuerdos Nos. 458-2016, 460-A-2016, 468-2016, 469-2016, 470-2016, 472-2016, 474-2016, 476-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170307-34283/download"
@@ -21,7 +21,7 @@ huella: "3d73d07ac265d353"
 | Tipo de acto | Acuerdo |
 | Número | 468-2016 |
 | Emisor | Secretaría de Derechos Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07)\|La Gaceta 34283]] del 2017-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34283 (2017-03-07) - Contrato 004-2013 de Agricultura +10\|La Gaceta 34283]] del 2017-03-07 |
 | Páginas | A. 24 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 458-2016, 460-A-2016, 468-2016, 469-2016, 470-2016, 472-2016, 474-2016, 476-2016 |
 

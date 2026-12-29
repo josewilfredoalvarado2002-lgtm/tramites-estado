@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 400-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37194
 gaceta_fecha: "2026-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37194 (2026-07-15)|La Gaceta 37194]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37194 (2026-07-15) - Reglamento de Posgrados y Diplomados +3|La Gaceta 37194]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo Número 400-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260715-37194/download"
@@ -21,7 +21,7 @@ huella: "34222784fbd11dc9"
 | Tipo de acto | Acuerdo |
 | Número | 400-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37194 (2026-07-15)\|La Gaceta 37194]] del 2026-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37194 (2026-07-15) - Reglamento de Posgrados y Diplomados +3\|La Gaceta 37194]] del 2026-07-15 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Número 400-2026 |
 

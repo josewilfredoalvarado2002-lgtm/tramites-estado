@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ministerial Número002-AM-SJDH-
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE JUSTICIA Y DERECHOS HUMANOS"
 gaceta_numero: 33306
 gaceta_fecha: "2013-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33306 (2013-12-17)|La Gaceta 33306]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33306 (2013-12-17) - Delegación en Recursos Humanos, licencias|La Gaceta 33306]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial Número002-AM-SJDH-2013.; Otros.; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131217-33306/download"
@@ -21,7 +21,7 @@ huella: "98cfb1d00353de92"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE JUSTICIA Y DERECHOS HUMANOS |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33306 (2013-12-17)\|La Gaceta 33306]] del 2013-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33306 (2013-12-17) - Delegación en Recursos Humanos, licencias\|La Gaceta 33306]] del 2013-12-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial Número002-AM-SJDH-2013.; Otros.; AVANCE |
 

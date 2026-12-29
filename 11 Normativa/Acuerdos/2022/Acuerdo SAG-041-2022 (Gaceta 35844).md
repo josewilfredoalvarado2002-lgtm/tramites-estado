@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-041-2022"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35844
 gaceta_fecha: "2022-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35844 (2022-02-09)|La Gaceta 35844]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35844 (2022-02-09) - Techo de importación de cebolla +1|La Gaceta 35844]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. SAG-041-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220209-35844/download"
@@ -21,7 +21,7 @@ huella: "974114d1de728b79"
 | Tipo de acto | Acuerdo |
 | Número | SAG-041-2022 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35844 (2022-02-09)\|La Gaceta 35844]] del 2022-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35844 (2022-02-09) - Techo de importación de cebolla +1\|La Gaceta 35844]] del 2022-02-09 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-041-2022 |
 

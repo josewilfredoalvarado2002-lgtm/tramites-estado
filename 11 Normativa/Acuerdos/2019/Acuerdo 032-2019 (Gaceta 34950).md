@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 032-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34950
 gaceta_fecha: "2019-05-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34950 (2019-05-22)|La Gaceta 34950]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34950 (2019-05-22) - Acuerdo de Migración, gestión de servicios +5|La Gaceta 34950]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo Ejecutivo No. 032-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190522-34950/download"
@@ -21,7 +21,7 @@ huella: "99802fdf022af792"
 | Tipo de acto | Acuerdo |
 | Número | 032-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34950 (2019-05-22)\|La Gaceta 34950]] del 2019-05-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34950 (2019-05-22) - Acuerdo de Migración, gestión de servicios +5\|La Gaceta 34950]] del 2019-05-22 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 032-2019 |
 

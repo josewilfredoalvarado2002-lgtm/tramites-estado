@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 322-2014"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33680
 gaceta_fecha: "2015-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33680 (2015-03-12)|La Gaceta 33680]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33680 (2015-03-12) - Reglamento Ley del Sistema Penitenciario +4|La Gaceta 33680]]"
 paginas: "A. 5 - 69"
 sumario: "Acuerdos Nos.: 107-2014, 240-2014,241-2014.SECRETARÍA DE COORDINACIÓN GENERAL DEL GOBIERNO.Acuerdo Ministerial SCGG-00116-2015; SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo Ejecutivo No. 322-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150312-33680/download"
@@ -21,7 +21,7 @@ huella: "f285d3ddb65a1054"
 | Tipo de acto | Acuerdo |
 | Número | 322-2014 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33680 (2015-03-12)\|La Gaceta 33680]] del 2015-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33680 (2015-03-12) - Reglamento Ley del Sistema Penitenciario +4\|La Gaceta 33680]] del 2015-03-12 |
 | Páginas | A. 5 - 69 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 107-2014, 240-2014,241-2014.SECRETARÍA DE COORDINACIÓN GENERAL DEL GOBIERNO.Acuerdo Ministerial SCGG-00116-2015; SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo Ejecutivo No. 322-2014 |
 

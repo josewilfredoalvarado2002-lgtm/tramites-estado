@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 26-2025"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36937
 gaceta_fecha: "2025-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36937 (2025-09-08)|La Gaceta 36937]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36937 (2025-09-08) - Zonas de Líneas de Transmisión|La Gaceta 36937]]"
 paginas: "A. 1 - 48"
 sumario: "Decreto Ejecutivo Número PCM 26-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250908-36937/download"
@@ -21,7 +21,7 @@ huella: "63f38cafc284c014"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36937 (2025-09-08)\|La Gaceta 36937]] del 2025-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36937 (2025-09-08) - Zonas de Líneas de Transmisión\|La Gaceta 36937]] del 2025-09-08 |
 | Páginas | A. 1 - 48 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 26-2025 |
 

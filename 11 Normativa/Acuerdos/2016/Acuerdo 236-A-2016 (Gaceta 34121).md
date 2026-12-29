@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 236-A-2016"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34121
 gaceta_fecha: "2016-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34121 (2016-08-25)|La Gaceta 34121]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34121 (2016-08-25) - Reforma Ley del Impuesto sobre Ventas +4|La Gaceta 34121]]"
 paginas: "A. 5 - 7"
 sumario: "Decreto No. 119-2016; SECRETARÍA DE FINANZAS: Acuerdo Número 236-A-2016; SECRETARÍA DE SEGURIDAD AVANCE Acuerdos Ejecutivos Nos. 001-2016, 002-2016,Decreto 009-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160825-34121/download"
@@ -21,7 +21,7 @@ huella: "e7e46abd89bda086"
 | Tipo de acto | Acuerdo |
 | Número | 236-A-2016 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34121 (2016-08-25)\|La Gaceta 34121]] del 2016-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34121 (2016-08-25) - Reforma Ley del Impuesto sobre Ventas +4\|La Gaceta 34121]] del 2016-08-25 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 119-2016; SECRETARÍA DE FINANZAS: Acuerdo Número 236-A-2016; SECRETARÍA DE SEGURIDAD AVANCE Acuerdos Ejecutivos Nos. 001-2016, 002-2016,Decreto 009-2016 |
 

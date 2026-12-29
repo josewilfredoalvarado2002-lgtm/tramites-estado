@@ -6,7 +6,7 @@ titulo: "DECRETO No. 107-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37178
 gaceta_fecha: "2026-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37178 (2026-06-26)|La Gaceta 37178]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37178 (2026-06-26) - Ley de Fortalecimiento Agroindustrial +3|La Gaceta 37178]]"
 paginas: "A. 148 - 156"
 sumario: "Decreto No. 107-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260626-37178/download"
@@ -21,7 +21,7 @@ huella: "936c650ffb32a56d"
 | Tipo de acto | Decreto |
 | Número | 107-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37178 (2026-06-26)\|La Gaceta 37178]] del 2026-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37178 (2026-06-26) - Ley de Fortalecimiento Agroindustrial +3\|La Gaceta 37178]] del 2026-06-26 |
 | Páginas | A. 148 - 156 |
 | Según el sumario de La Gaceta | Decreto No. 107-2026 |
 

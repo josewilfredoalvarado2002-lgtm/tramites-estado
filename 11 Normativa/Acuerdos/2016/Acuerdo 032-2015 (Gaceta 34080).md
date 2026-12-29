@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 032-2015"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34080
 gaceta_fecha: "2016-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34080 (2016-07-08)|La Gaceta 34080]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34080 (2016-07-08) - Contratación directa de bombas CAPRARI +4|La Gaceta 34080]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Nos. 021-2015, 024-2015, 032-2015,035-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160708-34080/download"
@@ -21,7 +21,7 @@ huella: "4d51f4c5f9241c7a"
 | Tipo de acto | Acuerdo |
 | Número | 032-2015 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34080 (2016-07-08)\|La Gaceta 34080]] del 2016-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34080 (2016-07-08) - Contratación directa de bombas CAPRARI +4\|La Gaceta 34080]] del 2016-07-08 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 021-2015, 024-2015, 032-2015,035-2015 |
 

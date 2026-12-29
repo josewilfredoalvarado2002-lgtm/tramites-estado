@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 08-2017"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 34401
 gaceta_fecha: "2017-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34401 (2017-07-27)|La Gaceta 34401]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34401 (2017-07-27) - Reglamento de Observación Electoral +3|La Gaceta 34401]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdos números 031-SP-2017, 031-A-SP2017; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF: Acuerdos Nos. 047-2017, 048-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 08-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170727-34401/download"
@@ -21,7 +21,7 @@ huella: "dd203bc2bdeb6c3c"
 | Tipo de acto | Acuerdo |
 | Número | 08-2017 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34401 (2017-07-27)\|La Gaceta 34401]] del 2017-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34401 (2017-07-27) - Reglamento de Observación Electoral +3\|La Gaceta 34401]] del 2017-07-27 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdos números 031-SP-2017, 031-A-SP2017; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF: Acuerdos Nos. 047-2017, 048-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 08-2017 |
 

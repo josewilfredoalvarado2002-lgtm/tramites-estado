@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 247-2011"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 32445
 gaceta_fecha: "2011-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32445 (2011-02-17)|La Gaceta 32445]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32445 (2011-02-17) - Prórroga de veda de permisos de explotación +2|La Gaceta 32445]]"
 paginas: "A. 26 - 28"
 sumario: "Acuerdo No. 247-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110217-32445/download"
@@ -21,7 +21,7 @@ huella: "79c81899808527cc"
 | Tipo de acto | Acuerdo |
 | Número | 247-2011 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32445 (2011-02-17)\|La Gaceta 32445]] del 2011-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32445 (2011-02-17) - Prórroga de veda de permisos de explotación +2\|La Gaceta 32445]] del 2011-02-17 |
 | Páginas | A. 26 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. 247-2011. |
 

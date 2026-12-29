@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 030-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32649
 gaceta_fecha: "2011-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32649 (2011-10-22)|La Gaceta 32649]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32649 (2011-10-22) - Reglamento de Viáticos y Gastos de Viaje +3|La Gaceta 32649]]"
 paginas: "A. 11"
 sumario: "Acuerdos Nos.: 030-2011 y 37."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111022-32649/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 030-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32649 (2011-10-22)\|La Gaceta 32649]] del 2011-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32649 (2011-10-22) - Reglamento de Viáticos y Gastos de Viaje +3\|La Gaceta 32649]] del 2011-10-22 |
 | Páginas | A. 11 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 030-2011 y 37. |
 

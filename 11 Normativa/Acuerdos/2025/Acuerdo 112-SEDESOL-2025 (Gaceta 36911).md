@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 112-SEDESOL-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social"
 gaceta_numero: 36911
 gaceta_fecha: "2025-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36911 (2025-08-08)|La Gaceta 36911]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36911 (2025-08-08) - Reforma Acuerdo Becas Solidarias|La Gaceta 36911]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial No. 112-SEDESOL-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250808-36911/download"
@@ -21,7 +21,7 @@ huella: "ba62886118828c21"
 | Tipo de acto | Acuerdo |
 | Número | 112-SEDESOL-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36911 (2025-08-08)\|La Gaceta 36911]] del 2025-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36911 (2025-08-08) - Reforma Acuerdo Becas Solidarias\|La Gaceta 36911]] del 2025-08-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 112-SEDESOL-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 140-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34182
 gaceta_fecha: "2016-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34182 (2016-11-09)|La Gaceta 34182]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34182 (2016-11-09) - Transferencia presupuestaria 2016 +6|La Gaceta 34182]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdo Ejecutivo Número 062-2016; PODER LEGISLATIVO: Decreto No. 140-2016; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 095-2016, 096-2016, 097-2016, 098-2016, 099-2016; TRIBUNAL SUPREMO ELECTORAL"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161109-34182/download"
@@ -21,7 +21,7 @@ huella: "47988aa511477073"
 | Tipo de acto | Decreto |
 | Número | 140-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34182 (2016-11-09)\|La Gaceta 34182]] del 2016-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34182 (2016-11-09) - Transferencia presupuestaria 2016 +6\|La Gaceta 34182]] del 2016-11-09 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 062-2016; PODER LEGISLATIVO: Decreto No. 140-2016; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 095-2016, 096-2016, 097-2016, 098-2016, 099-2016; TRIBUNAL SUPREMO ELECTORAL |
 

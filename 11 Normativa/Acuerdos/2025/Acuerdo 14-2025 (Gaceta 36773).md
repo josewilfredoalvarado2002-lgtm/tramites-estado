@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 14-2025"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 36773
 gaceta_fecha: "2025-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36773 (2025-02-22)|La Gaceta 36773]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36773 (2025-02-22) - Obra vial Cucuyagua-Nueva Ocotepeque +1|La Gaceta 36773]]"
 paginas: "A. 7 - 8"
 sumario: "Certificación, Acuerdo 14-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250222-36773/download"
@@ -21,7 +21,7 @@ huella: "f4dd3d350a219784"
 | Tipo de acto | Acuerdo |
 | Número | 14-2025 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36773 (2025-02-22)\|La Gaceta 36773]] del 2025-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36773 (2025-02-22) - Obra vial Cucuyagua-Nueva Ocotepeque +1\|La Gaceta 36773]] del 2025-02-22 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo 14-2025 |
 

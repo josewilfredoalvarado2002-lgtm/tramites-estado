@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 458-2022"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36106
 gaceta_fecha: "2022-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36106 (2022-12-19)|La Gaceta 36106]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36106 (2022-12-19) - Permiso para Cónsul Honorario +2|La Gaceta 36106]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo No. 458-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221219-36106/download"
@@ -21,7 +21,7 @@ huella: "3214932edd4dbde8"
 | Tipo de acto | Acuerdo |
 | Número | 458-2022 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36106 (2022-12-19)\|La Gaceta 36106]] del 2022-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36106 (2022-12-19) - Permiso para Cónsul Honorario +2\|La Gaceta 36106]] del 2022-12-19 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 458-2022 |
 

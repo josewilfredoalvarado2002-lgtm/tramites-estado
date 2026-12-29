@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-058-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32680
 gaceta_fecha: "2011-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32680 (2011-11-28)|La Gaceta 32680]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32680 (2011-11-28) - Emergencia en centros penitenciarios +2|La Gaceta 32680]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Ejecutivos Nos.: PCM-058-2011, PCM-059-2011 y PCM-069-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111128-32680/download"
@@ -21,7 +21,7 @@ huella: "c000247db9f42561"
 | Tipo de acto | Decreto |
 | Número | PCM-058-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32680 (2011-11-28)\|La Gaceta 32680]] del 2011-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32680 (2011-11-28) - Emergencia en centros penitenciarios +2\|La Gaceta 32680]] del 2011-11-28 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-058-2011, PCM-059-2011 y PCM-069-2011. |
 

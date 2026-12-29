@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 134-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35645
 gaceta_fecha: "2021-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35645 (2021-07-02)|La Gaceta 35645]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35645 (2021-07-02) - Reforma Reglamento Ley de Migración +4|La Gaceta 35645]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo Ministerial No. 134-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210702-35645/download"
@@ -21,7 +21,7 @@ huella: "39f99e922e92edc1"
 | Tipo de acto | Acuerdo |
 | Número | 134-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35645 (2021-07-02)\|La Gaceta 35645]] del 2021-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35645 (2021-07-02) - Reforma Reglamento Ley de Migración +4\|La Gaceta 35645]] del 2021-07-02 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 134-2021 |
 

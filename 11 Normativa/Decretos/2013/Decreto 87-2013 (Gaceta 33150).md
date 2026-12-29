@@ -6,7 +6,7 @@ titulo: "DECRETO No. 87-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33150
 gaceta_fecha: "2013-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14)|La Gaceta 33150]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14) - Reforma Presupuesto General 2013 +3|La Gaceta 33150]]"
 paginas: "A. 9 - 11"
 sumario: "PODER LEGISLATIVO62-2013 Decreta: Aprobar en todas y cada una de sus partes LA MODIFICACIÓN No. 3 AL CONTRATO DE LA SUPERVISIÓNDEL PROYECTO: CONSTRUCCIÓN Y PAVIMENTACIÓN DE LA CARRETERA COLOLACA-VALLADOLID, EN LOSDEPARTAMENTOS DE OCOTEPEQUE Y LEMPIRA.Decreto No. 87-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130614-33150/download"
@@ -21,7 +21,7 @@ huella: "d4c1721f0099a234"
 | Tipo de acto | Decreto |
 | Número | 87-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14)\|La Gaceta 33150]] del 2013-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14) - Reforma Presupuesto General 2013 +3\|La Gaceta 33150]] del 2013-06-14 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO62-2013 Decreta: Aprobar en todas y cada una de sus partes LA MODIFICACIÓN No. 3 AL CONTRATO DE LA SUPERVISIÓNDEL PROYECTO: CONSTRUCCIÓN Y PAVIMENTACIÓN DE LA CARRETERA COLOLACA-VALLADOLID, EN LOSDEPARTAMENTOS DE OCOTEPEQUE Y LEMPIRA.Decreto No. 87-2013. |
 

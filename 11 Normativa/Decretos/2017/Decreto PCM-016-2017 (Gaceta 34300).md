@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-016-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34300
 gaceta_fecha: "2017-03-27"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34300 (2017-03-27)|La Gaceta 34300]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34300 (2017-03-27) - Contratos de consultoría en emergencia (8)|La Gaceta 34300]]"
 paginas: "A. 20 - 24"
 sumario: "Decreto Ejecutivo número PCM-016-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170327-34300/download"
@@ -21,7 +21,7 @@ huella: "aa3a048618b3e33a"
 | Tipo de acto | Decreto |
 | Número | PCM-016-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34300 (2017-03-27)\|La Gaceta 34300]] del 2017-03-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34300 (2017-03-27) - Contratos de consultoría en emergencia (8)\|La Gaceta 34300]] del 2017-03-27 |
 | Páginas | A. 20 - 24 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-016-2017 |
 

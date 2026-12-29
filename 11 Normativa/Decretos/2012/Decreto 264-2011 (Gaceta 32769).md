@@ -6,7 +6,7 @@ titulo: "DECRETO No.264-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32769
 gaceta_fecha: "2012-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32769 (2012-03-10)|La Gaceta 32769]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32769 (2012-03-10) - Préstamo a la Municipalidad de Copán Ruinas +1|La Gaceta 32769]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos: 264-2011, 3-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120310-32769/download"
@@ -21,7 +21,7 @@ huella: "61465a39428e6bd5"
 | Tipo de acto | Decreto |
 | Número | 264-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32769 (2012-03-10)\|La Gaceta 32769]] del 2012-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32769 (2012-03-10) - Préstamo a la Municipalidad de Copán Ruinas +1\|La Gaceta 32769]] del 2012-03-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos: 264-2011, 3-2012. |
 

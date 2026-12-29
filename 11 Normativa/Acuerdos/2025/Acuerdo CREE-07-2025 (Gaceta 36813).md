@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-07-2025"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36813
 gaceta_fecha: "2025-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36813 (2025-04-10)|La Gaceta 36813]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36813 (2025-04-10) - Normas de almacenamiento de energía|La Gaceta 36813]]"
 paginas: "A. 1 - 60"
 sumario: "Acuerdo CREE-07-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250410-36813/download"
@@ -21,7 +21,7 @@ huella: "d0ccaf546564b379"
 | Tipo de acto | Acuerdo |
 | Número | CREE-07-2025 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36813 (2025-04-10)\|La Gaceta 36813]] del 2025-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36813 (2025-04-10) - Normas de almacenamiento de energía\|La Gaceta 36813]] del 2025-04-10 |
 | Páginas | A. 1 - 60 |
 | Según el sumario de La Gaceta | Acuerdo CREE-07-2025 |
 

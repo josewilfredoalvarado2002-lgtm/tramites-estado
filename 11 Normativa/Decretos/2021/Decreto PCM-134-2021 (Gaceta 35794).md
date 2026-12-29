@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-134-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35794
 gaceta_fecha: "2021-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35794 (2021-12-10)|La Gaceta 35794]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35794 (2021-12-10) - Reglamento Sistema Información Educativa +1|La Gaceta 35794]]"
 paginas: "A. 13 - 16"
 sumario: "Decreto Ejecutivo número PCM-134-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211210-35794/download"
@@ -21,7 +21,7 @@ huella: "839d5a3776db8318"
 | Tipo de acto | Decreto |
 | Número | PCM-134-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35794 (2021-12-10)\|La Gaceta 35794]] del 2021-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35794 (2021-12-10) - Reglamento Sistema Información Educativa +1\|La Gaceta 35794]] del 2021-12-10 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-134-2021 |
 

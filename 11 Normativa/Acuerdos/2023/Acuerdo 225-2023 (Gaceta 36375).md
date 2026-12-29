@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 225-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36375
 gaceta_fecha: "2023-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36375 (2023-11-04)|La Gaceta 36375]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36375 (2023-11-04) - Nombramientos y cancelaciones (8)|La Gaceta 36375]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Nos. 197-2023,223-2023, 225-2023, 227-2023, 230-2023, 232-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231104-36375/download"
@@ -21,7 +21,7 @@ huella: "d6aab2f7d2df5535"
 | Tipo de acto | Acuerdo |
 | Número | 225-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36375 (2023-11-04)\|La Gaceta 36375]] del 2023-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36375 (2023-11-04) - Nombramientos y cancelaciones (8)\|La Gaceta 36375]] del 2023-11-04 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 197-2023,223-2023, 225-2023, 227-2023, 230-2023, 232-2023 |
 

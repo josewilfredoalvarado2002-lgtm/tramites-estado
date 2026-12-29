@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 621-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35132
 gaceta_fecha: "2019-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35132 (2019-12-24)|La Gaceta 35132]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35132 (2019-12-24) - Delegación de funciones en Finanzas +2|La Gaceta 35132]]"
 paginas: "A. 4 - 76"
 sumario: "Acuerdo Ejecutivo número 621-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191224-35132/download"
@@ -21,7 +21,7 @@ huella: "b684f9b9a7aac11d"
 | Tipo de acto | Acuerdo |
 | Número | 621-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35132 (2019-12-24)\|La Gaceta 35132]] del 2019-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35132 (2019-12-24) - Delegación de funciones en Finanzas +2\|La Gaceta 35132]] del 2019-12-24 |
 | Páginas | A. 4 - 76 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 621-2019 |
 

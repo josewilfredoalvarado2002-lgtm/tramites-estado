@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 070-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36892
 gaceta_fecha: "2025-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36892 (2025-07-17)|La Gaceta 36892]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36892 (2025-07-17) - Resoluciones de integración centroamericana (8)|La Gaceta 36892]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdos Ministeriales Nos. 064-2025,065-2025, 066-2025, 067-2025, 068-2025, 069-2025, 070-2025, 071-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250717-36892/download"
@@ -21,7 +21,7 @@ huella: "ed4e9cebec8abc75"
 | Tipo de acto | Acuerdo |
 | Número | 070-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36892 (2025-07-17)\|La Gaceta 36892]] del 2025-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36892 (2025-07-17) - Resoluciones de integración centroamericana (8)\|La Gaceta 36892]] del 2025-07-17 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 064-2025,065-2025, 066-2025, 067-2025, 068-2025, 069-2025, 070-2025, 071-2025 |
 

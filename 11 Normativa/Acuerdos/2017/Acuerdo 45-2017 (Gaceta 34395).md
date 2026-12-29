@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo número: 486; INSTITUTO HONDURE
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34395
 gaceta_fecha: "2017-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34395 (2017-07-20)|La Gaceta 34395]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34395 (2017-07-20) - Delegación en Control de Franquicias|La Gaceta 34395]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número: 486; INSTITUTO HONDUREÑO DE TURISMO: Acuerdo No. 45-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170720-34395/download"
@@ -21,7 +21,7 @@ huella: "035e66db60253d44"
 | Tipo de acto | Acuerdo |
 | Número | 45-2017 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34395 (2017-07-20)\|La Gaceta 34395]] del 2017-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34395 (2017-07-20) - Delegación en Control de Franquicias\|La Gaceta 34395]] del 2017-07-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número: 486; INSTITUTO HONDUREÑO DE TURISMO: Acuerdo No. 45-2017 |
 

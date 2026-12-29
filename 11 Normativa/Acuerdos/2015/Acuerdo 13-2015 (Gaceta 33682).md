@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 13-2015"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 33682
 gaceta_fecha: "2015-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33682 (2015-03-14)|La Gaceta 33682]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33682 (2015-03-14) - Reforma Decreto PCM-02-2007, combustibles +3|La Gaceta 33682]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo No. 035-2015.SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 13-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150314-33682/download"
@@ -21,7 +21,7 @@ huella: "1a3543d038680021"
 | Tipo de acto | Acuerdo |
 | Número | 13-2015 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33682 (2015-03-14)\|La Gaceta 33682]] del 2015-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33682 (2015-03-14) - Reforma Decreto PCM-02-2007, combustibles +3\|La Gaceta 33682]] del 2015-03-14 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 035-2015.SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 13-2015. |
 

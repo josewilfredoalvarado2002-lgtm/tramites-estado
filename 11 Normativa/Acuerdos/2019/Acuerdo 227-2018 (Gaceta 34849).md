@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 227-2018"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34849
 gaceta_fecha: "2019-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34849 (2019-01-19)|La Gaceta 34849]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34849 (2019-01-19) - Fuerza de Tarea, Conflictos Mineros +2|La Gaceta 34849]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 114-2018, 227-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190119-34849/download"
@@ -21,7 +21,7 @@ huella: "5359b4ce7daf83ef"
 | Tipo de acto | Acuerdo |
 | Número | 227-2018 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34849 (2019-01-19)\|La Gaceta 34849]] del 2019-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34849 (2019-01-19) - Fuerza de Tarea, Conflictos Mineros +2\|La Gaceta 34849]] del 2019-01-19 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 114-2018, 227-2018 |
 

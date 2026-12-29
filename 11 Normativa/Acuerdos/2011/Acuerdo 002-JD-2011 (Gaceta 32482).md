@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-JD-2011"
 emisor: "SECRETARÍA DE ESTADO EN LOSDESPACHOS DE GOBERNACIÓN Y JUSTICIA"
 gaceta_numero: 32482
 gaceta_fecha: "2011-04-01"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32482 (2011-04-01)|La Gaceta 32482]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32482 (2011-04-01) - Resolución sobre contratación directa +1|La Gaceta 32482]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No.: G.D.F.M. -15-2010.INSTITUTO HONDUREÑO DE SEGURIDAD SOCIAL: Acuerdo No. 002-JD-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110401-32482/download"
@@ -21,7 +21,7 @@ huella: "a47c3b628dba1b30"
 | Tipo de acto | Acuerdo |
 | Número | 002-JD-2011 |
 | Emisor | SECRETARÍA DE ESTADO EN LOSDESPACHOS DE GOBERNACIÓN Y JUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32482 (2011-04-01)\|La Gaceta 32482]] del 2011-04-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32482 (2011-04-01) - Resolución sobre contratación directa +1\|La Gaceta 32482]] del 2011-04-01 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No.: G.D.F.M. -15-2010.INSTITUTO HONDUREÑO DE SEGURIDAD SOCIAL: Acuerdo No. 002-JD-2011. |
 

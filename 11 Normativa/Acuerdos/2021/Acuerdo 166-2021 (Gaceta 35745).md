@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 166-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35745
 gaceta_fecha: "2021-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13)|La Gaceta 35745]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13) - Iniciativa de Ley, Sentencia de 1992 +4|La Gaceta 35745]]"
 paginas: "A. 8 - 10"
 sumario: "Acuerdo Ministerial No. 166-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211013-35745/download"
@@ -21,7 +21,7 @@ huella: "27ff937b58bbad4f"
 | Tipo de acto | Acuerdo |
 | Número | 166-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13)\|La Gaceta 35745]] del 2021-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13) - Iniciativa de Ley, Sentencia de 1992 +4\|La Gaceta 35745]] del 2021-10-13 |
 | Páginas | A. 8 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 166-2021 |
 

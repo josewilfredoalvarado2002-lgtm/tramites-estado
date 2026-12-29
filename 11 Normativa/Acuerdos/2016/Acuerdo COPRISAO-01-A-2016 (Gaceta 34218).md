@@ -6,7 +6,7 @@ titulo: "ACUERDO-COPRISAO-01-A-2016"
 emisor: "No consta en la fuente"
 gaceta_numero: 34218
 gaceta_fecha: "2016-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34218 (2016-12-21)|La Gaceta 34218]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34218 (2016-12-21) - Licitación privada del IHTT +3|La Gaceta 34218]]"
 paginas: "A. 4 - 5"
 sumario: "ACUERDO-COPRISAO-01-A-2016; PODER EJECUTIVO: Decreto Ejecutivo número PCM 075-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161221-34218/download"
@@ -21,7 +21,7 @@ huella: "ae45fa9cae329773"
 | Tipo de acto | Acuerdo |
 | Número | COPRISAO-01-A-2016 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34218 (2016-12-21)\|La Gaceta 34218]] del 2016-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34218 (2016-12-21) - Licitación privada del IHTT +3\|La Gaceta 34218]] del 2016-12-21 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | ACUERDO-COPRISAO-01-A-2016; PODER EJECUTIVO: Decreto Ejecutivo número PCM 075-2016 |
 

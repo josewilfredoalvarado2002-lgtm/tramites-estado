@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 525-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32614
 gaceta_fecha: "2011-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32614 (2011-09-07)|La Gaceta 32614]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32614 (2011-09-07) - Precios de los combustibles (4)|La Gaceta 32614]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 525-2011, 532-2011, 536-2011 y 555-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110907-32614/download"
@@ -21,7 +21,7 @@ huella: "5d2d1df6fd3131f3"
 | Tipo de acto | Acuerdo |
 | Número | 525-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32614 (2011-09-07)\|La Gaceta 32614]] del 2011-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32614 (2011-09-07) - Precios de los combustibles (4)\|La Gaceta 32614]] del 2011-09-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 525-2011, 532-2011, 536-2011 y 555-2011. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 020-2010"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32623
 gaceta_fecha: "2011-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32623 (2011-09-19)|La Gaceta 32623]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32623 (2011-09-19) - Dispensas de edictos matrimoniales (5)|La Gaceta 32623]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 019-2010, 020-2010, 021-2010, 022-2010 y 023-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110919-32623/download"
@@ -21,7 +21,7 @@ huella: "3f202505cbf19d21"
 | Tipo de acto | Acuerdo |
 | Número | 020-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32623 (2011-09-19)\|La Gaceta 32623]] del 2011-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32623 (2011-09-19) - Dispensas de edictos matrimoniales (5)\|La Gaceta 32623]] del 2011-09-19 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 019-2010, 020-2010, 021-2010, 022-2010 y 023-2010. |
 

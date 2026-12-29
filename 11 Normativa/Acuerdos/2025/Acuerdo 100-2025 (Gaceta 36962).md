@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 100-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36962
 gaceta_fecha: "2025-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36962 (2025-10-09)|La Gaceta 36962]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36962 (2025-10-09) - Contingentes arancelarios +3|La Gaceta 36962]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo Ministerial No. 100-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251009-36962/download"
@@ -21,7 +21,7 @@ huella: "10cc353dbf7492d8"
 | Tipo de acto | Acuerdo |
 | Número | 100-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36962 (2025-10-09)\|La Gaceta 36962]] del 2025-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36962 (2025-10-09) - Contingentes arancelarios +3\|La Gaceta 36962]] del 2025-10-09 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 100-2025 |
 

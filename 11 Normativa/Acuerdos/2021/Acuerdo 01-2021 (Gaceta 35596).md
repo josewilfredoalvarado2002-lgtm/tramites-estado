@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-2021"
 emisor: "Comisión Nacional Electoral del Partido Liberal de Honduras"
 gaceta_numero: 35596
 gaceta_fecha: "2021-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35596 (2021-05-11)|La Gaceta 35596]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35596 (2021-05-11) - Derogación Acuerdo 072-2021, delegación +3|La Gaceta 35596]]"
 paginas: "A. 13 - 36"
 sumario: "Acuerdo No. 01-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210511-35596/download"
@@ -21,7 +21,7 @@ huella: "2de4cf01e4b1f8e1"
 | Tipo de acto | Acuerdo |
 | Número | 01-2021 |
 | Emisor | Comisión Nacional Electoral del Partido Liberal de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35596 (2021-05-11)\|La Gaceta 35596]] del 2021-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35596 (2021-05-11) - Derogación Acuerdo 072-2021, delegación +3\|La Gaceta 35596]] del 2021-05-11 |
 | Páginas | A. 13 - 36 |
 | Según el sumario de La Gaceta | Acuerdo No. 01-2021 |
 

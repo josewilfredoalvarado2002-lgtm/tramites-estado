@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-72-2025"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36795
 gaceta_fecha: "2025-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36795 (2025-03-20)|La Gaceta 36795]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36795 (2025-03-20) - Descargo de créditos tributarios, SAR|La Gaceta 36795]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número SAR-72-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250320-36795/download"
@@ -21,7 +21,7 @@ huella: "9b2783d1db157d83"
 | Tipo de acto | Acuerdo |
 | Número | SAR-72-2025 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36795 (2025-03-20)\|La Gaceta 36795]] del 2025-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36795 (2025-03-20) - Descargo de créditos tributarios, SAR\|La Gaceta 36795]] del 2025-03-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número SAR-72-2025 |
 

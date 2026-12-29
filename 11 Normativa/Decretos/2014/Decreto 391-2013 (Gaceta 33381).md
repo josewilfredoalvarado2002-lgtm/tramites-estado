@@ -6,7 +6,7 @@ titulo: "DECRETO No. 391-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33381
 gaceta_fecha: "2014-03-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33381 (2014-03-17)|La Gaceta 33381]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33381 (2014-03-17) - Reforma Ley Servicio Diplomático y Consular|La Gaceta 33381]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140317-33381/download"
@@ -21,7 +21,7 @@ huella: "f0e7ef62d7f07c32"
 | Tipo de acto | Decreto |
 | Número | 391-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33381 (2014-03-17)\|La Gaceta 33381]] del 2014-03-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33381 (2014-03-17) - Reforma Ley Servicio Diplomático y Consular\|La Gaceta 33381]] del 2014-03-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

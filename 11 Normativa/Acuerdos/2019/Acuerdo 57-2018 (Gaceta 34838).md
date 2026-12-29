@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 57-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34838
 gaceta_fecha: "2019-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34838 (2019-01-07)|La Gaceta 34838]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34838 (2019-01-07) - Reforma Reglamento de Tasas del SENASA +25|La Gaceta 34838]]"
 paginas: "A. 20"
 sumario: "Acuerdos Nos. 57-2018, 58,2018, 59-2018, 60-2018, 61-2018, 64-2018, 65-2018, 66-2018, 82-2018, 83-2018, 84-2018, 86-2018, 87-2018, 88-2018, 103-2018, 111-2018, 119-2018, 120-2018, 126-2018, 127-2018, 128-2018, 129-2018, 130-2018, 131-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190107-34838/download"
@@ -21,7 +21,7 @@ huella: "cf39085ab18f0126"
 | Tipo de acto | Acuerdo |
 | Número | 57-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34838 (2019-01-07)\|La Gaceta 34838]] del 2019-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34838 (2019-01-07) - Reforma Reglamento de Tasas del SENASA +25\|La Gaceta 34838]] del 2019-01-07 |
 | Páginas | A. 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 57-2018, 58,2018, 59-2018, 60-2018, 61-2018, 64-2018, 65-2018, 66-2018, 82-2018, 83-2018, 84-2018, 86-2018, 87-2018, 88-2018, 103-2018, 111-2018, 119-2018, 120-2018, 126-2018, 127-2018, 128-2018, 129-2018, 130-2018, 131-2018 |
 

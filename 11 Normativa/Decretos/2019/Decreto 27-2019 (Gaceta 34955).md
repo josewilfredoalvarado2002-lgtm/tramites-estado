@@ -6,7 +6,7 @@ titulo: "DECRETO No. 27-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34955
 gaceta_fecha: "2019-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34955 (2019-05-28)|La Gaceta 34955]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34955 (2019-05-28) - Aeronaves de Brasil para Defensa +14|La Gaceta 34955]]"
 paginas: "A. 9 - 11"
 sumario: "Decreto No. 27-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190528-34955/download"
@@ -21,7 +21,7 @@ huella: "2bd5d35cf905b35b"
 | Tipo de acto | Decreto |
 | Número | 27-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34955 (2019-05-28)\|La Gaceta 34955]] del 2019-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34955 (2019-05-28) - Aeronaves de Brasil para Defensa +14\|La Gaceta 34955]] del 2019-05-28 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | Decreto No. 27-2019 |
 

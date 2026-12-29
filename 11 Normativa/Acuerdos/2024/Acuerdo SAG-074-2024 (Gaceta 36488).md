@@ -6,7 +6,7 @@ titulo: "ACUERDO SAG-074-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36488
 gaceta_fecha: "2024-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36488 (2024-03-18)|La Gaceta 36488]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36488 (2024-03-18) - Renovación de Licencias de Pesca 2024-2025|La Gaceta 36488]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo SAG-074-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240318-36488/download"
@@ -21,7 +21,7 @@ huella: "8c4db0415958e42f"
 | Tipo de acto | Acuerdo |
 | Número | SAG-074-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36488 (2024-03-18)\|La Gaceta 36488]] del 2024-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36488 (2024-03-18) - Renovación de Licencias de Pesca 2024-2025\|La Gaceta 36488]] del 2024-03-18 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo SAG-074-2024 |
 

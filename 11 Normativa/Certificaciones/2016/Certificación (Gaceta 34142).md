@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34142
 gaceta_fecha: "2016-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34142 (2016-09-20)|La Gaceta 34142]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34142 (2016-09-20) - Personalidad agua Km 7 El Boquete, Tela|La Gaceta 34142]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160920-34142/download"
@@ -21,7 +21,7 @@ huella: "d878690f065ea350"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34142 (2016-09-20)\|La Gaceta 34142]] del 2016-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34142 (2016-09-20) - Personalidad agua Km 7 El Boquete, Tela\|La Gaceta 34142]] del 2016-09-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

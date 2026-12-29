@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 51-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36412
 gaceta_fecha: "2023-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36412 (2023-12-18)|La Gaceta 36412]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36412 (2023-12-18) - Ratificación de crédito al Gobierno|La Gaceta 36412]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 51-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231218-36412/download"
@@ -21,7 +21,7 @@ huella: "7d25dea80f568b94"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36412 (2023-12-18)\|La Gaceta 36412]] del 2023-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36412 (2023-12-18) - Ratificación de crédito al Gobierno\|La Gaceta 36412]] del 2023-12-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 51-2023 |
 

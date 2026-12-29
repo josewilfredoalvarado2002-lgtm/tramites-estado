@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 996-A-2026"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 37095
 gaceta_fecha: "2026-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37095 (2026-03-16)|La Gaceta 37095]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37095 (2026-03-16) - Reglamento Ley Medidas Excepcionales Salud|La Gaceta 37095]]"
 paginas: "A. 1 - 32"
 sumario: "Acuerdo No. 996-A-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260316-37095/download"
@@ -21,7 +21,7 @@ huella: "667de2951db55641"
 | Tipo de acto | Acuerdo |
 | Número | 996-A-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37095 (2026-03-16)\|La Gaceta 37095]] del 2026-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37095 (2026-03-16) - Reglamento Ley Medidas Excepcionales Salud\|La Gaceta 37095]] del 2026-03-16 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. 996-A-2026 |
 

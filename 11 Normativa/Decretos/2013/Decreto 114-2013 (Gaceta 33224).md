@@ -6,7 +6,7 @@ titulo: "DECRETO No. 114-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33224
 gaceta_fecha: "2013-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33224 (2013-09-09)|La Gaceta 33224]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33224 (2013-09-09) - Anulación Acuerdo Ejecutivo 372-2013 +4|La Gaceta 33224]]"
 paginas: "A. 1 - 15"
 sumario: "PODER LEGISLATIVO114-2013 Decreta: Aprobar en todas y cada una de sus partes el “CONTRATO DE OPERACIÓN PARA LA GENERACIÓN, TRANSMISIÓN Y COMERCIALIZACIÓN DE ENERGÍA ELÉCTRICA GEOTÉRMICA.."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130909-33224/download"
@@ -21,7 +21,7 @@ huella: "02c15ee799784907"
 | Tipo de acto | Decreto |
 | Número | 114-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33224 (2013-09-09)\|La Gaceta 33224]] del 2013-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33224 (2013-09-09) - Anulación Acuerdo Ejecutivo 372-2013 +4\|La Gaceta 33224]] del 2013-09-09 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO114-2013 Decreta: Aprobar en todas y cada una de sus partes el “CONTRATO DE OPERACIÓN PARA LA GENERACIÓN, TRANSMISIÓN Y COMERCIALIZACIÓN DE ENERGÍA ELÉCTRICA GEOTÉRMICA.. |
 

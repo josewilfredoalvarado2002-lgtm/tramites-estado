@@ -6,7 +6,7 @@ titulo: "DECRETO No. 33-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33091
 gaceta_fecha: "2013-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33091 (2013-04-05)|La Gaceta 33091]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33091 (2013-04-05) - Ley Consolidación de Deudas del Trabajador +2|La Gaceta 33091]]"
 paginas: "A. 8 - 15"
 sumario: "Decretos Nos. 33-2013 y 34-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130405-33091/download"
@@ -21,7 +21,7 @@ huella: "38d7c04c7f0991d6"
 | Tipo de acto | Decreto |
 | Número | 33-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33091 (2013-04-05)\|La Gaceta 33091]] del 2013-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33091 (2013-04-05) - Ley Consolidación de Deudas del Trabajador +2\|La Gaceta 33091]] del 2013-04-05 |
 | Páginas | A. 8 - 15 |
 | Según el sumario de La Gaceta | Decretos Nos. 33-2013 y 34-2013. |
 

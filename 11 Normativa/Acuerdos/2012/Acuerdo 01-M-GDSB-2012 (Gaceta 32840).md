@@ -6,7 +6,7 @@ titulo: "ACUERDO No.01-M-GDSB-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32840
 gaceta_fecha: "2012-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07)|La Gaceta 32840]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07) - Contratación directa de Seguridad, DNIC +9|La Gaceta 32840]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No.01-M-GDSB-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120607-32840/download"
@@ -21,7 +21,7 @@ huella: "6514a75fab9d8ffc"
 | Tipo de acto | Acuerdo |
 | Número | 01-M-GDSB-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07)\|La Gaceta 32840]] del 2012-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07) - Contratación directa de Seguridad, DNIC +9\|La Gaceta 32840]] del 2012-06-07 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No.01-M-GDSB-2012 |
 

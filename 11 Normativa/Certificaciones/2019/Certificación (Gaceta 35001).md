@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35001
 gaceta_fecha: "2019-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20)|La Gaceta 35001]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20) - Subasta de chatarra del Estado +9|La Gaceta 35001]]"
 paginas: "A. 15 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190720-35001/download"
@@ -21,7 +21,7 @@ huella: "f2c74c1000eb424b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20)\|La Gaceta 35001]] del 2019-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20) - Subasta de chatarra del Estado +9\|La Gaceta 35001]] del 2019-07-20 |
 | Páginas | A. 15 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

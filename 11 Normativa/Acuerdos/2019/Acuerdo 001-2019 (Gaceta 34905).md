@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2019"
 emisor: "Fondo de Previsión Social de los Notarios"
 gaceta_numero: 34905
 gaceta_fecha: "2019-03-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34905 (2019-03-26)|La Gaceta 34905]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34905 (2019-03-26) - Reforma Reglamento Fondo de los Notarios|La Gaceta 34905]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 001-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190326-34905/download"
@@ -21,7 +21,7 @@ huella: "e2211329a89d8ce0"
 | Tipo de acto | Acuerdo |
 | Número | 001-2019 |
 | Emisor | Fondo de Previsión Social de los Notarios |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34905 (2019-03-26)\|La Gaceta 34905]] del 2019-03-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34905 (2019-03-26) - Reforma Reglamento Fondo de los Notarios\|La Gaceta 34905]] del 2019-03-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2019 |
 

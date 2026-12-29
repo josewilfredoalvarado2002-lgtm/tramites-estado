@@ -6,7 +6,7 @@ titulo: "DECRETO No. 136-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32691
 gaceta_fecha: "2011-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32691 (2011-12-10)|La Gaceta 32691]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32691 (2011-12-10) - Ley Precios de Transferencia +7|La Gaceta 32691]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO136-2011 Decreta: Aprobar en todas y cada una de sus partes el Acuerdo No. 15-DT de fecha 10 de diciembre de 2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111210-32691/download"
@@ -21,7 +21,7 @@ huella: "d0b8f860639a1d8c"
 | Tipo de acto | Decreto |
 | Número | 136-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32691 (2011-12-10)\|La Gaceta 32691]] del 2011-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32691 (2011-12-10) - Ley Precios de Transferencia +7\|La Gaceta 32691]] del 2011-12-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO136-2011 Decreta: Aprobar en todas y cada una de sus partes el Acuerdo No. 15-DT de fecha 10 de diciembre de 2010. |
 

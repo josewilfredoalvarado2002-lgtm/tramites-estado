@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 152-2017"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34383
 gaceta_fecha: "2017-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34383 (2017-07-06)|La Gaceta 34383]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34383 (2017-07-06) - Arrendamiento de terreno salino, SAG 78-2017|La Gaceta 34383]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 152-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170706-34383/download"
@@ -21,7 +21,7 @@ huella: "ee2ac8bff51287f4"
 | Tipo de acto | Acuerdo |
 | Número | 152-2017 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34383 (2017-07-06)\|La Gaceta 34383]] del 2017-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34383 (2017-07-06) - Arrendamiento de terreno salino, SAG 78-2017\|La Gaceta 34383]] del 2017-07-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 152-2017 |
 

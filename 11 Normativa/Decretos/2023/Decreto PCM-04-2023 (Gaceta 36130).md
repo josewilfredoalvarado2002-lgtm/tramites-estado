@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 04-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36130
 gaceta_fecha: "2023-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36130 (2023-01-16)|La Gaceta 36130]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36130 (2023-01-16) - Emergencia en la ENEE +1|La Gaceta 36130]]"
 paginas: "A. 7 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230116-36130/download"
@@ -21,7 +21,7 @@ huella: "3f088989ae6fec2e"
 | Tipo de acto | Decreto |
 | Número | PCM-04-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36130 (2023-01-16)\|La Gaceta 36130]] del 2023-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36130 (2023-01-16) - Emergencia en la ENEE +1\|La Gaceta 36130]] del 2023-01-16 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

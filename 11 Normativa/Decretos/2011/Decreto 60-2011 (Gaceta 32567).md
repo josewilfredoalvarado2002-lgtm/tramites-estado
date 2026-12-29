@@ -6,7 +6,7 @@ titulo: "DECRETO No. 60-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32567
 gaceta_fecha: "2011-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32567 (2011-07-14)|La Gaceta 32567]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32567 (2011-07-14) - Reforma Ley del COPRUMH +1|La Gaceta 32567]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto No. 88-2011Decreta: Reformar los Artìculos 14, 17, 18, 23, 25, 27, 28, 30, 31, 34, 35, 37, 52,55, 57, 60, 61, 62, 68, 79, y 80 del Decreto No. 1799 de fecha 3 de marzo de 1999.Decreto No. 60-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110714-32567/download"
@@ -21,7 +21,7 @@ huella: "2f09af2a5e2aaee3"
 | Tipo de acto | Decreto |
 | Número | 60-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32567 (2011-07-14)\|La Gaceta 32567]] del 2011-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32567 (2011-07-14) - Reforma Ley del COPRUMH +1\|La Gaceta 32567]] del 2011-07-14 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 88-2011Decreta: Reformar los Artìculos 14, 17, 18, 23, 25, 27, 28, 30, 31, 34, 35, 37, 52,55, 57, 60, 61, 62, 68, 79, y 80 del Decreto No. 1799 de fecha 3 de marzo de 1999.Decreto No. 60-2011 |
 

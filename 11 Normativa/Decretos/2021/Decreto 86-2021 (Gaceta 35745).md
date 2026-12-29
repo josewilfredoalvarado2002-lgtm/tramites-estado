@@ -6,7 +6,7 @@ titulo: "DECRETO No. 86-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35745
 gaceta_fecha: "2021-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13)|La Gaceta 35745]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13) - Iniciativa de Ley, Sentencia de 1992 +4|La Gaceta 35745]]"
 paginas: "A. 6 - 8"
 sumario: "Decreto No. 86-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211013-35745/download"
@@ -21,7 +21,7 @@ huella: "62c0ee02a5b19ae5"
 | Tipo de acto | Decreto |
 | Número | 86-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13)\|La Gaceta 35745]] del 2021-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13) - Iniciativa de Ley, Sentencia de 1992 +4\|La Gaceta 35745]] del 2021-10-13 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 86-2021 |
 

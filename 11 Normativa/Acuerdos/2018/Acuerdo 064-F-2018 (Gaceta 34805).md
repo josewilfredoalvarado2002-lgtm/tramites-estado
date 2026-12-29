@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 064-F-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 34805
 gaceta_fecha: "2018-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34805 (2018-11-27)|La Gaceta 34805]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34805 (2018-11-27) - Gastos de representación 2018 +2|La Gaceta 34805]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo Ejecutivo número 064-G-2018,064-F-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181127-347805/download"
@@ -21,7 +21,7 @@ huella: "493ac2729c5dcf29"
 | Tipo de acto | Acuerdo |
 | Número | 064-F-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34805 (2018-11-27)\|La Gaceta 34805]] del 2018-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34805 (2018-11-27) - Gastos de representación 2018 +2\|La Gaceta 34805]] del 2018-11-27 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 064-G-2018,064-F-2018. |
 

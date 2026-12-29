@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 31-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36673
 gaceta_fecha: "2024-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36673 (2024-10-26)|La Gaceta 36673]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36673 (2024-10-26) - Derogación Ley Rescate Sector Comunicaciones +3|La Gaceta 36673]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241026-36673/download"
@@ -21,7 +21,7 @@ huella: "1063551e330aa7f8"
 | Tipo de acto | Decreto |
 | Número | PCM-31-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36673 (2024-10-26)\|La Gaceta 36673]] del 2024-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36673 (2024-10-26) - Derogación Ley Rescate Sector Comunicaciones +3\|La Gaceta 36673]] del 2024-10-26 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

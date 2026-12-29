@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 02-2012"
 emisor: "Dirección General de Migración y Extranjería"
 gaceta_numero: 32950
 gaceta_fecha: "2012-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17)|La Gaceta 32950]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17) - Renovación de contrato de arrendamiento +4|La Gaceta 32950]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 02-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121017-32950/download"
@@ -21,7 +21,7 @@ huella: "6c5d27aa532cf51c"
 | Tipo de acto | Acuerdo |
 | Número | 02-2012 |
 | Emisor | Dirección General de Migración y Extranjería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17)\|La Gaceta 32950]] del 2012-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17) - Renovación de contrato de arrendamiento +4\|La Gaceta 32950]] del 2012-10-17 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 02-2012. |
 

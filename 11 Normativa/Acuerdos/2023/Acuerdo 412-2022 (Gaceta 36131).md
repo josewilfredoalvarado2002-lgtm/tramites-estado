@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 412-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36131
 gaceta_fecha: "2023-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36131 (2023-01-17)|La Gaceta 36131]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36131 (2023-01-17) - Sentencia, Programa de Desarrollo Agrícola +2|La Gaceta 36131]]"
 paginas: "A. 2 - 11"
 sumario: "Acuerdos Ejecutivos Nos. 404-2022, 412-2022; PODER JUDICIAL: Certificación, Recurso de Inconstitucionalidad No. SCO-0800-2017 Certificación, Recurso de Inconstitucionalidad No. SCO-1007-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230117-36131/download"
@@ -21,7 +21,7 @@ huella: "deb188a36783f3e6"
 | Tipo de acto | Acuerdo |
 | Número | 412-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36131 (2023-01-17)\|La Gaceta 36131]] del 2023-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36131 (2023-01-17) - Sentencia, Programa de Desarrollo Agrícola +2\|La Gaceta 36131]] del 2023-01-17 |
 | Páginas | A. 2 - 11 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 404-2022, 412-2022; PODER JUDICIAL: Certificación, Recurso de Inconstitucionalidad No. SCO-0800-2017 Certificación, Recurso de Inconstitucionalidad No. SCO-1007-2019 |
 

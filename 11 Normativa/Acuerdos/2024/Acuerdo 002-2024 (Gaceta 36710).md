@@ -6,7 +6,7 @@ titulo: "ACUERDO SETUR No. 002-2024"
 emisor: "Secretaría de Estado en el Despacho de Turismo"
 gaceta_numero: 36710
 gaceta_fecha: "2024-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36710 (2024-12-09)|La Gaceta 36710]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36710 (2024-12-09) - Delegaciones (3)|La Gaceta 36710]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos SETUR No. 002-2024, 011-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241209-36710/download"
@@ -21,7 +21,7 @@ huella: "7f8dfadaf53f20a6"
 | Tipo de acto | Acuerdo |
 | Número | 002-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36710 (2024-12-09)\|La Gaceta 36710]] del 2024-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36710 (2024-12-09) - Delegaciones (3)\|La Gaceta 36710]] del 2024-12-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos SETUR No. 002-2024, 011-2024 |
 

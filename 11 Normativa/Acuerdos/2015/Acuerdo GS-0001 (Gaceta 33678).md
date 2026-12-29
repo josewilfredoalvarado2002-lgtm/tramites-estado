@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. GS-0001"
 emisor: "GABINETE SECTORIAL DEINFRAESTRUCTURA PRODUCTIVA"
 gaceta_numero: 33678
 gaceta_fecha: "2015-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33678 (2015-03-10)|La Gaceta 33678]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33678 (2015-03-10) - Asignación presupuestaria a INSEP|La Gaceta 33678]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. GS-0001"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150310-33678/download"
@@ -21,7 +21,7 @@ huella: "07116432965e15e7"
 | Tipo de acto | Acuerdo |
 | Número | GS-0001 |
 | Emisor | GABINETE SECTORIAL DEINFRAESTRUCTURA PRODUCTIVA |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33678 (2015-03-10)\|La Gaceta 33678]] del 2015-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33678 (2015-03-10) - Asignación presupuestaria a INSEP\|La Gaceta 33678]] del 2015-03-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. GS-0001 |
 

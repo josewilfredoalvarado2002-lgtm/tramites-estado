@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 34-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33539
 gaceta_fecha: "2014-09-24"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33539 (2014-09-24)|La Gaceta 33539]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33539 (2014-09-24) - Reducción de asignación para energía +1|La Gaceta 33539]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140924-33539/download"
@@ -21,7 +21,7 @@ huella: "dc2735bfa888ba65"
 | Tipo de acto | Decreto |
 | Número | PCM-34-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33539 (2014-09-24)\|La Gaceta 33539]] del 2014-09-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33539 (2014-09-24) - Reducción de asignación para energía +1\|La Gaceta 33539]] del 2014-09-24 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 171-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33114
 gaceta_fecha: "2013-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33114 (2013-05-03)|La Gaceta 33114]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33114 (2013-05-03) - Convenio de Donación con el BID +2|La Gaceta 33114]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos.: 041, 046 y 171-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130503-33114/download"
@@ -21,7 +21,7 @@ huella: "3aa962ca637cdbbc"
 | Tipo de acto | Acuerdo |
 | Número | 171-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33114 (2013-05-03)\|La Gaceta 33114]] del 2013-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33114 (2013-05-03) - Convenio de Donación con el BID +2\|La Gaceta 33114]] del 2013-05-03 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 041, 046 y 171-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 244-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36407
 gaceta_fecha: "2023-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36407 (2023-12-12)|La Gaceta 36407]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36407 (2023-12-12) - Nombramiento Secretaria General del IP +3|La Gaceta 36407]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 207-2023, 244-2023, 246-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231212-36407/download"
@@ -21,7 +21,7 @@ huella: "a2be84cefa9a3193"
 | Tipo de acto | Acuerdo |
 | Número | 244-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36407 (2023-12-12)\|La Gaceta 36407]] del 2023-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36407 (2023-12-12) - Nombramiento Secretaria General del IP +3\|La Gaceta 36407]] del 2023-12-12 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 207-2023, 244-2023, 246-2023 |
 

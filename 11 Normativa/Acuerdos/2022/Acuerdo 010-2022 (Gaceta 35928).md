@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 010-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35928
 gaceta_fecha: "2022-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35928 (2022-05-20)|La Gaceta 35928]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35928 (2022-05-20) - Nombramiento en el Consejo Servicio Civil +3|La Gaceta 35928]]"
 paginas: "A. 1"
 sumario: "No. 010-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220520-35928/download"
@@ -21,7 +21,7 @@ huella: "0cb56b1b61d935ed"
 | Tipo de acto | Acuerdo |
 | Número | 010-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35928 (2022-05-20)\|La Gaceta 35928]] del 2022-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35928 (2022-05-20) - Nombramiento en el Consejo Servicio Civil +3\|La Gaceta 35928]] del 2022-05-20 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No. 010-2022 |
 

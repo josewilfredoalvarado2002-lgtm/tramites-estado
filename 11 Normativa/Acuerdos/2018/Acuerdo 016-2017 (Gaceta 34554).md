@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 016-2017"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 34554
 gaceta_fecha: "2018-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34554 (2018-01-29)|La Gaceta 34554]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34554 (2018-01-29) - Reforma Reglamento Ley General del Ambiente +1|La Gaceta 34554]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 016-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180129-34554/download"
@@ -21,7 +21,7 @@ huella: "85469490fcccac43"
 | Tipo de acto | Acuerdo |
 | Número | 016-2017 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34554 (2018-01-29)\|La Gaceta 34554]] del 2018-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34554 (2018-01-29) - Reforma Reglamento Ley General del Ambiente +1\|La Gaceta 34554]] del 2018-01-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 016-2017 |
 

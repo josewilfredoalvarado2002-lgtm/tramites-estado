@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-006-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37091
 gaceta_fecha: "2026-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37091 (2026-03-11)|La Gaceta 37091]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37091 (2026-03-11) - Oficina Presidencial de Comercio Exterior|La Gaceta 37091]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM-006-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260311-37091/download"
@@ -21,7 +21,7 @@ huella: "0704def7681ca8c2"
 | Tipo de acto | Decreto |
 | Número | PCM-006-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37091 (2026-03-11)\|La Gaceta 37091]] del 2026-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37091 (2026-03-11) - Oficina Presidencial de Comercio Exterior\|La Gaceta 37091]] del 2026-03-11 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-006-2026 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 110-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34211
 gaceta_fecha: "2016-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34211 (2016-12-13)|La Gaceta 34211]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34211 (2016-12-13) - Reforma Decreto 77-2014, Olanchito +1|La Gaceta 34211]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Nos. 109-2016, 110-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161213-34211/download"
@@ -21,7 +21,7 @@ huella: "c9dcdecd553bad78"
 | Tipo de acto | Decreto |
 | Número | 110-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34211 (2016-12-13)\|La Gaceta 34211]] del 2016-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34211 (2016-12-13) - Reforma Decreto 77-2014, Olanchito +1\|La Gaceta 34211]] del 2016-12-13 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 109-2016, 110-2016 |
 

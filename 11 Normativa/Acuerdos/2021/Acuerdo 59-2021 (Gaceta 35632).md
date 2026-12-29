@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 59-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35632
 gaceta_fecha: "2021-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35632 (2021-06-19)|La Gaceta 35632]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35632 (2021-06-19) - Reglamento Candidaturas Independientes +2|La Gaceta 35632]]"
 paginas: "A. 108"
 sumario: "Certificación 1058-2021, Acuerdo No. 11-2021, Certificación 1059-2021, Acuerdo 11-B-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210619-35632/download"
@@ -21,7 +21,7 @@ huella: "e8c390cd48d1d3d9"
 | Tipo de acto | Acuerdo |
 | Número | 59-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35632 (2021-06-19)\|La Gaceta 35632]] del 2021-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35632 (2021-06-19) - Reglamento Candidaturas Independientes +2\|La Gaceta 35632]] del 2021-06-19 |
 | Páginas | A. 108 |
 | Según el sumario de La Gaceta | Certificación 1058-2021, Acuerdo No. 11-2021, Certificación 1059-2021, Acuerdo 11-B-2021 |
 

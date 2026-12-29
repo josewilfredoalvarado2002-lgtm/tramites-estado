@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33137
 gaceta_fecha: "2013-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30)|La Gaceta 33137]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30) - Préstamo BCIE 2101 +3|La Gaceta 33137]]"
 paginas: "A. 35 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130530-33137/download"
@@ -21,7 +21,7 @@ huella: "cda26f1eeb85da4d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30)\|La Gaceta 33137]] del 2013-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30) - Préstamo BCIE 2101 +3\|La Gaceta 33137]] del 2013-05-30 |
 | Páginas | A. 35 - 36 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

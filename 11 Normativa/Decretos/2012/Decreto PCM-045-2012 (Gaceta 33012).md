@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-045-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33012
 gaceta_fecha: "2012-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33012 (2012-12-29)|La Gaceta 33012]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33012 (2012-12-29) - Evaluación censal del rendimiento académico +7|La Gaceta 33012]]"
 paginas: "A. 9 - 11"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121229-33012/download"
@@ -21,7 +21,7 @@ huella: "38077eaa327d073b"
 | Tipo de acto | Decreto |
 | Número | PCM-045-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33012 (2012-12-29)\|La Gaceta 33012]] del 2012-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33012 (2012-12-29) - Evaluación censal del rendimiento académico +7\|La Gaceta 33012]] del 2012-12-29 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 41-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33135
 gaceta_fecha: "2013-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33135 (2013-05-28)|La Gaceta 33135]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33135 (2013-05-28) - Protocolo de Nagoya, recursos genéticos|La Gaceta 33135]]"
 paginas: "A. 1 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130528-33135/download"
@@ -21,7 +21,7 @@ huella: "8f863b314157cd90"
 | Tipo de acto | Decreto |
 | Número | 41-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33135 (2013-05-28)\|La Gaceta 33135]] del 2013-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33135 (2013-05-28) - Protocolo de Nagoya, recursos genéticos\|La Gaceta 33135]] del 2013-05-28 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

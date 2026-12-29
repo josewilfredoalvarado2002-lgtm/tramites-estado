@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 26-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35070
 gaceta_fecha: "2019-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35070 (2019-10-10)|La Gaceta 35070]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35070 (2019-10-10) - Cancelación de Encargada Presidencial|La Gaceta 35070]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 26-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191010-35070/download"
@@ -21,7 +21,7 @@ huella: "1b33038a4de4b6e8"
 | Tipo de acto | Acuerdo |
 | Número | 26-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35070 (2019-10-10)\|La Gaceta 35070]] del 2019-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35070 (2019-10-10) - Cancelación de Encargada Presidencial\|La Gaceta 35070]] del 2019-10-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 26-2019 |
 

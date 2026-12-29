@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 33-2025"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 36811
 gaceta_fecha: "2025-04-08"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36811 (2025-04-08)|La Gaceta 36811]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36811 (2025-04-08) - Declaratoria Elecciones Primarias 2025|La Gaceta 36811]]"
 paginas: "A. 1 - 376"
 sumario: "Certificación, Acuerdo No. 33-2025Declaratoria de Elecciones Primarias 2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250408-36811/download"
@@ -21,7 +21,7 @@ huella: "198e5f4a2513d2e0"
 | Tipo de acto | Acuerdo |
 | Número | 33-2025 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36811 (2025-04-08)\|La Gaceta 36811]] del 2025-04-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36811 (2025-04-08) - Declaratoria Elecciones Primarias 2025\|La Gaceta 36811]] del 2025-04-08 |
 | Páginas | A. 1 - 376 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. 33-2025Declaratoria de Elecciones Primarias 2025 |
 

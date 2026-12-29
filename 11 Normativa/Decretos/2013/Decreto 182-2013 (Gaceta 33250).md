@@ -6,7 +6,7 @@ titulo: "DECRETO No. 182-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33250
 gaceta_fecha: "2013-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33250 (2013-10-10)|La Gaceta 33250]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33250 (2013-10-10) - Ingreso del buque colombiano ARC Caldas +3|La Gaceta 33250]]"
 paginas: "A. 1 - 2"
 sumario: "PODER LEGISLATIVO182-2013 Decreta: Autorizar al Poder Ejecutivo para que a través de la Secretaría de Estado en el Despacho de Defensa Nacional, otorgue elingreso a nuestro país durante las fechas del 3 al 6 de Septiembre del año 2013, el BUQUE DE LA ARMADA NACIONAL DE LA REPÚBLICA DE COLOMBIA.Decretos Nos.: 219-2013 y 220-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131010-33250/download"
@@ -21,7 +21,7 @@ huella: "68088d50c632bd45"
 | Tipo de acto | Decreto |
 | Número | 182-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33250 (2013-10-10)\|La Gaceta 33250]] del 2013-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33250 (2013-10-10) - Ingreso del buque colombiano ARC Caldas +3\|La Gaceta 33250]] del 2013-10-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO182-2013 Decreta: Autorizar al Poder Ejecutivo para que a través de la Secretaría de Estado en el Despacho de Defensa Nacional, otorgue elingreso a nuestro país durante las fechas del 3 al 6 de Septiembre del año 2013, el BUQUE DE LA ARMADA NACIONAL DE LA REPÚBLICA DE COLOMBIA.Decretos Nos.: 219-2013 y 220-2013. |
 

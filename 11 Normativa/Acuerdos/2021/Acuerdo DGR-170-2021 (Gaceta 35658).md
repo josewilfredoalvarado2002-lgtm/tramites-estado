@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DGR-170-2021"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 35658
 gaceta_fecha: "2021-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35658 (2021-07-16)|La Gaceta 35658]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35658 (2021-07-16) - Derogación Ley del IHNFA +2|La Gaceta 35658]]"
 paginas: "A. 29 - 32"
 sumario: "Acuerdo No. DGR-170-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210716-35658/download"
@@ -21,7 +21,7 @@ huella: "0e12befafc0e1ddc"
 | Tipo de acto | Acuerdo |
 | Número | DGR-170-2021 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35658 (2021-07-16)\|La Gaceta 35658]] del 2021-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35658 (2021-07-16) - Derogación Ley del IHNFA +2\|La Gaceta 35658]] del 2021-07-16 |
 | Páginas | A. 29 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. DGR-170-2021 |
 

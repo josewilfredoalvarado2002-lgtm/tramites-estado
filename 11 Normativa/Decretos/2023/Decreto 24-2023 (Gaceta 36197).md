@@ -6,7 +6,7 @@ titulo: "DECRETO No. 24-2023"
 emisor: "Poder Legislativo"
 gaceta_numero: 36197
 gaceta_fecha: "2023-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36197 (2023-04-04)|La Gaceta 36197]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36197 (2023-04-04) - Sesiones del Congreso Nacional, mayo 2023|La Gaceta 36197]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 24-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230404-36197/download"
@@ -21,7 +21,7 @@ huella: "c41725f33599b40b"
 | Tipo de acto | Decreto |
 | Número | 24-2023 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36197 (2023-04-04)\|La Gaceta 36197]] del 2023-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36197 (2023-04-04) - Sesiones del Congreso Nacional, mayo 2023\|La Gaceta 36197]] del 2023-04-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 24-2023 |
 

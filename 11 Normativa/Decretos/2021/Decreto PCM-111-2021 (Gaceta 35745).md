@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-111-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35745
 gaceta_fecha: "2021-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13)|La Gaceta 35745]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13) - Iniciativa de Ley, Sentencia de 1992 +4|La Gaceta 35745]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto Ejecutivo Número PCM-111-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211013-35745/download"
@@ -21,7 +21,7 @@ huella: "6078e7ec03562973"
 | Tipo de acto | Decreto |
 | Número | PCM-111-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13)\|La Gaceta 35745]] del 2021-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35745 (2021-10-13) - Iniciativa de Ley, Sentencia de 1992 +4\|La Gaceta 35745]] del 2021-10-13 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-111-2021 |
 

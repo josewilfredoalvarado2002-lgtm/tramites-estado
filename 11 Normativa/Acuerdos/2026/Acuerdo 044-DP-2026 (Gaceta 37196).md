@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 044-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37196
 gaceta_fecha: "2026-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37196 (2026-07-17)|La Gaceta 37196]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37196 (2026-07-17) - Reforma Reglamento Responsabilidad Fiscal +3|La Gaceta 37196]]"
 paginas: "A. 12 - 16"
 sumario: "Decreto Ejecutivo Número PCM-014-2026Acuerdos Ejecutivos Números 044-DP-2026, 045-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260717-37196/download"
@@ -21,7 +21,7 @@ huella: "4a1e10aa18f5c775"
 | Tipo de acto | Acuerdo |
 | Número | 044-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37196 (2026-07-17)\|La Gaceta 37196]] del 2026-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37196 (2026-07-17) - Reforma Reglamento Responsabilidad Fiscal +3\|La Gaceta 37196]] del 2026-07-17 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-014-2026Acuerdos Ejecutivos Números 044-DP-2026, 045-DP-2026 |
 

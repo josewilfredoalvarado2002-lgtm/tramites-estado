@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-049-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35051
 gaceta_fecha: "2019-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35051 (2019-09-17)|La Gaceta 35051]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35051 (2019-09-17) - Transferencia a Agricultura y Ganadería +5|La Gaceta 35051]]"
 paginas: "A. 9 - 12"
 sumario: "Decreto Ejecutivo número PCM-049-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190917-35051/download"
@@ -21,7 +21,7 @@ huella: "cd7a51539f4973b9"
 | Tipo de acto | Decreto |
 | Número | PCM-049-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35051 (2019-09-17)\|La Gaceta 35051]] del 2019-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35051 (2019-09-17) - Transferencia a Agricultura y Ganadería +5\|La Gaceta 35051]] del 2019-09-17 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-049-2019 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-041-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35248
 gaceta_fecha: "2020-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35248 (2020-05-10)|La Gaceta 35248]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35248 (2020-05-10) - Reglamento Ley de Zonas Libres +3|La Gaceta 35248]]"
 paginas: "A. 1 - 6"
 sumario: "Decretos Ejecutivos números PCM-041-2020, 042-2020, 043-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo No. 41-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200510-35248-2/download"
@@ -21,7 +21,7 @@ huella: "87cbc725bfe154ac"
 | Tipo de acto | Decreto |
 | Número | PCM-041-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35248 (2020-05-10)\|La Gaceta 35248]] del 2020-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35248 (2020-05-10) - Reglamento Ley de Zonas Libres +3\|La Gaceta 35248]] del 2020-05-10 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-041-2020, 042-2020, 043-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo No. 41-2020 |
 

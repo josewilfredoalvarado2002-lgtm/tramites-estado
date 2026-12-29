@@ -6,7 +6,7 @@ titulo: "ACUERDO ADMINISTRATIVO No. 003-2021-TSC"
 emisor: "Tribunal Superior de Cuentas CERTIFICACIÓN"
 gaceta_numero: 35727
 gaceta_fecha: "2021-09-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35727 (2021-09-24)|La Gaceta 35727]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35727 (2021-09-24) - Reglamento Ley Orgánica del TSC +2|La Gaceta 35727]]"
 paginas: "A. 1 - 36"
 sumario: "Acuerdo Administrativo No. 003-2021-TSC"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210924-35727/download"
@@ -21,7 +21,7 @@ huella: "4980d90cc28ff9d5"
 | Tipo de acto | Acuerdo |
 | Número | 003-2021-TSC |
 | Emisor | Tribunal Superior de Cuentas CERTIFICACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35727 (2021-09-24)\|La Gaceta 35727]] del 2021-09-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35727 (2021-09-24) - Reglamento Ley Orgánica del TSC +2\|La Gaceta 35727]] del 2021-09-24 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Acuerdo Administrativo No. 003-2021-TSC |
 

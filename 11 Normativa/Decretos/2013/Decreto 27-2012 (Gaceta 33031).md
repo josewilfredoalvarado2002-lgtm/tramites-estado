@@ -6,7 +6,7 @@ titulo: "DECRETO No. 27-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33031
 gaceta_fecha: "2013-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-01-22)|La Gaceta 33031]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-01-22) - Suspensión de exoneraciones aduaneras +4|La Gaceta 33031]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130222-33031/download"
@@ -21,7 +21,7 @@ huella: "a61caf94e7b06eca"
 | Tipo de acto | Decreto |
 | Número | 27-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-01-22)\|La Gaceta 33031]] del 2013-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-01-22) - Suspensión de exoneraciones aduaneras +4\|La Gaceta 33031]] del 2013-01-22 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

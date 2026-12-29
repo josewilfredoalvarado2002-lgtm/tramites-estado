@@ -6,7 +6,7 @@ titulo: "DECRETO No. 98-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33614
 gaceta_fecha: "2014-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33614 (2014-12-23)|La Gaceta 33614]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33614 (2014-12-23) - Ley de Comercialización de Metales +1|La Gaceta 33614]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Nos.: 61-2014 y 98-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141223-33614/download"
@@ -21,7 +21,7 @@ huella: "fb2c6bcbcf7afdd5"
 | Tipo de acto | Decreto |
 | Número | 98-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33614 (2014-12-23)\|La Gaceta 33614]] del 2014-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33614 (2014-12-23) - Ley de Comercialización de Metales +1\|La Gaceta 33614]] del 2014-12-23 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 61-2014 y 98-2014. |
 

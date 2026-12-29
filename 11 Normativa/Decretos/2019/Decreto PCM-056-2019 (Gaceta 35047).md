@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-056-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35047
 gaceta_fecha: "2019-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35047 (2019-09-12)|La Gaceta 35047]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35047 (2019-09-12) - Proyecto de Presupuesto General 2020 +6|La Gaceta 35047]]"
 paginas: "A. 22 - 25"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190912-35047/download"
@@ -21,7 +21,7 @@ huella: "20b8888098c144fa"
 | Tipo de acto | Decreto |
 | Número | PCM-056-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35047 (2019-09-12)\|La Gaceta 35047]] del 2019-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35047 (2019-09-12) - Proyecto de Presupuesto General 2020 +6\|La Gaceta 35047]] del 2019-09-12 |
 | Páginas | A. 22 - 25 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

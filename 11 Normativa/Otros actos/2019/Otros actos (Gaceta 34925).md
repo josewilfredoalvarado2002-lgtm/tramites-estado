@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34925
 gaceta_fecha: "2019-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34925 (2019-04-22)|La Gaceta 34925]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34925 (2019-04-22) - Sellos en obras intervenidas por la Alcaldía +1|La Gaceta 34925]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190422-34925/download"
@@ -21,7 +21,7 @@ huella: "636a429d2ed542f2"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34925 (2019-04-22)\|La Gaceta 34925]] del 2019-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34925 (2019-04-22) - Sellos en obras intervenidas por la Alcaldía +1\|La Gaceta 34925]] del 2019-04-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

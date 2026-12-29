@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-13"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 33094
 gaceta_fecha: "2013-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33094 (2013-04-09)|La Gaceta 33094]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33094 (2013-04-09) - Prórroga de contrato de arrendamiento|La Gaceta 33094]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 002-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130409-33094/download"
@@ -21,7 +21,7 @@ huella: "af2d4014d5212aea"
 | Tipo de acto | Acuerdo |
 | Número | 002-13 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33094 (2013-04-09)\|La Gaceta 33094]] del 2013-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33094 (2013-04-09) - Prórroga de contrato de arrendamiento\|La Gaceta 33094]] del 2013-04-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 002-13. |
 

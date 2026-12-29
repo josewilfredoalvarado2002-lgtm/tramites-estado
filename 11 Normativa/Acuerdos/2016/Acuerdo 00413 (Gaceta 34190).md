@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 00413"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34190
 gaceta_fecha: "2016-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34190 (2016-11-18)|La Gaceta 34190]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34190 (2016-11-18) - Asignaciones al Fondo Vial 2016 +3|La Gaceta 34190]]"
 paginas: "A. 3 - 7"
 sumario: "Acuerdo No. 00412,Acuerdo Ejecutivo No. 00413; PODER LEGISLATIVO: Decreto No. 24-2016; PRESIDENCIA SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo Número 070-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161118-34190/download"
@@ -21,7 +21,7 @@ huella: "d92c7364199d8b99"
 | Tipo de acto | Acuerdo |
 | Número | 00413 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34190 (2016-11-18)\|La Gaceta 34190]] del 2016-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34190 (2016-11-18) - Asignaciones al Fondo Vial 2016 +3\|La Gaceta 34190]] del 2016-11-18 |
 | Páginas | A. 3 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 00412,Acuerdo Ejecutivo No. 00413; PODER LEGISLATIVO: Decreto No. 24-2016; PRESIDENCIA SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo Número 070-2016 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-11-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35913
 gaceta_fecha: "2022-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35913 (2022-05-03)|La Gaceta 35913]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35913 (2022-05-03) - Reglamento de Fondos de Bomberos +3|La Gaceta 35913]]"
 paginas: "A. 15 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220503-35913/download"
@@ -21,7 +21,7 @@ huella: "9a7a0be5a6979a43"
 | Tipo de acto | Decreto |
 | Número | PCM-11-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35913 (2022-05-03)\|La Gaceta 35913]] del 2022-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35913 (2022-05-03) - Reglamento de Fondos de Bomberos +3\|La Gaceta 35913]] del 2022-05-03 |
 | Páginas | A. 15 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

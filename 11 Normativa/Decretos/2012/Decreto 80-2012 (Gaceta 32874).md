@@ -6,7 +6,7 @@ titulo: "DECRETO No. 80-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32874
 gaceta_fecha: "2012-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32874 (2012-07-17)|La Gaceta 32874]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32874 (2012-07-17) - Intereses por deducciones, préstamos INJUPEMP +2|La Gaceta 32874]]"
 paginas: "A. 2 - 7"
 sumario: "Decretos Nos.: 78-2012, 80-2012 y 97-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120717-32874/download"
@@ -21,7 +21,7 @@ huella: "a7b1d3d076140738"
 | Tipo de acto | Decreto |
 | Número | 80-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32874 (2012-07-17)\|La Gaceta 32874]] del 2012-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32874 (2012-07-17) - Intereses por deducciones, préstamos INJUPEMP +2\|La Gaceta 32874]] del 2012-07-17 |
 | Páginas | A. 2 - 7 |
 | Según el sumario de La Gaceta | Decretos Nos.: 78-2012, 80-2012 y 97-2012. |
 

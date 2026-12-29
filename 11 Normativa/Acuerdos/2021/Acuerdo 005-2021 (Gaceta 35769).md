@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 005-2021"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 35769
 gaceta_fecha: "2021-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35769 (2021-11-11)|La Gaceta 35769]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35769 (2021-11-11) - Autorización a Gobernación, Presupuesto 2021 +4|La Gaceta 35769]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo Ejecutivo 005-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211111-35769/download"
@@ -21,7 +21,7 @@ huella: "22bbd5e766d22948"
 | Tipo de acto | Acuerdo |
 | Número | 005-2021 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35769 (2021-11-11)\|La Gaceta 35769]] del 2021-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35769 (2021-11-11) - Autorización a Gobernación, Presupuesto 2021 +4\|La Gaceta 35769]] del 2021-11-11 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 005-2021 |
 

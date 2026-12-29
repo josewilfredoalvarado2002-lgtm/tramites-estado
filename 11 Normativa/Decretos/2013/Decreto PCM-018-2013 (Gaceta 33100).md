@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-018-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33100
 gaceta_fecha: "2013-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33100 (2013-04-16)|La Gaceta 33100]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33100 (2013-04-16) - Expropiación colonia Crucitas del Picacho +1|La Gaceta 33100]]"
 paginas: "A. 5 - 8"
 sumario: "PCM-018- 2013 Decreta: Declarar la expropiación forzosa por causa de necesidad pública del inmueble que ocupa el asentamiento humano denominado “COLONIA CRUCITAS DEL PICACHO”, situado en el municipio del Distrito Central, departamento de Francisco Morazán, en las faldas del Cerro El Picacho en esta ciudad capital."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130416-33100/download"
@@ -21,7 +21,7 @@ huella: "f1d0d2ebb46fcba5"
 | Tipo de acto | Decreto |
 | Número | PCM-018-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33100 (2013-04-16)\|La Gaceta 33100]] del 2013-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33100 (2013-04-16) - Expropiación colonia Crucitas del Picacho +1\|La Gaceta 33100]] del 2013-04-16 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | PCM-018- 2013 Decreta: Declarar la expropiación forzosa por causa de necesidad pública del inmueble que ocupa el asentamiento humano denominado “COLONIA CRUCITAS DEL PICACHO”, situado en el municipio del Distrito Central, departamento de Francisco Morazán, en las faldas del Cerro El Picacho en esta ciudad capital. |
 

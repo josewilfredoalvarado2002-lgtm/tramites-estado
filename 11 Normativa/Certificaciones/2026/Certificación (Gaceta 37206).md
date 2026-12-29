@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto Hondureño de Seguridad Social IHSS"
 gaceta_numero: 37206
 gaceta_fecha: "2026-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37206 (2026-07-29)|La Gaceta 37206]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37206 (2026-07-29) - Reglamento de Flota Vehicular del IHSS +1|La Gaceta 37206]]"
 paginas: "A. 8 - 32"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260729-37206/download"
@@ -21,7 +21,7 @@ huella: "fc62d34e50f915f3"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto Hondureño de Seguridad Social IHSS |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37206 (2026-07-29)\|La Gaceta 37206]] del 2026-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37206 (2026-07-29) - Reglamento de Flota Vehicular del IHSS +1\|La Gaceta 37206]] del 2026-07-29 |
 | Páginas | A. 8 - 32 |
 | Según el sumario de La Gaceta | Certificación |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 27-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32821
 gaceta_fecha: "2012-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32821 (2012-05-16)|La Gaceta 32821]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32821 (2012-05-16) - Sustituciones temporales de funcionarios +6|La Gaceta 32821]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 07-2012, 27-2012,46-B-2011, 1206-2012, 1247-2012.(2893-201 B-20)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120516-32821/download"
@@ -21,7 +21,7 @@ huella: "b0ae312f573193a1"
 | Tipo de acto | Acuerdo |
 | Número | 27-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32821 (2012-05-16)\|La Gaceta 32821]] del 2012-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32821 (2012-05-16) - Sustituciones temporales de funcionarios +6\|La Gaceta 32821]] del 2012-05-16 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 07-2012, 27-2012,46-B-2011, 1206-2012, 1247-2012.(2893-201 B-20). |
 

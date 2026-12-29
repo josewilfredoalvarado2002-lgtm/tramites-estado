@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-003-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35484
 gaceta_fecha: "2021-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35484 (2021-01-11)|La Gaceta 35484]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35484 (2021-01-11) - Suspensión de cabildos abiertos, COVID-19 +1|La Gaceta 35484]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-003-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210111-35484/download"
@@ -21,7 +21,7 @@ huella: "02464772f459bcde"
 | Tipo de acto | Decreto |
 | Número | PCM-003-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35484 (2021-01-11)\|La Gaceta 35484]] del 2021-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35484 (2021-01-11) - Suspensión de cabildos abiertos, COVID-19 +1\|La Gaceta 35484]] del 2021-01-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-003-2021 |
 

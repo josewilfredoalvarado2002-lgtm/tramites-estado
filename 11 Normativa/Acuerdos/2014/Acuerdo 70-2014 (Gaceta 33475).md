@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 70-2014"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33475
 gaceta_fecha: "2014-07-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33475 (2014-07-10)|La Gaceta 33475]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33475 (2014-07-10) - Nombramientos y cancelaciones (15)|La Gaceta 33475]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Nos.: 62-2014, 63-2014, 64-2014, 65-2014, 66-2014, 67-2014, 68-2014, 69-2014, 70-2014, 71-2014, 72-2014, 73-2014, 74-2014, 75-2014 y 76-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140710-33475/download"
@@ -21,7 +21,7 @@ huella: "256cf4723dc65a88"
 | Tipo de acto | Acuerdo |
 | Número | 70-2014 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33475 (2014-07-10)\|La Gaceta 33475]] del 2014-07-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33475 (2014-07-10) - Nombramientos y cancelaciones (15)\|La Gaceta 33475]] del 2014-07-10 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 62-2014, 63-2014, 64-2014, 65-2014, 66-2014, 67-2014, 68-2014, 69-2014, 70-2014, 71-2014, 72-2014, 73-2014, 74-2014, 75-2014 y 76-2014. |
 

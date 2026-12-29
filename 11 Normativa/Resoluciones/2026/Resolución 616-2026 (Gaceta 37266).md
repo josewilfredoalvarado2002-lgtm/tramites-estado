@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 616-2026"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37266
 gaceta_fecha: "2026-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37266 (2026-10-09)|La Gaceta 37266]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37266 (2026-10-09) - Personalidad jurídica agua Patuca|La Gaceta 37266]]"
 paginas: "A. 1 - 8"
 sumario: "Resolución No. 616-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261009-37266/download"
@@ -21,7 +21,7 @@ huella: "70e676d4f6df67fb"
 | Tipo de acto | Resolución |
 | Número | 616-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37266 (2026-10-09)\|La Gaceta 37266]] del 2026-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37266 (2026-10-09) - Personalidad jurídica agua Patuca\|La Gaceta 37266]] del 2026-10-09 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 616-2026 |
 

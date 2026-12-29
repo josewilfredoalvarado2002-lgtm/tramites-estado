@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decretos número 24-2017 y 25-2017.; Ac
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34353
 gaceta_fecha: "2017-06-01"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34353 (2017-06-01)|La Gaceta 34353]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34353 (2017-06-01) - Interpretación Ley contra Lavado de Activos|La Gaceta 34353]]"
 paginas: "A. 1 - 12"
 sumario: "Decretos número 24-2017 y 25-2017.; Acuerdo Ejecutivo Número 232; Acuerdos Nos. 055-2017, 056-2017, 057-2017 y 058-2017.; Acuerdo-SAR-007-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170601-34353/download"
@@ -21,7 +21,7 @@ huella: "063044ab741f596a"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34353 (2017-06-01)\|La Gaceta 34353]] del 2017-06-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34353 (2017-06-01) - Interpretación Ley contra Lavado de Activos\|La Gaceta 34353]] del 2017-06-01 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decretos número 24-2017 y 25-2017.; Acuerdo Ejecutivo Número 232; Acuerdos Nos. 055-2017, 056-2017, 057-2017 y 058-2017.; Acuerdo-SAR-007-2017 |
 

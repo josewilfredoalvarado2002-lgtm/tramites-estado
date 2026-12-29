@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1359-SE-2024"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36707
 gaceta_fecha: "2024-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36707 (2024-12-05)|La Gaceta 36707]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36707 (2024-12-05) - Reglamento de las Redes Educativas +1|La Gaceta 36707]]"
 paginas: "A. 1 - 13"
 sumario: "Acuerdo No. 1359-SE-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241205-36707/download"
@@ -21,7 +21,7 @@ huella: "d782061e6be41819"
 | Tipo de acto | Acuerdo |
 | Número | 1359-SE-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36707 (2024-12-05)\|La Gaceta 36707]] del 2024-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36707 (2024-12-05) - Reglamento de las Redes Educativas +1\|La Gaceta 36707]] del 2024-12-05 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Acuerdo No. 1359-SE-2024 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 124-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34226
 gaceta_fecha: "2016-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34226 (2016-12-30)|La Gaceta 34226]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34226 (2016-12-30) - Ley de Alerta AMBER +6|La Gaceta 34226]]"
 paginas: "A. 12 - 16"
 sumario: "Decretos Nos. 129-2016, 135-2016, 141-2015,142-2015, 164-2015, 119-2015 y 124-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161230-34226/download"
@@ -21,7 +21,7 @@ huella: "8bc21cbbddc651d0"
 | Tipo de acto | Decreto |
 | Número | 124-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34226 (2016-12-30)\|La Gaceta 34226]] del 2016-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34226 (2016-12-30) - Ley de Alerta AMBER +6\|La Gaceta 34226]] del 2016-12-30 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Decretos Nos. 129-2016, 135-2016, 141-2015,142-2015, 164-2015, 119-2015 y 124-2015. |
 

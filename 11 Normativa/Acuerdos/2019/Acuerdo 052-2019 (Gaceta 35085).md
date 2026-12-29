@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 052-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 35085
 gaceta_fecha: "2019-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35085 (2019-10-30)|La Gaceta 35085]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35085 (2019-10-30) - Traslado presupuestario +2|La Gaceta 35085]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo Ejecutivo No. 052-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191030-35085/download"
@@ -21,7 +21,7 @@ huella: "fe38fa98fa348a54"
 | Tipo de acto | Acuerdo |
 | Número | 052-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35085 (2019-10-30)\|La Gaceta 35085]] del 2019-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35085 (2019-10-30) - Traslado presupuestario +2\|La Gaceta 35085]] del 2019-10-30 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 052-2019 |
 

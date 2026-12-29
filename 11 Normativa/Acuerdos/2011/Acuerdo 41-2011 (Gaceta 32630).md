@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 41-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32630
 gaceta_fecha: "2011-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32630 (2011-09-27)|La Gaceta 32630]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32630 (2011-09-27) - Nombramientos y cancelaciones (5)|La Gaceta 32630]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos. 41-2011, 42-2011, 64-2010, 1084-2011 y 3480-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110927-32630/download"
@@ -21,7 +21,7 @@ huella: "09c2d09fe34f0190"
 | Tipo de acto | Acuerdo |
 | Número | 41-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32630 (2011-09-27)\|La Gaceta 32630]] del 2011-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32630 (2011-09-27) - Nombramientos y cancelaciones (5)\|La Gaceta 32630]] del 2011-09-27 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 41-2011, 42-2011, 64-2010, 1084-2011 y 3480-2011 |
 

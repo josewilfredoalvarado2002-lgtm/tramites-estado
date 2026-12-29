@@ -6,7 +6,7 @@ titulo: "ACUERDO SEN-020-2021"
 emisor: "Secretaría de estado en el Despacho de Energía"
 gaceta_numero: 35679
 gaceta_fecha: "2021-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35679 (2021-08-06)|La Gaceta 35679]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35679 (2021-08-06) - Financiamiento del Banco Mundial +6|La Gaceta 35679]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo SEN-020-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210806-35679/download"
@@ -21,7 +21,7 @@ huella: "1c4179afd0be2f02"
 | Tipo de acto | Acuerdo |
 | Número | SEN-020-2021 |
 | Emisor | Secretaría de estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35679 (2021-08-06)\|La Gaceta 35679]] del 2021-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35679 (2021-08-06) - Financiamiento del Banco Mundial +6\|La Gaceta 35679]] del 2021-08-06 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo SEN-020-2021 |
 

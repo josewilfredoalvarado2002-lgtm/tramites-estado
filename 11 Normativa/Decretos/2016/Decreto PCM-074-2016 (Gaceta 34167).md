@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM- 074-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34167
 gaceta_fecha: "2016-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34167 (2016-10-22)|La Gaceta 34167]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34167 (2016-10-22) - Supervisión Teupasenti-Las Crucitas +3|La Gaceta 34167]]"
 paginas: "A. 22 - 27"
 sumario: "Decreto Ejecutivo Número PCM-074-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161022-34167/download"
@@ -21,7 +21,7 @@ huella: "a61629c8d4b2bed3"
 | Tipo de acto | Decreto |
 | Número | PCM-074-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34167 (2016-10-22)\|La Gaceta 34167]] del 2016-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34167 (2016-10-22) - Supervisión Teupasenti-Las Crucitas +3\|La Gaceta 34167]] del 2016-10-22 |
 | Páginas | A. 22 - 27 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-074-2016 |
 

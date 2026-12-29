@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 229-2020"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 35449
 gaceta_fecha: "2020-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35449 (2020-12-04)|La Gaceta 35449]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35449 (2020-12-04) - Medida temporal, puesto Agua Caliente +1|La Gaceta 35449]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 229-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201204-35449/download"
@@ -21,7 +21,7 @@ huella: "0518419233f84cbf"
 | Tipo de acto | Acuerdo |
 | Número | 229-2020 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35449 (2020-12-04)\|La Gaceta 35449]] del 2020-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35449 (2020-12-04) - Medida temporal, puesto Agua Caliente +1\|La Gaceta 35449]] del 2020-12-04 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 229-2020 |
 

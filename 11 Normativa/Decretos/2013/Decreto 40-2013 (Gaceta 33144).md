@@ -6,7 +6,7 @@ titulo: "DECRETO No. 40-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33144
 gaceta_fecha: "2013-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33144 (2013-06-07)|La Gaceta 33144]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33144 (2013-06-07) - Ley Servicio Diplomático y Consular +4|La Gaceta 33144]]"
 paginas: "A. 1 - 6"
 sumario: "40-2013 Decreta: Aprobar en todas y cada una de sus partes el ACUERDO No. 27-DGTC, de fecha 9 de noviembre de 2011, enviado por el Poder Ejecutivo a través de la Secretaríade Estado en el Despacho de Relaciones Exteriores."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130607-33144/download"
@@ -21,7 +21,7 @@ huella: "82e6298f9a329437"
 | Tipo de acto | Decreto |
 | Número | 40-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33144 (2013-06-07)\|La Gaceta 33144]] del 2013-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33144 (2013-06-07) - Ley Servicio Diplomático y Consular +4\|La Gaceta 33144]] del 2013-06-07 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | 40-2013 Decreta: Aprobar en todas y cada una de sus partes el ACUERDO No. 27-DGTC, de fecha 9 de noviembre de 2011, enviado por el Poder Ejecutivo a través de la Secretaríade Estado en el Despacho de Relaciones Exteriores. |
 

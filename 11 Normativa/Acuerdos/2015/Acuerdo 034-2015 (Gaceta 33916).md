@@ -6,7 +6,7 @@ titulo: "ACUERDO 034-2015"
 emisor: "INSTITUTO NACIONAL DE CONSERVA CIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE. ICF"
 gaceta_numero: 33916
 gaceta_fecha: "2015-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33916 (2015-12-23)|La Gaceta 33916]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33916 (2015-12-23) - Amnistía en deudas de energía eléctrica +2|La Gaceta 33916]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo 034-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151223-33916/download"
@@ -21,7 +21,7 @@ huella: "fbfbcc5d6311ba25"
 | Tipo de acto | Acuerdo |
 | Número | 034-2015 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVA CIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE. ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33916 (2015-12-23)\|La Gaceta 33916]] del 2015-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33916 (2015-12-23) - Amnistía en deudas de energía eléctrica +2\|La Gaceta 33916]] del 2015-12-23 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo 034-2015. |
 

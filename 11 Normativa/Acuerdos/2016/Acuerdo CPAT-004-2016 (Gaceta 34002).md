@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO CPAT-004-2016"
 emisor: "Presidencia de la"
 gaceta_numero: 34002
 gaceta_fecha: "2016-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34002 (2016-04-07)|La Gaceta 34002]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34002 (2016-04-07) - Traslado de plazos por supresión de la DEI +4|La Gaceta 34002]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdo Número CPAT-002-2016, CPAT-003- 2016, CPAT-004-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160407-34002/download"
@@ -21,7 +21,7 @@ huella: "bcc1a06e2cb22161"
 | Tipo de acto | Acuerdo |
 | Número | CPAT-004-2016 |
 | Emisor | Presidencia de la |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34002 (2016-04-07)\|La Gaceta 34002]] del 2016-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34002 (2016-04-07) - Traslado de plazos por supresión de la DEI +4\|La Gaceta 34002]] del 2016-04-07 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Número CPAT-002-2016, CPAT-003- 2016, CPAT-004-2016. |
 

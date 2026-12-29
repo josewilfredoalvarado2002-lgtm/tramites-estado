@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 0281.; Acuerdo DEI-SG-189-2
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 33728
 gaceta_fecha: "2015-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33728 (2015-05-13)|La Gaceta 33728]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33728 (2015-05-13) - Bancos de materiales, Goascorán|La Gaceta 33728]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 0281.; Acuerdo DEI-SG-189-2014.; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150513-33728/download"
@@ -21,7 +21,7 @@ huella: "a5cf5bcdf26604be"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33728 (2015-05-13)\|La Gaceta 33728]] del 2015-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33728 (2015-05-13) - Bancos de materiales, Goascorán\|La Gaceta 33728]] del 2015-05-13 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 0281.; Acuerdo DEI-SG-189-2014.; AVANCE |
 

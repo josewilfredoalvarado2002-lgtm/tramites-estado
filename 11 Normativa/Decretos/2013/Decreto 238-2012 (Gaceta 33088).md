@@ -6,7 +6,7 @@ titulo: "DECRETO No. 238-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33088
 gaceta_fecha: "2013-04-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33088 (2013-04-02)|La Gaceta 33088]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33088 (2013-04-02) - Ley General de Minería +1|La Gaceta 33088]]"
 paginas: "A. 1 - 23"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130402-33088/download"
@@ -21,7 +21,7 @@ huella: "d2a46195ed7d79e5"
 | Tipo de acto | Decreto |
 | Número | 238-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33088 (2013-04-02)\|La Gaceta 33088]] del 2013-04-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33088 (2013-04-02) - Ley General de Minería +1\|La Gaceta 33088]] del 2013-04-02 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

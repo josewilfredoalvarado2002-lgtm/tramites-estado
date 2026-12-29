@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 916-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33420
 gaceta_fecha: "2014-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07)|La Gaceta 33420]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07) - Reforma Ley de Propiedad +4|La Gaceta 33420]]"
 paginas: "A. 18 - 20"
 sumario: "Acuerdos Nos.: 916-13 y 917-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140507-33420/download"
@@ -21,7 +21,7 @@ huella: "ed866d039e01ae4e"
 | Tipo de acto | Acuerdo |
 | Número | 916-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07)\|La Gaceta 33420]] del 2014-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07) - Reforma Ley de Propiedad +4\|La Gaceta 33420]] del 2014-05-07 |
 | Páginas | A. 18 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 916-13 y 917-13. |
 

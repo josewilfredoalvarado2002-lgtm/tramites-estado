@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 583-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36705
 gaceta_fecha: "2024-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36705 (2024-12-03)|La Gaceta 36705]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36705 (2024-12-03) - Autorización de viaje +2|La Gaceta 36705]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Nos. 564-2024, 583-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241203-36705/download"
@@ -21,7 +21,7 @@ huella: "e406dceae31733b2"
 | Tipo de acto | Acuerdo |
 | Número | 583-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36705 (2024-12-03)\|La Gaceta 36705]] del 2024-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36705 (2024-12-03) - Autorización de viaje +2\|La Gaceta 36705]] del 2024-12-03 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 564-2024, 583-2024 |
 

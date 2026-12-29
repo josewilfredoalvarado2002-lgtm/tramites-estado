@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 008-2011"
 emisor: "SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR Y POBLACIÓN"
 gaceta_numero: 32553
 gaceta_fecha: "2011-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32553 (2011-06-28)|La Gaceta 32553]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32553 (2011-06-28) - Parque Nacional Cuyamel Omoa +3|La Gaceta 32553]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Nos.: GDO-007-2011,GDO-008-2011, GDO-009-2011 yGDO-010-2011.INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF)Acuerdo No. 008-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110628-32553/download"
@@ -21,7 +21,7 @@ huella: "ef20d0aa37e9c414"
 | Tipo de acto | Acuerdo |
 | Número | 008-2011 |
 | Emisor | SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR Y POBLACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32553 (2011-06-28)\|La Gaceta 32553]] del 2011-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32553 (2011-06-28) - Parque Nacional Cuyamel Omoa +3\|La Gaceta 32553]] del 2011-06-28 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-007-2011,GDO-008-2011, GDO-009-2011 yGDO-010-2011.INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF)Acuerdo No. 008-2011. |
 

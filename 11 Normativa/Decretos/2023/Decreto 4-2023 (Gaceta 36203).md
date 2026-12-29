@@ -6,7 +6,7 @@ titulo: "DECRETO No. 4-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36203
 gaceta_fecha: "2023-04-13"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36203 (2023-04-13)|La Gaceta 36203]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36203 (2023-04-13) - Represa ríos San José y Jacaleapa|La Gaceta 36203]]"
 paginas: "A. 1 - 116"
 sumario: "Decreto No. 4-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230413-36203/download"
@@ -21,7 +21,7 @@ huella: "bd350d4f39b0a521"
 | Tipo de acto | Decreto |
 | Número | 4-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36203 (2023-04-13)\|La Gaceta 36203]] del 2023-04-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36203 (2023-04-13) - Represa ríos San José y Jacaleapa\|La Gaceta 36203]] del 2023-04-13 |
 | Páginas | A. 1 - 116 |
 | Según el sumario de La Gaceta | Decreto No. 4-2023 |
 

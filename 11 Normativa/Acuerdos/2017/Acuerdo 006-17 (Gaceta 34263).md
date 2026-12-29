@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 006-17"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34263
 gaceta_fecha: "2017-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34263 (2017-02-11)|La Gaceta 34263]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34263 (2017-02-11) - Contratos de embalses de agua (10)|La Gaceta 34263]]"
 paginas: "A. 6 - 10"
 sumario: "Acuerdos Nos. 005-17, 006-17, 007-17, 008-17, 009-17, 010-17, 011-17, 012-17 013-17, 014-17."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170211-34263/download"
@@ -21,7 +21,7 @@ huella: "1c075f899aa5a0db"
 | Tipo de acto | Acuerdo |
 | Número | 006-17 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34263 (2017-02-11)\|La Gaceta 34263]] del 2017-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34263 (2017-02-11) - Contratos de embalses de agua (10)\|La Gaceta 34263]] del 2017-02-11 |
 | Páginas | A. 6 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 005-17, 006-17, 007-17, 008-17, 009-17, 010-17, 011-17, 012-17 013-17, 014-17. |
 

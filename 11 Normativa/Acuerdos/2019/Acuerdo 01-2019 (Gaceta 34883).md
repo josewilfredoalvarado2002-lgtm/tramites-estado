@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34883
 gaceta_fecha: "2019-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34883 (2019-02-28)|La Gaceta 34883]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34883 (2019-02-28) - Delegación del Programa Honduras 2020 +5|La Gaceta 34883]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Nos. 223-2018, 01-2019, 05-2019, 07-2019, 08-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190228-34883/download"
@@ -21,7 +21,7 @@ huella: "47ea7611049db9cb"
 | Tipo de acto | Acuerdo |
 | Número | 01-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34883 (2019-02-28)\|La Gaceta 34883]] del 2019-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34883 (2019-02-28) - Delegación del Programa Honduras 2020 +5\|La Gaceta 34883]] del 2019-02-28 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 223-2018, 01-2019, 05-2019, 07-2019, 08-2019 |
 

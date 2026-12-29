@@ -6,7 +6,7 @@ titulo: "DECRETO No. 129-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33203
 gaceta_fecha: "2013-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33203 (2013-08-15)|La Gaceta 33203]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33203 (2013-08-15) - Contrato supervisión Villa San Antonio|La Gaceta 33203]]"
 paginas: "A. 1 - 12"
 sumario: "PODER LEGISLATIVO129-2013 Aprobar en todas y cada una de sus partes la Modificación No. 5, al Contrato de Consultoría para la Supervisión de la Construcción de la CARRETERA VILLA SAN ANTONIOGOASCORÁN, SECCIONES 1-A y 1-B."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130815-33203/download"
@@ -21,7 +21,7 @@ huella: "b4da1e229d612107"
 | Tipo de acto | Decreto |
 | Número | 129-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33203 (2013-08-15)\|La Gaceta 33203]] del 2013-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33203 (2013-08-15) - Contrato supervisión Villa San Antonio\|La Gaceta 33203]] del 2013-08-15 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO129-2013 Aprobar en todas y cada una de sus partes la Modificación No. 5, al Contrato de Consultoría para la Supervisión de la Construcción de la CARRETERA VILLA SAN ANTONIOGOASCORÁN, SECCIONES 1-A y 1-B. |
 

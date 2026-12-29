@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos CREE-074, CREE-075, CREE-076, 
 emisor: "COMISIÓN REGULADORA DE ENERGIA ELÉCTRICA CREE"
 gaceta_numero: 35302
 gaceta_fecha: "2020-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35302 (2020-07-03)|La Gaceta 35302]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35302 (2020-07-03) - Reforma Resolución CREE-009|La Gaceta 35302]]"
 paginas: "A. 1 - 144"
 sumario: "Acuerdos CREE-074, CREE-075, CREE-076, CREE-077"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200703-35302/download"
@@ -21,7 +21,7 @@ huella: "fb5f6d8b1f880445"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMISIÓN REGULADORA DE ENERGIA ELÉCTRICA CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35302 (2020-07-03)\|La Gaceta 35302]] del 2020-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35302 (2020-07-03) - Reforma Resolución CREE-009\|La Gaceta 35302]] del 2020-07-03 |
 | Páginas | A. 1 - 144 |
 | Según el sumario de La Gaceta | Acuerdos CREE-074, CREE-075, CREE-076, CREE-077 |
 

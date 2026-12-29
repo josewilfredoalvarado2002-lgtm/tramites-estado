@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2023"
 emisor: "UNION DE NOTARIOS DE HONDURAS"
 gaceta_numero: 36454
 gaceta_fecha: "2024-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36454 (2024-02-07)|La Gaceta 36454]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36454 (2024-02-07) - Reforma Reglamento Fondo de los Notarios|La Gaceta 36454]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 001-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240207-36454/download"
@@ -21,7 +21,7 @@ huella: "d1e71f3aadfcea63"
 | Tipo de acto | Acuerdo |
 | Número | 001-2023 |
 | Emisor | UNION DE NOTARIOS DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36454 (2024-02-07)\|La Gaceta 36454]] del 2024-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36454 (2024-02-07) - Reforma Reglamento Fondo de los Notarios\|La Gaceta 36454]] del 2024-02-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2023 |
 

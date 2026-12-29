@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 32732
 gaceta_fecha: "2012-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32732 (2012-01-27)|La Gaceta 32732]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32732 (2012-01-27) - Personalidad Vida con Propósito +1|La Gaceta 32732]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210127-32731/download"
@@ -21,7 +21,7 @@ huella: "66c43138e8e90d57"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32732 (2012-01-27)\|La Gaceta 32732]] del 2012-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32732 (2012-01-27) - Personalidad Vida con Propósito +1\|La Gaceta 32732]] del 2012-01-27 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

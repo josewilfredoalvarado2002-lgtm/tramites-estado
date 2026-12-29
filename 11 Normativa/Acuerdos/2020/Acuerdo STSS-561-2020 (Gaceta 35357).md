@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. STSS-561-2020"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35357
 gaceta_fecha: "2020-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35357 (2020-08-29)|La Gaceta 35357]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35357 (2020-08-29) - Sociedad mercantil para aeropuertos +3|La Gaceta 35357]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo Ejecutivo No. STSS-561-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200829-35357/download"
@@ -21,7 +21,7 @@ huella: "1306a205fa60e225"
 | Tipo de acto | Acuerdo |
 | Número | STSS-561-2020 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35357 (2020-08-29)\|La Gaceta 35357]] del 2020-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35357 (2020-08-29) - Sociedad mercantil para aeropuertos +3\|La Gaceta 35357]] del 2020-08-29 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. STSS-561-2020 |
 

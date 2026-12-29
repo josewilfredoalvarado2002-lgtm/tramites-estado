@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 15-2014"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 33485
 gaceta_fecha: "2014-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33485 (2014-07-22)|La Gaceta 33485]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33485 (2014-07-22) - Préstamo del BCIE +12|La Gaceta 33485]]"
 paginas: "A. 12 - 13"
 sumario: "Acuedos Ejecutivos Nos.: 107, 253 y 425-2014.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. 918-13; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBENACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos.: 10-2014, 11-2014, 12-2014, 13-2014, 142014, 15-2014, 16-2014, 17-2014, 18-2014, 19-2014, 202014 y 21-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140722-33485/download"
@@ -21,7 +21,7 @@ huella: "4977e5f46a2e89cd"
 | Tipo de acto | Acuerdo |
 | Número | 15-2014 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33485 (2014-07-22)\|La Gaceta 33485]] del 2014-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33485 (2014-07-22) - Préstamo del BCIE +12\|La Gaceta 33485]] del 2014-07-22 |
 | Páginas | A. 12 - 13 |
 | Según el sumario de La Gaceta | Acuedos Ejecutivos Nos.: 107, 253 y 425-2014.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. 918-13; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBENACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos.: 10-2014, 11-2014, 12-2014, 13-2014, 142014, 15-2014, 16-2014, 17-2014, 18-2014, 19-2014, 202014 y 21-2014. |
 

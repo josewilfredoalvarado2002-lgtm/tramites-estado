@@ -6,7 +6,7 @@ titulo: "DECRETO No. 40-2023"
 emisor: "Poder Legislativo"
 gaceta_numero: 36243
 gaceta_fecha: "2023-06-01"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36243 (2023-06-01)|La Gaceta 36243]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36243 (2023-06-01) - Reforma Decreto 42-2022, Amnistía Migratoria +1|La Gaceta 36243]]"
 paginas: "A. 4 - 8"
 sumario: "Decretos Nos. 39-2023, 40-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230601-36243/download"
@@ -21,7 +21,7 @@ huella: "5f1b7262dc768e83"
 | Tipo de acto | Decreto |
 | Número | 40-2023 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36243 (2023-06-01)\|La Gaceta 36243]] del 2023-06-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36243 (2023-06-01) - Reforma Decreto 42-2022, Amnistía Migratoria +1\|La Gaceta 36243]] del 2023-06-01 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 39-2023, 40-2023 |
 

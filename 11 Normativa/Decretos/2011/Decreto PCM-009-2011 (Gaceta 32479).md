@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-009-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32479
 gaceta_fecha: "2011-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32479 (2011-03-29)|La Gaceta 32479]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32479 (2011-03-29) - Reforma Disposiciones del Presupuesto +5|La Gaceta 32479]]"
 paginas: "A. 14 - 15"
 sumario: "Decretos Nos.: PCM-008-2011, PCM-009-2011 y PCM-012-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110329-32479/download"
@@ -21,7 +21,7 @@ huella: "a1ba740b05d12d20"
 | Tipo de acto | Decreto |
 | Número | PCM-009-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32479 (2011-03-29)\|La Gaceta 32479]] del 2011-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32479 (2011-03-29) - Reforma Disposiciones del Presupuesto +5\|La Gaceta 32479]] del 2011-03-29 |
 | Páginas | A. 14 - 15 |
 | Según el sumario de La Gaceta | Decretos Nos.: PCM-008-2011, PCM-009-2011 y PCM-012-2011. |
 

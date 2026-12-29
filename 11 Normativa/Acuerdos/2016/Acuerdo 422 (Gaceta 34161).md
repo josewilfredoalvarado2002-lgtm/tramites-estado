@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 422"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34161
 gaceta_fecha: "2016-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34161 (2016-10-14)|La Gaceta 34161]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34161 (2016-10-14) - Contrato 083-2014 de energía +1|La Gaceta 34161]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Número: 422"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161014-34161/download"
@@ -21,7 +21,7 @@ huella: "f63ccb02c5a90577"
 | Tipo de acto | Acuerdo |
 | Número | 422 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34161 (2016-10-14)\|La Gaceta 34161]] del 2016-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34161 (2016-10-14) - Contrato 083-2014 de energía +1\|La Gaceta 34161]] del 2016-10-14 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Número: 422 |
 

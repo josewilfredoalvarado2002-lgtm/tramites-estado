@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 009-2016"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 34244
 gaceta_fecha: "2017-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34244 (2017-01-20)|La Gaceta 34244]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34244 (2017-01-20) - Comisión contra la Violencia Armada|La Gaceta 34244]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170120-34244/download"
@@ -21,7 +21,7 @@ huella: "4cab9173b6403e4f"
 | Tipo de acto | Acuerdo |
 | Número | 009-2016 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34244 (2017-01-20)\|La Gaceta 34244]] del 2017-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34244 (2017-01-20) - Comisión contra la Violencia Armada\|La Gaceta 34244]] del 2017-01-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

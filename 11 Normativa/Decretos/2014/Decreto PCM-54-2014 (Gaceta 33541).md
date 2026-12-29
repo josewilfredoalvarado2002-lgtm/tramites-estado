@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 54-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33541
 gaceta_fecha: "2014-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33541 (2014-09-26)|La Gaceta 33541]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33541 (2014-09-26) - Abastecimiento de medicamentos +2|La Gaceta 33541]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140926-33541/download"
@@ -21,7 +21,7 @@ huella: "c847e26e9ffbc1f1"
 | Tipo de acto | Decreto |
 | Número | PCM-54-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33541 (2014-09-26)\|La Gaceta 33541]] del 2014-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33541 (2014-09-26) - Abastecimiento de medicamentos +2\|La Gaceta 33541]] del 2014-09-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

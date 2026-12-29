@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D. SENASA 001-2022"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 35860
 gaceta_fecha: "2022-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35860 (2022-02-28)|La Gaceta 35860]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35860 (2022-02-28) - Reforma Reglamento de Tasas del SENASA +3|La Gaceta 35860]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos C.D. SENASA 001-2022, C.D. SENASA 002-2022, C.D. SENASA 003-2022, SENASA N°. 185-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220228-35860/download"
@@ -21,7 +21,7 @@ huella: "ba256a9587b51203"
 | Tipo de acto | Acuerdo |
 | Número | 001-2022 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35860 (2022-02-28)\|La Gaceta 35860]] del 2022-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35860 (2022-02-28) - Reforma Reglamento de Tasas del SENASA +3\|La Gaceta 35860]] del 2022-02-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos C.D. SENASA 001-2022, C.D. SENASA 002-2022, C.D. SENASA 003-2022, SENASA N°. 185-2022 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-056-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35290
 gaceta_fecha: "2020-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35290 (2020-06-21)|La Gaceta 35290]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35290 (2020-06-21) - Prórroga de restricción de derechos|La Gaceta 35290]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-056-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200621-35290/download"
@@ -21,7 +21,7 @@ huella: "030f03e9e87c0c59"
 | Tipo de acto | Decreto |
 | Número | PCM-056-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35290 (2020-06-21)\|La Gaceta 35290]] del 2020-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35290 (2020-06-21) - Prórroga de restricción de derechos\|La Gaceta 35290]] del 2020-06-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-056-2020 |
 

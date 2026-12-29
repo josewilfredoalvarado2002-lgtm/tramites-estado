@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 089-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34168
 gaceta_fecha: "2016-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24)|La Gaceta 34168]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24) - Amnistía Tributaria Municipal +5|La Gaceta 34168]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 089-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161024-34168/download"
@@ -21,7 +21,7 @@ huella: "81655f920e8e1bbe"
 | Tipo de acto | Acuerdo |
 | Número | 089-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24)\|La Gaceta 34168]] del 2016-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24) - Amnistía Tributaria Municipal +5\|La Gaceta 34168]] del 2016-10-24 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 089-2016. |
 

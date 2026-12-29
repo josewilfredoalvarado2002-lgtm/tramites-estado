@@ -6,7 +6,7 @@ titulo: "DECRETO No. 22-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35005
 gaceta_fecha: "2019-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35005 (2019-07-25)|La Gaceta 35005]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35005 (2019-07-25) - Condecoración a la UPNFM +4|La Gaceta 35005]]"
 paginas: "A. 4 - 11"
 sumario: "Decretos Nos. 12-2019, 21-2019, 22-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190725-35005/download"
@@ -21,7 +21,7 @@ huella: "c73f319becf515cb"
 | Tipo de acto | Decreto |
 | Número | 22-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35005 (2019-07-25)\|La Gaceta 35005]] del 2019-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35005 (2019-07-25) - Condecoración a la UPNFM +4\|La Gaceta 35005]] del 2019-07-25 |
 | Páginas | A. 4 - 11 |
 | Según el sumario de La Gaceta | Decretos Nos. 12-2019, 21-2019, 22-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 025-2013"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 33325
 gaceta_fecha: "2014-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33325 (2014-01-10)|La Gaceta 33325]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33325 (2014-01-10) - Contratación directa de Seguridad +3|La Gaceta 33325]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerda: Ascender al grado inmediato superior de Subinspector de Policía a Inspector de Policía al miembro de la Policía Nacional Andy Wilfredo Aroca Zelaya. Acuerdos Ejecutivos Nos.: 024-2013, y 025-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140110-33325/download"
@@ -21,7 +21,7 @@ huella: "3ff2977639d7ce6b"
 | Tipo de acto | Acuerdo |
 | Número | 025-2013 |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33325 (2014-01-10)\|La Gaceta 33325]] del 2014-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33325 (2014-01-10) - Contratación directa de Seguridad +3\|La Gaceta 33325]] del 2014-01-10 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerda: Ascender al grado inmediato superior de Subinspector de Policía a Inspector de Policía al miembro de la Policía Nacional Andy Wilfredo Aroca Zelaya. Acuerdos Ejecutivos Nos.: 024-2013, y 025-2013. |
 

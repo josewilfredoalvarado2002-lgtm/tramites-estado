@@ -6,7 +6,7 @@ titulo: "DECRETO No. 63-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37152
 gaceta_fecha: "2026-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37152 (2026-05-27)|La Gaceta 37152]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37152 (2026-05-27) - Contrato Represa San José y Jacaleapa|La Gaceta 37152]]"
 paginas: "A. 1 - 168"
 sumario: "Decreto No. 63-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260527-37152/download"
@@ -21,7 +21,7 @@ huella: "8e9fc1adf38a39e7"
 | Tipo de acto | Decreto |
 | Número | 63-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37152 (2026-05-27)\|La Gaceta 37152]] del 2026-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37152 (2026-05-27) - Contrato Represa San José y Jacaleapa\|La Gaceta 37152]] del 2026-05-27 |
 | Páginas | A. 1 - 168 |
 | Según el sumario de La Gaceta | Decreto No. 63-2026 |
 

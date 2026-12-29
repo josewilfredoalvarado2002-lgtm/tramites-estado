@@ -6,7 +6,7 @@ titulo: "DECRETO No. 40-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34977
 gaceta_fecha: "2019-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34977 (2019-06-22)|La Gaceta 34977]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34977 (2019-06-22) - Condecoración a Embajadora de México +3|La Gaceta 34977]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 40-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190622-34977/download"
@@ -21,7 +21,7 @@ huella: "0aafe3220613a608"
 | Tipo de acto | Decreto |
 | Número | 40-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34977 (2019-06-22)\|La Gaceta 34977]] del 2019-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34977 (2019-06-22) - Condecoración a Embajadora de México +3\|La Gaceta 34977]] del 2019-06-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 40-2019 |
 

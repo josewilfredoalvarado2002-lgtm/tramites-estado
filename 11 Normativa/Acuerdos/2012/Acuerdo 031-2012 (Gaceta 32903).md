@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 031-2012"
 emisor: "No consta en la fuente"
 gaceta_numero: 32903
 gaceta_fecha: "2012-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32903 (2012-08-20)|La Gaceta 32903]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32903 (2012-08-20) - Titulación de tierras ancestrales +1|La Gaceta 32903]]"
 paginas: "A. 1 - 3"
 sumario: "031-2012 Acuerda: Establecer el “PROCEDIMIENTO ESPECIAL PARA LATITULACIÓN DE LAS TIERRAS ANCESTRALES DE LOS PUEBLOS INDÍGENAS Y AFRO HONDUREÑOS ASENTADOS DENTRO DE LA RESERVA DEL HOMBRE Y BIÓSFERA DEL RÍO PLÁTANO”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120820-32903/download"
@@ -21,7 +21,7 @@ huella: "e3d8c28fc2d9f40a"
 | Tipo de acto | Acuerdo |
 | Número | 031-2012 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32903 (2012-08-20)\|La Gaceta 32903]] del 2012-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32903 (2012-08-20) - Titulación de tierras ancestrales +1\|La Gaceta 32903]] del 2012-08-20 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | 031-2012 Acuerda: Establecer el “PROCEDIMIENTO ESPECIAL PARA LATITULACIÓN DE LAS TIERRAS ANCESTRALES DE LOS PUEBLOS INDÍGENAS Y AFRO HONDUREÑOS ASENTADOS DENTRO DE LA RESERVA DEL HOMBRE Y BIÓSFERA DEL RÍO PLÁTANO”. |
 

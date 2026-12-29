@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. SAG-178-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 37029
 gaceta_fecha: "2025-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37029 (2025-12-27)|La Gaceta 37029]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37029 (2025-12-27) - Pesquería del caracol rosado 2026 +4|La Gaceta 37029]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo Ministerial No. SAG-178-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251227-37029/download"
@@ -21,7 +21,7 @@ huella: "53ebda00dc07d5a1"
 | Tipo de acto | Acuerdo |
 | Número | SAG-178-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37029 (2025-12-27)\|La Gaceta 37029]] del 2025-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37029 (2025-12-27) - Pesquería del caracol rosado 2026 +4\|La Gaceta 37029]] del 2025-12-27 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. SAG-178-2025 |
 

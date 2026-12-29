@@ -6,7 +6,7 @@ titulo: "DECRETO No. 48-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37123
 gaceta_fecha: "2026-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37123 (2026-04-22)|La Gaceta 37123]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37123 (2026-04-22) - Partida a Obra Hermanas de Jesús +1|La Gaceta 37123]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 48-2026."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260422-37123/download"
@@ -21,7 +21,7 @@ huella: "5745d9e76d33b677"
 | Tipo de acto | Decreto |
 | Número | 48-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37123 (2026-04-22)\|La Gaceta 37123]] del 2026-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37123 (2026-04-22) - Partida a Obra Hermanas de Jesús +1\|La Gaceta 37123]] del 2026-04-22 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 48-2026. |
 

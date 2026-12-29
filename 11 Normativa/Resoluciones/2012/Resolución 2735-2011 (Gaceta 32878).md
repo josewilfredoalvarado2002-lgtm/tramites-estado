@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 2735-2011"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 32878
 gaceta_fecha: "2012-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32878 (2012-07-21)|La Gaceta 32878]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32878 (2012-07-21) - Personalidad jurídica agua Nueva Esperanza|La Gaceta 32878]]"
 paginas: "A. 1 - 4"
 sumario: "Resolución No. 2735-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120721-32878/download"
@@ -21,7 +21,7 @@ huella: "86586e7870251d13"
 | Tipo de acto | Resolución |
 | Número | 2735-2011 |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32878 (2012-07-21)\|La Gaceta 32878]] del 2012-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32878 (2012-07-21) - Personalidad jurídica agua Nueva Esperanza\|La Gaceta 32878]] del 2012-07-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Resolución No. 2735-2011. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 0073-ARSA-2025"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36843
 gaceta_fecha: "2025-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36843 (2025-05-21)|La Gaceta 36843]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36843 (2025-05-21) - Unidad de Inteligencia Sanitaria, ARSA|La Gaceta 36843]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número 0073-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250521-36843/download"
@@ -21,7 +21,7 @@ huella: "08307f87a6d5e248"
 | Tipo de acto | Acuerdo |
 | Número | 0073-ARSA-2025 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36843 (2025-05-21)\|La Gaceta 36843]] del 2025-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36843 (2025-05-21) - Unidad de Inteligencia Sanitaria, ARSA\|La Gaceta 36843]] del 2025-05-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 0073-ARSA-2025 |
 

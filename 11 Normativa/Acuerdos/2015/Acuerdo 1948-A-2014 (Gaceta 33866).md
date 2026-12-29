@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1948-A-2014"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33866
 gaceta_fecha: "2015-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33866 (2015-10-26)|La Gaceta 33866]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33866 (2015-10-26) - Suspensión de empleado +4|La Gaceta 33866]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos.: 1022-A-2014,1791-D-2014, 1944-2014 y 1948-A-2014.SECRETARÍA DE DESARROLLOECONÓMICO: Acuerdo No. 102-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151026-33866/download"
@@ -21,7 +21,7 @@ huella: "6768f6d09b79d76c"
 | Tipo de acto | Acuerdo |
 | Número | 1948-A-2014 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33866 (2015-10-26)\|La Gaceta 33866]] del 2015-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33866 (2015-10-26) - Suspensión de empleado +4\|La Gaceta 33866]] del 2015-10-26 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1022-A-2014,1791-D-2014, 1944-2014 y 1948-A-2014.SECRETARÍA DE DESARROLLOECONÓMICO: Acuerdo No. 102-2015. |
 

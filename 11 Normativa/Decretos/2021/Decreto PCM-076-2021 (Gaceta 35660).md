@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-076-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35660
 gaceta_fecha: "2021-07-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35660 (2021-07-18)|La Gaceta 35660]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35660 (2021-07-18) - Prórroga de restricción de derechos|La Gaceta 35660]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-076-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210718-35660/download"
@@ -21,7 +21,7 @@ huella: "4383f893efd9b932"
 | Tipo de acto | Decreto |
 | Número | PCM-076-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35660 (2021-07-18)\|La Gaceta 35660]] del 2021-07-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35660 (2021-07-18) - Prórroga de restricción de derechos\|La Gaceta 35660]] del 2021-07-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-076-2021 |
 

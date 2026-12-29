@@ -6,7 +6,7 @@ titulo: "DECRETO No. 96-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33637
 gaceta_fecha: "2015-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33637 (2015-01-21)|La Gaceta 33637]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33637 (2015-01-21) - Ley contra el Acoso Escolar +1|La Gaceta 33637]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150121-33637/download"
@@ -21,7 +21,7 @@ huella: "1f6c1055bc35b8b5"
 | Tipo de acto | Decreto |
 | Número | 96-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33637 (2015-01-21)\|La Gaceta 33637]] del 2015-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33637 (2015-01-21) - Ley contra el Acoso Escolar +1\|La Gaceta 33637]] del 2015-01-21 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

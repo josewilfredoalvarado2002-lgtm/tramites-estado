@@ -6,7 +6,7 @@ titulo: "DECRETO No. 75-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34803
 gaceta_fecha: "2018-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34803 (2018-11-24)|La Gaceta 34803]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34803 (2018-11-24) - Supervisión carretera La Esperanza-Camasca|La Gaceta 34803]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 75-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181124-347803/download"
@@ -21,7 +21,7 @@ huella: "0818e5f6ba59e975"
 | Tipo de acto | Decreto |
 | Número | 75-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34803 (2018-11-24)\|La Gaceta 34803]] del 2018-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34803 (2018-11-24) - Supervisión carretera La Esperanza-Camasca\|La Gaceta 34803]] del 2018-11-24 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 75-2018 |
 

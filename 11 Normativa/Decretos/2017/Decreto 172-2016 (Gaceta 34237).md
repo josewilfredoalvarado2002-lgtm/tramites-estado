@@ -6,7 +6,7 @@ titulo: "DECRETO No. 172-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34237
 gaceta_fecha: "2017-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34237 (2017-01-12)|La Gaceta 34237]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34237 (2017-01-12) - Comisión Interventora de la UNA|La Gaceta 34237]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Legislativo No. 172-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170112-34237/download"
@@ -21,7 +21,7 @@ huella: "080a05bbac7a1df1"
 | Tipo de acto | Decreto |
 | Número | 172-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34237 (2017-01-12)\|La Gaceta 34237]] del 2017-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34237 (2017-01-12) - Comisión Interventora de la UNA\|La Gaceta 34237]] del 2017-01-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Legislativo No. 172-2016 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-03-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35998
 gaceta_fecha: "2022-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35998 (2022-08-10)|La Gaceta 35998]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35998 (2022-08-10) - Derogación Reglamento Juntas de Concurso +4|La Gaceta 35998]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto Ejecutivo número PCM-03-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220810-35998/download"
@@ -21,7 +21,7 @@ huella: "04a60b19cc184255"
 | Tipo de acto | Decreto |
 | Número | PCM-03-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35998 (2022-08-10)\|La Gaceta 35998]] del 2022-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35998 (2022-08-10) - Derogación Reglamento Juntas de Concurso +4\|La Gaceta 35998]] del 2022-08-10 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-03-2022 |
 

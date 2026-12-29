@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34252
 gaceta_fecha: "2017-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34252 (2017-01-30)|La Gaceta 34252]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34252 (2017-01-30) - Reglamento Emisión de Bonos y Letras +1|La Gaceta 34252]]"
 paginas: "A. 8"
 sumario: "Acuerdo Ejecutivo No. 006-2017,Acuerdo Número 019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170130-34252/download"
@@ -21,7 +21,7 @@ huella: "e4a899b77b113179"
 | Tipo de acto | Acuerdo |
 | Número | 019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34252 (2017-01-30)\|La Gaceta 34252]] del 2017-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34252 (2017-01-30) - Reglamento Emisión de Bonos y Letras +1\|La Gaceta 34252]] del 2017-01-30 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 006-2017,Acuerdo Número 019 |
 

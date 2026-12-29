@@ -6,7 +6,7 @@ titulo: "DECRETO No. 7-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33904
 gaceta_fecha: "2015-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33904 (2015-12-09)|La Gaceta 33904]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33904 (2015-12-09) - Reglamento Interno del Fondo Rotatorio +1|La Gaceta 33904]]"
 paginas: "A. 1 - 14"
 sumario: "Decreto No. 7-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151209-33904/download"
@@ -21,7 +21,7 @@ huella: "b322364de91c4e2f"
 | Tipo de acto | Decreto |
 | Número | 7-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33904 (2015-12-09)\|La Gaceta 33904]] del 2015-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33904 (2015-12-09) - Reglamento Interno del Fondo Rotatorio +1\|La Gaceta 33904]] del 2015-12-09 |
 | Páginas | A. 1 - 14 |
 | Según el sumario de La Gaceta | Decreto No. 7-2015. |
 

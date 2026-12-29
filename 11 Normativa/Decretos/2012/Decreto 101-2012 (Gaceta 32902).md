@@ -6,7 +6,7 @@ titulo: "DECRETO No. 101-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32902
 gaceta_fecha: "2012-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32902 (2012-08-18)|La Gaceta 32902]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32902 (2012-08-18) - Préstamo BID 2737-BL-HO|La Gaceta 32902]]"
 paginas: "A. 1 - 24"
 sumario: "PODER LEGISLATIVO101-2012Decreta: Aprobar en todas y cada una delas partes el Contrato de Préstamo No.2737/BL-HO, suscrito el 23 de juniode 2012 entre el Banco Interamericano de Desarrollo (BID) en su condición dePrestamista y el Gobierno de la República de Honduras en su condición de Prestatario."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120818-32902/download"
@@ -21,7 +21,7 @@ huella: "ec35b09dd8f6c7db"
 | Tipo de acto | Decreto |
 | Número | 101-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32902 (2012-08-18)\|La Gaceta 32902]] del 2012-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32902 (2012-08-18) - Préstamo BID 2737-BL-HO\|La Gaceta 32902]] del 2012-08-18 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO101-2012Decreta: Aprobar en todas y cada una delas partes el Contrato de Préstamo No.2737/BL-HO, suscrito el 23 de juniode 2012 entre el Banco Interamericano de Desarrollo (BID) en su condición dePrestamista y el Gobierno de la República de Honduras en su condición de Prestatario. |
 

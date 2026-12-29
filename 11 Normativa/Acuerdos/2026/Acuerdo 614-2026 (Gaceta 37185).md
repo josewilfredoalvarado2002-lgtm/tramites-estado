@@ -6,7 +6,7 @@ titulo: "ACUERDO SEDS NÚMERO 614-2026"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 37185
 gaceta_fecha: "2026-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37185 (2026-07-04)|La Gaceta 37185]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37185 (2026-07-04) - Centro de Estándares Policiales +4|La Gaceta 37185]]"
 paginas: "A. 9 - 14"
 sumario: "Acuerdos Seds Números 613-2026, 614-2026, 615-2026, 709-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260704-37185/download"
@@ -21,7 +21,7 @@ huella: "620e6ad162aa7556"
 | Tipo de acto | Acuerdo |
 | Número | 614-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37185 (2026-07-04)\|La Gaceta 37185]] del 2026-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37185 (2026-07-04) - Centro de Estándares Policiales +4\|La Gaceta 37185]] del 2026-07-04 |
 | Páginas | A. 9 - 14 |
 | Según el sumario de La Gaceta | Acuerdos Seds Números 613-2026, 614-2026, 615-2026, 709-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 055-C-DP-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32857
 gaceta_fecha: "2012-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32857 (2012-06-27)|La Gaceta 32857]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32857 (2012-06-27) - Reforma Reglamento Programa Presidencial|La Gaceta 32857]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo Ejecutivo No. 055-C-DP-2012. Acuerda: Reformar los Artículos 2, 4, 5 y 7 del Acuerdo Ejecutivo Número 067-DP-2011, que contiene el Reglamento de Operaciones del Programa Presidencial de Salud, Educación y Nutrición denominado “Bono 10,000”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120627-32857/download"
@@ -21,7 +21,7 @@ huella: "047860496ece9055"
 | Tipo de acto | Acuerdo |
 | Número | 055-C-DP-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32857 (2012-06-27)\|La Gaceta 32857]] del 2012-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32857 (2012-06-27) - Reforma Reglamento Programa Presidencial\|La Gaceta 32857]] del 2012-06-27 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 055-C-DP-2012. Acuerda: Reformar los Artículos 2, 4, 5 y 7 del Acuerdo Ejecutivo Número 067-DP-2011, que contiene el Reglamento de Operaciones del Programa Presidencial de Salud, Educación y Nutrición denominado “Bono 10,000”. |
 

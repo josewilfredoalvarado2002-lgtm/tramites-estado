@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría del Interior y Población"
 gaceta_numero: 33658
 gaceta_fecha: "2015-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33658 (2015-02-14)|La Gaceta 33658]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33658 (2015-02-14) - Transferencia a la Presidencia +1|La Gaceta 33658]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150214-33658/download"
@@ -21,7 +21,7 @@ huella: "54f02e701347e349"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33658 (2015-02-14)\|La Gaceta 33658]] del 2015-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33658 (2015-02-14) - Transferencia a la Presidencia +1\|La Gaceta 33658]] del 2015-02-14 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

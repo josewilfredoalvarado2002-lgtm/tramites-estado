@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. CNE-003-2021"
 emisor: "Consejo Nacional de Educación"
 gaceta_numero: 35827
 gaceta_fecha: "2022-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20)|La Gaceta 35827]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20) - Reforma Ley Orgánica del Poder Legislativo +6|La Gaceta 35827]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo Ejecutivo No. CNE-003-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220120-35827/download"
@@ -21,7 +21,7 @@ huella: "28efe81572f4131a"
 | Tipo de acto | Acuerdo |
 | Número | CNE-003-2021 |
 | Emisor | Consejo Nacional de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20)\|La Gaceta 35827]] del 2022-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20) - Reforma Ley Orgánica del Poder Legislativo +6\|La Gaceta 35827]] del 2022-01-20 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. CNE-003-2021 |
 

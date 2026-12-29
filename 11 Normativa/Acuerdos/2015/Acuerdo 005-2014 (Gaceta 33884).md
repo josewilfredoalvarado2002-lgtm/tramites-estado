@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 005-2014"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 33884
 gaceta_fecha: "2015-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16)|La Gaceta 33884]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16) - Convenio de Montreal, transporte aéreo +3|La Gaceta 33884]]"
 paginas: "A. 14"
 sumario: "Acuerdo Ejecutivo No. 005-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151116-33884-2/download"
@@ -21,7 +21,7 @@ huella: "f7b8dc1b31764d1a"
 | Tipo de acto | Acuerdo |
 | Número | 005-2014 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16)\|La Gaceta 33884]] del 2015-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16) - Convenio de Montreal, transporte aéreo +3\|La Gaceta 33884]] del 2015-11-16 |
 | Páginas | A. 14 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 005-2014 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO N° 008-UNACIFOR-2026"
 emisor: "UNIVERSIDAD NACIONAL DE CIENCIAS FORESTALES (UNACIFOR)"
 gaceta_numero: 37142
 gaceta_fecha: "2026-05-15"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37142 (2026-05-15)|La Gaceta 37142]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37142 (2026-05-15) - Reforma Ley Orgánica del Presupuesto +2|La Gaceta 37142]]"
 paginas: "A. 1 - 32"
 sumario: "Certificación, Acuerdo Nº 008-UNACIFOR-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260515-37142/download"
@@ -21,7 +21,7 @@ huella: "b74cb6e3732cdd86"
 | Tipo de acto | Acuerdo |
 | Número | 008-UNACIFOR-2026 |
 | Emisor | UNIVERSIDAD NACIONAL DE CIENCIAS FORESTALES (UNACIFOR) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37142 (2026-05-15)\|La Gaceta 37142]] del 2026-05-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37142 (2026-05-15) - Reforma Ley Orgánica del Presupuesto +2\|La Gaceta 37142]] del 2026-05-15 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo Nº 008-UNACIFOR-2026 |
 

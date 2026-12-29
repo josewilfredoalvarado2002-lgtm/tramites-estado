@@ -6,7 +6,7 @@ titulo: "ACUERDO ADMINISTRATIVO No. 05-2018-TSC"
 emisor: "No consta en la fuente"
 gaceta_numero: 34736
 gaceta_fecha: "2018-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04)|La Gaceta 34736]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04) - Reglamento Almacenes Generales de Depósito +6|La Gaceta 34736]]"
 paginas: "A. 32"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180904-34736/download"
@@ -21,7 +21,7 @@ huella: "6b86f2e0446a0d9e"
 | Tipo de acto | Acuerdo |
 | Número | 05-2018-TSC |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04)\|La Gaceta 34736]] del 2018-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04) - Reglamento Almacenes Generales de Depósito +6\|La Gaceta 34736]] del 2018-09-04 |
 | Páginas | A. 32 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

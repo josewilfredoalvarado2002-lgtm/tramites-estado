@@ -6,7 +6,7 @@ titulo: "DECRETO No. 149-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35143
 gaceta_fecha: "2020-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08)|La Gaceta 35143]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08) - Homenaje a Carlos Humberto Fortín +4|La Gaceta 35143]]"
 paginas: "A. 13"
 sumario: "Decretos Nos. 149-2019, 163-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200108-35143/download"
@@ -21,7 +21,7 @@ huella: "7e9ecbc6bc29159b"
 | Tipo de acto | Decreto |
 | Número | 149-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08)\|La Gaceta 35143]] del 2020-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08) - Homenaje a Carlos Humberto Fortín +4\|La Gaceta 35143]] del 2020-01-08 |
 | Páginas | A. 13 |
 | Según el sumario de La Gaceta | Decretos Nos. 149-2019, 163-2019 |
 

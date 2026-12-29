@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 193-2022"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35934
 gaceta_fecha: "2022-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35934 (2022-05-27)|La Gaceta 35934]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35934 (2022-05-27) - Delegaciones (2)|La Gaceta 35934]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos. 193-2022, 195-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220527-35934/download"
@@ -21,7 +21,7 @@ huella: "93bf8a7b8f040796"
 | Tipo de acto | Acuerdo |
 | Número | 193-2022 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35934 (2022-05-27)\|La Gaceta 35934]] del 2022-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35934 (2022-05-27) - Delegaciones (2)\|La Gaceta 35934]] del 2022-05-27 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 193-2022, 195-2022 |
 

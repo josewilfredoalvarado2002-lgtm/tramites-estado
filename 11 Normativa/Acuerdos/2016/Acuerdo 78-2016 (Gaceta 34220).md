@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 78-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34220
 gaceta_fecha: "2016-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34220 (2016-12-23)|La Gaceta 34220]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34220 (2016-12-23) - Ascensos en Cuerpo de Bomberos +3|La Gaceta 34220]]"
 paginas: "A. 4"
 sumario: "Acuerdos Ejecutivos Nos. 75-2016, 76-2016,77-2016 y 78-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161223-34220/download"
@@ -21,7 +21,7 @@ huella: "d04fa50976ca3152"
 | Tipo de acto | Acuerdo |
 | Número | 78-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34220 (2016-12-23)\|La Gaceta 34220]] del 2016-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34220 (2016-12-23) - Ascensos en Cuerpo de Bomberos +3\|La Gaceta 34220]] del 2016-12-23 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 75-2016, 76-2016,77-2016 y 78-2016. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 8"
 emisor: "COLEGIO DE ABOGADOS DE HONDURAS"
 gaceta_numero: 32693
 gaceta_fecha: "2011-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32693 (2011-12-13)|La Gaceta 32693]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32693 (2011-12-13) - Tarifas mínimas de transporte de carga +1|La Gaceta 32693]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 8."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111213-32693/download"
@@ -21,7 +21,7 @@ huella: "3d15cdcf47123b47"
 | Tipo de acto | Acuerdo |
 | Número | 8 |
 | Emisor | COLEGIO DE ABOGADOS DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32693 (2011-12-13)\|La Gaceta 32693]] del 2011-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32693 (2011-12-13) - Tarifas mínimas de transporte de carga +1\|La Gaceta 32693]] del 2011-12-13 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 8. |
 

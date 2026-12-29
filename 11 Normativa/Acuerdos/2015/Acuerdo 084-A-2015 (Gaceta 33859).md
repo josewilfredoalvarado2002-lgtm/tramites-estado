@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 084-A-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33859
 gaceta_fecha: "2015-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33859 (2015-10-16)|La Gaceta 33859]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33859 (2015-10-16) - Fusión de Juzgados de Choluteca +5|La Gaceta 33859]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 083-A-2015 y 084-A-2015.CORTE SUPREMA DE JUSTICIA: Acuerdos Nos.: 01-15, 02-15, 03-15, y 04-15"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151016-33859/download"
@@ -21,7 +21,7 @@ huella: "50e4026a84089b5e"
 | Tipo de acto | Acuerdo |
 | Número | 084-A-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33859 (2015-10-16)\|La Gaceta 33859]] del 2015-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33859 (2015-10-16) - Fusión de Juzgados de Choluteca +5\|La Gaceta 33859]] del 2015-10-16 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 083-A-2015 y 084-A-2015.CORTE SUPREMA DE JUSTICIA: Acuerdos Nos.: 01-15, 02-15, 03-15, y 04-15 |
 

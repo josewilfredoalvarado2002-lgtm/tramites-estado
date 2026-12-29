@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación No. 111-2018; SECRETARÍ
 emisor: "SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 34698
 gaceta_fecha: "2018-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34698 (2018-07-21)|La Gaceta 34698]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34698 (2018-07-21) - Personalidad agua El Ciprés, Lempira|La Gaceta 34698]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación No. 111-2018; SECRETARÍA DE RECURSOS NATURALES Y AMBIENTEFe de Errata"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180721-34698/download"
@@ -21,7 +21,7 @@ huella: "15121f68bea36640"
 | Tipo de acto | Certificación |
 | Número | 111-2018SECRETARÍA |
 | Emisor | SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34698 (2018-07-21)\|La Gaceta 34698]] del 2018-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34698 (2018-07-21) - Personalidad agua El Ciprés, Lempira\|La Gaceta 34698]] del 2018-07-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación No. 111-2018; SECRETARÍA DE RECURSOS NATURALES Y AMBIENTEFe de Errata |
 

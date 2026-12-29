@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 147-2014"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 33580
 gaceta_fecha: "2014-11-13"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33580 (2014-11-13)|La Gaceta 33580]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33580 (2014-11-13) - Reforma Ley de Apoyo Financiero +1|La Gaceta 33580]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo 147-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141113-33580/download"
@@ -21,7 +21,7 @@ huella: "da228b2771567942"
 | Tipo de acto | Acuerdo |
 | Número | 147-2014 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33580 (2014-11-13)\|La Gaceta 33580]] del 2014-11-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33580 (2014-11-13) - Reforma Ley de Apoyo Financiero +1\|La Gaceta 33580]] del 2014-11-13 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 147-2014. |
 

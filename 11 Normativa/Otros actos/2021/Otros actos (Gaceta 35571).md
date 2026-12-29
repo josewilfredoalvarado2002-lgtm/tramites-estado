@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación 963-2021. Acuerdo No. 09
 emisor: "CONSEJO NACIONAL ELECTORAL"
 gaceta_numero: 35571
 gaceta_fecha: "2021-04-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35571 (2021-04-14)|La Gaceta 35571]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35571 (2021-04-14) - Declaratoria de Elecciones Primarias 2021|La Gaceta 35571]]"
 paginas: "A. 1 - 260"
 sumario: "Certificación 963-2021. Acuerdo No. 092021; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210414-35571/download"
@@ -21,7 +21,7 @@ huella: "8aa55ab93a9760d7"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | CONSEJO NACIONAL ELECTORAL |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35571 (2021-04-14)\|La Gaceta 35571]] del 2021-04-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35571 (2021-04-14) - Declaratoria de Elecciones Primarias 2021\|La Gaceta 35571]] del 2021-04-14 |
 | Páginas | A. 1 - 260 |
 | Según el sumario de La Gaceta | Certificación 963-2021. Acuerdo No. 092021; AVANCE |
 

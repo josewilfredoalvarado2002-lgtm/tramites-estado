@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. SEN-008-2025"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36777
 gaceta_fecha: "2025-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36777 (2025-02-27)|La Gaceta 36777]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36777 (2025-02-27) - Uso de vehículos del Estado +5|La Gaceta 36777]]"
 paginas: "A. 15"
 sumario: "Acuerdo Ministerial No. SEN-008-2025,Acuerdo No. SEN-09-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250227-36777/download"
@@ -21,7 +21,7 @@ huella: "c476971ebcb09fc8"
 | Tipo de acto | Acuerdo |
 | Número | SEN-008-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36777 (2025-02-27)\|La Gaceta 36777]] del 2025-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36777 (2025-02-27) - Uso de vehículos del Estado +5\|La Gaceta 36777]] del 2025-02-27 |
 | Páginas | A. 15 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. SEN-008-2025,Acuerdo No. SEN-09-2025 |
 

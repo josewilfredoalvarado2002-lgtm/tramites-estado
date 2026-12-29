@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 213-A-2010"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 32421
 gaceta_fecha: "2011-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32421 (2011-01-20)|La Gaceta 32421]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32421 (2011-01-20) - Pavimentación Los Próceres, La Ceiba +4|La Gaceta 32421]]"
 paginas: "A. 9"
 sumario: "Acuerdos Nos.: 213-A-2010, 1534-2010y 1536-A-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110120-32421/download"
@@ -21,7 +21,7 @@ huella: "a3eac3a5927cf23d"
 | Tipo de acto | Acuerdo |
 | Número | 213-A-2010 |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32421 (2011-01-20)\|La Gaceta 32421]] del 2011-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32421 (2011-01-20) - Pavimentación Los Próceres, La Ceiba +4\|La Gaceta 32421]] del 2011-01-20 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 213-A-2010, 1534-2010y 1536-A-2010. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-025-2017"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 34652
 gaceta_fecha: "2018-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34652 (2018-05-29)|La Gaceta 34652]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34652 (2018-05-29) - Áreas forestales nacionales, ICF +2|La Gaceta 34652]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos números- 025-2017, 009-2018 y 011-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180529-34652/download"
@@ -21,7 +21,7 @@ huella: "d9531c99a9f93991"
 | Tipo de acto | Acuerdo |
 | Número | 025-2017 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34652 (2018-05-29)\|La Gaceta 34652]] del 2018-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34652 (2018-05-29) - Áreas forestales nacionales, ICF +2\|La Gaceta 34652]] del 2018-05-29 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos números- 025-2017, 009-2018 y 011-2018. |
 

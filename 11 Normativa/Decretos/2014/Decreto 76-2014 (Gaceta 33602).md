@@ -6,7 +6,7 @@ titulo: "DECRETO No. 76-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33602
 gaceta_fecha: "2014-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33602 (2014-12-09)|La Gaceta 33602]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33602 (2014-12-09) - Reforma Ley de Lactancia Materna +1|La Gaceta 33602]]"
 paginas: "A. 432 - 437"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141209-33602/download"
@@ -21,7 +21,7 @@ huella: "cf89f4bbd0c03670"
 | Tipo de acto | Decreto |
 | Número | 76-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33602 (2014-12-09)\|La Gaceta 33602]] del 2014-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33602 (2014-12-09) - Reforma Ley de Lactancia Materna +1\|La Gaceta 33602]] del 2014-12-09 |
 | Páginas | A. 432 - 437 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 065-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37323
 gaceta_fecha: "2026-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37323 (2026-12-17)|La Gaceta 37323]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37323 (2026-12-17) - Contratación directa de la CREE +3|La Gaceta 37323]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdos Ejecutivos Números 64-DP-2026, 065-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261217-37323/download"
@@ -21,7 +21,7 @@ huella: "dc9814a3147cae49"
 | Tipo de acto | Acuerdo |
 | Número | 065-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37323 (2026-12-17)\|La Gaceta 37323]] del 2026-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37323 (2026-12-17) - Contratación directa de la CREE +3\|La Gaceta 37323]] del 2026-12-17 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números 64-DP-2026, 065-DP-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1178-SE-2015"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33817
 gaceta_fecha: "2015-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33817 (2015-08-25)|La Gaceta 33817]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33817 (2015-08-25) - Reglamento de Juntas de Selección Docente +3|La Gaceta 33817]]"
 paginas: "A. 8 - 26"
 sumario: "Acuerdos Nos. 1177-SE-2015 y 1178- SE-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150825-33817/download"
@@ -21,7 +21,7 @@ huella: "379e85c2a5ca0144"
 | Tipo de acto | Acuerdo |
 | Número | 1178-SE-2015 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33817 (2015-08-25)\|La Gaceta 33817]] del 2015-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33817 (2015-08-25) - Reglamento de Juntas de Selección Docente +3\|La Gaceta 33817]] del 2015-08-25 |
 | Páginas | A. 8 - 26 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1177-SE-2015 y 1178- SE-2015. |
 

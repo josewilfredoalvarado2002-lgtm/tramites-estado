@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 383-2014"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33611
 gaceta_fecha: "2014-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33611 (2014-12-19)|La Gaceta 33611]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33611 (2014-12-19) - Zona de regularización, área forestal +1|La Gaceta 33611]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 383-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141219-33611/download"
@@ -21,7 +21,7 @@ huella: "9a54c39862de287e"
 | Tipo de acto | Acuerdo |
 | Número | 383-2014 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33611 (2014-12-19)\|La Gaceta 33611]] del 2014-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33611 (2014-12-19) - Zona de regularización, área forestal +1\|La Gaceta 33611]] del 2014-12-19 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 383-2014. |
 

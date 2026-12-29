@@ -6,7 +6,7 @@ titulo: "DECRETO No. 217-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33075
 gaceta_fecha: "2013-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33075 (2013-03-14)|La Gaceta 33075]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33075 (2013-03-14) - Contrato de energía El Níspero|La Gaceta 33075]]"
 paginas: "A. 1 - 48"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130314-33075/download"
@@ -21,7 +21,7 @@ huella: "ae9cb5a6a4fd0adf"
 | Tipo de acto | Decreto |
 | Número | 217-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33075 (2013-03-14)\|La Gaceta 33075]] del 2013-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33075 (2013-03-14) - Contrato de energía El Níspero\|La Gaceta 33075]] del 2013-03-14 |
 | Páginas | A. 1 - 48 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

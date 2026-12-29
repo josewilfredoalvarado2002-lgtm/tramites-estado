@@ -6,7 +6,7 @@ titulo: "DECRETO No. 75-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36663
 gaceta_fecha: "2024-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36663 (2024-10-14)|La Gaceta 36663]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36663 (2024-10-14) - Reforma Ley de Protección al Consumidor +1|La Gaceta 36663]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto No. 75-2024; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE NIÑEZ, ADOLESCENCIA Y FAMILIA (SENAF)Acuerdo Ejecutivo No. 009-2024; ALCALDÍA MUNICIPAL DE LAMANÍ"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241014-36663/download"
@@ -21,7 +21,7 @@ huella: "bf154dcbf6b3cdb2"
 | Tipo de acto | Decreto |
 | Número | 75-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36663 (2024-10-14)\|La Gaceta 36663]] del 2024-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36663 (2024-10-14) - Reforma Ley de Protección al Consumidor +1\|La Gaceta 36663]] del 2024-10-14 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 75-2024; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE NIÑEZ, ADOLESCENCIA Y FAMILIA (SENAF)Acuerdo Ejecutivo No. 009-2024; ALCALDÍA MUNICIPAL DE LAMANÍ |
 

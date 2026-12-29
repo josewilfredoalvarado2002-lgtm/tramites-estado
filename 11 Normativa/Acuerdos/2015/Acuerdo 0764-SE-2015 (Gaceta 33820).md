@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0764-SE-2015"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33820
 gaceta_fecha: "2015-08-28"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33820 (2015-08-28)|La Gaceta 33820]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33820 (2015-08-28) - Planes del Bachillerato en Diseño Gráfico|La Gaceta 33820]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150822-33820/download"
@@ -21,7 +21,7 @@ huella: "c30ec0cc1d0c149c"
 | Tipo de acto | Acuerdo |
 | Número | 0764-SE-2015 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33820 (2015-08-28)\|La Gaceta 33820]] del 2015-08-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33820 (2015-08-28) - Planes del Bachillerato en Diseño Gráfico\|La Gaceta 33820]] del 2015-08-28 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

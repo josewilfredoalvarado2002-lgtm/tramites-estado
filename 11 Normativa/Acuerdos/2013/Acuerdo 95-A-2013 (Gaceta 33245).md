@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 95-A-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33245
 gaceta_fecha: "2013-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33245 (2013-10-04)|La Gaceta 33245]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33245 (2013-10-04) - Integración del FONAC +5|La Gaceta 33245]]"
 paginas: "A. 21 - 22"
 sumario: "Acuerdo Ejecutivo Número 95-A-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131004-33245/download"
@@ -21,7 +21,7 @@ huella: "c153756ced5640d7"
 | Tipo de acto | Acuerdo |
 | Número | 95-A-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33245 (2013-10-04)\|La Gaceta 33245]] del 2013-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33245 (2013-10-04) - Integración del FONAC +5\|La Gaceta 33245]] del 2013-10-04 |
 | Páginas | A. 21 - 22 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 95-A-2013. |
 

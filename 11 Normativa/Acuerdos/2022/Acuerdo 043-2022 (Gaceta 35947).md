@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 043-2022"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 35947
 gaceta_fecha: "2022-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35947 (2022-06-11)|La Gaceta 35947]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35947 (2022-06-11) - Delegación, Fundación Vivienda Social +1|La Gaceta 35947]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 043-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220611-35947/download"
@@ -21,7 +21,7 @@ huella: "9bf39b653be97b1a"
 | Tipo de acto | Acuerdo |
 | Número | 043-2022 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35947 (2022-06-11)\|La Gaceta 35947]] del 2022-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35947 (2022-06-11) - Delegación, Fundación Vivienda Social +1\|La Gaceta 35947]] del 2022-06-11 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 043-2022 |
 

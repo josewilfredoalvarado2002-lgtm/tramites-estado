@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SCGG-00365-2015"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 33902
 gaceta_fecha: "2015-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33902 (2015-12-07)|La Gaceta 33902]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33902 (2015-12-07) - Reglamento de la ONCAE|La Gaceta 33902]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. SCGG-00365-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151207-33902/download"
@@ -21,7 +21,7 @@ huella: "dac359d390d67b63"
 | Tipo de acto | Acuerdo |
 | Número | SCGG-00365-2015 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33902 (2015-12-07)\|La Gaceta 33902]] del 2015-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33902 (2015-12-07) - Reglamento de la ONCAE\|La Gaceta 33902]] del 2015-12-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. SCGG-00365-2015 |
 

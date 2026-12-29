@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-2018"
 emisor: "UNIÓN DE NOTARIOS DE HONDURAS (UNH)"
 gaceta_numero: 34807
 gaceta_fecha: "2018-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34807 (2018-11-29)|La Gaceta 34807]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34807 (2018-11-29) - Reglamento Unión de Notarios de Honduras +1|La Gaceta 34807]]"
 paginas: "A. 8 - 16"
 sumario: "Acuerdo No. 002-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181129-347807/download"
@@ -21,7 +21,7 @@ huella: "61c528b27096f946"
 | Tipo de acto | Acuerdo |
 | Número | 002-2018 |
 | Emisor | UNIÓN DE NOTARIOS DE HONDURAS (UNH) |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34807 (2018-11-29)\|La Gaceta 34807]] del 2018-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34807 (2018-11-29) - Reglamento Unión de Notarios de Honduras +1\|La Gaceta 34807]] del 2018-11-29 |
 | Páginas | A. 8 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 002-2018 |
 

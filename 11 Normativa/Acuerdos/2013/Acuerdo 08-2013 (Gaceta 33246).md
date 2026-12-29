@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 08/2013"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 33246
 gaceta_fecha: "2013-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33246 (2013-10-05)|La Gaceta 33246]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33246 (2013-10-05) - Ley del Instituto del Diabético +4|La Gaceta 33246]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo No. 08/2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131005-33246/download"
@@ -21,7 +21,7 @@ huella: "a641f010bfd0bd16"
 | Tipo de acto | Acuerdo |
 | Número | 08/2013 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33246 (2013-10-05)\|La Gaceta 33246]] del 2013-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33246 (2013-10-05) - Ley del Instituto del Diabético +4\|La Gaceta 33246]] del 2013-10-05 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 08/2013. |
 

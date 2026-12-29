@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE 36-2025"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36822
 gaceta_fecha: "2025-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36822 (2025-04-25)|La Gaceta 36822]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36822 (2025-04-25) - Sesiones del Congreso Nacional, mayo 2025 +1|La Gaceta 36822]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo CREE No. 36-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250425-36822/download"
@@ -21,7 +21,7 @@ huella: "c9eea81e87e6cb33"
 | Tipo de acto | Acuerdo |
 | Número | 36-2025 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36822 (2025-04-25)\|La Gaceta 36822]] del 2025-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36822 (2025-04-25) - Sesiones del Congreso Nacional, mayo 2025 +1\|La Gaceta 36822]] del 2025-04-25 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo CREE No. 36-2025 |
 

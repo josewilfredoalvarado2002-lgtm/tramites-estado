@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34654
 gaceta_fecha: "2018-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34654 (2018-05-31)|La Gaceta 34654]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34654 (2018-05-31) - Traspaso de inmueble y sesiones del Congreso +2|La Gaceta 34654]]"
 paginas: "A. 1 - 11"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180531-34654/download"
@@ -21,7 +21,7 @@ huella: "61599896fa91ee13"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34654 (2018-05-31)\|La Gaceta 34654]] del 2018-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34654 (2018-05-31) - Traspaso de inmueble y sesiones del Congreso +2\|La Gaceta 34654]] del 2018-05-31 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 379-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36986
 gaceta_fecha: "2025-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36986 (2025-11-06)|La Gaceta 36986]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36986 (2025-11-06) - Préstamo BID, Escuela Rural +3|La Gaceta 36986]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Ejecutivos Números 379-2025, 380-2025, 381-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251106-36986/download"
@@ -21,7 +21,7 @@ huella: "35f45aa9c6998376"
 | Tipo de acto | Acuerdo |
 | Número | 379-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36986 (2025-11-06)\|La Gaceta 36986]] del 2025-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36986 (2025-11-06) - Préstamo BID, Escuela Rural +3\|La Gaceta 36986]] del 2025-11-06 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números 379-2025, 380-2025, 381-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 043-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37177
 gaceta_fecha: "2026-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37177 (2026-06-25)|La Gaceta 37177]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37177 (2026-06-25) - Amnistía Vehicular +2|La Gaceta 37177]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 043-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260625-37177/download"
@@ -21,7 +21,7 @@ huella: "e447f76b0b183264"
 | Tipo de acto | Acuerdo |
 | Número | 043-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37177 (2026-06-25)\|La Gaceta 37177]] del 2026-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37177 (2026-06-25) - Amnistía Vehicular +2\|La Gaceta 37177]] del 2026-06-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 043-DP-2026 |
 

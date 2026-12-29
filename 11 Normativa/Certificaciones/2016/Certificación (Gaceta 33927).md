@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33927
 gaceta_fecha: "2016-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33927 (2016-01-07)|La Gaceta 33927]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33927 (2016-01-07) - Reforma Estatutos de Agentes Aduanales|La Gaceta 33927]]"
 paginas: "A. 1 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160107-33927/download"
@@ -21,7 +21,7 @@ huella: "3086c49d63a32df1"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33927 (2016-01-07)\|La Gaceta 33927]] del 2016-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33927 (2016-01-07) - Reforma Estatutos de Agentes Aduanales\|La Gaceta 33927]] del 2016-01-07 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 109-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36055
 gaceta_fecha: "2022-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36055 (2022-10-19)|La Gaceta 36055]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36055 (2022-10-19) - Sesiones Ordinarias del Congreso Nacional +1|La Gaceta 36055]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 109-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221019-36055/download"
@@ -21,7 +21,7 @@ huella: "0c75e1c25c5cadfa"
 | Tipo de acto | Decreto |
 | Número | 109-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36055 (2022-10-19)\|La Gaceta 36055]] del 2022-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36055 (2022-10-19) - Sesiones Ordinarias del Congreso Nacional +1\|La Gaceta 36055]] del 2022-10-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 109-2022 |
 

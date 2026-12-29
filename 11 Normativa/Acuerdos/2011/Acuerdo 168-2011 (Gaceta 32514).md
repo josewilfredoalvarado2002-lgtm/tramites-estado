@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 168-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32514
 gaceta_fecha: "2011-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32514 (2011-05-13)|La Gaceta 32514]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32514 (2011-05-13) - Publicación resoluciones COMIECO 259 y 260 +1|La Gaceta 32514]]"
 paginas: "A. 17 - 20"
 sumario: "Acuerdos Nos.; 167-2011 y 168-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110513-32512/download"
@@ -21,7 +21,7 @@ huella: "60551369376b5691"
 | Tipo de acto | Acuerdo |
 | Número | 168-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32514 (2011-05-13)\|La Gaceta 32514]] del 2011-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32514 (2011-05-13) - Publicación resoluciones COMIECO 259 y 260 +1\|La Gaceta 32514]] del 2011-05-13 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos.; 167-2011 y 168-2011. |
 

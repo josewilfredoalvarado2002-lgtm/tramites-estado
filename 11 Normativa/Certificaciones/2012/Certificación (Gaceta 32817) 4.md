@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaria General 11 M. 2012 _______"
 gaceta_numero: 32817
 gaceta_fecha: "2012-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32817 (2012-05-11)|La Gaceta 32817]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32817 (2012-05-11) - Reglamento Clínicas Móviles Escolares +5|La Gaceta 32817]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120511-32817/download"
@@ -21,7 +21,7 @@ huella: "4c6247968e337749"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaria General 11 M. 2012 _______ |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32817 (2012-05-11)\|La Gaceta 32817]] del 2012-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32817 (2012-05-11) - Reglamento Clínicas Móviles Escolares +5\|La Gaceta 32817]] del 2012-05-11 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

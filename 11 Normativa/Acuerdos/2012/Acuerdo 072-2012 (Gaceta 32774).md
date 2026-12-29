@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 072-2012"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32774
 gaceta_fecha: "2012-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16)|La Gaceta 32774]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16) - Bono compensatorio al transporte +15|La Gaceta 32774]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo No. 072-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120316-32774/download"
@@ -21,7 +21,7 @@ huella: "53a892a0cd7c4765"
 | Tipo de acto | Acuerdo |
 | Número | 072-2012 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16)\|La Gaceta 32774]] del 2012-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16) - Bono compensatorio al transporte +15\|La Gaceta 32774]] del 2012-03-16 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 072-2012. |
 

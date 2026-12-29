@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 611-2021"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA - DINAF"
 gaceta_numero: 35725
 gaceta_fecha: "2021-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35725 (2021-09-22)|La Gaceta 35725]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35725 (2021-09-22) - Código de Conducta Ética de la DINAF +1|La Gaceta 35725]]"
 paginas: "A. 1 - 13"
 sumario: "Acuerdo No. 611-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210922-35725/download"
@@ -21,7 +21,7 @@ huella: "26623105b4e31b02"
 | Tipo de acto | Acuerdo |
 | Número | 611-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA - DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35725 (2021-09-22)\|La Gaceta 35725]] del 2021-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35725 (2021-09-22) - Código de Conducta Ética de la DINAF +1\|La Gaceta 35725]] del 2021-09-22 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Acuerdo No. 611-2021 |
 

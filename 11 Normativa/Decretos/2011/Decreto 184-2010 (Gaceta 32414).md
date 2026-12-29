@@ -6,7 +6,7 @@ titulo: "DECRETO No. 184-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32414
 gaceta_fecha: "2011-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32414 (2011-01-12)|La Gaceta 32414]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32414 (2011-01-12) - Contratos de licencias antivirus y auditoría +1|La Gaceta 32414]]"
 paginas: "A. 1 - 7"
 sumario: "Decretos Nos.: 184-2010 y 186-2010"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110112-32414/download"
@@ -21,7 +21,7 @@ huella: "fa94f07fcbea8134"
 | Tipo de acto | Decreto |
 | Número | 184-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32414 (2011-01-12)\|La Gaceta 32414]] del 2011-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32414 (2011-01-12) - Contratos de licencias antivirus y auditoría +1\|La Gaceta 32414]] del 2011-01-12 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decretos Nos.: 184-2010 y 186-2010 |
 

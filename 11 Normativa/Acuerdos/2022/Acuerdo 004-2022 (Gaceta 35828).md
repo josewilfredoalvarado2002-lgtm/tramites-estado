@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 004-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35828
 gaceta_fecha: "2022-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21)|La Gaceta 35828]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21) - Certificación de la Sala Constitucional +3|La Gaceta 35828]]"
 paginas: "A. 14 - 16"
 sumario: "Acuerdo Ministerial No. 004-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220121-35828/download"
@@ -21,7 +21,7 @@ huella: "97878a91d9bb603e"
 | Tipo de acto | Acuerdo |
 | Número | 004-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21)\|La Gaceta 35828]] del 2022-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21) - Certificación de la Sala Constitucional +3\|La Gaceta 35828]] del 2022-01-21 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 004-2022 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-044-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35009
 gaceta_fecha: "2019-07-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35009 (2019-07-30)|La Gaceta 35009]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35009 (2019-07-30) - Reforma Decreto PCM-033-2018 +1|La Gaceta 35009]]"
 paginas: "A. 64 - 68"
 sumario: "Decreto Ejecutivo número PCM-044-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190730-35009/download"
@@ -21,7 +21,7 @@ huella: "81b93fcdb6f9a8cf"
 | Tipo de acto | Decreto |
 | Número | PCM-044-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35009 (2019-07-30)\|La Gaceta 35009]] del 2019-07-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35009 (2019-07-30) - Reforma Decreto PCM-033-2018 +1\|La Gaceta 35009]] del 2019-07-30 |
 | Páginas | A. 64 - 68 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-044-2019 |
 

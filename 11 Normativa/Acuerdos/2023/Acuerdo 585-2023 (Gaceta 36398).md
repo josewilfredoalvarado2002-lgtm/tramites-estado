@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 585-2023"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36398
 gaceta_fecha: "2023-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36398 (2023-12-01)|La Gaceta 36398]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36398 (2023-12-01) - Delegaciones (3)|La Gaceta 36398]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 585-2023, 596-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231201-36398/download"
@@ -21,7 +21,7 @@ huella: "f88eecf651ef743c"
 | Tipo de acto | Acuerdo |
 | Número | 585-2023 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36398 (2023-12-01)\|La Gaceta 36398]] del 2023-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36398 (2023-12-01) - Delegaciones (3)\|La Gaceta 36398]] del 2023-12-01 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 585-2023, 596-2023 |
 

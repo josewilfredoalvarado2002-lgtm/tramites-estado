@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 12-2013"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 33168
 gaceta_fecha: "2013-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33168 (2013-07-05)|La Gaceta 33168]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33168 (2013-07-05) - Derogación parcial Acuerdo 10-2012 +5|La Gaceta 33168]]"
 paginas: "A. 3"
 sumario: "Acuerdo Ejecutivo Número 12-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130705-33168/download"
@@ -21,7 +21,7 @@ huella: "1eda329406185850"
 | Tipo de acto | Acuerdo |
 | Número | 12-2013 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33168 (2013-07-05)\|La Gaceta 33168]] del 2013-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33168 (2013-07-05) - Derogación parcial Acuerdo 10-2012 +5\|La Gaceta 33168]] del 2013-07-05 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 12-2013. |
 

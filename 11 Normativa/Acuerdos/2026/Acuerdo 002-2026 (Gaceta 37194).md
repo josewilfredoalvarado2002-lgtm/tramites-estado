@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 002-2026"
 emisor: "OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR"
 gaceta_numero: 37194
 gaceta_fecha: "2026-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37194 (2026-07-15)|La Gaceta 37194]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37194 (2026-07-15) - Reglamento de Posgrados y Diplomados +3|La Gaceta 37194]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo Número 002-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260715-37194/download"
@@ -21,7 +21,7 @@ huella: "9d0d83444377d51c"
 | Tipo de acto | Acuerdo |
 | Número | 002-2026 |
 | Emisor | OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37194 (2026-07-15)\|La Gaceta 37194]] del 2026-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37194 (2026-07-15) - Reglamento de Posgrados y Diplomados +3\|La Gaceta 37194]] del 2026-07-15 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 002-2026 |
 

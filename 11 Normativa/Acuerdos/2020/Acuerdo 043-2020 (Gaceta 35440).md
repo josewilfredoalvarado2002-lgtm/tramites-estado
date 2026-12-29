@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 043-2020"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 35440
 gaceta_fecha: "2020-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35440 (2020-11-25)|La Gaceta 35440]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35440 (2020-11-25) - Exportación de frijol rojo +1|La Gaceta 35440]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 043-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201125-35440/download"
@@ -21,7 +21,7 @@ huella: "82fe22e2a533c6a3"
 | Tipo de acto | Acuerdo |
 | Número | 043-2020 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35440 (2020-11-25)\|La Gaceta 35440]] del 2020-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35440 (2020-11-25) - Exportación de frijol rojo +1\|La Gaceta 35440]] del 2020-11-25 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 043-2020 |
 

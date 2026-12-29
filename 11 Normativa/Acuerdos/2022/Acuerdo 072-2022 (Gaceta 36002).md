@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 072-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36002
 gaceta_fecha: "2022-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36002 (2022-08-15)|La Gaceta 36002]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36002 (2022-08-15) - Licencias de importación de cebolla|La Gaceta 36002]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial número 072-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220815-36002/download"
@@ -21,7 +21,7 @@ huella: "da3369d779195225"
 | Tipo de acto | Acuerdo |
 | Número | 072-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36002 (2022-08-15)\|La Gaceta 36002]] del 2022-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36002 (2022-08-15) - Licencias de importación de cebolla\|La Gaceta 36002]] del 2022-08-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 072-2022 |
 

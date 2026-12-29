@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEDECOAS-018-2025"
 emisor: "Fondo Hondureño de Inversión Social"
 gaceta_numero: 36938
 gaceta_fecha: "2025-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36938 (2025-09-09)|La Gaceta 36938]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36938 (2025-09-09) - Delegación de firma, SEDECOAS +12|La Gaceta 36938]]"
 paginas: "A. 26 - 28"
 sumario: "Acuerdo No. SEDECOAS-003-2025, Acuerdo de Cancelación No. SEDECOAS-006-2025, Acuerdo Delegación No.SEDECOAS-007-2025, Acuerdo No.SEDECOAS-008-2025, Acuerdo de Delegación, No. SEDECOAS-009-2025, Acuerdos Nos. SEDECOAS-010-2025,SEDECOAS-011-2025, SEDECOAS-012-2025,SEDECOAS-013-2025, SEDECOAS-014-2025,SEDECOAS-015-2025, SEDECOAS-017-2025,SEDECOAS-018-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250909-36938/download"
@@ -21,7 +21,7 @@ huella: "b1b1f3071bfacd1a"
 | Tipo de acto | Acuerdo |
 | Número | SEDECOAS-018-2025 |
 | Emisor | Fondo Hondureño de Inversión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36938 (2025-09-09)\|La Gaceta 36938]] del 2025-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36938 (2025-09-09) - Delegación de firma, SEDECOAS +12\|La Gaceta 36938]] del 2025-09-09 |
 | Páginas | A. 26 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. SEDECOAS-003-2025, Acuerdo de Cancelación No. SEDECOAS-006-2025, Acuerdo Delegación No.SEDECOAS-007-2025, Acuerdo No.SEDECOAS-008-2025, Acuerdo de Delegación, No. SEDECOAS-009-2025, Acuerdos Nos. SEDECOAS-010-2025,SEDECOAS-011-2025, SEDECOAS-012-2025,SEDECOAS-013-2025, SEDECOAS-014-2025,SEDECOAS-015-2025, SEDECOAS-017-2025,SEDECOAS-018-2025 |
 

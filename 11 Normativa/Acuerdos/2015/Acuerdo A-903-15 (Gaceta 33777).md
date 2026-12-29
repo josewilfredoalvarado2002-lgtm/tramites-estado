@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-903-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33777
 gaceta_fecha: "2015-07-09"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33777 (2015-07-09)|La Gaceta 33777]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33777 (2015-07-09) - Modificación Acuerdo 902-2015 +1|La Gaceta 33777]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. A-903-15."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150709-33777/download"
@@ -21,7 +21,7 @@ huella: "f265ea037b891b47"
 | Tipo de acto | Acuerdo |
 | Número | A-903-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33777 (2015-07-09)\|La Gaceta 33777]] del 2015-07-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33777 (2015-07-09) - Modificación Acuerdo 902-2015 +1\|La Gaceta 33777]] del 2015-07-09 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. A-903-15. |
 

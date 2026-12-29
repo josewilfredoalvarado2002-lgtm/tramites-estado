@@ -6,7 +6,7 @@ titulo: "DECRETO No.104-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32888
 gaceta_fecha: "2012-08-02"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32888 (2012-08-02)|La Gaceta 32888]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32888 (2012-08-02) - Fideicomiso temporal del Fondo de Seguridad +2|La Gaceta 32888]]"
 paginas: "A. 2"
 sumario: "Decreto No. 104-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120802-32888/download"
@@ -21,7 +21,7 @@ huella: "21942058c2095f08"
 | Tipo de acto | Decreto |
 | Número | 104-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32888 (2012-08-02)\|La Gaceta 32888]] del 2012-08-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32888 (2012-08-02) - Fideicomiso temporal del Fondo de Seguridad +2\|La Gaceta 32888]] del 2012-08-02 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Decreto No. 104-2012 |
 

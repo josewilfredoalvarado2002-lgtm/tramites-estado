@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 016-2015"
 emisor: "No consta en la fuente"
 gaceta_numero: 33851
 gaceta_fecha: "2015-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33851 (2015-10-06)|La Gaceta 33851]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33851 (2015-10-06) - Tabla de Categorización Ambiental +1|La Gaceta 33851]]"
 paginas: "A. 1 - 57"
 sumario: "SECRETARÍA DE ENERGÍARECURSOS NATURALES,AMBIENTE Y MINAS “MIAMBIENTE”.Acuerdo No.016-2015.SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS.Acuerdo No. 01414."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151006-33851/download"
@@ -21,7 +21,7 @@ huella: "d75cc7cff272b049"
 | Tipo de acto | Acuerdo |
 | Número | 016-2015 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33851 (2015-10-06)\|La Gaceta 33851]] del 2015-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33851 (2015-10-06) - Tabla de Categorización Ambiental +1\|La Gaceta 33851]] del 2015-10-06 |
 | Páginas | A. 1 - 57 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ENERGÍARECURSOS NATURALES,AMBIENTE Y MINAS “MIAMBIENTE”.Acuerdo No.016-2015.SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS.Acuerdo No. 01414. |
 

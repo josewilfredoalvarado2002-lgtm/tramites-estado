@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 448-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 36033
 gaceta_fecha: "2022-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36033 (2022-09-21)|La Gaceta 36033]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36033 (2022-09-21) - Contaduría General y Bienes del Estado +1|La Gaceta 36033]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 448-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220921-36033/download"
@@ -21,7 +21,7 @@ huella: "159d6bf55c0ccc26"
 | Tipo de acto | Acuerdo |
 | Número | 448-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36033 (2022-09-21)\|La Gaceta 36033]] del 2022-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36033 (2022-09-21) - Contaduría General y Bienes del Estado +1\|La Gaceta 36033]] del 2022-09-21 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 448-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 076-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36955
 gaceta_fecha: "2025-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36955 (2025-09-30)|La Gaceta 36955]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36955 (2025-09-30) - Zona de Protección, Punta de Piedra|La Gaceta 36955]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 076-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250930-36955/download"
@@ -21,7 +21,7 @@ huella: "d4d33470a9161270"
 | Tipo de acto | Acuerdo |
 | Número | 076-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36955 (2025-09-30)\|La Gaceta 36955]] del 2025-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36955 (2025-09-30) - Zona de Protección, Punta de Piedra\|La Gaceta 36955]] del 2025-09-30 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 076-2025 |
 

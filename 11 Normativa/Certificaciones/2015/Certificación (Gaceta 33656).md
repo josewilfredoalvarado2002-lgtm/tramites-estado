@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría del Interior y Población"
 gaceta_numero: 33656
 gaceta_fecha: "2015-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33656 (2015-02-12)|La Gaceta 33656]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33656 (2015-02-12) - Tasa de Política Monetaria +1|La Gaceta 33656]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150212-33656/download"
@@ -21,7 +21,7 @@ huella: "d241d199f9587afa"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33656 (2015-02-12)\|La Gaceta 33656]] del 2015-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33656 (2015-02-12) - Tasa de Política Monetaria +1\|La Gaceta 33656]] del 2015-02-12 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

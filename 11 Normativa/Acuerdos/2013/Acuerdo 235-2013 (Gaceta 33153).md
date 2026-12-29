@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No.235-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33153
 gaceta_fecha: "2013-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33153 (2013-06-18)|La Gaceta 33153]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33153 (2013-06-18) - Reglamento de emisión de bonos +1|La Gaceta 33153]]"
 paginas: "A. 1 - 2"
 sumario: "SECRETARÍA DE FINANZAS235-2013 Acuerda: REGLAMENTO DE LAS CARACTERÍSTICAS, TÉRMINOS Y CONDICIONES DE LA EMISIÓN DE “BONOS GOBIERNO DE HONDURASGDH”, AUTORIZADO MEDIANTE DECRETO LEGISLATIVONo. 221-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130618-33153/download"
@@ -21,7 +21,7 @@ huella: "1c05bfa953a5e1d2"
 | Tipo de acto | Acuerdo |
 | Número | 235-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33153 (2013-06-18)\|La Gaceta 33153]] del 2013-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33153 (2013-06-18) - Reglamento de emisión de bonos +1\|La Gaceta 33153]] del 2013-06-18 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | SECRETARÍA DE FINANZAS235-2013 Acuerda: REGLAMENTO DE LAS CARACTERÍSTICAS, TÉRMINOS Y CONDICIONES DE LA EMISIÓN DE “BONOS GOBIERNO DE HONDURASGDH”, AUTORIZADO MEDIANTE DECRETO LEGISLATIVONo. 221-2012. |
 

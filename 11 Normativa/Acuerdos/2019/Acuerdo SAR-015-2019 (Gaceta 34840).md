@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR-015-2019"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 34840
 gaceta_fecha: "2019-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09)|La Gaceta 34840]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09) - Reforma Ley Orgánica del Poder Legislativo +4|La Gaceta 34840]]"
 paginas: "A. 30 - 32"
 sumario: "Acuerdo No. SAR-015-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190109-34840/download"
@@ -21,7 +21,7 @@ huella: "c284adf0f7e69ed0"
 | Tipo de acto | Acuerdo |
 | Número | SAR-015-2019 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09)\|La Gaceta 34840]] del 2019-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09) - Reforma Ley Orgánica del Poder Legislativo +4\|La Gaceta 34840]] del 2019-01-09 |
 | Páginas | A. 30 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. SAR-015-2019 |
 

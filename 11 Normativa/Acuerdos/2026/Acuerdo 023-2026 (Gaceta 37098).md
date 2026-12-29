@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 023-2026"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 37098
 gaceta_fecha: "2026-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37098 (2026-03-19)|La Gaceta 37098]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37098 (2026-03-19) - Contingente de jugo de naranja|La Gaceta 37098]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Número 023-2026."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260319-37098/download"
@@ -21,7 +21,7 @@ huella: "a71344c0a2fbf9f6"
 | Tipo de acto | Acuerdo |
 | Número | 023-2026 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37098 (2026-03-19)\|La Gaceta 37098]] del 2026-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37098 (2026-03-19) - Contingente de jugo de naranja\|La Gaceta 37098]] del 2026-03-19 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Número 023-2026. |
 

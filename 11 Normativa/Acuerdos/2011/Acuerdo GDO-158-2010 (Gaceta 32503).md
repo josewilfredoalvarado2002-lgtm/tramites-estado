@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-158-2010"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32503
 gaceta_fecha: "2011-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32503 (2011-04-30)|La Gaceta 32503]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32503 (2011-04-30) - Dispensas de edictos matrimoniales (6)|La Gaceta 32503]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: GDO-132-2010, GDO133-2010, GDO-137-2010, GDO-138-2010, GDO -157-2010, GDO -158-2010,GDO -136-2010 y 256-2011 (B-12)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110430-32503-2/download"
@@ -21,7 +21,7 @@ huella: "676ed18aa8f896cc"
 | Tipo de acto | Acuerdo |
 | Número | GDO-158-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32503 (2011-04-30)\|La Gaceta 32503]] del 2011-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32503 (2011-04-30) - Dispensas de edictos matrimoniales (6)\|La Gaceta 32503]] del 2011-04-30 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-132-2010, GDO133-2010, GDO-137-2010, GDO-138-2010, GDO -157-2010, GDO -158-2010,GDO -136-2010 y 256-2011 (B-12). |
 

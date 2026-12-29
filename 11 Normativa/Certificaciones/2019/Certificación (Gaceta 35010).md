@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35010
 gaceta_fecha: "2019-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35010 (2019-07-31)|La Gaceta 35010]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35010 (2019-07-31) - Nombramiento de Comisionado de la CREE +1|La Gaceta 35010]]"
 paginas: "A. 2 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190731-35010/download"
@@ -21,7 +21,7 @@ huella: "04239ae63a79593a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35010 (2019-07-31)\|La Gaceta 35010]] del 2019-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35010 (2019-07-31) - Nombramiento de Comisionado de la CREE +1\|La Gaceta 35010]] del 2019-07-31 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

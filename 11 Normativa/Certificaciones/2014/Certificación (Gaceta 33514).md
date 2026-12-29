@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto de La"
 gaceta_numero: 33514
 gaceta_fecha: "2014-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33514 (2014-08-25)|La Gaceta 33514]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33514 (2014-08-25) - División de Seguridad Aeroportuaria +1|La Gaceta 33514]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140825-33514/download"
@@ -21,7 +21,7 @@ huella: "defbd0854913113d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto de La |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33514 (2014-08-25)\|La Gaceta 33514]] del 2014-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33514 (2014-08-25) - División de Seguridad Aeroportuaria +1\|La Gaceta 33514]] del 2014-08-25 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

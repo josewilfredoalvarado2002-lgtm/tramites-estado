@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 031-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34922
 gaceta_fecha: "2019-04-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34922 (2019-04-15)|La Gaceta 34922]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34922 (2019-04-15) - Resolución de la Unión Aduanera 54-2019 +1|La Gaceta 34922]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial No. 031-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190415-34922/download"
@@ -21,7 +21,7 @@ huella: "4db5eb159ebd3fd6"
 | Tipo de acto | Acuerdo |
 | Número | 031-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34922 (2019-04-15)\|La Gaceta 34922]] del 2019-04-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34922 (2019-04-15) - Resolución de la Unión Aduanera 54-2019 +1\|La Gaceta 34922]] del 2019-04-15 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 031-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 333-B-2015"
 emisor: "No consta en la fuente"
 gaceta_numero: 33973
 gaceta_fecha: "2016-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33973 (2016-03-01)|La Gaceta 33973]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33973 (2016-03-01) - Cancelaciones en Cuerpo de Bomberos +32|La Gaceta 33973]]"
 paginas: "A. 14 - 15"
 sumario: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN.Acuerdos Nos. 147-M-2015, 147-N-2015,147-Ñ-2015, 147-O-2015, 147-P-2015,147-Q-2015, 147-R-2015, 147-S-2015,147-T-2015, 147-U-2015, 147-V-2015,147-W-2015, 147-X-2015, 147-Y-2015,147-Z-2015, 151-A-2015, 163-A-2015,164-A-2015, 308-2015, 309-2015, 309-A2015, 310-2015, 310-A-2015, 318-2015,333-2015, 333-A-2015, 333-B-2015, 334-2015, 342-2015, 343-2015, 344-2015,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160301-33973-2/download"
@@ -21,7 +21,7 @@ huella: "2a6d5672c52c23f5"
 | Tipo de acto | Acuerdo |
 | Número | 333-B-2015 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33973 (2016-03-01)\|La Gaceta 33973]] del 2016-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33973 (2016-03-01) - Cancelaciones en Cuerpo de Bomberos +32\|La Gaceta 33973]] del 2016-03-01 |
 | Páginas | A. 14 - 15 |
 | Según el sumario de La Gaceta | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN.Acuerdos Nos. 147-M-2015, 147-N-2015,147-Ñ-2015, 147-O-2015, 147-P-2015,147-Q-2015, 147-R-2015, 147-S-2015,147-T-2015, 147-U-2015, 147-V-2015,147-W-2015, 147-X-2015, 147-Y-2015,147-Z-2015, 151-A-2015, 163-A-2015,164-A-2015, 308-2015, 309-2015, 309-A2015, 310-2015, 310-A-2015, 318-2015,333-2015, 333-A-2015, 333-B-2015, 334-2015, 342-2015, 343-2015, 344-2015, |
 

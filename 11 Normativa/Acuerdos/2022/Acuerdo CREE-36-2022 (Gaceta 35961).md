@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-36-2022"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 35961
 gaceta_fecha: "2022-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35961 (2022-06-28)|La Gaceta 35961]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35961 (2022-06-28) - Reforma Reglamento Tarifas Provisionales|La Gaceta 35961]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Cree-36-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220628-35961/download"
@@ -21,7 +21,7 @@ huella: "3349768eb97501ff"
 | Tipo de acto | Acuerdo |
 | Número | CREE-36-2022 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35961 (2022-06-28)\|La Gaceta 35961]] del 2022-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35961 (2022-06-28) - Reforma Reglamento Tarifas Provisionales\|La Gaceta 35961]] del 2022-06-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Cree-36-2022 |
 

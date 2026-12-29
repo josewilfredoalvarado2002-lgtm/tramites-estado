@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 126-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36800
 gaceta_fecha: "2025-03-26"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36800 (2025-03-26)|La Gaceta 36800]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36800 (2025-03-26) - Autorización de Escritura Pública, terreno +2|La Gaceta 36800]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo Ejecutivo Número 126-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250326-36800/download"
@@ -21,7 +21,7 @@ huella: "b0e700ad60603f94"
 | Tipo de acto | Acuerdo |
 | Número | 126-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36800 (2025-03-26)\|La Gaceta 36800]] del 2025-03-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36800 (2025-03-26) - Autorización de Escritura Pública, terreno +2\|La Gaceta 36800]] del 2025-03-26 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 126-2025 |
 

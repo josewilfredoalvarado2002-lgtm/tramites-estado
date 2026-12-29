@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 440-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36268
 gaceta_fecha: "2023-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36268 (2023-06-29)|La Gaceta 36268]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36268 (2023-06-29) - Prevención de incendios, Distrito Central +2|La Gaceta 36268]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 440-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230629-36268/download"
@@ -21,7 +21,7 @@ huella: "4c96e6a0e0219398"
 | Tipo de acto | Acuerdo |
 | Número | 440-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36268 (2023-06-29)\|La Gaceta 36268]] del 2023-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36268 (2023-06-29) - Prevención de incendios, Distrito Central +2\|La Gaceta 36268]] del 2023-06-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 440-2023 |
 

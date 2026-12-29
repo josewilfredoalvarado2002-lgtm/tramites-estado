@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 41-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32952
 gaceta_fecha: "2012-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32952 (2012-10-19)|La Gaceta 32952]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32952 (2012-10-19) - Publicación de actos de integración económica +2|La Gaceta 32952]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. 40-2012 y 41-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121019-32952/download"
@@ -21,7 +21,7 @@ huella: "6f99dfaac11c72e9"
 | Tipo de acto | Acuerdo |
 | Número | 41-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32952 (2012-10-19)\|La Gaceta 32952]] del 2012-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32952 (2012-10-19) - Publicación de actos de integración económica +2\|La Gaceta 32952]] del 2012-10-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 40-2012 y 41-2012. |
 

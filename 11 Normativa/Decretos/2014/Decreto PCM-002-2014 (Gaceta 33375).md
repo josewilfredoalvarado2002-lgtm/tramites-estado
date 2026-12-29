@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-002-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33375
 gaceta_fecha: "2014-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33375 (2014-03-10)|La Gaceta 33375]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33375 (2014-03-10) - Contratos de fideicomiso de COALIANZA +11|La Gaceta 33375]]"
 paginas: "A. 44 - 61"
 sumario: "Decretos Ejecutivos Nos.: PCM-001-2014, PCM-002-2014, PCM-003-2014, PCM-004-2014, PCM-005-2014, PCM-006-2014, PCM-007-2014, PCM-008-2014, PCM-013-2014 y PCM-014-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140310-33375/download"
@@ -21,7 +21,7 @@ huella: "9ffb032d203c46a3"
 | Tipo de acto | Decreto |
 | Número | PCM-002-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33375 (2014-03-10)\|La Gaceta 33375]] del 2014-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33375 (2014-03-10) - Contratos de fideicomiso de COALIANZA +11\|La Gaceta 33375]] del 2014-03-10 |
 | Páginas | A. 44 - 61 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-001-2014, PCM-002-2014, PCM-003-2014, PCM-004-2014, PCM-005-2014, PCM-006-2014, PCM-007-2014, PCM-008-2014, PCM-013-2014 y PCM-014-2014. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33551
 gaceta_fecha: "2014-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33551 (2014-10-09)|La Gaceta 33551]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33551 (2014-10-09) - Personalidad Residencial Santa María|La Gaceta 33551]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141009-33551/download"
@@ -21,7 +21,7 @@ huella: "d50a60177c318e33"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33551 (2014-10-09)\|La Gaceta 33551]] del 2014-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33551 (2014-10-09) - Personalidad Residencial Santa María\|La Gaceta 33551]] del 2014-10-09 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación. |
 

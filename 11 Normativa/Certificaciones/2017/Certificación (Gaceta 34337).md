@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Tribunal Superior de Cuentas"
 gaceta_numero: 34337
 gaceta_fecha: "2017-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34337 (2017-05-13)|La Gaceta 34337]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34337 (2017-05-13) - Reforma Régimen de Carrera del TSC|La Gaceta 34337]]"
 paginas: "A. 1 - 40"
 sumario: "Certificación: Acuerdos Administrativos Nos. 001-2017-TSC y 002-2017-TSC"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170513-34337/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Tribunal Superior de Cuentas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34337 (2017-05-13)\|La Gaceta 34337]] del 2017-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34337 (2017-05-13) - Reforma Régimen de Carrera del TSC\|La Gaceta 34337]] del 2017-05-13 |
 | Páginas | A. 1 - 40 |
 | Según el sumario de La Gaceta | Certificación: Acuerdos Administrativos Nos. 001-2017-TSC y 002-2017-TSC |
 

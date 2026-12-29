@@ -6,7 +6,7 @@ titulo: "DECRETO No. 33-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35907
 gaceta_fecha: "2022-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35907 (2022-04-26)|La Gaceta 35907]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35907 (2022-04-26) - Derogación Ley Orgánica de las ZEDE +3|La Gaceta 35907]]"
 paginas: "A. 5 - 10"
 sumario: "Decreto No. 33-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220426-35907/download"
@@ -21,7 +21,7 @@ huella: "fedb41319fbfd566"
 | Tipo de acto | Decreto |
 | Número | 33-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35907 (2022-04-26)\|La Gaceta 35907]] del 2022-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35907 (2022-04-26) - Derogación Ley Orgánica de las ZEDE +3\|La Gaceta 35907]] del 2022-04-26 |
 | Páginas | A. 5 - 10 |
 | Según el sumario de La Gaceta | Decreto No. 33-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 884-A-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN"
 gaceta_numero: 33604
 gaceta_fecha: "2014-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33604 (2014-12-11)|La Gaceta 33604]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33604 (2014-12-11) - Reintegros y licencias de personal +11|La Gaceta 33604]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos.: 861-A-2014, 865-2014,872-2014, 874-2014, 877-2014,878-2014, 879-2014, 883-2014,884-2014, 884-A-2014, 1015-2014 y1017-A-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141211-33604/download"
@@ -21,7 +21,7 @@ huella: "1a2b81244b4d7294"
 | Tipo de acto | Acuerdo |
 | Número | 884-A-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33604 (2014-12-11)\|La Gaceta 33604]] del 2014-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33604 (2014-12-11) - Reintegros y licencias de personal +11\|La Gaceta 33604]] del 2014-12-11 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 861-A-2014, 865-2014,872-2014, 874-2014, 877-2014,878-2014, 879-2014, 883-2014,884-2014, 884-A-2014, 1015-2014 y1017-A-2014. |
 

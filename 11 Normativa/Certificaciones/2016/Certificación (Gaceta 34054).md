@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 34054
 gaceta_fecha: "2016-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34054 (2016-06-08)|La Gaceta 34054]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34054 (2016-06-08) - Personalidad agua Liconas, Comayagua|La Gaceta 34054]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160608-34054/download"
@@ -21,7 +21,7 @@ huella: "04956c23b9e8af7d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34054 (2016-06-08)\|La Gaceta 34054]] del 2016-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34054 (2016-06-08) - Personalidad agua Liconas, Comayagua\|La Gaceta 34054]] del 2016-06-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

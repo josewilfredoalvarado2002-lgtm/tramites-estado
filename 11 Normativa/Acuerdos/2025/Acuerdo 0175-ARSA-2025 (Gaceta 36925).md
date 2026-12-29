@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0175-ARSA-2025"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36925
 gaceta_fecha: "2025-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36925 (2025-08-25)|La Gaceta 36925]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36925 (2025-08-25) - Creación del Bono Unido +1|La Gaceta 36925]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. 0175-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250825-36925/download"
@@ -21,7 +21,7 @@ huella: "a1e3b1ee0517520a"
 | Tipo de acto | Acuerdo |
 | Número | 0175-ARSA-2025 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36925 (2025-08-25)\|La Gaceta 36925]] del 2025-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36925 (2025-08-25) - Creación del Bono Unido +1\|La Gaceta 36925]] del 2025-08-25 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0175-ARSA-2025 |
 

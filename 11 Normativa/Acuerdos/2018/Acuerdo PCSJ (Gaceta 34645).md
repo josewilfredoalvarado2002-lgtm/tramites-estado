@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. PCSJ 12-2018"
 emisor: "PODER JUDICIAL PRESIDENCIA DE LA CORTE SUPREMA DE JUSTICIA"
 gaceta_numero: 34645
 gaceta_fecha: "2018-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34645 (2018-05-21)|La Gaceta 34645]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34645 (2018-05-21) - Unidad de Protección para Jueces|La Gaceta 34645]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. PCSJ 12-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180521-34645/download"
@@ -21,7 +21,7 @@ huella: "bdb1c0c323bcbf70"
 | Tipo de acto | Acuerdo |
 | Número | PCSJ |
 | Emisor | PODER JUDICIAL PRESIDENCIA DE LA CORTE SUPREMA DE JUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34645 (2018-05-21)\|La Gaceta 34645]] del 2018-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34645 (2018-05-21) - Unidad de Protección para Jueces\|La Gaceta 34645]] del 2018-05-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. PCSJ 12-2018 |
 

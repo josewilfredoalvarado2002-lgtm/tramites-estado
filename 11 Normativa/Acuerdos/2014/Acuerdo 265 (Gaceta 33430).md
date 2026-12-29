@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 265"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33430
 gaceta_fecha: "2014-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33430 (2014-05-19)|La Gaceta 33430]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33430 (2014-05-19) - Contrato de energía 062-2011 +3|La Gaceta 33430]]"
 paginas: "A. 94 - 96"
 sumario: "Acuerdo Ejecutivo No. 265."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140519-33430/download"
@@ -21,7 +21,7 @@ huella: "9a2ac5f747d08622"
 | Tipo de acto | Acuerdo |
 | Número | 265 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33430 (2014-05-19)\|La Gaceta 33430]] del 2014-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33430 (2014-05-19) - Contrato de energía 062-2011 +3\|La Gaceta 33430]] del 2014-05-19 |
 | Páginas | A. 94 - 96 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 265. |
 

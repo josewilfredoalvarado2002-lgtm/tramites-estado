@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 37-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36312
 gaceta_fecha: "2023-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36312 (2023-08-19)|La Gaceta 36312]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36312 (2023-08-19) - Prórroga de restricción de derechos|La Gaceta 36312]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto Ejecutivo Número PCM 37-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230819-36312/download"
@@ -21,7 +21,7 @@ huella: "597482af204f1909"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36312 (2023-08-19)\|La Gaceta 36312]] del 2023-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36312 (2023-08-19) - Prórroga de restricción de derechos\|La Gaceta 36312]] del 2023-08-19 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 37-2023 |
 

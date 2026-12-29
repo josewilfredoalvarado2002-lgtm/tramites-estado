@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 05/2013"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 33171
 gaceta_fecha: "2013-07-09"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33171 (2013-07-09)|La Gaceta 33171]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33171 (2013-07-09) - Reglamento Operaciones de Crédito Bancario|La Gaceta 33171]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. 05/2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130709-33171/download"
@@ -21,7 +21,7 @@ huella: "17f97374d9077257"
 | Tipo de acto | Acuerdo |
 | Número | 05/2013 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33171 (2013-07-09)\|La Gaceta 33171]] del 2013-07-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33171 (2013-07-09) - Reglamento Operaciones de Crédito Bancario\|La Gaceta 33171]] del 2013-07-09 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 05/2013. |
 

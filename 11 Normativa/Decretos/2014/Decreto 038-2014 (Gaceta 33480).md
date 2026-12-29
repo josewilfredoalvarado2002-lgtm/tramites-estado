@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM 038-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33480
 gaceta_fecha: "2014-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33480 (2014-07-16)|La Gaceta 33480]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33480 (2014-07-16) - Reglamento de Junta Nominadora +6|La Gaceta 33480]]"
 paginas: "A. 24 - 28"
 sumario: "Decretos Ejecutivos Nos.: PCM 037-2014 y PCM-038-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140716-33480/download"
@@ -21,7 +21,7 @@ huella: "6538823971e9f0be"
 | Tipo de acto | Decreto |
 | Número | 038-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33480 (2014-07-16)\|La Gaceta 33480]] del 2014-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33480 (2014-07-16) - Reglamento de Junta Nominadora +6\|La Gaceta 33480]] del 2014-07-16 |
 | Páginas | A. 24 - 28 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM 037-2014 y PCM-038-2014. |
 

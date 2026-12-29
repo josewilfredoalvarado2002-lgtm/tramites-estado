@@ -6,7 +6,7 @@ titulo: "DECRETO No. 45-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33093
 gaceta_fecha: "2013-04-08"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33093 (2013-04-08)|La Gaceta 33093]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33093 (2013-04-08) - Ley Especial de Juicio Político +2|La Gaceta 33093]]"
 paginas: "A. 1 - 3"
 sumario: "PODER LEGISLATIVO45-2013 Decreta: Créase el Programa de Infraestructura, Viabilidad Comunitaria y Generación de Empleo, con el propósito de fomentar la Actividad Económica Nacional y mejorar las condiciones de vida de la población más desposeída del país."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130408-33093/download"
@@ -21,7 +21,7 @@ huella: "d387925278142d41"
 | Tipo de acto | Decreto |
 | Número | 45-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33093 (2013-04-08)\|La Gaceta 33093]] del 2013-04-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33093 (2013-04-08) - Ley Especial de Juicio Político +2\|La Gaceta 33093]] del 2013-04-08 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO45-2013 Decreta: Créase el Programa de Infraestructura, Viabilidad Comunitaria y Generación de Empleo, con el propósito de fomentar la Actividad Económica Nacional y mejorar las condiciones de vida de la población más desposeída del país. |
 

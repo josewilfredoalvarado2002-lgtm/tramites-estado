@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 012-2012"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 32945
 gaceta_fecha: "2012-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32945 (2012-10-10)|La Gaceta 32945]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32945 (2012-10-10) - Reglamento Custodia de Material Electoral +1|La Gaceta 32945]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo No. 012-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121010-32945/download"
@@ -21,7 +21,7 @@ huella: "f3ba668642ae2dc1"
 | Tipo de acto | Acuerdo |
 | Número | 012-2012 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32945 (2012-10-10)\|La Gaceta 32945]] del 2012-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32945 (2012-10-10) - Reglamento Custodia de Material Electoral +1\|La Gaceta 32945]] del 2012-10-10 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 012-2012. |
 

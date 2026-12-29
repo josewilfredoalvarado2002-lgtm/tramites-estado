@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Nos. 185-2017 y 220-2017"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34468
 gaceta_fecha: "2017-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34468 (2017-10-17)|La Gaceta 34468]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34468 (2017-10-17) - Convenio de compra de maíz, sorgo y soya|La Gaceta 34468]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos. 185-2017 y 220-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171017-34468/download"
@@ -21,7 +21,7 @@ huella: "33c64aa216be587f"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34468 (2017-10-17)\|La Gaceta 34468]] del 2017-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34468 (2017-10-17) - Convenio de compra de maíz, sorgo y soya\|La Gaceta 34468]] del 2017-10-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 185-2017 y 220-2017 |
 

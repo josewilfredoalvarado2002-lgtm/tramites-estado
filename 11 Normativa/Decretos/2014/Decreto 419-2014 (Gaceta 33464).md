@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO 419-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33464
 gaceta_fecha: "2014-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33464 (2014-06-27)|La Gaceta 33464]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33464 (2014-06-27) - Ampliación presupuestaria 2014|La Gaceta 33464]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto Ejecutivo 419-2014 Acuerdos Nos.: 437-2014, 438-2014, 439-2014 y 441-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140627-33464/download"
@@ -21,7 +21,7 @@ huella: "1baa0f41b1dfa79f"
 | Tipo de acto | Decreto |
 | Número | 419-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33464 (2014-06-27)\|La Gaceta 33464]] del 2014-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33464 (2014-06-27) - Ampliación presupuestaria 2014\|La Gaceta 33464]] del 2014-06-27 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo 419-2014 Acuerdos Nos.: 437-2014, 438-2014, 439-2014 y 441-2014. |
 

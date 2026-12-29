@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 001-2025"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 36800
 gaceta_fecha: "2025-03-26"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36800 (2025-03-26)|La Gaceta 36800]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36800 (2025-03-26) - Autorización de Escritura Pública, terreno +2|La Gaceta 36800]]"
 paginas: "A. 7 - 12"
 sumario: "Acuerdo Ejecutivo 001-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250326-36800/download"
@@ -21,7 +21,7 @@ huella: "5adbd4cf0d4e1805"
 | Tipo de acto | Acuerdo |
 | Número | 001-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36800 (2025-03-26)\|La Gaceta 36800]] del 2025-03-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36800 (2025-03-26) - Autorización de Escritura Pública, terreno +2\|La Gaceta 36800]] del 2025-03-26 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 001-2025 |
 

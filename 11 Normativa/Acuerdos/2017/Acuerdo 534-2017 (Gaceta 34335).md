@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 534-2017"
 emisor: "Secretaría de Derechos Humanos, Justicia Gobernación y Descentralización"
 gaceta_numero: 34335
 gaceta_fecha: "2017-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34335 (2017-05-11)|La Gaceta 34335]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34335 (2017-05-11) - Fondos para la Comisión Liquidadora +2|La Gaceta 34335]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170511-34335/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 534-2017 |
 | Emisor | Secretaría de Derechos Humanos, Justicia Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34335 (2017-05-11)\|La Gaceta 34335]] del 2017-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34335 (2017-05-11) - Fondos para la Comisión Liquidadora +2\|La Gaceta 34335]] del 2017-05-11 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 018-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37083
 gaceta_fecha: "2026-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37083 (2026-03-02)|La Gaceta 37083]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37083 (2026-03-02) - Nombramiento Comisionado Sector Logístico|La Gaceta 37083]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Ejecutivos Nos. 018-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260302-37083/download"
@@ -21,7 +21,7 @@ huella: "9b52eb091df4a091"
 | Tipo de acto | Acuerdo |
 | Número | 018-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37083 (2026-03-02)\|La Gaceta 37083]] del 2026-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37083 (2026-03-02) - Nombramiento Comisionado Sector Logístico\|La Gaceta 37083]] del 2026-03-02 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 018-DP-2026 |
 

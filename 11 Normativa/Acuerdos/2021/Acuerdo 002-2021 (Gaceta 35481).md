@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 002-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35481
 gaceta_fecha: "2021-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35481 (2021-01-08)|La Gaceta 35481]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35481 (2021-01-08) - Reforma Decreto PCM-119-2020 +5|La Gaceta 35481]]"
 paginas: "A. 13 - 14"
 sumario: "Acuerdos Ministeriales Nos. 001-2021, 002-2021, 003-2021, 004-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210108-35481/download"
@@ -21,7 +21,7 @@ huella: "596c985e53622e2c"
 | Tipo de acto | Acuerdo |
 | Número | 002-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35481 (2021-01-08)\|La Gaceta 35481]] del 2021-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35481 (2021-01-08) - Reforma Decreto PCM-119-2020 +5\|La Gaceta 35481]] del 2021-01-08 |
 | Páginas | A. 13 - 14 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 001-2021, 002-2021, 003-2021, 004-2021 |
 

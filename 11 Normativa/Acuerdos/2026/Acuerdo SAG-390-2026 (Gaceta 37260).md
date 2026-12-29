@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-390-2026"
 emisor: "Secretaría de Estado en el Despacho de Agricultura y Ganadería"
 gaceta_numero: 37260
 gaceta_fecha: "2026-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37260 (2026-10-01)|La Gaceta 37260]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37260 (2026-10-01) - Subsidio a gasolina y diésel +4|La Gaceta 37260]]"
 paginas: "A. 16 - 52"
 sumario: "Acuerdo No. SAG-390-2026 COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA (CREE) Acuerdos CREE-88-2026, CREE-89-2026, CREE-90-2026, CREE-91-2026 A. 1 - 11 A. 12 - 15 A. 16 - 20 A. 21 - 52"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261001-37260/download"
@@ -21,7 +21,7 @@ huella: "c24ecec761a2d194"
 | Tipo de acto | Acuerdo |
 | Número | SAG-390-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37260 (2026-10-01)\|La Gaceta 37260]] del 2026-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37260 (2026-10-01) - Subsidio a gasolina y diésel +4\|La Gaceta 37260]] del 2026-10-01 |
 | Páginas | A. 16 - 52 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-390-2026 COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA (CREE) Acuerdos CREE-88-2026, CREE-89-2026, CREE-90-2026, CREE-91-2026 A. 1 - 11 A. 12 - 15 A. 16 - 20 A. 21 - 52 |
 

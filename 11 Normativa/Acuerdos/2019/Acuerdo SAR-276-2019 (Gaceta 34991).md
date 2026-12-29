@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR- 276-2019"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 34991
 gaceta_fecha: "2019-07-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34991 (2019-07-09)|La Gaceta 34991]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34991 (2019-07-09) - Licencias de personal en Gobernación +48|La Gaceta 34991]]"
 paginas: "A. 18 - 20"
 sumario: "Acuerdo número SAR-276-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190709-34991/download"
@@ -21,7 +21,7 @@ huella: "ae78e4a4eff6f5d8"
 | Tipo de acto | Acuerdo |
 | Número | SAR-276-2019 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34991 (2019-07-09)\|La Gaceta 34991]] del 2019-07-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34991 (2019-07-09) - Licencias de personal en Gobernación +48\|La Gaceta 34991]] del 2019-07-09 |
 | Páginas | A. 18 - 20 |
 | Según el sumario de La Gaceta | Acuerdo número SAR-276-2019 |
 

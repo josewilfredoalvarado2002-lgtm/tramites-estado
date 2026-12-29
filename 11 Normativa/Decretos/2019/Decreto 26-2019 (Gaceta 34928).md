@@ -6,7 +6,7 @@ titulo: "DECRETO No. 26-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34928
 gaceta_fecha: "2019-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34928 (2019-04-25)|La Gaceta 34928]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34928 (2019-04-25) - Amnistía Tributaria y Aduanera +4|La Gaceta 34928]]"
 paginas: "A. 9 - 16"
 sumario: "Decreto No. 26-2019 (AMNISTIA TRIBUTARIA Y ADUANERA)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190425-34928/download"
@@ -21,7 +21,7 @@ huella: "bdad52d6c2a60171"
 | Tipo de acto | Decreto |
 | Número | 26-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34928 (2019-04-25)\|La Gaceta 34928]] del 2019-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34928 (2019-04-25) - Amnistía Tributaria y Aduanera +4\|La Gaceta 34928]] del 2019-04-25 |
 | Páginas | A. 9 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 26-2019 (AMNISTIA TRIBUTARIA Y ADUANERA) |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO COPRISAO No. 21-2018"
 emisor: "COPRISAO"
 gaceta_numero: 34688
 gaceta_fecha: "2018-07-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34688 (2018-07-10)|La Gaceta 34688]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34688 (2018-07-10) - Delegación en Gerente Administrativo +1|La Gaceta 34688]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Coprisao No. 21-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Resolución No. 2030-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180710-34688/download"
@@ -21,7 +21,7 @@ huella: "84f3c823bec81c0b"
 | Tipo de acto | Acuerdo |
 | Número | 21-2018 |
 | Emisor | COPRISAO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34688 (2018-07-10)\|La Gaceta 34688]] del 2018-07-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34688 (2018-07-10) - Delegación en Gerente Administrativo +1\|La Gaceta 34688]] del 2018-07-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Coprisao No. 21-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Resolución No. 2030-2017 |
 

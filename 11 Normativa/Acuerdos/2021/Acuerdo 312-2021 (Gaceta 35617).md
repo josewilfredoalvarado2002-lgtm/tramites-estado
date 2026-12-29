@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 312-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35617
 gaceta_fecha: "2021-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35617 (2021-06-03)|La Gaceta 35617]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35617 (2021-06-03) - Financiamiento del Banco Mundial +4|La Gaceta 35617]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos números 312-2021, 313-2021, 324-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210603-35617/download"
@@ -21,7 +21,7 @@ huella: "df9dc7c60088696d"
 | Tipo de acto | Acuerdo |
 | Número | 312-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35617 (2021-06-03)\|La Gaceta 35617]] del 2021-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35617 (2021-06-03) - Financiamiento del Banco Mundial +4\|La Gaceta 35617]] del 2021-06-03 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 312-2021, 313-2021, 324-2021 |
 

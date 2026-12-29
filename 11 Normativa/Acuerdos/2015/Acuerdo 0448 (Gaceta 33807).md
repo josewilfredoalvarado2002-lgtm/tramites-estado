@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0448"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33807
 gaceta_fecha: "2015-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33807 (2015-08-13)|La Gaceta 33807]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33807 (2015-08-13) - Bancos de materiales, Concesionaria Vial|La Gaceta 33807]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 0448."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150813-33807/download"
@@ -21,7 +21,7 @@ huella: "a9b78c0394943bde"
 | Tipo de acto | Acuerdo |
 | Número | 0448 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33807 (2015-08-13)\|La Gaceta 33807]] del 2015-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33807 (2015-08-13) - Bancos de materiales, Concesionaria Vial\|La Gaceta 33807]] del 2015-08-13 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 0448. |
 

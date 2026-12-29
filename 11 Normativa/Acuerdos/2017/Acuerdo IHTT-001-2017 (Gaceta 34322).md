@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NUMERO IHTT-001-2017"
 emisor: "Instituto Hondureño del Transporte Terrestre"
 gaceta_numero: 34322
 gaceta_fecha: "2017-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34322 (2017-04-25)|La Gaceta 34322]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34322 (2017-04-25) - Reglamento de Consorcios de Transporte +1|La Gaceta 34322]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo Ejecutivo número IHTT-001- 2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170425-34322/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | IHTT-001-2017 |
 | Emisor | Instituto Hondureño del Transporte Terrestre |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34322 (2017-04-25)\|La Gaceta 34322]] del 2017-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34322 (2017-04-25) - Reglamento de Consorcios de Transporte +1\|La Gaceta 34322]] del 2017-04-25 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número IHTT-001- 2017 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM- 007-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35474
 gaceta_fecha: "2020-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35474 (2020-12-31)|La Gaceta 35474]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35474 (2020-12-31) - Reglamento de Personal de la Presidencia +5|La Gaceta 35474]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Ejecutivos números PCM-007-2020, 102-2020, 152-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201231-35474/download"
@@ -21,7 +21,7 @@ huella: "fa71878eeb5aee68"
 | Tipo de acto | Decreto |
 | Número | PCM-007-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35474 (2020-12-31)\|La Gaceta 35474]] del 2020-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35474 (2020-12-31) - Reglamento de Personal de la Presidencia +5\|La Gaceta 35474]] del 2020-12-31 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-007-2020, 102-2020, 152-2020 |
 

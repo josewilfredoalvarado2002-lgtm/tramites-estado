@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 147-2012"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32822
 gaceta_fecha: "2012-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32822 (2012-05-17)|La Gaceta 32822]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32822 (2012-05-17) - Traslados y nombramientos de personal +11|La Gaceta 32822]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos.: 138-2012, 139-2012,140-2012, 143-2012, 144-2012, 145-2012, 146-2012, 147-2012, 149-2012,150-2012 y 151-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120517-32822/download"
@@ -21,7 +21,7 @@ huella: "42fd32b2c3c7f60e"
 | Tipo de acto | Acuerdo |
 | Número | 147-2012 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32822 (2012-05-17)\|La Gaceta 32822]] del 2012-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32822 (2012-05-17) - Traslados y nombramientos de personal +11\|La Gaceta 32822]] del 2012-05-17 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 138-2012, 139-2012,140-2012, 143-2012, 144-2012, 145-2012, 146-2012, 147-2012, 149-2012,150-2012 y 151-2012. |
 

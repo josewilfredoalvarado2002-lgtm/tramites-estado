@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 200"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 33156
 gaceta_fecha: "2013-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33156 (2013-06-21)|La Gaceta 33156]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33156 (2013-06-21) - Reordenamiento de la Gestión Hospitalaria|La Gaceta 33156]]"
 paginas: "A. 1 - 4"
 sumario: "SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD200 Acuerda: Aprobar la segunda fase del“REORDENAMIENTO DE LA GESTIÓN HOSPITALARIA”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130621-33156/download"
@@ -21,7 +21,7 @@ huella: "b99e9f20f9871fb3"
 | Tipo de acto | Acuerdo |
 | Número | 200 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33156 (2013-06-21)\|La Gaceta 33156]] del 2013-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33156 (2013-06-21) - Reordenamiento de la Gestión Hospitalaria\|La Gaceta 33156]] del 2013-06-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD200 Acuerda: Aprobar la segunda fase del“REORDENAMIENTO DE LA GESTIÓN HOSPITALARIA”. |
 

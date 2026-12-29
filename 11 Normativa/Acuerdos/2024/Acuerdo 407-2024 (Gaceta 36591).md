@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 407-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36591
 gaceta_fecha: "2024-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36591 (2024-07-20)|La Gaceta 36591]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36591 (2024-07-20) - Ratificación de actos administrativos +2|La Gaceta 36591]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdos Nos. 406-2024, 407-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240720-36591/download"
@@ -21,7 +21,7 @@ huella: "5c4165d0ddad2c01"
 | Tipo de acto | Acuerdo |
 | Número | 407-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36591 (2024-07-20)\|La Gaceta 36591]] del 2024-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36591 (2024-07-20) - Ratificación de actos administrativos +2\|La Gaceta 36591]] del 2024-07-20 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 406-2024, 407-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. ADUANAS-DE-065-2023"
 emisor: "Administración Aduanera de Honduras ADUANAS"
 gaceta_numero: 36340
 gaceta_fecha: "2023-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36340 (2023-09-22)|La Gaceta 36340]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36340 (2023-09-22) - Protocolo de Pepino de Mar +4|La Gaceta 36340]]"
 paginas: "A. 19 - 21"
 sumario: "Acuerdos Nos. ADUANAS-DE-065-2023, ADUANAS-DE-066-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230922-36340/download"
@@ -21,7 +21,7 @@ huella: "4d6c66010a9dc73c"
 | Tipo de acto | Acuerdo |
 | Número | ADUANAS-DE-065-2023 |
 | Emisor | Administración Aduanera de Honduras ADUANAS |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36340 (2023-09-22)\|La Gaceta 36340]] del 2023-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36340 (2023-09-22) - Protocolo de Pepino de Mar +4\|La Gaceta 36340]] del 2023-09-22 |
 | Páginas | A. 19 - 21 |
 | Según el sumario de La Gaceta | Acuerdos Nos. ADUANAS-DE-065-2023, ADUANAS-DE-066-2023 |
 

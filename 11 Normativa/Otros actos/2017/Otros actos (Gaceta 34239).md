@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34239
 gaceta_fecha: "2017-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34239 (2017-01-14)|La Gaceta 34239]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34239 (2017-01-14) - Bancos de materiales, SERMACO +1|La Gaceta 34239]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170114-34239/download"
@@ -21,7 +21,7 @@ huella: "f23788b2ac851c24"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34239 (2017-01-14)\|La Gaceta 34239]] del 2017-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34239 (2017-01-14) - Bancos de materiales, SERMACO +1\|La Gaceta 34239]] del 2017-01-14 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

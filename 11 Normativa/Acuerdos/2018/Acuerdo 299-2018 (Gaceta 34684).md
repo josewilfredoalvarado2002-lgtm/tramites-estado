@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 299-2018"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34684
 gaceta_fecha: "2018-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34684 (2018-07-05)|La Gaceta 34684]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34684 (2018-07-05) - Reglamento Disposiciones del Presupuesto|La Gaceta 34684]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ejecutivo No. 299-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180705-34684/download"
@@ -21,7 +21,7 @@ huella: "48c99b0206e31bcd"
 | Tipo de acto | Acuerdo |
 | Número | 299-2018 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34684 (2018-07-05)\|La Gaceta 34684]] del 2018-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34684 (2018-07-05) - Reglamento Disposiciones del Presupuesto\|La Gaceta 34684]] del 2018-07-05 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 299-2018 |
 

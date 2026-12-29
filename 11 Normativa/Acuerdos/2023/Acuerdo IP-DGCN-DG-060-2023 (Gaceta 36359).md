@@ -6,7 +6,7 @@ titulo: "ACUERDO No. IP-DGCN-DG-060-2023"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 36359
 gaceta_fecha: "2023-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36359 (2023-10-16)|La Gaceta 36359]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36359 (2023-10-16) - Reforma Estatuto de la Carrera de la DNII +1|La Gaceta 36359]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. IP-DGCN-DG-060-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231016-36359/download"
@@ -21,7 +21,7 @@ huella: "538ccd1db1f4e810"
 | Tipo de acto | Acuerdo |
 | Número | IP-DGCN-DG-060-2023 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36359 (2023-10-16)\|La Gaceta 36359]] del 2023-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36359 (2023-10-16) - Reforma Estatuto de la Carrera de la DNII +1\|La Gaceta 36359]] del 2023-10-16 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. IP-DGCN-DG-060-2023 |
 

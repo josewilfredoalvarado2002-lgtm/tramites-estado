@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 570-2023"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36402
 gaceta_fecha: "2023-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36402 (2023-12-06)|La Gaceta 36402]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36402 (2023-12-06) - Financiamiento del Banco Mundial +8|La Gaceta 36402]]"
 paginas: "A. 24"
 sumario: "Acuerdo No. 570-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231206-36402/download"
@@ -21,7 +21,7 @@ huella: "587c6c942a5de267"
 | Tipo de acto | Acuerdo |
 | Número | 570-2023 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36402 (2023-12-06)\|La Gaceta 36402]] del 2023-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36402 (2023-12-06) - Financiamiento del Banco Mundial +8\|La Gaceta 36402]] del 2023-12-06 |
 | Páginas | A. 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 570-2023 |
 

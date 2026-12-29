@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-060-2018"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34745
 gaceta_fecha: "2018-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34745 (2018-09-14)|La Gaceta 34745]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34745 (2018-09-14) - Reforma Código Penal, artículo 335-B +3|La Gaceta 34745]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-060-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180914-34745/download"
@@ -21,7 +21,7 @@ huella: "918e7b5b4b5f3bf9"
 | Tipo de acto | Decreto |
 | Número | PCM-060-2018 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34745 (2018-09-14)\|La Gaceta 34745]] del 2018-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34745 (2018-09-14) - Reforma Código Penal, artículo 335-B +3\|La Gaceta 34745]] del 2018-09-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-060-2018 |
 

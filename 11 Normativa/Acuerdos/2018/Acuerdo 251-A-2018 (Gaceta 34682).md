@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 251-A-2018"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34682
 gaceta_fecha: "2018-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34682 (2018-07-03)|La Gaceta 34682]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34682 (2018-07-03) - Préstamo BID 4449-BL-HO +1|La Gaceta 34682]]"
 paginas: "A. 38 - 40"
 sumario: "Decreto No. 27-2018; DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF: Acuerdo Ejecutivo No. 251-A-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180703-34682/download"
@@ -21,7 +21,7 @@ huella: "ebd11b32464d2bac"
 | Tipo de acto | Acuerdo |
 | Número | 251-A-2018 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34682 (2018-07-03)\|La Gaceta 34682]] del 2018-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34682 (2018-07-03) - Préstamo BID 4449-BL-HO +1\|La Gaceta 34682]] del 2018-07-03 |
 | Páginas | A. 38 - 40 |
 | Según el sumario de La Gaceta | Decreto No. 27-2018; DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF: Acuerdo Ejecutivo No. 251-A-2018 |
 

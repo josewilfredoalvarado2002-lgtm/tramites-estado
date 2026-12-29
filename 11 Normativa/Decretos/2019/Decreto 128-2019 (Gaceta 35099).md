@@ -6,7 +6,7 @@ titulo: "DECRETO No. 128-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35099
 gaceta_fecha: "2019-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15)|La Gaceta 35099]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15) - Emisión de Bonos Soberanos +17|La Gaceta 35099]]"
 paginas: "A. 43 - 44"
 sumario: "Decretos números 127-2019, 128-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191115-35099/download"
@@ -21,7 +21,7 @@ huella: "72045e018ddec8c0"
 | Tipo de acto | Decreto |
 | Número | 128-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15)\|La Gaceta 35099]] del 2019-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15) - Emisión de Bonos Soberanos +17\|La Gaceta 35099]] del 2019-11-15 |
 | Páginas | A. 43 - 44 |
 | Según el sumario de La Gaceta | Decretos números 127-2019, 128-2019 |
 

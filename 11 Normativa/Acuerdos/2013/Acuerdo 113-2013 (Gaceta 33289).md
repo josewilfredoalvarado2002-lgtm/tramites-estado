@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 113-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33289
 gaceta_fecha: "2013-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33289 (2013-11-27)|La Gaceta 33289]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33289 (2013-11-27) - Modificación de nombramiento, Subsecretaria +1|La Gaceta 33289]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. 113-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131127-33289/download"
@@ -21,7 +21,7 @@ huella: "33301fdd4e32bf7f"
 | Tipo de acto | Acuerdo |
 | Número | 113-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33289 (2013-11-27)\|La Gaceta 33289]] del 2013-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33289 (2013-11-27) - Modificación de nombramiento, Subsecretaria +1\|La Gaceta 33289]] del 2013-11-27 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. 113-2013. |
 

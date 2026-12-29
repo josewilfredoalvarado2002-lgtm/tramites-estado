@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO No. 016-2017"
 emisor: "SECRETARÍA DE COORDINACIÓN GENERAL DE GOBIERNO"
 gaceta_numero: 34521
 gaceta_fecha: "2017-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34521 (2017-12-19)|La Gaceta 34521]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34521 (2017-12-19) - Modificaciones contractuales BCIE y BEI|La Gaceta 34521]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo No. 016-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171219-34521/download"
@@ -21,7 +21,7 @@ huella: "818ecbde0f13b3cd"
 | Tipo de acto | Decreto |
 | Número | 016-2017 |
 | Emisor | SECRETARÍA DE COORDINACIÓN GENERAL DE GOBIERNO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34521 (2017-12-19)\|La Gaceta 34521]] del 2017-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34521 (2017-12-19) - Modificaciones contractuales BCIE y BEI\|La Gaceta 34521]] del 2017-12-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. 016-2017 |
 

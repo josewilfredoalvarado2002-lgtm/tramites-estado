@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01412"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33610
 gaceta_fecha: "2014-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33610 (2014-12-18)|La Gaceta 33610]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33610 (2014-12-18) - Presupuesto General 2015 +3|La Gaceta 33610]]"
 paginas: "A. 57 - 61"
 sumario: "Acuerdo No. 01412. A.57-61"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141218-33610/download"
@@ -21,7 +21,7 @@ huella: "d714346502d34954"
 | Tipo de acto | Acuerdo |
 | Número | 01412 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33610 (2014-12-18)\|La Gaceta 33610]] del 2014-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33610 (2014-12-18) - Presupuesto General 2015 +3\|La Gaceta 33610]] del 2014-12-18 |
 | Páginas | A. 57 - 61 |
 | Según el sumario de La Gaceta | Acuerdo No. 01412. A.57-61 |
 

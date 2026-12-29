@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 810-04"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34977
 gaceta_fecha: "2019-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34977 (2019-06-22)|La Gaceta 34977]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34977 (2019-06-22) - Condecoración a Embajadora de México +3|La Gaceta 34977]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 075-2019, 810-04"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190622-34977/download"
@@ -21,7 +21,7 @@ huella: "962fa33ecaf64b4d"
 | Tipo de acto | Acuerdo |
 | Número | 810-04 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34977 (2019-06-22)\|La Gaceta 34977]] del 2019-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34977 (2019-06-22) - Condecoración a Embajadora de México +3\|La Gaceta 34977]] del 2019-06-22 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 075-2019, 810-04 |
 

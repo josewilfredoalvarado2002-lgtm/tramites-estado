@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 01-2018"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 34536
 gaceta_fecha: "2018-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34536 (2018-01-08)|La Gaceta 34536]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34536 (2018-01-08) - Supresión del Fondo Vial +2|La Gaceta 34536]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo Ejecutivo No. 01-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180108-34536/download"
@@ -21,7 +21,7 @@ huella: "86a36e7bbbe90221"
 | Tipo de acto | Acuerdo |
 | Número | 01-2018 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34536 (2018-01-08)\|La Gaceta 34536]] del 2018-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34536 (2018-01-08) - Supresión del Fondo Vial +2\|La Gaceta 34536]] del 2018-01-08 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 01-2018 |
 

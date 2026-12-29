@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0594-SE-2015"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33753
 gaceta_fecha: "2015-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33753 (2015-06-11)|La Gaceta 33753]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33753 (2015-06-11) - Planes de Bachillerato Técnico Profesional +1|La Gaceta 33753]]"
 paginas: "A. 7 - 12"
 sumario: "Acuerdo No. 0592-SE-2015 y 0594-SE-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150611-33753/download"
@@ -21,7 +21,7 @@ huella: "00fa8994008ffd1e"
 | Tipo de acto | Acuerdo |
 | Número | 0594-SE-2015 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33753 (2015-06-11)\|La Gaceta 33753]] del 2015-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33753 (2015-06-11) - Planes de Bachillerato Técnico Profesional +1\|La Gaceta 33753]] del 2015-06-11 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0592-SE-2015 y 0594-SE-2015 |
 

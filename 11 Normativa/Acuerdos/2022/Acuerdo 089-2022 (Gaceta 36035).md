@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 089-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36035
 gaceta_fecha: "2022-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36035 (2022-09-23)|La Gaceta 36035]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36035 (2022-09-23) - Reforma Acuerdo 081-2022|La Gaceta 36035]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial número 089-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220923-36035/download"
@@ -21,7 +21,7 @@ huella: "0c0064e4cf77d347"
 | Tipo de acto | Acuerdo |
 | Número | 089-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36035 (2022-09-23)\|La Gaceta 36035]] del 2022-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36035 (2022-09-23) - Reforma Acuerdo 081-2022\|La Gaceta 36035]] del 2022-09-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 089-2022 |
 

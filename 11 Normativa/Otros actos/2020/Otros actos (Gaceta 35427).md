@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Aduanas DE-050-2020"
 emisor: "ADMINISTRACIÓN ADUANERA DE HONDURAS ADUANAS"
 gaceta_numero: 35427
 gaceta_fecha: "2020-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35427 (2020-11-12)|La Gaceta 35427]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35427 (2020-11-12) - Disposiciones Operador Económico Autorizado|La Gaceta 35427]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Aduanas DE-050-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201112-35427/download"
@@ -21,7 +21,7 @@ huella: "5e03ecbca5c2c937"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | ADMINISTRACIÓN ADUANERA DE HONDURAS ADUANAS |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35427 (2020-11-12)\|La Gaceta 35427]] del 2020-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35427 (2020-11-12) - Disposiciones Operador Económico Autorizado\|La Gaceta 35427]] del 2020-11-12 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Aduanas DE-050-2020 |
 

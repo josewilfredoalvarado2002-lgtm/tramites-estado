@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34589
 gaceta_fecha: "2018-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34589 (2018-03-10)|La Gaceta 34589]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34589 (2018-03-10) - Personalidad agua Queseras, Copán|La Gaceta 34589]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180310-34589/download"
@@ -21,7 +21,7 @@ huella: "fcc2e07e681d9d2a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34589 (2018-03-10)\|La Gaceta 34589]] del 2018-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34589 (2018-03-10) - Personalidad agua Queseras, Copán\|La Gaceta 34589]] del 2018-03-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN DE PLENO No. 2-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35685
 gaceta_fecha: "2021-08-12"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35685 (2021-08-12)|La Gaceta 35685]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35685 (2021-08-12) - Prórroga Acuerdo 086-2019 +2|La Gaceta 35685]]"
 paginas: "A. 1 - 3"
 sumario: "Resolución de Pleno No. 2-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210812-35685/download"
@@ -21,7 +21,7 @@ huella: "7d28e397d4764aee"
 | Tipo de acto | Resolución |
 | Número | 2-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35685 (2021-08-12)\|La Gaceta 35685]] del 2021-08-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35685 (2021-08-12) - Prórroga Acuerdo 086-2019 +2\|La Gaceta 35685]] del 2021-08-12 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Resolución de Pleno No. 2-2021 |
 

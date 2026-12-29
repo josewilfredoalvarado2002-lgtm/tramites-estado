@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 047-2026"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 37087
 gaceta_fecha: "2026-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37087 (2026-03-06)|La Gaceta 37087]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37087 (2026-03-06) - Compra directa del Congreso Nacional +9|La Gaceta 37087]]"
 paginas: "A. 52 - 57"
 sumario: "Acuerdos Ejecutivos Nos. 043-2026, 044-2026, 045-2026, 047-2026.Acuerdo No. SETRASS-101-2026."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260306-37087/download"
@@ -21,7 +21,7 @@ huella: "9214adfa4bb20cfb"
 | Tipo de acto | Acuerdo |
 | Número | 047-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37087 (2026-03-06)\|La Gaceta 37087]] del 2026-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37087 (2026-03-06) - Compra directa del Congreso Nacional +9\|La Gaceta 37087]] del 2026-03-06 |
 | Páginas | A. 52 - 57 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 043-2026, 044-2026, 045-2026, 047-2026.Acuerdo No. SETRASS-101-2026. |
 

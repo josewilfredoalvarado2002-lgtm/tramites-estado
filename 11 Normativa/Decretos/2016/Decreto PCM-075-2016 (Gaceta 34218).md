@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 075-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34218
 gaceta_fecha: "2016-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34218 (2016-12-21)|La Gaceta 34218]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34218 (2016-12-21) - Licitación privada del IHTT +3|La Gaceta 34218]]"
 paginas: "A. 5 - 48"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161221-34218/download"
@@ -21,7 +21,7 @@ huella: "23bc19115d5207d0"
 | Tipo de acto | Decreto |
 | Número | PCM-075-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34218 (2016-12-21)\|La Gaceta 34218]] del 2016-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34218 (2016-12-21) - Licitación privada del IHTT +3\|La Gaceta 34218]] del 2016-12-21 |
 | Páginas | A. 5 - 48 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

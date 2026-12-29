@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-2026"
 emisor: "No consta en la fuente"
 gaceta_numero: 37195
 gaceta_fecha: "2026-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37195 (2026-07-16)|La Gaceta 37195]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37195 (2026-07-16) - Convenio SENASA y OIRSA, cuarentena +5|La Gaceta 37195]]"
 paginas: "A. 35 - 37"
 sumario: "Acuerdos Nos. 01-2026, 02-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260716-37195/download"
@@ -21,7 +21,7 @@ huella: "95e2ad1b9c3ce479"
 | Tipo de acto | Acuerdo |
 | Número | 01-2026 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37195 (2026-07-16)\|La Gaceta 37195]] del 2026-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37195 (2026-07-16) - Convenio SENASA y OIRSA, cuarentena +5\|La Gaceta 37195]] del 2026-07-16 |
 | Páginas | A. 35 - 37 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 01-2026, 02-2026 |
 

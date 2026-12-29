@@ -6,7 +6,7 @@ titulo: "ACUERDO 015-2020"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 35499
 gaceta_fecha: "2021-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35499 (2021-01-27)|La Gaceta 35499]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35499 (2021-01-27) - Reforma Ley de Financiamiento de Partidos +5|La Gaceta 35499]]"
 paginas: "A. 13 - 16"
 sumario: "Acuerdo No. 015-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210127-35499/download"
@@ -21,7 +21,7 @@ huella: "bf8344a4db1c47dd"
 | Tipo de acto | Acuerdo |
 | Número | 015-2020 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35499 (2021-01-27)\|La Gaceta 35499]] del 2021-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35499 (2021-01-27) - Reforma Ley de Financiamiento de Partidos +5\|La Gaceta 35499]] del 2021-01-27 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 015-2020 |
 

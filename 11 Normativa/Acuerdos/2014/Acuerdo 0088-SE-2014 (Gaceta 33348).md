@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 0088-SE-2014"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33348
 gaceta_fecha: "2014-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33348 (2014-02-06)|La Gaceta 33348]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33348 (2014-02-06) - Adendum No. 3 de Educación +4|La Gaceta 33348]]"
 paginas: "A. 8 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140206-33348/download"
@@ -21,7 +21,7 @@ huella: "cb1781aa3cce6815"
 | Tipo de acto | Acuerdo |
 | Número | 0088-SE-2014 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33348 (2014-02-06)\|La Gaceta 33348]] del 2014-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33348 (2014-02-06) - Adendum No. 3 de Educación +4\|La Gaceta 33348]] del 2014-02-06 |
 | Páginas | A. 8 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

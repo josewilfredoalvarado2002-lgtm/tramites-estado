@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 658-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33370
 gaceta_fecha: "2014-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33370 (2014-03-04)|La Gaceta 33370]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33370 (2014-03-04) - Reforma Decreto 193-2013, ESNACIFOR +4|La Gaceta 33370]]"
 paginas: "A. 8 - 10"
 sumario: "Acuerdos Ejecutivos Nos.: 003-2014, 005-2014. Acuerdos Nos.: 203-A, 658-2013 y 689."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140304-33370/download"
@@ -21,7 +21,7 @@ huella: "c0dea6ed7b31a92e"
 | Tipo de acto | Acuerdo |
 | Número | 658-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33370 (2014-03-04)\|La Gaceta 33370]] del 2014-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33370 (2014-03-04) - Reforma Decreto 193-2013, ESNACIFOR +4\|La Gaceta 33370]] del 2014-03-04 |
 | Páginas | A. 8 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 003-2014, 005-2014. Acuerdos Nos.: 203-A, 658-2013 y 689. |
 

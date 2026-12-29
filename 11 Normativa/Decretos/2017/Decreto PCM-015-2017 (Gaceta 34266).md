@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-015-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34266
 gaceta_fecha: "2017-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34266 (2017-02-15)|La Gaceta 34266]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34266 (2017-02-15) - Reglamento Ley de Eficiencia, artículo 28 +3|La Gaceta 34266]]"
 paginas: "A. 4 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170215-34266/download"
@@ -21,7 +21,7 @@ huella: "f3841fd53726150d"
 | Tipo de acto | Decreto |
 | Número | PCM-015-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34266 (2017-02-15)\|La Gaceta 34266]] del 2017-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34266 (2017-02-15) - Reglamento Ley de Eficiencia, artículo 28 +3\|La Gaceta 34266]] del 2017-02-15 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

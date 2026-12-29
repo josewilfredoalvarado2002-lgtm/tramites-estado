@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 98-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35399
 gaceta_fecha: "2020-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35399 (2020-10-14)|La Gaceta 35399]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35399 (2020-10-14) - Prórroga para deudores de BANADESA +4|La Gaceta 35399]]"
 paginas: "A. 10"
 sumario: "Decretos números 174-2019, 120-2020,133-2020 SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo 98-2020 DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF: Acuerdo No. 268-2020 CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS CONSUCOOP: Acuerdos Nos. J.D. 001-21-04-2020,J.D. 001-30-06-2020, J.D. 001-30-09-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201014-35399/download"
@@ -21,7 +21,7 @@ huella: "eab08614a5f017de"
 | Tipo de acto | Acuerdo |
 | Número | 98-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35399 (2020-10-14)\|La Gaceta 35399]] del 2020-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35399 (2020-10-14) - Prórroga para deudores de BANADESA +4\|La Gaceta 35399]] del 2020-10-14 |
 | Páginas | A. 10 |
 | Según el sumario de La Gaceta | Decretos números 174-2019, 120-2020,133-2020 SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo 98-2020 DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF: Acuerdo No. 268-2020 CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS CONSUCOOP: Acuerdos Nos. J.D. 001-21-04-2020,J.D. 001-30-06-2020, J.D. 001-30-09-2020 |
 

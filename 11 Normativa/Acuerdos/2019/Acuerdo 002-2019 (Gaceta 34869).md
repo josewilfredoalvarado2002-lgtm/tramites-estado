@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 002-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34869
 gaceta_fecha: "2019-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34869 (2019-02-12)|La Gaceta 34869]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34869 (2019-02-12) - Interpretación Decreto 47-2018, BANADESA +4|La Gaceta 34869]]"
 paginas: "A. 4"
 sumario: "Acuerdos números 002-2019, 003-2019, 004-2019, 005-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190212-34869/download"
@@ -21,7 +21,7 @@ huella: "94edb84b920e8611"
 | Tipo de acto | Acuerdo |
 | Número | 002-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34869 (2019-02-12)\|La Gaceta 34869]] del 2019-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34869 (2019-02-12) - Interpretación Decreto 47-2018, BANADESA +4\|La Gaceta 34869]] del 2019-02-12 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos números 002-2019, 003-2019, 004-2019, 005-2019 |
 

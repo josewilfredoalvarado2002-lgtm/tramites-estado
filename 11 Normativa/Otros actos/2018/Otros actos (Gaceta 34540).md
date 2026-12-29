@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34540
 gaceta_fecha: "2018-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34540 (2018-01-12)|La Gaceta 34540]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34540 (2018-01-12) - Tasas del Impuesto Sobre la Renta 2018 +1|La Gaceta 34540]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180112-34540/download"
@@ -21,7 +21,7 @@ huella: "5e341547116d9c33"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34540 (2018-01-12)\|La Gaceta 34540]] del 2018-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34540 (2018-01-12) - Tasas del Impuesto Sobre la Renta 2018 +1\|La Gaceta 34540]] del 2018-01-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

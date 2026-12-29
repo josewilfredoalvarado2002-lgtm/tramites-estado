@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 021"
 emisor: "Alcaldía Municipal del Distrito Central"
 gaceta_numero: 36327
 gaceta_fecha: "2023-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36327 (2023-09-06)|La Gaceta 36327]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36327 (2023-09-06) - Reglamento de Uso de Suelos en Ladera +1|La Gaceta 36327]]"
 paginas: "A. 3 - 11"
 sumario: "Acuerdo No. 021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230906-36327/download"
@@ -21,7 +21,7 @@ huella: "4d364bf452d53662"
 | Tipo de acto | Acuerdo |
 | Número | 021 |
 | Emisor | Alcaldía Municipal del Distrito Central |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36327 (2023-09-06)\|La Gaceta 36327]] del 2023-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36327 (2023-09-06) - Reglamento de Uso de Suelos en Ladera +1\|La Gaceta 36327]] del 2023-09-06 |
 | Páginas | A. 3 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 021 |
 

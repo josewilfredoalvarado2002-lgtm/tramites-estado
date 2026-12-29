@@ -6,7 +6,7 @@ titulo: "DECRETO No. 109-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33733
 gaceta_fecha: "2015-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33733 (2015-05-19)|La Gaceta 33733]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33733 (2015-05-19) - Contrato de energía 287-2013|La Gaceta 33733]]"
 paginas: "A. 1 - 56"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150519-33733/download"
@@ -21,7 +21,7 @@ huella: "de197ea06e8e49b3"
 | Tipo de acto | Decreto |
 | Número | 109-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33733 (2015-05-19)\|La Gaceta 33733]] del 2015-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33733 (2015-05-19) - Contrato de energía 287-2013\|La Gaceta 33733]] del 2015-05-19 |
 | Páginas | A. 1 - 56 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

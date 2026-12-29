@@ -6,7 +6,7 @@ titulo: "ACUERDO OPCE No. 069-2026"
 emisor: "OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR (OPCE)"
 gaceta_numero: 37303
 gaceta_fecha: "2026-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37303 (2026-11-24)|La Gaceta 37303]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37303 (2026-11-24) - Licencia de Importación de Carne de Pollo +1|La Gaceta 37303]]"
 paginas: "A. 8 - 16"
 sumario: "Acuerdos OPCE Nos. 068-2062, 069-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261124-37303/download"
@@ -21,7 +21,7 @@ huella: "79daf2b326fa58d9"
 | Tipo de acto | Acuerdo |
 | Número | 069-2026 |
 | Emisor | OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR (OPCE) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37303 (2026-11-24)\|La Gaceta 37303]] del 2026-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37303 (2026-11-24) - Licencia de Importación de Carne de Pollo +1\|La Gaceta 37303]] del 2026-11-24 |
 | Páginas | A. 8 - 16 |
 | Según el sumario de La Gaceta | Acuerdos OPCE Nos. 068-2062, 069-2026 |
 

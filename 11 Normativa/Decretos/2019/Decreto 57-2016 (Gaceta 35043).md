@@ -6,7 +6,7 @@ titulo: "DECRETO No. 57-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 35043
 gaceta_fecha: "2019-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35043 (2019-09-07)|La Gaceta 35043]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35043 (2019-09-07) - Contratos de energía 184 y 136-2014 (2)|La Gaceta 35043]]"
 paginas: "A. 66 - 128"
 sumario: "Decretos Nos. 14-2015 y 57-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190907-35043/download"
@@ -21,7 +21,7 @@ huella: "5d5c31036df5b21b"
 | Tipo de acto | Decreto |
 | Número | 57-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35043 (2019-09-07)\|La Gaceta 35043]] del 2019-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35043 (2019-09-07) - Contratos de energía 184 y 136-2014 (2)\|La Gaceta 35043]] del 2019-09-07 |
 | Páginas | A. 66 - 128 |
 | Según el sumario de La Gaceta | Decretos Nos. 14-2015 y 57-2016 |
 

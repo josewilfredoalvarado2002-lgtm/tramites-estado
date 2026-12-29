@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 321-2013"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33126
 gaceta_fecha: "2013-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33126 (2013-05-17)|La Gaceta 33126]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33126 (2013-05-17) - Reforma Código Procesal Penal, artículo 184 +3|La Gaceta 33126]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdos Nos.: 001-13 y 321-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130517-33126/download"
@@ -21,7 +21,7 @@ huella: "3ed477a4b1b327c9"
 | Tipo de acto | Acuerdo |
 | Número | 321-2013 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33126 (2013-05-17)\|La Gaceta 33126]] del 2013-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33126 (2013-05-17) - Reforma Código Procesal Penal, artículo 184 +3\|La Gaceta 33126]] del 2013-05-17 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 001-13 y 321-2013. |
 

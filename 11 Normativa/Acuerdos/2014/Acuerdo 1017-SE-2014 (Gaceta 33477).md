@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1017-SE-2014"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33477
 gaceta_fecha: "2014-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33477 (2014-07-12)|La Gaceta 33477]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33477 (2014-07-12) - Reglamento Centros de Aprendizaje Tutorial +2|La Gaceta 33477]]"
 paginas: "A. 1 - 23"
 sumario: "Acuerdo No. 1017-SE-2014; PODER LEGISLATIVO: Decretos Nos.: 29-2014 y 44-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140712-33477/download"
@@ -21,7 +21,7 @@ huella: "f35cd1ecee4a1ebf"
 | Tipo de acto | Acuerdo |
 | Número | 1017-SE-2014 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33477 (2014-07-12)\|La Gaceta 33477]] del 2014-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33477 (2014-07-12) - Reglamento Centros de Aprendizaje Tutorial +2\|La Gaceta 33477]] del 2014-07-12 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | Acuerdo No. 1017-SE-2014; PODER LEGISLATIVO: Decretos Nos.: 29-2014 y 44-2014 |
 

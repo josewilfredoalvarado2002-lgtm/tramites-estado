@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos números 013-2017, 036-2016"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF"
 gaceta_numero: 34495
 gaceta_fecha: "2017-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34495 (2017-11-18)|La Gaceta 34495]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34495 (2017-11-18) - Plan de Manejo Montaña La Botija|La Gaceta 34495]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos números 013-2017, 036-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171018-34495/download"
@@ -21,7 +21,7 @@ huella: "13c0e3a200933b1c"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34495 (2017-11-18)\|La Gaceta 34495]] del 2017-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34495 (2017-11-18) - Plan de Manejo Montaña La Botija\|La Gaceta 34495]] del 2017-11-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos números 013-2017, 036-2016 |
 

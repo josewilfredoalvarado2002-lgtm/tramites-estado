@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo número: 195-2020, 203-2020"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 35184
 gaceta_fecha: "2020-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35184 (2020-02-25)|La Gaceta 35184]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35184 (2020-02-25) - Gestión financiera del riesgo de desastres|La Gaceta 35184]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número: 195-2020, 203-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200225-35184/download"
@@ -21,7 +21,7 @@ huella: "55cdc33d59598b0f"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35184 (2020-02-25)\|La Gaceta 35184]] del 2020-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35184 (2020-02-25) - Gestión financiera del riesgo de desastres\|La Gaceta 35184]] del 2020-02-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número: 195-2020, 203-2020 |
 

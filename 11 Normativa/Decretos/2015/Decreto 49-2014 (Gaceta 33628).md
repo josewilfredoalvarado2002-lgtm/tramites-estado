@@ -6,7 +6,7 @@ titulo: "DECRETO No. 49-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33628
 gaceta_fecha: "2015-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33628 (2015-01-10)|La Gaceta 33628]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33628 (2015-01-10) - Contrato vial Cololaca-Valladolid|La Gaceta 33628]]"
 paginas: "A. 1 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150110-33628/download"
@@ -21,7 +21,7 @@ huella: "58d62de0e925034b"
 | Tipo de acto | Decreto |
 | Número | 49-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33628 (2015-01-10)\|La Gaceta 33628]] del 2015-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33628 (2015-01-10) - Contrato vial Cololaca-Valladolid\|La Gaceta 33628]] del 2015-01-10 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

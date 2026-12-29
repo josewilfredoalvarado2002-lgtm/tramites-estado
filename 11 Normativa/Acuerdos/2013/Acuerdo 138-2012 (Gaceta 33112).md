@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 138-2012"
 emisor: "Secretaría de Estado en"
 gaceta_numero: 33112
 gaceta_fecha: "2013-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33112 (2013-04-30)|La Gaceta 33112]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33112 (2013-04-30) - Reglamento Técnico del pollo congelado +5|La Gaceta 33112]]"
 paginas: "A. 3 - 5"
 sumario: "Acuerdos Nos.: 08-2013 y 138-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130430-33112/download"
@@ -21,7 +21,7 @@ huella: "c321dd98b364bb64"
 | Tipo de acto | Acuerdo |
 | Número | 138-2012 |
 | Emisor | Secretaría de Estado en |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33112 (2013-04-30)\|La Gaceta 33112]] del 2013-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33112 (2013-04-30) - Reglamento Técnico del pollo congelado +5\|La Gaceta 33112]] del 2013-04-30 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 08-2013 y 138-2012. |
 

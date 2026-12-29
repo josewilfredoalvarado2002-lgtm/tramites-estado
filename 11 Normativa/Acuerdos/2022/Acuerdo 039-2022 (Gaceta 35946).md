@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 039-2022"
 emisor: "Secretaría de Estado en los Despachos de Desarrollo Económico"
 gaceta_numero: 35946
 gaceta_fecha: "2022-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35946 (2022-06-10)|La Gaceta 35946]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35946 (2022-06-10) - Emergencia Sanitaria 2022 +2|La Gaceta 35946]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 039-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220610-35946/download"
@@ -21,7 +21,7 @@ huella: "f76e8143dcb01e17"
 | Tipo de acto | Acuerdo |
 | Número | 039-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35946 (2022-06-10)\|La Gaceta 35946]] del 2022-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35946 (2022-06-10) - Emergencia Sanitaria 2022 +2\|La Gaceta 35946]] del 2022-06-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 039-2022 |
 

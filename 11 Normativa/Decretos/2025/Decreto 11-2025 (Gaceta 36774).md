@@ -6,7 +6,7 @@ titulo: "DECRETO No. 11-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36774
 gaceta_fecha: "2025-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36774 (2025-02-24)|La Gaceta 36774]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36774 (2025-02-24) - Presupuesto Justicia Electoral 2025 +3|La Gaceta 36774]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 11-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250224-36774/download"
@@ -21,7 +21,7 @@ huella: "ee584333150309a2"
 | Tipo de acto | Decreto |
 | Número | 11-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36774 (2025-02-24)\|La Gaceta 36774]] del 2025-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36774 (2025-02-24) - Presupuesto Justicia Electoral 2025 +3\|La Gaceta 36774]] del 2025-02-24 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 11-2025 |
 

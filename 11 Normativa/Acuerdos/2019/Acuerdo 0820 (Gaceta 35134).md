@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0820"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 35134
 gaceta_fecha: "2019-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27)|La Gaceta 35134]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27) - Gastos de representación 2019 +4|La Gaceta 35134]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo número 0820"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191227-35134/download"
@@ -21,7 +21,7 @@ huella: "0f92cdb1c704c20f"
 | Tipo de acto | Acuerdo |
 | Número | 0820 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27)\|La Gaceta 35134]] del 2019-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27) - Gastos de representación 2019 +4\|La Gaceta 35134]] del 2019-12-27 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo número 0820 |
 

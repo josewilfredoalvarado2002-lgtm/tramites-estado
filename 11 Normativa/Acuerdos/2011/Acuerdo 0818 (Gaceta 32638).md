@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0818"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32638
 gaceta_fecha: "2011-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07)|La Gaceta 32638]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07) - Reforma Reglamento de Valores Gubernamentales +8|La Gaceta 32638]]"
 paginas: "A. 6"
 sumario: "Acuerdos Ejecutivos Nos.: 0818, 0862, 1058 y 1069."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111007-32638/download"
@@ -21,7 +21,7 @@ huella: "5d5ddafedf5617e9"
 | Tipo de acto | Acuerdo |
 | Número | 0818 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07)\|La Gaceta 32638]] del 2011-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07) - Reforma Reglamento de Valores Gubernamentales +8\|La Gaceta 32638]] del 2011-10-07 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 0818, 0862, 1058 y 1069. |
 

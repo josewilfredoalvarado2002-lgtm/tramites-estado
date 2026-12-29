@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-084-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33971
 gaceta_fecha: "2016-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33971 (2016-02-27)|La Gaceta 33971]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33971 (2016-02-27) - Reintegros y licencias de personal +11|La Gaceta 33971]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo No. PCM-084-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160227-33971/download"
@@ -21,7 +21,7 @@ huella: "e2d7e49848379c64"
 | Tipo de acto | Decreto |
 | Número | PCM-084-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33971 (2016-02-27)\|La Gaceta 33971]] del 2016-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33971 (2016-02-27) - Reintegros y licencias de personal +11\|La Gaceta 33971]] del 2016-02-27 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. PCM-084-2015 |
 

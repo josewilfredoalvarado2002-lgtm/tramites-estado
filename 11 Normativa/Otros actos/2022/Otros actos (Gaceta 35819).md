@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35819
 gaceta_fecha: "2022-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11)|La Gaceta 35819]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11) - Reglamento Comisión Escalafón Diplomático +3|La Gaceta 35819]]"
 paginas: "A. 1 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220111-35819/download"
@@ -21,7 +21,7 @@ huella: "58a52047e8dbddfc"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11)\|La Gaceta 35819]] del 2022-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11) - Reglamento Comisión Escalafón Diplomático +3\|La Gaceta 35819]] del 2022-01-11 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

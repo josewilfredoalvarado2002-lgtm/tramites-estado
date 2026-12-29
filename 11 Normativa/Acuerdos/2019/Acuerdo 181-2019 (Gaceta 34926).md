@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 181-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34926
 gaceta_fecha: "2019-04-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34926 (2019-04-23)|La Gaceta 34926]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34926 (2019-04-23) - Licitación privada de Rentas Aduaneras +2|La Gaceta 34926]]"
 paginas: "A. 1 - 11"
 sumario: "Acuerdo No. 181-2019, 255"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190423-34926/download"
@@ -21,7 +21,7 @@ huella: "2d4a24243b7adb12"
 | Tipo de acto | Acuerdo |
 | Número | 181-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34926 (2019-04-23)\|La Gaceta 34926]] del 2019-04-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34926 (2019-04-23) - Licitación privada de Rentas Aduaneras +2\|La Gaceta 34926]] del 2019-04-23 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 181-2019, 255 |
 

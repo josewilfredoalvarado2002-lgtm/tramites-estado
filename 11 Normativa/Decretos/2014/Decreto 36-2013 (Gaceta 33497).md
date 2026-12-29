@@ -6,7 +6,7 @@ titulo: "DECRETO No. 36-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33497
 gaceta_fecha: "2014-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33497 (2014-08-05)|La Gaceta 33497]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33497 (2014-08-05) - Ley de Compras Eficientes|La Gaceta 33497]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 36-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140805-33497/download"
@@ -21,7 +21,7 @@ huella: "02d5bb22789d652e"
 | Tipo de acto | Decreto |
 | Número | 36-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33497 (2014-08-05)\|La Gaceta 33497]] del 2014-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33497 (2014-08-05) - Ley de Compras Eficientes\|La Gaceta 33497]] del 2014-08-05 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 36-2013. |
 

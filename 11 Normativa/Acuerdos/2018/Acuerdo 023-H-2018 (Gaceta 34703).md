@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 023-H-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34703
 gaceta_fecha: "2018-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34703 (2018-07-27)|La Gaceta 34703]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34703 (2018-07-27) - Elección de Procuradora General +2|La Gaceta 34703]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos. 023-H-2018 y 023 L-2018.PODER LEGISLATIVO: Decreto No. 070-2018.BANCO HONDUREÑO PARA LA PRODUCCIÓN Y LA VIVIENDA BANHPROVI: Reglamento General de Crédito para Operaciones de Primer Piso del Banco Hondureño para la Producción y la Vivienda (BANHPROVI)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180727-34703/download"
@@ -21,7 +21,7 @@ huella: "104b383ab13eb42d"
 | Tipo de acto | Acuerdo |
 | Número | 023-H-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34703 (2018-07-27)\|La Gaceta 34703]] del 2018-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34703 (2018-07-27) - Elección de Procuradora General +2\|La Gaceta 34703]] del 2018-07-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 023-H-2018 y 023 L-2018.PODER LEGISLATIVO: Decreto No. 070-2018.BANCO HONDUREÑO PARA LA PRODUCCIÓN Y LA VIVIENDA BANHPROVI: Reglamento General de Crédito para Operaciones de Primer Piso del Banco Hondureño para la Producción y la Vivienda (BANHPROVI) |
 

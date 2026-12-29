@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-001-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32770
 gaceta_fecha: "2012-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32770 (2012-03-11)|La Gaceta 32770]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32770 (2012-03-11) - Año Internacional de las Cooperativas 2012 +2|La Gaceta 32770]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo Número PCM-001-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120311-32770/download"
@@ -21,7 +21,7 @@ huella: "18f2234a51326ece"
 | Tipo de acto | Decreto |
 | Número | PCM-001-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32770 (2012-03-11)\|La Gaceta 32770]] del 2012-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32770 (2012-03-11) - Año Internacional de las Cooperativas 2012 +2\|La Gaceta 32770]] del 2012-03-11 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-001-2012. |
 

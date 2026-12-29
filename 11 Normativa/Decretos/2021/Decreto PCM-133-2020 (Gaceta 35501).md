@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-133-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35501
 gaceta_fecha: "2021-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35501 (2021-01-29)|La Gaceta 35501]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35501 (2021-01-29) - Reforma Decreto PCM-088-2018, vivienda +5|La Gaceta 35501]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Ejecutivos números PCM-133-2020, 007-2021, 010-2021, 013-2021, 014-2021, 015-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210129-35501/download"
@@ -21,7 +21,7 @@ huella: "b5f9fe113264f63a"
 | Tipo de acto | Decreto |
 | Número | PCM-133-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35501 (2021-01-29)\|La Gaceta 35501]] del 2021-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35501 (2021-01-29) - Reforma Decreto PCM-088-2018, vivienda +5\|La Gaceta 35501]] del 2021-01-29 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-133-2020, 007-2021, 010-2021, 013-2021, 014-2021, 015-2021 |
 

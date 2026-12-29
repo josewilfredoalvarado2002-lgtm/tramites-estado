@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 23-2017"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 34348
 gaceta_fecha: "2017-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26)|La Gaceta 34348]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26) - Préstamo de Finanzas con el INP +3|La Gaceta 34348]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 23-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170526-34348-2/download"
@@ -21,7 +21,7 @@ huella: "79cb35d984d4663e"
 | Tipo de acto | Acuerdo |
 | Número | 23-2017 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26)\|La Gaceta 34348]] del 2017-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26) - Préstamo de Finanzas con el INP +3\|La Gaceta 34348]] del 2017-05-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 23-2017 |
 

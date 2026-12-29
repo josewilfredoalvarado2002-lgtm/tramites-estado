@@ -6,7 +6,7 @@ titulo: "DECRETO No. 10-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34079
 gaceta_fecha: "2016-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34079 (2016-07-07)|La Gaceta 34079]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34079 (2016-07-07) - Aval del Estado, contrato 070-2010 +1|La Gaceta 34079]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto No. 10-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160707-34079/download"
@@ -21,7 +21,7 @@ huella: "d75c29b4d03f8160"
 | Tipo de acto | Decreto |
 | Número | 10-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34079 (2016-07-07)\|La Gaceta 34079]] del 2016-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34079 (2016-07-07) - Aval del Estado, contrato 070-2010 +1\|La Gaceta 34079]] del 2016-07-07 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 10-2016 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 47-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32924
 gaceta_fecha: "2012-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32924 (2012-09-13)|La Gaceta 32924]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32924 (2012-09-13) - Contrata de aguas para energía geotérmica|La Gaceta 32924]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120913-32924/download"
@@ -21,7 +21,7 @@ huella: "302cf11e0eb51080"
 | Tipo de acto | Decreto |
 | Número | 47-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32924 (2012-09-13)\|La Gaceta 32924]] del 2012-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32924 (2012-09-13) - Contrata de aguas para energía geotérmica\|La Gaceta 32924]] del 2012-09-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

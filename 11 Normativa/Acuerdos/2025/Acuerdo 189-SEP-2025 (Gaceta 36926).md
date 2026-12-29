@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 189-SEP-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36926
 gaceta_fecha: "2025-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36926 (2025-08-26)|La Gaceta 36926]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36926 (2025-08-26) - Transferencia de fondos del IHT|La Gaceta 36926]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 189-SEP-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250826-36926/download"
@@ -21,7 +21,7 @@ huella: "b0341c18c85ccb65"
 | Tipo de acto | Acuerdo |
 | Número | 189-SEP-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36926 (2025-08-26)\|La Gaceta 36926]] del 2025-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36926 (2025-08-26) - Transferencia de fondos del IHT\|La Gaceta 36926]] del 2025-08-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 189-SEP-2025 |
 

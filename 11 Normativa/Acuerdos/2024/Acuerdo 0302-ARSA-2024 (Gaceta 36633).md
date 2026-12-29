@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0302-ARSA-2024"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36633
 gaceta_fecha: "2024-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36633 (2024-09-07)|La Gaceta 36633]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36633 (2024-09-07) - Delegación funcional, ARSA|La Gaceta 36633]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 0302-ARSA-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240907-36633/download"
@@ -21,7 +21,7 @@ huella: "415bfa6564e798fd"
 | Tipo de acto | Acuerdo |
 | Número | 0302-ARSA-2024 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36633 (2024-09-07)\|La Gaceta 36633]] del 2024-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36633 (2024-09-07) - Delegación funcional, ARSA\|La Gaceta 36633]] del 2024-09-07 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0302-ARSA-2024 |
 

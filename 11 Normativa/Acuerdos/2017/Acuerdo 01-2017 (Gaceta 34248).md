@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-2017"
 emisor: "TRIBUNAL SUPREMO ELECTORAL"
 gaceta_numero: 34248
 gaceta_fecha: "2017-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34248 (2017-01-25)|La Gaceta 34248]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34248 (2017-01-25) - Reglamento Decreto 26-2016, tiburón +2|La Gaceta 34248]]"
 paginas: "A. 3 - 11"
 sumario: "Acuerdo No. 01-2017 Reglamento de Custodios Electorales paralas Elecciones Primarias 2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170125-34248/download"
@@ -21,7 +21,7 @@ huella: "51d52684601b3aef"
 | Tipo de acto | Acuerdo |
 | Número | 01-2017 |
 | Emisor | TRIBUNAL SUPREMO ELECTORAL |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34248 (2017-01-25)\|La Gaceta 34248]] del 2017-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34248 (2017-01-25) - Reglamento Decreto 26-2016, tiburón +2\|La Gaceta 34248]] del 2017-01-25 |
 | Páginas | A. 3 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 01-2017 Reglamento de Custodios Electorales paralas Elecciones Primarias 2017 |
 

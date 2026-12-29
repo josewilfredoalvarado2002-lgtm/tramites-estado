@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 218-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36537
 gaceta_fecha: "2024-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36537 (2024-05-18)|La Gaceta 36537]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36537 (2024-05-18) - Reglamento Ley de Alerta AMBER +3|La Gaceta 36537]]"
 paginas: "A. 4 - 10"
 sumario: "Acuerdo No. 218-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240518-36537/download"
@@ -21,7 +21,7 @@ huella: "61df7a1e44c58262"
 | Tipo de acto | Acuerdo |
 | Número | 218-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36537 (2024-05-18)\|La Gaceta 36537]] del 2024-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36537 (2024-05-18) - Reglamento Ley de Alerta AMBER +3\|La Gaceta 36537]] del 2024-05-18 |
 | Páginas | A. 4 - 10 |
 | Según el sumario de La Gaceta | Acuerdo No. 218-2024 |
 

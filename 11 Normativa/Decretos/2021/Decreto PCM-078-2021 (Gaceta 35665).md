@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-078-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35665
 gaceta_fecha: "2021-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35665 (2021-07-23)|La Gaceta 35665]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35665 (2021-07-23) - Programa FIRSA, sector agroalimentario|La Gaceta 35665]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-078-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210723-35665/download"
@@ -21,7 +21,7 @@ huella: "4ae350face200d0f"
 | Tipo de acto | Decreto |
 | Número | PCM-078-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35665 (2021-07-23)\|La Gaceta 35665]] del 2021-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35665 (2021-07-23) - Programa FIRSA, sector agroalimentario\|La Gaceta 35665]] del 2021-07-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-078-2021 |
 

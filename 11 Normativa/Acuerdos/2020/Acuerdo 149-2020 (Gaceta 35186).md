@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 149-2020"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35186
 gaceta_fecha: "2020-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35186 (2020-02-27)|La Gaceta 35186]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35186 (2020-02-27) - Lineamientos, Comité de Asignaciones DINAF +6|La Gaceta 35186]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Nos. 131-2020, 149-2020, 150-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200227-35186/download"
@@ -21,7 +21,7 @@ huella: "31789f61b0ffb562"
 | Tipo de acto | Acuerdo |
 | Número | 149-2020 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35186 (2020-02-27)\|La Gaceta 35186]] del 2020-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35186 (2020-02-27) - Lineamientos, Comité de Asignaciones DINAF +6\|La Gaceta 35186]] del 2020-02-27 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 131-2020, 149-2020, 150-2020 |
 

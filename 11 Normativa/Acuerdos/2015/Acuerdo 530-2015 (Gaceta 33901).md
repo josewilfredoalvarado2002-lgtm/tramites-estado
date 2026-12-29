@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 530-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33901
 gaceta_fecha: "2015-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33901 (2015-12-05)|La Gaceta 33901]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33901 (2015-12-05) - Organización de la Coordinación General +4|La Gaceta 33901]]"
 paginas: "A. 5"
 sumario: "Acuerdos Números: 530-2015, 525, 481-2014, 243/2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151205-33901/download"
@@ -21,7 +21,7 @@ huella: "ce0371352cac16fa"
 | Tipo de acto | Acuerdo |
 | Número | 530-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33901 (2015-12-05)\|La Gaceta 33901]] del 2015-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33901 (2015-12-05) - Organización de la Coordinación General +4\|La Gaceta 33901]] del 2015-12-05 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Números: 530-2015, 525, 481-2014, 243/2014 |
 

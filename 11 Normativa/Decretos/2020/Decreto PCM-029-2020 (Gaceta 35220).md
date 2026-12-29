@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-029-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35220
 gaceta_fecha: "2020-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35220 (2020-04-07)|La Gaceta 35220]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35220 (2020-04-07) - Reforma Reglamento Valores Gubernamentales +1|La Gaceta 35220]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto Ejecutivo número PCM-029-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200407-35220/download"
@@ -21,7 +21,7 @@ huella: "c765354a1ce722cb"
 | Tipo de acto | Decreto |
 | Número | PCM-029-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35220 (2020-04-07)\|La Gaceta 35220]] del 2020-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35220 (2020-04-07) - Reforma Reglamento Valores Gubernamentales +1\|La Gaceta 35220]] del 2020-04-07 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-029-2020 |
 

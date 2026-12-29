@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-272-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG"
 gaceta_numero: 37200
 gaceta_fecha: "2026-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37200 (2026-07-22)|La Gaceta 37200]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37200 (2026-07-22) - Auxilio a hondureños retornados, INM +3|La Gaceta 37200]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo No. SAG-272-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260722-37200/download"
@@ -21,7 +21,7 @@ huella: "1dc5b1d11920e49b"
 | Tipo de acto | Acuerdo |
 | Número | SAG-272-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37200 (2026-07-22)\|La Gaceta 37200]] del 2026-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37200 (2026-07-22) - Auxilio a hondureños retornados, INM +3\|La Gaceta 37200]] del 2026-07-22 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-272-2026 |
 

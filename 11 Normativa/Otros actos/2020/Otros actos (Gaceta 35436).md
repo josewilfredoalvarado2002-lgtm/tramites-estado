@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35436
 gaceta_fecha: "2020-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35436 (2020-11-21)|La Gaceta 35436]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35436 (2020-11-21) - Aumento de capital de Banco de Honduras +3|La Gaceta 35436]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201121-35436/download"
@@ -21,7 +21,7 @@ huella: "f58cae47cb4717be"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35436 (2020-11-21)\|La Gaceta 35436]] del 2020-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35436 (2020-11-21) - Aumento de capital de Banco de Honduras +3\|La Gaceta 35436]] del 2020-11-21 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

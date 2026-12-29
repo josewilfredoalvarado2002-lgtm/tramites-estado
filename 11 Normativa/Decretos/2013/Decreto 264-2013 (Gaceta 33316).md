@@ -6,7 +6,7 @@ titulo: "DECRETO No. 264-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33316
 gaceta_fecha: "2013-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33316 (2013-12-30)|La Gaceta 33316]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33316 (2013-12-30) - Ley Ordenamiento Finanzas Públicas +7|La Gaceta 33316]]"
 paginas: "A. 20 - 21"
 sumario: "Decretos Nos.: 245-2013, 260-2013, 263-2013, 264-2013, 269-2013 y 271-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131230-33316/download"
@@ -21,7 +21,7 @@ huella: "ae040442bc8fb806"
 | Tipo de acto | Decreto |
 | Número | 264-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33316 (2013-12-30)\|La Gaceta 33316]] del 2013-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33316 (2013-12-30) - Ley Ordenamiento Finanzas Públicas +7\|La Gaceta 33316]] del 2013-12-30 |
 | Páginas | A. 20 - 21 |
 | Según el sumario de La Gaceta | Decretos Nos.: 245-2013, 260-2013, 263-2013, 264-2013, 269-2013 y 271-2013. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 28-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36952
 gaceta_fecha: "2025-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36952 (2025-09-26)|La Gaceta 36952]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36952 (2025-09-26) - Prórroga de restricción de derechos +2|La Gaceta 36952]]"
 paginas: "A. 1 - 15"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250926-36952/download"
@@ -21,7 +21,7 @@ huella: "6823daa4beb0fcec"
 | Tipo de acto | Decreto |
 | Número | PCM-28-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36952 (2025-09-26)\|La Gaceta 36952]] del 2025-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36952 (2025-09-26) - Prórroga de restricción de derechos +2\|La Gaceta 36952]] del 2025-09-26 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

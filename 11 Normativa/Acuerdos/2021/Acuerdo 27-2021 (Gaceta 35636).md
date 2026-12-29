@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 27-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35636
 gaceta_fecha: "2021-06-23"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35636 (2021-06-23)|La Gaceta 35636]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35636 (2021-06-23) - Ajuste al Salario Mínimo 2021 +2|La Gaceta 35636]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. 27-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210623-35636/download"
@@ -21,7 +21,7 @@ huella: "ce96e556b8aa3629"
 | Tipo de acto | Acuerdo |
 | Número | 27-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35636 (2021-06-23)\|La Gaceta 35636]] del 2021-06-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35636 (2021-06-23) - Ajuste al Salario Mínimo 2021 +2\|La Gaceta 35636]] del 2021-06-23 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 27-2021 |
 

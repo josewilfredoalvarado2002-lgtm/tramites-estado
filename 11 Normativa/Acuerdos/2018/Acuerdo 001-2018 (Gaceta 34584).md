@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 001-2018"
 emisor: "Secretaría de Recursos Naturales, Ambiente y Minas"
 gaceta_numero: 34584
 gaceta_fecha: "2018-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34584 (2018-03-05)|La Gaceta 34584]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34584 (2018-03-05) - Gastos de representación 2018 +1|La Gaceta 34584]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 001-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180305-34584/download"
@@ -21,7 +21,7 @@ huella: "905042822624e2f3"
 | Tipo de acto | Acuerdo |
 | Número | 001-2018 |
 | Emisor | Secretaría de Recursos Naturales, Ambiente y Minas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34584 (2018-03-05)\|La Gaceta 34584]] del 2018-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34584 (2018-03-05) - Gastos de representación 2018 +1\|La Gaceta 34584]] del 2018-03-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 001-2018 |
 

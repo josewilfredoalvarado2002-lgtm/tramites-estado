@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 2119-2018"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36424
 gaceta_fecha: "2024-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36424 (2024-01-03)|La Gaceta 36424]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36424 (2024-01-03) - Personalidad jurídica agua Nueva Victoria|La Gaceta 36424]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 2119-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240103-36424/download"
@@ -21,7 +21,7 @@ huella: "bdedbc39aa3d80f3"
 | Tipo de acto | Resolución |
 | Número | 2119-2018 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36424 (2024-01-03)\|La Gaceta 36424]] del 2024-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36424 (2024-01-03) - Personalidad jurídica agua Nueva Victoria\|La Gaceta 36424]] del 2024-01-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 2119-2018 |
 

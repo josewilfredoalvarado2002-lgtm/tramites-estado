@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. SCGG-00150-2015"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 33982
 gaceta_fecha: "2016-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33982 (2016-03-11)|La Gaceta 33982]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33982 (2016-03-11) - Reglamento Interno Coordinación de Gobierno +3|La Gaceta 33982]]"
 paginas: "A. 1 - 17"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160311-33982/download"
@@ -21,7 +21,7 @@ huella: "b6a25dac25e64363"
 | Tipo de acto | Acuerdo |
 | Número | SCGG-00150-2015 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33982 (2016-03-11)\|La Gaceta 33982]] del 2016-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33982 (2016-03-11) - Reglamento Interno Coordinación de Gobierno +3\|La Gaceta 33982]] del 2016-03-11 |
 | Páginas | A. 1 - 17 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

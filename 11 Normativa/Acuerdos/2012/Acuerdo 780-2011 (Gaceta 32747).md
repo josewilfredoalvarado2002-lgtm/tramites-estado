@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 780-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32747
 gaceta_fecha: "2012-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32747 (2012-02-14)|La Gaceta 32747]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32747 (2012-02-14) - Tratamiento arancelario 2012 +2|La Gaceta 32747]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 778-2011, 779-2011 y 780-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120214-32748/download"
@@ -21,7 +21,7 @@ huella: "a44a4686bce51145"
 | Tipo de acto | Acuerdo |
 | Número | 780-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32747 (2012-02-14)\|La Gaceta 32747]] del 2012-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32747 (2012-02-14) - Tratamiento arancelario 2012 +2\|La Gaceta 32747]] del 2012-02-14 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 778-2011, 779-2011 y 780-2011. |
 

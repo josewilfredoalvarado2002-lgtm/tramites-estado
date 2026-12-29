@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 018-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36550
 gaceta_fecha: "2024-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36550 (2024-06-03)|La Gaceta 36550]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36550 (2024-06-03) - Régimen de la Carrera Minera +3|La Gaceta 36550]]"
 paginas: "A. 41 - 43"
 sumario: "Acuerdo No. 018-2024; MUNICIPALIDAD DE DANLÍ: Acuerdo No. 073-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240603-36550/download"
@@ -21,7 +21,7 @@ huella: "a98136e246a441ea"
 | Tipo de acto | Acuerdo |
 | Número | 018-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36550 (2024-06-03)\|La Gaceta 36550]] del 2024-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36550 (2024-06-03) - Régimen de la Carrera Minera +3\|La Gaceta 36550]] del 2024-06-03 |
 | Páginas | A. 41 - 43 |
 | Según el sumario de La Gaceta | Acuerdo No. 018-2024; MUNICIPALIDAD DE DANLÍ: Acuerdo No. 073-2024 |
 

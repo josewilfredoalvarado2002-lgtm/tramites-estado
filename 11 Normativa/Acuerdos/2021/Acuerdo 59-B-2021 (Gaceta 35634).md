@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 59-B-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35634
 gaceta_fecha: "2021-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35634 (2021-06-21)|La Gaceta 35634]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35634 (2021-06-21) - Sector agropecuario, prioridad nacional +3|La Gaceta 35634]]"
 paginas: "A. 10"
 sumario: "Acuerdos Nos. 59-A-2021, 59-B-2021, 84-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210621-35634/download"
@@ -21,7 +21,7 @@ huella: "679966f983bdbc93"
 | Tipo de acto | Acuerdo |
 | Número | 59-B-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35634 (2021-06-21)\|La Gaceta 35634]] del 2021-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35634 (2021-06-21) - Sector agropecuario, prioridad nacional +3\|La Gaceta 35634]] del 2021-06-21 |
 | Páginas | A. 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 59-A-2021, 59-B-2021, 84-2021 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 121-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32756
 gaceta_fecha: "2012-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32756 (2012-02-24)|La Gaceta 32756]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32756 (2012-02-24) - Contrato de auditoría de préstamos BID|La Gaceta 32756]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 121-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120224-32757/download"
@@ -21,7 +21,7 @@ huella: "2b8d3e28f4e778e2"
 | Tipo de acto | Decreto |
 | Número | 121-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32756 (2012-02-24)\|La Gaceta 32756]] del 2012-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32756 (2012-02-24) - Contrato de auditoría de préstamos BID\|La Gaceta 32756]] del 2012-02-24 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 121-2011 |
 

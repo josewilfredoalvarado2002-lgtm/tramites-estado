@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 011-2025"
 emisor: "Instituto Nacional de Migración"
 gaceta_numero: 36802
 gaceta_fecha: "2025-03-28"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36802 (2025-03-28)|La Gaceta 36802]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36802 (2025-03-28) - Revocación de delegación|La Gaceta 36802]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 011-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250328-36802/download"
@@ -21,7 +21,7 @@ huella: "cb5452c67dc8fea4"
 | Tipo de acto | Acuerdo |
 | Número | 011-2025 |
 | Emisor | Instituto Nacional de Migración |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36802 (2025-03-28)\|La Gaceta 36802]] del 2025-03-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36802 (2025-03-28) - Revocación de delegación\|La Gaceta 36802]] del 2025-03-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 011-2025 |
 

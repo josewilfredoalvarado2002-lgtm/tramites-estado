@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 6974-D"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33244
 gaceta_fecha: "2013-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33244 (2013-10-02)|La Gaceta 33244]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33244 (2013-10-02) - Contratación directa de la SERNA +3|La Gaceta 33244]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 6974-D-D-E--05-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131002-33244/download"
@@ -21,7 +21,7 @@ huella: "3bdd2cd42ceffc6d"
 | Tipo de acto | Acuerdo |
 | Número | 6974-D |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33244 (2013-10-02)\|La Gaceta 33244]] del 2013-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33244 (2013-10-02) - Contratación directa de la SERNA +3\|La Gaceta 33244]] del 2013-10-02 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 6974-D-D-E--05-2013 |
 

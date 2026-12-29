@@ -6,7 +6,7 @@ titulo: "DECRETO No. 12-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36186
 gaceta_fecha: "2023-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36186 (2023-03-22)|La Gaceta 36186]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36186 (2023-03-22) - Campañas sobre uso de mascarilla|La Gaceta 36186]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 12-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230322-36186/download"
@@ -21,7 +21,7 @@ huella: "d9a45687fa666ba9"
 | Tipo de acto | Decreto |
 | Número | 12-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36186 (2023-03-22)\|La Gaceta 36186]] del 2023-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36186 (2023-03-22) - Campañas sobre uso de mascarilla\|La Gaceta 36186]] del 2023-03-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 12-2023 |
 

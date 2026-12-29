@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Derechos Humanos, Justicia Gobernación y Descentralización"
 gaceta_numero: 34323
 gaceta_fecha: "2017-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34323 (2017-04-26)|La Gaceta 34323]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34323 (2017-04-26) - Préstamo BCIE 2098 +2|La Gaceta 34323]]"
 paginas: "A. 34 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170426-34323/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Derechos Humanos, Justicia Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34323 (2017-04-26)\|La Gaceta 34323]] del 2017-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34323 (2017-04-26) - Préstamo BCIE 2098 +2\|La Gaceta 34323]] del 2017-04-26 |
 | Páginas | A. 34 - 36 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

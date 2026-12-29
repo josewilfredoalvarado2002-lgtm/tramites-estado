@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 312-2016"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33989
 gaceta_fecha: "2016-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33989 (2016-03-19)|La Gaceta 33989]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33989 (2016-03-19) - Registro de importadores de origen animal|La Gaceta 33989]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 312-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160319-33989/download"
@@ -21,7 +21,7 @@ huella: "ecb51c97997d0725"
 | Tipo de acto | Acuerdo |
 | Número | 312-2016 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33989 (2016-03-19)\|La Gaceta 33989]] del 2016-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33989 (2016-03-19) - Registro de importadores de origen animal\|La Gaceta 33989]] del 2016-03-19 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 312-2016 |
 

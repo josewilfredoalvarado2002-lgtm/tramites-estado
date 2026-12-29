@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 106"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33532
 gaceta_fecha: "2014-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33532 (2014-09-16)|La Gaceta 33532]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33532 (2014-09-16) - Préstamo del BCIE|La Gaceta 33532]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 106; COMISIÓN NACIONAL DE TELECOMUNICACIONES: Resolución NR021/14."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140916-33532/download"
@@ -21,7 +21,7 @@ huella: "cc64e5137d515465"
 | Tipo de acto | Acuerdo |
 | Número | 106 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33532 (2014-09-16)\|La Gaceta 33532]] del 2014-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33532 (2014-09-16) - Préstamo del BCIE\|La Gaceta 33532]] del 2014-09-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 106; COMISIÓN NACIONAL DE TELECOMUNICACIONES: Resolución NR021/14. |
 

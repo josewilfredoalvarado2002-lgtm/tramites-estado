@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 06-2014"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOSDE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33484
 gaceta_fecha: "2014-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33484 (2014-07-21)|La Gaceta 33484]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33484 (2014-07-21) - Reforma Ley contra Lavado de Activos +12|La Gaceta 33484]]"
 paginas: "A. 46 - 47"
 sumario: "Acuerdos Nos.: 03-A-2014, 04-B-2014, 05-2014, 06-2014,07-2014, 08-2014, 09-2014 y 04-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140721-33484/download"
@@ -21,7 +21,7 @@ huella: "0bc084bc4393ec7b"
 | Tipo de acto | Acuerdo |
 | Número | 06-2014 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOSDE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33484 (2014-07-21)\|La Gaceta 33484]] del 2014-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33484 (2014-07-21) - Reforma Ley contra Lavado de Activos +12\|La Gaceta 33484]] del 2014-07-21 |
 | Páginas | A. 46 - 47 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 03-A-2014, 04-B-2014, 05-2014, 06-2014,07-2014, 08-2014, 09-2014 y 04-2014. |
 

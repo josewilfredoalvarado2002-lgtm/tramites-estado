@@ -6,7 +6,7 @@ titulo: "ACUERDO - ONCAE-002-2016"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 34128
 gaceta_fecha: "2016-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34128 (2016-09-02)|La Gaceta 34128]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34128 (2016-09-02) - Delegación en Convenio Marco +1|La Gaceta 34128]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo -ONCAE-002-2016; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 867-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160902-34128/download"
@@ -21,7 +21,7 @@ huella: "576c967fd269e0f4"
 | Tipo de acto | Acuerdo |
 | Número | ONCAE-002-2016 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34128 (2016-09-02)\|La Gaceta 34128]] del 2016-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34128 (2016-09-02) - Delegación en Convenio Marco +1\|La Gaceta 34128]] del 2016-09-02 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo -ONCAE-002-2016; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 867-2016 |
 

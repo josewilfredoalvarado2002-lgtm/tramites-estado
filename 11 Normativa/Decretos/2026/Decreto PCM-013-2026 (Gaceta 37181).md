@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 013-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37181
 gaceta_fecha: "2026-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37181 (2026-06-30)|La Gaceta 37181]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37181 (2026-06-30) - Reforma Ley de la Empresa Nacional Portuaria +12|La Gaceta 37181]]"
 paginas: "A. 7 - 11"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260630-37181/download"
@@ -21,7 +21,7 @@ huella: "0a83118234eb2ecd"
 | Tipo de acto | Decreto |
 | Número | PCM-013-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37181 (2026-06-30)\|La Gaceta 37181]] del 2026-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37181 (2026-06-30) - Reforma Ley de la Empresa Nacional Portuaria +12\|La Gaceta 37181]] del 2026-06-30 |
 | Páginas | A. 7 - 11 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-135-2025"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36960
 gaceta_fecha: "2025-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36960 (2025-10-07)|La Gaceta 36960]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36960 (2025-10-07) - Reglamento de Cobro del Canon de Pesca +2|La Gaceta 36960]]"
 paginas: "A. 13 - 18"
 sumario: "Acuerdo CREE-135-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251007-36960/download"
@@ -21,7 +21,7 @@ huella: "b8aa8b1f079717c3"
 | Tipo de acto | Acuerdo |
 | Número | CREE-135-2025 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36960 (2025-10-07)\|La Gaceta 36960]] del 2025-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36960 (2025-10-07) - Reglamento de Cobro del Canon de Pesca +2\|La Gaceta 36960]] del 2025-10-07 |
 | Páginas | A. 13 - 18 |
 | Según el sumario de La Gaceta | Acuerdo CREE-135-2025 |
 

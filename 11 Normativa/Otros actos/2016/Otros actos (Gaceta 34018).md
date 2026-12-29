@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34018
 gaceta_fecha: "2016-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34018 (2016-04-27)|La Gaceta 34018]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34018 (2016-04-27) - Plazo para ISR del Sector Social +1|La Gaceta 34018]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160427-34018/download"
@@ -21,7 +21,7 @@ huella: "6a2fb6f81d9ad888"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34018 (2016-04-27)\|La Gaceta 34018]] del 2016-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34018 (2016-04-27) - Plazo para ISR del Sector Social +1\|La Gaceta 34018]] del 2016-04-27 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 120-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36385
 gaceta_fecha: "2023-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36385 (2023-11-16)|La Gaceta 36385]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36385 (2023-11-16) - Unidad de Gestión de Calidad de la ARSA +3|La Gaceta 36385]]"
 paginas: "A. 15 - 20"
 sumario: "Acuerdo Ministerial Número 120-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231116-36385/download"
@@ -21,7 +21,7 @@ huella: "af9f5e355c7f4ee7"
 | Tipo de acto | Acuerdo |
 | Número | 120-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36385 (2023-11-16)\|La Gaceta 36385]] del 2023-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36385 (2023-11-16) - Unidad de Gestión de Calidad de la ARSA +3\|La Gaceta 36385]] del 2023-11-16 |
 | Páginas | A. 15 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial Número 120-2023 |
 

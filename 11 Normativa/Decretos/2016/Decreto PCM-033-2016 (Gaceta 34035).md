@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-033-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34035
 gaceta_fecha: "2016-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34035 (2016-05-17)|La Gaceta 34035]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34035 (2016-05-17) - Programa Crédito Solidario, cobertura|La Gaceta 34035]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-033-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160517-34035/download"
@@ -21,7 +21,7 @@ huella: "09c21712500b900e"
 | Tipo de acto | Decreto |
 | Número | PCM-033-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34035 (2016-05-17)\|La Gaceta 34035]] del 2016-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34035 (2016-05-17) - Programa Crédito Solidario, cobertura\|La Gaceta 34035]] del 2016-05-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-033-2016. |
 

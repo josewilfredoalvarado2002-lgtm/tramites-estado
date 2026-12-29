@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34851
 gaceta_fecha: "2019-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22)|La Gaceta 34851]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22) - Reforma Presupuesto 2019, artículo 191 +4|La Gaceta 34851]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190122-34851/download"
@@ -21,7 +21,7 @@ huella: "09b2900f7102884d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22)\|La Gaceta 34851]] del 2019-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22) - Reforma Presupuesto 2019, artículo 191 +4\|La Gaceta 34851]] del 2019-01-22 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

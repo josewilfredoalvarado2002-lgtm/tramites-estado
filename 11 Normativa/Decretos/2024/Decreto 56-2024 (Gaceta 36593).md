@@ -6,7 +6,7 @@ titulo: "DECRETO No. 56-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36593
 gaceta_fecha: "2024-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36593 (2024-07-23)|La Gaceta 36593]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36593 (2024-07-23) - Reforma Ley de Hondureños Migrantes +3|La Gaceta 36593]]"
 paginas: "A. 4 - 6"
 sumario: "Decretos Nos. 54-2024, 56-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240723-36593/download"
@@ -21,7 +21,7 @@ huella: "e9aaf81344388a7f"
 | Tipo de acto | Decreto |
 | Número | 56-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36593 (2024-07-23)\|La Gaceta 36593]] del 2024-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36593 (2024-07-23) - Reforma Ley de Hondureños Migrantes +3\|La Gaceta 36593]] del 2024-07-23 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Decretos Nos. 54-2024, 56-2024 |
 

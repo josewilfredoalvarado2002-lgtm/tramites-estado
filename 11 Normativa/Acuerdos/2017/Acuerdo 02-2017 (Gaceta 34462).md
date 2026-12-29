@@ -6,7 +6,7 @@ titulo: "ACUERDO No.02/2017.- Sesión No.3695 del 28 de"
 emisor: "Banco Central de Honduras acuerdo No. 02/2017"
 gaceta_numero: 34462
 gaceta_fecha: "2017-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34462 (2017-10-09)|La Gaceta 34462]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34462 (2017-10-09) - Reglamento de Inversiones Obligatorias|La Gaceta 34462]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 02/2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171009-34462/download"
@@ -21,7 +21,7 @@ huella: "d301cbe8e08db7c3"
 | Tipo de acto | Acuerdo |
 | Número | 02/2017 |
 | Emisor | Banco Central de Honduras acuerdo No. 02/2017 |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34462 (2017-10-09)\|La Gaceta 34462]] del 2017-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34462 (2017-10-09) - Reglamento de Inversiones Obligatorias\|La Gaceta 34462]] del 2017-10-09 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 02/2017. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 532-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33018
 gaceta_fecha: "2013-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33018 (2013-01-07)|La Gaceta 33018]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33018 (2013-01-07) - Dispensas de edictos matrimoniales (6)|La Gaceta 33018]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 532-2011, 533-2011,541-2011, 542-2011, 545-2011 y 546-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130107-33018/download"
@@ -21,7 +21,7 @@ huella: "b6b5ce0d4785dca3"
 | Tipo de acto | Acuerdo |
 | Número | 532-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33018 (2013-01-07)\|La Gaceta 33018]] del 2013-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33018 (2013-01-07) - Dispensas de edictos matrimoniales (6)\|La Gaceta 33018]] del 2013-01-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 532-2011, 533-2011,541-2011, 542-2011, 545-2011 y 546-2011 |
 

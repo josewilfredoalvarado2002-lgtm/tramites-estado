@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1356-G-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33842
 gaceta_fecha: "2015-09-24"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33842 (2015-09-24)|La Gaceta 33842]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33842 (2015-09-24) - Traslados de personal +15|La Gaceta 33842]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos.: 1356-G-2014, 1356-H-2014, 1356-I-2014, 1356-J-2014, 1356-K-2014, 1356-L-2014, 1356-M2014, 1356-N-2014,1356-Ñ-2014, 1356-T-2014, 1356-V-2014,1356-U-2014, 1356-W-2014, 1356-X-2014, 1356-Y-2014, 1356-Z-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150924-33842/download"
@@ -21,7 +21,7 @@ huella: "66c2abdbd0a45540"
 | Tipo de acto | Acuerdo |
 | Número | 1356-G-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33842 (2015-09-24)\|La Gaceta 33842]] del 2015-09-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33842 (2015-09-24) - Traslados de personal +15\|La Gaceta 33842]] del 2015-09-24 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1356-G-2014, 1356-H-2014, 1356-I-2014, 1356-J-2014, 1356-K-2014, 1356-L-2014, 1356-M2014, 1356-N-2014,1356-Ñ-2014, 1356-T-2014, 1356-V-2014,1356-U-2014, 1356-W-2014, 1356-X-2014, 1356-Y-2014, 1356-Z-2014. |
 

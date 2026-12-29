@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Número No. 091-2017."
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34458
 gaceta_fecha: "2017-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34458 (2017-10-04)|La Gaceta 34458]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34458 (2017-10-04) - Licencias de importación de cebolla|La Gaceta 34458]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número No. 091-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171004-34458/download"
@@ -21,7 +21,7 @@ huella: "05eb3aef662e14ad"
 | Tipo de acto | Acuerdo |
 | Número | No |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34458 (2017-10-04)\|La Gaceta 34458]] del 2017-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34458 (2017-10-04) - Licencias de importación de cebolla\|La Gaceta 34458]] del 2017-10-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número No. 091-2017. |
 

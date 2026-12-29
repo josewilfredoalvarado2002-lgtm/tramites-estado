@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 127-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34238
 gaceta_fecha: "2017-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34238 (2017-01-13)|La Gaceta 34238]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34238 (2017-01-13) - Salario mínimo 2017 +2|La Gaceta 34238]]"
 paginas: "A. 3 - 10"
 sumario: "Acuerdo Ministerial No. 127-2016,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170113-34238/download"
@@ -21,7 +21,7 @@ huella: "99a2c95c2bcd0f98"
 | Tipo de acto | Acuerdo |
 | Número | 127-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34238 (2017-01-13)\|La Gaceta 34238]] del 2017-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34238 (2017-01-13) - Salario mínimo 2017 +2\|La Gaceta 34238]] del 2017-01-13 |
 | Páginas | A. 3 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 127-2016, |
 

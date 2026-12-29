@@ -6,7 +6,7 @@ titulo: "DECRETO No. 107-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33629
 gaceta_fecha: "2015-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33629 (2015-01-12)|La Gaceta 33629]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33629 (2015-01-12) - Acuerdo de Cumplimiento Tributario|La Gaceta 33629]]"
 paginas: "A. 1 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150112-33629/download"
@@ -21,7 +21,7 @@ huella: "0b872822d5e0a4d6"
 | Tipo de acto | Decreto |
 | Número | 107-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33629 (2015-01-12)\|La Gaceta 33629]] del 2015-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33629 (2015-01-12) - Acuerdo de Cumplimiento Tributario\|La Gaceta 33629]] del 2015-01-12 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

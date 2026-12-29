@@ -6,7 +6,7 @@ titulo: "DECRETO No. 80-2021"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35720
 gaceta_fecha: "2021-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35720 (2021-09-17)|La Gaceta 35720]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35720 (2021-09-17) - Reforma Decreto Ejecutivo 016-2017 +3|La Gaceta 35720]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 80-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210917-35720/download"
@@ -21,7 +21,7 @@ huella: "f6778f5b76d953e6"
 | Tipo de acto | Decreto |
 | Número | 80-2021 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35720 (2021-09-17)\|La Gaceta 35720]] del 2021-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35720 (2021-09-17) - Reforma Decreto Ejecutivo 016-2017 +3\|La Gaceta 35720]] del 2021-09-17 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 80-2021 |
 

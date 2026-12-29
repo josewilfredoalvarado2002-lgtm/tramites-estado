@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 02/2024"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 36762
 gaceta_fecha: "2025-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36762 (2025-02-10)|La Gaceta 36762]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36762 (2025-02-10) - Reforma Reglamento Negociación de Valores +1|La Gaceta 36762]]"
 paginas: "A. 1 - 25"
 sumario: "Acuerdo No. 02/2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250210-36762/download"
@@ -21,7 +21,7 @@ huella: "7cc912e522470ac2"
 | Tipo de acto | Acuerdo |
 | Número | 02/2024 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36762 (2025-02-10)\|La Gaceta 36762]] del 2025-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36762 (2025-02-10) - Reforma Reglamento Negociación de Valores +1\|La Gaceta 36762]] del 2025-02-10 |
 | Páginas | A. 1 - 25 |
 | Según el sumario de La Gaceta | Acuerdo No. 02/2024 |
 

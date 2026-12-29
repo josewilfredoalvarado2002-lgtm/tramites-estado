@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 596-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35719
 gaceta_fecha: "2021-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35719 (2021-09-16)|La Gaceta 35719]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35719 (2021-09-16) - Ley Extraordinaria de Transporte Terrestre +1|La Gaceta 35719]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 596-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210916-35719/download"
@@ -21,7 +21,7 @@ huella: "57e224fc6e400e23"
 | Tipo de acto | Acuerdo |
 | Número | 596-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35719 (2021-09-16)\|La Gaceta 35719]] del 2021-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35719 (2021-09-16) - Ley Extraordinaria de Transporte Terrestre +1\|La Gaceta 35719]] del 2021-09-16 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 596-2021 |
 

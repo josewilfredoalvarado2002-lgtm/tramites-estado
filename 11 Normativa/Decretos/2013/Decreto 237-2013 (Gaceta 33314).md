@@ -6,7 +6,7 @@ titulo: "DECRETO No. 237-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33314
 gaceta_fecha: "2013-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33314 (2013-12-27)|La Gaceta 33314]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33314 (2013-12-27) - Convenio de Línea de Crédito de la ENEE|La Gaceta 33314]]"
 paginas: "A. 1 - 88"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131227-33314/download"
@@ -21,7 +21,7 @@ huella: "52ba7af5eeb98f1c"
 | Tipo de acto | Decreto |
 | Número | 237-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33314 (2013-12-27)\|La Gaceta 33314]] del 2013-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33314 (2013-12-27) - Convenio de Línea de Crédito de la ENEE\|La Gaceta 33314]] del 2013-12-27 |
 | Páginas | A. 1 - 88 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

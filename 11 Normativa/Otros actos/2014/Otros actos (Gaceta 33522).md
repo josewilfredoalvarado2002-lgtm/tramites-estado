@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33522
 gaceta_fecha: "2014-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33522 (2014-09-03)|La Gaceta 33522]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33522 (2014-09-03) - Comisión de Reforma Administración Pública +1|La Gaceta 33522]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140903-33522/download"
@@ -21,7 +21,7 @@ huella: "663421c4d87b5caf"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33522 (2014-09-03)\|La Gaceta 33522]] del 2014-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33522 (2014-09-03) - Comisión de Reforma Administración Pública +1\|La Gaceta 33522]] del 2014-09-03 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

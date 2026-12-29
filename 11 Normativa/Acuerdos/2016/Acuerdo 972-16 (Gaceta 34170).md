@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 972-16"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34170
 gaceta_fecha: "2016-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26)|La Gaceta 34170]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26) - Reglamento de Compensación Electrónica +3|La Gaceta 34170]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 972-16"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161026-34170/download"
@@ -21,7 +21,7 @@ huella: "91bbe978aac80750"
 | Tipo de acto | Acuerdo |
 | Número | 972-16 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26)\|La Gaceta 34170]] del 2016-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34170 (2016-10-26) - Reglamento de Compensación Electrónica +3\|La Gaceta 34170]] del 2016-10-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 972-16 |
 

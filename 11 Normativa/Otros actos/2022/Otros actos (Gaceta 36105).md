@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos de Declaratoria Zona de Protec
 emisor: "INSTITUTO NACIONAL DE CONSERVACION Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF"
 gaceta_numero: 36105
 gaceta_fecha: "2022-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36105 (2022-12-17)|La Gaceta 36105]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36105 (2022-12-17) - Zona de Protección, Microcuenca La Chorrera|La Gaceta 36105]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdos de Declaratoria Zona de Protección Forestal DE-DCHA-012-2022,DE-DCHA-027-2022, DE-DCHA-028-2022, DE-DCHA-029-2022, DE-DCHA-030-2022, DE-DCHA-031-2022, DE-DCHA-032-2022, DE-DCHA-033-2022, DE-DCHA-034-2022, DE-DCHA-035-2022, DE-DCHA-036-2022, DE-DCHA-037-2022, DE-DCHA-038-2022, DE-DCHA-039-2022, DE-DCHA-040-2022, DE-DCHA-041-2022, DE-DCHA-042-2022, DE-DCHA-043-2022, DE-DCHA-044-2022, DE-DCHA-046-2022,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221217-36105/download"
@@ -21,7 +21,7 @@ huella: "433ec8b1a8bb405a"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACION Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36105 (2022-12-17)\|La Gaceta 36105]] del 2022-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36105 (2022-12-17) - Zona de Protección, Microcuenca La Chorrera\|La Gaceta 36105]] del 2022-12-17 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdos de Declaratoria Zona de Protección Forestal DE-DCHA-012-2022,DE-DCHA-027-2022, DE-DCHA-028-2022, DE-DCHA-029-2022, DE-DCHA-030-2022, DE-DCHA-031-2022, DE-DCHA-032-2022, DE-DCHA-033-2022, DE-DCHA-034-2022, DE-DCHA-035-2022, DE-DCHA-036-2022, DE-DCHA-037-2022, DE-DCHA-038-2022, DE-DCHA-039-2022, DE-DCHA-040-2022, DE-DCHA-041-2022, DE-DCHA-042-2022, DE-DCHA-043-2022, DE-DCHA-044-2022, DE-DCHA-046-2022, |
 

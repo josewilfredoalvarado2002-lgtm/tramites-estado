@@ -6,7 +6,7 @@ titulo: "ACUERDO No.21/2020.- Sesión No.3873 del 28 de diciembre"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35480
 gaceta_fecha: "2021-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35480 (2021-01-07)|La Gaceta 35480]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35480 (2021-01-07) - Reforma Reglamento Fondo de Garantía|La Gaceta 35480]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. 21/2020."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210107-35480/download"
@@ -21,7 +21,7 @@ huella: "6aaaea9cb7307f7b"
 | Tipo de acto | Acuerdo |
 | Número | 21/2020 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35480 (2021-01-07)\|La Gaceta 35480]] del 2021-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35480 (2021-01-07) - Reforma Reglamento Fondo de Garantía\|La Gaceta 35480]] del 2021-01-07 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 21/2020. |
 

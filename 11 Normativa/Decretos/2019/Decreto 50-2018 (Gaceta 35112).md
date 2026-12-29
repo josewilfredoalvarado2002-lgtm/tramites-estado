@@ -6,7 +6,7 @@ titulo: "DECRETO No. 50-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 35112
 gaceta_fecha: "2019-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30)|La Gaceta 35112]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30) - Reforma Reglamento de Bonos RBCP-2016 +7|La Gaceta 35112]]"
 paginas: "A. 8 - 10"
 sumario: "Decreto No. 50-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191130-35112/download"
@@ -21,7 +21,7 @@ huella: "af285182a068d8bd"
 | Tipo de acto | Decreto |
 | Número | 50-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30)\|La Gaceta 35112]] del 2019-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30) - Reforma Reglamento de Bonos RBCP-2016 +7\|La Gaceta 35112]] del 2019-11-30 |
 | Páginas | A. 8 - 10 |
 | Según el sumario de La Gaceta | Decreto No. 50-2018 |
 

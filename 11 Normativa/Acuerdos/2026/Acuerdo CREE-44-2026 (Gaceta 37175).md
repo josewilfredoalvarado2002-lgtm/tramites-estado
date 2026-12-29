@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-44-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 37175
 gaceta_fecha: "2026-06-23"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37175 (2026-06-23)|La Gaceta 37175]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37175 (2026-06-23) - Revocación Acuerdo CREE-10-2026|La Gaceta 37175]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo CREE-44-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260623-37175/download"
@@ -21,7 +21,7 @@ huella: "62a1cedecd5d1058"
 | Tipo de acto | Acuerdo |
 | Número | CREE-44-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37175 (2026-06-23)\|La Gaceta 37175]] del 2026-06-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37175 (2026-06-23) - Revocación Acuerdo CREE-10-2026\|La Gaceta 37175]] del 2026-06-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo CREE-44-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 139-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34294
 gaceta_fecha: "2017-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34294 (2017-03-20)|La Gaceta 34294]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34294 (2017-03-20) - Consejo Nacional de Energía +2|La Gaceta 34294]]"
 paginas: "A. 10 - 20"
 sumario: "Acuerdo Ejecutivo número 139-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170317-34292-2/download"
@@ -21,7 +21,7 @@ huella: "8a13ac0d9df336d2"
 | Tipo de acto | Acuerdo |
 | Número | 139-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34294 (2017-03-20)\|La Gaceta 34294]] del 2017-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34294 (2017-03-20) - Consejo Nacional de Energía +2\|La Gaceta 34294]] del 2017-03-20 |
 | Páginas | A. 10 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 139-2017 |
 

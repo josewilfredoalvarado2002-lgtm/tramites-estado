@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 003-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32648
 gaceta_fecha: "2011-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32648 (2011-10-20)|La Gaceta 32648]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32648 (2011-10-20) - Emergencia Regional en la Zona Sur +3|La Gaceta 32648]]"
 paginas: "A. 6 - 7"
 sumario: "Decreto Ejecutivo Número PCM-067-2011.Decreto Ejecutivo Número PCM-068-2011.Decreto Ejecutivo Número 003-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111020-32648/download"
@@ -21,7 +21,7 @@ huella: "3f39d031b418e6ac"
 | Tipo de acto | Decreto |
 | Número | 003-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32648 (2011-10-20)\|La Gaceta 32648]] del 2011-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32648 (2011-10-20) - Emergencia Regional en la Zona Sur +3\|La Gaceta 32648]] del 2011-10-20 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-067-2011.Decreto Ejecutivo Número PCM-068-2011.Decreto Ejecutivo Número 003-2011. |
 

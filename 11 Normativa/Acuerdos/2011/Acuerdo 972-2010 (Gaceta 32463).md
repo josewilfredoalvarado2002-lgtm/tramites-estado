@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 972-2010"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32463
 gaceta_fecha: "2011-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32463 (2011-03-10)|La Gaceta 32463]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32463 (2011-03-10) - Reforma Acuerdo 105-93 +1|La Gaceta 32463]]"
 paginas: "A. 13 - 16"
 sumario: "Acuerdo No. 972-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110310-32463/download"
@@ -21,7 +21,7 @@ huella: "5a4e7e3810040c53"
 | Tipo de acto | Acuerdo |
 | Número | 972-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32463 (2011-03-10)\|La Gaceta 32463]] del 2011-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32463 (2011-03-10) - Reforma Acuerdo 105-93 +1\|La Gaceta 32463]] del 2011-03-10 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 972-2010. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-106-2024"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36706
 gaceta_fecha: "2024-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36706 (2024-12-04)|La Gaceta 36706]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36706 (2024-12-04) - Reforma Decreto PCM-085-2016, gasolina +1|La Gaceta 36706]]"
 paginas: "A. 1 - 18"
 sumario: "Acuerdo CREE-106-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241204-36706/download"
@@ -21,7 +21,7 @@ huella: "d3c1a2b7e3f6a2e5"
 | Tipo de acto | Acuerdo |
 | Número | CREE-106-2024 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36706 (2024-12-04)\|La Gaceta 36706]] del 2024-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36706 (2024-12-04) - Reforma Decreto PCM-085-2016, gasolina +1\|La Gaceta 36706]] del 2024-12-04 |
 | Páginas | A. 1 - 18 |
 | Según el sumario de La Gaceta | Acuerdo CREE-106-2024 |
 

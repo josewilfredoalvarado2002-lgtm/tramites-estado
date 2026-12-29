@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-03-2022"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 35828
 gaceta_fecha: "2022-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21)|La Gaceta 35828]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21) - Certificación de la Sala Constitucional +3|La Gaceta 35828]]"
 paginas: "A. 17 - 20"
 sumario: "Acuerdo CREE-03-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220121-35828/download"
@@ -21,7 +21,7 @@ huella: "4e965f9e52ff390b"
 | Tipo de acto | Acuerdo |
 | Número | CREE-03-2022 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21)\|La Gaceta 35828]] del 2022-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21) - Certificación de la Sala Constitucional +3\|La Gaceta 35828]] del 2022-01-21 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Acuerdo CREE-03-2022 |
 

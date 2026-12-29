@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34128
 gaceta_fecha: "2016-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34128 (2016-09-02)|La Gaceta 34128]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34128 (2016-09-02) - Delegación en Convenio Marco +1|La Gaceta 34128]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160902-34128/download"
@@ -21,7 +21,7 @@ huella: "e3e839ae58e43a22"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34128 (2016-09-02)\|La Gaceta 34128]] del 2016-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34128 (2016-09-02) - Delegación en Convenio Marco +1\|La Gaceta 34128]] del 2016-09-02 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

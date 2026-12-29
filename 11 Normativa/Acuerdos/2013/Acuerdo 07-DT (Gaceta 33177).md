@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 07-DT"
 emisor: "Secretaría de Relaciones Exteriores"
 gaceta_numero: 33177
 gaceta_fecha: "2013-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33177 (2013-07-16)|La Gaceta 33177]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33177 (2013-07-16) - Reglamento Ley Rescate Sector Comunicaciones +1|La Gaceta 33177]]"
 paginas: "A. 5 - 8"
 sumario: "07-DT Acuerda: Ordenar la publicación del ACUERDOSOBRE TRABAJO REMUNERADO PARA FAMILIARES DEPENDIENTES DE PERSONAL DIPLOMÁTICO, CONSULAR, ADMINISTRATIVO Y TECNICO ENTRE LOS GOBIERNOS DE HONDURAS Y PERÚ, suscrito el 7 de marzo de 2007."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130716-33177/download"
@@ -21,7 +21,7 @@ huella: "faa7f1c5aaaca89a"
 | Tipo de acto | Acuerdo |
 | Número | 07-DT |
 | Emisor | Secretaría de Relaciones Exteriores |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33177 (2013-07-16)\|La Gaceta 33177]] del 2013-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33177 (2013-07-16) - Reglamento Ley Rescate Sector Comunicaciones +1\|La Gaceta 33177]] del 2013-07-16 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | 07-DT Acuerda: Ordenar la publicación del ACUERDOSOBRE TRABAJO REMUNERADO PARA FAMILIARES DEPENDIENTES DE PERSONAL DIPLOMÁTICO, CONSULAR, ADMINISTRATIVO Y TECNICO ENTRE LOS GOBIERNOS DE HONDURAS Y PERÚ, suscrito el 7 de marzo de 2007. |
 

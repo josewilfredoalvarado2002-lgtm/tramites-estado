@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 32566
 gaceta_fecha: "2011-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32566 (2011-07-13)|La Gaceta 32566]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32566 (2011-07-13) - Ley Especial Inversión en Infraestructura +2|La Gaceta 32566]]"
 paginas: "A. 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110713-32566/download"
@@ -21,7 +21,7 @@ huella: "ef2be285e85bc133"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32566 (2011-07-13)\|La Gaceta 32566]] del 2011-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32566 (2011-07-13) - Ley Especial Inversión en Infraestructura +2\|La Gaceta 32566]] del 2011-07-13 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

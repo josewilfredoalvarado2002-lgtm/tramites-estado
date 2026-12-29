@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 261"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32713
 gaceta_fecha: "2012-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32713 (2012-01-05)|La Gaceta 32713]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32713 (2012-01-05) - Dispensas de edictos matrimoniales (6)|La Gaceta 32713]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos. GDO-078-2011, GDO-062-2011, GDO-061-2011, 261, 51, 52-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210105-32712/download"
@@ -21,7 +21,7 @@ huella: "8b0da9124cfed3cf"
 | Tipo de acto | Acuerdo |
 | Número | 261 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32713 (2012-01-05)\|La Gaceta 32713]] del 2012-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32713 (2012-01-05) - Dispensas de edictos matrimoniales (6)\|La Gaceta 32713]] del 2012-01-05 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. GDO-078-2011, GDO-062-2011, GDO-061-2011, 261, 51, 52-2011. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 35216
 gaceta_fecha: "2020-04-02"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35216 (2020-04-02)|La Gaceta 35216]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35216 (2020-04-02) - Personalidad agua Los Chorritos, Carrizal|La Gaceta 35216]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200402-35216/download"
@@ -21,7 +21,7 @@ huella: "2e9bb54dc6d77363"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35216 (2020-04-02)\|La Gaceta 35216]] del 2020-04-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35216 (2020-04-02) - Personalidad agua Los Chorritos, Carrizal\|La Gaceta 35216]] del 2020-04-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

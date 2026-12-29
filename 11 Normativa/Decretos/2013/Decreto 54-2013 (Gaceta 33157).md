@@ -6,7 +6,7 @@ titulo: "DECRETO No. 54-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33157
 gaceta_fecha: "2013-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33157 (2013-06-22)|La Gaceta 33157]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33157 (2013-06-22) - Prórroga Junta Interventora Min. Público +1|La Gaceta 33157]]"
 paginas: "A. 1 - 10"
 sumario: "Decretos Nos.: 54-2013 y 131-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130622-33157/download"
@@ -21,7 +21,7 @@ huella: "1e9771afa558b29d"
 | Tipo de acto | Decreto |
 | Número | 54-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33157 (2013-06-22)\|La Gaceta 33157]] del 2013-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33157 (2013-06-22) - Prórroga Junta Interventora Min. Público +1\|La Gaceta 33157]] del 2013-06-22 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Decretos Nos.: 54-2013 y 131-2013. |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo número IHTT-001-2016
 emisor: "INSTITUTO HONDUREÑO DEL TRANSPORTE TERRESTRE"
 gaceta_numero: 34355
 gaceta_fecha: "2017-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34355 (2017-06-03)|La Gaceta 34355]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34355 (2017-06-03) - Reglamento Régimen Especial del IHTT|La Gaceta 34355]]"
 paginas: "A. 1 - 48"
 sumario: "Acuerdo Ejecutivo número IHTT-001-2016; ALCALDÍA MUNICIPAL DEL DISTRITO CENTRALCERTIFICACIÓN"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170603-34355/download"
@@ -21,7 +21,7 @@ huella: "89eddead834dfcfd"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO HONDUREÑO DEL TRANSPORTE TERRESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34355 (2017-06-03)\|La Gaceta 34355]] del 2017-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34355 (2017-06-03) - Reglamento Régimen Especial del IHTT\|La Gaceta 34355]] del 2017-06-03 |
 | Páginas | A. 1 - 48 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número IHTT-001-2016; ALCALDÍA MUNICIPAL DEL DISTRITO CENTRALCERTIFICACIÓN |
 

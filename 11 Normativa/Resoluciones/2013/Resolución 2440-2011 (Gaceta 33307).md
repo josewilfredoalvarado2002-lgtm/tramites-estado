@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Resolución No. 2440-2011."
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN"
 gaceta_numero: 33307
 gaceta_fecha: "2013-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33307 (2013-12-18)|La Gaceta 33307]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33307 (2013-12-18) - Personalidad Iglesia El Rostro de Dios|La Gaceta 33307]]"
 paginas: "A. 1 - 4"
 sumario: "Resolución No. 2440-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131218-33307/download"
@@ -21,7 +21,7 @@ huella: "c5b4aa3c67e7486b"
 | Tipo de acto | Resolución |
 | Número | 2440-2011 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33307 (2013-12-18)\|La Gaceta 33307]] del 2013-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33307 (2013-12-18) - Personalidad Iglesia El Rostro de Dios\|La Gaceta 33307]] del 2013-12-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Resolución No. 2440-2011. |
 

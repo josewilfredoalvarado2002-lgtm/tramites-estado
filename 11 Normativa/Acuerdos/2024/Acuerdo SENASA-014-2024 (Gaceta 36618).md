@@ -6,7 +6,7 @@ titulo: "ACUERDO-SENASA-014-2024"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria (SENASA)"
 gaceta_numero: 36618
 gaceta_fecha: "2024-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36618 (2024-08-21)|La Gaceta 36618]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36618 (2024-08-21) - Derogación Acuerdo SENASA-001-2017|La Gaceta 36618]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo-SENASA-014-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240821-36618/download"
@@ -21,7 +21,7 @@ huella: "a4d5e91fe8307917"
 | Tipo de acto | Acuerdo |
 | Número | SENASA-014-2024 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria (SENASA) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36618 (2024-08-21)\|La Gaceta 36618]] del 2024-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36618 (2024-08-21) - Derogación Acuerdo SENASA-001-2017\|La Gaceta 36618]] del 2024-08-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo-SENASA-014-2024 |
 

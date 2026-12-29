@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 08-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33104
 gaceta_fecha: "2013-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20)|La Gaceta 33104]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20) - Suspensión de concesiones mineras +3|La Gaceta 33104]]"
 paginas: "A. 56 - 57"
 sumario: "Decreto Ejecutivo Número 08-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130420-33104/download"
@@ -21,7 +21,7 @@ huella: "a51534e754c7f4a9"
 | Tipo de acto | Decreto |
 | Número | 08-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20)\|La Gaceta 33104]] del 2013-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20) - Suspensión de concesiones mineras +3\|La Gaceta 33104]] del 2013-04-20 |
 | Páginas | A. 56 - 57 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 08-2013. |
 

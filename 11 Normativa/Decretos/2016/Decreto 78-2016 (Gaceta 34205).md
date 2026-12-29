@@ -6,7 +6,7 @@ titulo: "DECRETO No. 78-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34205
 gaceta_fecha: "2016-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34205 (2016-12-06)|La Gaceta 34205]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34205 (2016-12-06) - Convenio para la cadena de ajonjolí +1|La Gaceta 34205]]"
 paginas: "A. 1 - 8"
 sumario: "Decretos Nos. 78-2016, 139-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161206-34205/download"
@@ -21,7 +21,7 @@ huella: "addb710184d6627d"
 | Tipo de acto | Decreto |
 | Número | 78-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34205 (2016-12-06)\|La Gaceta 34205]] del 2016-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34205 (2016-12-06) - Convenio para la cadena de ajonjolí +1\|La Gaceta 34205]] del 2016-12-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 78-2016, 139-2016 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 181-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35022
 gaceta_fecha: "2019-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35022 (2019-08-14)|La Gaceta 35022]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35022 (2019-08-14) - Derogación Acuerdo 299-A-2018 +4|La Gaceta 35022]]"
 paginas: "A. 7"
 sumario: "Acuerdos Nos. 181-2019 y 182-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190814-35022/download"
@@ -21,7 +21,7 @@ huella: "a3996813875633cb"
 | Tipo de acto | Acuerdo |
 | Número | 181-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35022 (2019-08-14)\|La Gaceta 35022]] del 2019-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35022 (2019-08-14) - Derogación Acuerdo 299-A-2018 +4\|La Gaceta 35022]] del 2019-08-14 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 181-2019 y 182-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 012-2015"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 33800
 gaceta_fecha: "2015-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33800 (2015-08-05)|La Gaceta 33800]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33800 (2015-08-05) - Plazo para declaraciones tributarias omisas +2|La Gaceta 33800]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Ejecutivos Nos.: 011-2015 y 012-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150805-33800/download"
@@ -21,7 +21,7 @@ huella: "2a77a2dc0cbcfd13"
 | Tipo de acto | Acuerdo |
 | Número | 012-2015 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33800 (2015-08-05)\|La Gaceta 33800]] del 2015-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33800 (2015-08-05) - Plazo para declaraciones tributarias omisas +2\|La Gaceta 33800]] del 2015-08-05 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 011-2015 y 012-2015 |
 

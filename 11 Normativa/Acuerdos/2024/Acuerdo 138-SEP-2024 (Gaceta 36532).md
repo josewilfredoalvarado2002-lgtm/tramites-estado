@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 138-SEP-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36532
 gaceta_fecha: "2024-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36532 (2024-05-13)|La Gaceta 36532]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36532 (2024-05-13) - Constancia Digital de Regímenes Especiales +1|La Gaceta 36532]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Número 138-SEP-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240513-36532/download"
@@ -21,7 +21,7 @@ huella: "875250a0d41d2609"
 | Tipo de acto | Acuerdo |
 | Número | 138-SEP-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36532 (2024-05-13)\|La Gaceta 36532]] del 2024-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36532 (2024-05-13) - Constancia Digital de Regímenes Especiales +1\|La Gaceta 36532]] del 2024-05-13 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Número 138-SEP-2024 |
 

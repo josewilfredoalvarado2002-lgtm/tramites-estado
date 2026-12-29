@@ -6,7 +6,7 @@ titulo: "DECRETO No. 283-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32443
 gaceta_fecha: "2011-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32443 (2011-02-15)|La Gaceta 32443]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32443 (2011-02-15) - Reformas constitucionales, Poder Judicial +7|La Gaceta 32443]]"
 paginas: "A. 4 - 5"
 sumario: "Decretos Nos.: 282-2010, 273-2010 y283-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110215-32443/download"
@@ -21,7 +21,7 @@ huella: "bf257d16ac9b15c8"
 | Tipo de acto | Decreto |
 | Número | 283-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32443 (2011-02-15)\|La Gaceta 32443]] del 2011-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32443 (2011-02-15) - Reformas constitucionales, Poder Judicial +7\|La Gaceta 32443]] del 2011-02-15 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos.: 282-2010, 273-2010 y283-2010. |
 

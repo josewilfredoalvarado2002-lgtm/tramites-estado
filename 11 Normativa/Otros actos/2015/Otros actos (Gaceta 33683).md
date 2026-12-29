@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33683
 gaceta_fecha: "2015-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33683 (2015-03-16)|La Gaceta 33683]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33683 (2015-03-16) - Reglamento de Suboficiales Militares +1|La Gaceta 33683]]"
 paginas: "A. 1 - 10"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150316-33683/download"
@@ -21,7 +21,7 @@ huella: "58c746cc7b60b2f1"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33683 (2015-03-16)\|La Gaceta 33683]] del 2015-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33683 (2015-03-16) - Reglamento de Suboficiales Militares +1\|La Gaceta 33683]] del 2015-03-16 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

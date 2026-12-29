@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 51-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE LAS CULTURAS, LASARTES Y LOS PATRIMONIOS DE LOS PUEBLOS DE HONDURAS"
 gaceta_numero: 36308
 gaceta_fecha: "2023-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36308 (2023-08-15)|La Gaceta 36308]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36308 (2023-08-15) - Reglamento Certificación Normativa Laboral +1|La Gaceta 36308]]"
 paginas: "A. 7 - 12"
 sumario: "Acuerdo Ministerial No. 51-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230815-36308/download"
@@ -21,7 +21,7 @@ huella: "61fbd2ba7e223f95"
 | Tipo de acto | Acuerdo |
 | Número | 51-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE LAS CULTURAS, LASARTES Y LOS PATRIMONIOS DE LOS PUEBLOS DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36308 (2023-08-15)\|La Gaceta 36308]] del 2023-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36308 (2023-08-15) - Reglamento Certificación Normativa Laboral +1\|La Gaceta 36308]] del 2023-08-15 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 51-2023 |
 

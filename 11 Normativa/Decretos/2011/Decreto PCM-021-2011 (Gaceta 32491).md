@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-021-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32491
 gaceta_fecha: "2011-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32491 (2011-04-12)|La Gaceta 32491]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32491 (2011-04-12) - Expropiaciones de asentamientos humanos (2)|La Gaceta 32491]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Ejecutivos Números: PCM-020-2011 y PCM-021-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110412-32491/download"
@@ -21,7 +21,7 @@ huella: "ffc56defece2654c"
 | Tipo de acto | Decreto |
 | Número | PCM-021-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32491 (2011-04-12)\|La Gaceta 32491]] del 2011-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32491 (2011-04-12) - Expropiaciones de asentamientos humanos (2)\|La Gaceta 32491]] del 2011-04-12 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números: PCM-020-2011 y PCM-021-2011. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 080-2012"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32952
 gaceta_fecha: "2012-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32952 (2012-10-19)|La Gaceta 32952]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32952 (2012-10-19) - Publicación de actos de integración económica +2|La Gaceta 32952]]"
 paginas: "A. 2 - 12"
 sumario: "Acuerdo No.: 080-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121019-32952/download"
@@ -21,7 +21,7 @@ huella: "fec7fc84910d0093"
 | Tipo de acto | Acuerdo |
 | Número | 080-2012 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32952 (2012-10-19)\|La Gaceta 32952]] del 2012-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32952 (2012-10-19) - Publicación de actos de integración económica +2\|La Gaceta 32952]] del 2012-10-19 |
 | Páginas | A. 2 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No.: 080-2012. |
 

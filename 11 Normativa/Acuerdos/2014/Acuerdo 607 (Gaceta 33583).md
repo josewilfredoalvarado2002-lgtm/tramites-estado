@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 607"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33583
 gaceta_fecha: "2014-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33583 (2014-11-17)|La Gaceta 33583]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33583 (2014-11-17) - Reforma monitoreo de pepino de mar +4|La Gaceta 33583]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo No. 607."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141117-33583/download"
@@ -21,7 +21,7 @@ huella: "cf047cedd8e28799"
 | Tipo de acto | Acuerdo |
 | Número | 607 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33583 (2014-11-17)\|La Gaceta 33583]] del 2014-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33583 (2014-11-17) - Reforma monitoreo de pepino de mar +4\|La Gaceta 33583]] del 2014-11-17 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 607. |
 

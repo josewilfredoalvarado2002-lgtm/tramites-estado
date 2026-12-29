@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 65-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35863
 gaceta_fecha: "2022-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35863 (2022-03-03)|La Gaceta 35863]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35863 (2022-03-03) - Crédito al Gobierno, Derechos de Giro +7|La Gaceta 35863]]"
 paginas: "A. 12"
 sumario: "Acuerdos Ejecutivos Nos. 33-2022, 64-2022, 65-2022, 66-2021, 116-2022, 117-2022,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220303-35863/download"
@@ -21,7 +21,7 @@ huella: "5284a123afb4d622"
 | Tipo de acto | Acuerdo |
 | Número | 65-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35863 (2022-03-03)\|La Gaceta 35863]] del 2022-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35863 (2022-03-03) - Crédito al Gobierno, Derechos de Giro +7\|La Gaceta 35863]] del 2022-03-03 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 33-2022, 64-2022, 65-2022, 66-2021, 116-2022, 117-2022, |
 

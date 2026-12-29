@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-64-2023"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36213
 gaceta_fecha: "2023-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36213 (2023-04-26)|La Gaceta 36213]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36213 (2023-04-26) - Cumplimiento Reglamento Ley Forestal +1|La Gaceta 36213]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo Número SAR-64-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230426-36213/download"
@@ -21,7 +21,7 @@ huella: "1a581c69539f09be"
 | Tipo de acto | Acuerdo |
 | Número | SAR-64-2023 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36213 (2023-04-26)\|La Gaceta 36213]] del 2023-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36213 (2023-04-26) - Cumplimiento Reglamento Ley Forestal +1\|La Gaceta 36213]] del 2023-04-26 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Número SAR-64-2023 |
 

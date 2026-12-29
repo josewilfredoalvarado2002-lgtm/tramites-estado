@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 06-SG-SEDESPA-2023"
 emisor: "SECRETARÍA DE ESTADO PARA EL DESARROLLO Y SEGUIMIENTO DE PROYECTOS Y ACUERDOS (SEDESPA)"
 gaceta_numero: 36245
 gaceta_fecha: "2023-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36245 (2023-06-03)|La Gaceta 36245]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36245 (2023-06-03) - Reglamento Interno de SEDESPA|La Gaceta 36245]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. 06-SG-SEDESPA-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230603-36245/download"
@@ -21,7 +21,7 @@ huella: "99897b3a7dc18f62"
 | Tipo de acto | Acuerdo |
 | Número | 06-SG-SEDESPA-2023 |
 | Emisor | SECRETARÍA DE ESTADO PARA EL DESARROLLO Y SEGUIMIENTO DE PROYECTOS Y ACUERDOS (SEDESPA) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36245 (2023-06-03)\|La Gaceta 36245]] del 2023-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36245 (2023-06-03) - Reglamento Interno de SEDESPA\|La Gaceta 36245]] del 2023-06-03 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 06-SG-SEDESPA-2023 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NUMERO 061-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33667
 gaceta_fecha: "2015-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33667 (2015-02-25)|La Gaceta 33667]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33667 (2015-02-25) - Delegación en asambleas de accionistas +1|La Gaceta 33667]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo Número 061-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150225-33667/download"
@@ -21,7 +21,7 @@ huella: "0f8b00095e3c10aa"
 | Tipo de acto | Acuerdo |
 | Número | 061-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33667 (2015-02-25)\|La Gaceta 33667]] del 2015-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33667 (2015-02-25) - Delegación en asambleas de accionistas +1\|La Gaceta 33667]] del 2015-02-25 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 061-2015. |
 

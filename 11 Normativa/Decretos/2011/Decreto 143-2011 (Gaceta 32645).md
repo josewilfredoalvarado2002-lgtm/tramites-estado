@@ -6,7 +6,7 @@ titulo: "DECRETO No. 143-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32645
 gaceta_fecha: "2011-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32645 (2011-10-17)|La Gaceta 32645]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32645 (2011-10-17) - Contrato CA-5 Norte, La Barca-Pimienta|La Gaceta 32645]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO143-2011 Decreta: Aprobar en todas y cada una de sus partes la MODIFICACIÓN No. 1 AL CONTRATO DE CONSTRUCCIÓN PROYECTO: PROGRAMA DE MEJORAMIENTO DEL CORREDOR ATLÁNTICO DEL PLAN PUEBLA PANAMÁ CA-5 NORTE, SECCIÓN III: LA BARCA-PIMIENTA NORTE."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111017-32645/download"
@@ -21,7 +21,7 @@ huella: "7c9c9311130ac285"
 | Tipo de acto | Decreto |
 | Número | 143-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32645 (2011-10-17)\|La Gaceta 32645]] del 2011-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32645 (2011-10-17) - Contrato CA-5 Norte, La Barca-Pimienta\|La Gaceta 32645]] del 2011-10-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO143-2011 Decreta: Aprobar en todas y cada una de sus partes la MODIFICACIÓN No. 1 AL CONTRATO DE CONSTRUCCIÓN PROYECTO: PROGRAMA DE MEJORAMIENTO DEL CORREDOR ATLÁNTICO DEL PLAN PUEBLA PANAMÁ CA-5 NORTE, SECCIÓN III: LA BARCA-PIMIENTA NORTE. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO DGMM No. 05-2018"
 emisor: "DIRECCIÓN GENERAL DE LA MARINA MERCANTE"
 gaceta_numero: 34648
 gaceta_fecha: "2018-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34648 (2018-05-24)|La Gaceta 34648]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34648 (2018-05-24) - Reglamento Tarifas de Marina Mercante +2|La Gaceta 34648]]"
 paginas: "A. 2 - 20"
 sumario: "Reglamento de Servicios y Tarifas de la Dirección General de la Marina MercanteAcuerdo Ejecutivo DGMM No. 05-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180524-34648/download"
@@ -21,7 +21,7 @@ huella: "3b17c83ae4bdb29e"
 | Tipo de acto | Acuerdo |
 | Número | 05-2018 |
 | Emisor | DIRECCIÓN GENERAL DE LA MARINA MERCANTE |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34648 (2018-05-24)\|La Gaceta 34648]] del 2018-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34648 (2018-05-24) - Reglamento Tarifas de Marina Mercante +2\|La Gaceta 34648]] del 2018-05-24 |
 | Páginas | A. 2 - 20 |
 | Según el sumario de La Gaceta | Reglamento de Servicios y Tarifas de la Dirección General de la Marina MercanteAcuerdo Ejecutivo DGMM No. 05-2018 |
 

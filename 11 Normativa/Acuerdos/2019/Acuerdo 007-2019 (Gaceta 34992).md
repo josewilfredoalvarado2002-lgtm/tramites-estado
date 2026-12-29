@@ -6,7 +6,7 @@ titulo: "ACUERDO SETUR No. 007-2019"
 emisor: "Secretaría de Turismo"
 gaceta_numero: 34992
 gaceta_fecha: "2019-07-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34992 (2019-07-10)|La Gaceta 34992]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34992 (2019-07-10) - Préstamo BID 4619-BL-HO +2|La Gaceta 34992]]"
 paginas: "A. 39 - 40"
 sumario: "Acuerdo SETUR No. 007-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190710-34992/download"
@@ -21,7 +21,7 @@ huella: "11932d758d059ee4"
 | Tipo de acto | Acuerdo |
 | Número | 007-2019 |
 | Emisor | Secretaría de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34992 (2019-07-10)\|La Gaceta 34992]] del 2019-07-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34992 (2019-07-10) - Préstamo BID 4619-BL-HO +2\|La Gaceta 34992]] del 2019-07-10 |
 | Páginas | A. 39 - 40 |
 | Según el sumario de La Gaceta | Acuerdo SETUR No. 007-2019 |
 

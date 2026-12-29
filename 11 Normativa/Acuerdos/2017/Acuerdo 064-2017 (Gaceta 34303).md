@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 064-2017"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34303
 gaceta_fecha: "2017-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34303 (2017-03-30)|La Gaceta 34303]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34303 (2017-03-30) - Contratos de consultoría en emergencia (6)|La Gaceta 34303]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdos Nos. 063-2017, 064-2017, 065-2017 066-2017, 067-2017, 068-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170330-34303/download"
@@ -21,7 +21,7 @@ huella: "d2dc6e5ee9a28493"
 | Tipo de acto | Acuerdo |
 | Número | 064-2017 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34303 (2017-03-30)\|La Gaceta 34303]] del 2017-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34303 (2017-03-30) - Contratos de consultoría en emergencia (6)\|La Gaceta 34303]] del 2017-03-30 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 063-2017, 064-2017, 065-2017 066-2017, 067-2017, 068-2017 |
 

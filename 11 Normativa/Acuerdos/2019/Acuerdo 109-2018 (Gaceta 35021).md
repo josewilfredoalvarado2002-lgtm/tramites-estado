@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 109-2018."
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35021
 gaceta_fecha: "2019-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35021 (2019-08-13)|La Gaceta 35021]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35021 (2019-08-13) - Nombramiento de Comisionada Nacional|La Gaceta 35021]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. 109-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190813-35021/download"
@@ -21,7 +21,7 @@ huella: "b9489dd8177832d5"
 | Tipo de acto | Acuerdo |
 | Número | 109-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35021 (2019-08-13)\|La Gaceta 35021]] del 2019-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35021 (2019-08-13) - Nombramiento de Comisionada Nacional\|La Gaceta 35021]] del 2019-08-13 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 109-2018 |
 

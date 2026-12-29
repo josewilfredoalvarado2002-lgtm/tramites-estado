@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 154-2022"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36176
 gaceta_fecha: "2023-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36176 (2023-03-10)|La Gaceta 36176]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36176 (2023-03-10) - Personalidad jurídica agua Agua Fría|La Gaceta 36176]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 154-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230310-36176/download"
@@ -21,7 +21,7 @@ huella: "c2c74f176f64af51"
 | Tipo de acto | Resolución |
 | Número | 154-2022 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36176 (2023-03-10)\|La Gaceta 36176]] del 2023-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36176 (2023-03-10) - Personalidad jurídica agua Agua Fría\|La Gaceta 36176]] del 2023-03-10 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 154-2022 |
 

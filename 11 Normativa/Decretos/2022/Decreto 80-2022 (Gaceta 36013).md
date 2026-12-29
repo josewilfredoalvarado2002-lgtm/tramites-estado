@@ -6,7 +6,7 @@ titulo: "DECRETO No. 80-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36013
 gaceta_fecha: "2022-08-27"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36013 (2022-08-27)|La Gaceta 36013]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36013 (2022-08-27) - Ascensos a General de Brigada|La Gaceta 36013]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 80-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220827-36013/download"
@@ -21,7 +21,7 @@ huella: "1b7635478fdc8965"
 | Tipo de acto | Decreto |
 | Número | 80-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36013 (2022-08-27)\|La Gaceta 36013]] del 2022-08-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36013 (2022-08-27) - Ascensos a General de Brigada\|La Gaceta 36013]] del 2022-08-27 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 80-2022 |
 

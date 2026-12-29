@@ -6,7 +6,7 @@ titulo: "DECRETO No. 16-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33479
 gaceta_fecha: "2014-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33479 (2014-07-15)|La Gaceta 33479]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33479 (2014-07-15) - Convenio de Donación Programa Umbral|La Gaceta 33479]]"
 paginas: "A. 1 - 32"
 sumario: "Decreto No. 16-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140715-33479/download"
@@ -21,7 +21,7 @@ huella: "4ecb1228bd22983d"
 | Tipo de acto | Decreto |
 | Número | 16-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33479 (2014-07-15)\|La Gaceta 33479]] del 2014-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33479 (2014-07-15) - Convenio de Donación Programa Umbral\|La Gaceta 33479]] del 2014-07-15 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Decreto No. 16-2014 |
 

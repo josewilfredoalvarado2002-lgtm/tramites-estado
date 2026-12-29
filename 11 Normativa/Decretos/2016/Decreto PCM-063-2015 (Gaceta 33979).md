@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-063-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33979
 gaceta_fecha: "2016-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33979 (2016-03-08)|La Gaceta 33979]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33979 (2016-03-08) - Dirección Policial de Investigaciones +3|La Gaceta 33979]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo Número PCM-063-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160308-33979/download"
@@ -21,7 +21,7 @@ huella: "dd79dd6185ded932"
 | Tipo de acto | Decreto |
 | Número | PCM-063-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33979 (2016-03-08)\|La Gaceta 33979]] del 2016-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33979 (2016-03-08) - Dirección Policial de Investigaciones +3\|La Gaceta 33979]] del 2016-03-08 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-063-2015 |
 

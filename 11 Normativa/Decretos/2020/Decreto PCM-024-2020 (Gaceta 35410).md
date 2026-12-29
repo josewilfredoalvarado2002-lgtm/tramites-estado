@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM-024-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35410
 gaceta_fecha: "2020-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35410 (2020-10-26)|La Gaceta 35410]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35410 (2020-10-26) - Reforma Reglamento Ley Orgánica del TSC +4|La Gaceta 35410]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto Ejecutivo PCM-024-2020; PODER LEGISLATIVO: Decreto No. 139-2020; TRIBUNAL SUPERIOR DE CUENTAS CERTIFICACIONES DE LOS ACUERDOS ADMINISTRATIVOS"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201026-35410/download"
@@ -21,7 +21,7 @@ huella: "ff3580cc79bc7935"
 | Tipo de acto | Decreto |
 | Número | PCM-024-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35410 (2020-10-26)\|La Gaceta 35410]] del 2020-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35410 (2020-10-26) - Reforma Reglamento Ley Orgánica del TSC +4\|La Gaceta 35410]] del 2020-10-26 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo PCM-024-2020; PODER LEGISLATIVO: Decreto No. 139-2020; TRIBUNAL SUPERIOR DE CUENTAS CERTIFICACIONES DE LOS ACUERDOS ADMINISTRATIVOS |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D.SENASA 002-2024"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria (SENASA)"
 gaceta_numero: 36619
 gaceta_fecha: "2024-08-22"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36619 (2024-08-22)|La Gaceta 36619]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36619 (2024-08-22) - Reforma Reglamento de Tasas del SENASA|La Gaceta 36619]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo C.D.SENASA 002-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240822-36619/download"
@@ -21,7 +21,7 @@ huella: "979d1754d969f040"
 | Tipo de acto | Acuerdo |
 | Número | 002-2024 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria (SENASA) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36619 (2024-08-22)\|La Gaceta 36619]] del 2024-08-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36619 (2024-08-22) - Reforma Reglamento de Tasas del SENASA\|La Gaceta 36619]] del 2024-08-22 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo C.D.SENASA 002-2024 |
 

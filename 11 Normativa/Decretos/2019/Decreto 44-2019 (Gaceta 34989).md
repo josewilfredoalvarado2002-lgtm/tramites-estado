@@ -6,7 +6,7 @@ titulo: "DECRETO No. 44-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34989
 gaceta_fecha: "2019-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34989 (2019-07-06)|La Gaceta 34989]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34989 (2019-07-06) - Contrato de riego del Valle de Jamastrán +4|La Gaceta 34989]]"
 paginas: "A. 5 - 22"
 sumario: "Decreto No. 44-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190706-34989/download"
@@ -21,7 +21,7 @@ huella: "eff633392ba88401"
 | Tipo de acto | Decreto |
 | Número | 44-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34989 (2019-07-06)\|La Gaceta 34989]] del 2019-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34989 (2019-07-06) - Contrato de riego del Valle de Jamastrán +4\|La Gaceta 34989]] del 2019-07-06 |
 | Páginas | A. 5 - 22 |
 | Según el sumario de La Gaceta | Decreto No. 44-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 143-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36830
 gaceta_fecha: "2025-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36830 (2025-05-06)|La Gaceta 36830]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36830 (2025-05-06) - Reglamento de Exoneraciones +1|La Gaceta 36830]]"
 paginas: "A. 1 - 27"
 sumario: "Acuerdo No. 143-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250506-36830/download"
@@ -21,7 +21,7 @@ huella: "c6999905933fb347"
 | Tipo de acto | Acuerdo |
 | Número | 143-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36830 (2025-05-06)\|La Gaceta 36830]] del 2025-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36830 (2025-05-06) - Reglamento de Exoneraciones +1\|La Gaceta 36830]] del 2025-05-06 |
 | Páginas | A. 1 - 27 |
 | Según el sumario de La Gaceta | Acuerdo No. 143-2025 |
 

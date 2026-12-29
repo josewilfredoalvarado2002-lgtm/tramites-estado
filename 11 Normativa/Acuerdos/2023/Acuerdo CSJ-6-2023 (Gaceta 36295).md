@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CSJ-6-2023"
 emisor: "Poder Judicial"
 gaceta_numero: 36295
 gaceta_fecha: "2023-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36295 (2023-07-31)|La Gaceta 36295]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36295 (2023-07-31) - Permiso para Cónsul Honorario +3|La Gaceta 36295]]"
 paginas: "A. 3 - 4"
 sumario: "Resolución No. 2-2023; PODER JUDICIAL: Acuerdo No. CSJ-6-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD: Acuerdo No. 1777-2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERIA: Acuerdo No. SAG- 122-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230731-36295/download"
@@ -21,7 +21,7 @@ huella: "9402c7eb031b8a00"
 | Tipo de acto | Acuerdo |
 | Número | CSJ-6-2023 |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36295 (2023-07-31)\|La Gaceta 36295]] del 2023-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36295 (2023-07-31) - Permiso para Cónsul Honorario +3\|La Gaceta 36295]] del 2023-07-31 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Resolución No. 2-2023; PODER JUDICIAL: Acuerdo No. CSJ-6-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD: Acuerdo No. 1777-2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERIA: Acuerdo No. SAG- 122-2023 |
 

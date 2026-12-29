@@ -6,7 +6,7 @@ titulo: "DECRETO No. 2-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32489
 gaceta_fecha: "2011-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32489 (2011-04-09)|La Gaceta 32489]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32489 (2011-04-09) - Interpretación Ley del Impuesto sobre Ventas +2|La Gaceta 32489]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 2-2011 y 68-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110409-32489/download"
@@ -21,7 +21,7 @@ huella: "f99f3fe0fe931c5a"
 | Tipo de acto | Decreto |
 | Número | 2-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32489 (2011-04-09)\|La Gaceta 32489]] del 2011-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32489 (2011-04-09) - Interpretación Ley del Impuesto sobre Ventas +2\|La Gaceta 32489]] del 2011-04-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 2-2011 y 68-2010. |
 

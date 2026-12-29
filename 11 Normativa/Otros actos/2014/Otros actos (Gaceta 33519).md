@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerda: Aprobar el sello del Comité N
 emisor: "COMITÉ NACIONAL DE LA ADMINISTRACIÓN MARÍTIMADE HONDURAS (CONAMARH)"
 gaceta_numero: 33519
 gaceta_fecha: "2014-08-30"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33519 (2014-08-30)|La Gaceta 33519]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33519 (2014-08-30) - Sello del CONAMARH|La Gaceta 33519]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerda: Aprobar el sello del Comité Nacional de la Administración Marítimade Honduras (CONAMARH)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140830-33519/download"
@@ -21,7 +21,7 @@ huella: "3563eba16c3e7969"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMITÉ NACIONAL DE LA ADMINISTRACIÓN MARÍTIMADE HONDURAS (CONAMARH) |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33519 (2014-08-30)\|La Gaceta 33519]] del 2014-08-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33519 (2014-08-30) - Sello del CONAMARH\|La Gaceta 33519]] del 2014-08-30 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerda: Aprobar el sello del Comité Nacional de la Administración Marítimade Honduras (CONAMARH) |
 

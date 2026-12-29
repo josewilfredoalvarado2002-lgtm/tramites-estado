@@ -6,7 +6,7 @@ titulo: "DECRETO No. 90-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33185
 gaceta_fecha: "2013-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33185 (2013-07-25)|La Gaceta 33185]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33185 (2013-07-25) - Política de Educación Alternativa No Formal +2|La Gaceta 33185]]"
 paginas: "A. 1 - 57"
 sumario: "PODER LEGISLATIVO90-2013 Decreta: Aprobar en todas y cada una de sus partesel CONTRATO DE OPERACIÓN PARA LA EXPLORACIÓN Y SUBSIGUIENTE EXPLOTACIÓN DE HIDROCARBUROSEN ZONA MARÍTIMA DE LA REPÚBLICA DE HONDURAS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130725-33185/download"
@@ -21,7 +21,7 @@ huella: "0330c58bca1bbea3"
 | Tipo de acto | Decreto |
 | Número | 90-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33185 (2013-07-25)\|La Gaceta 33185]] del 2013-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33185 (2013-07-25) - Política de Educación Alternativa No Formal +2\|La Gaceta 33185]] del 2013-07-25 |
 | Páginas | A. 1 - 57 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO90-2013 Decreta: Aprobar en todas y cada una de sus partesel CONTRATO DE OPERACIÓN PARA LA EXPLORACIÓN Y SUBSIGUIENTE EXPLOTACIÓN DE HIDROCARBUROSEN ZONA MARÍTIMA DE LA REPÚBLICA DE HONDURAS. |
 

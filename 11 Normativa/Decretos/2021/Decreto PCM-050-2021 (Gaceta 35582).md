@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-050-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35582
 gaceta_fecha: "2021-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35582 (2021-04-25)|La Gaceta 35582]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35582 (2021-04-25) - Prórroga de restricción de derechos|La Gaceta 35582]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-050-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210425-35582/download"
@@ -21,7 +21,7 @@ huella: "c971494882547ca1"
 | Tipo de acto | Decreto |
 | Número | PCM-050-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35582 (2021-04-25)\|La Gaceta 35582]] del 2021-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35582 (2021-04-25) - Prórroga de restricción de derechos\|La Gaceta 35582]] del 2021-04-25 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-050-2021 |
 

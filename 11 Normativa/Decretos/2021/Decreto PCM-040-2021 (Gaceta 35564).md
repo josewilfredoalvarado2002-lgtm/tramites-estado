@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-040-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35564
 gaceta_fecha: "2021-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35564 (2021-04-07)|La Gaceta 35564]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35564 (2021-04-07) - Programa de Viviendas Sociales, IP +2|La Gaceta 35564]]"
 paginas: "A. 9 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210407-35564/download"
@@ -21,7 +21,7 @@ huella: "587ff924cc1b35bd"
 | Tipo de acto | Decreto |
 | Número | PCM-040-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35564 (2021-04-07)\|La Gaceta 35564]] del 2021-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35564 (2021-04-07) - Programa de Viviendas Sociales, IP +2\|La Gaceta 35564]] del 2021-04-07 |
 | Páginas | A. 9 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

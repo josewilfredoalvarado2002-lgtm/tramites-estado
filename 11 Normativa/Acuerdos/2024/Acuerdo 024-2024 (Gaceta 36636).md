@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 024-2024"
 emisor: "Municipalidad de Danlí"
 gaceta_numero: 36636
 gaceta_fecha: "2024-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36636 (2024-09-10)|La Gaceta 36636]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36636 (2024-09-10) - Política Nacional de Primera Infancia +4|La Gaceta 36636]]"
 paginas: "A. 16 - 20"
 sumario: "Acuerdo No. 024-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240910-36636/download"
@@ -21,7 +21,7 @@ huella: "97e07b5c39b8cec2"
 | Tipo de acto | Acuerdo |
 | Número | 024-2024 |
 | Emisor | Municipalidad de Danlí |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36636 (2024-09-10)\|La Gaceta 36636]] del 2024-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36636 (2024-09-10) - Política Nacional de Primera Infancia +4\|La Gaceta 36636]] del 2024-09-10 |
 | Páginas | A. 16 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 024-2024 |
 

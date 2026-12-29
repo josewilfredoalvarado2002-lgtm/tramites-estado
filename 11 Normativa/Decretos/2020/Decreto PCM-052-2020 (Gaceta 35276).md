@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-052-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35276
 gaceta_fecha: "2020-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35276 (2020-06-07)|La Gaceta 35276]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35276 (2020-06-07) - Reforma Decreto PCM-064-2019, COALIANZA +1|La Gaceta 35276]]"
 paginas: "A. 5 - 12"
 sumario: "Decretos Ejecutivos números PCM-049-2020,PCM-052-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200607-35276/download"
@@ -21,7 +21,7 @@ huella: "31ae7b01577691f6"
 | Tipo de acto | Decreto |
 | Número | PCM-052-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35276 (2020-06-07)\|La Gaceta 35276]] del 2020-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35276 (2020-06-07) - Reforma Decreto PCM-064-2019, COALIANZA +1\|La Gaceta 35276]] del 2020-06-07 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-049-2020,PCM-052-2020 |
 

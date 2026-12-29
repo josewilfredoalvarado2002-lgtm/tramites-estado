@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34480
 gaceta_fecha: "2017-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34480 (2017-11-01)|La Gaceta 34480]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34480 (2017-11-01) - Reglamento para Custodios Electorales +2|La Gaceta 34480]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171001-34480/download"
@@ -21,7 +21,7 @@ huella: "769a447aa166f4d2"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34480 (2017-11-01)\|La Gaceta 34480]] del 2017-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34480 (2017-11-01) - Reglamento para Custodios Electorales +2\|La Gaceta 34480]] del 2017-11-01 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

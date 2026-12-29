@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 012-SEDESOL-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social SEDESOL"
 gaceta_numero: 36925
 gaceta_fecha: "2025-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36925 (2025-08-25)|La Gaceta 36925]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36925 (2025-08-25) - Creación del Bono Unido +1|La Gaceta 36925]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo Ministerial No. 012-SEDESOL-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250825-36925/download"
@@ -21,7 +21,7 @@ huella: "9a36ba5898eb956b"
 | Tipo de acto | Acuerdo |
 | Número | 012-SEDESOL-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social SEDESOL |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36925 (2025-08-25)\|La Gaceta 36925]] del 2025-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36925 (2025-08-25) - Creación del Bono Unido +1\|La Gaceta 36925]] del 2025-08-25 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 012-SEDESOL-2025 |
 

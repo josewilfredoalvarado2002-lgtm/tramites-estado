@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SG-SEDESPA-133-2025"
 emisor: "Secretaría de Estado para el Desarrollo y Seguimiento de Proyectos y Acuerdos"
 gaceta_numero: 37008
 gaceta_fecha: "2025-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37008 (2025-12-02)|La Gaceta 37008]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37008 (2025-12-02) - Reforma Acuerdo 177-GA-2025, India +3|La Gaceta 37008]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos. SG-SEDESPA-115-2025,SG-SEDESPA-133-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251202-37008/download"
@@ -21,7 +21,7 @@ huella: "6677b916f8633ebd"
 | Tipo de acto | Acuerdo |
 | Número | SG-SEDESPA-133-2025 |
 | Emisor | Secretaría de Estado para el Desarrollo y Seguimiento de Proyectos y Acuerdos |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37008 (2025-12-02)\|La Gaceta 37008]] del 2025-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37008 (2025-12-02) - Reforma Acuerdo 177-GA-2025, India +3\|La Gaceta 37008]] del 2025-12-02 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SG-SEDESPA-115-2025,SG-SEDESPA-133-2025 |
 

@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34345
 gaceta_fecha: "2017-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34345 (2017-05-23)|La Gaceta 34345]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34345 (2017-05-23) - Reglamento de vehículos de la DICTA +1|La Gaceta 34345]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170523-34345/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34345 (2017-05-23)\|La Gaceta 34345]] del 2017-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34345 (2017-05-23) - Reglamento de vehículos de la DICTA +1\|La Gaceta 34345]] del 2017-05-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

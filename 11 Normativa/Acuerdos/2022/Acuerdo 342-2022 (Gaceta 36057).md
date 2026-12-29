@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 342-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 36057
 gaceta_fecha: "2022-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36057 (2022-10-22)|La Gaceta 36057]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36057 (2022-10-22) - Nombramiento, Consejo Directivo de la ENP|La Gaceta 36057]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número 342-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221022-36057/download"
@@ -21,7 +21,7 @@ huella: "48fcdbacc41ad879"
 | Tipo de acto | Acuerdo |
 | Número | 342-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36057 (2022-10-22)\|La Gaceta 36057]] del 2022-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36057 (2022-10-22) - Nombramiento, Consejo Directivo de la ENP\|La Gaceta 36057]] del 2022-10-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número 342-2022 |
 

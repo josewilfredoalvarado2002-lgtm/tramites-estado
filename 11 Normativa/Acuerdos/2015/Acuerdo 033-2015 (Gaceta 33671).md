@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 033-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33671
 gaceta_fecha: "2015-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33671 (2015-03-02)|La Gaceta 33671]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33671 (2015-03-02) - Modificación temporal de aranceles +5|La Gaceta 33671]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos.: 022-2015, 030-2015 y 033-2015.INSTITUTO DE PREVISIÓN SOCIAL DEL PROFESIONAL DEL DERECHO: Acuerdo No. SO/IPSPD-003-22072014.SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN YDESCENTRALIZACIÓN: Acuerdo No. 128-2014.Resolución No. 923-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150302-33671/download"
@@ -21,7 +21,7 @@ huella: "4d8edb892db4f27d"
 | Tipo de acto | Acuerdo |
 | Número | 033-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33671 (2015-03-02)\|La Gaceta 33671]] del 2015-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33671 (2015-03-02) - Modificación temporal de aranceles +5\|La Gaceta 33671]] del 2015-03-02 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 022-2015, 030-2015 y 033-2015.INSTITUTO DE PREVISIÓN SOCIAL DEL PROFESIONAL DEL DERECHO: Acuerdo No. SO/IPSPD-003-22072014.SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN YDESCENTRALIZACIÓN: Acuerdo No. 128-2014.Resolución No. 923-2014 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 70-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33581
 gaceta_fecha: "2014-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33581 (2014-11-14)|La Gaceta 33581]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33581 (2014-11-14) - Contrato de energía Zinguizapa I|La Gaceta 33581]]"
 paginas: "A. 1 - 13"
 sumario: "Decreto No. 70-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141114-33581/download"
@@ -21,7 +21,7 @@ huella: "72662fb977d48efc"
 | Tipo de acto | Decreto |
 | Número | 70-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33581 (2014-11-14)\|La Gaceta 33581]] del 2014-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33581 (2014-11-14) - Contrato de energía Zinguizapa I\|La Gaceta 33581]] del 2014-11-14 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Decreto No. 70-2014. |
 

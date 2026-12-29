@@ -6,7 +6,7 @@ titulo: "DECRETO No. 72-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33877
 gaceta_fecha: "2015-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33877 (2015-11-07)|La Gaceta 33877]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33877 (2015-11-07) - Contrato 004-2013, cogeneración de energía|La Gaceta 33877]]"
 paginas: "A. 1 - 40"
 sumario: "Decreto No. 72-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151107-33877/download"
@@ -21,7 +21,7 @@ huella: "b744ce00cc2bef08"
 | Tipo de acto | Decreto |
 | Número | 72-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33877 (2015-11-07)\|La Gaceta 33877]] del 2015-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33877 (2015-11-07) - Contrato 004-2013, cogeneración de energía\|La Gaceta 33877]] del 2015-11-07 |
 | Páginas | A. 1 - 40 |
 | Según el sumario de La Gaceta | Decreto No. 72-2015. |
 

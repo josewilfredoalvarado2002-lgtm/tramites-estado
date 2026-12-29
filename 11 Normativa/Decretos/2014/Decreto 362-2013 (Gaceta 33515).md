@@ -6,7 +6,7 @@ titulo: "DECRETO No. 362-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33515
 gaceta_fecha: "2014-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33515 (2014-08-26)|La Gaceta 33515]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33515 (2014-08-26) - Contrato de energía eléctrica|La Gaceta 33515]]"
 paginas: "A. 1 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140826-33515/download"
@@ -21,7 +21,7 @@ huella: "62d7b3c99a7495cd"
 | Tipo de acto | Decreto |
 | Número | 362-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33515 (2014-08-26)\|La Gaceta 33515]] del 2014-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33515 (2014-08-26) - Contrato de energía eléctrica\|La Gaceta 33515]] del 2014-08-26 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

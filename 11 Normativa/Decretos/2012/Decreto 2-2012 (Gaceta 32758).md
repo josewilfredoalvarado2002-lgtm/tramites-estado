@@ -6,7 +6,7 @@ titulo: "DECRETO No. 2-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32758
 gaceta_fecha: "2012-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32758 (2012-02-27)|La Gaceta 32758]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32758 (2012-02-27) - Endeudamiento municipal de Trojes +3|La Gaceta 32758]]"
 paginas: "A. 4"
 sumario: "Decretos Nos.: 242-2011, 253-2011, 257- 2011 y 2-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120227-32759/download"
@@ -21,7 +21,7 @@ huella: "b05da324c0339752"
 | Tipo de acto | Decreto |
 | Número | 2-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32758 (2012-02-27)\|La Gaceta 32758]] del 2012-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32758 (2012-02-27) - Endeudamiento municipal de Trojes +3\|La Gaceta 32758]] del 2012-02-27 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 242-2011, 253-2011, 257- 2011 y 2-2012. |
 

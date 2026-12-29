@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0332-SE-2020"
 emisor: "Secretaría de Educación"
 gaceta_numero: 35406
 gaceta_fecha: "2020-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35406 (2020-10-22)|La Gaceta 35406]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35406 (2020-10-22) - Interpretación Decreto 53-2015, impuesto +2|La Gaceta 35406]]"
 paginas: "A. 4 - 20"
 sumario: "Decreto No. 124-2020, 128-2020; SECRETARÍA DE EDUCACIÓN: Acuerdo No. 0332-SE-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201022-35406/download"
@@ -21,7 +21,7 @@ huella: "984210da4c5d5149"
 | Tipo de acto | Acuerdo |
 | Número | 0332-SE-2020 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35406 (2020-10-22)\|La Gaceta 35406]] del 2020-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35406 (2020-10-22) - Interpretación Decreto 53-2015, impuesto +2\|La Gaceta 35406]] del 2020-10-22 |
 | Páginas | A. 4 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 124-2020, 128-2020; SECRETARÍA DE EDUCACIÓN: Acuerdo No. 0332-SE-2020 |
 

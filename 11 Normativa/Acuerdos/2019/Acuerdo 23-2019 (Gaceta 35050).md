@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 23-2019"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35050
 gaceta_fecha: "2019-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16)|La Gaceta 35050]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16) - Reforma Decreto Ejecutivo 007-2019 +5|La Gaceta 35050]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo Ministerial No. 23-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190916-35050/download"
@@ -21,7 +21,7 @@ huella: "80e00e7927e7d21a"
 | Tipo de acto | Acuerdo |
 | Número | 23-2019 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16)\|La Gaceta 35050]] del 2019-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16) - Reforma Decreto Ejecutivo 007-2019 +5\|La Gaceta 35050]] del 2019-09-16 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 23-2019 |
 

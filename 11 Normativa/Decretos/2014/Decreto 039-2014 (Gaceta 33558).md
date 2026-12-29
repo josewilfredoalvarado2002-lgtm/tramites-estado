@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM 039-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33558
 gaceta_fecha: "2014-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33558 (2014-10-17)|La Gaceta 33558]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33558 (2014-10-17) - Política Nacional de Vivienda +2|La Gaceta 33558]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo PCM 039-2014.Decreto Ejecutivo PCM 067-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141017-33558/download"
@@ -21,7 +21,7 @@ huella: "58034ce151f408d9"
 | Tipo de acto | Decreto |
 | Número | 039-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33558 (2014-10-17)\|La Gaceta 33558]] del 2014-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33558 (2014-10-17) - Política Nacional de Vivienda +2\|La Gaceta 33558]] del 2014-10-17 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo PCM 039-2014.Decreto Ejecutivo PCM 067-2014. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 226-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33097
 gaceta_fecha: "2013-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33097 (2013-04-12)|La Gaceta 33097]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33097 (2013-04-12) - Contrata de aguas Río Wampú +1|La Gaceta 33097]]"
 paginas: "A. 4 - 16"
 sumario: "Decretos Nos.: 213-2012 y 226-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130412-33097/download"
@@ -21,7 +21,7 @@ huella: "cdced44c4c7c0aaf"
 | Tipo de acto | Decreto |
 | Número | 226-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33097 (2013-04-12)\|La Gaceta 33097]] del 2013-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33097 (2013-04-12) - Contrata de aguas Río Wampú +1\|La Gaceta 33097]] del 2013-04-12 |
 | Páginas | A. 4 - 16 |
 | Según el sumario de La Gaceta | Decretos Nos.: 213-2012 y 226-2012. |
 

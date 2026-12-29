@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-119-2017"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34610
 gaceta_fecha: "2018-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34610 (2018-04-07)|La Gaceta 34610]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34610 (2018-04-07) - Estructura de Inspección del Trabajo|La Gaceta 34610]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. STSS-119-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180407-34610/download"
@@ -21,7 +21,7 @@ huella: "d015c155da71a8f9"
 | Tipo de acto | Acuerdo |
 | Número | STSS-119-2017 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34610 (2018-04-07)\|La Gaceta 34610]] del 2018-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34610 (2018-04-07) - Estructura de Inspección del Trabajo\|La Gaceta 34610]] del 2018-04-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-119-2017 |
 

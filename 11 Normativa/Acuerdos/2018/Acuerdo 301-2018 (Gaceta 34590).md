@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 301-2018"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34590
 gaceta_fecha: "2018-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34590 (2018-03-12)|La Gaceta 34590]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34590 (2018-03-12) - Reglamento Negociación de Valores|La Gaceta 34590]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ejecutivo No. 301-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180312-34590/download"
@@ -21,7 +21,7 @@ huella: "22997d9b1544bb30"
 | Tipo de acto | Acuerdo |
 | Número | 301-2018 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34590 (2018-03-12)\|La Gaceta 34590]] del 2018-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34590 (2018-03-12) - Reglamento Negociación de Valores\|La Gaceta 34590]] del 2018-03-12 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 301-2018 |
 

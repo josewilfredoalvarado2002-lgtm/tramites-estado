@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-37-2023"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36194
 gaceta_fecha: "2023-03-31"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36194 (2023-03-31)|La Gaceta 36194]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36194 (2023-03-31) - Ajuste tarifario de la ENEE|La Gaceta 36194]]"
 paginas: "A. 1 - 4"
 sumario: "COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREEACUERDO CREE-37-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230331-36194/download"
@@ -21,7 +21,7 @@ huella: "8d15c6a43b2da91d"
 | Tipo de acto | Acuerdo |
 | Número | CREE-37-2023 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36194 (2023-03-31)\|La Gaceta 36194]] del 2023-03-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36194 (2023-03-31) - Ajuste tarifario de la ENEE\|La Gaceta 36194]] del 2023-03-31 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREEACUERDO CREE-37-2023 |
 

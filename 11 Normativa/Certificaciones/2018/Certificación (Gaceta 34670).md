@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34670
 gaceta_fecha: "2018-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34670 (2018-06-19)|La Gaceta 34670]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34670 (2018-06-19) - Consejo Presidencial del Cambio Climático +1|La Gaceta 34670]]"
 paginas: "A. 6 - 8"
 sumario: "Certificación No. 14-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180619-34670/download"
@@ -21,7 +21,7 @@ huella: "5d2aaf394fabcd44"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34670 (2018-06-19)\|La Gaceta 34670]] del 2018-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34670 (2018-06-19) - Consejo Presidencial del Cambio Climático +1\|La Gaceta 34670]] del 2018-06-19 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Certificación No. 14-2018 |
 

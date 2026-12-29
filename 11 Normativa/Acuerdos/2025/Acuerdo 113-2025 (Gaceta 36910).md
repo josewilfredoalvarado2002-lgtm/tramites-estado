@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 113-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36910
 gaceta_fecha: "2025-08-07"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36910 (2025-08-07)|La Gaceta 36910]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36910 (2025-08-07) - Nombramientos y cancelaciones (5)|La Gaceta 36910]]"
 paginas: "A. 3"
 sumario: "Acuerdos Ejecutivos Nos. 83-2025, 84-2025, 113-2025."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250807-36910/download"
@@ -21,7 +21,7 @@ huella: "6ea9686649e82386"
 | Tipo de acto | Acuerdo |
 | Número | 113-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36910 (2025-08-07)\|La Gaceta 36910]] del 2025-08-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36910 (2025-08-07) - Nombramientos y cancelaciones (5)\|La Gaceta 36910]] del 2025-08-07 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 83-2025, 84-2025, 113-2025. |
 

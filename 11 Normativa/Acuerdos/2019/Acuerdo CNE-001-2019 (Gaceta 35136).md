@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. CNE-001-2019"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 35136
 gaceta_fecha: "2019-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35136 (2019-12-30)|La Gaceta 35136]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35136 (2019-12-30) - Centros Regionales, Escuelas Normales +7|La Gaceta 35136]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Ejecutivo No. CNE-001-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191230-35136/download"
@@ -21,7 +21,7 @@ huella: "12e6cba7daa57a10"
 | Tipo de acto | Acuerdo |
 | Número | CNE-001-2019 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35136 (2019-12-30)\|La Gaceta 35136]] del 2019-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35136 (2019-12-30) - Centros Regionales, Escuelas Normales +7\|La Gaceta 35136]] del 2019-12-30 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. CNE-001-2019 |
 

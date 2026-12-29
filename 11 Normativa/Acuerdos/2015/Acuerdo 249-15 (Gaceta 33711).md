@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 249-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33711
 gaceta_fecha: "2015-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33711 (2015-04-22)|La Gaceta 33711]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33711 (2015-04-22) - Reglamento de Inscripción de Partidos +1|La Gaceta 33711]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150422-33711/download"
@@ -21,7 +21,7 @@ huella: "c9d96861844b7e2c"
 | Tipo de acto | Acuerdo |
 | Número | 249-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33711 (2015-04-22)\|La Gaceta 33711]] del 2015-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33711 (2015-04-22) - Reglamento de Inscripción de Partidos +1\|La Gaceta 33711]] del 2015-04-22 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

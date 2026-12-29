@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 002-SP-2015"
 emisor: "Secretaría de Estado de la Presidencia"
 gaceta_numero: 33655
 gaceta_fecha: "2015-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33655 (2015-02-11)|La Gaceta 33655]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33655 (2015-02-11) - Reglamento Interno de la Presidencia|La Gaceta 33655]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150211-33655/download"
@@ -21,7 +21,7 @@ huella: "d220e5d3ebd5d627"
 | Tipo de acto | Acuerdo |
 | Número | 002-SP-2015 |
 | Emisor | Secretaría de Estado de la Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33655 (2015-02-11)\|La Gaceta 33655]] del 2015-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33655 (2015-02-11) - Reglamento Interno de la Presidencia\|La Gaceta 33655]] del 2015-02-11 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

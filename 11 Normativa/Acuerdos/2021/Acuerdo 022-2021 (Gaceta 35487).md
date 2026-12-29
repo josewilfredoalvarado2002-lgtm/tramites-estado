@@ -6,7 +6,7 @@ titulo: "ACUERDO SAR No. 022-2021"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 35487
 gaceta_fecha: "2021-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35487 (2021-01-14)|La Gaceta 35487]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35487 (2021-01-14) - Reforma Ley de Ingresos Complementarios +2|La Gaceta 35487]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo SAR No. 022-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210114-35487/download"
@@ -21,7 +21,7 @@ huella: "7cbf6542d18d20af"
 | Tipo de acto | Acuerdo |
 | Número | 022-2021 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35487 (2021-01-14)\|La Gaceta 35487]] del 2021-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35487 (2021-01-14) - Reforma Ley de Ingresos Complementarios +2\|La Gaceta 35487]] del 2021-01-14 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo SAR No. 022-2021 |
 

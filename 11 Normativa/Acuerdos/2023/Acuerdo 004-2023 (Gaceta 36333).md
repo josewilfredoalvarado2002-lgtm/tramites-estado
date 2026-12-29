@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 004-2023"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36333
 gaceta_fecha: "2023-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36333 (2023-09-13)|La Gaceta 36333]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36333 (2023-09-13) - Delegaciones (2)|La Gaceta 36333]]"
 paginas: "A. 12 - 16"
 sumario: "Acuerdo No. 004-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230913-36333/download"
@@ -21,7 +21,7 @@ huella: "3ff5323038db3d27"
 | Tipo de acto | Acuerdo |
 | Número | 004-2023 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36333 (2023-09-13)\|La Gaceta 36333]] del 2023-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36333 (2023-09-13) - Delegaciones (2)\|La Gaceta 36333]] del 2023-09-13 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 004-2023 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 193-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32685
 gaceta_fecha: "2011-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32685 (2011-12-03)|La Gaceta 32685]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32685 (2011-12-03) - Ley de Fideicomiso Fondo de Seguridad +2|La Gaceta 32685]]"
 paginas: "A. 3 - 12"
 sumario: "PODER LEGISLATIVO199-2011 Decreta: LEY DE FIDEICOMISO PARA LA ADMINISTRACIÓN DEL FONDO DE PROTECCIÓN Y SEGURIDAD POBLACIONAL: Decretos Nos.: 193-2011 y 263-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111203-32685/download"
@@ -21,7 +21,7 @@ huella: "3d39ef0314c84850"
 | Tipo de acto | Decreto |
 | Número | 193-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32685 (2011-12-03)\|La Gaceta 32685]] del 2011-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32685 (2011-12-03) - Ley de Fideicomiso Fondo de Seguridad +2\|La Gaceta 32685]] del 2011-12-03 |
 | Páginas | A. 3 - 12 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO199-2011 Decreta: LEY DE FIDEICOMISO PARA LA ADMINISTRACIÓN DEL FONDO DE PROTECCIÓN Y SEGURIDAD POBLACIONAL: Decretos Nos.: 193-2011 y 263-2011. |
 

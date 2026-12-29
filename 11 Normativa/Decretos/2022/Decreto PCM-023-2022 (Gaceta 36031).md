@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-023-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36031
 gaceta_fecha: "2022-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36031 (2022-09-19)|La Gaceta 36031]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36031 (2022-09-19) - Dirección General de Información y Prensa +2|La Gaceta 36031]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo Número PCM-023-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220919-36031/download"
@@ -21,7 +21,7 @@ huella: "3d41219306db2c76"
 | Tipo de acto | Decreto |
 | Número | PCM-023-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36031 (2022-09-19)\|La Gaceta 36031]] del 2022-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36031 (2022-09-19) - Dirección General de Información y Prensa +2\|La Gaceta 36031]] del 2022-09-19 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-023-2022 |
 

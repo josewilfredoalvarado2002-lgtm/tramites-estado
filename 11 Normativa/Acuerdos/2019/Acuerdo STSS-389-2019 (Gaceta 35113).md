@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-389-2019"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35113
 gaceta_fecha: "2019-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35113 (2019-12-02)|La Gaceta 35113]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35113 (2019-12-02) - Terminación de contratos de servicios +8|La Gaceta 35113]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdos Nos. STSS-389-2019, 201-2019, 233-2019, 349-2019, 351-2019, 352-2019, 353-2019, 360-2019, 402-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191202-35113/download"
@@ -21,7 +21,7 @@ huella: "1f877443862f740c"
 | Tipo de acto | Acuerdo |
 | Número | STSS-389-2019 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35113 (2019-12-02)\|La Gaceta 35113]] del 2019-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35113 (2019-12-02) - Terminación de contratos de servicios +8\|La Gaceta 35113]] del 2019-12-02 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. STSS-389-2019, 201-2019, 233-2019, 349-2019, 351-2019, 352-2019, 353-2019, 360-2019, 402-2019 |
 

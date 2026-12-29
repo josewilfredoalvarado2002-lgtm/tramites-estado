@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL SAG-064-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36876
 gaceta_fecha: "2025-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36876 (2025-06-28)|La Gaceta 36876]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36876 (2025-06-28) - Pesca Industrial de Escama +1|La Gaceta 36876]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo Ministerial SAG-064-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250628-36876/download"
@@ -21,7 +21,7 @@ huella: "733112decb448705"
 | Tipo de acto | Acuerdo |
 | Número | SAG-064-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36876 (2025-06-28)\|La Gaceta 36876]] del 2025-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36876 (2025-06-28) - Pesca Industrial de Escama +1\|La Gaceta 36876]] del 2025-06-28 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial SAG-064-2025 |
 

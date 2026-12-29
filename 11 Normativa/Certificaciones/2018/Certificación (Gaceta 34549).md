@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Derechos Humanos, Justicia Gobernación y Descentralización"
 gaceta_numero: 34549
 gaceta_fecha: "2018-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34549 (2018-01-23)|La Gaceta 34549]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34549 (2018-01-23) - Salario mínimo 2018 +1|La Gaceta 34549]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180123-34549/download"
@@ -21,7 +21,7 @@ huella: "5bd318286cb566f6"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Derechos Humanos, Justicia Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34549 (2018-01-23)\|La Gaceta 34549]] del 2018-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34549 (2018-01-23) - Salario mínimo 2018 +1\|La Gaceta 34549]] del 2018-01-23 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

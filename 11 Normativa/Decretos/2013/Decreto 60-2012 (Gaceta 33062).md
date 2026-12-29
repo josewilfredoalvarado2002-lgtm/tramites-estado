@@ -6,7 +6,7 @@ titulo: "DECRETO No. 60-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33062
 gaceta_fecha: "2013-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27)|La Gaceta 33062]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27) - Reforma Ley Constitutiva Fuerzas Armadas +10|La Gaceta 33062]]"
 paginas: "A. 78"
 sumario: "Decretos Nos.: 3-2013, 5-2013, 6-2013, 7-2013, 8-2013, 13-2013, 60-2012, 193-2012 y 230-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130227-33062/download"
@@ -21,7 +21,7 @@ huella: "db52e20794dd5c3e"
 | Tipo de acto | Decreto |
 | Número | 60-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27)\|La Gaceta 33062]] del 2013-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27) - Reforma Ley Constitutiva Fuerzas Armadas +10\|La Gaceta 33062]] del 2013-02-27 |
 | Páginas | A. 78 |
 | Según el sumario de La Gaceta | Decretos Nos.: 3-2013, 5-2013, 6-2013, 7-2013, 8-2013, 13-2013, 60-2012, 193-2012 y 230-2012. |
 

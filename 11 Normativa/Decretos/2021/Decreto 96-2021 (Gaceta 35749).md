@@ -6,7 +6,7 @@ titulo: "DECRETO No. 96-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35749
 gaceta_fecha: "2021-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35749 (2021-10-18)|La Gaceta 35749]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35749 (2021-10-18) - Truncamiento de cheques, segunda etapa +3|La Gaceta 35749]]"
 paginas: "A. 8 - 9"
 sumario: "Decreto No. 96-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211018-35749/download"
@@ -21,7 +21,7 @@ huella: "fd05c919bbd5ab1d"
 | Tipo de acto | Decreto |
 | Número | 96-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35749 (2021-10-18)\|La Gaceta 35749]] del 2021-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35749 (2021-10-18) - Truncamiento de cheques, segunda etapa +3\|La Gaceta 35749]] del 2021-10-18 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Decreto No. 96-2021 |
 

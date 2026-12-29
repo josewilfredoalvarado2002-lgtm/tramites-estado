@@ -6,7 +6,7 @@ titulo: "DECRETO No. 63-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33574
 gaceta_fecha: "2014-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33574 (2014-11-06)|La Gaceta 33574]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33574 (2014-11-06) - Prórroga de veda de portación de armas|La Gaceta 33574]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto No. 63-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141106-33574/download"
@@ -21,7 +21,7 @@ huella: "8e742dc54adec79a"
 | Tipo de acto | Decreto |
 | Número | 63-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33574 (2014-11-06)\|La Gaceta 33574]] del 2014-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33574 (2014-11-06) - Prórroga de veda de portación de armas\|La Gaceta 33574]] del 2014-11-06 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 63-2014. |
 

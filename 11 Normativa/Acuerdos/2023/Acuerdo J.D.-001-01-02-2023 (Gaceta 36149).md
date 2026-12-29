@@ -6,7 +6,7 @@ titulo: "ACUERDO No. J.D. 001-01-02-2023"
 emisor: "Consejo Nacional Supervisor de Cooperativas (CONSUCOOP)"
 gaceta_numero: 36149
 gaceta_fecha: "2023-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36149 (2023-02-07)|La Gaceta 36149]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36149 (2023-02-07) - Derogación Acuerdo 07-2022 del BCH +2|La Gaceta 36149]]"
 paginas: "A. 3 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230207-36149/download"
@@ -21,7 +21,7 @@ huella: "28d945c2dfd64029"
 | Tipo de acto | Acuerdo |
 | Número | J.D.-001-01-02-2023 |
 | Emisor | Consejo Nacional Supervisor de Cooperativas (CONSUCOOP) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36149 (2023-02-07)\|La Gaceta 36149]] del 2023-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36149 (2023-02-07) - Derogación Acuerdo 07-2022 del BCH +2\|La Gaceta 36149]] del 2023-02-07 |
 | Páginas | A. 3 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

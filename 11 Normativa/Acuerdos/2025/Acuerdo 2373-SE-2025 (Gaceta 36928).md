@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2373-SE-2025"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36928
 gaceta_fecha: "2025-08-28"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36928 (2025-08-28)|La Gaceta 36928]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36928 (2025-08-28) - Contratación Directa, Plan contra el Crimen +1|La Gaceta 36928]]"
 paginas: "A. 5 - 12"
 sumario: "Acuerdo No. 2373-SE-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250828-36928/download"
@@ -21,7 +21,7 @@ huella: "d2d898d0ea9c11c6"
 | Tipo de acto | Acuerdo |
 | Número | 2373-SE-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36928 (2025-08-28)\|La Gaceta 36928]] del 2025-08-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36928 (2025-08-28) - Contratación Directa, Plan contra el Crimen +1\|La Gaceta 36928]] del 2025-08-28 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 2373-SE-2025 |
 

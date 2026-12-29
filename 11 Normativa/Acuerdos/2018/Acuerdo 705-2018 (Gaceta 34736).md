@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NUMERO 705-2018"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34736
 gaceta_fecha: "2018-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04)|La Gaceta 34736]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04) - Reglamento Almacenes Generales de Depósito +6|La Gaceta 34736]]"
 paginas: "A. 21 - 22"
 sumario: "Acuerdo No. 552-2018, Acuerdo Ejecutivo Número 705-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180904-34736/download"
@@ -21,7 +21,7 @@ huella: "7cc5510185be8cc5"
 | Tipo de acto | Acuerdo |
 | Número | 705-2018 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04)\|La Gaceta 34736]] del 2018-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04) - Reglamento Almacenes Generales de Depósito +6\|La Gaceta 34736]] del 2018-09-04 |
 | Páginas | A. 21 - 22 |
 | Según el sumario de La Gaceta | Acuerdo No. 552-2018, Acuerdo Ejecutivo Número 705-2018 |
 

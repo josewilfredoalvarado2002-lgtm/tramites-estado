@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 49-2012"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32836
 gaceta_fecha: "2012-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32836 (2012-06-02)|La Gaceta 32836]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32836 (2012-06-02) - Convenio 102 de Seguridad Social +3|La Gaceta 32836]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdos Nos.: 198-A-2012, 48-2012, 49-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120602-32836/download"
@@ -21,7 +21,7 @@ huella: "202c73994307ab53"
 | Tipo de acto | Acuerdo |
 | Número | 49-2012 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32836 (2012-06-02)\|La Gaceta 32836]] del 2012-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32836 (2012-06-02) - Convenio 102 de Seguridad Social +3\|La Gaceta 32836]] del 2012-06-02 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 198-A-2012, 48-2012, 49-2012. |
 

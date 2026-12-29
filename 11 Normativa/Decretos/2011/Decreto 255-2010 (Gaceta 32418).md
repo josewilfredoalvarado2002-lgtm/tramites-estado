@@ -6,7 +6,7 @@ titulo: "DECRETO No. 255-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32418
 gaceta_fecha: "2011-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32418 (2011-01-17)|La Gaceta 32418]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32418 (2011-01-17) - Comisión de Justicia Penal +2|La Gaceta 32418]]"
 paginas: "A. 4"
 sumario: "Decretos Nos.: 248-2010, 251-2010 y 255-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110117-32418/download"
@@ -21,7 +21,7 @@ huella: "fad3433507dfd754"
 | Tipo de acto | Decreto |
 | Número | 255-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32418 (2011-01-17)\|La Gaceta 32418]] del 2011-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32418 (2011-01-17) - Comisión de Justicia Penal +2\|La Gaceta 32418]] del 2011-01-17 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 248-2010, 251-2010 y 255-2010. |
 

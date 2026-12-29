@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos IDECOAS-No. 009-2017 y 011-201
 emisor: "INSTITUTO DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO (IDECOAS)"
 gaceta_numero: 34346
 gaceta_fecha: "2017-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34346 (2017-05-24)|La Gaceta 34346]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34346 (2017-05-24) - Vehículos asignados al FHIS|La Gaceta 34346]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos IDECOAS-No. 009-2017 y 011-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170524-34346/download"
@@ -21,7 +21,7 @@ huella: "198fe40823ea774a"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO (IDECOAS) |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34346 (2017-05-24)\|La Gaceta 34346]] del 2017-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34346 (2017-05-24) - Vehículos asignados al FHIS\|La Gaceta 34346]] del 2017-05-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos IDECOAS-No. 009-2017 y 011-2017 |
 

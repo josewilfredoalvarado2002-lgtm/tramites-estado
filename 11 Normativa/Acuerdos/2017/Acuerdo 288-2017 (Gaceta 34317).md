@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 288-2017"
 emisor: "Secretaría de Salud"
 gaceta_numero: 34317
 gaceta_fecha: "2017-04-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34317 (2017-04-19)|La Gaceta 34317]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34317 (2017-04-19) - Rectificación Acuerdo 5478 de Salud +2|La Gaceta 34317]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 287-2017, 288-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170419-34317/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 288-2017 |
 | Emisor | Secretaría de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34317 (2017-04-19)\|La Gaceta 34317]] del 2017-04-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34317 (2017-04-19) - Rectificación Acuerdo 5478 de Salud +2\|La Gaceta 34317]] del 2017-04-19 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 287-2017, 288-2017 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-048-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33324
 gaceta_fecha: "2014-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33324 (2014-01-09)|La Gaceta 33324]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33324 (2014-01-09) - Fideicomiso para Islas de la Bahía +1|La Gaceta 33324]]"
 paginas: "A. 1 - 13"
 sumario: "Decreto Ejecutivo Número PCM-048-2013. Decreto Ejecutivo Número 006-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140109-33324/download"
@@ -21,7 +21,7 @@ huella: "16a5fb318354d5e4"
 | Tipo de acto | Decreto |
 | Número | PCM-048-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33324 (2014-01-09)\|La Gaceta 33324]] del 2014-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33324 (2014-01-09) - Fideicomiso para Islas de la Bahía +1\|La Gaceta 33324]] del 2014-01-09 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-048-2013. Decreto Ejecutivo Número 006-2012. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 106-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34201
 gaceta_fecha: "2016-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34201 (2016-12-01)|La Gaceta 34201]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34201 (2016-12-01) - Reforma Ley del Ministerio Público +2|La Gaceta 34201]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos. 106-2016, 111-2016 y 72-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161201-34201/download"
@@ -21,7 +21,7 @@ huella: "1b5e49d9bd8aa927"
 | Tipo de acto | Decreto |
 | Número | 106-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34201 (2016-12-01)\|La Gaceta 34201]] del 2016-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34201 (2016-12-01) - Reforma Ley del Ministerio Público +2\|La Gaceta 34201]] del 2016-12-01 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 106-2016, 111-2016 y 72-2016. |
 

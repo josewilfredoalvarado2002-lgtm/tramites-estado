@@ -6,7 +6,7 @@ titulo: "DECRETO No. 168-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37272
 gaceta_fecha: "2026-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37272 (2026-10-17)|La Gaceta 37272]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37272 (2026-10-17) - Contratos de canchas CONDEPOR|La Gaceta 37272]]"
 paginas: "A. 1 - 1152"
 sumario: "Decreto No. 168-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261017-37272/download"
@@ -21,7 +21,7 @@ huella: "7c87dad66db67bbb"
 | Tipo de acto | Decreto |
 | Número | 168-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37272 (2026-10-17)\|La Gaceta 37272]] del 2026-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37272 (2026-10-17) - Contratos de canchas CONDEPOR\|La Gaceta 37272]] del 2026-10-17 |
 | Páginas | A. 1 - 1152 |
 | Según el sumario de La Gaceta | Decreto No. 168-2026 |
 

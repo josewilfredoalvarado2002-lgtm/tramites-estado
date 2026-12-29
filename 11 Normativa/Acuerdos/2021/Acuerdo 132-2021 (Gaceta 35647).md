@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 132-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35647
 gaceta_fecha: "2021-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05)|La Gaceta 35647]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05) - Ley Rutas Aéreas de Bajo Costo +12|La Gaceta 35647]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdos Ministeriales Nos. 130-2021, 131-2021, 132-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210705-35647/download"
@@ -21,7 +21,7 @@ huella: "59f3414df761fca0"
 | Tipo de acto | Acuerdo |
 | Número | 132-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05)\|La Gaceta 35647]] del 2021-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05) - Ley Rutas Aéreas de Bajo Costo +12\|La Gaceta 35647]] del 2021-07-05 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 130-2021, 131-2021, 132-2021 |
 

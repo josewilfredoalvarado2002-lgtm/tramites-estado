@@ -6,7 +6,7 @@ titulo: "DECRETO No. 85-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 35750
 gaceta_fecha: "2021-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35750 (2021-10-19)|La Gaceta 35750]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35750 (2021-10-19) - Ley de Descentralización del Estado +1|La Gaceta 35750]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto No. 85-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211019-35750/download"
@@ -21,7 +21,7 @@ huella: "ec218bab78212858"
 | Tipo de acto | Decreto |
 | Número | 85-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35750 (2021-10-19)\|La Gaceta 35750]] del 2021-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35750 (2021-10-19) - Ley de Descentralización del Estado +1\|La Gaceta 35750]] del 2021-10-19 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 85-2016 |
 

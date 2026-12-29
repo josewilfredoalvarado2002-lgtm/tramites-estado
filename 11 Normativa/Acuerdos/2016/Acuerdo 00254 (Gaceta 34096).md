@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 00254"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 34096
 gaceta_fecha: "2016-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34096 (2016-07-27)|La Gaceta 34096]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34096 (2016-07-27) - Reforma Ley Alianza Público-Privada +4|La Gaceta 34096]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo No. 00254"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160727-34096/download"
@@ -21,7 +21,7 @@ huella: "c315613e383061df"
 | Tipo de acto | Acuerdo |
 | Número | 00254 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34096 (2016-07-27)\|La Gaceta 34096]] del 2016-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34096 (2016-07-27) - Reforma Ley Alianza Público-Privada +4\|La Gaceta 34096]] del 2016-07-27 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 00254 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 373"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34131
 gaceta_fecha: "2016-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34131 (2016-09-06)|La Gaceta 34131]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34131 (2016-09-06) - Reglamento de Ayudas Económicas de SEFIN|La Gaceta 34131]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 373"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160906-34131/download"
@@ -21,7 +21,7 @@ huella: "e6c563f738e44d1c"
 | Tipo de acto | Acuerdo |
 | Número | 373 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34131 (2016-09-06)\|La Gaceta 34131]] del 2016-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34131 (2016-09-06) - Reglamento de Ayudas Económicas de SEFIN\|La Gaceta 34131]] del 2016-09-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 373 |
 

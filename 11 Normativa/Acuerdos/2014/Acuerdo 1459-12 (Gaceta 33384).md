@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1459-12"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33384
 gaceta_fecha: "2014-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33384 (2014-03-20)|La Gaceta 33384]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33384 (2014-03-20) - Addendum al Convenio de granos básicos +4|La Gaceta 33384]]"
 paginas: "A. 11 - 16"
 sumario: "Acuerdos Nos.: 355-2013, 399-13, 430-13, A-900-13 y 1459-12."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140320-33384/download"
@@ -21,7 +21,7 @@ huella: "f1f34d8790aef10c"
 | Tipo de acto | Acuerdo |
 | Número | 1459-12 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33384 (2014-03-20)\|La Gaceta 33384]] del 2014-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33384 (2014-03-20) - Addendum al Convenio de granos básicos +4\|La Gaceta 33384]] del 2014-03-20 |
 | Páginas | A. 11 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 355-2013, 399-13, 430-13, A-900-13 y 1459-12. |
 

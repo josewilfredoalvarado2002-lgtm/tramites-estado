@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34651
 gaceta_fecha: "2018-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34651 (2018-05-28)|La Gaceta 34651]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34651 (2018-05-28) - Reforma Decreto PCM-031-2016, Ciudad Mujer +1|La Gaceta 34651]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180528-34651/download"
@@ -21,7 +21,7 @@ huella: "f1b4c555c33f7375"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34651 (2018-05-28)\|La Gaceta 34651]] del 2018-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34651 (2018-05-28) - Reforma Decreto PCM-031-2016, Ciudad Mujer +1\|La Gaceta 34651]] del 2018-05-28 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 167-GA-2021"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 35704
 gaceta_fecha: "2021-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35704 (2021-08-31)|La Gaceta 35704]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35704 (2021-08-31) - Reglamento Ley Rutas Aéreas de Bajo Costo +2|La Gaceta 35704]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo No. 167-GA-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210831-35704/download"
@@ -21,7 +21,7 @@ huella: "709759f8ce6b2ba9"
 | Tipo de acto | Acuerdo |
 | Número | 167-GA-2021 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35704 (2021-08-31)\|La Gaceta 35704]] del 2021-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35704 (2021-08-31) - Reglamento Ley Rutas Aéreas de Bajo Costo +2\|La Gaceta 35704]] del 2021-08-31 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 167-GA-2021 |
 

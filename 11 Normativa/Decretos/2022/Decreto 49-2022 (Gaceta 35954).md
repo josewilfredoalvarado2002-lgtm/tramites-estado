@@ -6,7 +6,7 @@ titulo: "DECRETO No. 49-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35954
 gaceta_fecha: "2022-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35954 (2022-06-20)|La Gaceta 35954]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35954 (2022-06-20) - Contrato de Mejoramiento de Barrios|La Gaceta 35954]]"
 paginas: "A. 1 - 92"
 sumario: "Decreto No. 49-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220620-35954/download"
@@ -21,7 +21,7 @@ huella: "67268941fa5a6540"
 | Tipo de acto | Decreto |
 | Número | 49-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35954 (2022-06-20)\|La Gaceta 35954]] del 2022-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35954 (2022-06-20) - Contrato de Mejoramiento de Barrios\|La Gaceta 35954]] del 2022-06-20 |
 | Páginas | A. 1 - 92 |
 | Según el sumario de La Gaceta | Decreto No. 49-2022 |
 

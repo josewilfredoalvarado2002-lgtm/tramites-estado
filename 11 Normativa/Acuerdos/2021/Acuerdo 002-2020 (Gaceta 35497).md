@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 002-2020"
 emisor: "Presidencia de la República"
 gaceta_numero: 35497
 gaceta_fecha: "2021-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35497 (2021-01-25)|La Gaceta 35497]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35497 (2021-01-25) - Reglamento de Obras contra Inundaciones +1|La Gaceta 35497]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo Ejecutivo No. 002-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210125-35497/download"
@@ -21,7 +21,7 @@ huella: "3662340387423278"
 | Tipo de acto | Acuerdo |
 | Número | 002-2020 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35497 (2021-01-25)\|La Gaceta 35497]] del 2021-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35497 (2021-01-25) - Reglamento de Obras contra Inundaciones +1\|La Gaceta 35497]] del 2021-01-25 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 002-2020 |
 

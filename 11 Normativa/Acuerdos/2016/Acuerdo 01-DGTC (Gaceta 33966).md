@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No.01-DGTC"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 33966
 gaceta_fecha: "2016-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33966 (2016-02-22)|La Gaceta 33966]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33966 (2016-02-22) - Acuerdo con UNICEF, familiares dependientes +3|La Gaceta 33966]]"
 paginas: "A. 3 - 10"
 sumario: "Acuerdos EjecutivosNo. 01-DGTC, 05-DGTC."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160222-33966/download"
@@ -21,7 +21,7 @@ huella: "36300851c67bd150"
 | Tipo de acto | Acuerdo |
 | Número | 01-DGTC |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33966 (2016-02-22)\|La Gaceta 33966]] del 2016-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33966 (2016-02-22) - Acuerdo con UNICEF, familiares dependientes +3\|La Gaceta 33966]] del 2016-02-22 |
 | Páginas | A. 3 - 10 |
 | Según el sumario de La Gaceta | Acuerdos EjecutivosNo. 01-DGTC, 05-DGTC. |
 

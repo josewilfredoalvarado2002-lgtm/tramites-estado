@@ -6,7 +6,7 @@ titulo: "DECRETO No. 148-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32641
 gaceta_fecha: "2011-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32641 (2011-10-11)|La Gaceta 32641]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32641 (2011-10-11) - Interpretación Ley de Zona Libre Turística +5|La Gaceta 32641]]"
 paginas: "A. 6 - 8"
 sumario: "Decretos Nos.: 75-2011, 133-2011, 141-2011, 159-2011, 163-2011 y 148-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111011-32641/download"
@@ -21,7 +21,7 @@ huella: "aef8624f51433614"
 | Tipo de acto | Decreto |
 | Número | 148-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32641 (2011-10-11)\|La Gaceta 32641]] del 2011-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32641 (2011-10-11) - Interpretación Ley de Zona Libre Turística +5\|La Gaceta 32641]] del 2011-10-11 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos.: 75-2011, 133-2011, 141-2011, 159-2011, 163-2011 y 148-2011. |
 

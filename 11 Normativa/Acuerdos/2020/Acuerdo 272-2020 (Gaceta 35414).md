@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 272-2020"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 35414
 gaceta_fecha: "2020-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35414 (2020-10-30)|La Gaceta 35414]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35414 (2020-10-30) - Resolución de la Unión Aduanera 79-2020 +1|La Gaceta 35414]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo Ministerial No. 214-2020; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF: Acuerdo No. 272-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201030-35414/download"
@@ -21,7 +21,7 @@ huella: "b1c350cc2005e821"
 | Tipo de acto | Acuerdo |
 | Número | 272-2020 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35414 (2020-10-30)\|La Gaceta 35414]] del 2020-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35414 (2020-10-30) - Resolución de la Unión Aduanera 79-2020 +1\|La Gaceta 35414]] del 2020-10-30 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 214-2020; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF: Acuerdo No. 272-2020 |
 

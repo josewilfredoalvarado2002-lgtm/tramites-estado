@@ -6,7 +6,7 @@ titulo: "ACUERDO N. STSS-002-2018"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34593
 gaceta_fecha: "2018-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34593 (2018-03-15)|La Gaceta 34593]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34593 (2018-03-15) - Derogación de delegación +3|La Gaceta 34593]]"
 paginas: "A. 2"
 sumario: "Acuerdo No. STSS-002-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180315-34593/download"
@@ -21,7 +21,7 @@ huella: "0cb4b44179aa1eef"
 | Tipo de acto | Acuerdo |
 | Número | STSS-002-2018 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34593 (2018-03-15)\|La Gaceta 34593]] del 2018-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34593 (2018-03-15) - Derogación de delegación +3\|La Gaceta 34593]] del 2018-03-15 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-002-2018 |
 

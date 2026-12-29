@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 148-2017"
 emisor: "SECRETARIA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERIA"
 gaceta_numero: 34338
 gaceta_fecha: "2017-05-15"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34338 (2017-05-15)|La Gaceta 34338]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34338 (2017-05-15) - Arrendamiento de playones, SAG 77-2017|La Gaceta 34338]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 148-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170515-34338/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 148-2017 |
 | Emisor | SECRETARIA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERIA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34338 (2017-05-15)\|La Gaceta 34338]] del 2017-05-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34338 (2017-05-15) - Arrendamiento de playones, SAG 77-2017\|La Gaceta 34338]] del 2017-05-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 148-2017 |
 

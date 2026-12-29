@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 032-I-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 34934
 gaceta_fecha: "2019-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34934 (2019-05-03)|La Gaceta 34934]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34934 (2019-05-03) - Contratos de emergencia (4)|La Gaceta 34934]]"
 paginas: "A. 7 - 12"
 sumario: "Acuerdos Nos. 032-H-2019, 032-I-2019, 032-J-2019, 032-K-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190503-34934/download"
@@ -21,7 +21,7 @@ huella: "ae565653f88a0ef0"
 | Tipo de acto | Acuerdo |
 | Número | 032-I-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34934 (2019-05-03)\|La Gaceta 34934]] del 2019-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34934 (2019-05-03) - Contratos de emergencia (4)\|La Gaceta 34934]] del 2019-05-03 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 032-H-2019, 032-I-2019, 032-J-2019, 032-K-2019 |
 

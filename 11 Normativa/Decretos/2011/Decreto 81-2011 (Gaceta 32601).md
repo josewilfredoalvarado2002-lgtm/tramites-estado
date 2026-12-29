@@ -6,7 +6,7 @@ titulo: "DECRETO No. 81-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32601
 gaceta_fecha: "2011-08-23"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32601 (2011-08-23)|La Gaceta 32601]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32601 (2011-08-23) - Estatuto Regiones Especiales de Desarrollo +1|La Gaceta 32601]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 81-2011 y 123-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110823-32601/download"
@@ -21,7 +21,7 @@ huella: "9416e0cfe45a2b72"
 | Tipo de acto | Decreto |
 | Número | 81-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32601 (2011-08-23)\|La Gaceta 32601]] del 2011-08-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32601 (2011-08-23) - Estatuto Regiones Especiales de Desarrollo +1\|La Gaceta 32601]] del 2011-08-23 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 81-2011 y 123-2011 |
 

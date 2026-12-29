@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 18-B-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32583
 gaceta_fecha: "2011-08-02"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32583 (2011-08-02)|La Gaceta 32583]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32583 (2011-08-02) - Rectificación de nombramiento +3|La Gaceta 32583]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos.: 18-B-2011, 38-2011, 2011-2011, 2012-2011. (014-2010 y GDO-110-2010 “B-36”)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110802-32583/download"
@@ -21,7 +21,7 @@ huella: "abe4e56f54dfd870"
 | Tipo de acto | Acuerdo |
 | Número | 18-B-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32583 (2011-08-02)\|La Gaceta 32583]] del 2011-08-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32583 (2011-08-02) - Rectificación de nombramiento +3\|La Gaceta 32583]] del 2011-08-02 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 18-B-2011, 38-2011, 2011-2011, 2012-2011. (014-2010 y GDO-110-2010 “B-36”). |
 

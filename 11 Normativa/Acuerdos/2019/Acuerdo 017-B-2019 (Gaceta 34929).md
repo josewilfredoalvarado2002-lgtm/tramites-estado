@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 017-B-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 34929
 gaceta_fecha: "2019-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34929 (2019-04-26)|La Gaceta 34929]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34929 (2019-04-26) - Gastos de representación 2019 +9|La Gaceta 34929]]"
 paginas: "A. 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190426-34929/download"
@@ -21,7 +21,7 @@ huella: "25c2998af8c906a2"
 | Tipo de acto | Acuerdo |
 | Número | 017-B-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34929 (2019-04-26)\|La Gaceta 34929]] del 2019-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34929 (2019-04-26) - Gastos de representación 2019 +9\|La Gaceta 34929]] del 2019-04-26 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

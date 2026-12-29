@@ -6,7 +6,7 @@ titulo: "DECRETO No. 268-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33526
 gaceta_fecha: "2014-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33526 (2014-09-08)|La Gaceta 33526]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33526 (2014-09-08) - Acuerdo de Agencia Banco Mellon|La Gaceta 33526]]"
 paginas: "A. 1 - 76"
 sumario: "Decreto No. 268-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140908-33526/download"
@@ -21,7 +21,7 @@ huella: "6548d8b587e3c56c"
 | Tipo de acto | Decreto |
 | Número | 268-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33526 (2014-09-08)\|La Gaceta 33526]] del 2014-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33526 (2014-09-08) - Acuerdo de Agencia Banco Mellon\|La Gaceta 33526]] del 2014-09-08 |
 | Páginas | A. 1 - 76 |
 | Según el sumario de La Gaceta | Decreto No. 268-2013. |
 

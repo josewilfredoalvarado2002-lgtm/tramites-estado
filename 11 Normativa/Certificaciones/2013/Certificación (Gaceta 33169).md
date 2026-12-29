@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33169
 gaceta_fecha: "2013-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06)|La Gaceta 33169]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06) - Reglamento Condecoraciones de Bomberos +4|La Gaceta 33169]]"
 paginas: "A. 37 - 40"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130706-33169/download"
@@ -21,7 +21,7 @@ huella: "7679bd87a4c3d58f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06)\|La Gaceta 33169]] del 2013-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06) - Reglamento Condecoraciones de Bomberos +4\|La Gaceta 33169]] del 2013-07-06 |
 | Páginas | A. 37 - 40 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

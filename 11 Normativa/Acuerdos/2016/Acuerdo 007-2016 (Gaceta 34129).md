@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 007-2016"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 34129
 gaceta_fecha: "2016-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34129 (2016-09-03)|La Gaceta 34129]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34129 (2016-09-03) - Reglamento Evaluación Física Policial|La Gaceta 34129]]"
 paginas: "A. 1 - 40"
 sumario: "Acuerdo Ejecutivo No. 007-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160903-34129/download"
@@ -21,7 +21,7 @@ huella: "ff8ca59cac58c241"
 | Tipo de acto | Acuerdo |
 | Número | 007-2016 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34129 (2016-09-03)\|La Gaceta 34129]] del 2016-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34129 (2016-09-03) - Reglamento Evaluación Física Policial\|La Gaceta 34129]] del 2016-09-03 |
 | Páginas | A. 1 - 40 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 007-2016 |
 

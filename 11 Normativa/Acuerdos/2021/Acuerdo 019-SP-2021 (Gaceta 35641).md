@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 019-SP-2021"
 emisor: "Presidencia"
 gaceta_numero: 35641
 gaceta_fecha: "2021-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35641 (2021-06-28)|La Gaceta 35641]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35641 (2021-06-28) - Partida presupuestaria de la Presidencia +2|La Gaceta 35641]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos números 018-SP-2021, 019-SP-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210628-35641/download"
@@ -21,7 +21,7 @@ huella: "87fbb6c6161975d0"
 | Tipo de acto | Acuerdo |
 | Número | 019-SP-2021 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35641 (2021-06-28)\|La Gaceta 35641]] del 2021-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35641 (2021-06-28) - Partida presupuestaria de la Presidencia +2\|La Gaceta 35641]] del 2021-06-28 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos números 018-SP-2021, 019-SP-2021 |
 

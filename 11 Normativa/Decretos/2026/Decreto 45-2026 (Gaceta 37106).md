@@ -6,7 +6,7 @@ titulo: "DECRETO No. 45-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37106
 gaceta_fecha: "2026-03-28"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37106 (2026-03-28)|La Gaceta 37106]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37106 (2026-03-28) - Ley de Empleo a Tiempo Parcial +5|La Gaceta 37106]]"
 paginas: "A. 15 - 31"
 sumario: "Decretos Nos. 38-2026, 39-2026, 40-2026, 45-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260328-37106/download"
@@ -21,7 +21,7 @@ huella: "686d633043019db8"
 | Tipo de acto | Decreto |
 | Número | 45-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37106 (2026-03-28)\|La Gaceta 37106]] del 2026-03-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37106 (2026-03-28) - Ley de Empleo a Tiempo Parcial +5\|La Gaceta 37106]] del 2026-03-28 |
 | Páginas | A. 15 - 31 |
 | Según el sumario de La Gaceta | Decretos Nos. 38-2026, 39-2026, 40-2026, 45-2026 |
 

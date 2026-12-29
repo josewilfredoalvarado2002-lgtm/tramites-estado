@@ -6,7 +6,7 @@ titulo: "DECRETO No. 97-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34066
 gaceta_fecha: "2016-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34066 (2016-06-22)|La Gaceta 34066]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34066 (2016-06-22) - Convenio Responsabilidad Parental|La Gaceta 34066]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 97-2015,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160622-34066/download"
@@ -21,7 +21,7 @@ huella: "9a6caf83de0193b5"
 | Tipo de acto | Decreto |
 | Número | 97-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34066 (2016-06-22)\|La Gaceta 34066]] del 2016-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34066 (2016-06-22) - Convenio Responsabilidad Parental\|La Gaceta 34066]] del 2016-06-22 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 97-2015, |
 

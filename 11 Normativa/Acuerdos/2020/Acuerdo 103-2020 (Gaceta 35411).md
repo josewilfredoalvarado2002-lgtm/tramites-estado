@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 103-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35411
 gaceta_fecha: "2020-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35411 (2020-10-27)|La Gaceta 35411]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35411 (2020-10-27) - Nombramiento en Coordinación de Gobierno +11|La Gaceta 35411]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 96-2020, 102-2020, 103-2020, 111-2020, 112-2020, 113-2020, 114-2020, 115-2020, 116-2020; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF: Acuerdos Nos. 256-2020, 258-2020, 271-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201027-35411/download"
@@ -21,7 +21,7 @@ huella: "31ba50ddd2d09bc9"
 | Tipo de acto | Acuerdo |
 | Número | 103-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35411 (2020-10-27)\|La Gaceta 35411]] del 2020-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35411 (2020-10-27) - Nombramiento en Coordinación de Gobierno +11\|La Gaceta 35411]] del 2020-10-27 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 96-2020, 102-2020, 103-2020, 111-2020, 112-2020, 113-2020, 114-2020, 115-2020, 116-2020; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF: Acuerdos Nos. 256-2020, 258-2020, 271-2020 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-063-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32628
 gaceta_fecha: "2011-09-24"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32628 (2011-09-24)|La Gaceta 32628]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32628 (2011-09-24) - Intervención del IHNFA +6|La Gaceta 32628]]"
 paginas: "A. 14 - 16"
 sumario: "Decreto Ejecutivo Número PCM-063-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110924-32628/download"
@@ -21,7 +21,7 @@ huella: "7c4efd041f621cea"
 | Tipo de acto | Decreto |
 | Número | PCM-063-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32628 (2011-09-24)\|La Gaceta 32628]] del 2011-09-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32628 (2011-09-24) - Intervención del IHNFA +6\|La Gaceta 32628]] del 2011-09-24 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-063-2011. |
 

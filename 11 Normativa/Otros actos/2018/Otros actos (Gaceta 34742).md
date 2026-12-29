@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34742
 gaceta_fecha: "2018-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34742 (2018-09-11)|La Gaceta 34742]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34742 (2018-09-11) - Manual de Selección de Proyectos, SEDIS +2|La Gaceta 34742]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180911-34742/download"
@@ -21,7 +21,7 @@ huella: "46ca08b01b343865"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34742 (2018-09-11)\|La Gaceta 34742]] del 2018-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34742 (2018-09-11) - Manual de Selección de Proyectos, SEDIS +2\|La Gaceta 34742]] del 2018-09-11 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

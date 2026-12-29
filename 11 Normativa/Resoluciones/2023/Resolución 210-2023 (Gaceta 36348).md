@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 210-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36348
 gaceta_fecha: "2023-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36348 (2023-10-02)|La Gaceta 36348]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36348 (2023-10-02) - Personalidad jurídica agua Hacienda Vieja|La Gaceta 36348]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Número No. 210-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231002-36348/download"
@@ -21,7 +21,7 @@ huella: "2533704efb710e66"
 | Tipo de acto | Resolución |
 | Número | 210-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36348 (2023-10-02)\|La Gaceta 36348]] del 2023-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36348 (2023-10-02) - Personalidad jurídica agua Hacienda Vieja\|La Gaceta 36348]] del 2023-10-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Número No. 210-2023 |
 

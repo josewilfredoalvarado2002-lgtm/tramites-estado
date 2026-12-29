@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 61-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32777
 gaceta_fecha: "2012-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32777 (2012-03-20)|La Gaceta 32777]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32777 (2012-03-20) - Cambio de horario del INA +4|La Gaceta 32777]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 61-2012 y 2636-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120320-32777/download"
@@ -21,7 +21,7 @@ huella: "41e0c8d91b2630e4"
 | Tipo de acto | Acuerdo |
 | Número | 61-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32777 (2012-03-20)\|La Gaceta 32777]] del 2012-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32777 (2012-03-20) - Cambio de horario del INA +4\|La Gaceta 32777]] del 2012-03-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 61-2012 y 2636-2011. |
 

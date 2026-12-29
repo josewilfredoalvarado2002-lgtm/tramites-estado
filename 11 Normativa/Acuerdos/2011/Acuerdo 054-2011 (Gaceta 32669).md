@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 054-2011"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 32669
 gaceta_fecha: "2011-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32669 (2011-11-15)|La Gaceta 32669]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32669 (2011-11-15) - Reglamento de Servicio Médico Hospitalario|La Gaceta 32669]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 054-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111115-32669/download"
@@ -21,7 +21,7 @@ huella: "be30f8eb2db6e0db"
 | Tipo de acto | Acuerdo |
 | Número | 054-2011 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32669 (2011-11-15)\|La Gaceta 32669]] del 2011-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32669 (2011-11-15) - Reglamento de Servicio Médico Hospitalario\|La Gaceta 32669]] del 2011-11-15 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 054-2011. |
 

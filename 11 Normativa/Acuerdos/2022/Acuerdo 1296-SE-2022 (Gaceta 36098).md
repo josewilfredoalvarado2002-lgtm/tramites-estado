@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 1296-SE-2022"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36098
 gaceta_fecha: "2022-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36098 (2022-12-09)|La Gaceta 36098]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36098 (2022-12-09) - Derogación Acuerdo 40867-SE-2011 +1|La Gaceta 36098]]"
 paginas: "A. 1 - 19"
 sumario: "Acuerdo Ministerial No. 1296-SE-2022, Acuerdo No. 1905-SE-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221209-36098/download"
@@ -21,7 +21,7 @@ huella: "5a60a1b0ea85f194"
 | Tipo de acto | Acuerdo |
 | Número | 1296-SE-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36098 (2022-12-09)\|La Gaceta 36098]] del 2022-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36098 (2022-12-09) - Derogación Acuerdo 40867-SE-2011 +1\|La Gaceta 36098]] del 2022-12-09 |
 | Páginas | A. 1 - 19 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 1296-SE-2022, Acuerdo No. 1905-SE-2022 |
 

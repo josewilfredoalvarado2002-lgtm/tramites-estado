@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 033-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36480
 gaceta_fecha: "2024-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36480 (2024-03-08)|La Gaceta 36480]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36480 (2024-03-08) - Resolución de integración centroamericana +1|La Gaceta 36480]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 033-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240308-36480/download"
@@ -21,7 +21,7 @@ huella: "19bbdf84003c0681"
 | Tipo de acto | Acuerdo |
 | Número | 033-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36480 (2024-03-08)\|La Gaceta 36480]] del 2024-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36480 (2024-03-08) - Resolución de integración centroamericana +1\|La Gaceta 36480]] del 2024-03-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 033-2024 |
 

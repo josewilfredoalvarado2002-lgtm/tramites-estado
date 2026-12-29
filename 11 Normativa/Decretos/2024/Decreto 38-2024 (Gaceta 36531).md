@@ -6,7 +6,7 @@ titulo: "DECRETO No. 38-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36531
 gaceta_fecha: "2024-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36531 (2024-05-11)|La Gaceta 36531]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36531 (2024-05-11) - Adenda 6 de supervisión, Patuca III +2|La Gaceta 36531]]"
 paginas: "A. 1 - 37"
 sumario: "Decreto No. 38-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240511-36531/download"
@@ -21,7 +21,7 @@ huella: "40a6aefcffd575b9"
 | Tipo de acto | Decreto |
 | Número | 38-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36531 (2024-05-11)\|La Gaceta 36531]] del 2024-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36531 (2024-05-11) - Adenda 6 de supervisión, Patuca III +2\|La Gaceta 36531]] del 2024-05-11 |
 | Páginas | A. 1 - 37 |
 | Según el sumario de La Gaceta | Decreto No. 38-2024 |
 

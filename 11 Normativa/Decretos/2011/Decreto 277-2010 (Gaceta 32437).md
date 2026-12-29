@@ -6,7 +6,7 @@ titulo: "DECRETO No. 277-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32437
 gaceta_fecha: "2011-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32437 (2011-02-08)|La Gaceta 32437]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32437 (2011-02-08) - Reforma Decreto 39-2010, arancel vehículos +4|La Gaceta 32437]]"
 paginas: "A. 4 - 5"
 sumario: "Decretos Nos.: 268-2010, 272-2010 y 277-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110208-32437/download"
@@ -21,7 +21,7 @@ huella: "d4f26ac28415b2e5"
 | Tipo de acto | Decreto |
 | Número | 277-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32437 (2011-02-08)\|La Gaceta 32437]] del 2011-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32437 (2011-02-08) - Reforma Decreto 39-2010, arancel vehículos +4\|La Gaceta 32437]] del 2011-02-08 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos.: 268-2010, 272-2010 y 277-2010. |
 

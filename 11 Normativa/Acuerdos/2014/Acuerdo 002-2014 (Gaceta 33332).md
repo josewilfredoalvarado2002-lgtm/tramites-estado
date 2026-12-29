@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-2014"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 33332
 gaceta_fecha: "2014-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33332 (2014-01-18)|La Gaceta 33332]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33332 (2014-01-18) - Tabla de costos armonizada|La Gaceta 33332]]"
 paginas: "A. 1 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140118-33332/download"
@@ -21,7 +21,7 @@ huella: "42fcc54ff23fd456"
 | Tipo de acto | Acuerdo |
 | Número | 002-2014 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33332 (2014-01-18)\|La Gaceta 33332]] del 2014-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33332 (2014-01-18) - Tabla de costos armonizada\|La Gaceta 33332]] del 2014-01-18 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

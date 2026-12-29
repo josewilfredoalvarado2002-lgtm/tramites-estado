@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 08-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36014
 gaceta_fecha: "2022-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36014 (2022-08-29)|La Gaceta 36014]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36014 (2022-08-29) - Prórroga Comisión Interventora INPREMA +1|La Gaceta 36014]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo número 08-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220829-36014/download"
@@ -21,7 +21,7 @@ huella: "af3407fe208ef169"
 | Tipo de acto | Decreto |
 | Número | 08-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36014 (2022-08-29)\|La Gaceta 36014]] del 2022-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36014 (2022-08-29) - Prórroga Comisión Interventora INPREMA +1\|La Gaceta 36014]] del 2022-08-29 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número 08-2022 |
 

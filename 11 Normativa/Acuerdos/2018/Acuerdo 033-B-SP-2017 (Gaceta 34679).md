@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 033-B-SP-2017"
 emisor: "Presidencia de la República"
 gaceta_numero: 34679
 gaceta_fecha: "2018-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29)|La Gaceta 34679]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29) - Gabinete de Simplificación Administrativa +3|La Gaceta 34679]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo Ejecutivo número 033-B-SP-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180629-34679/download"
@@ -21,7 +21,7 @@ huella: "f7f5a400c6a22c81"
 | Tipo de acto | Acuerdo |
 | Número | 033-B-SP-2017 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29)\|La Gaceta 34679]] del 2018-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29) - Gabinete de Simplificación Administrativa +3\|La Gaceta 34679]] del 2018-06-29 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 033-B-SP-2017 |
 

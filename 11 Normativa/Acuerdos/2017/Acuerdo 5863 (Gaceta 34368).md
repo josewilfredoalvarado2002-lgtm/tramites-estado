@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 5863"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 34368
 gaceta_fecha: "2017-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19)|La Gaceta 34368]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19) - Reglamento de Ayudas Económicas de SEFIN +5|La Gaceta 34368]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo No. 5862 y 5863"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170619-34368/download"
@@ -21,7 +21,7 @@ huella: "97b3bfca4d3c338a"
 | Tipo de acto | Acuerdo |
 | Número | 5863 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19)\|La Gaceta 34368]] del 2017-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19) - Reglamento de Ayudas Económicas de SEFIN +5\|La Gaceta 34368]] del 2017-06-19 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 5862 y 5863 |
 

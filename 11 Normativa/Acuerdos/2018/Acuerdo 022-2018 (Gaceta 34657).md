@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 022-2018"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS YVIDA SILVESTRE"
 gaceta_numero: 34657
 gaceta_fecha: "2018-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04)|La Gaceta 34657]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04) - Reforma Ley de Tarjetas de Crédito +3|La Gaceta 34657]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 022-2018, 024-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180604-34657/download"
@@ -21,7 +21,7 @@ huella: "ba2364da12f24c32"
 | Tipo de acto | Acuerdo |
 | Número | 022-2018 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS YVIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04)\|La Gaceta 34657]] del 2018-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04) - Reforma Ley de Tarjetas de Crédito +3\|La Gaceta 34657]] del 2018-06-04 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 022-2018, 024-2018 |
 

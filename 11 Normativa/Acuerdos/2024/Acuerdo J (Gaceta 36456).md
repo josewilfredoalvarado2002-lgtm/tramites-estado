@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. J.D. 001-16-11-2023"
 emisor: "CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS CONSUCOOP"
 gaceta_numero: 36456
 gaceta_fecha: "2024-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36456 (2024-02-09)|La Gaceta 36456]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36456 (2024-02-09) - Normas de Auditores Externos, Cooperativas|La Gaceta 36456]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo No. J.D. 001-16-11-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240209-36456/download"
@@ -21,7 +21,7 @@ huella: "94d2e406e4e1e8be"
 | Tipo de acto | Acuerdo |
 | Número | J |
 | Emisor | CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS CONSUCOOP |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36456 (2024-02-09)\|La Gaceta 36456]] del 2024-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36456 (2024-02-09) - Normas de Auditores Externos, Cooperativas\|La Gaceta 36456]] del 2024-02-09 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. J.D. 001-16-11-2023 |
 

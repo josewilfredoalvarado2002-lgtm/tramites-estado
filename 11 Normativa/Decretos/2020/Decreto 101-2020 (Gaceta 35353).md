@@ -6,7 +6,7 @@ titulo: "DECRETO No. 101-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35353
 gaceta_fecha: "2020-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35353 (2020-08-25)|La Gaceta 35353]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35353 (2020-08-25) - Reforma Ley del BANHPROVI +6|La Gaceta 35353]]"
 paginas: "A. 7 - 15"
 sumario: "Decretos Nos. 2-2020, 99-2020, 101-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200825-35353/download"
@@ -21,7 +21,7 @@ huella: "3f8d6f75815d9025"
 | Tipo de acto | Decreto |
 | Número | 101-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35353 (2020-08-25)\|La Gaceta 35353]] del 2020-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35353 (2020-08-25) - Reforma Ley del BANHPROVI +6\|La Gaceta 35353]] del 2020-08-25 |
 | Páginas | A. 7 - 15 |
 | Según el sumario de La Gaceta | Decretos Nos. 2-2020, 99-2020, 101-2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 004-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT)"
 gaceta_numero: 36241
 gaceta_fecha: "2023-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36241 (2023-05-30)|La Gaceta 36241]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36241 (2023-05-30) - Unidad de Equidad de Género de la SIT|La Gaceta 36241]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial No. 004-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230530-36241/download"
@@ -21,7 +21,7 @@ huella: "e43a7f4ef061f446"
 | Tipo de acto | Acuerdo |
 | Número | 004-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36241 (2023-05-30)\|La Gaceta 36241]] del 2023-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36241 (2023-05-30) - Unidad de Equidad de Género de la SIT\|La Gaceta 36241]] del 2023-05-30 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 004-2023 |
 

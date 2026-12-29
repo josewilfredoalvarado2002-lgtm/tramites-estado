@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 00261"
 emisor: "Secretaría Técnica de Planificación y Cooperación Externa SEPLAN"
 gaceta_numero: 33023
 gaceta_fecha: "2013-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33023 (2013-01-12)|La Gaceta 33023]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33023 (2013-01-12) - Derogación Acuerdo 306-2008 +1|La Gaceta 33023]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 00261."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130112-33023/download"
@@ -21,7 +21,7 @@ huella: "3dd008b130b23cca"
 | Tipo de acto | Acuerdo |
 | Número | 00261 |
 | Emisor | Secretaría Técnica de Planificación y Cooperación Externa SEPLAN |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33023 (2013-01-12)\|La Gaceta 33023]] del 2013-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33023 (2013-01-12) - Derogación Acuerdo 306-2008 +1\|La Gaceta 33023]] del 2013-01-12 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 00261. |
 

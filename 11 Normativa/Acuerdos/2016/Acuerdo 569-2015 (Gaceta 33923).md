@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 569-2015."
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33923
 gaceta_fecha: "2016-01-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33923 (2016-01-02)|La Gaceta 33923]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33923 (2016-01-02) - Plazos de ejecución presupuestaria 2015 +2|La Gaceta 33923]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos.: 395 y 571. Acuerdo Ejecutivo No. 569-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160102-33923/download"
@@ -21,7 +21,7 @@ huella: "c90799244bbad565"
 | Tipo de acto | Acuerdo |
 | Número | 569-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33923 (2016-01-02)\|La Gaceta 33923]] del 2016-01-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33923 (2016-01-02) - Plazos de ejecución presupuestaria 2015 +2\|La Gaceta 33923]] del 2016-01-02 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 395 y 571. Acuerdo Ejecutivo No. 569-2015 |
 

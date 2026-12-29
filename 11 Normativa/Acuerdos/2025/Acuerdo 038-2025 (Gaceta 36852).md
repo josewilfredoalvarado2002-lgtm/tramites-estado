@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 038-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36852
 gaceta_fecha: "2025-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36852 (2025-05-31)|La Gaceta 36852]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36852 (2025-05-31) - Reglamento Candidaturas Independientes +2|La Gaceta 36852]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdos Ministeriales Nos. 038-2025,041-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250531-36852/download"
@@ -21,7 +21,7 @@ huella: "0eaef59af5354eb6"
 | Tipo de acto | Acuerdo |
 | Número | 038-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36852 (2025-05-31)\|La Gaceta 36852]] del 2025-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36852 (2025-05-31) - Reglamento Candidaturas Independientes +2\|La Gaceta 36852]] del 2025-05-31 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 038-2025,041-2025 |
 

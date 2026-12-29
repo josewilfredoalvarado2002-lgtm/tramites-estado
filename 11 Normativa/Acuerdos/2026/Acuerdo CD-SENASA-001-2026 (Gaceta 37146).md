@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CD-SENASA-001-2026"
 emisor: "SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA SENASA"
 gaceta_numero: 37146
 gaceta_fecha: "2026-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37146 (2026-05-20)|La Gaceta 37146]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37146 (2026-05-20) - Reglamento de Importación de Mascotas +2|La Gaceta 37146]]"
 paginas: "A. 2 - 12"
 sumario: "Acuerdo No. CD-SENASA-001-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260520-37146/download"
@@ -21,7 +21,7 @@ huella: "db088d953a2feb51"
 | Tipo de acto | Acuerdo |
 | Número | CD-SENASA-001-2026 |
 | Emisor | SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA SENASA |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37146 (2026-05-20)\|La Gaceta 37146]] del 2026-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37146 (2026-05-20) - Reglamento de Importación de Mascotas +2\|La Gaceta 37146]] del 2026-05-20 |
 | Páginas | A. 2 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. CD-SENASA-001-2026 |
 

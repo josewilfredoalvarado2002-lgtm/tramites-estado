@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34384
 gaceta_fecha: "2017-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07)|La Gaceta 34384]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07) - Prórroga proyecto Hospital Regional del Sur +5|La Gaceta 34384]]"
 paginas: "A. 22 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170707-34384/download"
@@ -21,7 +21,7 @@ huella: "a76275d3822da131"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07)\|La Gaceta 34384]] del 2017-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07) - Prórroga proyecto Hospital Regional del Sur +5\|La Gaceta 34384]] del 2017-07-07 |
 | Páginas | A. 22 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

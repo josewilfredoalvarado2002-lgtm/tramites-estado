@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2016"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 34082
 gaceta_fecha: "2016-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34082 (2016-07-11)|La Gaceta 34082]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34082 (2016-07-11) - Convocatoria a partidos políticos +1|La Gaceta 34082]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No.001-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160711-34082/download"
@@ -21,7 +21,7 @@ huella: "63c9039ed82a8f81"
 | Tipo de acto | Acuerdo |
 | Número | 001-2016 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34082 (2016-07-11)\|La Gaceta 34082]] del 2016-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34082 (2016-07-11) - Convocatoria a partidos políticos +1\|La Gaceta 34082]] del 2016-07-11 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No.001-2016 |
 

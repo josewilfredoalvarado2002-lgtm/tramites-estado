@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 022-DP-2013"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 33058
 gaceta_fecha: "2013-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33058 (2013-02-22)|La Gaceta 33058]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33058 (2013-02-22) - Reforma Reglamento del Bono 10 Mil +3|La Gaceta 33058]]"
 paginas: "A. 3 - 25"
 sumario: "Decreta: Créase la Comisión de Verificación y Transición en Materia de Minería.Acuerdo Ejecutivo No. 022-DP-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130222-33058/download"
@@ -21,7 +21,7 @@ huella: "68d88d9247f71493"
 | Tipo de acto | Acuerdo |
 | Número | 022-DP-2013 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33058 (2013-02-22)\|La Gaceta 33058]] del 2013-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33058 (2013-02-22) - Reforma Reglamento del Bono 10 Mil +3\|La Gaceta 33058]] del 2013-02-22 |
 | Páginas | A. 3 - 25 |
 | Según el sumario de La Gaceta | Decreta: Créase la Comisión de Verificación y Transición en Materia de Minería.Acuerdo Ejecutivo No. 022-DP-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO SAG-124-2022"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 35910
 gaceta_fecha: "2022-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35910 (2022-04-29)|La Gaceta 35910]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35910 (2022-04-29) - Renovación de licencias de pesca|La Gaceta 35910]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo SAG-124-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220429-35910/download"
@@ -21,7 +21,7 @@ huella: "88be874640e1a755"
 | Tipo de acto | Acuerdo |
 | Número | SAG-124-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35910 (2022-04-29)\|La Gaceta 35910]] del 2022-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35910 (2022-04-29) - Renovación de licencias de pesca\|La Gaceta 35910]] del 2022-04-29 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo SAG-124-2022 |
 

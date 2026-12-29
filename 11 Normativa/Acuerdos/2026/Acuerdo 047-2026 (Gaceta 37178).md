@@ -6,7 +6,7 @@ titulo: "ACUERDO SDN No. 047-2026"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 37178
 gaceta_fecha: "2026-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37178 (2026-06-26)|La Gaceta 37178]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37178 (2026-06-26) - Ley de Fortalecimiento Agroindustrial +3|La Gaceta 37178]]"
 paginas: "A. 60 - 144"
 sumario: "Acuerdo SDN No. 046-2026, SDN No. 047-2026, SDN No. 050-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260626-37178/download"
@@ -21,7 +21,7 @@ huella: "5a872425d251f3b1"
 | Tipo de acto | Acuerdo |
 | Número | 047-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37178 (2026-06-26)\|La Gaceta 37178]] del 2026-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37178 (2026-06-26) - Ley de Fortalecimiento Agroindustrial +3\|La Gaceta 37178]] del 2026-06-26 |
 | Páginas | A. 60 - 144 |
 | Según el sumario de La Gaceta | Acuerdo SDN No. 046-2026, SDN No. 047-2026, SDN No. 050-2026 |
 

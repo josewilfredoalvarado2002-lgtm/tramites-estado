@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-119-2025"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 37015
 gaceta_fecha: "2025-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37015 (2025-12-10)|La Gaceta 37015]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37015 (2025-12-10) - Reforma Demanda Interrumpible, CREE|La Gaceta 37015]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo CREE-119-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251210-37015/download"
@@ -21,7 +21,7 @@ huella: "4aca872906f76c03"
 | Tipo de acto | Acuerdo |
 | Número | CREE-119-2025 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37015 (2025-12-10)\|La Gaceta 37015]] del 2025-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37015 (2025-12-10) - Reforma Demanda Interrumpible, CREE\|La Gaceta 37015]] del 2025-12-10 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo CREE-119-2025 |
 

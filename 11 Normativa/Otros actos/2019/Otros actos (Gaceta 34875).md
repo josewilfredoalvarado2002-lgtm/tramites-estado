@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos números 152, 153, 818"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34875
 gaceta_fecha: "2019-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34875 (2019-02-19)|La Gaceta 34875]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34875 (2019-02-19) - Delegación de funciones en Finanzas|La Gaceta 34875]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos números 152, 153, 818"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190219-34875/download"
@@ -21,7 +21,7 @@ huella: "15610a01fe99b92a"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34875 (2019-02-19)\|La Gaceta 34875]] del 2019-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34875 (2019-02-19) - Delegación de funciones en Finanzas\|La Gaceta 34875]] del 2019-02-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos números 152, 153, 818 |
 

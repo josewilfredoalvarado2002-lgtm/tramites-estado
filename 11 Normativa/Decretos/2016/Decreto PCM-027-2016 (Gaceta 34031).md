@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-027-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34031
 gaceta_fecha: "2016-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34031 (2016-05-12)|La Gaceta 34031]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34031 (2016-05-12) - Política contra el Racismo +2|La Gaceta 34031]]"
 paginas: "A. 1 - 36"
 sumario: "Decreto Ejecutivo Número PCM-027-2016 A. 1-36"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160512-34031/download"
@@ -21,7 +21,7 @@ huella: "8127a1e3134b7a8d"
 | Tipo de acto | Decreto |
 | Número | PCM-027-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34031 (2016-05-12)\|La Gaceta 34031]] del 2016-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34031 (2016-05-12) - Política contra el Racismo +2\|La Gaceta 34031]] del 2016-05-12 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-027-2016 A. 1-36 |
 

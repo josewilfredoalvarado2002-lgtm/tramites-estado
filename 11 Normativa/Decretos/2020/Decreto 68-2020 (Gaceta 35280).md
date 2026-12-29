@@ -6,7 +6,7 @@ titulo: "DECRETO NÚMERO 68-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35280
 gaceta_fecha: "2020-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35280 (2020-06-11)|La Gaceta 35280]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35280 (2020-06-11) - Financiamiento del Banco Mundial +4|La Gaceta 35280]]"
 paginas: "A. 1 - 11"
 sumario: "Decretos Nos. 68-2020, 6-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200611-35280/download"
@@ -21,7 +21,7 @@ huella: "04c960882c3399fe"
 | Tipo de acto | Decreto |
 | Número | 68-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35280 (2020-06-11)\|La Gaceta 35280]] del 2020-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35280 (2020-06-11) - Financiamiento del Banco Mundial +4\|La Gaceta 35280]] del 2020-06-11 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Decretos Nos. 68-2020, 6-2020 |
 

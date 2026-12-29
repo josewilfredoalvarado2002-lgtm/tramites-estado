@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 741-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36425
 gaceta_fecha: "2024-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36425 (2024-01-04)|La Gaceta 36425]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36425 (2024-01-04) - Personalidad jurídica agua Comunidades Unidas|La Gaceta 36425]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 741-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240104-36425/download"
@@ -21,7 +21,7 @@ huella: "5dc81e7338a3fbbc"
 | Tipo de acto | Resolución |
 | Número | 741-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36425 (2024-01-04)\|La Gaceta 36425]] del 2024-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36425 (2024-01-04) - Personalidad jurídica agua Comunidades Unidas\|La Gaceta 36425]] del 2024-01-04 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 741-2023 |
 

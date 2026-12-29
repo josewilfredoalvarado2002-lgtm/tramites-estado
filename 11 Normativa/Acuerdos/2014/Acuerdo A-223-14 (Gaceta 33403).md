@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-223-14"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33403
 gaceta_fecha: "2014-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33403 (2014-04-11)|La Gaceta 33403]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33403 (2014-04-11) - Ley de Camaricultura +4|La Gaceta 33403]]"
 paginas: "A. 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140411-33403/download"
@@ -21,7 +21,7 @@ huella: "4f6b2c96ca1af737"
 | Tipo de acto | Acuerdo |
 | Número | A-223-14 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33403 (2014-04-11)\|La Gaceta 33403]] del 2014-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33403 (2014-04-11) - Ley de Camaricultura +4\|La Gaceta 33403]] del 2014-04-11 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

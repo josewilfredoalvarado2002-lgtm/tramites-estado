@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-20-2023"
 emisor: "Secretaría de Estado en el Despacho de Energía Renovable y Electricidad"
 gaceta_numero: 36270
 gaceta_fecha: "2023-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36270 (2023-07-01)|La Gaceta 36270]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36270 (2023-07-01) - Delegaciones (5)|La Gaceta 36270]]"
 paginas: "A. 6 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230701-36270/download"
@@ -21,7 +21,7 @@ huella: "5bf776e08631fb57"
 | Tipo de acto | Acuerdo |
 | Número | SEN-20-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Energía Renovable y Electricidad |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36270 (2023-07-01)\|La Gaceta 36270]] del 2023-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36270 (2023-07-01) - Delegaciones (5)\|La Gaceta 36270]] del 2023-07-01 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

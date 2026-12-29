@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34127
 gaceta_fecha: "2016-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34127 (2016-09-01)|La Gaceta 34127]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34127 (2016-09-01) - Declaración Mensual de Compras +2|La Gaceta 34127]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160901-34127/download"
@@ -21,7 +21,7 @@ huella: "7546e41988a8c192"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34127 (2016-09-01)\|La Gaceta 34127]] del 2016-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34127 (2016-09-01) - Declaración Mensual de Compras +2\|La Gaceta 34127]] del 2016-09-01 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

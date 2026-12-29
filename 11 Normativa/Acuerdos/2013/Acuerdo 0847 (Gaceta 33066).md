@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 0847"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33066
 gaceta_fecha: "2013-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33066 (2013-03-04)|La Gaceta 33066]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33066 (2013-03-04) - Reforma Decreto 183-2012, Bonos Soberanos +3|La Gaceta 33066]]"
 paginas: "A. 4"
 sumario: "Acuerdos Ejecutivos Nos.: 001-2013 y 0847."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130304-33066/download"
@@ -21,7 +21,7 @@ huella: "46f76b4e9190df3d"
 | Tipo de acto | Acuerdo |
 | Número | 0847 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33066 (2013-03-04)\|La Gaceta 33066]] del 2013-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33066 (2013-03-04) - Reforma Decreto 183-2012, Bonos Soberanos +3\|La Gaceta 33066]] del 2013-03-04 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 001-2013 y 0847. |
 

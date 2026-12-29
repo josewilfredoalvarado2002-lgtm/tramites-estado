@@ -6,7 +6,7 @@ titulo: "DECRETO No. 160-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34075
 gaceta_fecha: "2016-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34075 (2016-07-02)|La Gaceta 34075]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34075 (2016-07-02) - Supervisión Villa de San Antonio-Goascorán +1|La Gaceta 34075]]"
 paginas: "A. 1 - 14"
 sumario: "Decretos Nos. 160-2015, 12-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160702-34075/download"
@@ -21,7 +21,7 @@ huella: "5d85dd3322447845"
 | Tipo de acto | Decreto |
 | Número | 160-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34075 (2016-07-02)\|La Gaceta 34075]] del 2016-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34075 (2016-07-02) - Supervisión Villa de San Antonio-Goascorán +1\|La Gaceta 34075]] del 2016-07-02 |
 | Páginas | A. 1 - 14 |
 | Según el sumario de La Gaceta | Decretos Nos. 160-2015, 12-2016 |
 

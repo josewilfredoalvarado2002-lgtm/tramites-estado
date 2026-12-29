@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-138-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35810
 gaceta_fecha: "2021-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35810 (2021-12-30)|La Gaceta 35810]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35810 (2021-12-30) - Prórroga Decreto 29-2020 +3|La Gaceta 35810]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto Ejecutivo Número PCM-138-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211230-35810/download"
@@ -21,7 +21,7 @@ huella: "c7496b1662a5ac19"
 | Tipo de acto | Decreto |
 | Número | PCM-138-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35810 (2021-12-30)\|La Gaceta 35810]] del 2021-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35810 (2021-12-30) - Prórroga Decreto 29-2020 +3\|La Gaceta 35810]] del 2021-12-30 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-138-2021 |
 

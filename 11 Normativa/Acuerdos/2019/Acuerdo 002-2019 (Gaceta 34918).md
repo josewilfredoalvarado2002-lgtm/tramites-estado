@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-2019"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 34918
 gaceta_fecha: "2019-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34918 (2019-04-10)|La Gaceta 34918]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34918 (2019-04-10) - Aporte para inspecciones de campo, Energía +2|La Gaceta 34918]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 002-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190410-34918/download"
@@ -21,7 +21,7 @@ huella: "d1826f64dde656b3"
 | Tipo de acto | Acuerdo |
 | Número | 002-2019 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34918 (2019-04-10)\|La Gaceta 34918]] del 2019-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34918 (2019-04-10) - Aporte para inspecciones de campo, Energía +2\|La Gaceta 34918]] del 2019-04-10 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 002-2019 |
 

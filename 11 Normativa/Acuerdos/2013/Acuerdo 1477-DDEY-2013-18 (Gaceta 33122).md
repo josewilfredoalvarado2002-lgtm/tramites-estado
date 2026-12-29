@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1477-DDEY-2013-18"
 emisor: "Secretaría de Educación DIRECCIÓN DEPARTAMENTAL DE EDUCACIÓN"
 gaceta_numero: 33122
 gaceta_fecha: "2013-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33122 (2013-05-13)|La Gaceta 33122]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33122 (2013-05-13) - Pérdida de mobiliario y archivos del ICF +1|La Gaceta 33122]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 1477 -DDEY - 2013-18"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130513-33122/download"
@@ -21,7 +21,7 @@ huella: "f0ae31a857bc1ab0"
 | Tipo de acto | Acuerdo |
 | Número | 1477-DDEY-2013-18 |
 | Emisor | Secretaría de Educación DIRECCIÓN DEPARTAMENTAL DE EDUCACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33122 (2013-05-13)\|La Gaceta 33122]] del 2013-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33122 (2013-05-13) - Pérdida de mobiliario y archivos del ICF +1\|La Gaceta 33122]] del 2013-05-13 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 1477 -DDEY - 2013-18 |
 

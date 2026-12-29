@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-154-2017"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34808
 gaceta_fecha: "2018-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34808 (2018-11-30)|La Gaceta 34808]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34808 (2018-11-30) - Unidad Multidisciplinaria de Salud +4|La Gaceta 34808]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Nos. STSS-154-2017, 482-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181130-347808/download"
@@ -21,7 +21,7 @@ huella: "1ddcecd525a2aa55"
 | Tipo de acto | Acuerdo |
 | Número | STSS-154-2017 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34808 (2018-11-30)\|La Gaceta 34808]] del 2018-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34808 (2018-11-30) - Unidad Multidisciplinaria de Salud +4\|La Gaceta 34808]] del 2018-11-30 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. STSS-154-2017, 482-2018 |
 

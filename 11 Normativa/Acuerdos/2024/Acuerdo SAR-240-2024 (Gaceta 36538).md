@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR-240-2024"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36538
 gaceta_fecha: "2024-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36538 (2024-05-20)|La Gaceta 36538]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36538 (2024-05-20) - Prórroga de restricción de derechos +5|La Gaceta 36538]]"
 paginas: "A. 45 - 48"
 sumario: "Acuerdos Nos. SAR-236-2024, SAR-237-2024, SAR-238-2024, SAR-239-2024, SAR-240-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240520-36538/download"
@@ -21,7 +21,7 @@ huella: "d0d833d09cc5d8f2"
 | Tipo de acto | Acuerdo |
 | Número | SAR-240-2024 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36538 (2024-05-20)\|La Gaceta 36538]] del 2024-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36538 (2024-05-20) - Prórroga de restricción de derechos +5\|La Gaceta 36538]] del 2024-05-20 |
 | Páginas | A. 45 - 48 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAR-236-2024, SAR-237-2024, SAR-238-2024, SAR-239-2024, SAR-240-2024 |
 

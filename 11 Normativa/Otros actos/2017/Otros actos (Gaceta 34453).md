@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decretos Nos.: 95-2017, 103-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34453
 gaceta_fecha: "2017-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34453 (2017-09-27)|La Gaceta 34453]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34453 (2017-09-27) - Modificación presupuestaria SEDIS-PRAF|La Gaceta 34453]]"
 paginas: "A. 1 - 16"
 sumario: "Decretos Nos.: 95-2017, 103-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170927-34453/download"
@@ -21,7 +21,7 @@ huella: "358a5b20eb0042f9"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34453 (2017-09-27)\|La Gaceta 34453]] del 2017-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34453 (2017-09-27) - Modificación presupuestaria SEDIS-PRAF\|La Gaceta 34453]] del 2017-09-27 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decretos Nos.: 95-2017, 103-2017 |
 

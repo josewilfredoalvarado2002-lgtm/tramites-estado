@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 004-2012"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 32865
 gaceta_fecha: "2012-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32865 (2012-07-06)|La Gaceta 32865]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32865 (2012-07-06) - Ley contra la Trata de Personas +1|La Gaceta 32865]]"
 paginas: "A. 16 - 20"
 sumario: "Acuerdo No. 004-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120706-32865/download"
@@ -21,7 +21,7 @@ huella: "ae54343c07e307da"
 | Tipo de acto | Acuerdo |
 | Número | 004-2012 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32865 (2012-07-06)\|La Gaceta 32865]] del 2012-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32865 (2012-07-06) - Ley contra la Trata de Personas +1\|La Gaceta 32865]] del 2012-07-06 |
 | Páginas | A. 16 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 004-2012 |
 

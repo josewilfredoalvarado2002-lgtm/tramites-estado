@@ -6,7 +6,7 @@ titulo: "DECRETO No. 119-2013"
 emisor: "Poder Legislativo Pública, mediante la constitución de una Alianza Públi-"
 gaceta_numero: 33180
 gaceta_fecha: "2013-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33180 (2013-07-19)|La Gaceta 33180]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33180 (2013-07-19) - Préstamo BCIE 2086 +2|La Gaceta 33180]]"
 paginas: "A. 50 - 64"
 sumario: "Decretos Nos.: 111-2013, 118-2013 y 119-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130719-33180/download"
@@ -21,7 +21,7 @@ huella: "56941048a3ffe3a3"
 | Tipo de acto | Decreto |
 | Número | 119-2013 |
 | Emisor | Poder Legislativo Pública, mediante la constitución de una Alianza Públi- |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33180 (2013-07-19)\|La Gaceta 33180]] del 2013-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33180 (2013-07-19) - Préstamo BCIE 2086 +2\|La Gaceta 33180]] del 2013-07-19 |
 | Páginas | A. 50 - 64 |
 | Según el sumario de La Gaceta | Decretos Nos.: 111-2013, 118-2013 y 119-2013 |
 

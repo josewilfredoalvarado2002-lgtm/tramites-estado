@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 236-2010"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32406
 gaceta_fecha: "2011-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32406 (2011-01-03)|La Gaceta 32406]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32406 (2011-01-03) - Reglamento de permuta de bonos +20|La Gaceta 32406]]"
 paginas: "A. 17"
 sumario: "Acuerdos Nos.: 223-2010 y 236-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110103-32406/download"
@@ -21,7 +21,7 @@ huella: "d2a397c369cbf768"
 | Tipo de acto | Acuerdo |
 | Número | 236-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32406 (2011-01-03)\|La Gaceta 32406]] del 2011-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32406 (2011-01-03) - Reglamento de permuta de bonos +20\|La Gaceta 32406]] del 2011-01-03 |
 | Páginas | A. 17 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 223-2010 y 236-2010. |
 

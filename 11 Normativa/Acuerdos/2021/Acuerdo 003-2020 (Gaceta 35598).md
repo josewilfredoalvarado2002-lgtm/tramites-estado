@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 003-2020"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 35598
 gaceta_fecha: "2021-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35598 (2021-05-13)|La Gaceta 35598]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35598 (2021-05-13) - Reglamento Nacional de Aguas Residuales|La Gaceta 35598]]"
 paginas: "A. 1 - 44"
 sumario: "Acuerdo Ejecutivo número 003-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210513-35598/download"
@@ -21,7 +21,7 @@ huella: "29013d54c160f8b6"
 | Tipo de acto | Acuerdo |
 | Número | 003-2020 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35598 (2021-05-13)\|La Gaceta 35598]] del 2021-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35598 (2021-05-13) - Reglamento Nacional de Aguas Residuales\|La Gaceta 35598]] del 2021-05-13 |
 | Páginas | A. 1 - 44 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 003-2020 |
 

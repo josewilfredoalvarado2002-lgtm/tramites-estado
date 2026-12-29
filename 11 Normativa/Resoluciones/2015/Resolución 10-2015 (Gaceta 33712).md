@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Resolución No. 10-2015."
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33712
 gaceta_fecha: "2015-04-23"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33712 (2015-04-23)|La Gaceta 33712]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33712 (2015-04-23) - Personalidad Refugio en la Tormenta|La Gaceta 33712]]"
 paginas: "A. 1 - 4"
 sumario: "Resolución No. 10-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150423-33712/download"
@@ -21,7 +21,7 @@ huella: "d943f29a069e3853"
 | Tipo de acto | Resolución |
 | Número | 10-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33712 (2015-04-23)\|La Gaceta 33712]] del 2015-04-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33712 (2015-04-23) - Personalidad Refugio en la Tormenta\|La Gaceta 33712]] del 2015-04-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Resolución No. 10-2015. |
 

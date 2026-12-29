@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-042-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35034
 gaceta_fecha: "2019-08-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35034 (2019-08-28)|La Gaceta 35034]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35034 (2019-08-28) - Interés Nacional, proyectos de vivienda +3|La Gaceta 35034]]"
 paginas: "A. 13 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190828-35034/download"
@@ -21,7 +21,7 @@ huella: "07b923e8a430ccb1"
 | Tipo de acto | Decreto |
 | Número | PCM-042-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35034 (2019-08-28)\|La Gaceta 35034]] del 2019-08-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35034 (2019-08-28) - Interés Nacional, proyectos de vivienda +3\|La Gaceta 35034]] del 2019-08-28 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

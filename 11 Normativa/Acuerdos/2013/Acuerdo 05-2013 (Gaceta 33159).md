@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 05-2013"
 emisor: "Comisión Especial de Transición del Sistema Nacional Penitenciario"
 gaceta_numero: 33159
 gaceta_fecha: "2013-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33159 (2013-06-25)|La Gaceta 33159]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33159 (2013-06-25) - Reforma Ley de Eficiencia de los Ingresos +4|La Gaceta 33159]]"
 paginas: "A. 6 - 8"
 sumario: "Nos.: 109-2013 y 124-2013.SECRETARÍA DE RECURSOS NATURALES Y AMBIENTE: Acuerdo No. 0882-2013.COMISIÓN ESPECIAL DE TRANSICIÓN DEL SISTEMA NACIONAL PENITENCIARIO: Acuerdos Nos.: 04-2013 y 05-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130625-33159/download"
@@ -21,7 +21,7 @@ huella: "489b1b873dab9ca3"
 | Tipo de acto | Acuerdo |
 | Número | 05-2013 |
 | Emisor | Comisión Especial de Transición del Sistema Nacional Penitenciario |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33159 (2013-06-25)\|La Gaceta 33159]] del 2013-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33159 (2013-06-25) - Reforma Ley de Eficiencia de los Ingresos +4\|La Gaceta 33159]] del 2013-06-25 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Nos.: 109-2013 y 124-2013.SECRETARÍA DE RECURSOS NATURALES Y AMBIENTE: Acuerdo No. 0882-2013.COMISIÓN ESPECIAL DE TRANSICIÓN DEL SISTEMA NACIONAL PENITENCIARIO: Acuerdos Nos.: 04-2013 y 05-2013. |
 

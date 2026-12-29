@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-132-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35485
 gaceta_fecha: "2021-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35485 (2021-01-12)|La Gaceta 35485]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35485 (2021-01-12) - Programa de Transformación Educativa Digital|La Gaceta 35485]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto Ejecutivo número PCM-132-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210112-35485/download"
@@ -21,7 +21,7 @@ huella: "1f17ce68b331eb0f"
 | Tipo de acto | Decreto |
 | Número | PCM-132-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35485 (2021-01-12)\|La Gaceta 35485]] del 2021-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35485 (2021-01-12) - Programa de Transformación Educativa Digital\|La Gaceta 35485]] del 2021-01-12 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-132-2020 |
 

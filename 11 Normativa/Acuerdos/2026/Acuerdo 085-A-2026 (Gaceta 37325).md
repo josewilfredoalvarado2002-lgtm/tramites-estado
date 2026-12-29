@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 085-A-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37325
 gaceta_fecha: "2026-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37325 (2026-12-19)|La Gaceta 37325]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37325 (2026-12-19) - Nombramientos y cancelaciones (3)|La Gaceta 37325]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos. 085-A-2026, 300-A-2026, 408-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261219-37325/download"
@@ -21,7 +21,7 @@ huella: "6b4e24a7e0af5ae0"
 | Tipo de acto | Acuerdo |
 | Número | 085-A-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37325 (2026-12-19)\|La Gaceta 37325]] del 2026-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37325 (2026-12-19) - Nombramientos y cancelaciones (3)\|La Gaceta 37325]] del 2026-12-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 085-A-2026, 300-A-2026, 408-2026 |
 

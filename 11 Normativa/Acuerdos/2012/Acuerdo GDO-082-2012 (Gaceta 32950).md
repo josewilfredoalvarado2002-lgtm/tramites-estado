@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-082-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32950
 gaceta_fecha: "2012-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17)|La Gaceta 32950]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17) - Renovación de contrato de arrendamiento +4|La Gaceta 32950]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos. GDFM 21-2012, GDFM-22-2012, GDO-082-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121017-32950/download"
@@ -21,7 +21,7 @@ huella: "f5e6a31fc45792f5"
 | Tipo de acto | Acuerdo |
 | Número | GDO-082-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17)\|La Gaceta 32950]] del 2012-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17) - Renovación de contrato de arrendamiento +4\|La Gaceta 32950]] del 2012-10-17 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. GDFM 21-2012, GDFM-22-2012, GDO-082-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 72-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32734
 gaceta_fecha: "2012-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32734 (2012-01-30)|La Gaceta 32734]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32734 (2012-01-30) - Reglamento Ley Marco de Iglesia Evangélica|La Gaceta 32734]]"
 paginas: "A. 1 - 14"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210130-32733-2/download"
@@ -21,7 +21,7 @@ huella: "ad6dffc350aa5b0d"
 | Tipo de acto | Acuerdo |
 | Número | 72-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32734 (2012-01-30)\|La Gaceta 32734]] del 2012-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32734 (2012-01-30) - Reglamento Ley Marco de Iglesia Evangélica\|La Gaceta 32734]] del 2012-01-30 |
 | Páginas | A. 1 - 14 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 2619-2021"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36377
 gaceta_fecha: "2023-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36377 (2023-11-07)|La Gaceta 36377]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36377 (2023-11-07) - Personalidad jurídica agua La Chorrera|La Gaceta 36377]]"
 paginas: "A. 1 - 12"
 sumario: "Certificación, Resolución No. 2619-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231107-36377/download"
@@ -21,7 +21,7 @@ huella: "481cd62a6a0cbc47"
 | Tipo de acto | Resolución |
 | Número | 2619-2021 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36377 (2023-11-07)\|La Gaceta 36377]] del 2023-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36377 (2023-11-07) - Personalidad jurídica agua La Chorrera\|La Gaceta 36377]] del 2023-11-07 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 2619-2021 |
 

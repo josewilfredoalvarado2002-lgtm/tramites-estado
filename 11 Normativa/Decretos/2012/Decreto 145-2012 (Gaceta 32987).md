@@ -6,7 +6,7 @@ titulo: "DECRETO No. 145-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32987
 gaceta_fecha: "2012-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32987 (2012-11-29)|La Gaceta 32987]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32987 (2012-11-29) - Contrato de energía Biomasa Río Dulce|La Gaceta 32987]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 145-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121129-32987/download"
@@ -21,7 +21,7 @@ huella: "4a53c612e98db7b6"
 | Tipo de acto | Decreto |
 | Número | 145-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32987 (2012-11-29)\|La Gaceta 32987]] del 2012-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32987 (2012-11-29) - Contrato de energía Biomasa Río Dulce\|La Gaceta 32987]] del 2012-11-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 145-2012. |
 

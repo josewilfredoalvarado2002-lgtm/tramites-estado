@@ -6,7 +6,7 @@ titulo: "DECRETO No. 9-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32794
 gaceta_fecha: "2012-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32794 (2012-04-12)|La Gaceta 32794]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32794 (2012-04-12) - Indultos +8|La Gaceta 32794]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto No. 9-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120412-32794/download"
@@ -21,7 +21,7 @@ huella: "345ecb0419610b3d"
 | Tipo de acto | Decreto |
 | Número | 9-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32794 (2012-04-12)\|La Gaceta 32794]] del 2012-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32794 (2012-04-12) - Indultos +8\|La Gaceta 32794]] del 2012-04-12 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 9-2012. |
 

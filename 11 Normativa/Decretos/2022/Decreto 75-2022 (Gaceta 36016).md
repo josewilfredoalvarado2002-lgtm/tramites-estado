@@ -6,7 +6,7 @@ titulo: "DECRETO No. 75-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36016
 gaceta_fecha: "2022-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31)|La Gaceta 36016]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31) - Derogación Decreto 73-2014, sesión congreso +3|La Gaceta 36016]]"
 paginas: "A. 2"
 sumario: "Decreto No. 75-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220831-36016/download"
@@ -21,7 +21,7 @@ huella: "cf99a2efed83e174"
 | Tipo de acto | Decreto |
 | Número | 75-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31)\|La Gaceta 36016]] del 2022-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31) - Derogación Decreto 73-2014, sesión congreso +3\|La Gaceta 36016]] del 2022-08-31 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Decreto No. 75-2022 |
 

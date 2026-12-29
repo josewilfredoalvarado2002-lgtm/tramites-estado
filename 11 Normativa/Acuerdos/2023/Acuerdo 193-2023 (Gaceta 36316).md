@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 193-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36316
 gaceta_fecha: "2023-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36316 (2023-08-24)|La Gaceta 36316]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36316 (2023-08-24) - Exoneración de Visas con China +4|La Gaceta 36316]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo Ejecutivo No. 193-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230824-36316/download"
@@ -21,7 +21,7 @@ huella: "39d4a2e46ca5a014"
 | Tipo de acto | Acuerdo |
 | Número | 193-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36316 (2023-08-24)\|La Gaceta 36316]] del 2023-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36316 (2023-08-24) - Exoneración de Visas con China +4\|La Gaceta 36316]] del 2023-08-24 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 193-2023 |
 

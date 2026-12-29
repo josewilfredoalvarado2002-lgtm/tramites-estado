@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO SEDH-001-2021"
 emisor: "SECRETARIA DE DERECHOS HUMANOS"
 gaceta_numero: 35547
 gaceta_fecha: "2021-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35547 (2021-03-18)|La Gaceta 35547]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35547 (2021-03-18) - Ampliación Acuerdo 281-2020, DINAF +1|La Gaceta 35547]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo Número SEDH-001-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210318-35547/download"
@@ -21,7 +21,7 @@ huella: "cd07922b840c43b0"
 | Tipo de acto | Acuerdo |
 | Número | SEDH-001-2021 |
 | Emisor | SECRETARIA DE DERECHOS HUMANOS |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35547 (2021-03-18)\|La Gaceta 35547]] del 2021-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35547 (2021-03-18) - Ampliación Acuerdo 281-2020, DINAF +1\|La Gaceta 35547]] del 2021-03-18 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número SEDH-001-2021 |
 

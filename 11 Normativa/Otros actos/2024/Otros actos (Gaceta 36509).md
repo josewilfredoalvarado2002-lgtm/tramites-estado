@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos FGR-JAZ-001-2024,FGR-JAZ-010-2
 emisor: "MINISTERIO PÚBLICO"
 gaceta_numero: 36509
 gaceta_fecha: "2024-04-15"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36509 (2024-04-15)|La Gaceta 36509]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36509 (2024-04-15) - Autos de Instrucción de la Investigación|La Gaceta 36509]]"
 paginas: "A. 1 - 60"
 sumario: "Acuerdos FGR-JAZ-001-2024,FGR-JAZ-010-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240415-36509/download"
@@ -21,7 +21,7 @@ huella: "dd50e899dd8ba2d6"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | MINISTERIO PÚBLICO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36509 (2024-04-15)\|La Gaceta 36509]] del 2024-04-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36509 (2024-04-15) - Autos de Instrucción de la Investigación\|La Gaceta 36509]] del 2024-04-15 |
 | Páginas | A. 1 - 60 |
 | Según el sumario de La Gaceta | Acuerdos FGR-JAZ-001-2024,FGR-JAZ-010-2024 |
 

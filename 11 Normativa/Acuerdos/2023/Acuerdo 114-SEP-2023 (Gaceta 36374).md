@@ -6,7 +6,7 @@ titulo: "ACUERDO NUMERO 114-SEP-2023."
 emisor: "No consta en la fuente"
 gaceta_numero: 36374
 gaceta_fecha: "2023-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03)|La Gaceta 36374]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03) - Reforma Estructura Organizacional del SAR +4|La Gaceta 36374]]"
 paginas: "A. 15 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231103-36374/download"
@@ -21,7 +21,7 @@ huella: "1b083b4a6fc4e4e7"
 | Tipo de acto | Acuerdo |
 | Número | 114-SEP-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03)\|La Gaceta 36374]] del 2023-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03) - Reforma Estructura Organizacional del SAR +4\|La Gaceta 36374]] del 2023-11-03 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

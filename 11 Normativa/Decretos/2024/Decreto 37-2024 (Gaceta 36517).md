@@ -6,7 +6,7 @@ titulo: "DECRETO No. 37-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36517
 gaceta_fecha: "2024-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36517 (2024-04-24)|La Gaceta 36517]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36517 (2024-04-24) - Sesiones del Congreso Nacional, mayo 2024 +1|La Gaceta 36517]]"
 paginas: "A. 15 - 16"
 sumario: "Decreto No. 37-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240424-36517/download"
@@ -21,7 +21,7 @@ huella: "d6eabad6d3f8d652"
 | Tipo de acto | Decreto |
 | Número | 37-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36517 (2024-04-24)\|La Gaceta 36517]] del 2024-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36517 (2024-04-24) - Sesiones del Congreso Nacional, mayo 2024 +1\|La Gaceta 36517]] del 2024-04-24 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 37-2024 |
 

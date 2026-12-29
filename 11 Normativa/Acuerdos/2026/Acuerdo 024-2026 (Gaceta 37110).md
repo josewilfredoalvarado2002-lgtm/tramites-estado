@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 024-2026"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 37110
 gaceta_fecha: "2026-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37110 (2026-04-06)|La Gaceta 37110]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37110 (2026-04-06) - Delegación en Subsecretario de Defensa|La Gaceta 37110]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo S.D.N. No. 024-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260406-37110/download"
@@ -21,7 +21,7 @@ huella: "e314b01d03ad0d33"
 | Tipo de acto | Acuerdo |
 | Número | 024-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37110 (2026-04-06)\|La Gaceta 37110]] del 2026-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37110 (2026-04-06) - Delegación en Subsecretario de Defensa\|La Gaceta 37110]] del 2026-04-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 024-2026 |
 

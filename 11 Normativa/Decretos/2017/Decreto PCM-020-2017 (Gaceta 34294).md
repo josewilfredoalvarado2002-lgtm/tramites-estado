@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-020-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34294
 gaceta_fecha: "2017-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34294 (2017-03-20)|La Gaceta 34294]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34294 (2017-03-20) - Consejo Nacional de Energía +2|La Gaceta 34294]]"
 paginas: "A. 5 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170317-34292-2/download"
@@ -21,7 +21,7 @@ huella: "db6c0f68bee52c55"
 | Tipo de acto | Decreto |
 | Número | PCM-020-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34294 (2017-03-20)\|La Gaceta 34294]] del 2017-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34294 (2017-03-20) - Consejo Nacional de Energía +2\|La Gaceta 34294]] del 2017-03-20 |
 | Páginas | A. 5 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

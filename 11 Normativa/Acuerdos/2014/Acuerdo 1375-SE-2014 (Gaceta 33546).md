@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 1375-SE-2014"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33546
 gaceta_fecha: "2014-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33546 (2014-10-02)|La Gaceta 33546]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33546 (2014-10-02) - Reglamento de la Educación No Formal +1|La Gaceta 33546]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141002-33546/download"
@@ -21,7 +21,7 @@ huella: "80f96033c177ba3e"
 | Tipo de acto | Acuerdo |
 | Número | 1375-SE-2014 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33546 (2014-10-02)\|La Gaceta 33546]] del 2014-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33546 (2014-10-02) - Reglamento de la Educación No Formal +1\|La Gaceta 33546]] del 2014-10-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

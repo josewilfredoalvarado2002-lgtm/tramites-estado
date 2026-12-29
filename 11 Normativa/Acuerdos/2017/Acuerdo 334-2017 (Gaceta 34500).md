@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo número 025-2017; SEC
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 34500
 gaceta_fecha: "2017-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34500 (2017-11-24)|La Gaceta 34500]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34500 (2017-11-24) - Reglamento Nulidad y Escrutinios Especiales|La Gaceta 34500]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Ejecutivo número 025-2017; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdo No. 334-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdos Nos. 19-2017, 20-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171024-34500/download"
@@ -21,7 +21,7 @@ huella: "d7a320819e3dc535"
 | Tipo de acto | Acuerdo |
 | Número | 334-2017 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34500 (2017-11-24)\|La Gaceta 34500]] del 2017-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34500 (2017-11-24) - Reglamento Nulidad y Escrutinios Especiales\|La Gaceta 34500]] del 2017-11-24 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 025-2017; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdo No. 334-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdos Nos. 19-2017, 20-2017 |
 

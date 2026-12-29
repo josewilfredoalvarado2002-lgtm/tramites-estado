@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO SIT-0003-2026"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT)"
 gaceta_numero: 37296
 gaceta_fecha: "2026-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37296 (2026-11-16)|La Gaceta 37296]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37296 (2026-11-16) - Licitación Privada de la SIT (3)|La Gaceta 37296]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Ejecutivos Números SIT-0003-2026, SIT-0004-2026, SIT-0005-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261116-37296/download"
@@ -21,7 +21,7 @@ huella: "d1813837c752db40"
 | Tipo de acto | Acuerdo |
 | Número | SIT-0003-2026 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37296 (2026-11-16)\|La Gaceta 37296]] del 2026-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37296 (2026-11-16) - Licitación Privada de la SIT (3)\|La Gaceta 37296]] del 2026-11-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números SIT-0003-2026, SIT-0004-2026, SIT-0005-2026 |
 

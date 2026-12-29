@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría del Interior y Población"
 gaceta_numero: 33700
 gaceta_fecha: "2015-04-08"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33700 (2015-04-08)|La Gaceta 33700]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33700 (2015-04-08) - Personalidad El Taller del Maestro|La Gaceta 33700]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150408-33700/download"
@@ -21,7 +21,7 @@ huella: "e119a4bd2c0a004a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33700 (2015-04-08)\|La Gaceta 33700]] del 2015-04-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33700 (2015-04-08) - Personalidad El Taller del Maestro\|La Gaceta 33700]] del 2015-04-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

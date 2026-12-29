@@ -6,7 +6,7 @@ titulo: "DECRETO 212-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37259
 gaceta_fecha: "2026-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37259 (2026-09-30)|La Gaceta 37259]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37259 (2026-09-30) - Asignación a Fundación Franciscana|La Gaceta 37259]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto 212-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260930-37259/download"
@@ -21,7 +21,7 @@ huella: "b46cff40a6eafd33"
 | Tipo de acto | Decreto |
 | Número | 212-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37259 (2026-09-30)\|La Gaceta 37259]] del 2026-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37259 (2026-09-30) - Asignación a Fundación Franciscana\|La Gaceta 37259]] del 2026-09-30 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto 212-2026 |
 

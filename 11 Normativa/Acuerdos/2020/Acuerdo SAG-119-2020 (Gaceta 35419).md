@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-119-2020"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35419
 gaceta_fecha: "2020-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35419 (2020-11-04)|La Gaceta 35419]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35419 (2020-11-04) - Protocolo de pesca de pepino de mar +2|La Gaceta 35419]]"
 paginas: "A. 5 - 7"
 sumario: "Acuerdo No. SAG-119-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201104-35419/download"
@@ -21,7 +21,7 @@ huella: "7b7fa3b794c603e6"
 | Tipo de acto | Acuerdo |
 | Número | SAG-119-2020 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35419 (2020-11-04)\|La Gaceta 35419]] del 2020-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35419 (2020-11-04) - Protocolo de pesca de pepino de mar +2\|La Gaceta 35419]] del 2020-11-04 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-119-2020 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 142-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34683
 gaceta_fecha: "2018-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34683 (2018-07-04)|La Gaceta 34683]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34683 (2018-07-04) - Escuela de Alta Gerencia Pública +6|La Gaceta 34683]]"
 paginas: "A. 29 - 71"
 sumario: "Decretos Nos. 20-2018, 21-2018, 34-2018,142-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-019-2018, PCM-032-2018, PCM-035-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180704-34683/download"
@@ -21,7 +21,7 @@ huella: "0c315086543f2778"
 | Tipo de acto | Decreto |
 | Número | 142-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34683 (2018-07-04)\|La Gaceta 34683]] del 2018-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34683 (2018-07-04) - Escuela de Alta Gerencia Pública +6\|La Gaceta 34683]] del 2018-07-04 |
 | Páginas | A. 29 - 71 |
 | Según el sumario de La Gaceta | Decretos Nos. 20-2018, 21-2018, 34-2018,142-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-019-2018, PCM-032-2018, PCM-035-2018 |
 

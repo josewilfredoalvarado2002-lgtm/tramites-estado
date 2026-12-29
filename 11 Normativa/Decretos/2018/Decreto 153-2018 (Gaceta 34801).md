@@ -6,7 +6,7 @@ titulo: "DECRETO No. 153-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34801
 gaceta_fecha: "2018-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34801 (2018-11-22)|La Gaceta 34801]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34801 (2018-11-22) - Reglamento Consejo Estabilidad Financiera +3|La Gaceta 34801]]"
 paginas: "A. 29 - 58"
 sumario: "Decretos Nos. 152-2018, 153-2018,154-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181122-347801/download"
@@ -21,7 +21,7 @@ huella: "57db44e773b65d22"
 | Tipo de acto | Decreto |
 | Número | 153-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34801 (2018-11-22)\|La Gaceta 34801]] del 2018-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34801 (2018-11-22) - Reglamento Consejo Estabilidad Financiera +3\|La Gaceta 34801]] del 2018-11-22 |
 | Páginas | A. 29 - 58 |
 | Según el sumario de La Gaceta | Decretos Nos. 152-2018, 153-2018,154-2018 |
 

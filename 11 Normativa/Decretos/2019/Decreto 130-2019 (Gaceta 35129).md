@@ -6,7 +6,7 @@ titulo: "DECRETO No. 130-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35129
 gaceta_fecha: "2019-12-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35129 (2019-12-20)|La Gaceta 35129]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35129 (2019-12-20) - Ley de la Palma Aceitera +6|La Gaceta 35129]]"
 paginas: "A. 11 - 18"
 sumario: "Decretos Nos. 147-2019, 130-2019, 148-2019,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191220-35129/download"
@@ -21,7 +21,7 @@ huella: "6cd06e2d2478380c"
 | Tipo de acto | Decreto |
 | Número | 130-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35129 (2019-12-20)\|La Gaceta 35129]] del 2019-12-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35129 (2019-12-20) - Ley de la Palma Aceitera +6\|La Gaceta 35129]] del 2019-12-20 |
 | Páginas | A. 11 - 18 |
 | Según el sumario de La Gaceta | Decretos Nos. 147-2019, 130-2019, 148-2019, |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 145"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 33987
 gaceta_fecha: "2016-03-17"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33987 (2016-03-17)|La Gaceta 33987]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33987 (2016-03-17) - Acuerdos del Consejo Universitario +13|La Gaceta 33987]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdos Nos. 3977, 4006, 4947, 5197, 5198, 145, 198, 199, 200, 201, 202, 221,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160317-33987/download"
@@ -21,7 +21,7 @@ huella: "3b115a7086fd2bf5"
 | Tipo de acto | Acuerdo |
 | Número | 145 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33987 (2016-03-17)\|La Gaceta 33987]] del 2016-03-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33987 (2016-03-17) - Acuerdos del Consejo Universitario +13\|La Gaceta 33987]] del 2016-03-17 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 3977, 4006, 4947, 5197, 5198, 145, 198, 199, 200, 201, 202, 221, |
 

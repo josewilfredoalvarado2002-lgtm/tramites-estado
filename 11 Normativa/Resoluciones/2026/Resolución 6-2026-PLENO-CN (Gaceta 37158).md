@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 6-2026-PLENO/CN"
 emisor: "Poder Legislativo"
 gaceta_numero: 37158
 gaceta_fecha: "2026-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37158 (2026-06-03)|La Gaceta 37158]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37158 (2026-06-03) - Declaratoria de Congreso Abierto +1|La Gaceta 37158]]"
 paginas: "A. 1 - 5"
 sumario: "Resolución No. 6-2026-PLENO/CN"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260603-37158/download"
@@ -21,7 +21,7 @@ huella: "bc505188aac76f83"
 | Tipo de acto | Resolución |
 | Número | 6-2026-PLENO/CN |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37158 (2026-06-03)\|La Gaceta 37158]] del 2026-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37158 (2026-06-03) - Declaratoria de Congreso Abierto +1\|La Gaceta 37158]] del 2026-06-03 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Resolución No. 6-2026-PLENO/CN |
 

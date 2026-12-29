@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 078-D-2016"
 emisor: "Presidencia de la República"
 gaceta_numero: 34277
 gaceta_fecha: "2017-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34277 (2017-02-27)|La Gaceta 34277]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34277 (2017-02-27) - Delegaciones (2)|La Gaceta 34277]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdos Ejecutivos Número 078-C-2016 078-D-2016 A."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170227-34277/download"
@@ -21,7 +21,7 @@ huella: "c307badb561df483"
 | Tipo de acto | Acuerdo |
 | Número | 078-D-2016 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34277 (2017-02-27)\|La Gaceta 34277]] del 2017-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34277 (2017-02-27) - Delegaciones (2)\|La Gaceta 34277]] del 2017-02-27 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Número 078-C-2016 078-D-2016 A. |
 

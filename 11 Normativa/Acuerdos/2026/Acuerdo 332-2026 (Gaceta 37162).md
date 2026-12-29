@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 332-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37162
 gaceta_fecha: "2026-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37162 (2026-06-08)|La Gaceta 37162]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37162 (2026-06-08) - Reforma Regl. Ley Orgánica del Presupuesto +3|La Gaceta 37162]]"
 paginas: "A. 18 - 20"
 sumario: "Acuerdo 358-2026Acuerdos Ejecutivos Números 331-2026, 332-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260608-37162/download"
@@ -21,7 +21,7 @@ huella: "a465639cc29a475a"
 | Tipo de acto | Acuerdo |
 | Número | 332-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37162 (2026-06-08)\|La Gaceta 37162]] del 2026-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37162 (2026-06-08) - Reforma Regl. Ley Orgánica del Presupuesto +3\|La Gaceta 37162]] del 2026-06-08 |
 | Páginas | A. 18 - 20 |
 | Según el sumario de La Gaceta | Acuerdo 358-2026Acuerdos Ejecutivos Números 331-2026, 332-2026 |
 

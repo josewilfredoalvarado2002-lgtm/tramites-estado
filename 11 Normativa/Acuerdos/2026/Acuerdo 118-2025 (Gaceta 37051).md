@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 118-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37051
 gaceta_fecha: "2026-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37051 (2026-01-23)|La Gaceta 37051]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37051 (2026-01-23) - Ley de Centros de Cuidados Infantiles +9|La Gaceta 37051]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo Ejecutivo Número 118-2025, Acuerdos Ejecutivos Nos. 183-2025, 188-2026, 353-2025, 221-2025, 401-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260123-37051/download"
@@ -21,7 +21,7 @@ huella: "2a18de300c130450"
 | Tipo de acto | Acuerdo |
 | Número | 118-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37051 (2026-01-23)\|La Gaceta 37051]] del 2026-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37051 (2026-01-23) - Ley de Centros de Cuidados Infantiles +9\|La Gaceta 37051]] del 2026-01-23 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 118-2025, Acuerdos Ejecutivos Nos. 183-2025, 188-2026, 353-2025, 221-2025, 401-2025 |
 

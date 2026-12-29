@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33953
 gaceta_fecha: "2016-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33953 (2016-02-06)|La Gaceta 33953]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33953 (2016-02-06) - Nombramientos en Cuerpo de Bomberos +28|La Gaceta 33953]]"
 paginas: "A. 15 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160206-33953/download"
@@ -21,7 +21,7 @@ huella: "97eac0c3181a0ca1"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33953 (2016-02-06)\|La Gaceta 33953]] del 2016-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33953 (2016-02-06) - Nombramientos en Cuerpo de Bomberos +28\|La Gaceta 33953]] del 2016-02-06 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

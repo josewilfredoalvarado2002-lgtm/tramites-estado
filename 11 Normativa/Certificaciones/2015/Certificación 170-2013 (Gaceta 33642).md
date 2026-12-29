@@ -6,7 +6,7 @@ titulo: "CERTIFICACION 170-2013"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 33642
 gaceta_fecha: "2015-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33642 (2015-01-27)|La Gaceta 33642]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33642 (2015-01-27) - Directivas del Partido Nacional +3|La Gaceta 33642]]"
 paginas: "A. 2 - 3"
 sumario: "TRIBUNAL SUPREMO ELECTORALCERTIFICACIÓN 170-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150127-33642/download"
@@ -21,7 +21,7 @@ huella: "9dc37623cf9cbefa"
 | Tipo de acto | Certificación |
 | Número | 170-2013 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33642 (2015-01-27)\|La Gaceta 33642]] del 2015-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33642 (2015-01-27) - Directivas del Partido Nacional +3\|La Gaceta 33642]] del 2015-01-27 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | TRIBUNAL SUPREMO ELECTORALCERTIFICACIÓN 170-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 003-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33395
 gaceta_fecha: "2014-04-02"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33395 (2014-04-02)|La Gaceta 33395]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33395 (2014-04-02) - Integración del FONAC +5|La Gaceta 33395]]"
 paginas: "A. 12 - 14"
 sumario: "Acuerda:Establecer en el año 2014 comoJornada Escolar para las Instituciones Privadasa Nivel Nacional, en los grados de la EducaciónBásica (1º a 9º Grado), que actualmentelaboran en horario de 7:00 A.M, a 12:00 M., apartir de la fecha deben cumplir el horariocomprendido de lunes a viernes de 8:00 A.M.a 3:00 P.M. y los sábados de 8:00 a 10:30 A.M.;de 08:00 a 08:30 A.M., de lunes a viernes serádedicado a la formación de valores cívicos,morales y la construcción de ciudadanía. Elsábado el horario será de 08:00 a 10:30A.M.,dedicado de forma alterna al fortalecimientode las asignaturas de matemáticas y español.INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdos Nos.: 043-A-2013 y 003-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140402-33395/download"
@@ -21,7 +21,7 @@ huella: "10b75c99ca88462b"
 | Tipo de acto | Acuerdo |
 | Número | 003-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33395 (2014-04-02)\|La Gaceta 33395]] del 2014-04-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33395 (2014-04-02) - Integración del FONAC +5\|La Gaceta 33395]] del 2014-04-02 |
 | Páginas | A. 12 - 14 |
 | Según el sumario de La Gaceta | Acuerda:Establecer en el año 2014 comoJornada Escolar para las Instituciones Privadasa Nivel Nacional, en los grados de la EducaciónBásica (1º a 9º Grado), que actualmentelaboran en horario de 7:00 A.M, a 12:00 M., apartir de la fecha deben cumplir el horariocomprendido de lunes a viernes de 8:00 A.M.a 3:00 P.M. y los sábados de 8:00 a 10:30 A.M.;de 08:00 a 08:30 A.M., de lunes a viernes serádedicado a la formación de valores cívicos,morales y la construcción de ciudadanía. Elsábado el horario será de 08:00 a 10:30A.M.,dedicado de forma alterna al fortalecimientode las asignaturas de matemáticas y español.INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdos Nos.: 043-A-2013 y 003-2014. |
 

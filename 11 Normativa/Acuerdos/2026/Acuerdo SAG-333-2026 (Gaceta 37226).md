@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-333-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG"
 gaceta_numero: 37226
 gaceta_fecha: "2026-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37226 (2026-08-21)|La Gaceta 37226]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37226 (2026-08-21) - Regulación del Decreto PCM-014-2026 +1|La Gaceta 37226]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. SAG-333-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260821-37226/download"
@@ -21,7 +21,7 @@ huella: "39050d6703622710"
 | Tipo de acto | Acuerdo |
 | Número | SAG-333-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37226 (2026-08-21)\|La Gaceta 37226]] del 2026-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37226 (2026-08-21) - Regulación del Decreto PCM-014-2026 +1\|La Gaceta 37226]] del 2026-08-21 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-333-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 022-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36548
 gaceta_fecha: "2024-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36548 (2024-05-31)|La Gaceta 36548]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36548 (2024-05-31) - Gasolina Superior de 97 RON +4|La Gaceta 36548]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdo No. 022-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240531-36548/download"
@@ -21,7 +21,7 @@ huella: "bea1b67fb7bd9c2d"
 | Tipo de acto | Acuerdo |
 | Número | 022-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36548 (2024-05-31)\|La Gaceta 36548]] del 2024-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36548 (2024-05-31) - Gasolina Superior de 97 RON +4\|La Gaceta 36548]] del 2024-05-31 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 022-2024 |
 

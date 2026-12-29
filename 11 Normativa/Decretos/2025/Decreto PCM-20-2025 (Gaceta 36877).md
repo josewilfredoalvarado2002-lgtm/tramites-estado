@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 20-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36877
 gaceta_fecha: "2025-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36877 (2025-06-30)|La Gaceta 36877]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36877 (2025-06-30) - Reforma Reglamento de Tarifas de la CREE +2|La Gaceta 36877]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250630-36877/download"
@@ -21,7 +21,7 @@ huella: "48ae912ce7803598"
 | Tipo de acto | Decreto |
 | Número | PCM-20-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36877 (2025-06-30)\|La Gaceta 36877]] del 2025-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36877 (2025-06-30) - Reforma Reglamento de Tarifas de la CREE +2\|La Gaceta 36877]] del 2025-06-30 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

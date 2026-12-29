@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-935-2010"
 emisor: "Secretaría de Estado en"
 gaceta_numero: 32455
 gaceta_fecha: "2011-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32455 (2011-03-01)|La Gaceta 32455]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32455 (2011-03-01) - Reglamento Interno del FONADERS +2|La Gaceta 32455]]"
 paginas: "A. 9 - 19"
 sumario: "Acuerdos Nos.: A-933-2010 y A-935- 2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110301-32455/download"
@@ -21,7 +21,7 @@ huella: "1af1a07f65b78f3b"
 | Tipo de acto | Acuerdo |
 | Número | A-935-2010 |
 | Emisor | Secretaría de Estado en |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32455 (2011-03-01)\|La Gaceta 32455]] del 2011-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32455 (2011-03-01) - Reglamento Interno del FONADERS +2\|La Gaceta 32455]] del 2011-03-01 |
 | Páginas | A. 9 - 19 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: A-933-2010 y A-935- 2010. |
 

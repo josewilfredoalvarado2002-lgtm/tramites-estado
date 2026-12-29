@@ -6,7 +6,7 @@ titulo: "DECRETO No. 27-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34870
 gaceta_fecha: "2019-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34870 (2019-02-13)|La Gaceta 34870]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34870 (2019-02-13) - Reserva Ecológica Mico Quemado +2|La Gaceta 34870]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto No. 27-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190213-34870/download"
@@ -21,7 +21,7 @@ huella: "b7dc55b7372b877a"
 | Tipo de acto | Decreto |
 | Número | 27-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34870 (2019-02-13)\|La Gaceta 34870]] del 2019-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34870 (2019-02-13) - Reserva Ecológica Mico Quemado +2\|La Gaceta 34870]] del 2019-02-13 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto No. 27-2016 |
 

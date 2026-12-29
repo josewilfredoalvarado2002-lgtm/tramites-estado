@@ -6,7 +6,7 @@ titulo: "DECRETO No. 4-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35840
 gaceta_fecha: "2022-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04)|La Gaceta 35840]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04) - Ley Reconstrucción del Estado de Derecho +4|La Gaceta 35840]]"
 paginas: "A. 8 - 16"
 sumario: "Decreto No. 4-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220204-35840/download"
@@ -21,7 +21,7 @@ huella: "d48d4d28f688dec2"
 | Tipo de acto | Decreto |
 | Número | 4-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04)\|La Gaceta 35840]] del 2022-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35840 (2022-02-04) - Ley Reconstrucción del Estado de Derecho +4\|La Gaceta 35840]] del 2022-02-04 |
 | Páginas | A. 8 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 4-2022 |
 

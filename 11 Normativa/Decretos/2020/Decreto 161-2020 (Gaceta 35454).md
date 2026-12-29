@@ -6,7 +6,7 @@ titulo: "DECRETO No. 161-2020"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35454
 gaceta_fecha: "2020-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35454 (2020-12-09)|La Gaceta 35454]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35454 (2020-12-09) - Derogación Decreto 5-2020, convenio|La Gaceta 35454]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 161-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201209-35454/download"
@@ -21,7 +21,7 @@ huella: "e57c354bce1eedce"
 | Tipo de acto | Decreto |
 | Número | 161-2020 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35454 (2020-12-09)\|La Gaceta 35454]] del 2020-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35454 (2020-12-09) - Derogación Decreto 5-2020, convenio\|La Gaceta 35454]] del 2020-12-09 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 161-2020 |
 

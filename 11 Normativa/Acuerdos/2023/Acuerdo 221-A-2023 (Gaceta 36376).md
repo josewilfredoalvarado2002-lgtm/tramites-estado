@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 221-A-2023"
 emisor: "Secretaría de Estado en el Despacho de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36376
 gaceta_fecha: "2023-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36376 (2023-11-06)|La Gaceta 36376]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36376 (2023-11-06) - Transporte y traslado de madera en rollo +2|La Gaceta 36376]]"
 paginas: "A. 16"
 sumario: "Acuerdos Ejecutivos Nos. 221-2023,221-A-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231106-36376/download"
@@ -21,7 +21,7 @@ huella: "415df7d529b166d3"
 | Tipo de acto | Acuerdo |
 | Número | 221-A-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36376 (2023-11-06)\|La Gaceta 36376]] del 2023-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36376 (2023-11-06) - Transporte y traslado de madera en rollo +2\|La Gaceta 36376]] del 2023-11-06 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 221-2023,221-A-2023 |
 

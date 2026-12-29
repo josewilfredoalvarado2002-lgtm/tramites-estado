@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 046-2022"
 emisor: "Secretaría de Estado en los Despachos de Desarrollo Económico"
 gaceta_numero: 35944
 gaceta_fecha: "2022-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35944 (2022-06-08)|La Gaceta 35944]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35944 (2022-06-08) - Derogación Decreto 100-2021 +5|La Gaceta 35944]]"
 paginas: "A. 4"
 sumario: "Acuerdo Ministerial No. 046-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220608-35944/download"
@@ -21,7 +21,7 @@ huella: "70e5b964b8087f5b"
 | Tipo de acto | Acuerdo |
 | Número | 046-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35944 (2022-06-08)\|La Gaceta 35944]] del 2022-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35944 (2022-06-08) - Derogación Decreto 100-2021 +5\|La Gaceta 35944]] del 2022-06-08 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 046-2022 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO 72-2025"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 37006
 gaceta_fecha: "2025-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37006 (2025-11-29)|La Gaceta 37006]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37006 (2025-11-29) - Reglamento Consejos Electorales +1|La Gaceta 37006]]"
 paginas: "A. 1 - 11"
 sumario: "Certificaciones, Acuerdos Nos. 72-2025, 73-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251129-37006/download"
@@ -21,7 +21,7 @@ huella: "f36e6881b89f5d1a"
 | Tipo de acto | Acuerdo |
 | Número | 72-2025 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37006 (2025-11-29)\|La Gaceta 37006]] del 2025-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37006 (2025-11-29) - Reglamento Consejos Electorales +1\|La Gaceta 37006]] del 2025-11-29 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Certificaciones, Acuerdos Nos. 72-2025, 73-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-17-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36083
 gaceta_fecha: "2022-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36083 (2022-11-22)|La Gaceta 36083]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36083 (2022-11-22) - Ley de la Ruta Maya +2|La Gaceta 36083]]"
 paginas: "A. 9 - 14"
 sumario: "Decreto Ejecutivo número PCM-17-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221122-36083/download"
@@ -21,7 +21,7 @@ huella: "e87425a3a98b7540"
 | Tipo de acto | Decreto |
 | Número | PCM-17-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36083 (2022-11-22)\|La Gaceta 36083]] del 2022-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36083 (2022-11-22) - Ley de la Ruta Maya +2\|La Gaceta 36083]] del 2022-11-22 |
 | Páginas | A. 9 - 14 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-17-2022 |
 

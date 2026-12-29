@@ -6,7 +6,7 @@ titulo: "DECRETO No. 67-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35131
 gaceta_fecha: "2019-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35131 (2019-12-23)|La Gaceta 35131]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35131 (2019-12-23) - Uso y goce de inmueble del IHMA +1|La Gaceta 35131]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Nos. 67-2019, 155-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191223-35131/download"
@@ -21,7 +21,7 @@ huella: "8aff07801b5eb9e3"
 | Tipo de acto | Decreto |
 | Número | 67-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35131 (2019-12-23)\|La Gaceta 35131]] del 2019-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35131 (2019-12-23) - Uso y goce de inmueble del IHMA +1\|La Gaceta 35131]] del 2019-12-23 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 67-2019, 155-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 012-a-2014"
 emisor: "Presidencia"
 gaceta_numero: 34409
 gaceta_fecha: "2017-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34409 (2017-08-05)|La Gaceta 34409]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34409 (2017-08-05) - Ley General de Pesca y Acuicultura +4|La Gaceta 34409]]"
 paginas: "A. 77 - 78"
 sumario: "Decretos Nos. 106-2015, 159-2016, 19-2017,PODER EJECUTIVO: Decreto Ejecutivo número PCM-042-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo número 012-A-2014, Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170805-34409/download"
@@ -21,7 +21,7 @@ huella: "2717b42aecd757d8"
 | Tipo de acto | Acuerdo |
 | Número | 012-a-2014 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34409 (2017-08-05)\|La Gaceta 34409]] del 2017-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34409 (2017-08-05) - Ley General de Pesca y Acuicultura +4\|La Gaceta 34409]] del 2017-08-05 |
 | Páginas | A. 77 - 78 |
 | Según el sumario de La Gaceta | Decretos Nos. 106-2015, 159-2016, 19-2017,PODER EJECUTIVO: Decreto Ejecutivo número PCM-042-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo número 012-A-2014, Certificación |
 

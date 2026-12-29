@@ -6,7 +6,7 @@ titulo: "ACUERDO SAR No. 014-2020"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 35166
 gaceta_fecha: "2020-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35166 (2020-02-04)|La Gaceta 35166]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35166 (2020-02-04) - Reforma Reglamento Garantías Mobiliarias +2|La Gaceta 35166]]"
 paginas: "A. 9 - 10"
 sumario: "No. 014-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200204-35166/download"
@@ -21,7 +21,7 @@ huella: "9b7a18422a905d59"
 | Tipo de acto | Acuerdo |
 | Número | 014-2020 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35166 (2020-02-04)\|La Gaceta 35166]] del 2020-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35166 (2020-02-04) - Reforma Reglamento Garantías Mobiliarias +2\|La Gaceta 35166]] del 2020-02-04 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | No. 014-2020 |
 

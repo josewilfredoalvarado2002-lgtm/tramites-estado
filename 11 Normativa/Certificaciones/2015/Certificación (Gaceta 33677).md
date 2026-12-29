@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE ESTADO EN LOSDESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN"
 gaceta_numero: 33677
 gaceta_fecha: "2015-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33677 (2015-03-09)|La Gaceta 33677]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33677 (2015-03-09) - Personalidad Soporte para el Desarrollo|La Gaceta 33677]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación No. 161-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150309-33677/download"
@@ -21,7 +21,7 @@ huella: "2ec4990d4432cdfe"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOSDESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33677 (2015-03-09)\|La Gaceta 33677]] del 2015-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33677 (2015-03-09) - Personalidad Soporte para el Desarrollo\|La Gaceta 33677]] del 2015-03-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación No. 161-2015. |
 

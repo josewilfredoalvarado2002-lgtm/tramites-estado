@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35531
 gaceta_fecha: "2021-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35531 (2021-03-01)|La Gaceta 35531]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35531 (2021-03-01) - Reglamento Liquidación Fondos a Partidos +2|La Gaceta 35531]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210301-35531/download"
@@ -21,7 +21,7 @@ huella: "cf31deba42352971"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35531 (2021-03-01)\|La Gaceta 35531]] del 2021-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35531 (2021-03-01) - Reglamento Liquidación Fondos a Partidos +2\|La Gaceta 35531]] del 2021-03-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

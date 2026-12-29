@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 181-2017"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34364
 gaceta_fecha: "2017-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34364 (2017-06-14)|La Gaceta 34364]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34364 (2017-06-14) - Arrendamiento de terreno, SAG 039-2017|La Gaceta 34364]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 181-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170614-34364/download"
@@ -21,7 +21,7 @@ huella: "451e5b5170c6cfe2"
 | Tipo de acto | Acuerdo |
 | Número | 181-2017 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34364 (2017-06-14)\|La Gaceta 34364]] del 2017-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34364 (2017-06-14) - Arrendamiento de terreno, SAG 039-2017\|La Gaceta 34364]] del 2017-06-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 181-2017 |
 

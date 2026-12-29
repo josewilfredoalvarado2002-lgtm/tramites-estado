@@ -6,7 +6,7 @@ titulo: "ACUERDO No. ADUANAS-DE-042-2026"
 emisor: "Administración Aduanera de Honduras"
 gaceta_numero: 37280
 gaceta_fecha: "2026-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37280 (2026-10-28)|La Gaceta 37280]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37280 (2026-10-28) - Prescripción tributaria y aduanera de oficio|La Gaceta 37280]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. ADUANAS-DE-042-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261028-37280/download"
@@ -21,7 +21,7 @@ huella: "810912e481dee294"
 | Tipo de acto | Acuerdo |
 | Número | ADUANAS-DE-042-2026 |
 | Emisor | Administración Aduanera de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37280 (2026-10-28)\|La Gaceta 37280]] del 2026-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37280 (2026-10-28) - Prescripción tributaria y aduanera de oficio\|La Gaceta 37280]] del 2026-10-28 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. ADUANAS-DE-042-2026 |
 

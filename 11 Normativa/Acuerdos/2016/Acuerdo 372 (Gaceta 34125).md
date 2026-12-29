@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 372"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34125
 gaceta_fecha: "2016-08-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34125 (2016-08-30)|La Gaceta 34125]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34125 (2016-08-30) - Ajuste salarial a docentes +5|La Gaceta 34125]]"
 paginas: "A. 4"
 sumario: "Decreto No. 133-2015 A SECRETARÍA DE FINANZAS: Acuerdos Números: 366-2016, 371, 372 PODER EJECUTIVO"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160830-34125/download"
@@ -21,7 +21,7 @@ huella: "9264f78a73dc7b77"
 | Tipo de acto | Acuerdo |
 | Número | 372 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34125 (2016-08-30)\|La Gaceta 34125]] del 2016-08-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34125 (2016-08-30) - Ajuste salarial a docentes +5\|La Gaceta 34125]] del 2016-08-30 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Decreto No. 133-2015 A SECRETARÍA DE FINANZAS: Acuerdos Números: 366-2016, 371, 372 PODER EJECUTIVO |
 

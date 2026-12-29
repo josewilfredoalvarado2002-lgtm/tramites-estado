@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-081-2018"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34846
 gaceta_fecha: "2019-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34846 (2019-01-16)|La Gaceta 34846]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34846 (2019-01-16) - Fideicomiso turístico con BANHPROVI +1|La Gaceta 34846]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo número PCM-081-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190116-34846/download"
@@ -21,7 +21,7 @@ huella: "7c1e1b2aff555e33"
 | Tipo de acto | Decreto |
 | Número | PCM-081-2018 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34846 (2019-01-16)\|La Gaceta 34846]] del 2019-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34846 (2019-01-16) - Fideicomiso turístico con BANHPROVI +1\|La Gaceta 34846]] del 2019-01-16 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-081-2018 |
 

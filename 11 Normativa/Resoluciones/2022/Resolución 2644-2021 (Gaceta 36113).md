@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 2644-2021"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36113
 gaceta_fecha: "2022-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36113 (2022-12-27)|La Gaceta 36113]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36113 (2022-12-27) - Personalidad jurídica agua Opimuca|La Gaceta 36113]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 2644-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221227-36113/download"
@@ -21,7 +21,7 @@ huella: "851c313d733b2845"
 | Tipo de acto | Resolución |
 | Número | 2644-2021 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36113 (2022-12-27)\|La Gaceta 36113]] del 2022-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36113 (2022-12-27) - Personalidad jurídica agua Opimuca\|La Gaceta 36113]] del 2022-12-27 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 2644-2021 |
 

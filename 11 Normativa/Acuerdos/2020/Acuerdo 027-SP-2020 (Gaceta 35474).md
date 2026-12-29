@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 027-SP-2020"
 emisor: "Presidencia"
 gaceta_numero: 35474
 gaceta_fecha: "2020-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35474 (2020-12-31)|La Gaceta 35474]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35474 (2020-12-31) - Reglamento de Personal de la Presidencia +5|La Gaceta 35474]]"
 paginas: "A. 22 - 44"
 sumario: "Acuerdo Ejecutivo número 027-SP-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201231-35474/download"
@@ -21,7 +21,7 @@ huella: "2ba185504c5e23ac"
 | Tipo de acto | Acuerdo |
 | Número | 027-SP-2020 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35474 (2020-12-31)\|La Gaceta 35474]] del 2020-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35474 (2020-12-31) - Reglamento de Personal de la Presidencia +5\|La Gaceta 35474]] del 2020-12-31 |
 | Páginas | A. 22 - 44 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 027-SP-2020 |
 

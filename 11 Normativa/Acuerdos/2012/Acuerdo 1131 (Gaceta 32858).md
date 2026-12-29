@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1131"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32858
 gaceta_fecha: "2012-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32858 (2012-06-28)|La Gaceta 32858]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32858 (2012-06-28) - Personalidad Centro Cultural Sampedrano +4|La Gaceta 32858]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 1131."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120628-32858/download"
@@ -21,7 +21,7 @@ huella: "e971dc5641dcf50d"
 | Tipo de acto | Acuerdo |
 | Número | 1131 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32858 (2012-06-28)\|La Gaceta 32858]] del 2012-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32858 (2012-06-28) - Personalidad Centro Cultural Sampedrano +4\|La Gaceta 32858]] del 2012-06-28 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 1131. |
 

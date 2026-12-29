@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-005-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35542
 gaceta_fecha: "2021-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35542 (2021-03-12)|La Gaceta 35542]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35542 (2021-03-12) - Política Nacional del Adulto Mayor 2021-2050|La Gaceta 35542]]"
 paginas: "A. 1 - 20"
 sumario: "Decreto Ejecutivo número PCM-005-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210312-35542/download"
@@ -21,7 +21,7 @@ huella: "15c47968ca33432c"
 | Tipo de acto | Decreto |
 | Número | PCM-005-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35542 (2021-03-12)\|La Gaceta 35542]] del 2021-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35542 (2021-03-12) - Política Nacional del Adulto Mayor 2021-2050\|La Gaceta 35542]] del 2021-03-12 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-005-2021 |
 

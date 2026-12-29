@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34493
 gaceta_fecha: "2017-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34493 (2017-11-16)|La Gaceta 34493]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34493 (2017-11-16) - Personalidad agua Las Camelias +1|La Gaceta 34493]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación No. 1651-2017Certificación del Acuerdo No. 72-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171016-34493/download"
@@ -21,7 +21,7 @@ huella: "48c9c27e5c56b19f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34493 (2017-11-16)\|La Gaceta 34493]] del 2017-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34493 (2017-11-16) - Personalidad agua Las Camelias +1\|La Gaceta 34493]] del 2017-11-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación No. 1651-2017Certificación del Acuerdo No. 72-2017 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-071-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32683
 gaceta_fecha: "2011-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32683 (2011-12-01)|La Gaceta 32683]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32683 (2011-12-01) - Unidad de Seguimiento Comisión de la Verdad|La Gaceta 32683]]"
 paginas: "A. 1 - 4"
 sumario: "PODER EJECUTIVOPCM-071-2011 Decreta: Créase la Unidad de Seguimiento de las Recomendaciones de la Comisión de la Verdad y la Reconciliación, contenidas en su Informe presentado el siete (7) de julio del año dos mil once (2011) como ente adscrito a la Secretaría de Estado en los Despachos de Justicia y Derechos Humanos."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111201-32683/download"
@@ -21,7 +21,7 @@ huella: "62ca593227ddc4fa"
 | Tipo de acto | Decreto |
 | Número | PCM-071-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32683 (2011-12-01)\|La Gaceta 32683]] del 2011-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32683 (2011-12-01) - Unidad de Seguimiento Comisión de la Verdad\|La Gaceta 32683]] del 2011-12-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-071-2011 Decreta: Créase la Unidad de Seguimiento de las Recomendaciones de la Comisión de la Verdad y la Reconciliación, contenidas en su Informe presentado el siete (7) de julio del año dos mil once (2011) como ente adscrito a la Secretaría de Estado en los Despachos de Justicia y Derechos Humanos. |
 

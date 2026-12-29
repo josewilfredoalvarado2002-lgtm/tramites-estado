@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 213-DE-INAMI-2025"
 emisor: "Instituto Nacional para la Atención a Menores Infractores (INAMI)"
 gaceta_numero: 37002
 gaceta_fecha: "2025-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37002 (2025-11-25)|La Gaceta 37002]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37002 (2025-11-25) - Atención de Adolescentes Infractores +1|La Gaceta 37002]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo No. 213-DE-INAMI-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251125-37002/download"
@@ -21,7 +21,7 @@ huella: "d28d83cea471b0b6"
 | Tipo de acto | Acuerdo |
 | Número | 213-DE-INAMI-2025 |
 | Emisor | Instituto Nacional para la Atención a Menores Infractores (INAMI) |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37002 (2025-11-25)\|La Gaceta 37002]] del 2025-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37002 (2025-11-25) - Atención de Adolescentes Infractores +1\|La Gaceta 37002]] del 2025-11-25 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 213-DE-INAMI-2025 |
 

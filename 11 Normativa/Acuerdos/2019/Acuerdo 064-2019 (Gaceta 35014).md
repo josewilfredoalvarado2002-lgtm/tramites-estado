@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 064-2019"
 emisor: "Servicio de Desarrollo Económico"
 gaceta_numero: 35014
 gaceta_fecha: "2019-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35014 (2019-08-05)|La Gaceta 35014]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35014 (2019-08-05) - Declaración Mensual de Compras +1|La Gaceta 35014]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Ministerial No. 064-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190805-35014/download"
@@ -21,7 +21,7 @@ huella: "f1ad5a6803b448d2"
 | Tipo de acto | Acuerdo |
 | Número | 064-2019 |
 | Emisor | Servicio de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35014 (2019-08-05)\|La Gaceta 35014]] del 2019-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35014 (2019-08-05) - Declaración Mensual de Compras +1\|La Gaceta 35014]] del 2019-08-05 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 064-2019 |
 

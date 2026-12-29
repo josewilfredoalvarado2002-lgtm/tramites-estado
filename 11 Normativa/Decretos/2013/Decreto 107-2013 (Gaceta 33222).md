@@ -6,7 +6,7 @@ titulo: "DECRETO No. 107-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33222
 gaceta_fecha: "2013-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06)|La Gaceta 33222]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06) - Ley Régimen de Aportaciones Privadas (RAP) +7|La Gaceta 33222]]"
 paginas: "A. 46 - 56"
 sumario: "Decretos Nos.: 107-2013, 120-2013, 170-2013, 173-2013, 176-2013 y 196-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130906-33222/download"
@@ -21,7 +21,7 @@ huella: "d6ba892c6c4cb9fb"
 | Tipo de acto | Decreto |
 | Número | 107-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06)\|La Gaceta 33222]] del 2013-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06) - Ley Régimen de Aportaciones Privadas (RAP) +7\|La Gaceta 33222]] del 2013-09-06 |
 | Páginas | A. 46 - 56 |
 | Según el sumario de La Gaceta | Decretos Nos.: 107-2013, 120-2013, 170-2013, 173-2013, 176-2013 y 196-2013. |
 

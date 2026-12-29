@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 132-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35801
 gaceta_fecha: "2021-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18)|La Gaceta 35801]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18) - Reglamento Ley del Instituto del Diabético +5|La Gaceta 35801]]"
 paginas: "A. 26 - 39"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211218-35801/download"
@@ -21,7 +21,7 @@ huella: "0f2f905c05979c68"
 | Tipo de acto | Acuerdo |
 | Número | 132-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18)\|La Gaceta 35801]] del 2021-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35801 (2021-12-18) - Reglamento Ley del Instituto del Diabético +5\|La Gaceta 35801]] del 2021-12-18 |
 | Páginas | A. 26 - 39 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

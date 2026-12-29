@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1534-2022"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36198
 gaceta_fecha: "2023-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36198 (2023-04-05)|La Gaceta 36198]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36198 (2023-04-05) - Personalidad jurídica agua San Bernardo|La Gaceta 36198]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1534-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230405-36198/download"
@@ -21,7 +21,7 @@ huella: "6e98da4e67062131"
 | Tipo de acto | Resolución |
 | Número | 1534-2022 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36198 (2023-04-05)\|La Gaceta 36198]] del 2023-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36198 (2023-04-05) - Personalidad jurídica agua San Bernardo\|La Gaceta 36198]] del 2023-04-05 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1534-2022 |
 

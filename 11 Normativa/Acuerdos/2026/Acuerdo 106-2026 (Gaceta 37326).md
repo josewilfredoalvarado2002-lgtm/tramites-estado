@@ -6,7 +6,7 @@ titulo: "ACUERDO SDN. No. 106-2026"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 37326
 gaceta_fecha: "2026-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21)|La Gaceta 37326]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21) - Reforma Reglamento de Tarifas, CREE +4|La Gaceta 37326]]"
 paginas: "A. 47 - 52"
 sumario: "Acuerdo SDN. No. 106-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261221-37326/download"
@@ -21,7 +21,7 @@ huella: "963c1c500deda69d"
 | Tipo de acto | Acuerdo |
 | Número | 106-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21)\|La Gaceta 37326]] del 2026-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21) - Reforma Reglamento de Tarifas, CREE +4\|La Gaceta 37326]] del 2026-12-21 |
 | Páginas | A. 47 - 52 |
 | Según el sumario de La Gaceta | Acuerdo SDN. No. 106-2026 |
 

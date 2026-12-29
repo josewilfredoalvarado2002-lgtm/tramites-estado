@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 03-DT"
 emisor: "Secretaría de Relaciones Exteriores"
 gaceta_numero: 32499
 gaceta_fecha: "2011-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32499 (2011-04-26)|La Gaceta 32499]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32499 (2011-04-26) - Convenio Conservación Atún del Atlántico|La Gaceta 32499]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 03-DT.SECRETARÍA DE GOBERNACIÓN Y JUSTICIA: Acuerdo No. 458-2011 (B-16)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110426-32499/download"
@@ -21,7 +21,7 @@ huella: "91932426ee56c58a"
 | Tipo de acto | Acuerdo |
 | Número | 03-DT |
 | Emisor | Secretaría de Relaciones Exteriores |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32499 (2011-04-26)\|La Gaceta 32499]] del 2011-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32499 (2011-04-26) - Convenio Conservación Atún del Atlántico\|La Gaceta 32499]] del 2011-04-26 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 03-DT.SECRETARÍA DE GOBERNACIÓN Y JUSTICIA: Acuerdo No. 458-2011 (B-16) |
 

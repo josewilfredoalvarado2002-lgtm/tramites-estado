@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO No. 001-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33377
 gaceta_fecha: "2014-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33377 (2014-03-12)|La Gaceta 33377]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33377 (2014-03-12) - Reglamento Sanciones Ley de Transparencia +3|La Gaceta 33377]]"
 paginas: "A. 2 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140312-33377/download"
@@ -21,7 +21,7 @@ huella: "35872b66847cbc49"
 | Tipo de acto | Decreto |
 | Número | 001-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33377 (2014-03-12)\|La Gaceta 33377]] del 2014-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33377 (2014-03-12) - Reglamento Sanciones Ley de Transparencia +3\|La Gaceta 33377]] del 2014-03-12 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación, Resolución"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 37239
 gaceta_fecha: "2026-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37239 (2026-09-05)|La Gaceta 37239]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37239 (2026-09-05) - Personalidad jurídica agua 19 de Septiembre|La Gaceta 37239]]"
 paginas: "A. 1 - 12"
 sumario: "Certificación, Resolución"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260905-37239/download"
@@ -21,7 +21,7 @@ huella: "2b3e1ff0124aca7e"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37239 (2026-09-05)\|La Gaceta 37239]] del 2026-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37239 (2026-09-05) - Personalidad jurídica agua 19 de Septiembre\|La Gaceta 37239]] del 2026-09-05 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Certificación, Resolución |
 

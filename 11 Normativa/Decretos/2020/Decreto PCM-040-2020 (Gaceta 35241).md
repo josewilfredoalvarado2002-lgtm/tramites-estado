@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-040-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35241
 gaceta_fecha: "2020-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35241 (2020-05-03)|La Gaceta 35241]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35241 (2020-05-03) - Prórroga de restricción de derechos|La Gaceta 35241]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-040-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200503-35241-2/download"
@@ -21,7 +21,7 @@ huella: "a4463bd415ede208"
 | Tipo de acto | Decreto |
 | Número | PCM-040-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35241 (2020-05-03)\|La Gaceta 35241]] del 2020-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35241 (2020-05-03) - Prórroga de restricción de derechos\|La Gaceta 35241]] del 2020-05-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-040-2020 |
 

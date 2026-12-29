@@ -6,7 +6,7 @@ titulo: "DECRETO No. 106-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32575
 gaceta_fecha: "2011-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32575 (2011-07-23)|La Gaceta 32575]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32575 (2011-07-23) - Lempira, cuna de la identidad nacional +1|La Gaceta 32575]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 106-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110723-32575/download"
@@ -21,7 +21,7 @@ huella: "b9c4deab357eff58"
 | Tipo de acto | Decreto |
 | Número | 106-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32575 (2011-07-23)\|La Gaceta 32575]] del 2011-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32575 (2011-07-23) - Lempira, cuna de la identidad nacional +1\|La Gaceta 32575]] del 2011-07-23 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 106-2010. |
 

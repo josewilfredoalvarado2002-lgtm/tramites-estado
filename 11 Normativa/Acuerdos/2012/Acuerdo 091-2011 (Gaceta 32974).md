@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 091-2011"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN"
 gaceta_numero: 32974
 gaceta_fecha: "2012-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32974 (2012-11-14)|La Gaceta 32974]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32974 (2012-11-14) - Contrato vial Dos Caminos-El Crique +7|La Gaceta 32974]]"
 paginas: "A. 12"
 sumario: "Acuerdos Nos.: 088-2011, 089-2011, 090-2011 y 091-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121114-32974/download"
@@ -21,7 +21,7 @@ huella: "a13592d6b78e536c"
 | Tipo de acto | Acuerdo |
 | Número | 091-2011 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32974 (2012-11-14)\|La Gaceta 32974]] del 2012-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32974 (2012-11-14) - Contrato vial Dos Caminos-El Crique +7\|La Gaceta 32974]] del 2012-11-14 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 088-2011, 089-2011, 090-2011 y 091-2011. |
 

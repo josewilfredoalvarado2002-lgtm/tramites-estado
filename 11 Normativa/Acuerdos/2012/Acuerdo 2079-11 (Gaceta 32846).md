@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2079-11"
 emisor: "Secretaría de Agricultura y Ganadería SAG"
 gaceta_numero: 32846
 gaceta_fecha: "2012-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32846 (2012-06-14)|La Gaceta 32846]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32846 (2012-06-14) - Reglamento General de Distritos de Riego|La Gaceta 32846]]"
 paginas: "A. 1 - 12"
 sumario: "SECRETARÍA DE AGRICULTURA Y GANADERÍA “SAG”Acuerdo No. 2079-11"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120614-32846/download"
@@ -21,7 +21,7 @@ huella: "2e446f9ec886b248"
 | Tipo de acto | Acuerdo |
 | Número | 2079-11 |
 | Emisor | Secretaría de Agricultura y Ganadería SAG |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32846 (2012-06-14)\|La Gaceta 32846]] del 2012-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32846 (2012-06-14) - Reglamento General de Distritos de Riego\|La Gaceta 32846]] del 2012-06-14 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | SECRETARÍA DE AGRICULTURA Y GANADERÍA “SAG”Acuerdo No. 2079-11 |
 

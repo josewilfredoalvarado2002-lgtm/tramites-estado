@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 228-2020"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 35440
 gaceta_fecha: "2020-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35440 (2020-11-25)|La Gaceta 35440]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35440 (2020-11-25) - Exportación de frijol rojo +1|La Gaceta 35440]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 228-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201125-35440/download"
@@ -21,7 +21,7 @@ huella: "c64b2d08b3041e54"
 | Tipo de acto | Acuerdo |
 | Número | 228-2020 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35440 (2020-11-25)\|La Gaceta 35440]] del 2020-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35440 (2020-11-25) - Exportación de frijol rojo +1\|La Gaceta 35440]] del 2020-11-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 228-2020 |
 

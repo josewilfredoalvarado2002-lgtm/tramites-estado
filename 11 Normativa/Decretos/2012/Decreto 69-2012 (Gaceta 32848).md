@@ -6,7 +6,7 @@ titulo: "DECRETO No. 69-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32848
 gaceta_fecha: "2012-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32848 (2012-06-16)|La Gaceta 32848]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32848 (2012-06-16) - Contrato supervisión bacheo, Santa Lucía +1|La Gaceta 32848]]"
 paginas: "A. 5 - 16"
 sumario: "Decreto 67-2012 y 69-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120616-32848/download"
@@ -21,7 +21,7 @@ huella: "5290306e98d9c639"
 | Tipo de acto | Decreto |
 | Número | 69-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32848 (2012-06-16)\|La Gaceta 32848]] del 2012-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32848 (2012-06-16) - Contrato supervisión bacheo, Santa Lucía +1\|La Gaceta 32848]] del 2012-06-16 |
 | Páginas | A. 5 - 16 |
 | Según el sumario de La Gaceta | Decreto 67-2012 y 69-2012. |
 

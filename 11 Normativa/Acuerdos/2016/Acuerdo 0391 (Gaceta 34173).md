@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0391"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34173
 gaceta_fecha: "2016-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34173 (2016-10-29)|La Gaceta 34173]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34173 (2016-10-29) - Enmienda Préstamo FIDA I-899-HN +3|La Gaceta 34173]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo No. 0391"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161029-34173/download"
@@ -21,7 +21,7 @@ huella: "58ce1e8a139a151d"
 | Tipo de acto | Acuerdo |
 | Número | 0391 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34173 (2016-10-29)\|La Gaceta 34173]] del 2016-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34173 (2016-10-29) - Enmienda Préstamo FIDA I-899-HN +3\|La Gaceta 34173]] del 2016-10-29 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0391 |
 

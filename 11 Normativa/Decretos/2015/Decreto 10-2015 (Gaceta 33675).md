@@ -6,7 +6,7 @@ titulo: "DECRETO No. 10-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33675
 gaceta_fecha: "2015-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33675 (2015-03-06)|La Gaceta 33675]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33675 (2015-03-06) - Medidas sobre Centros de Internamiento +4|La Gaceta 33675]]"
 paginas: "A. 13 - 16"
 sumario: "Acuerdos Nos. 320-2014 y 321-2014.PODER EJECUTIVO: Decretos Ejecutivos Nos.: PCM-010-2015 y PCM-011-2015.PODER LEGISLATIVO: Decreto 10-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150306-33675/download"
@@ -21,7 +21,7 @@ huella: "3493535ba7accec8"
 | Tipo de acto | Decreto |
 | Número | 10-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33675 (2015-03-06)\|La Gaceta 33675]] del 2015-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33675 (2015-03-06) - Medidas sobre Centros de Internamiento +4\|La Gaceta 33675]] del 2015-03-06 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 320-2014 y 321-2014.PODER EJECUTIVO: Decretos Ejecutivos Nos.: PCM-010-2015 y PCM-011-2015.PODER LEGISLATIVO: Decreto 10-2015 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 67-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36702
 gaceta_fecha: "2024-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36702 (2024-11-29)|La Gaceta 36702]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36702 (2024-11-29) - Modelo de Despachos Judiciales Abiertos +2|La Gaceta 36702]]"
 paginas: "A. 10 - 36"
 sumario: "Decreto No. 67-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241129-36702/download"
@@ -21,7 +21,7 @@ huella: "df898ebb85ec0843"
 | Tipo de acto | Decreto |
 | Número | 67-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36702 (2024-11-29)\|La Gaceta 36702]] del 2024-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36702 (2024-11-29) - Modelo de Despachos Judiciales Abiertos +2\|La Gaceta 36702]] del 2024-11-29 |
 | Páginas | A. 10 - 36 |
 | Según el sumario de La Gaceta | Decreto No. 67-2024 |
 

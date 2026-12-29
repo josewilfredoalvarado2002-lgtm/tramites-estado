@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34901
 gaceta_fecha: "2019-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34901 (2019-03-21)|La Gaceta 34901]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34901 (2019-03-21) - Delegación de firma en el CESCCO +1|La Gaceta 34901]]"
 paginas: "A. 2 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190321-34901/download"
@@ -21,7 +21,7 @@ huella: "5b367edcae0fd308"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34901 (2019-03-21)\|La Gaceta 34901]] del 2019-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34901 (2019-03-21) - Delegación de firma en el CESCCO +1\|La Gaceta 34901]] del 2019-03-21 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

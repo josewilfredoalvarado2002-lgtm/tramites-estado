@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 401-2017"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34516
 gaceta_fecha: "2017-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34516 (2017-12-13)|La Gaceta 34516]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34516 (2017-12-13) - Gastos de representación 2017 +5|La Gaceta 34516]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo No. 401-2017; PRESIDENCIA DE LA REPÚBLICA: Acuerdos Ejecutivos números 062-2017,046-2017, 046-A-2017, 046-B-2017 y"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171213-34516/download"
@@ -21,7 +21,7 @@ huella: "ad8cc0b7c5bd8b8b"
 | Tipo de acto | Acuerdo |
 | Número | 401-2017 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34516 (2017-12-13)\|La Gaceta 34516]] del 2017-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34516 (2017-12-13) - Gastos de representación 2017 +5\|La Gaceta 34516]] del 2017-12-13 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 401-2017; PRESIDENCIA DE LA REPÚBLICA: Acuerdos Ejecutivos números 062-2017,046-2017, 046-A-2017, 046-B-2017 y |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 31-2021"
 emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 35737
 gaceta_fecha: "2021-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35737 (2021-10-04)|La Gaceta 35737]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35737 (2021-10-04) - Funcionarios de inspección de la CREE +4|La Gaceta 35737]]"
 paginas: "A. 4 - 12"
 sumario: "Acuerdo No. 31-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211004-35737/download"
@@ -21,7 +21,7 @@ huella: "060501800ba70787"
 | Tipo de acto | Acuerdo |
 | Número | 31-2021 |
 | Emisor | Agencia de Regulación Sanitaria (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35737 (2021-10-04)\|La Gaceta 35737]] del 2021-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35737 (2021-10-04) - Funcionarios de inspección de la CREE +4\|La Gaceta 35737]] del 2021-10-04 |
 | Páginas | A. 4 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 31-2021 |
 

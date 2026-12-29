@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 621"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33301
 gaceta_fecha: "2013-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11)|La Gaceta 33301]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11) - Ley Orgánica Profesionales Aeronáuticos +12|La Gaceta 33301]]"
 paginas: "A. 37 - 40"
 sumario: "Acuerdos Ejecutivos Nos.: 603 y 621."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131211-33301/download"
@@ -21,7 +21,7 @@ huella: "15c98faa81c56134"
 | Tipo de acto | Acuerdo |
 | Número | 621 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11)\|La Gaceta 33301]] del 2013-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11) - Ley Orgánica Profesionales Aeronáuticos +12\|La Gaceta 33301]] del 2013-12-11 |
 | Páginas | A. 37 - 40 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 603 y 621. |
 

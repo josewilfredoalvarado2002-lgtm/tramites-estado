@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 105-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35303
 gaceta_fecha: "2020-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35303 (2020-07-04)|La Gaceta 35303]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35303 (2020-07-04) - Precios máximos de la canasta básica +1|La Gaceta 35303]]"
 paginas: "A. 5 - 12"
 sumario: "Acuerdos Ministeriales Nos. 104-2020, 105-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200704-35303/download"
@@ -21,7 +21,7 @@ huella: "14087624ebefc1a9"
 | Tipo de acto | Acuerdo |
 | Número | 105-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35303 (2020-07-04)\|La Gaceta 35303]] del 2020-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35303 (2020-07-04) - Precios máximos de la canasta básica +1\|La Gaceta 35303]] del 2020-07-04 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 104-2020, 105-2020 |
 

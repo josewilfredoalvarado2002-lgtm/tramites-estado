@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34073
 gaceta_fecha: "2016-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34073 (2016-06-30)|La Gaceta 34073]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34073 (2016-06-30) - Ampliación presupuestaria de personal +6|La Gaceta 34073]]"
 paginas: "A. 8 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160630-34073/download"
@@ -21,7 +21,7 @@ huella: "420eb2755f219230"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34073 (2016-06-30)\|La Gaceta 34073]] del 2016-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34073 (2016-06-30) - Ampliación presupuestaria de personal +6\|La Gaceta 34073]] del 2016-06-30 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

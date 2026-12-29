@@ -6,7 +6,7 @@ titulo: "DECRETO No. 23-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34015
 gaceta_fecha: "2016-04-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34015 (2016-04-23)|La Gaceta 34015]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34015 (2016-04-23) - Convenio con la OEA para la MACCIH +2|La Gaceta 34015]]"
 paginas: "A. 3 - 17"
 sumario: "Decreto No. 23-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160423-34015/download"
@@ -21,7 +21,7 @@ huella: "e3731a89fca23c1e"
 | Tipo de acto | Decreto |
 | Número | 23-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34015 (2016-04-23)\|La Gaceta 34015]] del 2016-04-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34015 (2016-04-23) - Convenio con la OEA para la MACCIH +2\|La Gaceta 34015]] del 2016-04-23 |
 | Páginas | A. 3 - 17 |
 | Según el sumario de La Gaceta | Decreto No. 23-2016 |
 

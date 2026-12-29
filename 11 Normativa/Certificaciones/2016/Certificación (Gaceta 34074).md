@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34074
 gaceta_fecha: "2016-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34074 (2016-07-01)|La Gaceta 34074]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34074 (2016-07-01) - Reglamento de Comercialización de Café +1|La Gaceta 34074]]"
 paginas: "A. 25 - 28"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160701-34074/download"
@@ -21,7 +21,7 @@ huella: "dd034f6207d59a69"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34074 (2016-07-01)\|La Gaceta 34074]] del 2016-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34074 (2016-07-01) - Reglamento de Comercialización de Café +1\|La Gaceta 34074]] del 2016-07-01 |
 | Páginas | A. 25 - 28 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

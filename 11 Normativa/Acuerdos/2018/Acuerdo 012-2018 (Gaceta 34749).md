@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 012-2018"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 34749
 gaceta_fecha: "2018-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34749 (2018-09-20)|La Gaceta 34749]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34749 (2018-09-20) - Comisión de Transformación de Educación +3|La Gaceta 34749]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo Ejecutivo 012-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180920-34749/download"
@@ -21,7 +21,7 @@ huella: "b86582ae2455d1fa"
 | Tipo de acto | Acuerdo |
 | Número | 012-2018 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34749 (2018-09-20)\|La Gaceta 34749]] del 2018-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34749 (2018-09-20) - Comisión de Transformación de Educación +3\|La Gaceta 34749]] del 2018-09-20 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 012-2018 |
 

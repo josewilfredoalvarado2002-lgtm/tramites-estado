@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CU-O-121-10-2018."
 emisor: "No consta en la fuente"
 gaceta_numero: 34866
 gaceta_fecha: "2019-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08)|La Gaceta 34866]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08) - Ley de Control de Armas de Fuego +5|La Gaceta 34866]]"
 paginas: "A. 46 - 48"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190208-34866/download"
@@ -21,7 +21,7 @@ huella: "c004f8b874d16fcb"
 | Tipo de acto | Acuerdo |
 | Número | CU-O-121-10-2018 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08)\|La Gaceta 34866]] del 2019-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08) - Ley de Control de Armas de Fuego +5\|La Gaceta 34866]] del 2019-02-08 |
 | Páginas | A. 46 - 48 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 91-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36785
 gaceta_fecha: "2025-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36785 (2025-03-08)|La Gaceta 36785]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36785 (2025-03-08) - Ascensos en el Cuerpo de Bomberos +16|La Gaceta 36785]]"
 paginas: "A. 22 - 23"
 sumario: "Acuerdos Nos. 07-2025, 045-2025, 48-2025, 49-2025, 90-2025, 91-2025, 92-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250308-36785/download"
@@ -21,7 +21,7 @@ huella: "1cc880900fe0d87b"
 | Tipo de acto | Acuerdo |
 | Número | 91-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36785 (2025-03-08)\|La Gaceta 36785]] del 2025-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36785 (2025-03-08) - Ascensos en el Cuerpo de Bomberos +16\|La Gaceta 36785]] del 2025-03-08 |
 | Páginas | A. 22 - 23 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 07-2025, 045-2025, 48-2025, 49-2025, 90-2025, 91-2025, 92-2025 |
 

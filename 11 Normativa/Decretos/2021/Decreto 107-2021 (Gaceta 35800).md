@@ -6,7 +6,7 @@ titulo: "DECRETO No. 107-2021"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35800
 gaceta_fecha: "2021-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35800 (2021-12-17)|La Gaceta 35800]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35800 (2021-12-17) - Presupuesto General 2022|La Gaceta 35800]]"
 paginas: "A. 1 - 180"
 sumario: "Decreto No. 107-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211217-35800/download"
@@ -21,7 +21,7 @@ huella: "22a318d0d3e27390"
 | Tipo de acto | Decreto |
 | Número | 107-2021 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35800 (2021-12-17)\|La Gaceta 35800]] del 2021-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35800 (2021-12-17) - Presupuesto General 2022\|La Gaceta 35800]] del 2021-12-17 |
 | Páginas | A. 1 - 180 |
 | Según el sumario de La Gaceta | Decreto No. 107-2021 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-012-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35496
 gaceta_fecha: "2021-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35496 (2021-01-24)|La Gaceta 35496]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35496 (2021-01-24) - Prórroga de restricción de derechos|La Gaceta 35496]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-012-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210124-35496-2/download"
@@ -21,7 +21,7 @@ huella: "d99b48448b5ffde5"
 | Tipo de acto | Decreto |
 | Número | PCM-012-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35496 (2021-01-24)\|La Gaceta 35496]] del 2021-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35496 (2021-01-24) - Prórroga de restricción de derechos\|La Gaceta 35496]] del 2021-01-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-012-2021 |
 

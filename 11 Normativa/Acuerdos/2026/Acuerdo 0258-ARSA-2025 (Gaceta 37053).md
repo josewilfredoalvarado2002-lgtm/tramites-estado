@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0258-ARSA-2025"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 37053
 gaceta_fecha: "2026-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37053 (2026-01-26)|La Gaceta 37053]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37053 (2026-01-26) - Reglamento Confianza Regulatoria, RELIANCE|La Gaceta 37053]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 0258-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260126-37053/download"
@@ -21,7 +21,7 @@ huella: "82e912d1728022e2"
 | Tipo de acto | Acuerdo |
 | Número | 0258-ARSA-2025 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37053 (2026-01-26)\|La Gaceta 37053]] del 2026-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37053 (2026-01-26) - Reglamento Confianza Regulatoria, RELIANCE\|La Gaceta 37053]] del 2026-01-26 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 0258-ARSA-2025 |
 

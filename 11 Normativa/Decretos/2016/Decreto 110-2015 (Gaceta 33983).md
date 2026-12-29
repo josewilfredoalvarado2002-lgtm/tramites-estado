@@ -6,7 +6,7 @@ titulo: "DECRETO No. 110-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33983
 gaceta_fecha: "2016-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33983 (2016-03-12)|La Gaceta 33983]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33983 (2016-03-12) - Ley Crédito Solidario para la Mujer Rural|La Gaceta 33983]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No.110-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160312-33983/download"
@@ -21,7 +21,7 @@ huella: "ea56071596f217f1"
 | Tipo de acto | Decreto |
 | Número | 110-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33983 (2016-03-12)\|La Gaceta 33983]] del 2016-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33983 (2016-03-12) - Ley Crédito Solidario para la Mujer Rural\|La Gaceta 33983]] del 2016-03-12 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No.110-2015 |
 

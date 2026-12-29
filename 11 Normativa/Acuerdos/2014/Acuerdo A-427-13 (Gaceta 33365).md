@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-427-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33365
 gaceta_fecha: "2014-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33365 (2014-02-26)|La Gaceta 33365]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33365 (2014-02-26) - Traslado de fondos a DICTA|La Gaceta 33365]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140226-33365/download"
@@ -21,7 +21,7 @@ huella: "015ce696fb9a58e8"
 | Tipo de acto | Acuerdo |
 | Número | A-427-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33365 (2014-02-26)\|La Gaceta 33365]] del 2014-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33365 (2014-02-26) - Traslado de fondos a DICTA\|La Gaceta 33365]] del 2014-02-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 40-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36553
 gaceta_fecha: "2024-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36553 (2024-06-06)|La Gaceta 36553]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36553 (2024-06-06) - Ley de Bebidas Energizantes +2|La Gaceta 36553]]"
 paginas: "A. 3 - 7"
 sumario: "Decretos Nos. 40-2024, 46-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240606-36553/download"
@@ -21,7 +21,7 @@ huella: "f3324e9e034fa463"
 | Tipo de acto | Decreto |
 | Número | 40-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36553 (2024-06-06)\|La Gaceta 36553]] del 2024-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36553 (2024-06-06) - Ley de Bebidas Energizantes +2\|La Gaceta 36553]] del 2024-06-06 |
 | Páginas | A. 3 - 7 |
 | Según el sumario de La Gaceta | Decretos Nos. 40-2024, 46-2024 |
 

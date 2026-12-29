@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 91-SJDDHH-2011"
 emisor: "Secretaría de Estado en los Despachos de Justicia y Derechos Humanos"
 gaceta_numero: 32795
 gaceta_fecha: "2012-04-13"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32795 (2012-04-13)|La Gaceta 32795]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32795 (2012-04-13) - Indultos (11)|La Gaceta 32795]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Ejecutivos Nos.: 081-SJDDHH-2011,83-SJDDHH-2011, 086-SJDDHH-2011,87-SJDDHH-2011, 089-SJDDHH-2011,90-SJDDHH-2011, 91-SJDDHH-2011,92-SJDDHH-2011, 93-SJDDHH-2011,94-SJDDHH-2011, 96-SJDDHH-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120413-32795/download"
@@ -21,7 +21,7 @@ huella: "6891d27e5b73431b"
 | Tipo de acto | Acuerdo |
 | Número | 91-SJDDHH-2011 |
 | Emisor | Secretaría de Estado en los Despachos de Justicia y Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32795 (2012-04-13)\|La Gaceta 32795]] del 2012-04-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32795 (2012-04-13) - Indultos (11)\|La Gaceta 32795]] del 2012-04-13 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 081-SJDDHH-2011,83-SJDDHH-2011, 086-SJDDHH-2011,87-SJDDHH-2011, 089-SJDDHH-2011,90-SJDDHH-2011, 91-SJDDHH-2011,92-SJDDHH-2011, 93-SJDDHH-2011,94-SJDDHH-2011, 96-SJDDHH-2011. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 332-2012"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32813
 gaceta_fecha: "2012-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07)|La Gaceta 32813]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07) - Reforma Acuerdo Ejecutivo 1770-2011 +3|La Gaceta 32813]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Números332-2012, 0384 y 0437."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120507-32813/download"
@@ -21,7 +21,7 @@ huella: "65d9cd6a21f6b554"
 | Tipo de acto | Acuerdo |
 | Número | 332-2012 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07)\|La Gaceta 32813]] del 2012-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07) - Reforma Acuerdo Ejecutivo 1770-2011 +3\|La Gaceta 32813]] del 2012-05-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números332-2012, 0384 y 0437. |
 

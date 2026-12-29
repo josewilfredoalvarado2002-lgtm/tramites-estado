@@ -6,7 +6,7 @@ titulo: "DECRETO No. 195-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37253
 gaceta_fecha: "2026-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37253 (2026-09-23)|La Gaceta 37253]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37253 (2026-09-23) - Reforma Ley General de Minería +3|La Gaceta 37253]]"
 paginas: "A. 10 - 24"
 sumario: "Decretos Nos. 183-2026, 189-2026, 192-2026, 195-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260923-37253/download"
@@ -21,7 +21,7 @@ huella: "0fb37ab7392cca44"
 | Tipo de acto | Decreto |
 | Número | 195-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37253 (2026-09-23)\|La Gaceta 37253]] del 2026-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37253 (2026-09-23) - Reforma Ley General de Minería +3\|La Gaceta 37253]] del 2026-09-23 |
 | Páginas | A. 10 - 24 |
 | Según el sumario de La Gaceta | Decretos Nos. 183-2026, 189-2026, 192-2026, 195-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO No. 062-B-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35553
 gaceta_fecha: "2021-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35553 (2021-03-24)|La Gaceta 35553]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35553 (2021-03-24) - Decisión de Servicio Civil +1|La Gaceta 35553]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdos números Nos. 062-A-2021, 062-B-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210324-35553/download"
@@ -21,7 +21,7 @@ huella: "5988de4f710ca7d8"
 | Tipo de acto | Acuerdo |
 | Número | 062-B-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35553 (2021-03-24)\|La Gaceta 35553]] del 2021-03-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35553 (2021-03-24) - Decisión de Servicio Civil +1\|La Gaceta 35553]] del 2021-03-24 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdos números Nos. 062-A-2021, 062-B-2021 |
 

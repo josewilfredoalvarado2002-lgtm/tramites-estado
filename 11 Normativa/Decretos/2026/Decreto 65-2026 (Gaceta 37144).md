@@ -6,7 +6,7 @@ titulo: "DECRETO No. 65-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37144
 gaceta_fecha: "2026-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37144 (2026-05-18)|La Gaceta 37144]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37144 (2026-05-18) - Condecoración Cruz de Comendador +1|La Gaceta 37144]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 65-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260518-37144/download"
@@ -21,7 +21,7 @@ huella: "1174fb3383ad1e6b"
 | Tipo de acto | Decreto |
 | Número | 65-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37144 (2026-05-18)\|La Gaceta 37144]] del 2026-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37144 (2026-05-18) - Condecoración Cruz de Comendador +1\|La Gaceta 37144]] del 2026-05-18 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 65-2026 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34852
 gaceta_fecha: "2019-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34852 (2019-01-23)|La Gaceta 34852]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34852 (2019-01-23) - Ajuste salarial de empleados públicos +2|La Gaceta 34852]]"
 paginas: "A. 10 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190123-34852/download"
@@ -21,7 +21,7 @@ huella: "f135b6dd83d13000"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34852 (2019-01-23)\|La Gaceta 34852]] del 2019-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34852 (2019-01-23) - Ajuste salarial de empleados públicos +2\|La Gaceta 34852]] del 2019-01-23 |
 | Páginas | A. 10 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

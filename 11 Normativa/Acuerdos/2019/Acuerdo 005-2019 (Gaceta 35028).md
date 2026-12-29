@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 005-2019"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 35028
 gaceta_fecha: "2019-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35028 (2019-08-21)|La Gaceta 35028]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35028 (2019-08-21) - Reforma Reglamento del SINEIA +1|La Gaceta 35028]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo Ejecutivo No. 005-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190821-35028/download"
@@ -21,7 +21,7 @@ huella: "5a509e17604cda6d"
 | Tipo de acto | Acuerdo |
 | Número | 005-2019 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35028 (2019-08-21)\|La Gaceta 35028]] del 2019-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35028 (2019-08-21) - Reforma Reglamento del SINEIA +1\|La Gaceta 35028]] del 2019-08-21 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 005-2019 |
 

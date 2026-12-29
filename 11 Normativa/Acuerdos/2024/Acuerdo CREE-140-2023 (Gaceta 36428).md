@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-140-2023"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36428
 gaceta_fecha: "2024-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36428 (2024-01-08)|La Gaceta 36428]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36428 (2024-01-08) - Tasa para transmisión y distribución, CREE|La Gaceta 36428]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo CREE-140-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240108-36428/download"
@@ -21,7 +21,7 @@ huella: "c3da5095d8ef5f1a"
 | Tipo de acto | Acuerdo |
 | Número | CREE-140-2023 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36428 (2024-01-08)\|La Gaceta 36428]] del 2024-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36428 (2024-01-08) - Tasa para transmisión y distribución, CREE\|La Gaceta 36428]] del 2024-01-08 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo CREE-140-2023 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 278-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37026
 gaceta_fecha: "2025-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37026 (2025-12-23)|La Gaceta 37026]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37026 (2025-12-23) - Asignación presupuestaria a HONDUCOR|La Gaceta 37026]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Ejecutivo Número 278-2025Decreto Ejecutivo Número PCM 39-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251223-37026/download"
@@ -21,7 +21,7 @@ huella: "9387a10e3a10c151"
 | Tipo de acto | Acuerdo |
 | Número | 278-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37026 (2025-12-23)\|La Gaceta 37026]] del 2025-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37026 (2025-12-23) - Asignación presupuestaria a HONDUCOR\|La Gaceta 37026]] del 2025-12-23 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 278-2025Decreto Ejecutivo Número PCM 39-2025 |
 

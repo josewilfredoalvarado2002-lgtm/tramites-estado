@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-019-2022"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35842
 gaceta_fecha: "2022-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35842 (2022-02-07)|La Gaceta 35842]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35842 (2022-02-07) - Reglamento Plataforma Ganadería Sostenible +1|La Gaceta 35842]]"
 paginas: "A. 9 - 20"
 sumario: "Acuerdo No. SAG-019-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220207-35842/download"
@@ -21,7 +21,7 @@ huella: "28e8cb52aede7d3e"
 | Tipo de acto | Acuerdo |
 | Número | SAG-019-2022 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35842 (2022-02-07)\|La Gaceta 35842]] del 2022-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35842 (2022-02-07) - Reglamento Plataforma Ganadería Sostenible +1\|La Gaceta 35842]] del 2022-02-07 |
 | Páginas | A. 9 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-019-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 12-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36339
 gaceta_fecha: "2023-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36339 (2023-09-21)|La Gaceta 36339]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36339 (2023-09-21) - Nombramientos y cancelaciones (14)|La Gaceta 36339]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Nos. 12-2023, 42-2023, 43-2023, 44-2023, 45-2023, 46-2023, 47-2023, 52-2023, 55-2023, 68-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230921-36339/download"
@@ -21,7 +21,7 @@ huella: "1b31f57f7b48d8c0"
 | Tipo de acto | Acuerdo |
 | Número | 12-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36339 (2023-09-21)\|La Gaceta 36339]] del 2023-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36339 (2023-09-21) - Nombramientos y cancelaciones (14)\|La Gaceta 36339]] del 2023-09-21 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 12-2023, 42-2023, 43-2023, 44-2023, 45-2023, 46-2023, 47-2023, 52-2023, 55-2023, 68-2023 |
 

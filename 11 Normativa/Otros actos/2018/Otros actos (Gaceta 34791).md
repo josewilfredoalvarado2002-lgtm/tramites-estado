@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34791
 gaceta_fecha: "2018-11-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34791 (2018-11-10)|La Gaceta 34791]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34791 (2018-11-10) - Unidad de Derecho de Vía (UREL) +1|La Gaceta 34791]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181110-34791/download"
@@ -21,7 +21,7 @@ huella: "0ce080395ccdba24"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34791 (2018-11-10)\|La Gaceta 34791]] del 2018-11-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34791 (2018-11-10) - Unidad de Derecho de Vía (UREL) +1\|La Gaceta 34791]] del 2018-11-10 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

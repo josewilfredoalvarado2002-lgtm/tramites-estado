@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-196-2022"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36058
 gaceta_fecha: "2022-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24)|La Gaceta 36058]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24) - Subsidio al combustible diésel +5|La Gaceta 36058]]"
 paginas: "A. 5 - 28"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221024-36058/download"
@@ -21,7 +21,7 @@ huella: "79f067d559645df5"
 | Tipo de acto | Acuerdo |
 | Número | SAG-196-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24)\|La Gaceta 36058]] del 2022-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24) - Subsidio al combustible diésel +5\|La Gaceta 36058]] del 2022-10-24 |
 | Páginas | A. 5 - 28 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

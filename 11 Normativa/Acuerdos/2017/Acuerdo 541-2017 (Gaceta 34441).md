@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 541-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34441
 gaceta_fecha: "2017-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34441 (2017-09-12)|La Gaceta 34441]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34441 (2017-09-12) - Reglamento de Sanciones a Cooperativas +1|La Gaceta 34441]]"
 paginas: "A. 67 - 112"
 sumario: "Acuerdo No. 541-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170912-34441/download"
@@ -21,7 +21,7 @@ huella: "6ec3dd3ed7a5fccd"
 | Tipo de acto | Acuerdo |
 | Número | 541-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34441 (2017-09-12)\|La Gaceta 34441]] del 2017-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34441 (2017-09-12) - Reglamento de Sanciones a Cooperativas +1\|La Gaceta 34441]] del 2017-09-12 |
 | Páginas | A. 67 - 112 |
 | Según el sumario de La Gaceta | Acuerdo No. 541-2017 |
 

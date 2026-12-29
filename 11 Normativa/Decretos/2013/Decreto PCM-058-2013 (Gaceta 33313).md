@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-058-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33313
 gaceta_fecha: "2013-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33313 (2013-12-26)|La Gaceta 33313]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33313 (2013-12-26) - Política de Cajas de Ahorro y Crédito +4|La Gaceta 33313]]"
 paginas: "A. 4 - 5"
 sumario: "Nos.:PCM-057-2013, PCM-058-2013 yPCM-062-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131226-33313/download"
@@ -21,7 +21,7 @@ huella: "0d23d2509ebd1d0c"
 | Tipo de acto | Decreto |
 | Número | PCM-058-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33313 (2013-12-26)\|La Gaceta 33313]] del 2013-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33313 (2013-12-26) - Política de Cajas de Ahorro y Crédito +4\|La Gaceta 33313]] del 2013-12-26 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Nos.:PCM-057-2013, PCM-058-2013 yPCM-062-2013. |
 

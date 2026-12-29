@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Registro Nacional de las Personas"
 gaceta_numero: 32839
 gaceta_fecha: "2012-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32839 (2012-06-06)|La Gaceta 32839]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32839 (2012-06-06) - Contrato de enlace de datos de la DEI +1|La Gaceta 32839]]"
 paginas: "A. 12 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120606-32839/download"
@@ -21,7 +21,7 @@ huella: "a162c0979b8174d6"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Registro Nacional de las Personas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32839 (2012-06-06)\|La Gaceta 32839]] del 2012-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32839 (2012-06-06) - Contrato de enlace de datos de la DEI +1\|La Gaceta 32839]] del 2012-06-06 |
 | Páginas | A. 12 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

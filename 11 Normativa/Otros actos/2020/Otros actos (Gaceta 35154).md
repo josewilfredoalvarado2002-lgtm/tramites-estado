@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Resolución número 168-2019"
 emisor: "SECRETARÍA DE GOBERNACIÓN,JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 35154
 gaceta_fecha: "2020-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35154 (2020-01-21)|La Gaceta 35154]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35154 (2020-01-21) - Personalidad agua El Higuito, La Paz|La Gaceta 35154]]"
 paginas: "A. 1 - 8"
 sumario: "Resolución número 168-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200121-35154/download"
@@ -21,7 +21,7 @@ huella: "8b136abb737293d4"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE GOBERNACIÓN,JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35154 (2020-01-21)\|La Gaceta 35154]] del 2020-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35154 (2020-01-21) - Personalidad agua El Higuito, La Paz\|La Gaceta 35154]] del 2020-01-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Resolución número 168-2019 |
 

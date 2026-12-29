@@ -6,7 +6,7 @@ titulo: "ACUERDO COPRISAO No. 40-2019"
 emisor: "Secretaria General COPRISAO"
 gaceta_numero: 34888
 gaceta_fecha: "2019-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06)|La Gaceta 34888]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06) - Reglamento Ley de Maternidad y Paternidad +5|La Gaceta 34888]]"
 paginas: "A. 5 - 6"
 sumario: "COPRISAOACUERDO 40-2019."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190306-34888/download"
@@ -21,7 +21,7 @@ huella: "b170348325557f60"
 | Tipo de acto | Acuerdo |
 | Número | 40-2019 |
 | Emisor | Secretaria General COPRISAO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06)\|La Gaceta 34888]] del 2019-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34888 (2019-03-06) - Reglamento Ley de Maternidad y Paternidad +5\|La Gaceta 34888]] del 2019-03-06 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | COPRISAOACUERDO 40-2019. |
 

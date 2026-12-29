@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33460
 gaceta_fecha: "2014-06-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33460 (2014-06-23)|La Gaceta 33460]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33460 (2014-06-23) - Derogación parcial Reglamento Transporte +1|La Gaceta 33460]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140623-33460/download"
@@ -21,7 +21,7 @@ huella: "666afc9d0907fd8f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33460 (2014-06-23)\|La Gaceta 33460]] del 2014-06-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33460 (2014-06-23) - Derogación parcial Reglamento Transporte +1\|La Gaceta 33460]] del 2014-06-23 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

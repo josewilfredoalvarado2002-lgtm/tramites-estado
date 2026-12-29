@@ -6,7 +6,7 @@ titulo: "DECRETO No. 20-2021"
 emisor: "Consejo Nacional Electoral"
 gaceta_numero: 35632
 gaceta_fecha: "2021-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35632 (2021-06-19)|La Gaceta 35632]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35632 (2021-06-19) - Reglamento Candidaturas Independientes +2|La Gaceta 35632]]"
 paginas: "A. 73 - 92"
 sumario: "Decreto No. 20-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210619-35632/download"
@@ -21,7 +21,7 @@ huella: "f1081edb9105104f"
 | Tipo de acto | Decreto |
 | Número | 20-2021 |
 | Emisor | Consejo Nacional Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35632 (2021-06-19)\|La Gaceta 35632]] del 2021-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35632 (2021-06-19) - Reglamento Candidaturas Independientes +2\|La Gaceta 35632]] del 2021-06-19 |
 | Páginas | A. 73 - 92 |
 | Según el sumario de La Gaceta | Decreto No. 20-2021 |
 

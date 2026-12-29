@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. 024-2016"
 emisor: "No consta en la fuente"
 gaceta_numero: 34363
 gaceta_fecha: "2017-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34363 (2017-06-13)|La Gaceta 34363]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34363 (2017-06-13) - Reglamento de Plantas de Aguacate +1|La Gaceta 34363]]"
 paginas: "A. 7 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170613-34363/download"
@@ -21,7 +21,7 @@ huella: "55982df4c5c06479"
 | Tipo de acto | Acuerdo |
 | Número | 024-2016 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34363 (2017-06-13)\|La Gaceta 34363]] del 2017-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34363 (2017-06-13) - Reglamento de Plantas de Aguacate +1\|La Gaceta 34363]] del 2017-06-13 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

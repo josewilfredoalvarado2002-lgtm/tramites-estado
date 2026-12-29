@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-072-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35325
 gaceta_fecha: "2020-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35325 (2020-07-26)|La Gaceta 35325]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35325 (2020-07-26) - Prórroga de restricción de derechos|La Gaceta 35325]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-072-2020."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200726-35325/download"
@@ -21,7 +21,7 @@ huella: "50a858ec6744dd4f"
 | Tipo de acto | Decreto |
 | Número | PCM-072-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35325 (2020-07-26)\|La Gaceta 35325]] del 2020-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35325 (2020-07-26) - Prórroga de restricción de derechos\|La Gaceta 35325]] del 2020-07-26 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-072-2020. |
 

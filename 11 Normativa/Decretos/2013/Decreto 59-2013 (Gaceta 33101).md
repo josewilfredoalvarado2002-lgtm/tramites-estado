@@ -6,7 +6,7 @@ titulo: "DECRETO No. 59-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33101
 gaceta_fecha: "2013-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33101 (2013-04-17)|La Gaceta 33101]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33101 (2013-04-17) - Ley Intervención del Ministerio Público +3|La Gaceta 33101]]"
 paginas: "A. 2 - 4"
 sumario: "59-2013 Decreta: LEY ESPECIAL DE INTERVENCIÓN AL MINISTERIO PÚBLICO"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130417-33101/download"
@@ -21,7 +21,7 @@ huella: "3621bc2ff87079b3"
 | Tipo de acto | Decreto |
 | Número | 59-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33101 (2013-04-17)\|La Gaceta 33101]] del 2013-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33101 (2013-04-17) - Ley Intervención del Ministerio Público +3\|La Gaceta 33101]] del 2013-04-17 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | 59-2013 Decreta: LEY ESPECIAL DE INTERVENCIÓN AL MINISTERIO PÚBLICO |
 

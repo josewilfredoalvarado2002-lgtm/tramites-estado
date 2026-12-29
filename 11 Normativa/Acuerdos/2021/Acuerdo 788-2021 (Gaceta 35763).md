@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 788-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35763
 gaceta_fecha: "2021-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35763 (2021-11-04)|La Gaceta 35763]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35763 (2021-11-04) - Escritura de liberación de gravamen +5|La Gaceta 35763]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Ejecutivos números 378-2021, 788-2021, 790-2021, 808-2021, 809-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211104-35763/download"
@@ -21,7 +21,7 @@ huella: "9763a9ce0e819377"
 | Tipo de acto | Acuerdo |
 | Número | 788-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35763 (2021-11-04)\|La Gaceta 35763]] del 2021-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35763 (2021-11-04) - Escritura de liberación de gravamen +5\|La Gaceta 35763]] del 2021-11-04 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 378-2021, 788-2021, 790-2021, 808-2021, 809-2021 |
 

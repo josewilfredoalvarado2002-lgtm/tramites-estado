@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 102-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36367
 gaceta_fecha: "2023-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36367 (2023-10-26)|La Gaceta 36367]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36367 (2023-10-26) - Resolución de integración centroamericana +3|La Gaceta 36367]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ministerial No. 102-2023Acuerdo Ministerial Número 109-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231026-36367/download"
@@ -21,7 +21,7 @@ huella: "b0cb6ddbc87d5c84"
 | Tipo de acto | Acuerdo |
 | Número | 102-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36367 (2023-10-26)\|La Gaceta 36367]] del 2023-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36367 (2023-10-26) - Resolución de integración centroamericana +3\|La Gaceta 36367]] del 2023-10-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 102-2023Acuerdo Ministerial Número 109-2023 |
 

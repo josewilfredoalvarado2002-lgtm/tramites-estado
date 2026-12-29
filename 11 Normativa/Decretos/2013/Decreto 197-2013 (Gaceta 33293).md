@@ -6,7 +6,7 @@ titulo: "DECRETO No. 197-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33293
 gaceta_fecha: "2013-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33293 (2013-12-02)|La Gaceta 33293]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33293 (2013-12-02) - Renovación de arrendamiento, San Bernardo +3|La Gaceta 33293]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto No. 197-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131202-33293/download"
@@ -21,7 +21,7 @@ huella: "4e56ebb50bada88b"
 | Tipo de acto | Decreto |
 | Número | 197-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33293 (2013-12-02)\|La Gaceta 33293]] del 2013-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33293 (2013-12-02) - Renovación de arrendamiento, San Bernardo +3\|La Gaceta 33293]] del 2013-12-02 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 197-2013 |
 

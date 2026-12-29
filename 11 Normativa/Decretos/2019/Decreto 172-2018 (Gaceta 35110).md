@@ -6,7 +6,7 @@ titulo: "DECRETO No. 172-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 35110
 gaceta_fecha: "2019-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35110 (2019-11-28)|La Gaceta 35110]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35110 (2019-11-28) - Sistema de Monitoreo Forestal SIGMOF +1|La Gaceta 35110]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 172-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191128-35110/download"
@@ -21,7 +21,7 @@ huella: "cba50c0df9e7be93"
 | Tipo de acto | Decreto |
 | Número | 172-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35110 (2019-11-28)\|La Gaceta 35110]] del 2019-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35110 (2019-11-28) - Sistema de Monitoreo Forestal SIGMOF +1\|La Gaceta 35110]] del 2019-11-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 172-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 74-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33172
 gaceta_fecha: "2013-07-10"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33172 (2013-07-10)|La Gaceta 33172]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33172 (2013-07-10) - Contrato de energía de biomasa 112-2012 +6|La Gaceta 33172]]"
 paginas: "A. 35"
 sumario: "Acuerdos Nos.: 74-2013, 75-2013,76-2013, 77-2013, 79-2013 y 80-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130710-33172/download"
@@ -21,7 +21,7 @@ huella: "aa115c3b4004d94c"
 | Tipo de acto | Acuerdo |
 | Número | 74-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33172 (2013-07-10)\|La Gaceta 33172]] del 2013-07-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33172 (2013-07-10) - Contrato de energía de biomasa 112-2012 +6\|La Gaceta 33172]] del 2013-07-10 |
 | Páginas | A. 35 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 74-2013, 75-2013,76-2013, 77-2013, 79-2013 y 80-2013. |
 

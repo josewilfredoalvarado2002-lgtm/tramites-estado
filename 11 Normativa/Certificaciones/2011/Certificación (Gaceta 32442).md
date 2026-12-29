@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Empresa Nacional de Energía Eléctrica"
 gaceta_numero: 32442
 gaceta_fecha: "2011-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32442 (2011-02-14)|La Gaceta 32442]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32442 (2011-02-14) - Reglamento Ley de Proyectos de Energía +3|La Gaceta 32442]]"
 paginas: "A. 42 - 52"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110214-32442/download"
@@ -21,7 +21,7 @@ huella: "081157634244ecb8"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Empresa Nacional de Energía Eléctrica |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32442 (2011-02-14)\|La Gaceta 32442]] del 2011-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32442 (2011-02-14) - Reglamento Ley de Proyectos de Energía +3\|La Gaceta 32442]] del 2011-02-14 |
 | Páginas | A. 42 - 52 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

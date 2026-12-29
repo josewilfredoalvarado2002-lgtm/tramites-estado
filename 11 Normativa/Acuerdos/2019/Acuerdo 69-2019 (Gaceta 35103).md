@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 69-2019"
 emisor: "Secretaría de Gobernación Justicia y Descentralización"
 gaceta_numero: 35103
 gaceta_fecha: "2019-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35103 (2019-11-20)|La Gaceta 35103]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35103 (2019-11-20) - Préstamos BID 4598 y 4599 +2|La Gaceta 35103]]"
 paginas: "A. 75 - 76"
 sumario: "Acuerdos números 69-2019, 76-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191120-35103/download"
@@ -21,7 +21,7 @@ huella: "474fdb8e9cbb7444"
 | Tipo de acto | Acuerdo |
 | Número | 69-2019 |
 | Emisor | Secretaría de Gobernación Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35103 (2019-11-20)\|La Gaceta 35103]] del 2019-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35103 (2019-11-20) - Préstamos BID 4598 y 4599 +2\|La Gaceta 35103]] del 2019-11-20 |
 | Páginas | A. 75 - 76 |
 | Según el sumario de La Gaceta | Acuerdos números 69-2019, 76-2019 |
 

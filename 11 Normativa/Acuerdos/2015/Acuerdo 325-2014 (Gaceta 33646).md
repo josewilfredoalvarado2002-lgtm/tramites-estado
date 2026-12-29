@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 325-2014"
 emisor: "Presidencia"
 gaceta_numero: 33646
 gaceta_fecha: "2015-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33646 (2015-01-31)|La Gaceta 33646]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33646 (2015-01-31) - Nombramientos y cancelaciones (2)|La Gaceta 33646]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Nos.: 323-2014 y 325-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150131-33646/download"
@@ -21,7 +21,7 @@ huella: "6f4b9658344ad9a5"
 | Tipo de acto | Acuerdo |
 | Número | 325-2014 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33646 (2015-01-31)\|La Gaceta 33646]] del 2015-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33646 (2015-01-31) - Nombramientos y cancelaciones (2)\|La Gaceta 33646]] del 2015-01-31 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 323-2014 y 325-2014. |
 

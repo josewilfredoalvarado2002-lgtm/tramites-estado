@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-135-14"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33357
 gaceta_fecha: "2014-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33357 (2014-02-17)|La Gaceta 33357]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33357 (2014-02-17) - Ley de Evaluación de la Calidad Educativa +1|La Gaceta 33357]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo No. A-135-14"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140217-33357/download"
@@ -21,7 +21,7 @@ huella: "efae810f74df04f0"
 | Tipo de acto | Acuerdo |
 | Número | A-135-14 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33357 (2014-02-17)\|La Gaceta 33357]] del 2014-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33357 (2014-02-17) - Ley de Evaluación de la Calidad Educativa +1\|La Gaceta 33357]] del 2014-02-17 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. A-135-14 |
 

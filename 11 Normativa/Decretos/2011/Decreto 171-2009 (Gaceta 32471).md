@@ -6,7 +6,7 @@ titulo: "DECRETO No. 171-2009"
 emisor: "Poder Legislativo"
 gaceta_numero: 32471
 gaceta_fecha: "2011-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32471 (2011-03-19)|La Gaceta 32471]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32471 (2011-03-19) - Ley Colegio de Nutricionistas y Dietistas|La Gaceta 32471]]"
 paginas: "A. 1 - 19"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110319-32471/download"
@@ -21,7 +21,7 @@ huella: "e3e3d5bd1af389dd"
 | Tipo de acto | Decreto |
 | Número | 171-2009 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32471 (2011-03-19)\|La Gaceta 32471]] del 2011-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32471 (2011-03-19) - Ley Colegio de Nutricionistas y Dietistas\|La Gaceta 32471]] del 2011-03-19 |
 | Páginas | A. 1 - 19 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

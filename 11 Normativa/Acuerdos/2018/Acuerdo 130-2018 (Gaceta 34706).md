@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 130-2018"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34706
 gaceta_fecha: "2018-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34706 (2018-07-31)|La Gaceta 34706]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34706 (2018-07-31) - Convenio Cadena Acuícola y Sal +1|La Gaceta 34706]]"
 paginas: "A. 1 - 17"
 sumario: "Acuerdo No. 130-2018.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN.Resolución No. 2480-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180731-34706/download"
@@ -21,7 +21,7 @@ huella: "3035f0e35f500d20"
 | Tipo de acto | Acuerdo |
 | Número | 130-2018 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34706 (2018-07-31)\|La Gaceta 34706]] del 2018-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34706 (2018-07-31) - Convenio Cadena Acuícola y Sal +1\|La Gaceta 34706]] del 2018-07-31 |
 | Páginas | A. 1 - 17 |
 | Según el sumario de La Gaceta | Acuerdo No. 130-2018.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN.Resolución No. 2480-2017. |
 

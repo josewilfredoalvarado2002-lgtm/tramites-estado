@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 269"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32736
 gaceta_fecha: "2012-02-01"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32736 (2012-02-01)|La Gaceta 32736]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32736 (2012-02-01) - Emisión de bonos 2012 +1|La Gaceta 32736]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120201-32736-2/download"
@@ -21,7 +21,7 @@ huella: "0d89122cc746876a"
 | Tipo de acto | Acuerdo |
 | Número | 269 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32736 (2012-02-01)\|La Gaceta 32736]] del 2012-02-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32736 (2012-02-01) - Emisión de bonos 2012 +1\|La Gaceta 32736]] del 2012-02-01 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

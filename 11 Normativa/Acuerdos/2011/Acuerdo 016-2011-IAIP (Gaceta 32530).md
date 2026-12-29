@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 016-2011/IAIP"
 emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 32530
 gaceta_fecha: "2011-06-01"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32530 (2011-06-01)|La Gaceta 32530]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32530 (2011-06-01) - Reforma Reglamento Interno del IAIP|La Gaceta 32530]]"
 paginas: "A. 1 - 4"
 sumario: "INSTITUTO DE ACCESO A LA INFORMACIÓN PÚBLICA016-2011/IAIP Acuerda: Reformar el párrafo primero delartículo 7 del Reglamento Interno de Funcionamiento del Instituto de Acceso a la Información Pública."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110601-32530/download"
@@ -21,7 +21,7 @@ huella: "425b2e4a5cffe91d"
 | Tipo de acto | Acuerdo |
 | Número | 016-2011/IAIP |
 | Emisor | Instituto de Acceso a la Información Pública |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32530 (2011-06-01)\|La Gaceta 32530]] del 2011-06-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32530 (2011-06-01) - Reforma Reglamento Interno del IAIP\|La Gaceta 32530]] del 2011-06-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | INSTITUTO DE ACCESO A LA INFORMACIÓN PÚBLICA016-2011/IAIP Acuerda: Reformar el párrafo primero delartículo 7 del Reglamento Interno de Funcionamiento del Instituto de Acceso a la Información Pública. |
 

@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 37233
 gaceta_fecha: "2026-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37233 (2026-08-29)|La Gaceta 37233]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37233 (2026-08-29) - Fe de erratas +1|La Gaceta 37233]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260829-37233/download"
@@ -21,7 +21,7 @@ huella: "e8f622584496df5b"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37233 (2026-08-29)\|La Gaceta 37233]] del 2026-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37233 (2026-08-29) - Fe de erratas +1\|La Gaceta 37233]] del 2026-08-29 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SO-098-2019"
 emisor: "INSTITUTO DE ACCESO A LA INFORMACIÓN PÚBLICACERTIFICACIÓN"
 gaceta_numero: 35143
 gaceta_fecha: "2020-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08)|La Gaceta 35143]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08) - Homenaje a Carlos Humberto Fortín +4|La Gaceta 35143]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. SO-098-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200108-35143/download"
@@ -21,7 +21,7 @@ huella: "4b7e13a2dcd00b1b"
 | Tipo de acto | Acuerdo |
 | Número | SO-098-2019 |
 | Emisor | INSTITUTO DE ACCESO A LA INFORMACIÓN PÚBLICACERTIFICACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08)\|La Gaceta 35143]] del 2020-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08) - Homenaje a Carlos Humberto Fortín +4\|La Gaceta 35143]] del 2020-01-08 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. SO-098-2019 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 56-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33126
 gaceta_fecha: "2013-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33126 (2013-05-17)|La Gaceta 33126]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33126 (2013-05-17) - Reforma Código Procesal Penal, artículo 184 +3|La Gaceta 33126]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130517-33126/download"
@@ -21,7 +21,7 @@ huella: "5be4a1489f894e96"
 | Tipo de acto | Decreto |
 | Número | 56-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33126 (2013-05-17)\|La Gaceta 33126]] del 2013-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33126 (2013-05-17) - Reforma Código Procesal Penal, artículo 184 +3\|La Gaceta 33126]] del 2013-05-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

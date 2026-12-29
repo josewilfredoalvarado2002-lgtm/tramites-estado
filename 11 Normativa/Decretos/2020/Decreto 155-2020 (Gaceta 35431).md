@@ -6,7 +6,7 @@ titulo: "DECRETO No. 155-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35431
 gaceta_fecha: "2020-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16)|La Gaceta 35431]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16) - Reforma Decreto PCM-061-2020 +7|La Gaceta 35431]]"
 paginas: "A. 7 - 11"
 sumario: "Decreto No. 155-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201116-35431/download"
@@ -21,7 +21,7 @@ huella: "868cc4b855855e25"
 | Tipo de acto | Decreto |
 | Número | 155-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16)\|La Gaceta 35431]] del 2020-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16) - Reforma Decreto PCM-061-2020 +7\|La Gaceta 35431]] del 2020-11-16 |
 | Páginas | A. 7 - 11 |
 | Según el sumario de La Gaceta | Decreto No. 155-2020 |
 

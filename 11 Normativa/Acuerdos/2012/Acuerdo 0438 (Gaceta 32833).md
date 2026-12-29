@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0438"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32833
 gaceta_fecha: "2012-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32833 (2012-05-30)|La Gaceta 32833]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32833 (2012-05-30) - Asignación presupuestaria Bono Diez Mil +5|La Gaceta 32833]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Ejecutivos Nos.: 0438, 0440, 0475 y 0486."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120530-32833/download"
@@ -21,7 +21,7 @@ huella: "5d97f083e0cbc406"
 | Tipo de acto | Acuerdo |
 | Número | 0438 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32833 (2012-05-30)\|La Gaceta 32833]] del 2012-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32833 (2012-05-30) - Asignación presupuestaria Bono Diez Mil +5\|La Gaceta 32833]] del 2012-05-30 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 0438, 0440, 0475 y 0486. |
 

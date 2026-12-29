@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 146-2017"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34326
 gaceta_fecha: "2017-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34326 (2017-04-29)|La Gaceta 34326]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34326 (2017-04-29) - Arrendamiento de playón, SAG 37-2017|La Gaceta 34326]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 146-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170429-34326/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 146-2017 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34326 (2017-04-29)\|La Gaceta 34326]] del 2017-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34326 (2017-04-29) - Arrendamiento de playón, SAG 37-2017\|La Gaceta 34326]] del 2017-04-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 146-2017 |
 

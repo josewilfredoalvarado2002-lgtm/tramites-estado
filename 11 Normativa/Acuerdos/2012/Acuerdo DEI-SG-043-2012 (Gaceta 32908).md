@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DEI-SG-043-2012"
 emisor: "Dirección Ejecutiva de Ingresos"
 gaceta_numero: 32908
 gaceta_fecha: "2012-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32908 (2012-08-25)|La Gaceta 32908]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32908 (2012-08-25) - Reglamento Especial de Reclutamiento +1|La Gaceta 32908]]"
 paginas: "A. 9 - 36"
 sumario: "DIRECCIÓN EJECUTIVA DE INGRESOS “DEI”Acuerdo No. DEI-SG-042-2012.Acuerdo No. DEI-SG-043-2012.-Reglamento Especial de ReclutamientoSelección e Idoneidad.-Código de Conducta Ética de los Funcionarios y Empleados Tributariosy Aduaneros."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120825-32908/download"
@@ -21,7 +21,7 @@ huella: "3c6007af4dbd1014"
 | Tipo de acto | Acuerdo |
 | Número | DEI-SG-043-2012 |
 | Emisor | Dirección Ejecutiva de Ingresos |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32908 (2012-08-25)\|La Gaceta 32908]] del 2012-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32908 (2012-08-25) - Reglamento Especial de Reclutamiento +1\|La Gaceta 32908]] del 2012-08-25 |
 | Páginas | A. 9 - 36 |
 | Según el sumario de La Gaceta | DIRECCIÓN EJECUTIVA DE INGRESOS “DEI”Acuerdo No. DEI-SG-042-2012.Acuerdo No. DEI-SG-043-2012.-Reglamento Especial de ReclutamientoSelección e Idoneidad.-Código de Conducta Ética de los Funcionarios y Empleados Tributariosy Aduaneros. |
 

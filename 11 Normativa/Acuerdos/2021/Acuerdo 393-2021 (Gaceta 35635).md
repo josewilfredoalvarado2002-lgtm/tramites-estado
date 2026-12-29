@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 393-2021"
 emisor: "SECRETARIA DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35635
 gaceta_fecha: "2021-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35635 (2021-06-22)|La Gaceta 35635]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35635 (2021-06-22) - Contingente de arroz granza +3|La Gaceta 35635]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 393-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210622-35635/download"
@@ -21,7 +21,7 @@ huella: "5c26fa58decd327a"
 | Tipo de acto | Acuerdo |
 | Número | 393-2021 |
 | Emisor | SECRETARIA DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35635 (2021-06-22)\|La Gaceta 35635]] del 2021-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35635 (2021-06-22) - Contingente de arroz granza +3\|La Gaceta 35635]] del 2021-06-22 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 393-2021 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34808
 gaceta_fecha: "2018-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34808 (2018-11-30)|La Gaceta 34808]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34808 (2018-11-30) - Unidad Multidisciplinaria de Salud +4|La Gaceta 34808]]"
 paginas: "A. 6 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181130-347808/download"
@@ -21,7 +21,7 @@ huella: "150a6ebf9b00de34"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34808 (2018-11-30)\|La Gaceta 34808]] del 2018-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34808 (2018-11-30) - Unidad Multidisciplinaria de Salud +4\|La Gaceta 34808]] del 2018-11-30 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

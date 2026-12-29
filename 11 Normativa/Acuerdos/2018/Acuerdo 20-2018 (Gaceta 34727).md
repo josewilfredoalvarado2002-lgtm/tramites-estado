@@ -6,7 +6,7 @@ titulo: "ACUERDO COPRISAO No. 20-2018"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34727
 gaceta_fecha: "2018-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34727 (2018-08-24)|La Gaceta 34727]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34727 (2018-08-24) - Bancos de materiales, Queiroz Galvao +7|La Gaceta 34727]]"
 paginas: "A. 16 - 17"
 sumario: "Acuerdos Nos. 0105, 0003, 00256, 00392, 00417; COPRISAO: Acuerdos Nos. 18-2018, 20-2018; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdo No. 165-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180824-34727/download"
@@ -21,7 +21,7 @@ huella: "455141b4b30dd081"
 | Tipo de acto | Acuerdo |
 | Número | 20-2018 |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34727 (2018-08-24)\|La Gaceta 34727]] del 2018-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34727 (2018-08-24) - Bancos de materiales, Queiroz Galvao +7\|La Gaceta 34727]] del 2018-08-24 |
 | Páginas | A. 16 - 17 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 0105, 0003, 00256, 00392, 00417; COPRISAO: Acuerdos Nos. 18-2018, 20-2018; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdo No. 165-2018 |
 

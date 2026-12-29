@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 050-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 35080
 gaceta_fecha: "2019-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35080 (2019-10-24)|La Gaceta 35080]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35080 (2019-10-24) - Presupuesto de Escuela de Alta Gerencia +5|La Gaceta 35080]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ejecutivo número 050-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191024-35080/download"
@@ -21,7 +21,7 @@ huella: "b6a37100636ac221"
 | Tipo de acto | Acuerdo |
 | Número | 050-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35080 (2019-10-24)\|La Gaceta 35080]] del 2019-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35080 (2019-10-24) - Presupuesto de Escuela de Alta Gerencia +5\|La Gaceta 35080]] del 2019-10-24 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 050-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 081-2019"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34979
 gaceta_fecha: "2019-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34979 (2019-06-25)|La Gaceta 34979]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34979 (2019-06-25) - Derogación Acuerdo 251-A-2018 +2|La Gaceta 34979]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 081-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190625-34979/download"
@@ -21,7 +21,7 @@ huella: "7c28af069e225c76"
 | Tipo de acto | Acuerdo |
 | Número | 081-2019 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34979 (2019-06-25)\|La Gaceta 34979]] del 2019-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34979 (2019-06-25) - Derogación Acuerdo 251-A-2018 +2\|La Gaceta 34979]] del 2019-06-25 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 081-2019 |
 

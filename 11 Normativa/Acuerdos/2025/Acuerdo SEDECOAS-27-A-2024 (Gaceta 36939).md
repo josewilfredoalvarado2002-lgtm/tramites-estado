@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEDECOAS-27-A-2024"
 emisor: "Fondo Hondureño de Inversión Social"
 gaceta_numero: 36939
 gaceta_fecha: "2025-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36939 (2025-09-10)|La Gaceta 36939]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36939 (2025-09-10) - Cancelación por renuncia, SEDECOAS +12|La Gaceta 36939]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. SEDECOAS-27-A-2024,Acuerdos de Delegación Nos. SEDECOAS-026-2024, SEDECOAS-027-2024,SEDECOAS-028-A-2024, SEDECOAS-029-2024, SEDECOAS-031-2024,SEDECOAS-032-2024, SEDECOAS-034-2024, Acuerdo de Cancelación No.SEDECOAS-030-2024, Acuerdos deNombramiento Nos. SEDECOAS-033-2024, SEDECOAS-034-A-2024Acuerdos Nos. SEDECOAS-019-2025,SEDECOAS-020-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250910-36939/download"
@@ -21,7 +21,7 @@ huella: "70105d8150e78fd2"
 | Tipo de acto | Acuerdo |
 | Número | SEDECOAS-27-A-2024 |
 | Emisor | Fondo Hondureño de Inversión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36939 (2025-09-10)\|La Gaceta 36939]] del 2025-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36939 (2025-09-10) - Cancelación por renuncia, SEDECOAS +12\|La Gaceta 36939]] del 2025-09-10 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. SEDECOAS-27-A-2024,Acuerdos de Delegación Nos. SEDECOAS-026-2024, SEDECOAS-027-2024,SEDECOAS-028-A-2024, SEDECOAS-029-2024, SEDECOAS-031-2024,SEDECOAS-032-2024, SEDECOAS-034-2024, Acuerdo de Cancelación No.SEDECOAS-030-2024, Acuerdos deNombramiento Nos. SEDECOAS-033-2024, SEDECOAS-034-A-2024Acuerdos Nos. SEDECOAS-019-2025,SEDECOAS-020-2025 |
 

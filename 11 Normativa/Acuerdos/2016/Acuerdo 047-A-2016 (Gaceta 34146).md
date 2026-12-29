@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 047-A-2016"
 emisor: "Presidencia"
 gaceta_numero: 34146
 gaceta_fecha: "2016-09-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34146 (2016-09-24)|La Gaceta 34146]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34146 (2016-09-24) - Gastos de representación 2016|La Gaceta 34146]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 047-A-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160924-34146/download"
@@ -21,7 +21,7 @@ huella: "0d1fd7a1fe40403c"
 | Tipo de acto | Acuerdo |
 | Número | 047-A-2016 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34146 (2016-09-24)\|La Gaceta 34146]] del 2016-09-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34146 (2016-09-24) - Gastos de representación 2016\|La Gaceta 34146]] del 2016-09-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 047-A-2016 |
 

@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 23-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33659
 gaceta_fecha: "2015-02-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33659 (2015-02-16)|La Gaceta 33659]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33659 (2015-02-16) - Certificación de resolución de Gobernación +1|La Gaceta 33659]]"
 paginas: "A. 1 - 8"
 sumario: "Resolución No. 23-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150216-33659/download"
@@ -21,7 +21,7 @@ huella: "f2f068bddf1d5aaa"
 | Tipo de acto | Resolución |
 | Número | 23-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33659 (2015-02-16)\|La Gaceta 33659]] del 2015-02-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33659 (2015-02-16) - Certificación de resolución de Gobernación +1\|La Gaceta 33659]] del 2015-02-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 23-2015. |
 

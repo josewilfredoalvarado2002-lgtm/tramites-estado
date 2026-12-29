@@ -6,7 +6,7 @@ titulo: "DECRETO No. 69-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37143
 gaceta_fecha: "2026-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37143 (2026-05-16)|La Gaceta 37143]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37143 (2026-05-16) - Préstamo CAF|La Gaceta 37143]]"
 paginas: "A. 1 - 56"
 sumario: "Decreto No. 69-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260516-37143/download"
@@ -21,7 +21,7 @@ huella: "a36bf1b61c61fc22"
 | Tipo de acto | Decreto |
 | Número | 69-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37143 (2026-05-16)\|La Gaceta 37143]] del 2026-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37143 (2026-05-16) - Préstamo CAF\|La Gaceta 37143]] del 2026-05-16 |
 | Páginas | A. 1 - 56 |
 | Según el sumario de La Gaceta | Decreto No. 69-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0287"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34440
 gaceta_fecha: "2017-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11)|La Gaceta 34440]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11) - Reforma Reglamento de Bonos ENEE 2013 +5|La Gaceta 34440]]"
 paginas: "A. 38 - 45"
 sumario: "Acuerdos Ejecutivos números 174-2017 y 0287"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170911-34440/download"
@@ -21,7 +21,7 @@ huella: "e49810f1e8867756"
 | Tipo de acto | Acuerdo |
 | Número | 0287 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11)\|La Gaceta 34440]] del 2017-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11) - Reforma Reglamento de Bonos ENEE 2013 +5\|La Gaceta 34440]] del 2017-09-11 |
 | Páginas | A. 38 - 45 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 174-2017 y 0287 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 1724"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33481
 gaceta_fecha: "2014-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33481 (2014-07-17)|La Gaceta 33481]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33481 (2014-07-17) - Retiro por Baja Honrosa de militares +2|La Gaceta 33481]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 1724; SECRETARÍA DE GOBERNACIÓN YJUSTICIA"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140717-33481/download"
@@ -21,7 +21,7 @@ huella: "90c54746d99b3568"
 | Tipo de acto | Acuerdo |
 | Número | 1724 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33481 (2014-07-17)\|La Gaceta 33481]] del 2014-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33481 (2014-07-17) - Retiro por Baja Honrosa de militares +2\|La Gaceta 33481]] del 2014-07-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 1724; SECRETARÍA DE GOBERNACIÓN YJUSTICIA |
 

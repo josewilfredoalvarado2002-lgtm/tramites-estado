@@ -6,7 +6,7 @@ titulo: "DECRETO No. 50-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37130
 gaceta_fecha: "2026-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37130 (2026-04-30)|La Gaceta 37130]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37130 (2026-04-30) - Reforma Presupuesto General 2026 +4|La Gaceta 37130]]"
 paginas: "A. 2 - 4"
 sumario: "Decretos Nos. 50-2026, 68-2026, Resolución No. 3-2026-PLENO/CN, Fe de Errata"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260430-37130/download"
@@ -21,7 +21,7 @@ huella: "14c798597377101f"
 | Tipo de acto | Decreto |
 | Número | 50-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37130 (2026-04-30)\|La Gaceta 37130]] del 2026-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37130 (2026-04-30) - Reforma Presupuesto General 2026 +4\|La Gaceta 37130]] del 2026-04-30 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 50-2026, 68-2026, Resolución No. 3-2026-PLENO/CN, Fe de Errata |
 

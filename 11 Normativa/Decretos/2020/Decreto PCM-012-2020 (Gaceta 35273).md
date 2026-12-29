@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-012-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35273
 gaceta_fecha: "2020-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35273 (2020-06-04)|La Gaceta 35273]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35273 (2020-06-04) - Interpretación Ley de Energía Renovable +2|La Gaceta 35273]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo número PCM-012-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200604-35273/download"
@@ -21,7 +21,7 @@ huella: "9b734cb692058c57"
 | Tipo de acto | Decreto |
 | Número | PCM-012-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35273 (2020-06-04)\|La Gaceta 35273]] del 2020-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35273 (2020-06-04) - Interpretación Ley de Energía Renovable +2\|La Gaceta 35273]] del 2020-06-04 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-012-2020 |
 

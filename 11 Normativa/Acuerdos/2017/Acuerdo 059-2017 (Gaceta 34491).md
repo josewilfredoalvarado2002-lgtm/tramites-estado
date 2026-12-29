@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 059-2017"
 emisor: "Consejo Nacional de Educación"
 gaceta_numero: 34491
 gaceta_fecha: "2017-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34491 (2017-11-14)|La Gaceta 34491]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34491 (2017-11-14) - Reforma Ley del Impuesto sobre Ventas +4|La Gaceta 34491]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 059-2017; INSTITUTO HONDUREÑO DE TURISMO: Acuerdo No. 80-2017; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo No. 624-2017; PODER LEGISLATIVO: Decreto No. 37-2017, 47-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171014-34491/download"
@@ -21,7 +21,7 @@ huella: "a53988a25356ad14"
 | Tipo de acto | Acuerdo |
 | Número | 059-2017 |
 | Emisor | Consejo Nacional de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34491 (2017-11-14)\|La Gaceta 34491]] del 2017-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34491 (2017-11-14) - Reforma Ley del Impuesto sobre Ventas +4\|La Gaceta 34491]] del 2017-11-14 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 059-2017; INSTITUTO HONDUREÑO DE TURISMO: Acuerdo No. 80-2017; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo No. 624-2017; PODER LEGISLATIVO: Decreto No. 37-2017, 47-2017 |
 

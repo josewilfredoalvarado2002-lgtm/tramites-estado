@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-035-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34996
 gaceta_fecha: "2019-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34996 (2019-07-15)|La Gaceta 34996]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34996 (2019-07-15) - Subcomisión de Titulación de la Mosquitia +6|La Gaceta 34996]]"
 paginas: "A. 11 - 16"
 sumario: "Decreto Ejecutivo número PCM-035-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190715-34996/download"
@@ -21,7 +21,7 @@ huella: "f4ff6ece745e029c"
 | Tipo de acto | Decreto |
 | Número | PCM-035-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34996 (2019-07-15)\|La Gaceta 34996]] del 2019-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34996 (2019-07-15) - Subcomisión de Titulación de la Mosquitia +6\|La Gaceta 34996]] del 2019-07-15 |
 | Páginas | A. 11 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-035-2019 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 104-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37244
 gaceta_fecha: "2026-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37244 (2026-09-11)|La Gaceta 37244]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37244 (2026-09-11) - Reforma Ley del RNP +3|La Gaceta 37244]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 104-2026, 164-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260911-37244/download"
@@ -21,7 +21,7 @@ huella: "866328c6a86e3cfc"
 | Tipo de acto | Decreto |
 | Número | 104-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37244 (2026-09-11)\|La Gaceta 37244]] del 2026-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37244 (2026-09-11) - Reforma Ley del RNP +3\|La Gaceta 37244]] del 2026-09-11 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 104-2026, 164-2026 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-013-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32486
 gaceta_fecha: "2011-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32486 (2011-04-06)|La Gaceta 32486]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32486 (2011-04-06) - Comités de Ahorro de Energía +1|La Gaceta 32486]]"
 paginas: "A. 1 - 3"
 sumario: "PODER EJECUTIVOPCM-013-2011 Decreta: Instruir a todas las entidades del Sector Público para que procedan a integrar Comités de Ahorro de Energía, deCombustible y los que fueren necesarios para los derivados del petróleo."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110406-32486/download"
@@ -21,7 +21,7 @@ huella: "1128f15cdd603ef1"
 | Tipo de acto | Decreto |
 | Número | PCM-013-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32486 (2011-04-06)\|La Gaceta 32486]] del 2011-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32486 (2011-04-06) - Comités de Ahorro de Energía +1\|La Gaceta 32486]] del 2011-04-06 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-013-2011 Decreta: Instruir a todas las entidades del Sector Público para que procedan a integrar Comités de Ahorro de Energía, deCombustible y los que fueren necesarios para los derivados del petróleo. |
 

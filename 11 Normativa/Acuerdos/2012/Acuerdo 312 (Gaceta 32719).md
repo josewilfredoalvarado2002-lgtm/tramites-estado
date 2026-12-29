@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 312"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32719
 gaceta_fecha: "2012-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32719 (2012-01-12)|La Gaceta 32719]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32719 (2012-01-12) - Dispensas de edictos matrimoniales (6)|La Gaceta 32719]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos. 262, 310, 311, 312,G.D.F.M. 30-2011 y G.D.F.M. 31-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210112-32718/download"
@@ -21,7 +21,7 @@ huella: "e799154a5bf21c84"
 | Tipo de acto | Acuerdo |
 | Número | 312 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32719 (2012-01-12)\|La Gaceta 32719]] del 2012-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32719 (2012-01-12) - Dispensas de edictos matrimoniales (6)\|La Gaceta 32719]] del 2012-01-12 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 262, 310, 311, 312,G.D.F.M. 30-2011 y G.D.F.M. 31-2011. |
 

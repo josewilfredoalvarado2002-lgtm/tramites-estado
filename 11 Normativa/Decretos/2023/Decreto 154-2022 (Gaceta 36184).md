@@ -6,7 +6,7 @@ titulo: "DECRETO No. 154-2022"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36184
 gaceta_fecha: "2023-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36184 (2023-03-20)|La Gaceta 36184]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36184 (2023-03-20) - Ley de Personas Desplazadas Internamente|La Gaceta 36184]]"
 paginas: "A. 1 - 48"
 sumario: "Decreto No. 154-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230320-36184/download"
@@ -21,7 +21,7 @@ huella: "e71dad0071beb51c"
 | Tipo de acto | Decreto |
 | Número | 154-2022 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36184 (2023-03-20)\|La Gaceta 36184]] del 2023-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36184 (2023-03-20) - Ley de Personas Desplazadas Internamente\|La Gaceta 36184]] del 2023-03-20 |
 | Páginas | A. 1 - 48 |
 | Según el sumario de La Gaceta | Decreto No. 154-2022 |
 

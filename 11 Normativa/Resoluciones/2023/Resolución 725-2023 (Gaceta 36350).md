@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 725-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36350
 gaceta_fecha: "2023-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36350 (2023-10-04)|La Gaceta 36350]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36350 (2023-10-04) - Personalidad jurídica agua Los Potrerillos|La Gaceta 36350]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 725-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231004-36350/download"
@@ -21,7 +21,7 @@ huella: "739e8846d6a407a5"
 | Tipo de acto | Resolución |
 | Número | 725-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36350 (2023-10-04)\|La Gaceta 36350]] del 2023-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36350 (2023-10-04) - Personalidad jurídica agua Los Potrerillos\|La Gaceta 36350]] del 2023-10-04 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 725-2023 |
 

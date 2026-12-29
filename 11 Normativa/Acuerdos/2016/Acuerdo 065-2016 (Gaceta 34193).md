@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NO. 065-2016"
 emisor: "Instituto de Desarrollo Comunitario, Agua y Saneaminto"
 gaceta_numero: 34193
 gaceta_fecha: "2016-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34193 (2016-11-22)|La Gaceta 34193]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34193 (2016-11-22) - Reforma Reglamento Ley de Aeronáutica Civil +8|La Gaceta 34193]]"
 paginas: "A. 20 - 21"
 sumario: "Comisión Presidencial de Reforma Integral del Sistema Aduanero yOperadores de Comercio” (COPRISAO).SECRETARÍA DE DEFENSA: Acuerdo Ejecutivo SDN No. 022-2016; INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdos Nos. 003-2016, 005-2016, 012-2016; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo Número 050-2016; INSTITUTO DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO: Acuerdo Ejecutivo No. 065-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161122-34193/download"
@@ -21,7 +21,7 @@ huella: "3c1965f6a2f04f9c"
 | Tipo de acto | Acuerdo |
 | Número | 065-2016 |
 | Emisor | Instituto de Desarrollo Comunitario, Agua y Saneaminto |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34193 (2016-11-22)\|La Gaceta 34193]] del 2016-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34193 (2016-11-22) - Reforma Reglamento Ley de Aeronáutica Civil +8\|La Gaceta 34193]] del 2016-11-22 |
 | Páginas | A. 20 - 21 |
 | Según el sumario de La Gaceta | Comisión Presidencial de Reforma Integral del Sistema Aduanero yOperadores de Comercio” (COPRISAO).SECRETARÍA DE DEFENSA: Acuerdo Ejecutivo SDN No. 022-2016; INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdos Nos. 003-2016, 005-2016, 012-2016; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo Número 050-2016; INSTITUTO DE DESARROLLO COMUNITARIO, AGUA Y SANEAMIENTO: Acuerdo Ejecutivo No. 065-2016 |
 

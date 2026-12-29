@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 226-2019"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA (DINAF)"
 gaceta_numero: 35126
 gaceta_fecha: "2019-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35126 (2019-12-17)|La Gaceta 35126]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35126 (2019-12-17) - Supresión de COALIANZA +5|La Gaceta 35126]]"
 paginas: "A. 8"
 sumario: "Acuerdos Nos. 225-2019, 226-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191217-35126/download"
@@ -21,7 +21,7 @@ huella: "6946a2df5ba2fa13"
 | Tipo de acto | Acuerdo |
 | Número | 226-2019 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA (DINAF) |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35126 (2019-12-17)\|La Gaceta 35126]] del 2019-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35126 (2019-12-17) - Supresión de COALIANZA +5\|La Gaceta 35126]] del 2019-12-17 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 225-2019, 226-2019 |
 

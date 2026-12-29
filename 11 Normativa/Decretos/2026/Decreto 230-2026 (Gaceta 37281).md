@@ -6,7 +6,7 @@ titulo: "DECRETO No. 230-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37281
 gaceta_fecha: "2026-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37281 (2026-10-29)|La Gaceta 37281]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37281 (2026-10-29) - Reforma régimen de quorum del CNE +2|La Gaceta 37281]]"
 paginas: "A. 1 - 6"
 sumario: "Decretos Nos. 230-2026, 234-2026; UNIVERSIDAD NACIONAL DE CIENCIAS FORESTALESUNACIFOR: Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261029-37281/download"
@@ -21,7 +21,7 @@ huella: "3ac9b5e7339f7559"
 | Tipo de acto | Decreto |
 | Número | 230-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37281 (2026-10-29)\|La Gaceta 37281]] del 2026-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37281 (2026-10-29) - Reforma régimen de quorum del CNE +2\|La Gaceta 37281]] del 2026-10-29 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decretos Nos. 230-2026, 234-2026; UNIVERSIDAD NACIONAL DE CIENCIAS FORESTALESUNACIFOR: Certificación |
 

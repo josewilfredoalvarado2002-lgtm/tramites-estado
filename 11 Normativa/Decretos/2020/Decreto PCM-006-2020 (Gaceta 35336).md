@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM- 006-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35336
 gaceta_fecha: "2020-08-07"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35336 (2020-08-07)|La Gaceta 35336]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35336 (2020-08-07) - Subsistemas de Educación +3|La Gaceta 35336]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Ejecutivos números PCM-006- 2020, 074-2020, 075-2020, 076-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200807-35336/download"
@@ -21,7 +21,7 @@ huella: "13cb00ce28b54af1"
 | Tipo de acto | Decreto |
 | Número | PCM-006-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35336 (2020-08-07)\|La Gaceta 35336]] del 2020-08-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35336 (2020-08-07) - Subsistemas de Educación +3\|La Gaceta 35336]] del 2020-08-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-006- 2020, 074-2020, 075-2020, 076-2020 |
 

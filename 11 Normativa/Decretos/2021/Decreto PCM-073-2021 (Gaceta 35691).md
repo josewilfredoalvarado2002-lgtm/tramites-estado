@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-073-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35691
 gaceta_fecha: "2021-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35691 (2021-08-18)|La Gaceta 35691]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35691 (2021-08-18) - Reforma Decreto PCM-004-2020, AEPAS-H +1|La Gaceta 35691]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto Ejecutivo número PCM-073-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210818-35691/download"
@@ -21,7 +21,7 @@ huella: "4553523a8fee68e9"
 | Tipo de acto | Decreto |
 | Número | PCM-073-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35691 (2021-08-18)\|La Gaceta 35691]] del 2021-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35691 (2021-08-18) - Reforma Decreto PCM-004-2020, AEPAS-H +1\|La Gaceta 35691]] del 2021-08-18 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-073-2021 |
 

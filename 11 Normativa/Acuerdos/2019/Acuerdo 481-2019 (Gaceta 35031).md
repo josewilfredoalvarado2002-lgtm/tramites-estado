@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 481-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35031
 gaceta_fecha: "2019-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35031 (2019-08-24)|La Gaceta 35031]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35031 (2019-08-24) - Medidas de Simplificación Administrativa +5|La Gaceta 35031]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo número 465-2019Acuerdo Ejecutivo número 481-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190824-35031/download"
@@ -21,7 +21,7 @@ huella: "6de5d96f2a46f7af"
 | Tipo de acto | Acuerdo |
 | Número | 481-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35031 (2019-08-24)\|La Gaceta 35031]] del 2019-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35031 (2019-08-24) - Medidas de Simplificación Administrativa +5\|La Gaceta 35031]] del 2019-08-24 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número 465-2019Acuerdo Ejecutivo número 481-2019 |
 

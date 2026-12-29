@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 162-2018"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34995
 gaceta_fecha: "2019-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34995 (2019-07-13)|La Gaceta 34995]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34995 (2019-07-13) - Renovación Acuerdo 001-2015, proyectos +12|La Gaceta 34995]]"
 paginas: "A. 2 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190713-34995/download"
@@ -21,7 +21,7 @@ huella: "e688bf5e79b850bf"
 | Tipo de acto | Acuerdo |
 | Número | 162-2018 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34995 (2019-07-13)\|La Gaceta 34995]] del 2019-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34995 (2019-07-13) - Renovación Acuerdo 001-2015, proyectos +12\|La Gaceta 34995]] del 2019-07-13 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

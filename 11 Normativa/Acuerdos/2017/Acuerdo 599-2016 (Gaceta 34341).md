@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 599-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34341
 gaceta_fecha: "2017-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34341 (2017-05-18)|La Gaceta 34341]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34341 (2017-05-18) - Reintegros de personal +6|La Gaceta 34341]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos. 467-2016, 471-2016, 5942016, 597-2016, 598-2016, 599-2016, 600-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170518-34341/download"
@@ -21,7 +21,7 @@ huella: "1d06042c59afc752"
 | Tipo de acto | Acuerdo |
 | Número | 599-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34341 (2017-05-18)\|La Gaceta 34341]] del 2017-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34341 (2017-05-18) - Reintegros de personal +6\|La Gaceta 34341]] del 2017-05-18 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 467-2016, 471-2016, 5942016, 597-2016, 598-2016, 599-2016, 600-2016 |
 

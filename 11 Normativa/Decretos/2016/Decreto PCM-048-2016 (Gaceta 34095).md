@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-048-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34095
 gaceta_fecha: "2016-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34095 (2016-07-26)|La Gaceta 34095]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34095 (2016-07-26) - Programa Beca 91 y Beca Solidaria|La Gaceta 34095]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-048-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160726-34095/download"
@@ -21,7 +21,7 @@ huella: "d8002cf36d43e1f1"
 | Tipo de acto | Decreto |
 | Número | PCM-048-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34095 (2016-07-26)\|La Gaceta 34095]] del 2016-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34095 (2016-07-26) - Programa Beca 91 y Beca Solidaria\|La Gaceta 34095]] del 2016-07-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-048-2016 |
 

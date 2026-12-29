@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-031-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34023
 gaceta_fecha: "2016-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03)|La Gaceta 34023]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03) - Reforma Decreto PCM-36-2014 +6|La Gaceta 34023]]"
 paginas: "A. 9 - 14"
 sumario: "Decretos Números PCM-018-2016, PCM- 021-2016, PCM-031-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160503-34023/download"
@@ -21,7 +21,7 @@ huella: "87b9c967e302dbdc"
 | Tipo de acto | Decreto |
 | Número | PCM-031-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03)\|La Gaceta 34023]] del 2016-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03) - Reforma Decreto PCM-36-2014 +6\|La Gaceta 34023]] del 2016-05-03 |
 | Páginas | A. 9 - 14 |
 | Según el sumario de La Gaceta | Decretos Números PCM-018-2016, PCM- 021-2016, PCM-031-2016 |
 

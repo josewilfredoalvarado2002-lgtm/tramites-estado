@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-109-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35417
 gaceta_fecha: "2020-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35417 (2020-11-02)|La Gaceta 35417]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35417 (2020-11-02) - Emergencia en departamentos afectados +4|La Gaceta 35417]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto Ejecutivo número PCM-109-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201102-35417/download"
@@ -21,7 +21,7 @@ huella: "d80dbb634850c5ec"
 | Tipo de acto | Decreto |
 | Número | PCM-109-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35417 (2020-11-02)\|La Gaceta 35417]] del 2020-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35417 (2020-11-02) - Emergencia en departamentos afectados +4\|La Gaceta 35417]] del 2020-11-02 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-109-2020 |
 

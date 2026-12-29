@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DNII-001-2021"
 emisor: "DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIADIVISIÓN DE SEGURIDAD AEROPORTUARIA"
 gaceta_numero: 35647
 gaceta_fecha: "2021-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05)|La Gaceta 35647]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05) - Ley Rutas Aéreas de Bajo Costo +12|La Gaceta 35647]]"
 paginas: "A. 3 - 5"
 sumario: "Acuerdos Nos. DNII-001-2021, 002-2021 003-2021, 004-2021, 005-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210705-35647/download"
@@ -21,7 +21,7 @@ huella: "234f283d01e53319"
 | Tipo de acto | Acuerdo |
 | Número | DNII-001-2021 |
 | Emisor | DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIADIVISIÓN DE SEGURIDAD AEROPORTUARIA |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05)\|La Gaceta 35647]] del 2021-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05) - Ley Rutas Aéreas de Bajo Costo +12\|La Gaceta 35647]] del 2021-07-05 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. DNII-001-2021, 002-2021 003-2021, 004-2021, 005-2021 |
 

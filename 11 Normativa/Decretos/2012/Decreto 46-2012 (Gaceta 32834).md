@@ -6,7 +6,7 @@ titulo: "DECRETO No. 46-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32834
 gaceta_fecha: "2012-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32834 (2012-05-31)|La Gaceta 32834]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32834 (2012-05-31) - Bienes del ICF al CIBERTEC +1|La Gaceta 32834]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 46-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120531-32834/download"
@@ -21,7 +21,7 @@ huella: "8729ec53f3123d33"
 | Tipo de acto | Decreto |
 | Número | 46-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32834 (2012-05-31)\|La Gaceta 32834]] del 2012-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32834 (2012-05-31) - Bienes del ICF al CIBERTEC +1\|La Gaceta 32834]] del 2012-05-31 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 46-2012 |
 

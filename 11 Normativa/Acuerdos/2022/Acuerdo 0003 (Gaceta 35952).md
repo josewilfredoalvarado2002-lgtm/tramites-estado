@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0003"
 emisor: "Secretaría de Infraestructura y Transporte"
 gaceta_numero: 35952
 gaceta_fecha: "2022-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35952 (2022-06-17)|La Gaceta 35952]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35952 (2022-06-17) - Liquidador de INVEST-H|La Gaceta 35952]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 0003"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220617-35952/download"
@@ -21,7 +21,7 @@ huella: "5c85b76be8501b68"
 | Tipo de acto | Acuerdo |
 | Número | 0003 |
 | Emisor | Secretaría de Infraestructura y Transporte |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35952 (2022-06-17)\|La Gaceta 35952]] del 2022-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35952 (2022-06-17) - Liquidador de INVEST-H\|La Gaceta 35952]] del 2022-06-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo 0003 |
 

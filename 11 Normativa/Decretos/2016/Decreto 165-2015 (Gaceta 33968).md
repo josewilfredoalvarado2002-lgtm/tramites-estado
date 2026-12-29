@@ -6,7 +6,7 @@ titulo: "DECRETO No. 165-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33968
 gaceta_fecha: "2016-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33968 (2016-02-24)|La Gaceta 33968]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33968 (2016-02-24) - Reforma Decreto 307-2013, Centro Cívico +3|La Gaceta 33968]]"
 paginas: "A. 17 - 20"
 sumario: "Decreto Legislativo No. 165-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160224-33968/download"
@@ -21,7 +21,7 @@ huella: "1f6feb2f61af390a"
 | Tipo de acto | Decreto |
 | Número | 165-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33968 (2016-02-24)\|La Gaceta 33968]] del 2016-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33968 (2016-02-24) - Reforma Decreto 307-2013, Centro Cívico +3\|La Gaceta 33968]] del 2016-02-24 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Decreto Legislativo No. 165-2015 |
 

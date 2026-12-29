@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 216-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35914
 gaceta_fecha: "2022-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35914 (2022-05-04)|La Gaceta 35914]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35914 (2022-05-04) - Prórroga Acuerdo SEN-001-2020 +1|La Gaceta 35914]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo No. 216-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220504-35914/download"
@@ -21,7 +21,7 @@ huella: "246493f1c818eaed"
 | Tipo de acto | Acuerdo |
 | Número | 216-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35914 (2022-05-04)\|La Gaceta 35914]] del 2022-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35914 (2022-05-04) - Prórroga Acuerdo SEN-001-2020 +1\|La Gaceta 35914]] del 2022-05-04 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 216-2022 |
 

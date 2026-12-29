@@ -6,7 +6,7 @@ titulo: "DECRETO No. 12-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36786
 gaceta_fecha: "2025-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36786 (2025-03-10)|La Gaceta 36786]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36786 (2025-03-10) - Reforma Decreto 104-2024, Amnistía Registral +3|La Gaceta 36786]]"
 paginas: "A. 276 - 282"
 sumario: "Decretos Nos. 3-2025, 9-2025, 12-2025, 13-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250310-36786/download"
@@ -21,7 +21,7 @@ huella: "8520ef37c4170ee5"
 | Tipo de acto | Decreto |
 | Número | 12-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36786 (2025-03-10)\|La Gaceta 36786]] del 2025-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36786 (2025-03-10) - Reforma Decreto 104-2024, Amnistía Registral +3\|La Gaceta 36786]] del 2025-03-10 |
 | Páginas | A. 276 - 282 |
 | Según el sumario de La Gaceta | Decretos Nos. 3-2025, 9-2025, 12-2025, 13-2025 |
 

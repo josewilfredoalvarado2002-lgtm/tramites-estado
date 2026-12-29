@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 384-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS"
 gaceta_numero: 36365
 gaceta_fecha: "2023-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36365 (2023-10-24)|La Gaceta 36365]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36365 (2023-10-24) - Normas de Cierre Contable 2023 +1|La Gaceta 36365]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. 384-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231024-36365/download"
@@ -21,7 +21,7 @@ huella: "7b6ffc112ebf2d7a"
 | Tipo de acto | Acuerdo |
 | Número | 384-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36365 (2023-10-24)\|La Gaceta 36365]] del 2023-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36365 (2023-10-24) - Normas de Cierre Contable 2023 +1\|La Gaceta 36365]] del 2023-10-24 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 384-2023 |
 

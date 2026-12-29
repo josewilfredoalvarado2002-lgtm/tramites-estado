@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 227-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35205
 gaceta_fecha: "2020-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35205 (2020-03-20)|La Gaceta 35205]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35205 (2020-03-20) - Instructivo tributario Decreto 29-2020|La Gaceta 35205]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 227-2020; ALCALDIA MUNICIPAL DEL DISTRITO CENTRAL: Certificación del Acuerdo No. 009"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200320-35205/download"
@@ -21,7 +21,7 @@ huella: "098b9995f232e564"
 | Tipo de acto | Acuerdo |
 | Número | 227-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35205 (2020-03-20)\|La Gaceta 35205]] del 2020-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35205 (2020-03-20) - Instructivo tributario Decreto 29-2020\|La Gaceta 35205]] del 2020-03-20 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 227-2020; ALCALDIA MUNICIPAL DEL DISTRITO CENTRAL: Certificación del Acuerdo No. 009 |
 

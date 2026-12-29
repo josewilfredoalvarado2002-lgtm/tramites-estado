@@ -6,7 +6,7 @@ titulo: "CERTIFICACION"
 emisor: "No consta en la fuente"
 gaceta_numero: 33188
 gaceta_fecha: "2013-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33188 (2013-07-29)|La Gaceta 33188]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33188 (2013-07-29) - Reglamento de Caja Chica de la CONDEPAH +2|La Gaceta 33188]]"
 paginas: "A. 7 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130729-33188/download"
@@ -21,7 +21,7 @@ huella: "71799fe7a4d39a48"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33188 (2013-07-29)\|La Gaceta 33188]] del 2013-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33188 (2013-07-29) - Reglamento de Caja Chica de la CONDEPAH +2\|La Gaceta 33188]] del 2013-07-29 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

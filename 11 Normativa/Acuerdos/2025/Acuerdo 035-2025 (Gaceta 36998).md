@@ -6,7 +6,7 @@ titulo: "ACUERDO 035-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36998
 gaceta_fecha: "2025-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36998 (2025-11-20)|La Gaceta 36998]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36998 (2025-11-20) - Zonas de Protección Forestal, Occidente (3)|La Gaceta 36998]]"
 paginas: "A. 7 - 13"
 sumario: "Acuerdos Nos. 030-2025, 035-2025, 036-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251120-36998/download"
@@ -21,7 +21,7 @@ huella: "54a9494b0450604e"
 | Tipo de acto | Acuerdo |
 | Número | 035-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36998 (2025-11-20)\|La Gaceta 36998]] del 2025-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36998 (2025-11-20) - Zonas de Protección Forestal, Occidente (3)\|La Gaceta 36998]] del 2025-11-20 |
 | Páginas | A. 7 - 13 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 030-2025, 035-2025, 036-2025 |
 

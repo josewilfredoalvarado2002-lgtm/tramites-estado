@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-041-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34368
 gaceta_fecha: "2017-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19)|La Gaceta 34368]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19) - Reglamento de Ayudas Económicas de SEFIN +5|La Gaceta 34368]]"
 paginas: "A. 20 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170619-34368/download"
@@ -21,7 +21,7 @@ huella: "a5de7f85ba376824"
 | Tipo de acto | Decreto |
 | Número | PCM-041-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19)\|La Gaceta 34368]] del 2017-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34368 (2017-06-19) - Reglamento de Ayudas Económicas de SEFIN +5\|La Gaceta 34368]] del 2017-06-19 |
 | Páginas | A. 20 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

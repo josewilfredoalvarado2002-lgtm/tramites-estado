@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 60-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35854
 gaceta_fecha: "2022-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35854 (2022-02-21)|La Gaceta 35854]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35854 (2022-02-21) - Convocatoria del Congreso Nacional +2|La Gaceta 35854]]"
 paginas: "A. 4"
 sumario: "Acuerdos Ejecutivos Nos. 54-2022, 60-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220221-35854/download"
@@ -21,7 +21,7 @@ huella: "5e311f011223dc48"
 | Tipo de acto | Acuerdo |
 | Número | 60-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35854 (2022-02-21)\|La Gaceta 35854]] del 2022-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35854 (2022-02-21) - Convocatoria del Congreso Nacional +2\|La Gaceta 35854]] del 2022-02-21 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 54-2022, 60-2022 |
 

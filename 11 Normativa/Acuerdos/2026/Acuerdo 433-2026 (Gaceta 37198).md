@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 433-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37198
 gaceta_fecha: "2026-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37198 (2026-07-20)|La Gaceta 37198]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37198 (2026-07-20) - Política Presupuestaria 2027|La Gaceta 37198]]"
 paginas: "A. 1 - 48"
 sumario: "Acuerdo Número 433-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260720-37198/download"
@@ -21,7 +21,7 @@ huella: "1a87f7d2ec7458aa"
 | Tipo de acto | Acuerdo |
 | Número | 433-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37198 (2026-07-20)\|La Gaceta 37198]] del 2026-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37198 (2026-07-20) - Política Presupuestaria 2027\|La Gaceta 37198]] del 2026-07-20 |
 | Páginas | A. 1 - 48 |
 | Según el sumario de La Gaceta | Acuerdo Número 433-2026 |
 

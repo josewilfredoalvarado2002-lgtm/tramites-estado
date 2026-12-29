@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 005-2023"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 36342
 gaceta_fecha: "2023-09-25"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36342 (2023-09-25)|La Gaceta 36342]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36342 (2023-09-25) - Ascenso a Subinspectores Auxiliares +1|La Gaceta 36342]]"
 paginas: "A. 4 - 12"
 sumario: "Acuerdo Ejecutivo 005-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230925-36342/download"
@@ -21,7 +21,7 @@ huella: "191ec0300b8314f8"
 | Tipo de acto | Acuerdo |
 | Número | 005-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36342 (2023-09-25)\|La Gaceta 36342]] del 2023-09-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36342 (2023-09-25) - Ascenso a Subinspectores Auxiliares +1\|La Gaceta 36342]] del 2023-09-25 |
 | Páginas | A. 4 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 005-2023 |
 

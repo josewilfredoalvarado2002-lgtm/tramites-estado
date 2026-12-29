@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 004-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33366
 gaceta_fecha: "2014-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33366 (2014-02-27)|La Gaceta 33366]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33366 (2014-02-27) - Convenio de Compraventa de Grano Nacional|La Gaceta 33366]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos. 004-13 y 1498-12"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140227-33366/download"
@@ -21,7 +21,7 @@ huella: "0c2f005a27c1f77c"
 | Tipo de acto | Acuerdo |
 | Número | 004-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33366 (2014-02-27)\|La Gaceta 33366]] del 2014-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33366 (2014-02-27) - Convenio de Compraventa de Grano Nacional\|La Gaceta 33366]] del 2014-02-27 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 004-13 y 1498-12 |
 

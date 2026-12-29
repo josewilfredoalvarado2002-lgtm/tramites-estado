@@ -6,7 +6,7 @@ titulo: "CERTIFICACION"
 emisor: "No consta en la fuente"
 gaceta_numero: 33735
 gaceta_fecha: "2015-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33735 (2015-05-21)|La Gaceta 33735]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33735 (2015-05-21) - Reglamento Ley sobre Firmas Electrónicas +2|La Gaceta 33735]]"
 paginas: "A. 34 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150521-33735/download"
@@ -21,7 +21,7 @@ huella: "b17bb71aa3ab7c1e"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33735 (2015-05-21)\|La Gaceta 33735]] del 2015-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33735 (2015-05-21) - Reglamento Ley sobre Firmas Electrónicas +2\|La Gaceta 33735]] del 2015-05-21 |
 | Páginas | A. 34 - 36 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

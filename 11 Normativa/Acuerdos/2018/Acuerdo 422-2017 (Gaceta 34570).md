@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 422-2017"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34570
 gaceta_fecha: "2018-02-16"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34570 (2018-02-16)|La Gaceta 34570]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34570 (2018-02-16) - Contrato de arrendamiento de la SAG|La Gaceta 34570]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 422-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180216-34570/download"
@@ -21,7 +21,7 @@ huella: "3125c7d93529053a"
 | Tipo de acto | Acuerdo |
 | Número | 422-2017 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34570 (2018-02-16)\|La Gaceta 34570]] del 2018-02-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34570 (2018-02-16) - Contrato de arrendamiento de la SAG\|La Gaceta 34570]] del 2018-02-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 422-2017 |
 

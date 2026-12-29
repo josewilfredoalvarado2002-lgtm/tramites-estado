@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 514-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35074
 gaceta_fecha: "2019-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35074 (2019-10-16)|La Gaceta 35074]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35074 (2019-10-16) - Préstamo del BID, Agua y Saneamiento +5|La Gaceta 35074]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos números 514-2019, 520-2019Acuerdo número: 524-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191016-35074/download"
@@ -21,7 +21,7 @@ huella: "a47cc1bc77baa5fb"
 | Tipo de acto | Acuerdo |
 | Número | 514-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35074 (2019-10-16)\|La Gaceta 35074]] del 2019-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35074 (2019-10-16) - Préstamo del BID, Agua y Saneamiento +5\|La Gaceta 35074]] del 2019-10-16 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 514-2019, 520-2019Acuerdo número: 524-2019 |
 

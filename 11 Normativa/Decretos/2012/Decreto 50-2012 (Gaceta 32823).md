@@ -6,7 +6,7 @@ titulo: "DECRETO No. 50-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32823
 gaceta_fecha: "2012-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32823 (2012-05-18)|La Gaceta 32823]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32823 (2012-05-18) - Programa de Apoyo a la Agricultura Familiar +16|La Gaceta 32823]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 50-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120518-32823/download"
@@ -21,7 +21,7 @@ huella: "bab8cb9d36578d9e"
 | Tipo de acto | Decreto |
 | Número | 50-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32823 (2012-05-18)\|La Gaceta 32823]] del 2012-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32823 (2012-05-18) - Programa de Apoyo a la Agricultura Familiar +16\|La Gaceta 32823]] del 2012-05-18 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 50-2012. |
 

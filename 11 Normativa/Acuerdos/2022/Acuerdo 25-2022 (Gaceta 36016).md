@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE 25-2022"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36016
 gaceta_fecha: "2022-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31)|La Gaceta 36016]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31) - Derogación Decreto 73-2014, sesión congreso +3|La Gaceta 36016]]"
 paginas: "A. 13 - 28"
 sumario: "Acuerdo CREE-25-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220831-36016/download"
@@ -21,7 +21,7 @@ huella: "6a3a31fdd6838e53"
 | Tipo de acto | Acuerdo |
 | Número | 25-2022 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31)\|La Gaceta 36016]] del 2022-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31) - Derogación Decreto 73-2014, sesión congreso +3\|La Gaceta 36016]] del 2022-08-31 |
 | Páginas | A. 13 - 28 |
 | Según el sumario de La Gaceta | Acuerdo CREE-25-2022 |
 

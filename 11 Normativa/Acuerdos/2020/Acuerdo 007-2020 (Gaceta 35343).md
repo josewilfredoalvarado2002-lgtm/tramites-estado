@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 007-2020"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 35343
 gaceta_fecha: "2020-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35343 (2020-08-14)|La Gaceta 35343]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35343 (2020-08-14) - Reglamento Ley Soberanía del Espacio Aéreo +4|La Gaceta 35343]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo DGMM No. 007-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200814-35343/download"
@@ -21,7 +21,7 @@ huella: "b3176a3e8385dd05"
 | Tipo de acto | Acuerdo |
 | Número | 007-2020 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35343 (2020-08-14)\|La Gaceta 35343]] del 2020-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35343 (2020-08-14) - Reglamento Ley Soberanía del Espacio Aéreo +4\|La Gaceta 35343]] del 2020-08-14 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 007-2020 |
 

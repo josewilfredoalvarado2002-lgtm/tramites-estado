@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1732-C-2014"
 emisor: "Secretaría de Derechos Gobernación y Descentralización"
 gaceta_numero: 33853
 gaceta_fecha: "2015-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33853 (2015-10-08)|La Gaceta 33853]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33853 (2015-10-08) - Contrato 082-2014 de energía +12|La Gaceta 33853]]"
 paginas: "A. 59"
 sumario: "Decreto No. 23-2015.EL SECRETARIO DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN: Acuerdos Nos.: 1410-E-2014, 1423-2014,1725-A-2014, 1731-2014, 1731-E-2014,1731-G-2014, 1731-I-2014, 1732-2014,1732-A-2014, 1732-B-2014, 1732-C-2014y 1790-A- 2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151008-33853/download"
@@ -21,7 +21,7 @@ huella: "90c5af5ba1e8fc55"
 | Tipo de acto | Acuerdo |
 | Número | 1732-C-2014 |
 | Emisor | Secretaría de Derechos Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33853 (2015-10-08)\|La Gaceta 33853]] del 2015-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33853 (2015-10-08) - Contrato 082-2014 de energía +12\|La Gaceta 33853]] del 2015-10-08 |
 | Páginas | A. 59 |
 | Según el sumario de La Gaceta | Decreto No. 23-2015.EL SECRETARIO DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN: Acuerdos Nos.: 1410-E-2014, 1423-2014,1725-A-2014, 1731-2014, 1731-E-2014,1731-G-2014, 1731-I-2014, 1732-2014,1732-A-2014, 1732-B-2014, 1732-C-2014y 1790-A- 2014 |
 

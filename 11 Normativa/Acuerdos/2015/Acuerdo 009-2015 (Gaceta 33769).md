@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 009-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33769
 gaceta_fecha: "2015-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33769 (2015-06-30)|La Gaceta 33769]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33769 (2015-06-30) - Asociación en patronatos +2|La Gaceta 33769]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo Número 009-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150630-33769/download"
@@ -21,7 +21,7 @@ huella: "8870e1386cd6bb04"
 | Tipo de acto | Acuerdo |
 | Número | 009-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33769 (2015-06-30)\|La Gaceta 33769]] del 2015-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33769 (2015-06-30) - Asociación en patronatos +2\|La Gaceta 33769]] del 2015-06-30 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 009-2015 |
 

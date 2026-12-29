@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 324-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33642
 gaceta_fecha: "2015-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33642 (2015-01-27)|La Gaceta 33642]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33642 (2015-01-27) - Directivas del Partido Nacional +3|La Gaceta 33642]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150127-33642/download"
@@ -21,7 +21,7 @@ huella: "3055293096ff7269"
 | Tipo de acto | Acuerdo |
 | Número | 324-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33642 (2015-01-27)\|La Gaceta 33642]] del 2015-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33642 (2015-01-27) - Directivas del Partido Nacional +3\|La Gaceta 33642]] del 2015-01-27 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

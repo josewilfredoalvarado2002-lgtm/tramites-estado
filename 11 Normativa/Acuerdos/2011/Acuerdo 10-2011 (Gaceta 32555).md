@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 10-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32555
 gaceta_fecha: "2011-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32555 (2011-06-30)|La Gaceta 32555]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32555 (2011-06-30) - Dispensas de edictos matrimoniales (7)|La Gaceta 32555]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: GDO-015-2011,GDO-016-2011, GDO-017-2011, GDO-018-2011, 09-2011, 10-2011 y 11-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110630-32555/download"
@@ -21,7 +21,7 @@ huella: "8882fbdd3a61f6db"
 | Tipo de acto | Acuerdo |
 | Número | 10-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32555 (2011-06-30)\|La Gaceta 32555]] del 2011-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32555 (2011-06-30) - Dispensas de edictos matrimoniales (7)\|La Gaceta 32555]] del 2011-06-30 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-015-2011,GDO-016-2011, GDO-017-2011, GDO-018-2011, 09-2011, 10-2011 y 11-2011 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 29-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36819
 gaceta_fecha: "2025-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36819 (2025-04-22)|La Gaceta 36819]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36819 (2025-04-22) - Nombramientos y cancelaciones (5)|La Gaceta 36819]]"
 paginas: "A. 4"
 sumario: "Acuerdos Ejecutivos Nos. 24-2025, 28-2025, 29-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250422-36819/download"
@@ -21,7 +21,7 @@ huella: "9be8c1101cefc563"
 | Tipo de acto | Acuerdo |
 | Número | 29-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36819 (2025-04-22)\|La Gaceta 36819]] del 2025-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36819 (2025-04-22) - Nombramientos y cancelaciones (5)\|La Gaceta 36819]] del 2025-04-22 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 24-2025, 28-2025, 29-2025 |
 

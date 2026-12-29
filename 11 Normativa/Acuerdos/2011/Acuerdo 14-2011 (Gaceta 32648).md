@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 14-2011"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32648
 gaceta_fecha: "2011-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32648 (2011-10-20)|La Gaceta 32648]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32648 (2011-10-20) - Emergencia Regional en la Zona Sur +3|La Gaceta 32648]]"
 paginas: "A. 7"
 sumario: "Acuerdos Nos.: 14-2011, (020-2011 y 21-2011. (B-36)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111020-32648/download"
@@ -21,7 +21,7 @@ huella: "6f470a862a068452"
 | Tipo de acto | Acuerdo |
 | Número | 14-2011 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32648 (2011-10-20)\|La Gaceta 32648]] del 2011-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32648 (2011-10-20) - Emergencia Regional en la Zona Sur +3\|La Gaceta 32648]] del 2011-10-20 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 14-2011, (020-2011 y 21-2011. (B-36). |
 

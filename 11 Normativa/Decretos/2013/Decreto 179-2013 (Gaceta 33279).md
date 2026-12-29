@@ -6,7 +6,7 @@ titulo: "DECRETO No. 179-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33279
 gaceta_fecha: "2013-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33279 (2013-11-15)|La Gaceta 33279]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33279 (2013-11-15) - Pensión vitalicia|La Gaceta 33279]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO179-2013 Decreta: Otorgar a la Señora SEYDA OQUELI MIDENCE VDA. DELOZANO MARTÍNEZ, una pensión vitalicia de Treinta Mil Lempiras(L.30,000.00) mensuales."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131115-33279/download"
@@ -21,7 +21,7 @@ huella: "9eff330f08f9fa4f"
 | Tipo de acto | Decreto |
 | Número | 179-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33279 (2013-11-15)\|La Gaceta 33279]] del 2013-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33279 (2013-11-15) - Pensión vitalicia\|La Gaceta 33279]] del 2013-11-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO179-2013 Decreta: Otorgar a la Señora SEYDA OQUELI MIDENCE VDA. DELOZANO MARTÍNEZ, una pensión vitalicia de Treinta Mil Lempiras(L.30,000.00) mensuales. |
 

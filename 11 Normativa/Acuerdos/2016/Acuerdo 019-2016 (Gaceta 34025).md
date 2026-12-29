@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 019-2016"
 emisor: "Secretaría de Desarrollo"
 gaceta_numero: 34025
 gaceta_fecha: "2016-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34025 (2016-05-05)|La Gaceta 34025]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34025 (2016-05-05) - Contrato 263-2014 de energía +2|La Gaceta 34025]]"
 paginas: "A. 61 - 62"
 sumario: "Acuerdo Ministerial No. 019-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160505-34025/download"
@@ -21,7 +21,7 @@ huella: "96e0a629618f2510"
 | Tipo de acto | Acuerdo |
 | Número | 019-2016 |
 | Emisor | Secretaría de Desarrollo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34025 (2016-05-05)\|La Gaceta 34025]] del 2016-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34025 (2016-05-05) - Contrato 263-2014 de energía +2\|La Gaceta 34025]] del 2016-05-05 |
 | Páginas | A. 61 - 62 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 019-2016 |
 

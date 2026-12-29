@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Números: 398-2016, 437, 446; 
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34174
 gaceta_fecha: "2016-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34174 (2016-10-31)|La Gaceta 34174]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34174 (2016-10-31) - Ascenso a puesto excluido|La Gaceta 34174]]"
 paginas: "A. 1 - 713"
 sumario: "Acuerdos Números: 398-2016, 437, 446; AGENCIA HONDUREÑA DE AERONAÚTICA CIVIL RAC ATS SERVICIO DE TRÁNSITO AÉREORAC 02, RAC-03, RAC-04, RAC-05, RAC-10RAC-12, RAC-18"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161031-34174/download"
@@ -21,7 +21,7 @@ huella: "1c238229801a766d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34174 (2016-10-31)\|La Gaceta 34174]] del 2016-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34174 (2016-10-31) - Ascenso a puesto excluido\|La Gaceta 34174]] del 2016-10-31 |
 | Páginas | A. 1 - 713 |
 | Según el sumario de La Gaceta | Acuerdos Números: 398-2016, 437, 446; AGENCIA HONDUREÑA DE AERONAÚTICA CIVIL RAC ATS SERVICIO DE TRÁNSITO AÉREORAC 02, RAC-03, RAC-04, RAC-05, RAC-10RAC-12, RAC-18 |
 

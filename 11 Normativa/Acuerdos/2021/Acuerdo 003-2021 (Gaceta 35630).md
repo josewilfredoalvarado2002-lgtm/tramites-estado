@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D. SENASA No. 003-2021"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 35630
 gaceta_fecha: "2021-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35630 (2021-06-17)|La Gaceta 35630]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35630 (2021-06-17) - Gestión Electrónica de Registros del SENASA +1|La Gaceta 35630]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo C.D. SENASA No. 003-2021 Acuerdo/SENASA No. 008-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210617-35630-2/download"
@@ -21,7 +21,7 @@ huella: "5709507b060afdeb"
 | Tipo de acto | Acuerdo |
 | Número | 003-2021 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35630 (2021-06-17)\|La Gaceta 35630]] del 2021-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35630 (2021-06-17) - Gestión Electrónica de Registros del SENASA +1\|La Gaceta 35630]] del 2021-06-17 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo C.D. SENASA No. 003-2021 Acuerdo/SENASA No. 008-2021 |
 

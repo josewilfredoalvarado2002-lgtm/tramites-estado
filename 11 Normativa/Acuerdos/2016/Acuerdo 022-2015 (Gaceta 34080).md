@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 022-2015"
 emisor: "SECRETARÍA DE ENERGIA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 34080
 gaceta_fecha: "2016-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34080 (2016-07-08)|La Gaceta 34080]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34080 (2016-07-08) - Contratación directa de bombas CAPRARI +4|La Gaceta 34080]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo Ejecutivo No. 022-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160708-34080/download"
@@ -21,7 +21,7 @@ huella: "b6bd3d4633e3c9e2"
 | Tipo de acto | Acuerdo |
 | Número | 022-2015 |
 | Emisor | SECRETARÍA DE ENERGIA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34080 (2016-07-08)\|La Gaceta 34080]] del 2016-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34080 (2016-07-08) - Contratación directa de bombas CAPRARI +4\|La Gaceta 34080]] del 2016-07-08 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 022-2015 |
 

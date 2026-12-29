@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-050-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35278
 gaceta_fecha: "2020-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35278 (2020-06-09)|La Gaceta 35278]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35278 (2020-06-09) - Reforma Decreto PCM-025-2020|La Gaceta 35278]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-050-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200609-35278/download"
@@ -21,7 +21,7 @@ huella: "9e949df378824093"
 | Tipo de acto | Decreto |
 | Número | PCM-050-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35278 (2020-06-09)\|La Gaceta 35278]] del 2020-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35278 (2020-06-09) - Reforma Decreto PCM-025-2020\|La Gaceta 35278]] del 2020-06-09 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-050-2020 |
 

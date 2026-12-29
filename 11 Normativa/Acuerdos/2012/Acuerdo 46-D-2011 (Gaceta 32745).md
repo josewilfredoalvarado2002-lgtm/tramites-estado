@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 46-D-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32745
 gaceta_fecha: "2012-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32745 (2012-02-11)|La Gaceta 32745]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32745 (2012-02-11) - Amnistía para deudas con el Estado +7|La Gaceta 32745]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 46-D-2011, 46-C-2011, 66-2011, 72-A-2011, 74-2011 y 4097- 2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120211-32746/download"
@@ -21,7 +21,7 @@ huella: "3892fcb1a42d9d42"
 | Tipo de acto | Acuerdo |
 | Número | 46-D-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32745 (2012-02-11)\|La Gaceta 32745]] del 2012-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32745 (2012-02-11) - Amnistía para deudas con el Estado +7\|La Gaceta 32745]] del 2012-02-11 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 46-D-2011, 46-C-2011, 66-2011, 72-A-2011, 74-2011 y 4097- 2011. |
 

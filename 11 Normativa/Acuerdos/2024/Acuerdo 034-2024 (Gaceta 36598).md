@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 034-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36598
 gaceta_fecha: "2024-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36598 (2024-07-29)|La Gaceta 36598]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36598 (2024-07-29) - Reglamento Régimen de la Carrera Forestal|La Gaceta 36598]]"
 paginas: "A. 1 - 28"
 sumario: "Acuerdo No. 034-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240729-36598/download"
@@ -21,7 +21,7 @@ huella: "861422dbb12c024e"
 | Tipo de acto | Acuerdo |
 | Número | 034-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36598 (2024-07-29)\|La Gaceta 36598]] del 2024-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36598 (2024-07-29) - Reglamento Régimen de la Carrera Forestal\|La Gaceta 36598]] del 2024-07-29 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. 034-2024 |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación, Acuerdo"
 emisor: "CONSEJO NACIONAL ELECTORAL CNE"
 gaceta_numero: 36834
 gaceta_fecha: "2025-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36834 (2025-05-10)|La Gaceta 36834]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36834 (2025-05-10) - Nuevas autoridades del Partido Nacional|La Gaceta 36834]]"
 paginas: "A. 1 - 68"
 sumario: "Certificación, Acuerdo"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250510-36834/download"
@@ -21,7 +21,7 @@ huella: "7960c63e9d7aa195"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | CONSEJO NACIONAL ELECTORAL CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36834 (2025-05-10)\|La Gaceta 36834]] del 2025-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36834 (2025-05-10) - Nuevas autoridades del Partido Nacional\|La Gaceta 36834]] del 2025-05-10 |
 | Páginas | A. 1 - 68 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo |
 

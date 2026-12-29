@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 36845
 gaceta_fecha: "2025-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36845 (2025-05-23)|La Gaceta 36845]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36845 (2025-05-23) - Regulación Sanitaria de Hospedajes +1|La Gaceta 36845]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250523-36845/download"
@@ -21,7 +21,7 @@ huella: "16422cb776e1aed0"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36845 (2025-05-23)\|La Gaceta 36845]] del 2025-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36845 (2025-05-23) - Regulación Sanitaria de Hospedajes +1\|La Gaceta 36845]] del 2025-05-23 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

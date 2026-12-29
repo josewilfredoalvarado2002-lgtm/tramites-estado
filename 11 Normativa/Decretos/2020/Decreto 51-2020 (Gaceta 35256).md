@@ -6,7 +6,7 @@ titulo: "DECRETO No. 51-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35256
 gaceta_fecha: "2020-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35256 (2020-05-18)|La Gaceta 35256]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35256 (2020-05-18) - Ley Especial de Repatriación de Restos +2|La Gaceta 35256]]"
 paginas: "A. 4 - 5"
 sumario: "Decreto Nos. 50-2020, 51-2020, 56-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200518-35256-2/download"
@@ -21,7 +21,7 @@ huella: "69190b3c02bc65e4"
 | Tipo de acto | Decreto |
 | Número | 51-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35256 (2020-05-18)\|La Gaceta 35256]] del 2020-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35256 (2020-05-18) - Ley Especial de Repatriación de Restos +2\|La Gaceta 35256]] del 2020-05-18 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Decreto Nos. 50-2020, 51-2020, 56-2020 |
 

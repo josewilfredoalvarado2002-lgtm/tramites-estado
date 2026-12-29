@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-390-2015"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 33879
 gaceta_fecha: "2015-11-10"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33879 (2015-11-10)|La Gaceta 33879]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33879 (2015-11-10) - Contribuciones a la Protección Social|La Gaceta 33879]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. STSS-390-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151110-33879-2/download"
@@ -21,7 +21,7 @@ huella: "f9af391ef13f064f"
 | Tipo de acto | Acuerdo |
 | Número | STSS-390-2015 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33879 (2015-11-10)\|La Gaceta 33879]] del 2015-11-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33879 (2015-11-10) - Contribuciones a la Protección Social\|La Gaceta 33879]] del 2015-11-10 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-390-2015 |
 

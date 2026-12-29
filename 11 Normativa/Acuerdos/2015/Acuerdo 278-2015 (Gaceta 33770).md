@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 278-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33770
 gaceta_fecha: "2015-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33770 (2015-07-01)|La Gaceta 33770]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33770 (2015-07-01) - Organigrama de Finanzas +2|La Gaceta 33770]]"
 paginas: "A. 4"
 sumario: "Acuerdos Números: 238-2015, 239-2015, 253, 275-2015, 278-2015 y 279-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150701-33770/download"
@@ -21,7 +21,7 @@ huella: "7cd3c7228bc0edde"
 | Tipo de acto | Acuerdo |
 | Número | 278-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33770 (2015-07-01)\|La Gaceta 33770]] del 2015-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33770 (2015-07-01) - Organigrama de Finanzas +2\|La Gaceta 33770]] del 2015-07-01 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Números: 238-2015, 239-2015, 253, 275-2015, 278-2015 y 279-2015. |
 

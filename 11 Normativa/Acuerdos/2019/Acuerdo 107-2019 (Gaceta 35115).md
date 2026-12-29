@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 107-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35115
 gaceta_fecha: "2019-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35115 (2019-12-04)|La Gaceta 35115]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35115 (2019-12-04) - Reforma Decreto 32-2019 +2|La Gaceta 35115]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdos Ministeriales Nos. 106-2019, 107-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191204-35115/download"
@@ -21,7 +21,7 @@ huella: "9a78518a4086b28f"
 | Tipo de acto | Acuerdo |
 | Número | 107-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35115 (2019-12-04)\|La Gaceta 35115]] del 2019-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35115 (2019-12-04) - Reforma Decreto 32-2019 +2\|La Gaceta 35115]] del 2019-12-04 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 106-2019, 107-2019 |
 

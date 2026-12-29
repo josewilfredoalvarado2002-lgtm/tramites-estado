@@ -6,7 +6,7 @@ titulo: "DECRETO No. 3-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35846
 gaceta_fecha: "2022-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35846 (2022-02-11)|La Gaceta 35846]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35846 (2022-02-11) - Reforma Ley Industria Eléctrica +3|La Gaceta 35846]]"
 paginas: "A. 3 - 5"
 sumario: "Decretos Nos. 2-2022, 3-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220211-35846/download"
@@ -21,7 +21,7 @@ huella: "c85a55621cb8a325"
 | Tipo de acto | Decreto |
 | Número | 3-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35846 (2022-02-11)\|La Gaceta 35846]] del 2022-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35846 (2022-02-11) - Reforma Ley Industria Eléctrica +3\|La Gaceta 35846]] del 2022-02-11 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 2-2022, 3-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 089-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36590
 gaceta_fecha: "2024-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36590 (2024-07-19)|La Gaceta 36590]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36590 (2024-07-19) - Límites del Parque Nacional Pico Bonito +2|La Gaceta 36590]]"
 paginas: "A. 22 - 24"
 sumario: "Acuerdo Ministerial No. 089-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240719-36590/download"
@@ -21,7 +21,7 @@ huella: "daa439f3d4c8315f"
 | Tipo de acto | Acuerdo |
 | Número | 089-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36590 (2024-07-19)\|La Gaceta 36590]] del 2024-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36590 (2024-07-19) - Límites del Parque Nacional Pico Bonito +2\|La Gaceta 36590]] del 2024-07-19 |
 | Páginas | A. 22 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 089-2024 |
 

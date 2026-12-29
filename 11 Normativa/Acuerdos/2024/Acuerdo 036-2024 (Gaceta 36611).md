@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 036-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36611
 gaceta_fecha: "2024-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36611 (2024-08-13)|La Gaceta 36611]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36611 (2024-08-13) - Reglamento de Observación Electoral +3|La Gaceta 36611]]"
 paginas: "A. 9 - 18"
 sumario: "Acuerdo No. 036-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240813-36611/download"
@@ -21,7 +21,7 @@ huella: "e98bee89f5378ba1"
 | Tipo de acto | Acuerdo |
 | Número | 036-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36611 (2024-08-13)\|La Gaceta 36611]] del 2024-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36611 (2024-08-13) - Reglamento de Observación Electoral +3\|La Gaceta 36611]] del 2024-08-13 |
 | Páginas | A. 9 - 18 |
 | Según el sumario de La Gaceta | Acuerdo No. 036-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-001-2021"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 35724
 gaceta_fecha: "2021-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35724 (2021-09-21)|La Gaceta 35724]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35724 (2021-09-21) - Supervisión Anillo Periférico-La Vega +1|La Gaceta 35724]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo número-001-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210921-35724/download"
@@ -21,7 +21,7 @@ huella: "c8b920814400b353"
 | Tipo de acto | Acuerdo |
 | Número | 001-2021 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35724 (2021-09-21)\|La Gaceta 35724]] del 2021-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35724 (2021-09-21) - Supervisión Anillo Periférico-La Vega +1\|La Gaceta 35724]] del 2021-09-21 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número-001-2021 |
 

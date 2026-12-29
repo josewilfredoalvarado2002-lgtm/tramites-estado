@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34223
 gaceta_fecha: "2016-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34223 (2016-12-27)|La Gaceta 34223]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34223 (2016-12-27) - Presupuesto 2017, Disposiciones Generales +1|La Gaceta 34223]]"
 paginas: "A. 1 - 86"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161227-34223/download"
@@ -21,7 +21,7 @@ huella: "bd27e384ef8b3328"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34223 (2016-12-27)\|La Gaceta 34223]] del 2016-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34223 (2016-12-27) - Presupuesto 2017, Disposiciones Generales +1\|La Gaceta 34223]] del 2016-12-27 |
 | Páginas | A. 1 - 86 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

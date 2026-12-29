@@ -6,7 +6,7 @@ titulo: "DECRETO No. 142-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37212
 gaceta_fecha: "2026-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37212 (2026-08-05)|La Gaceta 37212]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37212 (2026-08-05) - Reglamento del Servicio de Emprendimiento +2|La Gaceta 37212]]"
 paginas: "A. 19 - 21"
 sumario: "Decreto No. 142-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260805-37212/download"
@@ -21,7 +21,7 @@ huella: "553867e64a129b5c"
 | Tipo de acto | Decreto |
 | Número | 142-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37212 (2026-08-05)\|La Gaceta 37212]] del 2026-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37212 (2026-08-05) - Reglamento del Servicio de Emprendimiento +2\|La Gaceta 37212]] del 2026-08-05 |
 | Páginas | A. 19 - 21 |
 | Según el sumario de La Gaceta | Decreto No. 142-2026 |
 

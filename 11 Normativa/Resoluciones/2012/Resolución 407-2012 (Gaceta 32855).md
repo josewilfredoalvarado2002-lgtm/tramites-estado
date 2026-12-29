@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 407-2012"
 emisor: "Secretaría de Estado en los Despachos de Industria y Comercio"
 gaceta_numero: 32855
 gaceta_fecha: "2012-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32855 (2012-06-25)|La Gaceta 32855]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32855 (2012-06-25) - Reforma Manual Fitocuarentenario +2|La Gaceta 32855]]"
 paginas: "A. 4 - 8"
 sumario: "Resolución No. 406-2012 y 407-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120625-32855/download"
@@ -21,7 +21,7 @@ huella: "bb4da4227073b929"
 | Tipo de acto | Resolución |
 | Número | 407-2012 |
 | Emisor | Secretaría de Estado en los Despachos de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32855 (2012-06-25)\|La Gaceta 32855]] del 2012-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32855 (2012-06-25) - Reforma Manual Fitocuarentenario +2\|La Gaceta 32855]] del 2012-06-25 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 406-2012 y 407-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 046-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34328
 gaceta_fecha: "2017-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34328 (2017-05-03)|La Gaceta 34328]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34328 (2017-05-03) - Reglamento Inscripción de Candidatos +1|La Gaceta 34328]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 046-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170503-34328/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 046-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34328 (2017-05-03)\|La Gaceta 34328]] del 2017-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34328 (2017-05-03) - Reglamento Inscripción de Candidatos +1\|La Gaceta 34328]] del 2017-05-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 046-2017 |
 

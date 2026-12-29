@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 298-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33996
 gaceta_fecha: "2016-03-31"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33996 (2016-03-31)|La Gaceta 33996]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33996 (2016-03-31) - Reforma Acuerdo Ministerial 1169-2015 +1|La Gaceta 33996]]"
 paginas: "A. 3 - 8"
 sumario: "Resolución No. 298-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160331-33996/download"
@@ -21,7 +21,7 @@ huella: "51847034282863f2"
 | Tipo de acto | Resolución |
 | Número | 298-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33996 (2016-03-31)\|La Gaceta 33996]] del 2016-03-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33996 (2016-03-31) - Reforma Acuerdo Ministerial 1169-2015 +1\|La Gaceta 33996]] del 2016-03-31 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 298-2011 |
 

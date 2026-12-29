@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 065-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37064
 gaceta_fecha: "2026-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37064 (2026-02-07)|La Gaceta 37064]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37064 (2026-02-07) - Nombramientos y cancelaciones (27)|La Gaceta 37064]]"
 paginas: "A. 10 - 11"
 sumario: "Acuerdos Ejecutivos Nos. 026-2026, 034-2026, 053-2026, 054-2026, 055-2026, 057-2026, 058-2026, 059-2026, 060-2026, 062-2026, 063-2026, 064-2026, 065-2026, 066-2026, 068-2026, 072-2026, 073-2026, 074-2026, 075-2026, 076-2026, 077-2026, 078-2026, 079-2026, 081-2026, 082-2026, 083-2026, 084-2026."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260207-37064/download"
@@ -21,7 +21,7 @@ huella: "1f7a9e8477e0d901"
 | Tipo de acto | Acuerdo |
 | Número | 065-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37064 (2026-02-07)\|La Gaceta 37064]] del 2026-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37064 (2026-02-07) - Nombramientos y cancelaciones (27)\|La Gaceta 37064]] del 2026-02-07 |
 | Páginas | A. 10 - 11 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 026-2026, 034-2026, 053-2026, 054-2026, 055-2026, 057-2026, 058-2026, 059-2026, 060-2026, 062-2026, 063-2026, 064-2026, 065-2026, 066-2026, 068-2026, 072-2026, 073-2026, 074-2026, 075-2026, 076-2026, 077-2026, 078-2026, 079-2026, 081-2026, 082-2026, 083-2026, 084-2026. |
 

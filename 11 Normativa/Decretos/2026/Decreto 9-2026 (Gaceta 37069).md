@@ -6,7 +6,7 @@ titulo: "DECRETO No. 9-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37069
 gaceta_fecha: "2026-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37069 (2026-02-13)|La Gaceta 37069]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37069 (2026-02-13) - Amnistía Tributaria Municipal +6|La Gaceta 37069]]"
 paginas: "A. 15 - 21"
 sumario: "Decretos Nos. 7-2026, 9-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260213-37069/download"
@@ -21,7 +21,7 @@ huella: "f22f239f0a0e206f"
 | Tipo de acto | Decreto |
 | Número | 9-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37069 (2026-02-13)\|La Gaceta 37069]] del 2026-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37069 (2026-02-13) - Amnistía Tributaria Municipal +6\|La Gaceta 37069]] del 2026-02-13 |
 | Páginas | A. 15 - 21 |
 | Según el sumario de La Gaceta | Decretos Nos. 7-2026, 9-2026 |
 

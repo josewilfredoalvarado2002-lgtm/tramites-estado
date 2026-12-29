@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM-84-2014"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 33612
 gaceta_fecha: "2014-12-20"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33612 (2014-12-20)|La Gaceta 33612]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33612 (2014-12-20) - Emergencia en el Sector Eléctrico|La Gaceta 33612]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto Ejecutivo PCM-84-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141220-33612/download"
@@ -21,7 +21,7 @@ huella: "0725dac777cc44d2"
 | Tipo de acto | Decreto |
 | Número | PCM-84-2014 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33612 (2014-12-20)\|La Gaceta 33612]] del 2014-12-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33612 (2014-12-20) - Emergencia en el Sector Eléctrico\|La Gaceta 33612]] del 2014-12-20 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo PCM-84-2014. |
 

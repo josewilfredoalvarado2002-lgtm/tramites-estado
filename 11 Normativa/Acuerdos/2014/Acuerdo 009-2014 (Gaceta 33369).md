@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 009-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33369
 gaceta_fecha: "2014-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03)|La Gaceta 33369]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03) - Ley Soberanía del Espacio Aéreo +5|La Gaceta 33369]]"
 paginas: "A. 9 - 10"
 sumario: "Decreta: Aprobar en todas y cada una de sus partes como política estatal de obligatorio cumplimiento contenido como anexo 1 del presente Decreto. Acuerdo Ejecutivo 009-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140303-33369/download"
@@ -21,7 +21,7 @@ huella: "18de521a59055585"
 | Tipo de acto | Acuerdo |
 | Número | 009-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03)\|La Gaceta 33369]] del 2014-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03) - Ley Soberanía del Espacio Aéreo +5\|La Gaceta 33369]] del 2014-03-03 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Decreta: Aprobar en todas y cada una de sus partes como política estatal de obligatorio cumplimiento contenido como anexo 1 del presente Decreto. Acuerdo Ejecutivo 009-2014 |
 

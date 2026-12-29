@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL 006-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE LAS CULTURAS, LAS ARTES Y LOS PATRIMONIOS DE LOS PUEBLOS DE HONDURAS"
 gaceta_numero: 36247
 gaceta_fecha: "2023-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36247 (2023-06-06)|La Gaceta 36247]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36247 (2023-06-06) - Reglamento Cajas Chicas, Antropología|La Gaceta 36247]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo Ministerial 006-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230606-36247/download"
@@ -21,7 +21,7 @@ huella: "64f398397378bb75"
 | Tipo de acto | Acuerdo |
 | Número | 006-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE LAS CULTURAS, LAS ARTES Y LOS PATRIMONIOS DE LOS PUEBLOS DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36247 (2023-06-06)\|La Gaceta 36247]] del 2023-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36247 (2023-06-06) - Reglamento Cajas Chicas, Antropología\|La Gaceta 36247]] del 2023-06-06 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial 006-2023 |
 

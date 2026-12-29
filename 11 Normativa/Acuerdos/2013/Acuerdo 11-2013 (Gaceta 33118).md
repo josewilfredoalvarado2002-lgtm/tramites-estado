@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 11-2013"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 33118
 gaceta_fecha: "2013-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33118 (2013-05-08)|La Gaceta 33118]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33118 (2013-05-08) - Junta Interventora del Ministerio Público +5|La Gaceta 33118]]"
 paginas: "A. 2"
 sumario: "Acuerdo No. 11-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130508-33118/download"
@@ -21,7 +21,7 @@ huella: "a5f6ec109ccf0962"
 | Tipo de acto | Acuerdo |
 | Número | 11-2013 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33118 (2013-05-08)\|La Gaceta 33118]] del 2013-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33118 (2013-05-08) - Junta Interventora del Ministerio Público +5\|La Gaceta 33118]] del 2013-05-08 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 11-2013. |
 

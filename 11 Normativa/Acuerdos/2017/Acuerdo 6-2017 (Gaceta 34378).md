@@ -6,7 +6,7 @@ titulo: "ACUERDO COPRISAO No. 6-2017"
 emisor: "COPRISAO"
 gaceta_numero: 34378
 gaceta_fecha: "2017-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30)|La Gaceta 34378]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30) - Ley Cuenta del Desafío del Milenio +11|La Gaceta 34378]]"
 paginas: "A. 11 - 13"
 sumario: "Acuerdo Coprisao No 5-2017, 6-2017, 7-2017, 8-2017 y 9-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170630-34378/download"
@@ -21,7 +21,7 @@ huella: "6c1e315e6e6ab51e"
 | Tipo de acto | Acuerdo |
 | Número | 6-2017 |
 | Emisor | COPRISAO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30)\|La Gaceta 34378]] del 2017-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30) - Ley Cuenta del Desafío del Milenio +11\|La Gaceta 34378]] del 2017-06-30 |
 | Páginas | A. 11 - 13 |
 | Según el sumario de La Gaceta | Acuerdo Coprisao No 5-2017, 6-2017, 7-2017, 8-2017 y 9-2017 |
 

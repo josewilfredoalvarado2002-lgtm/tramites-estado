@@ -6,7 +6,7 @@ titulo: "DECRETO No. 415-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33752
 gaceta_fecha: "2015-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33752 (2015-06-10)|La Gaceta 33752]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33752 (2015-06-10) - Adquisición inmediata de medicamentos +1|La Gaceta 33752]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 415-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150610-33752/download"
@@ -21,7 +21,7 @@ huella: "d6b436be836e1120"
 | Tipo de acto | Decreto |
 | Número | 415-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33752 (2015-06-10)\|La Gaceta 33752]] del 2015-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33752 (2015-06-10) - Adquisición inmediata de medicamentos +1\|La Gaceta 33752]] del 2015-06-10 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 415-2013. |
 

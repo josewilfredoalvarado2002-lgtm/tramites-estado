@@ -6,7 +6,7 @@ titulo: "DECRETO No. 194-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33256
 gaceta_fecha: "2013-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33256 (2013-10-18)|La Gaceta 33256]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33256 (2013-10-18) - Contrato de crédito con Citibank +3|La Gaceta 33256]]"
 paginas: "A. 2 - 9"
 sumario: "Decretos Nos. 187-2013, 194-2013 y 223-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131018-33256/download"
@@ -21,7 +21,7 @@ huella: "e14ec80252ca1b43"
 | Tipo de acto | Decreto |
 | Número | 194-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33256 (2013-10-18)\|La Gaceta 33256]] del 2013-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33256 (2013-10-18) - Contrato de crédito con Citibank +3\|La Gaceta 33256]] del 2013-10-18 |
 | Páginas | A. 2 - 9 |
 | Según el sumario de La Gaceta | Decretos Nos. 187-2013, 194-2013 y 223-2013 |
 

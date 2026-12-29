@@ -6,7 +6,7 @@ titulo: "DECRETO No. 195-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33247
 gaceta_fecha: "2013-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33247 (2013-10-07)|La Gaceta 33247]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33247 (2013-10-07) - Reglamento de Bonos del Fideicomiso ENEE +6|La Gaceta 33247]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO195-2013 Decreta: Aprobar en todas y cada unade sus partes el CONTRATA DE APROVECHAMIENTO DE AGUAS NACIONALES PARA GENERACIÓNDE ENERGÍA ELÉCTRICA DEL PROYECTO HIDROELÉCTRICO RÍO BETULIA."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131007-33247/download"
@@ -21,7 +21,7 @@ huella: "ec18f970f41de5f0"
 | Tipo de acto | Decreto |
 | Número | 195-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33247 (2013-10-07)\|La Gaceta 33247]] del 2013-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33247 (2013-10-07) - Reglamento de Bonos del Fideicomiso ENEE +6\|La Gaceta 33247]] del 2013-10-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO195-2013 Decreta: Aprobar en todas y cada unade sus partes el CONTRATA DE APROVECHAMIENTO DE AGUAS NACIONALES PARA GENERACIÓNDE ENERGÍA ELÉCTRICA DEL PROYECTO HIDROELÉCTRICO RÍO BETULIA. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 182-2020"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35468
 gaceta_fecha: "2020-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35468 (2020-12-23)|La Gaceta 35468]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35468 (2020-12-23) - Presupuesto General 2021|La Gaceta 35468]]"
 paginas: "A. 1 - 148"
 sumario: "Decreto No. 182-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201223-35468/download"
@@ -21,7 +21,7 @@ huella: "1d392831771348ad"
 | Tipo de acto | Decreto |
 | Número | 182-2020 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35468 (2020-12-23)\|La Gaceta 35468]] del 2020-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35468 (2020-12-23) - Presupuesto General 2021\|La Gaceta 35468]] del 2020-12-23 |
 | Páginas | A. 1 - 148 |
 | Según el sumario de La Gaceta | Decreto No. 182-2020 |
 

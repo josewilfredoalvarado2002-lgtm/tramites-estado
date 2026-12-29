@@ -6,7 +6,7 @@ titulo: "DECRETO No. 5-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35354
 gaceta_fecha: "2020-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35354 (2020-08-26)|La Gaceta 35354]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35354 (2020-08-26) - Amnistía a Centros Educativos +1|La Gaceta 35354]]"
 paginas: "A. 1 - 9"
 sumario: "Acuerdo número-435-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200827-35355/download"
@@ -21,7 +21,7 @@ huella: "ca6fda5f8aed8d8c"
 | Tipo de acto | Decreto |
 | Número | 5-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35354 (2020-08-26)\|La Gaceta 35354]] del 2020-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35354 (2020-08-26) - Amnistía a Centros Educativos +1\|La Gaceta 35354]] del 2020-08-26 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Acuerdo número-435-2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 40-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36339
 gaceta_fecha: "2023-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36339 (2023-09-21)|La Gaceta 36339]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36339 (2023-09-21) - Nombramientos y cancelaciones (14)|La Gaceta 36339]]"
 paginas: "A. 12"
 sumario: "Acuerdos Ejecutivos Nos. 1-2023, 25-2023, 40-2023, 60-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230921-36339/download"
@@ -21,7 +21,7 @@ huella: "b7694cedfd5a6c4d"
 | Tipo de acto | Acuerdo |
 | Número | 40-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36339 (2023-09-21)\|La Gaceta 36339]] del 2023-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36339 (2023-09-21) - Nombramientos y cancelaciones (14)\|La Gaceta 36339]] del 2023-09-21 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 1-2023, 25-2023, 40-2023, 60-2023 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 269-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32428
 gaceta_fecha: "2011-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28)|La Gaceta 32428]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28) - Reforma Ley del Servicio Exterior +3|La Gaceta 32428]]"
 paginas: "A. 1 - 3"
 sumario: "PODER LEGISLATIVO 269-2010 Decreta: Reformar los Artículos 3, 5, 7, 14, y15 de LEY DEL SERVICIO EXTERIOR contenida en el Decreto Legislativo No. 82- 84 de fecha 21 de mayo de 1984."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110128-32428/download"
@@ -21,7 +21,7 @@ huella: "581b440ede12fb9d"
 | Tipo de acto | Decreto |
 | Número | 269-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28)\|La Gaceta 32428]] del 2011-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28) - Reforma Ley del Servicio Exterior +3\|La Gaceta 32428]] del 2011-01-28 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO 269-2010 Decreta: Reformar los Artículos 3, 5, 7, 14, y15 de LEY DEL SERVICIO EXTERIOR contenida en el Decreto Legislativo No. 82- 84 de fecha 21 de mayo de 1984. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-023-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34651
 gaceta_fecha: "2018-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34651 (2018-05-28)|La Gaceta 34651]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34651 (2018-05-28) - Reforma Decreto PCM-031-2016, Ciudad Mujer +1|La Gaceta 34651]]"
 paginas: "A. 8 - 12"
 sumario: "Decreto Ejecutivo número PCM-023-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180528-34651/download"
@@ -21,7 +21,7 @@ huella: "8f53a4cbca85a05d"
 | Tipo de acto | Decreto |
 | Número | PCM-023-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34651 (2018-05-28)\|La Gaceta 34651]] del 2018-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34651 (2018-05-28) - Reforma Decreto PCM-031-2016, Ciudad Mujer +1\|La Gaceta 34651]] del 2018-05-28 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-023-2018 |
 

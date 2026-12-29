@@ -6,7 +6,7 @@ titulo: "DECRETO No. 171-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32974
 gaceta_fecha: "2012-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32974 (2012-11-14)|La Gaceta 32974]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32974 (2012-11-14) - Contrato vial Dos Caminos-El Crique +7|La Gaceta 32974]]"
 paginas: "A. 9 - 10"
 sumario: "Decretos Nos.: 159-2012, 161-2012, 171-2012 y 172-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121114-32974/download"
@@ -21,7 +21,7 @@ huella: "1ed59e5fbbc27679"
 | Tipo de acto | Decreto |
 | Número | 171-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32974 (2012-11-14)\|La Gaceta 32974]] del 2012-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32974 (2012-11-14) - Contrato vial Dos Caminos-El Crique +7\|La Gaceta 32974]] del 2012-11-14 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Decretos Nos.: 159-2012, 161-2012, 171-2012 y 172-2012. |
 

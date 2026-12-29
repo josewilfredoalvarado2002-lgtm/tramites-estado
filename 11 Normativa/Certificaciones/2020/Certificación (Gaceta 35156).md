@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35156
 gaceta_fecha: "2020-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35156 (2020-01-23)|La Gaceta 35156]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35156 (2020-01-23) - Reforma Reglamento Fondo de los Notarios +1|La Gaceta 35156]]"
 paginas: "A. 2 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200123-35156/download"
@@ -21,7 +21,7 @@ huella: "760442651178dd64"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35156 (2020-01-23)\|La Gaceta 35156]] del 2020-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35156 (2020-01-23) - Reforma Reglamento Fondo de los Notarios +1\|La Gaceta 35156]] del 2020-01-23 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

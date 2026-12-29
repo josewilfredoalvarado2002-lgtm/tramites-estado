@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 662-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32939
 gaceta_fecha: "2012-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02)|La Gaceta 32939]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02) - Asignación al Despacho Presidencial +7|La Gaceta 32939]]"
 paginas: "A. 7 - 8"
 sumario: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: 092-2011 y 662-2012.(1225-2012, 306-2012 y 546-2012 B-58-60)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121002-32939/download"
@@ -21,7 +21,7 @@ huella: "663beb8a35793204"
 | Tipo de acto | Acuerdo |
 | Número | 662-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02)\|La Gaceta 32939]] del 2012-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02) - Asignación al Despacho Presidencial +7\|La Gaceta 32939]] del 2012-10-02 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: 092-2011 y 662-2012.(1225-2012, 306-2012 y 546-2012 B-58-60). |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 115-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34644
 gaceta_fecha: "2018-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34644 (2018-05-19)|La Gaceta 34644]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34644 (2018-05-19) - Convenio contra Tráfico Ilícito Marítimo +2|La Gaceta 34644]]"
 paginas: "A. 16"
 sumario: "Acuerdos Nos. 102-2018, 115-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180519-34644/download"
@@ -21,7 +21,7 @@ huella: "9e9b4181f49d4d05"
 | Tipo de acto | Acuerdo |
 | Número | 115-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34644 (2018-05-19)\|La Gaceta 34644]] del 2018-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34644 (2018-05-19) - Convenio contra Tráfico Ilícito Marítimo +2\|La Gaceta 34644]] del 2018-05-19 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 102-2018, 115-2018 |
 

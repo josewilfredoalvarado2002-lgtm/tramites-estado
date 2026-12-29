@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36505
 gaceta_fecha: "2024-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36505 (2024-04-10)|La Gaceta 36505]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36505 (2024-04-10) - Reglamento de Fondos de Garantías, ICF +5|La Gaceta 36505]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdos Nos. 001-2024, 002-2024, 005-2024, 010-2024, 012-2024, 023-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240410-36505/download"
@@ -21,7 +21,7 @@ huella: "6c0f8c4e97bd514b"
 | Tipo de acto | Acuerdo |
 | Número | 002-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36505 (2024-04-10)\|La Gaceta 36505]] del 2024-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36505 (2024-04-10) - Reglamento de Fondos de Garantías, ICF +5\|La Gaceta 36505]] del 2024-04-10 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 001-2024, 002-2024, 005-2024, 010-2024, 012-2024, 023-2024 |
 

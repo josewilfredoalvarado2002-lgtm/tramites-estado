@@ -6,7 +6,7 @@ titulo: "DECRETO No. 351-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33432
 gaceta_fecha: "2014-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33432 (2014-05-21)|La Gaceta 33432]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33432 (2014-05-21) - Ampliación de contratos de desechos sólidos +2|La Gaceta 33432]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 351-2013 y 352-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140521-33432/download"
@@ -21,7 +21,7 @@ huella: "1f87f187cafd4c8a"
 | Tipo de acto | Decreto |
 | Número | 351-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33432 (2014-05-21)\|La Gaceta 33432]] del 2014-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33432 (2014-05-21) - Ampliación de contratos de desechos sólidos +2\|La Gaceta 33432]] del 2014-05-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 351-2013 y 352-2013. |
 

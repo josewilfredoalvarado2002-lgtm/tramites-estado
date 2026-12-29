@@ -6,7 +6,7 @@ titulo: "DECRETO No. 146-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32944
 gaceta_fecha: "2012-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32944 (2012-10-09)|La Gaceta 32944]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32944 (2012-10-09) - Convenio de Crédito con UniCredit Bank|La Gaceta 32944]]"
 paginas: "A. 1 - 16"
 sumario: "PODER LEGISLATIVO146-2012 Decreta: Aprobar en todas y cada una desus partes el Convenio de Facilidad de Crédito, para la ExportaciónNo. 231.960, suscrito el 14 de junio del 2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121009-32944/download"
@@ -21,7 +21,7 @@ huella: "fde0aa0684709dc7"
 | Tipo de acto | Decreto |
 | Número | 146-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32944 (2012-10-09)\|La Gaceta 32944]] del 2012-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32944 (2012-10-09) - Convenio de Crédito con UniCredit Bank\|La Gaceta 32944]] del 2012-10-09 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO146-2012 Decreta: Aprobar en todas y cada una desus partes el Convenio de Facilidad de Crédito, para la ExportaciónNo. 231.960, suscrito el 14 de junio del 2012. |
 

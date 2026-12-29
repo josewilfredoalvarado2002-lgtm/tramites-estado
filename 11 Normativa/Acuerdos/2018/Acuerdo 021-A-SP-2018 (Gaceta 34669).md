@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 021-A-SP-2018"
 emisor: "Presidencia"
 gaceta_numero: 34669
 gaceta_fecha: "2018-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34669 (2018-06-18)|La Gaceta 34669]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34669 (2018-06-18) - Delegaciones (2)|La Gaceta 34669]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Ejecutivos números 021-A-SP-2018, 021-SP-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180618-34669/download"
@@ -21,7 +21,7 @@ huella: "b6f068fb6a6c2304"
 | Tipo de acto | Acuerdo |
 | Número | 021-A-SP-2018 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34669 (2018-06-18)\|La Gaceta 34669]] del 2018-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34669 (2018-06-18) - Delegaciones (2)\|La Gaceta 34669]] del 2018-06-18 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 021-A-SP-2018, 021-SP-2018 |
 

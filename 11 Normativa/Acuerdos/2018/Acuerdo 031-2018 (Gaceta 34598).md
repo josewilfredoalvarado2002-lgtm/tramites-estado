@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 031-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34598
 gaceta_fecha: "2018-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34598 (2018-03-21)|La Gaceta 34598]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34598 (2018-03-21) - Condecoraciones del Congreso Nacional +2|La Gaceta 34598]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Ministerial No. 031-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180321-34598/download"
@@ -21,7 +21,7 @@ huella: "8382e336e22a8ff6"
 | Tipo de acto | Acuerdo |
 | Número | 031-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34598 (2018-03-21)\|La Gaceta 34598]] del 2018-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34598 (2018-03-21) - Condecoraciones del Congreso Nacional +2\|La Gaceta 34598]] del 2018-03-21 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 031-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 286-2014"
 emisor: "Secretaría de Derechos Gobernación y Descentralización"
 gaceta_numero: 33588
 gaceta_fecha: "2014-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33588 (2014-11-22)|La Gaceta 33588]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33588 (2014-11-22) - Ampliación Servicios Financieros 2014 +45|La Gaceta 33588]]"
 paginas: "A. 52"
 sumario: "Acuerdos Nos.: 04-A-2014, 39-2014,41-2014, 87-2014, 89-2014, 99-2014,106-2014, 108-2014, 109-2014, 139-2014,216-2014, 232-2014, 239-A-2014,241-B-2014, 250-2014, 269-A-2014,281-2014, 281-A-2014, 282-2014,283-2014, 284-2014, 285-2014, 286-2014,287-2014, 288-2014, 289-2014, 300-2014,300-A-2014, 300-B-2014, 301-2014,304-2014, 305-2014, 306-2014, 307-2014,308-2014, 309-2014, 310-2014, 311-2014,312-2014, 313-2014, 314-2014, 315-2014,316-2014 y 319-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141122-33588/download"
@@ -21,7 +21,7 @@ huella: "8459ee6b79258921"
 | Tipo de acto | Acuerdo |
 | Número | 286-2014 |
 | Emisor | Secretaría de Derechos Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33588 (2014-11-22)\|La Gaceta 33588]] del 2014-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33588 (2014-11-22) - Ampliación Servicios Financieros 2014 +45\|La Gaceta 33588]] del 2014-11-22 |
 | Páginas | A. 52 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 04-A-2014, 39-2014,41-2014, 87-2014, 89-2014, 99-2014,106-2014, 108-2014, 109-2014, 139-2014,216-2014, 232-2014, 239-A-2014,241-B-2014, 250-2014, 269-A-2014,281-2014, 281-A-2014, 282-2014,283-2014, 284-2014, 285-2014, 286-2014,287-2014, 288-2014, 289-2014, 300-2014,300-A-2014, 300-B-2014, 301-2014,304-2014, 305-2014, 306-2014, 307-2014,308-2014, 309-2014, 310-2014, 311-2014,312-2014, 313-2014, 314-2014, 315-2014,316-2014 y 319-2014 |
 

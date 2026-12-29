@@ -6,7 +6,7 @@ titulo: "DECRETO No. 71-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35274
 gaceta_fecha: "2020-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35274 (2020-06-05)|La Gaceta 35274]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35274 (2020-06-05) - Reforma Ley Industria Eléctrica +1|La Gaceta 35274]]"
 paginas: "A. 6 - 8"
 sumario: "Decretos Nos. 61-2020, 71-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200605-35274/download"
@@ -21,7 +21,7 @@ huella: "c7bf9139da079cf2"
 | Tipo de acto | Decreto |
 | Número | 71-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35274 (2020-06-05)\|La Gaceta 35274]] del 2020-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35274 (2020-06-05) - Reforma Ley Industria Eléctrica +1\|La Gaceta 35274]] del 2020-06-05 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 61-2020, 71-2020 |
 

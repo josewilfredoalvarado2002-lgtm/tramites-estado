@@ -6,7 +6,7 @@ titulo: "DECRETO No. 107-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33092
 gaceta_fecha: "2013-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33092 (2013-04-06)|La Gaceta 33092]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33092 (2013-04-06) - Reforma artículos 27 y 321 del Código Penal +2|La Gaceta 33092]]"
 paginas: "A. 6 - 12"
 sumario: "Decretos Nos.: 20-2013, 23-2013 y 107-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130406-33092/download"
@@ -21,7 +21,7 @@ huella: "2d2505e03254aa81"
 | Tipo de acto | Decreto |
 | Número | 107-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33092 (2013-04-06)\|La Gaceta 33092]] del 2013-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33092 (2013-04-06) - Reforma artículos 27 y 321 del Código Penal +2\|La Gaceta 33092]] del 2013-04-06 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos.: 20-2013, 23-2013 y 107-2012. |
 

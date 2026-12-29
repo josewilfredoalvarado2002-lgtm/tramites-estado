@@ -6,7 +6,7 @@ titulo: "DECRETO No. 23-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36878
 gaceta_fecha: "2025-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36878 (2025-07-01)|La Gaceta 36878]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36878 (2025-07-01) - Donación JICA 2360740, puente +3|La Gaceta 36878]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos. 23-2025, 24-2025,108-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250701-36878/download"
@@ -21,7 +21,7 @@ huella: "e3fc44cfedee260b"
 | Tipo de acto | Decreto |
 | Número | 23-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36878 (2025-07-01)\|La Gaceta 36878]] del 2025-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36878 (2025-07-01) - Donación JICA 2360740, puente +3\|La Gaceta 36878]] del 2025-07-01 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 23-2025, 24-2025,108-2024 |
 

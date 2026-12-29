@@ -6,7 +6,7 @@ titulo: "DECRETO No. 113-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35107
 gaceta_fecha: "2019-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35107 (2019-11-25)|La Gaceta 35107]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35107 (2019-11-25) - Reforma Ley General de Minería +1|La Gaceta 35107]]"
 paginas: "A. 8"
 sumario: "Decretos Nos. 109-2019, 113-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191125-35107/download"
@@ -21,7 +21,7 @@ huella: "248f222530697e59"
 | Tipo de acto | Decreto |
 | Número | 113-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35107 (2019-11-25)\|La Gaceta 35107]] del 2019-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35107 (2019-11-25) - Reforma Ley General de Minería +1\|La Gaceta 35107]] del 2019-11-25 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 109-2019, 113-2019 |
 

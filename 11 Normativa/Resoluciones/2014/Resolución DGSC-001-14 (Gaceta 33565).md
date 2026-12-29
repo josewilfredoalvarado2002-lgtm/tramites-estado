@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. DGSC-001-14"
 emisor: "Servicio Civil"
 gaceta_numero: 33565
 gaceta_fecha: "2014-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33565 (2014-10-27)|La Gaceta 33565]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33565 (2014-10-27) - Retención de impuestos y tasa vehicular +6|La Gaceta 33565]]"
 paginas: "A. 7 - 12"
 sumario: "Resolución No. DGSC-001-14."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141027-33565/download"
@@ -21,7 +21,7 @@ huella: "d29ca7ba13759eee"
 | Tipo de acto | Resolución |
 | Número | DGSC-001-14 |
 | Emisor | Servicio Civil |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33565 (2014-10-27)\|La Gaceta 33565]] del 2014-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33565 (2014-10-27) - Retención de impuestos y tasa vehicular +6\|La Gaceta 33565]] del 2014-10-27 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Resolución No. DGSC-001-14. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 826-2018"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34816
 gaceta_fecha: "2018-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34816 (2018-12-10)|La Gaceta 34816]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34816 (2018-12-10) - Reglamento Ley Micro y Pequeña Empresa +1|La Gaceta 34816]]"
 paginas: "A. 45 - 52"
 sumario: "Decreto No. 53-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 826-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181210-34816/download"
@@ -21,7 +21,7 @@ huella: "3c22d9252c6a9df8"
 | Tipo de acto | Acuerdo |
 | Número | 826-2018 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34816 (2018-12-10)\|La Gaceta 34816]] del 2018-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34816 (2018-12-10) - Reglamento Ley Micro y Pequeña Empresa +1\|La Gaceta 34816]] del 2018-12-10 |
 | Páginas | A. 45 - 52 |
 | Según el sumario de La Gaceta | Decreto No. 53-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 826-2018 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 83-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33564
 gaceta_fecha: "2014-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25)|La Gaceta 33564]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25) - Reglamento Ley de Generación de Empleo +11|La Gaceta 33564]]"
 paginas: "A. 2 - 9"
 sumario: "Acuerdos Nos.: 1880-2014, 1881-2014, 1882-2014, 1883-2014, 1884-2014, 1900-2014 y 1901-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141025-33564/download"
@@ -21,7 +21,7 @@ huella: "a0a2f59611b9ae81"
 | Tipo de acto | Decreto |
 | Número | 83-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25)\|La Gaceta 33564]] del 2014-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25) - Reglamento Ley de Generación de Empleo +11\|La Gaceta 33564]] del 2014-10-25 |
 | Páginas | A. 2 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1880-2014, 1881-2014, 1882-2014, 1883-2014, 1884-2014, 1900-2014 y 1901-2014. |
 

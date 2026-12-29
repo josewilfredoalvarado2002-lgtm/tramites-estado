@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 242-2013"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33119
 gaceta_fecha: "2013-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33119 (2013-05-09)|La Gaceta 33119]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33119 (2013-05-09) - Ingreso de productos de origen animal|La Gaceta 33119]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 242-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130509-33119/download"
@@ -21,7 +21,7 @@ huella: "05e57f03cddb26e5"
 | Tipo de acto | Acuerdo |
 | Número | 242-2013 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33119 (2013-05-09)\|La Gaceta 33119]] del 2013-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33119 (2013-05-09) - Ingreso de productos de origen animal\|La Gaceta 33119]] del 2013-05-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 242-2013. |
 

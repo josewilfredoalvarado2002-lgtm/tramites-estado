@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-069-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35135
 gaceta_fecha: "2019-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35135 (2019-12-28)|La Gaceta 35135]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35135 (2019-12-28) - Prórroga Interventora del Hospital Escuela +1|La Gaceta 35135]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-069-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191228-35135/download"
@@ -21,7 +21,7 @@ huella: "13cdf3932e591dbf"
 | Tipo de acto | Decreto |
 | Número | PCM-069-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35135 (2019-12-28)\|La Gaceta 35135]] del 2019-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35135 (2019-12-28) - Prórroga Interventora del Hospital Escuela +1\|La Gaceta 35135]] del 2019-12-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-069-2019 |
 

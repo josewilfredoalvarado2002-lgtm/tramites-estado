@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 018-2010"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 32621
 gaceta_fecha: "2011-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32621 (2011-09-16)|La Gaceta 32621]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32621 (2011-09-16) - Ampliación presupuestaria de CONAPID +1|La Gaceta 32621]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos. 018-2010, (004-10 y 005-10 B-28)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110916-32621/download"
@@ -21,7 +21,7 @@ huella: "87906bbd5201d890"
 | Tipo de acto | Acuerdo |
 | Número | 018-2010 |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32621 (2011-09-16)\|La Gaceta 32621]] del 2011-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32621 (2011-09-16) - Ampliación presupuestaria de CONAPID +1\|La Gaceta 32621]] del 2011-09-16 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 018-2010, (004-10 y 005-10 B-28) |
 

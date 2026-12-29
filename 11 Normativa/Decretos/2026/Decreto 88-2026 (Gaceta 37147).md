@@ -6,7 +6,7 @@ titulo: "DECRETO No. 88-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37147
 gaceta_fecha: "2026-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37147 (2026-05-21)|La Gaceta 37147]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37147 (2026-05-21) - Reforma Presupuesto General 2026 +2|La Gaceta 37147]]"
 paginas: "A. 3 - 12"
 sumario: "Decreto No. 88-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260521-37147/download"
@@ -21,7 +21,7 @@ huella: "8f04b46184ee9eaa"
 | Tipo de acto | Decreto |
 | Número | 88-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37147 (2026-05-21)\|La Gaceta 37147]] del 2026-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37147 (2026-05-21) - Reforma Presupuesto General 2026 +2\|La Gaceta 37147]] del 2026-05-21 |
 | Páginas | A. 3 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 88-2026 |
 

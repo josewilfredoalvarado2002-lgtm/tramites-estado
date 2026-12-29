@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 208-2025"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 36858
 gaceta_fecha: "2025-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36858 (2025-06-07)|La Gaceta 36858]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36858 (2025-06-07) - Reglamento para Sobrevuelos y Aterrizajes +3|La Gaceta 36858]]"
 paginas: "A. 64 - 66"
 sumario: "Acuerdo Ejecutivo Número 208-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250607-36858/download"
@@ -21,7 +21,7 @@ huella: "3a967d69c8f7ead0"
 | Tipo de acto | Acuerdo |
 | Número | 208-2025 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36858 (2025-06-07)\|La Gaceta 36858]] del 2025-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36858 (2025-06-07) - Reglamento para Sobrevuelos y Aterrizajes +3\|La Gaceta 36858]] del 2025-06-07 |
 | Páginas | A. 64 - 66 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 208-2025 |
 

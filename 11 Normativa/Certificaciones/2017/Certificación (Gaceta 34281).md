@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34281
 gaceta_fecha: "2017-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34281 (2017-03-04)|La Gaceta 34281]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34281 (2017-03-04) - Préstamo BID 3815-BL-HO +2|La Gaceta 34281]]"
 paginas: "A. 37 - 40"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170304-34281/download"
@@ -21,7 +21,7 @@ huella: "775cbd76449ac3e6"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34281 (2017-03-04)\|La Gaceta 34281]] del 2017-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34281 (2017-03-04) - Préstamo BID 3815-BL-HO +2\|La Gaceta 34281]] del 2017-03-04 |
 | Páginas | A. 37 - 40 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

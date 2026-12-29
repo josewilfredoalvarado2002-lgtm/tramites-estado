@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-Q-GDSB-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32905
 gaceta_fecha: "2012-08-22"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32905 (2012-08-22)|La Gaceta 32905]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32905 (2012-08-22) - Dispensas de edictos matrimoniales (2)|La Gaceta 32905]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 01-Q-GDSB-2012 y 01-P-GDSB-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120822-32905/download"
@@ -21,7 +21,7 @@ huella: "9669d243c04aab4b"
 | Tipo de acto | Acuerdo |
 | Número | 01-Q-GDSB-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32905 (2012-08-22)\|La Gaceta 32905]] del 2012-08-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32905 (2012-08-22) - Dispensas de edictos matrimoniales (2)\|La Gaceta 32905]] del 2012-08-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 01-Q-GDSB-2012 y 01-P-GDSB-2012. |
 

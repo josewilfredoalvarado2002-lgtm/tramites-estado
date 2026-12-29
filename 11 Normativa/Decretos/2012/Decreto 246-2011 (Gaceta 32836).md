@@ -6,7 +6,7 @@ titulo: "DECRETO No. 246-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32836
 gaceta_fecha: "2012-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32836 (2012-06-02)|La Gaceta 32836]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32836 (2012-06-02) - Convenio 102 de Seguridad Social +3|La Gaceta 32836]]"
 paginas: "A. 1 - 17"
 sumario: "PODER LEGISLATIVO246-2011 Decreta: Aprobar en todas y cada una de sus partes el Acuerdo No. 30-DGTC, de fecha 12 de diciembre del 2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120602-32836/download"
@@ -21,7 +21,7 @@ huella: "8f19086b1ce5d1ec"
 | Tipo de acto | Decreto |
 | Número | 246-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32836 (2012-06-02)\|La Gaceta 32836]] del 2012-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32836 (2012-06-02) - Convenio 102 de Seguridad Social +3\|La Gaceta 32836]] del 2012-06-02 |
 | Páginas | A. 1 - 17 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO246-2011 Decreta: Aprobar en todas y cada una de sus partes el Acuerdo No. 30-DGTC, de fecha 12 de diciembre del 2011. |
 

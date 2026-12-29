@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NO. 0766-SE-2019"
 emisor: "Secretaría de Educación"
 gaceta_numero: 35016
 gaceta_fecha: "2019-08-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35016 (2019-08-07)|La Gaceta 35016]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35016 (2019-08-07) - Reglamento de Convivencia Escolar +1|La Gaceta 35016]]"
 paginas: "A. 13 - 24"
 sumario: "Acuerdo Ministerial No. 0766-SE-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190807-35016/download"
@@ -21,7 +21,7 @@ huella: "589579447ff58873"
 | Tipo de acto | Acuerdo |
 | Número | 0766-SE-2019 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35016 (2019-08-07)\|La Gaceta 35016]] del 2019-08-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35016 (2019-08-07) - Reglamento de Convivencia Escolar +1\|La Gaceta 35016]] del 2019-08-07 |
 | Páginas | A. 13 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 0766-SE-2019 |
 

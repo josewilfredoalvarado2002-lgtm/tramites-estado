@@ -6,7 +6,7 @@ titulo: "DECRETO No. 30-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33743
 gaceta_fecha: "2015-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33743 (2015-05-30)|La Gaceta 33743]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33743 (2015-05-30) - Autorización para portar condecoraciones +2|La Gaceta 33743]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Nos.: 11-2015, 18-2015 y 30-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150530-33743/download"
@@ -21,7 +21,7 @@ huella: "498dce7ac249820c"
 | Tipo de acto | Decreto |
 | Número | 30-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33743 (2015-05-30)\|La Gaceta 33743]] del 2015-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33743 (2015-05-30) - Autorización para portar condecoraciones +2\|La Gaceta 33743]] del 2015-05-30 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 11-2015, 18-2015 y 30-2015. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 042-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36652
 gaceta_fecha: "2024-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36652 (2024-09-28)|La Gaceta 36652]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36652 (2024-09-28) - Sesiones Ordinarias del Congreso Nacional +3|La Gaceta 36652]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdo No. 038-2024, Acuerdo Número 042-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240928-36652/download"
@@ -21,7 +21,7 @@ huella: "d86360de4d03d4f3"
 | Tipo de acto | Acuerdo |
 | Número | 042-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36652 (2024-09-28)\|La Gaceta 36652]] del 2024-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36652 (2024-09-28) - Sesiones Ordinarias del Congreso Nacional +3\|La Gaceta 36652]] del 2024-09-28 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdo No. 038-2024, Acuerdo Número 042-2024 |
 

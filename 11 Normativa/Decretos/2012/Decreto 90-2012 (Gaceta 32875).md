@@ -6,7 +6,7 @@ titulo: "DECRETO No. 90-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32875
 gaceta_fecha: "2012-07-18"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32875 (2012-07-18)|La Gaceta 32875]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32875 (2012-07-18) - Ley de Centros de Llamadas|La Gaceta 32875]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 90-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120718-32875/download"
@@ -21,7 +21,7 @@ huella: "61beac6d536826b6"
 | Tipo de acto | Decreto |
 | Número | 90-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32875 (2012-07-18)\|La Gaceta 32875]] del 2012-07-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32875 (2012-07-18) - Ley de Centros de Llamadas\|La Gaceta 32875]] del 2012-07-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 90-2012. |
 

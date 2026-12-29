@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 40-2025"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 36852
 gaceta_fecha: "2025-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36852 (2025-05-31)|La Gaceta 36852]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36852 (2025-05-31) - Reglamento Candidaturas Independientes +2|La Gaceta 36852]]"
 paginas: "A. 9 - 32"
 sumario: "Certificación, Acuerdo No. 40-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250531-36852/download"
@@ -21,7 +21,7 @@ huella: "1c42f4ead585f574"
 | Tipo de acto | Acuerdo |
 | Número | 40-2025 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36852 (2025-05-31)\|La Gaceta 36852]] del 2025-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36852 (2025-05-31) - Reglamento Candidaturas Independientes +2\|La Gaceta 36852]] del 2025-05-31 |
 | Páginas | A. 9 - 32 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. 40-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 57-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36201
 gaceta_fecha: "2023-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36201 (2023-04-11)|La Gaceta 36201]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36201 (2023-04-11) - Nombramientos y cancelaciones (3)|La Gaceta 36201]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo No. 57-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230411-36201/download"
@@ -21,7 +21,7 @@ huella: "8a2a20a27b9b4659"
 | Tipo de acto | Acuerdo |
 | Número | 57-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36201 (2023-04-11)\|La Gaceta 36201]] del 2023-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36201 (2023-04-11) - Nombramientos y cancelaciones (3)\|La Gaceta 36201]] del 2023-04-11 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 57-2023 |
 

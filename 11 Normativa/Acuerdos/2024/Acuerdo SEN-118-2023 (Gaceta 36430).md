@@ -6,7 +6,7 @@ titulo: "ACUERDO SEN-118-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍA"
 gaceta_numero: 36430
 gaceta_fecha: "2024-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36430 (2024-01-10)|La Gaceta 36430]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36430 (2024-01-10) - Conformidad de acondicionadores de aire +1|La Gaceta 36430]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdos SEN-118-2023, SEN-132-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240110-36430/download"
@@ -21,7 +21,7 @@ huella: "04263369d312377d"
 | Tipo de acto | Acuerdo |
 | Número | SEN-118-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36430 (2024-01-10)\|La Gaceta 36430]] del 2024-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36430 (2024-01-10) - Conformidad de acondicionadores de aire +1\|La Gaceta 36430]] del 2024-01-10 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdos SEN-118-2023, SEN-132-2023 |
 

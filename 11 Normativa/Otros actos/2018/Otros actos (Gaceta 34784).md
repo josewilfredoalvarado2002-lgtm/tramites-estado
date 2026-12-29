@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34784
 gaceta_fecha: "2018-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34784 (2018-11-02)|La Gaceta 34784]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34784 (2018-11-02) - Reglamento Certificación de Discapacidad +1|La Gaceta 34784]]"
 paginas: "A. 1 - 15"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181102-34784/download"
@@ -21,7 +21,7 @@ huella: "f72bf0146e96e5e3"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34784 (2018-11-02)\|La Gaceta 34784]] del 2018-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34784 (2018-11-02) - Reglamento Certificación de Discapacidad +1\|La Gaceta 34784]] del 2018-11-02 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

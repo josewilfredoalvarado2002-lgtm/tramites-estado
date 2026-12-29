@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34151
 gaceta_fecha: "2016-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34151 (2016-09-30)|La Gaceta 34151]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34151 (2016-09-30) - Interpretación Decreto 72-2015, Chumbagua +3|La Gaceta 34151]]"
 paginas: "A. 5 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160930-34151/download"
@@ -21,7 +21,7 @@ huella: "e3eb7e27a70150c1"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34151 (2016-09-30)\|La Gaceta 34151]] del 2016-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34151 (2016-09-30) - Interpretación Decreto 72-2015, Chumbagua +3\|La Gaceta 34151]] del 2016-09-30 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

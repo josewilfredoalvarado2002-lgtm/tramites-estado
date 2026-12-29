@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01/2015.- Sesión No. 3574 del 10 de junio"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 33767
 gaceta_fecha: "2015-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33767 (2015-06-27)|La Gaceta 33767]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33767 (2015-06-27) - Reglamento Operaciones de Crédito Bancario +2|La Gaceta 33767]]"
 paginas: "A. 7 - 20"
 sumario: "Acuerdo No. 01/2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150627-33767/download"
@@ -21,7 +21,7 @@ huella: "f9eb30e531c8af40"
 | Tipo de acto | Acuerdo |
 | Número | 01/2015 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33767 (2015-06-27)\|La Gaceta 33767]] del 2015-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33767 (2015-06-27) - Reglamento Operaciones de Crédito Bancario +2\|La Gaceta 33767]] del 2015-06-27 |
 | Páginas | A. 7 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 01/2015 |
 

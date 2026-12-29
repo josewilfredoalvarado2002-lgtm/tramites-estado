@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 014-2016"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34178
 gaceta_fecha: "2016-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34178 (2016-11-04)|La Gaceta 34178]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34178 (2016-11-04) - Transferencia presupuestaria del SANAA +3|La Gaceta 34178]]"
 paginas: "A. 6 - 7"
 sumario: "Decreto No. 81-2016, 128-2016; SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL: Acuerdo Ejecutivo No. 056-A-2016; INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo Número 014-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161104-34178/download"
@@ -21,7 +21,7 @@ huella: "6c1cd926ea643817"
 | Tipo de acto | Acuerdo |
 | Número | 014-2016 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34178 (2016-11-04)\|La Gaceta 34178]] del 2016-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34178 (2016-11-04) - Transferencia presupuestaria del SANAA +3\|La Gaceta 34178]] del 2016-11-04 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 81-2016, 128-2016; SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL: Acuerdo Ejecutivo No. 056-A-2016; INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo Número 014-2016 |
 

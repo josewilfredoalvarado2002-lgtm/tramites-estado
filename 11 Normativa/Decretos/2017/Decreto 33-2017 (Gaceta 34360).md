@@ -6,7 +6,7 @@ titulo: "DECRETO No. 33-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34360
 gaceta_fecha: "2017-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09)|La Gaceta 34360]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09) - Modificación presupuestaria de la SAG +6|La Gaceta 34360]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos. 33-2017 y 38-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170609-34360/download"
@@ -21,7 +21,7 @@ huella: "c69f2e13db1d357b"
 | Tipo de acto | Decreto |
 | Número | 33-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09)\|La Gaceta 34360]] del 2017-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09) - Modificación presupuestaria de la SAG +6\|La Gaceta 34360]] del 2017-06-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos. 33-2017 y 38-2017 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 87-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32871
 gaceta_fecha: "2012-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32871 (2012-07-13)|La Gaceta 32871]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32871 (2012-07-13) - Contrato verificación del Fondo Vial +2|La Gaceta 32871]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto No. 87-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120713-32871/download"
@@ -21,7 +21,7 @@ huella: "2a9ea49f14b659d5"
 | Tipo de acto | Decreto |
 | Número | 87-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32871 (2012-07-13)\|La Gaceta 32871]] del 2012-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32871 (2012-07-13) - Contrato verificación del Fondo Vial +2\|La Gaceta 32871]] del 2012-07-13 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 87-2012. |
 

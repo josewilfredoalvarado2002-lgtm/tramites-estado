@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 013-2017"
 emisor: "Presidencia de la República"
 gaceta_numero: 34440
 gaceta_fecha: "2017-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11)|La Gaceta 34440]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11) - Reforma Reglamento de Bonos ENEE 2013 +5|La Gaceta 34440]]"
 paginas: "A. 33 - 34"
 sumario: "Decreto Ejecutivo número 013-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170911-34440/download"
@@ -21,7 +21,7 @@ huella: "a5f491e6532bf037"
 | Tipo de acto | Decreto |
 | Número | 013-2017 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11)\|La Gaceta 34440]] del 2017-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11) - Reforma Reglamento de Bonos ENEE 2013 +5\|La Gaceta 34440]] del 2017-09-11 |
 | Páginas | A. 33 - 34 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número 013-2017 |
 

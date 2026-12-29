@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-060-2021"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 35593
 gaceta_fecha: "2021-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35593 (2021-05-08)|La Gaceta 35593]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35593 (2021-05-08) - Manual Operativo, Riego del Río Aguán|La Gaceta 35593]]"
 paginas: "A. 1 - 32"
 sumario: "Acuerdo No. SAG-060-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210508-35593/download"
@@ -21,7 +21,7 @@ huella: "758b7c5e46667f74"
 | Tipo de acto | Acuerdo |
 | Número | SAG-060-2021 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35593 (2021-05-08)\|La Gaceta 35593]] del 2021-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35593 (2021-05-08) - Manual Operativo, Riego del Río Aguán\|La Gaceta 35593]] del 2021-05-08 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-060-2021 |
 

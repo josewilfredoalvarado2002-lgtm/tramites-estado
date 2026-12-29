@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34325
 gaceta_fecha: "2017-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34325 (2017-04-28)|La Gaceta 34325]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34325 (2017-04-28) - Cese de Subdirector General de la Policía +3|La Gaceta 34325]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170428-34325/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34325 (2017-04-28)\|La Gaceta 34325]] del 2017-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34325 (2017-04-28) - Cese de Subdirector General de la Policía +3\|La Gaceta 34325]] del 2017-04-28 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

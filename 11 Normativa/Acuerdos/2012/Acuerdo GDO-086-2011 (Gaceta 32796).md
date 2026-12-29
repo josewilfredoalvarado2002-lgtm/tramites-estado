@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-086-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32796
 gaceta_fecha: "2012-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32796 (2012-04-16)|La Gaceta 32796]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32796 (2012-04-16) - Reforma Reglamento Depósitos en Divisas +3|La Gaceta 32796]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: GDO-085-2011, GDO-086-2011 y GDO-087-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120416-32796/download"
@@ -21,7 +21,7 @@ huella: "ac60d3f1f72fea58"
 | Tipo de acto | Acuerdo |
 | Número | GDO-086-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32796 (2012-04-16)\|La Gaceta 32796]] del 2012-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32796 (2012-04-16) - Reforma Reglamento Depósitos en Divisas +3\|La Gaceta 32796]] del 2012-04-16 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-085-2011, GDO-086-2011 y GDO-087-2011. |
 

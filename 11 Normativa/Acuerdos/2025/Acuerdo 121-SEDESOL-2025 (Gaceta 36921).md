@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 121-SEDESOL-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social"
 gaceta_numero: 36921
 gaceta_fecha: "2025-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36921 (2025-08-20)|La Gaceta 36921]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36921 (2025-08-20) - Reglamento Fondo Administración Solidaria|La Gaceta 36921]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial No. 121-SEDESOL-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250820-36921/download"
@@ -21,7 +21,7 @@ huella: "5ff9731c2b993b5c"
 | Tipo de acto | Acuerdo |
 | Número | 121-SEDESOL-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36921 (2025-08-20)\|La Gaceta 36921]] del 2025-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36921 (2025-08-20) - Reglamento Fondo Administración Solidaria\|La Gaceta 36921]] del 2025-08-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 121-SEDESOL-2025 |
 

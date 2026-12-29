@@ -6,7 +6,7 @@ titulo: "DECRETO No. 142-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33342
 gaceta_fecha: "2014-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33342 (2014-01-30)|La Gaceta 33342]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33342 (2014-01-30) - Bonificación Especial Compensatoria +2|La Gaceta 33342]]"
 paginas: "A. 8"
 sumario: "Decreto No. 142-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140130-33342/download"
@@ -21,7 +21,7 @@ huella: "f04d70964c56bae2"
 | Tipo de acto | Decreto |
 | Número | 142-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33342 (2014-01-30)\|La Gaceta 33342]] del 2014-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33342 (2014-01-30) - Bonificación Especial Compensatoria +2\|La Gaceta 33342]] del 2014-01-30 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Decreto No. 142-2013. |
 

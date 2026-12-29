@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1019-Q-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33952
 gaceta_fecha: "2016-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33952 (2016-02-05)|La Gaceta 33952]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33952 (2016-02-05) - Cesantías en Cuerpo de Bomberos +11|La Gaceta 33952]]"
 paginas: "A. 5"
 sumario: "Acuerdos Nos. 1019-J-2014, 1019-K-20141019-L-2014, 1019-M-2014, 1019-N-20141019-O-2014, 1019-P-2014, 1019-Q-20141019-R-2014, 1797-2014, 2114-2014,2114-A-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160205-33952/download"
@@ -21,7 +21,7 @@ huella: "be9a99c5f1971307"
 | Tipo de acto | Acuerdo |
 | Número | 1019-Q-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33952 (2016-02-05)\|La Gaceta 33952]] del 2016-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33952 (2016-02-05) - Cesantías en Cuerpo de Bomberos +11\|La Gaceta 33952]] del 2016-02-05 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1019-J-2014, 1019-K-20141019-L-2014, 1019-M-2014, 1019-N-20141019-O-2014, 1019-P-2014, 1019-Q-20141019-R-2014, 1797-2014, 2114-2014,2114-A-2014 |
 

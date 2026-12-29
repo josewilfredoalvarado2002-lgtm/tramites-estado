@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo número: 188-2020,233
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 35228
 gaceta_fecha: "2020-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35228 (2020-04-17)|La Gaceta 35228]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35228 (2020-04-17) - Reglamento de Ejecución del Presupuesto|La Gaceta 35228]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Ejecutivo número: 188-2020,233-2020; Certificación No. ADUANAS SG-064-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200417-35228/download"
@@ -21,7 +21,7 @@ huella: "0b1c3f3d93722523"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35228 (2020-04-17)\|La Gaceta 35228]] del 2020-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35228 (2020-04-17) - Reglamento de Ejecución del Presupuesto\|La Gaceta 35228]] del 2020-04-17 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número: 188-2020,233-2020; Certificación No. ADUANAS SG-064-2020 |
 

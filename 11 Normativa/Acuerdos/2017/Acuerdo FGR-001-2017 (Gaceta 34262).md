@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-001-2017"
 emisor: "Ministerio Público Fiscalía General de la República"
 gaceta_numero: 34262
 gaceta_fecha: "2017-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34262 (2017-02-10)|La Gaceta 34262]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34262 (2017-02-10) - Reforma Decreto PCM-04-2015 +2|La Gaceta 34262]]"
 paginas: "A. 6 - 20"
 sumario: "Acuerdos Nos. FGR-001-2017, 002-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170210-34262/download"
@@ -21,7 +21,7 @@ huella: "fb039263e065b30e"
 | Tipo de acto | Acuerdo |
 | Número | FGR-001-2017 |
 | Emisor | Ministerio Público Fiscalía General de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34262 (2017-02-10)\|La Gaceta 34262]] del 2017-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34262 (2017-02-10) - Reforma Decreto PCM-04-2015 +2\|La Gaceta 34262]] del 2017-02-10 |
 | Páginas | A. 6 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos. FGR-001-2017, 002-2017 |
 

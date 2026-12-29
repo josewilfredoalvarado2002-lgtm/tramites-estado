@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 193-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35195
 gaceta_fecha: "2020-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35195 (2020-03-09)|La Gaceta 35195]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35195 (2020-03-09) - Reglamento Fondo de Auxilio del COLPROSUMAH +2|La Gaceta 35195]]"
 paginas: "A. 11"
 sumario: "Acuerdo número 08; SECRETARÍA DE FINANZAS: Acuerdos Ejecutivos números 193-2020, 196-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200307-35195/download"
@@ -21,7 +21,7 @@ huella: "e0087b7f57e33b0f"
 | Tipo de acto | Acuerdo |
 | Número | 193-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35195 (2020-03-09)\|La Gaceta 35195]] del 2020-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35195 (2020-03-09) - Reglamento Fondo de Auxilio del COLPROSUMAH +2\|La Gaceta 35195]] del 2020-03-09 |
 | Páginas | A. 11 |
 | Según el sumario de La Gaceta | Acuerdo número 08; SECRETARÍA DE FINANZAS: Acuerdos Ejecutivos números 193-2020, 196-2020 |
 

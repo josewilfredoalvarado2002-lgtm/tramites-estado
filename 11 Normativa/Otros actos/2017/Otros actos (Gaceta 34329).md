@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: SECRETARIA GENERAL INHGEOMIN; Acuerdo I
 emisor: "No consta en la fuente"
 gaceta_numero: 34329
 gaceta_fecha: "2017-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34329 (2017-05-04)|La Gaceta 34329]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34329 (2017-05-04) - Manual Ambiental de Exploración Minera|La Gaceta 34329]]"
 paginas: "A. 1 - 24"
 sumario: "SECRETARIA GENERAL INHGEOMIN; Acuerdo INHGEOMIN # 04/2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170504-34329/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34329 (2017-05-04)\|La Gaceta 34329]] del 2017-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34329 (2017-05-04) - Manual Ambiental de Exploración Minera\|La Gaceta 34329]] del 2017-05-04 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | SECRETARIA GENERAL INHGEOMIN; Acuerdo INHGEOMIN # 04/2017 |
 

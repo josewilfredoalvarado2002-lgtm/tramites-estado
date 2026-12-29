@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 15-2019"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 34986
 gaceta_fecha: "2019-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34986 (2019-07-03)|La Gaceta 34986]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34986 (2019-07-03) - Contingente de maíz amarillo +2|La Gaceta 34986]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo No. 15-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190703-34986/download"
@@ -21,7 +21,7 @@ huella: "e87930077f003954"
 | Tipo de acto | Acuerdo |
 | Número | 15-2019 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34986 (2019-07-03)\|La Gaceta 34986]] del 2019-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34986 (2019-07-03) - Contingente de maíz amarillo +2\|La Gaceta 34986]] del 2019-07-03 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 15-2019 |
 

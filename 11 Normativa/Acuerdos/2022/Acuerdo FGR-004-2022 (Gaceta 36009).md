@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-004-2022"
 emisor: "Ministerio Público"
 gaceta_numero: 36009
 gaceta_fecha: "2022-08-23"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36009 (2022-08-23)|La Gaceta 36009]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36009 (2022-08-23) - Manual Único de Investigación Criminal +1|La Gaceta 36009]]"
 paginas: "A. 1 - 134"
 sumario: "Acuerdo No. FGR-004-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220823-36009/download"
@@ -21,7 +21,7 @@ huella: "8f7fcbe5b452dcfc"
 | Tipo de acto | Acuerdo |
 | Número | FGR-004-2022 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36009 (2022-08-23)\|La Gaceta 36009]] del 2022-08-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36009 (2022-08-23) - Manual Único de Investigación Criminal +1\|La Gaceta 36009]] del 2022-08-23 |
 | Páginas | A. 1 - 134 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-004-2022 |
 

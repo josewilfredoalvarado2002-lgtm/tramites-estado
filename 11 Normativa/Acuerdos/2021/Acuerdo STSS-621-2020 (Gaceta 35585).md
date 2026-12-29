@@ -6,7 +6,7 @@ titulo: "ACUERDO N°. STSS-621-2020"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35585
 gaceta_fecha: "2021-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28)|La Gaceta 35585]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28) - Nuevos servicios del SENAEH +9|La Gaceta 35585]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210428-35585/download"
@@ -21,7 +21,7 @@ huella: "b30d3a0707839631"
 | Tipo de acto | Acuerdo |
 | Número | STSS-621-2020 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28)\|La Gaceta 35585]] del 2021-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28) - Nuevos servicios del SENAEH +9\|La Gaceta 35585]] del 2021-04-28 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

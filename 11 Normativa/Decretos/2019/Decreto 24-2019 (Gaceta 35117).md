@@ -6,7 +6,7 @@ titulo: "DECRETO No. 24-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35117
 gaceta_fecha: "2019-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35117 (2019-12-06)|La Gaceta 35117]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35117 (2019-12-06) - Ley de Cinematografía +5|La Gaceta 35117]]"
 paginas: "A. 42 - 43"
 sumario: "Decretos Nos. 3-2019, 24-2019, 86-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191206-35117/download"
@@ -21,7 +21,7 @@ huella: "062719cc5b4dfc03"
 | Tipo de acto | Decreto |
 | Número | 24-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35117 (2019-12-06)\|La Gaceta 35117]] del 2019-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35117 (2019-12-06) - Ley de Cinematografía +5\|La Gaceta 35117]] del 2019-12-06 |
 | Páginas | A. 42 - 43 |
 | Según el sumario de La Gaceta | Decretos Nos. 3-2019, 24-2019, 86-2019 |
 

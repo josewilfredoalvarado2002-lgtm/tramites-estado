@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. SAG-189-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36683
 gaceta_fecha: "2024-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36683 (2024-11-07)|La Gaceta 36683]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36683 (2024-11-07) - Pesca de pepino de mar|La Gaceta 36683]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Ministerial No. SAG-189-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241107-36683/download"
@@ -21,7 +21,7 @@ huella: "570a0ffa6df1d452"
 | Tipo de acto | Acuerdo |
 | Número | SAG-189-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36683 (2024-11-07)\|La Gaceta 36683]] del 2024-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36683 (2024-11-07) - Pesca de pepino de mar\|La Gaceta 36683]] del 2024-11-07 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. SAG-189-2024 |
 

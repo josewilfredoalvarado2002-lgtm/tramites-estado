@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 004-2011"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 32457
 gaceta_fecha: "2011-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32457 (2011-03-03)|La Gaceta 32457]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32457 (2011-03-03) - Préstamo Export-Import Bank de China +4|La Gaceta 32457]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo Número 004-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110303-32457/download"
@@ -21,7 +21,7 @@ huella: "8faf1059064873a5"
 | Tipo de acto | Acuerdo |
 | Número | 004-2011 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32457 (2011-03-03)\|La Gaceta 32457]] del 2011-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32457 (2011-03-03) - Préstamo Export-Import Bank de China +4\|La Gaceta 32457]] del 2011-03-03 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Número 004-2011 |
 

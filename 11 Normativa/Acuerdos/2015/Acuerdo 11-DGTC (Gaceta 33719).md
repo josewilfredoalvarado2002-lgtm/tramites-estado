@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 11-DGTC"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 33719
 gaceta_fecha: "2015-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33719 (2015-05-02)|La Gaceta 33719]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33719 (2015-05-02) - Supresión de visado con Rusia +2|La Gaceta 33719]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo No.: 11-DGTC."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150502-33719/download"
@@ -21,7 +21,7 @@ huella: "18da41114fdfa419"
 | Tipo de acto | Acuerdo |
 | Número | 11-DGTC |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33719 (2015-05-02)\|La Gaceta 33719]] del 2015-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33719 (2015-05-02) - Supresión de visado con Rusia +2\|La Gaceta 33719]] del 2015-05-02 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No.: 11-DGTC. |
 

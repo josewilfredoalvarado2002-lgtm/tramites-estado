@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 53-2017"
 emisor: "No consta en la fuente"
 gaceta_numero: 34446
 gaceta_fecha: "2017-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34446 (2017-09-19)|La Gaceta 34446]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34446 (2017-09-19) - Proyecto Código Verde Más +3|La Gaceta 34446]]"
 paginas: "A. 7"
 sumario: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos.: 53-2017, 68-2017 y74-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170919-34446-2/download"
@@ -21,7 +21,7 @@ huella: "16587dc9091c1fee"
 | Tipo de acto | Acuerdo |
 | Número | 53-2017 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34446 (2017-09-19)\|La Gaceta 34446]] del 2017-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34446 (2017-09-19) - Proyecto Código Verde Más +3\|La Gaceta 34446]] del 2017-09-19 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos.: 53-2017, 68-2017 y74-2017. |
 

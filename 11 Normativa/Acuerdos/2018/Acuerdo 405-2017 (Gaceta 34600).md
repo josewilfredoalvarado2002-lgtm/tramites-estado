@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 405-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34600
 gaceta_fecha: "2018-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34600 (2018-03-23)|La Gaceta 34600]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34600 (2018-03-23) - Estructura de la Coordinación de Gobierno +3|La Gaceta 34600]]"
 paginas: "A. 25 - 28"
 sumario: "Acuerdo No. 405-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180323-34600/download"
@@ -21,7 +21,7 @@ huella: "1145b647276c8918"
 | Tipo de acto | Acuerdo |
 | Número | 405-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34600 (2018-03-23)\|La Gaceta 34600]] del 2018-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34600 (2018-03-23) - Estructura de la Coordinación de Gobierno +3\|La Gaceta 34600]] del 2018-03-23 |
 | Páginas | A. 25 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. 405-2017 |
 

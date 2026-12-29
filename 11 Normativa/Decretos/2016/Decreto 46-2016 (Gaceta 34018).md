@@ -6,7 +6,7 @@ titulo: "DECRETO No. 46-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34018
 gaceta_fecha: "2016-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34018 (2016-04-27)|La Gaceta 34018]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34018 (2016-04-27) - Plazo para ISR del Sector Social +1|La Gaceta 34018]]"
 paginas: "A. 4"
 sumario: "Decreto No. 46-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160427-34018/download"
@@ -21,7 +21,7 @@ huella: "6adbc8c7c42cf8ea"
 | Tipo de acto | Decreto |
 | Número | 46-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34018 (2016-04-27)\|La Gaceta 34018]] del 2016-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34018 (2016-04-27) - Plazo para ISR del Sector Social +1\|La Gaceta 34018]] del 2016-04-27 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Decreto No. 46-2016 |
 

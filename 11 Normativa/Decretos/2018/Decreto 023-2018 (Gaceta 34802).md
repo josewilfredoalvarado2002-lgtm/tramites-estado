@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 023-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34802
 gaceta_fecha: "2018-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34802 (2018-11-23)|La Gaceta 34802]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34802 (2018-11-23) - Reforma Decreto 19-2014, telecomunicaciones +6|La Gaceta 34802]]"
 paginas: "A. 11 - 13"
 sumario: "Decreto Ejecutivo No. 018-2018.Decretos Ejecutivos números PCM-070-2018, PCM-075-2018. Decreto Ejecutivo No. 023-2018.Decreto Ejecutivo No. PCM-077-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181123-347802/download"
@@ -21,7 +21,7 @@ huella: "73617d7a9f5733ba"
 | Tipo de acto | Decreto |
 | Número | 023-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34802 (2018-11-23)\|La Gaceta 34802]] del 2018-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34802 (2018-11-23) - Reforma Decreto 19-2014, telecomunicaciones +6\|La Gaceta 34802]] del 2018-11-23 |
 | Páginas | A. 11 - 13 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. 018-2018.Decretos Ejecutivos números PCM-070-2018, PCM-075-2018. Decreto Ejecutivo No. 023-2018.Decreto Ejecutivo No. PCM-077-2018. |
 

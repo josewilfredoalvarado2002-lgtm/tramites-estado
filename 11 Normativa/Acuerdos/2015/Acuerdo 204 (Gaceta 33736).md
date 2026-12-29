@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 204"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33736
 gaceta_fecha: "2015-05-22"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33736 (2015-05-22)|La Gaceta 33736]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33736 (2015-05-22) - Comité Asesor de Centros Pedagógicos +2|La Gaceta 33736]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo Ejecutivo Número 204. Acuerdo No. 213."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150522-33736/download"
@@ -21,7 +21,7 @@ huella: "1cd8548aec6a1758"
 | Tipo de acto | Acuerdo |
 | Número | 204 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33736 (2015-05-22)\|La Gaceta 33736]] del 2015-05-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33736 (2015-05-22) - Comité Asesor de Centros Pedagógicos +2\|La Gaceta 33736]] del 2015-05-22 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 204. Acuerdo No. 213. |
 

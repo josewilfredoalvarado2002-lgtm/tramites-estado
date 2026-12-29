@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-136-2019"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34952
 gaceta_fecha: "2019-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34952 (2019-05-24)|La Gaceta 34952]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34952 (2019-05-24) - Terminación de contratos de servicios +14|La Gaceta 34952]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos. STSS-136-2019, 149-2019, 150-2019, 151-2019, 152-2019, 153-2019, 154-2019, 155-2019, 156-2019, 157-2019, 158-2019, 159-2019, 160-2019, 161-2019, 162-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190524-34952/download"
@@ -21,7 +21,7 @@ huella: "931537749abe0fb6"
 | Tipo de acto | Acuerdo |
 | Número | STSS-136-2019 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34952 (2019-05-24)\|La Gaceta 34952]] del 2019-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34952 (2019-05-24) - Terminación de contratos de servicios +14\|La Gaceta 34952]] del 2019-05-24 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos. STSS-136-2019, 149-2019, 150-2019, 151-2019, 152-2019, 153-2019, 154-2019, 155-2019, 156-2019, 157-2019, 158-2019, 159-2019, 160-2019, 161-2019, 162-2019 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 100-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32901
 gaceta_fecha: "2012-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32901 (2012-08-17)|La Gaceta 32901]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32901 (2012-08-17) - Préstamo BID 2745-BL-HO|La Gaceta 32901]]"
 paginas: "A. 1 - 24"
 sumario: "PODER LEGISLATIVO100-2012 Decreta: Aprobar en todas y cada una de sus partes el Contrato de Préstamo No.2745/BL-HO, suscrito el 23 de junio del 2012entre el Banco Interamericano de Desarrollo (BID), en su condición de Prestamista y el Gobierno de la República de Honduras, en su condición de Prestatario del financiamiento de hasta un monto de Cincuenta y Nueve Millones Ochocientos Mil Dólares de los Estados Unidos de América (US$.59,800,000.00), fondos destinados a financiar la ejecución del “Programa de Apoyo a la Implementación de la Política Integral de Convivencia y Seguridad Ciudadana"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120817-32901/download"
@@ -21,7 +21,7 @@ huella: "de731ac0f4fcb499"
 | Tipo de acto | Decreto |
 | Número | 100-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32901 (2012-08-17)\|La Gaceta 32901]] del 2012-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32901 (2012-08-17) - Préstamo BID 2745-BL-HO\|La Gaceta 32901]] del 2012-08-17 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO100-2012 Decreta: Aprobar en todas y cada una de sus partes el Contrato de Préstamo No.2745/BL-HO, suscrito el 23 de junio del 2012entre el Banco Interamericano de Desarrollo (BID), en su condición de Prestamista y el Gobierno de la República de Honduras, en su condición de Prestatario del financiamiento de hasta un monto de Cincuenta y Nueve Millones Ochocientos Mil Dólares de los Estados Unidos de América (US$.59,800,000.00), fondos destinados a financiar la ejecución del “Programa de Apoyo a la Implementación de la Política Integral de Convivencia y Seguridad Ciudadana |
 

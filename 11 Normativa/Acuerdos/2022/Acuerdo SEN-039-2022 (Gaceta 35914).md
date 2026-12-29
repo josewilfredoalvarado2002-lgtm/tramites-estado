@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-039-2022"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35914
 gaceta_fecha: "2022-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35914 (2022-05-04)|La Gaceta 35914]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35914 (2022-05-04) - Prórroga Acuerdo SEN-001-2020 +1|La Gaceta 35914]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. SEN-039-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220504-35914/download"
@@ -21,7 +21,7 @@ huella: "ea88999df41829c3"
 | Tipo de acto | Acuerdo |
 | Número | SEN-039-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35914 (2022-05-04)\|La Gaceta 35914]] del 2022-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35914 (2022-05-04) - Prórroga Acuerdo SEN-001-2020 +1\|La Gaceta 35914]] del 2022-05-04 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-039-2022 |
 

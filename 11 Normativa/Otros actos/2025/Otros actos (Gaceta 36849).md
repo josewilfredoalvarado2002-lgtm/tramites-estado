@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo DNII- No. 136-2025"
 emisor: "DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA"
 gaceta_numero: 36849
 gaceta_fecha: "2025-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36849 (2025-05-28)|La Gaceta 36849]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36849 (2025-05-28) - Reforma Estatuto de la Carrera, DNII|La Gaceta 36849]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo DNII- No. 136-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250528-36849/download"
@@ -21,7 +21,7 @@ huella: "9b12fbfae1f44dc5"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36849 (2025-05-28)\|La Gaceta 36849]] del 2025-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36849 (2025-05-28) - Reforma Estatuto de la Carrera, DNII\|La Gaceta 36849]] del 2025-05-28 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo DNII- No. 136-2025 |
 

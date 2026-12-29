@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-028-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34016
 gaceta_fecha: "2016-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34016 (2016-04-25)|La Gaceta 34016]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34016 (2016-04-25) - Programa Honduras 2020 +1|La Gaceta 34016]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo Número PCM-028-2016, A.1-10 Decreto Número PCM-015-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160425-34016/download"
@@ -21,7 +21,7 @@ huella: "88cfdf28ef9f17c9"
 | Tipo de acto | Decreto |
 | Número | PCM-028-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34016 (2016-04-25)\|La Gaceta 34016]] del 2016-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34016 (2016-04-25) - Programa Honduras 2020 +1\|La Gaceta 34016]] del 2016-04-25 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-028-2016, A.1-10 Decreto Número PCM-015-2016. |
 

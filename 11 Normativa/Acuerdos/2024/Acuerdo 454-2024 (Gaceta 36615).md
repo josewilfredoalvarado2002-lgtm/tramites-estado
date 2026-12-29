@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 454-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36615
 gaceta_fecha: "2024-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36615 (2024-08-17)|La Gaceta 36615]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36615 (2024-08-17) - Reforma Reglamento del Presupuesto|La Gaceta 36615]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo No. 454-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240817-36615/download"
@@ -21,7 +21,7 @@ huella: "25b529d7c39a758a"
 | Tipo de acto | Acuerdo |
 | Número | 454-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36615 (2024-08-17)\|La Gaceta 36615]] del 2024-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36615 (2024-08-17) - Reforma Reglamento del Presupuesto\|La Gaceta 36615]] del 2024-08-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 454-2024 |
 

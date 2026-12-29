@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación, Acuerdo"
 emisor: "MUNICIPALIDAD DE LA CEIBA"
 gaceta_numero: 36763
 gaceta_fecha: "2025-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36763 (2025-02-11)|La Gaceta 36763]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36763 (2025-02-11) - Plan de Arbitrios 2025|La Gaceta 36763]]"
 paginas: "A. 1 - 108"
 sumario: "Certificación, Acuerdo"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250211-36763/download"
@@ -21,7 +21,7 @@ huella: "e029edd2840ac706"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | MUNICIPALIDAD DE LA CEIBA |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36763 (2025-02-11)\|La Gaceta 36763]] del 2025-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36763 (2025-02-11) - Plan de Arbitrios 2025\|La Gaceta 36763]] del 2025-02-11 |
 | Páginas | A. 1 - 108 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo |
 

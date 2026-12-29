@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 140-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36985
 gaceta_fecha: "2025-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05)|La Gaceta 36985]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05) - Normativa para la Educación Cooperativa +6|La Gaceta 36985]]"
 paginas: "A. 23 - 24"
 sumario: "Acuerdos Ejecutivos Nos. 139-2025, 140-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251105-36985/download"
@@ -21,7 +21,7 @@ huella: "984524b03c01f30d"
 | Tipo de acto | Acuerdo |
 | Número | 140-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05)\|La Gaceta 36985]] del 2025-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05) - Normativa para la Educación Cooperativa +6\|La Gaceta 36985]] del 2025-11-05 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 139-2025, 140-2025 |
 

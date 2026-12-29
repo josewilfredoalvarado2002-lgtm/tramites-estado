@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 124-2012"
 emisor: "Secretaría de Industria"
 gaceta_numero: 33006
 gaceta_fecha: "2012-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33006 (2012-12-21)|La Gaceta 33006]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33006 (2012-12-21) - Contingentes arancelarios 2013 +4|La Gaceta 33006]]"
 paginas: "A. 5"
 sumario: "Acuerdos Ministeriales Nos.:122-2012, 123-2012 y 124-2012.SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: 514-2011 y 520-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121221-33006/download"
@@ -21,7 +21,7 @@ huella: "0af49db3a7141672"
 | Tipo de acto | Acuerdo |
 | Número | 124-2012 |
 | Emisor | Secretaría de Industria |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33006 (2012-12-21)\|La Gaceta 33006]] del 2012-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33006 (2012-12-21) - Contingentes arancelarios 2013 +4\|La Gaceta 33006]] del 2012-12-21 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos.:122-2012, 123-2012 y 124-2012.SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: 514-2011 y 520-2011. |
 

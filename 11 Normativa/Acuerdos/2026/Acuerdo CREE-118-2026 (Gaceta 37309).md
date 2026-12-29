@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-118-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica (CREE)"
 gaceta_numero: 37309
 gaceta_fecha: "2026-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37309 (2026-12-01)|La Gaceta 37309]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37309 (2026-12-01) - Reforma Reglamento de Tarifas, CREE +2|La Gaceta 37309]]"
 paginas: "A. 6 - 11"
 sumario: "Acuerdos CREE-117-2026, CREE-118-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261201-37309/download"
@@ -21,7 +21,7 @@ huella: "d8c3edf8605b9f9e"
 | Tipo de acto | Acuerdo |
 | Número | CREE-118-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica (CREE) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37309 (2026-12-01)\|La Gaceta 37309]] del 2026-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37309 (2026-12-01) - Reforma Reglamento de Tarifas, CREE +2\|La Gaceta 37309]] del 2026-12-01 |
 | Páginas | A. 6 - 11 |
 | Según el sumario de La Gaceta | Acuerdos CREE-117-2026, CREE-118-2026 |
 

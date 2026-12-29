@@ -6,7 +6,7 @@ titulo: "DECRETO No. 401-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33389
 gaceta_fecha: "2014-03-26"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33389 (2014-03-26)|La Gaceta 33389]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33389 (2014-03-26) - Ley Financiamiento de Viviendas a Docentes +1|La Gaceta 33389]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140326-33389/download"
@@ -21,7 +21,7 @@ huella: "30910bd7ac191f71"
 | Tipo de acto | Decreto |
 | Número | 401-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33389 (2014-03-26)\|La Gaceta 33389]] del 2014-03-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33389 (2014-03-26) - Ley Financiamiento de Viviendas a Docentes +1\|La Gaceta 33389]] del 2014-03-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

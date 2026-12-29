@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 178-2017"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 34432
 gaceta_fecha: "2017-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34432 (2017-09-01)|La Gaceta 34432]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34432 (2017-09-01) - Delegaciones (2)|La Gaceta 34432]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 178-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170901-34432/download"
@@ -21,7 +21,7 @@ huella: "14800d19ef3821d7"
 | Tipo de acto | Acuerdo |
 | Número | 178-2017 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34432 (2017-09-01)\|La Gaceta 34432]] del 2017-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34432 (2017-09-01) - Delegaciones (2)\|La Gaceta 34432]] del 2017-09-01 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 178-2017 |
 

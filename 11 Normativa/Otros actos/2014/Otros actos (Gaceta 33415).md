@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Normas Presupuestarias de la Alcaldía 
 emisor: "ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL"
 gaceta_numero: 33415
 gaceta_fecha: "2014-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33415 (2014-04-30)|La Gaceta 33415]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33415 (2014-04-30) - Reglamento de Zonificación Distrito Central|La Gaceta 33415]]"
 paginas: "A. 1 - 184"
 sumario: "Normas Presupuestarias de la Alcaldía Municipal del Distrito Central, año 2014.Reglamento de Zonificación.Reformas al Plan de Arbitrios del año 2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140430-33415/download"
@@ -21,7 +21,7 @@ huella: "c552ad6f984b60ba"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33415 (2014-04-30)\|La Gaceta 33415]] del 2014-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33415 (2014-04-30) - Reglamento de Zonificación Distrito Central\|La Gaceta 33415]] del 2014-04-30 |
 | Páginas | A. 1 - 184 |
 | Según el sumario de La Gaceta | Normas Presupuestarias de la Alcaldía Municipal del Distrito Central, año 2014.Reglamento de Zonificación.Reformas al Plan de Arbitrios del año 2013. |
 

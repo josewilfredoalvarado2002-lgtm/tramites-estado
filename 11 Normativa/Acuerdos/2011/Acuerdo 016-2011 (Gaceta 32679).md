@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 016-2011"
 emisor: "Secretaría de Estado en el Despacho de Cultura, Artes y Deportes"
 gaceta_numero: 32679
 gaceta_fecha: "2011-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32679 (2011-11-26)|La Gaceta 32679]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32679 (2011-11-26) - Declaratoria de Zona Arqueológica|La Gaceta 32679]]"
 paginas: "A. 1 - 4"
 sumario: "No- 016-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111126-32679/download"
@@ -21,7 +21,7 @@ huella: "c2986863f5403489"
 | Tipo de acto | Acuerdo |
 | Número | 016-2011 |
 | Emisor | Secretaría de Estado en el Despacho de Cultura, Artes y Deportes |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32679 (2011-11-26)\|La Gaceta 32679]] del 2011-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32679 (2011-11-26) - Declaratoria de Zona Arqueológica\|La Gaceta 32679]] del 2011-11-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No- 016-2011 |
 

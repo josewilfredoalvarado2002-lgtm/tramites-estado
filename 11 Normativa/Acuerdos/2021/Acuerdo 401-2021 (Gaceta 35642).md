@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 401-2021"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35642
 gaceta_fecha: "2021-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35642 (2021-06-29)|La Gaceta 35642]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35642 (2021-06-29) - Donación de inmueble al Poder Judicial +5|La Gaceta 35642]]"
 paginas: "A. 7 - 9"
 sumario: "Acuerdos Nos. 400-2021, 401-2021, 402-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210629-35642/download"
@@ -21,7 +21,7 @@ huella: "eae46fa599acb328"
 | Tipo de acto | Acuerdo |
 | Número | 401-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35642 (2021-06-29)\|La Gaceta 35642]] del 2021-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35642 (2021-06-29) - Donación de inmueble al Poder Judicial +5\|La Gaceta 35642]] del 2021-06-29 |
 | Páginas | A. 7 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 400-2021, 401-2021, 402-2021 |
 

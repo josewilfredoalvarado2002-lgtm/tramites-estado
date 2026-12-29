@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No.2-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36610
 gaceta_fecha: "2024-08-12"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36610 (2024-08-12)|La Gaceta 36610]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36610 (2024-08-12) - Permisos para Cónsules Honorarios (3)|La Gaceta 36610]]"
 paginas: "A. 3 - 4"
 sumario: "Resolución No.1-2024, 2-2024, 3-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240812-36610/download"
@@ -21,7 +21,7 @@ huella: "217562f4f848523d"
 | Tipo de acto | Resolución |
 | Número | 2-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36610 (2024-08-12)\|La Gaceta 36610]] del 2024-08-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36610 (2024-08-12) - Permisos para Cónsules Honorarios (3)\|La Gaceta 36610]] del 2024-08-12 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Resolución No.1-2024, 2-2024, 3-2024 |
 

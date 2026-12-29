@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-160-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36627
 gaceta_fecha: "2024-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36627 (2024-08-31)|La Gaceta 36627]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36627 (2024-08-31) - Obra vial Villa Vieja-Neteapa +1|La Gaceta 36627]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. SAG-160-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240831-36627/download"
@@ -21,7 +21,7 @@ huella: "aefe2c2c9cf4f679"
 | Tipo de acto | Acuerdo |
 | Número | SAG-160-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36627 (2024-08-31)\|La Gaceta 36627]] del 2024-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36627 (2024-08-31) - Obra vial Villa Vieja-Neteapa +1\|La Gaceta 36627]] del 2024-08-31 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-160-2024 |
 

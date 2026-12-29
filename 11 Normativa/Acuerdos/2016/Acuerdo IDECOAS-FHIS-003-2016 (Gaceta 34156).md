@@ -6,7 +6,7 @@ titulo: "ACUERDO No. IDECOAS-FHIS-003-2016"
 emisor: "Instituto de Desarrollo Comunitario, Agua y Saneamiento"
 gaceta_numero: 34156
 gaceta_fecha: "2016-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34156 (2016-10-07)|La Gaceta 34156]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34156 (2016-10-07) - Manual de Proyectos por la Comunidad +2|La Gaceta 34156]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No.IDECOAS-FHIS-003-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161007-34156/download"
@@ -21,7 +21,7 @@ huella: "504347552cf0266c"
 | Tipo de acto | Acuerdo |
 | Número | IDECOAS-FHIS-003-2016 |
 | Emisor | Instituto de Desarrollo Comunitario, Agua y Saneamiento |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34156 (2016-10-07)\|La Gaceta 34156]] del 2016-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34156 (2016-10-07) - Manual de Proyectos por la Comunidad +2\|La Gaceta 34156]] del 2016-10-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No.IDECOAS-FHIS-003-2016. |
 

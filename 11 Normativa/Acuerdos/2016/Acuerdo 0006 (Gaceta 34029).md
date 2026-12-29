@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo No.0006"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34029
 gaceta_fecha: "2016-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34029 (2016-05-10)|La Gaceta 34029]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34029 (2016-05-10) - Consultoría, plan de reasentamiento|La Gaceta 34029]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No.0006"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160510-34029/download"
@@ -21,7 +21,7 @@ huella: "2c3328cae905f5be"
 | Tipo de acto | Acuerdo |
 | Número | 0006 |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34029 (2016-05-10)\|La Gaceta 34029]] del 2016-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34029 (2016-05-10) - Consultoría, plan de reasentamiento\|La Gaceta 34029]] del 2016-05-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No.0006 |
 

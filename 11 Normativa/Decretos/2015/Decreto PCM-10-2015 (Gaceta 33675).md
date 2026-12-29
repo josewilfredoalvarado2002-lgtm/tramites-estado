@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-10-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33675
 gaceta_fecha: "2015-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33675 (2015-03-06)|La Gaceta 33675]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33675 (2015-03-06) - Medidas sobre Centros de Internamiento +4|La Gaceta 33675]]"
 paginas: "A. 5 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150306-33675/download"
@@ -21,7 +21,7 @@ huella: "47a0473eca91d608"
 | Tipo de acto | Decreto |
 | Número | PCM-10-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33675 (2015-03-06)\|La Gaceta 33675]] del 2015-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33675 (2015-03-06) - Medidas sobre Centros de Internamiento +4\|La Gaceta 33675]] del 2015-03-06 |
 | Páginas | A. 5 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

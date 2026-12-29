@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-2018"
 emisor: "PODER JUDICIAL"
 gaceta_numero: 34572
 gaceta_fecha: "2018-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34572 (2018-02-19)|La Gaceta 34572]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34572 (2018-02-19) - Juzgado Seccional de Villanueva +1|La Gaceta 34572]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 01-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180219-34572/download"
@@ -21,7 +21,7 @@ huella: "17d871b854e8236e"
 | Tipo de acto | Acuerdo |
 | Número | 01-2018 |
 | Emisor | PODER JUDICIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34572 (2018-02-19)\|La Gaceta 34572]] del 2018-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34572 (2018-02-19) - Juzgado Seccional de Villanueva +1\|La Gaceta 34572]] del 2018-02-19 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 01-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 27-A-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34923
 gaceta_fecha: "2019-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34923 (2019-04-16)|La Gaceta 34923]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34923 (2019-04-16) - Traslados de personal en Gobernación +5|La Gaceta 34923]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 27-A-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190416-34923/download"
@@ -21,7 +21,7 @@ huella: "ac5723fd370e05f9"
 | Tipo de acto | Acuerdo |
 | Número | 27-A-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34923 (2019-04-16)\|La Gaceta 34923]] del 2019-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34923 (2019-04-16) - Traslados de personal en Gobernación +5\|La Gaceta 34923]] del 2019-04-16 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 27-A-2019 |
 

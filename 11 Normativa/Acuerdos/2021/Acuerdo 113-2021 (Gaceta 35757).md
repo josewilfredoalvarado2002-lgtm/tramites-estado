@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 113-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35757
 gaceta_fecha: "2021-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35757 (2021-10-28)|La Gaceta 35757]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35757 (2021-10-28) - Subsecretaría de Estado de Caficultura +3|La Gaceta 35757]]"
 paginas: "A. 8"
 sumario: "Acuerdos Nos. 106-2021, 113-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211028-35757/download"
@@ -21,7 +21,7 @@ huella: "23ea0719f0499dda"
 | Tipo de acto | Acuerdo |
 | Número | 113-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35757 (2021-10-28)\|La Gaceta 35757]] del 2021-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35757 (2021-10-28) - Subsecretaría de Estado de Caficultura +3\|La Gaceta 35757]] del 2021-10-28 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 106-2021, 113-2021 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-079-2018"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34819
 gaceta_fecha: "2018-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34819 (2018-12-13)|La Gaceta 34819]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34819 (2018-12-13) - Proyecto Especial Economía Naranja|La Gaceta 34819]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-079-2018; SECRETARÍA DE FINANZAS: Acuerdo número 819-A"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181213-34819/download"
@@ -21,7 +21,7 @@ huella: "47f32d1cdb3caa03"
 | Tipo de acto | Decreto |
 | Número | PCM-079-2018 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34819 (2018-12-13)\|La Gaceta 34819]] del 2018-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34819 (2018-12-13) - Proyecto Especial Economía Naranja\|La Gaceta 34819]] del 2018-12-13 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-079-2018; SECRETARÍA DE FINANZAS: Acuerdo número 819-A |
 

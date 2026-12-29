@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-024-2012"
 emisor: "Presidencia de la República"
 gaceta_numero: 32871
 gaceta_fecha: "2012-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32871 (2012-07-13)|La Gaceta 32871]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32871 (2012-07-13) - Contrato verificación del Fondo Vial +2|La Gaceta 32871]]"
 paginas: "A. 6 - 14"
 sumario: "Decretos Ejecutivos Nos.: PCM-024-2012 y PCM-025-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120713-32871/download"
@@ -21,7 +21,7 @@ huella: "2b94dcc271344149"
 | Tipo de acto | Decreto |
 | Número | PCM-024-2012 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32871 (2012-07-13)\|La Gaceta 32871]] del 2012-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32871 (2012-07-13) - Contrato verificación del Fondo Vial +2\|La Gaceta 32871]] del 2012-07-13 |
 | Páginas | A. 6 - 14 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-024-2012 y PCM-025-2012. |
 

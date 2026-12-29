@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 016-2012"
 emisor: "No consta en la fuente"
 gaceta_numero: 32730
 gaceta_fecha: "2012-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32730 (2012-01-25)|La Gaceta 32730]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32730 (2012-01-25) - Reglamento Ley de Seguridad Poblacional +2|La Gaceta 32730]]"
 paginas: "A. 9 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210125-32729/download"
@@ -21,7 +21,7 @@ huella: "f99d61da0ca85675"
 | Tipo de acto | Acuerdo |
 | Número | 016-2012 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32730 (2012-01-25)\|La Gaceta 32730]] del 2012-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32730 (2012-01-25) - Reglamento Ley de Seguridad Poblacional +2\|La Gaceta 32730]] del 2012-01-25 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

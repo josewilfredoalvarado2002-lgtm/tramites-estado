@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 249-2020"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36147
 gaceta_fecha: "2023-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36147 (2023-02-04)|La Gaceta 36147]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36147 (2023-02-04) - Personalidad jurídica agua San Andrés|La Gaceta 36147]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 249-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230204-36147/download"
@@ -21,7 +21,7 @@ huella: "ddf3e48705632d93"
 | Tipo de acto | Resolución |
 | Número | 249-2020 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36147 (2023-02-04)\|La Gaceta 36147]] del 2023-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36147 (2023-02-04) - Personalidad jurídica agua San Andrés\|La Gaceta 36147]] del 2023-02-04 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 249-2020 |
 

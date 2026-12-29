@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1807-SE-2017"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34535
 gaceta_fecha: "2018-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34535 (2018-01-06)|La Gaceta 34535]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34535 (2018-01-06) - Contratación por emergencia en Seguridad +2|La Gaceta 34535]]"
 paginas: "A. 18 - 20"
 sumario: "Acuerdos Nos. 1796-SE-2017, 1807-SE-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180106-34535/download"
@@ -21,7 +21,7 @@ huella: "c05ae470ca18278f"
 | Tipo de acto | Acuerdo |
 | Número | 1807-SE-2017 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34535 (2018-01-06)\|La Gaceta 34535]] del 2018-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34535 (2018-01-06) - Contratación por emergencia en Seguridad +2\|La Gaceta 34535]] del 2018-01-06 |
 | Páginas | A. 18 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1796-SE-2017, 1807-SE-2017 |
 

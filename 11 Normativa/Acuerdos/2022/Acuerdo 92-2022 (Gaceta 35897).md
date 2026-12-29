@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 92-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35897
 gaceta_fecha: "2022-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35897 (2022-04-12)|La Gaceta 35897]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35897 (2022-04-12) - Continuidad de nombramiento, SCITA +1|La Gaceta 35897]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo No. 92-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220412-35897/download"
@@ -21,7 +21,7 @@ huella: "bb05c81567bad738"
 | Tipo de acto | Acuerdo |
 | Número | 92-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35897 (2022-04-12)\|La Gaceta 35897]] del 2022-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35897 (2022-04-12) - Continuidad de nombramiento, SCITA +1\|La Gaceta 35897]] del 2022-04-12 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 92-2022 |
 

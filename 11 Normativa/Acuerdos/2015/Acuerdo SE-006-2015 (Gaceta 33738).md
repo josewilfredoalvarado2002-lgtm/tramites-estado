@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SE-006-2015"
 emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 33738
 gaceta_fecha: "2015-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33738 (2015-05-25)|La Gaceta 33738]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33738 (2015-05-25) - Contrata de aguas a vapor, Choloma +5|La Gaceta 33738]]"
 paginas: "A. 21 - 23"
 sumario: "Acuerdo No. SE-006-2015 A.21-22"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150525-33738/download"
@@ -21,7 +21,7 @@ huella: "79a399802e4b0b9d"
 | Tipo de acto | Acuerdo |
 | Número | SE-006-2015 |
 | Emisor | Instituto de Acceso a la Información Pública |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33738 (2015-05-25)\|La Gaceta 33738]] del 2015-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33738 (2015-05-25) - Contrata de aguas a vapor, Choloma +5\|La Gaceta 33738]] del 2015-05-25 |
 | Páginas | A. 21 - 23 |
 | Según el sumario de La Gaceta | Acuerdo No. SE-006-2015 A.21-22 |
 

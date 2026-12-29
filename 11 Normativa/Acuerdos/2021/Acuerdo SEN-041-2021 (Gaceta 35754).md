@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO SEN-041-2021"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35754
 gaceta_fecha: "2021-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35754 (2021-10-25)|La Gaceta 35754]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35754 (2021-10-25) - Reglamento Subsidio del Gas Licuado|La Gaceta 35754]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo SEN-041-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211025-35754/download"
@@ -21,7 +21,7 @@ huella: "2fc6dbdd42485130"
 | Tipo de acto | Acuerdo |
 | Número | SEN-041-2021 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35754 (2021-10-25)\|La Gaceta 35754]] del 2021-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35754 (2021-10-25) - Reglamento Subsidio del Gas Licuado\|La Gaceta 35754]] del 2021-10-25 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo SEN-041-2021 |
 

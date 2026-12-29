@@ -6,7 +6,7 @@ titulo: "DECRETO No. 69-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35724
 gaceta_fecha: "2021-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35724 (2021-09-21)|La Gaceta 35724]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35724 (2021-09-21) - Supervisión Anillo Periférico-La Vega +1|La Gaceta 35724]]"
 paginas: "A. 5 - 20"
 sumario: "Decreto No. 69-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210921-35724/download"
@@ -21,7 +21,7 @@ huella: "15c3c8191db280ee"
 | Tipo de acto | Decreto |
 | Número | 69-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35724 (2021-09-21)\|La Gaceta 35724]] del 2021-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35724 (2021-09-21) - Supervisión Anillo Periférico-La Vega +1\|La Gaceta 35724]] del 2021-09-21 |
 | Páginas | A. 5 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 69-2021 |
 

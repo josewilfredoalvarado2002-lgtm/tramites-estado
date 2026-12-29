@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-080-2018"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34842
 gaceta_fecha: "2019-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34842 (2019-01-11)|La Gaceta 34842]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34842 (2019-01-11) - Política Nacional de Cooperación +5|La Gaceta 34842]]"
 paginas: "A. 1 - 46"
 sumario: "Decretos Ejecutivos números PCM-080-2018 082-2018, 083-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190111-34842/download"
@@ -21,7 +21,7 @@ huella: "075c66b2c547139e"
 | Tipo de acto | Decreto |
 | Número | PCM-080-2018 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34842 (2019-01-11)\|La Gaceta 34842]] del 2019-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34842 (2019-01-11) - Política Nacional de Cooperación +5\|La Gaceta 34842]] del 2019-01-11 |
 | Páginas | A. 1 - 46 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-080-2018 082-2018, 083-2018 |
 

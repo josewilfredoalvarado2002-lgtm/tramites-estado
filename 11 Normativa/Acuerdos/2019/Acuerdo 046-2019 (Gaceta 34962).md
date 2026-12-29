@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 046-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34962
 gaceta_fecha: "2019-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34962 (2019-06-05)|La Gaceta 34962]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34962 (2019-06-05) - Unidad de Agricultura Familiar +6|La Gaceta 34962]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos. 045-2019, 046-2019, 047-2019, 062-2019, 064-2019, 065-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190605-34962/download"
@@ -21,7 +21,7 @@ huella: "bf601c6cbb9b4014"
 | Tipo de acto | Acuerdo |
 | Número | 046-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34962 (2019-06-05)\|La Gaceta 34962]] del 2019-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34962 (2019-06-05) - Unidad de Agricultura Familiar +6\|La Gaceta 34962]] del 2019-06-05 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 045-2019, 046-2019, 047-2019, 062-2019, 064-2019, 065-2019 |
 

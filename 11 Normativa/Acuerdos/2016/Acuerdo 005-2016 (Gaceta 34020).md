@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 005-2016"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 34020
 gaceta_fecha: "2016-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34020 (2016-04-29)|La Gaceta 34020]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34020 (2016-04-29) - Reforma Ley de Policía y Convivencia +3|La Gaceta 34020]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo No. 005-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160429-34020-2/download"
@@ -21,7 +21,7 @@ huella: "e6dd7f6f48bac02a"
 | Tipo de acto | Acuerdo |
 | Número | 005-2016 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34020 (2016-04-29)\|La Gaceta 34020]] del 2016-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34020 (2016-04-29) - Reforma Ley de Policía y Convivencia +3\|La Gaceta 34020]] del 2016-04-29 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 005-2016 |
 

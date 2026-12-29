@@ -6,7 +6,7 @@ titulo: "DECRETO No. 225-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33275
 gaceta_fecha: "2013-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33275 (2013-11-11)|La Gaceta 33275]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33275 (2013-11-11) - Contrato supervisión colonia San Francisco|La Gaceta 33275]]"
 paginas: "A. 1 - 12"
 sumario: "PODER LEGISLATIVO225-2013 Decreta: Aprobar en todas y cada una de sus partes LA MODIFICACIÓN No. 6AL CONTRATO DE SUPERVISIÓN DEL PROYECTO CONSTRUCCIÓN Y PAVIMENTACIÓN DE LAS CALLES DE ACCESO A LA COLONIA SAN FRANCISCO, EN LA CIUDAD DE TEGUCIGALPA, DEPARTAMENTO DE FRANCISCO MORAZÁN."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131111-33275/download"
@@ -21,7 +21,7 @@ huella: "61233baa3eb108b6"
 | Tipo de acto | Decreto |
 | Número | 225-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33275 (2013-11-11)\|La Gaceta 33275]] del 2013-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33275 (2013-11-11) - Contrato supervisión colonia San Francisco\|La Gaceta 33275]] del 2013-11-11 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO225-2013 Decreta: Aprobar en todas y cada una de sus partes LA MODIFICACIÓN No. 6AL CONTRATO DE SUPERVISIÓN DEL PROYECTO CONSTRUCCIÓN Y PAVIMENTACIÓN DE LAS CALLES DE ACCESO A LA COLONIA SAN FRANCISCO, EN LA CIUDAD DE TEGUCIGALPA, DEPARTAMENTO DE FRANCISCO MORAZÁN. |
 

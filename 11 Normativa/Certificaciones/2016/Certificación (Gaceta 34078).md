@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34078
 gaceta_fecha: "2016-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34078 (2016-07-06)|La Gaceta 34078]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34078 (2016-07-06) - Prórrogas de nombramientos y licencias +8|La Gaceta 34078]]"
 paginas: "A. 5 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160706-34078/download"
@@ -21,7 +21,7 @@ huella: "50501d5eccf588d5"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34078 (2016-07-06)\|La Gaceta 34078]] del 2016-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34078 (2016-07-06) - Prórrogas de nombramientos y licencias +8\|La Gaceta 34078]] del 2016-07-06 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

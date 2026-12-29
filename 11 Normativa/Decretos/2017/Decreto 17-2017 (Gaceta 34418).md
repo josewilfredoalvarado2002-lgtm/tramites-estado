@@ -6,7 +6,7 @@ titulo: "DECRETO No. 17-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34418
 gaceta_fecha: "2017-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34418 (2017-08-16)|La Gaceta 34418]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34418 (2017-08-16) - Contrato de minicentrales hidroeléctricas +1|La Gaceta 34418]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto No. 17-2017, SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdo 277-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170816-34418/download"
@@ -21,7 +21,7 @@ huella: "abfeaa732a0be028"
 | Tipo de acto | Decreto |
 | Número | 17-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34418 (2017-08-16)\|La Gaceta 34418]] del 2017-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34418 (2017-08-16) - Contrato de minicentrales hidroeléctricas +1\|La Gaceta 34418]] del 2017-08-16 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto No. 17-2017, SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdo 277-2017 |
 

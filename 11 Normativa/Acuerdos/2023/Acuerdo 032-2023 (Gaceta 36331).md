@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 032-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE SIT"
 gaceta_numero: 36331
 gaceta_fecha: "2023-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36331 (2023-09-11)|La Gaceta 36331]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36331 (2023-09-11) - Obra vial Ruta 159, Dulce Nombre|La Gaceta 36331]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 032-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230911-36331/download"
@@ -21,7 +21,7 @@ huella: "83627c53eb00a783"
 | Tipo de acto | Acuerdo |
 | Número | 032-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE SIT |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36331 (2023-09-11)\|La Gaceta 36331]] del 2023-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36331 (2023-09-11) - Obra vial Ruta 159, Dulce Nombre\|La Gaceta 36331]] del 2023-09-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 032-2023 |
 

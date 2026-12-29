@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-026-2019"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35080
 gaceta_fecha: "2019-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35080 (2019-10-24)|La Gaceta 35080]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35080 (2019-10-24) - Presupuesto de Escuela de Alta Gerencia +5|La Gaceta 35080]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo No. SEN-026-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191024-35080/download"
@@ -21,7 +21,7 @@ huella: "25e52ef893a91648"
 | Tipo de acto | Acuerdo |
 | Número | SEN-026-2019 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35080 (2019-10-24)\|La Gaceta 35080]] del 2019-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35080 (2019-10-24) - Presupuesto de Escuela de Alta Gerencia +5\|La Gaceta 35080]] del 2019-10-24 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-026-2019 |
 

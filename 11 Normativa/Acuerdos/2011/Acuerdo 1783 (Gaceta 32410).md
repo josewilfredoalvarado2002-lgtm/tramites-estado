@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 1783"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32410
 gaceta_fecha: "2011-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32410 (2011-01-07)|La Gaceta 32410]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32410 (2011-01-07) - Préstamo del BID +9|La Gaceta 32410]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 1558, 1782, 1783, 1784,1852."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110107-32410/download"
@@ -21,7 +21,7 @@ huella: "2ff02b8cf2abf541"
 | Tipo de acto | Acuerdo |
 | Número | 1783 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32410 (2011-01-07)\|La Gaceta 32410]] del 2011-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32410 (2011-01-07) - Préstamo del BID +9\|La Gaceta 32410]] del 2011-01-07 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1558, 1782, 1783, 1784,1852. |
 

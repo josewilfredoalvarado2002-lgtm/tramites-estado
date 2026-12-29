@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34959
 gaceta_fecha: "2019-06-01"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34959 (2019-06-01)|La Gaceta 34959]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34959 (2019-06-01) - Sistema de Administración de la Propiedad +1|La Gaceta 34959]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190601-34959/download"
@@ -21,7 +21,7 @@ huella: "de6300b42644f489"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34959 (2019-06-01)\|La Gaceta 34959]] del 2019-06-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34959 (2019-06-01) - Sistema de Administración de la Propiedad +1\|La Gaceta 34959]] del 2019-06-01 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

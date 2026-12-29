@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 006-2015"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 33761
 gaceta_fecha: "2015-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33761 (2015-06-20)|La Gaceta 33761]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33761 (2015-06-20) - Reglamento Interno de MiAmbiente +2|La Gaceta 33761]]"
 paginas: "A. 2 - 10"
 sumario: "Acuerdo Ejecutivo No. 006-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150620-33761/download"
@@ -21,7 +21,7 @@ huella: "94f2ecc8652f8237"
 | Tipo de acto | Acuerdo |
 | Número | 006-2015 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33761 (2015-06-20)\|La Gaceta 33761]] del 2015-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33761 (2015-06-20) - Reglamento Interno de MiAmbiente +2\|La Gaceta 33761]] del 2015-06-20 |
 | Páginas | A. 2 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 006-2015 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Tribunal Superior de Cuentas"
 gaceta_numero: 35053
 gaceta_fecha: "2019-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35053 (2019-09-19)|La Gaceta 35053]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35053 (2019-09-19) - Acuerdos del Tribunal Superior de Cuentas (2)|La Gaceta 35053]]"
 paginas: "A. 1"
 sumario: "Certificación del Acuerdo Administrativo No. 007/2018-TSC."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190919-35053/download"
@@ -21,7 +21,7 @@ huella: "6b48e9f0b90cede2"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Tribunal Superior de Cuentas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35053 (2019-09-19)\|La Gaceta 35053]] del 2019-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35053 (2019-09-19) - Acuerdos del Tribunal Superior de Cuentas (2)\|La Gaceta 35053]] del 2019-09-19 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo Administrativo No. 007/2018-TSC. |
 

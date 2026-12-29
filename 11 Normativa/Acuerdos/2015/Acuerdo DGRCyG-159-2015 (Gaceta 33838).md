@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DGRCyG-159/2015"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 33838
 gaceta_fecha: "2015-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33838 (2015-09-19)|La Gaceta 33838]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33838 (2015-09-19) - Reforma Reglamento Mercado de Divisas +1|La Gaceta 33838]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. DGRCyG-159/2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150919-33838/download"
@@ -21,7 +21,7 @@ huella: "8e55de02d8abe8e8"
 | Tipo de acto | Acuerdo |
 | Número | DGRCyG-159/2015 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33838 (2015-09-19)\|La Gaceta 33838]] del 2015-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33838 (2015-09-19) - Reforma Reglamento Mercado de Divisas +1\|La Gaceta 33838]] del 2015-09-19 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. DGRCyG-159/2015. |
 

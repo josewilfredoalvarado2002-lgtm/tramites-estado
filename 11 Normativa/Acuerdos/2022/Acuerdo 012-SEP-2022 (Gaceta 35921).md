@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 012-SEP-2022"
 emisor: "Presidencia"
 gaceta_numero: 35921
 gaceta_fecha: "2022-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12)|La Gaceta 35921]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12) - Estrategia Financiera Riesgo de Desastres +6|La Gaceta 35921]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo Ejecutivo número 012-SEP-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220512-35921/download"
@@ -21,7 +21,7 @@ huella: "75935aad78cd33d0"
 | Tipo de acto | Acuerdo |
 | Número | 012-SEP-2022 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12)\|La Gaceta 35921]] del 2022-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35921 (2022-05-12) - Estrategia Financiera Riesgo de Desastres +6\|La Gaceta 35921]] del 2022-05-12 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 012-SEP-2022 |
 

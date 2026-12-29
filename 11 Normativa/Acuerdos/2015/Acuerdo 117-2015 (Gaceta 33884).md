@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 117-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33884
 gaceta_fecha: "2015-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16)|La Gaceta 33884]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16) - Convenio de Montreal, transporte aéreo +3|La Gaceta 33884]]"
 paginas: "A. 11 - 13"
 sumario: "Acuerdo No. 117-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151116-33884-2/download"
@@ -21,7 +21,7 @@ huella: "b0a247430810c65a"
 | Tipo de acto | Acuerdo |
 | Número | 117-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16)\|La Gaceta 33884]] del 2015-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16) - Convenio de Montreal, transporte aéreo +3\|La Gaceta 33884]] del 2015-11-16 |
 | Páginas | A. 11 - 13 |
 | Según el sumario de La Gaceta | Acuerdo No. 117-2015. |
 

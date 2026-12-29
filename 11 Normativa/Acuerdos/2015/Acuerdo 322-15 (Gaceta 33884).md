@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 322-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33884
 gaceta_fecha: "2015-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16)|La Gaceta 33884]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16) - Convenio de Montreal, transporte aéreo +3|La Gaceta 33884]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdo No. 322-15"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151116-33884-2/download"
@@ -21,7 +21,7 @@ huella: "9a7ee9bf06096900"
 | Tipo de acto | Acuerdo |
 | Número | 322-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16)\|La Gaceta 33884]] del 2015-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33884 (2015-11-16) - Convenio de Montreal, transporte aéreo +3\|La Gaceta 33884]] del 2015-11-16 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 322-15 |
 

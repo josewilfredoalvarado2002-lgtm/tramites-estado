@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Universidad Nacional Autónoma de Honduras UNAH"
 gaceta_numero: 33987
 gaceta_fecha: "2016-03-17"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33987 (2016-03-17)|La Gaceta 33987]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33987 (2016-03-17) - Acuerdos del Consejo Universitario +13|La Gaceta 33987]]"
 paginas: "A. 14 - 15"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160317-33987/download"
@@ -21,7 +21,7 @@ huella: "7b9ff61b84c70f4c"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Universidad Nacional Autónoma de Honduras UNAH |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33987 (2016-03-17)\|La Gaceta 33987]] del 2016-03-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33987 (2016-03-17) - Acuerdos del Consejo Universitario +13\|La Gaceta 33987]] del 2016-03-17 |
 | Páginas | A. 14 - 15 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

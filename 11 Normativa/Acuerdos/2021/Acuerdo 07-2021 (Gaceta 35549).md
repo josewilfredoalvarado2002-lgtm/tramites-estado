@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación 790-2021, Acuerdo No. 07
 emisor: "CONSEJO NACIONAL ELECTORAL"
 gaceta_numero: 35549
 gaceta_fecha: "2021-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35549 (2021-03-20)|La Gaceta 35549]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35549 (2021-03-20) - Compras del CNE, Elecciones Primarias|La Gaceta 35549]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación 790-2021, Acuerdo No. 07-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210320-35549/download"
@@ -21,7 +21,7 @@ huella: "b5a395d6eebea2e1"
 | Tipo de acto | Acuerdo |
 | Número | 07-2021 |
 | Emisor | CONSEJO NACIONAL ELECTORAL |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35549 (2021-03-20)\|La Gaceta 35549]] del 2021-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35549 (2021-03-20) - Compras del CNE, Elecciones Primarias\|La Gaceta 35549]] del 2021-03-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación 790-2021, Acuerdo No. 07-2021 |
 

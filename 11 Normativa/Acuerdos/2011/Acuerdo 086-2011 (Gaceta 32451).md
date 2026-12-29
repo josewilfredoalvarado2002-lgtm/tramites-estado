@@ -6,7 +6,7 @@ titulo: "ACUERDO No 086-2011"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 32451
 gaceta_fecha: "2011-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32451 (2011-02-24)|La Gaceta 32451]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32451 (2011-02-24) - Contrato supervisión Comayagua-El Volcán +1|La Gaceta 32451]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. 086-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110224-32451/download"
@@ -21,7 +21,7 @@ huella: "f3f410c07f09a130"
 | Tipo de acto | Acuerdo |
 | Número | 086-2011 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32451 (2011-02-24)\|La Gaceta 32451]] del 2011-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32451 (2011-02-24) - Contrato supervisión Comayagua-El Volcán +1\|La Gaceta 32451]] del 2011-02-24 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 086-2011 |
 

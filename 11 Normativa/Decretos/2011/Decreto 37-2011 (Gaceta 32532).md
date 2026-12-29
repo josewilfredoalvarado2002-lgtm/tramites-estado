@@ -6,7 +6,7 @@ titulo: "DECRETO No. 37-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32532
 gaceta_fecha: "2011-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32532 (2011-06-03)|La Gaceta 32532]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32532 (2011-06-03) - Medalla y pensión a Roberto Sosa +3|La Gaceta 32532]]"
 paginas: "A. 4 - 5"
 sumario: "Decretos Nos.: 28-2011, 33-2011, 34-2011 y 37-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110603-32532/download"
@@ -21,7 +21,7 @@ huella: "64efbb2cc25dd856"
 | Tipo de acto | Decreto |
 | Número | 37-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32532 (2011-06-03)\|La Gaceta 32532]] del 2011-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32532 (2011-06-03) - Medalla y pensión a Roberto Sosa +3\|La Gaceta 32532]] del 2011-06-03 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos.: 28-2011, 33-2011, 34-2011 y 37-2011. |
 

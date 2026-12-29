@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-062-2011"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN"
 gaceta_numero: 32713
 gaceta_fecha: "2012-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32713 (2012-01-05)|La Gaceta 32713]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32713 (2012-01-05) - Dispensas de edictos matrimoniales (6)|La Gaceta 32713]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. GDO-078-2011, GDO-062-2011, GDO-061-2011, 261, 51, 52-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210105-32712/download"
@@ -21,7 +21,7 @@ huella: "3310ac115096f256"
 | Tipo de acto | Acuerdo |
 | Número | GDO-062-2011 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32713 (2012-01-05)\|La Gaceta 32713]] del 2012-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32713 (2012-01-05) - Dispensas de edictos matrimoniales (6)\|La Gaceta 32713]] del 2012-01-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. GDO-078-2011, GDO-062-2011, GDO-061-2011, 261, 51, 52-2011. |
 

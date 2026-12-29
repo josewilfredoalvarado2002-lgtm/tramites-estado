@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-080-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35351
 gaceta_fecha: "2020-08-23"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35351 (2020-08-23)|La Gaceta 35351]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35351 (2020-08-23) - Reforma Decreto PCM-071-2020, INVEST-H +1|La Gaceta 35351]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Ejecutivos números PCM-080-2020,PCM-082-2020."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200823-35351/download"
@@ -21,7 +21,7 @@ huella: "602f603f3945260e"
 | Tipo de acto | Decreto |
 | Número | PCM-080-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35351 (2020-08-23)\|La Gaceta 35351]] del 2020-08-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35351 (2020-08-23) - Reforma Decreto PCM-071-2020, INVEST-H +1\|La Gaceta 35351]] del 2020-08-23 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-080-2020,PCM-082-2020. |
 

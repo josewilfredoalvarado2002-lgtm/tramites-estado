@@ -6,7 +6,7 @@ titulo: "DECRETO No. 97-2013"
 emisor: "No consta en la fuente"
 gaceta_numero: 33188
 gaceta_fecha: "2013-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33188 (2013-07-29)|La Gaceta 33188]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33188 (2013-07-29) - Reglamento de Caja Chica de la CONDEPAH +2|La Gaceta 33188]]"
 paginas: "A. 1 - 5"
 sumario: "´PODER LEGISLATIVO: Decreto No.: 97-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130729-33188/download"
@@ -21,7 +21,7 @@ huella: "e7801544d7ea3d6d"
 | Tipo de acto | Decreto |
 | Número | 97-2013 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33188 (2013-07-29)\|La Gaceta 33188]] del 2013-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33188 (2013-07-29) - Reglamento de Caja Chica de la CONDEPAH +2\|La Gaceta 33188]] del 2013-07-29 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | ´PODER LEGISLATIVO: Decreto No.: 97-2013. |
 

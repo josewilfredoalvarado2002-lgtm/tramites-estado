@@ -6,7 +6,7 @@ titulo: "DECRETO No. 153-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35841
 gaceta_fecha: "2022-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35841 (2022-02-05)|La Gaceta 35841]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35841 (2022-02-05) - Amnistía Vehicular +4|La Gaceta 35841]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 153-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220205-35841/download"
@@ -21,7 +21,7 @@ huella: "f2b87e15294c7804"
 | Tipo de acto | Decreto |
 | Número | 153-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35841 (2022-02-05)\|La Gaceta 35841]] del 2022-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35841 (2022-02-05) - Amnistía Vehicular +4\|La Gaceta 35841]] del 2022-02-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 153-2021 |
 

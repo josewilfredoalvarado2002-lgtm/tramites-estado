@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 129-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36283
 gaceta_fecha: "2023-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36283 (2023-07-17)|La Gaceta 36283]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36283 (2023-07-17) - Nombramientos y cancelaciones (4)|La Gaceta 36283]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 129-2023, 136-2023, 139-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230717-36283/download"
@@ -21,7 +21,7 @@ huella: "17a0a83a39aacac6"
 | Tipo de acto | Acuerdo |
 | Número | 129-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36283 (2023-07-17)\|La Gaceta 36283]] del 2023-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36283 (2023-07-17) - Nombramientos y cancelaciones (4)\|La Gaceta 36283]] del 2023-07-17 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 129-2023, 136-2023, 139-2023 |
 

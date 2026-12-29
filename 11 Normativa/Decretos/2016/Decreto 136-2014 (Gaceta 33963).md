@@ -6,7 +6,7 @@ titulo: "DECRETO No. 136-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33963
 gaceta_fecha: "2016-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33963 (2016-02-18)|La Gaceta 33963]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33963 (2016-02-18) - Contrato de energía Río Quilio 1 +2|La Gaceta 33963]]"
 paginas: "A. 17 - 24"
 sumario: "Decreto No. 136-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160218-33963/download"
@@ -21,7 +21,7 @@ huella: "6a17c287bd2fc879"
 | Tipo de acto | Decreto |
 | Número | 136-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33963 (2016-02-18)\|La Gaceta 33963]] del 2016-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33963 (2016-02-18) - Contrato de energía Río Quilio 1 +2\|La Gaceta 33963]] del 2016-02-18 |
 | Páginas | A. 17 - 24 |
 | Según el sumario de La Gaceta | Decreto No. 136-2014 |
 

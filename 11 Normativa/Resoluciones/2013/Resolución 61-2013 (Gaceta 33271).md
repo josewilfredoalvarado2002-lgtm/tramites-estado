@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación (Resolución No. 61-2013
 emisor: "SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR YPOBLACIÓN"
 gaceta_numero: 33271
 gaceta_fecha: "2013-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33271 (2013-11-06)|La Gaceta 33271]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33271 (2013-11-06) - Personalidad jurídica agua Morocelí|La Gaceta 33271]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación (Resolución No. 61-2013)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131106-33271/download"
@@ -21,7 +21,7 @@ huella: "0e374e2f864f2660"
 | Tipo de acto | Resolución |
 | Número | 61-2013 |
 | Emisor | SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR YPOBLACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33271 (2013-11-06)\|La Gaceta 33271]] del 2013-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33271 (2013-11-06) - Personalidad jurídica agua Morocelí\|La Gaceta 33271]] del 2013-11-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación (Resolución No. 61-2013) |
 

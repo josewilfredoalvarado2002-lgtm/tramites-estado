@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR-014-2023"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36132
 gaceta_fecha: "2023-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36132 (2023-01-18)|La Gaceta 36132]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36132 (2023-01-18) - Derogación Régimen de la Carrera SAR +1|La Gaceta 36132]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos SAR No. 544-2022, No. SAR-014-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230118-36132/download"
@@ -21,7 +21,7 @@ huella: "7d6240a163d860b5"
 | Tipo de acto | Acuerdo |
 | Número | SAR-014-2023 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36132 (2023-01-18)\|La Gaceta 36132]] del 2023-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36132 (2023-01-18) - Derogación Régimen de la Carrera SAR +1\|La Gaceta 36132]] del 2023-01-18 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos SAR No. 544-2022, No. SAR-014-2023 |
 

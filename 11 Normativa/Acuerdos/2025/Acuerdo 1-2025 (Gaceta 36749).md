@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 1-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36749
 gaceta_fecha: "2025-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36749 (2025-01-25)|La Gaceta 36749]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36749 (2025-01-25) - Zona de Protección, Región de Occidente +8|La Gaceta 36749]]"
 paginas: "A. 48"
 sumario: "Acuerdo Ejecutivo No. 1-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250125-36749/download"
@@ -21,7 +21,7 @@ huella: "4b2674ae6a49cfd9"
 | Tipo de acto | Acuerdo |
 | Número | 1-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36749 (2025-01-25)\|La Gaceta 36749]] del 2025-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36749 (2025-01-25) - Zona de Protección, Región de Occidente +8\|La Gaceta 36749]] del 2025-01-25 |
 | Páginas | A. 48 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 1-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 08-2013"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 33062
 gaceta_fecha: "2013-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27)|La Gaceta 33062]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27) - Reforma Ley Constitutiva Fuerzas Armadas +10|La Gaceta 33062]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 08-2013 y No. 09-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130227-33062/download"
@@ -21,7 +21,7 @@ huella: "0f196c898ed7b69f"
 | Tipo de acto | Acuerdo |
 | Número | 08-2013 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27)\|La Gaceta 33062]] del 2013-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33062 (2013-02-27) - Reforma Ley Constitutiva Fuerzas Armadas +10\|La Gaceta 33062]] del 2013-02-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 08-2013 y No. 09-2013. |
 

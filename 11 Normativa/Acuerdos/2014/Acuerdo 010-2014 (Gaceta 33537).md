@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 010-2014"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 33537
 gaceta_fecha: "2014-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33537 (2014-09-22)|La Gaceta 33537]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33537 (2014-09-22) - Comité Técnico del Fondo de Seguridad +3|La Gaceta 33537]]"
 paginas: "A. 6 - 8"
 sumario: "Decreto Ejecutivo Número 001-A-2014.Decreto Ejecutivo Número PCM-56-2014.SECRETARÍA DE EDUCACIÓN: Acuerdo Ministerial No. 1478-SE-2014.SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo Ejecutivo No. 010-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140922-33537/download"
@@ -21,7 +21,7 @@ huella: "8e1744bfc26b4946"
 | Tipo de acto | Acuerdo |
 | Número | 010-2014 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33537 (2014-09-22)\|La Gaceta 33537]] del 2014-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33537 (2014-09-22) - Comité Técnico del Fondo de Seguridad +3\|La Gaceta 33537]] del 2014-09-22 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 001-A-2014.Decreto Ejecutivo Número PCM-56-2014.SECRETARÍA DE EDUCACIÓN: Acuerdo Ministerial No. 1478-SE-2014.SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo Ejecutivo No. 010-2014 |
 

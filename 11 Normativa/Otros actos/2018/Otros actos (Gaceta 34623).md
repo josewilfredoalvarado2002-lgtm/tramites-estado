@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo número: 427, 429"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34623
 gaceta_fecha: "2018-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34623 (2018-04-24)|La Gaceta 34623]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34623 (2018-04-24) - Delegación en Subsecretario de Finanzas|La Gaceta 34623]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número: 427, 429"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180424-34623/download"
@@ -21,7 +21,7 @@ huella: "124740f614565dac"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34623 (2018-04-24)\|La Gaceta 34623]] del 2018-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34623 (2018-04-24) - Delegación en Subsecretario de Finanzas\|La Gaceta 34623]] del 2018-04-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número: 427, 429 |
 

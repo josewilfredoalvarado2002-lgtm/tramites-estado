@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 245-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37004
 gaceta_fecha: "2025-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37004 (2025-11-27)|La Gaceta 37004]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37004 (2025-11-27) - Reforma Reglamento Responsabilidad Fiscal +1|La Gaceta 37004]]"
 paginas: "A. 4 - 40"
 sumario: "Acuerdo No. 245-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251127-37004/download"
@@ -21,7 +21,7 @@ huella: "ef6dbec03dffbbb2"
 | Tipo de acto | Acuerdo |
 | Número | 245-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37004 (2025-11-27)\|La Gaceta 37004]] del 2025-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37004 (2025-11-27) - Reforma Reglamento Responsabilidad Fiscal +1\|La Gaceta 37004]] del 2025-11-27 |
 | Páginas | A. 4 - 40 |
 | Según el sumario de La Gaceta | Acuerdo No. 245-2025 |
 

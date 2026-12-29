@@ -6,7 +6,7 @@ titulo: "DECRETO No. 1"
 emisor: "FEDERACIÓN NACIONAL AUTONÓMA DE FÚTBOL DE HONDURAS(FENAFUTH)"
 gaceta_numero: 34614
 gaceta_fecha: "2018-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34614 (2018-04-12)|La Gaceta 34614]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34614 (2018-04-12) - Gastos de representación 2018 +1|La Gaceta 34614]]"
 paginas: "A. 1 - 27"
 sumario: "Decreto No. 1"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180412-34614/download"
@@ -21,7 +21,7 @@ huella: "e81a074e0e3456bd"
 | Tipo de acto | Decreto |
 | Número | 1 |
 | Emisor | FEDERACIÓN NACIONAL AUTONÓMA DE FÚTBOL DE HONDURAS(FENAFUTH) |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34614 (2018-04-12)\|La Gaceta 34614]] del 2018-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34614 (2018-04-12) - Gastos de representación 2018 +1\|La Gaceta 34614]] del 2018-04-12 |
 | Páginas | A. 1 - 27 |
 | Según el sumario de La Gaceta | Decreto No. 1 |
 

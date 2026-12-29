@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 36226
 gaceta_fecha: "2023-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36226 (2023-05-12)|La Gaceta 36226]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36226 (2023-05-12) - Zona de Protección, Microcuenca El Aguadero +2|La Gaceta 36226]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230512-36226/download"
@@ -21,7 +21,7 @@ huella: "642fc423f21d5834"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36226 (2023-05-12)\|La Gaceta 36226]] del 2023-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36226 (2023-05-12) - Zona de Protección, Microcuenca El Aguadero +2\|La Gaceta 36226]] del 2023-05-12 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

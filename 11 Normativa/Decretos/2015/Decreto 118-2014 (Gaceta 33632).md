@@ -6,7 +6,7 @@ titulo: "DECRETO No. 118-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33632
 gaceta_fecha: "2015-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33632 (2015-01-15)|La Gaceta 33632]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33632 (2015-01-15) - Contrato de energía Generadores Solares|La Gaceta 33632]]"
 paginas: "A. 1 - 68"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150115-33632/download"
@@ -21,7 +21,7 @@ huella: "246a9193d76f26b6"
 | Tipo de acto | Decreto |
 | Número | 118-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33632 (2015-01-15)\|La Gaceta 33632]] del 2015-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33632 (2015-01-15) - Contrato de energía Generadores Solares\|La Gaceta 33632]] del 2015-01-15 |
 | Páginas | A. 1 - 68 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

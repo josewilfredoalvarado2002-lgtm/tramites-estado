@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 037-2015"
 emisor: "Presidencia"
 gaceta_numero: 33900
 gaceta_fecha: "2015-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33900 (2015-12-04)|La Gaceta 33900]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33900 (2015-12-04) - Intervención del SENASA +2|La Gaceta 33900]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo Ejecutivo No. 037-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151204-33900/download"
@@ -21,7 +21,7 @@ huella: "02a67bd6ff7b7c4d"
 | Tipo de acto | Acuerdo |
 | Número | 037-2015 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33900 (2015-12-04)\|La Gaceta 33900]] del 2015-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33900 (2015-12-04) - Intervención del SENASA +2\|La Gaceta 33900]] del 2015-12-04 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 037-2015. |
 

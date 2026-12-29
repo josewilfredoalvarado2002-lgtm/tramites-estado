@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-050-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34096
 gaceta_fecha: "2016-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34096 (2016-07-27)|La Gaceta 34096]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34096 (2016-07-27) - Reforma Ley Alianza Público-Privada +4|La Gaceta 34096]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-050-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160727-34096/download"
@@ -21,7 +21,7 @@ huella: "0aea7989e1e4c4d4"
 | Tipo de acto | Decreto |
 | Número | PCM-050-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34096 (2016-07-27)\|La Gaceta 34096]] del 2016-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34096 (2016-07-27) - Reforma Ley Alianza Público-Privada +4\|La Gaceta 34096]] del 2016-07-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-050-2016 |
 

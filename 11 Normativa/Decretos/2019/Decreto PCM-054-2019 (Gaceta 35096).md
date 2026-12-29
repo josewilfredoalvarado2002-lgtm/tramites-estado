@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-054-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35096
 gaceta_fecha: "2019-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12)|La Gaceta 35096]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12) - Política Pública de Educación Inclusiva +4|La Gaceta 35096]]"
 paginas: "A. 2 - 7"
 sumario: "Decreto Ejecutivo número PCM-054-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191112-35096/download"
@@ -21,7 +21,7 @@ huella: "f1b212b6c1895981"
 | Tipo de acto | Decreto |
 | Número | PCM-054-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12)\|La Gaceta 35096]] del 2019-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12) - Política Pública de Educación Inclusiva +4\|La Gaceta 35096]] del 2019-11-12 |
 | Páginas | A. 2 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-054-2019 |
 

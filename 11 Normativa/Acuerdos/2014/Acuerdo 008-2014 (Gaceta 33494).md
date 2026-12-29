@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 008-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33494
 gaceta_fecha: "2014-08-01"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33494 (2014-08-01)|La Gaceta 33494]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33494 (2014-08-01) - Reglamento del CONASIN +1|La Gaceta 33494]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ejecutivo Número 008-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140801-33494/download"
@@ -21,7 +21,7 @@ huella: "4d50d80297a9b3e4"
 | Tipo de acto | Acuerdo |
 | Número | 008-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33494 (2014-08-01)\|La Gaceta 33494]] del 2014-08-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33494 (2014-08-01) - Reglamento del CONASIN +1\|La Gaceta 33494]] del 2014-08-01 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 008-2014 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 10-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34376
 gaceta_fecha: "2017-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34376 (2017-06-28)|La Gaceta 34376]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34376 (2017-06-28) - Reforma Código Procesal Penal +2|La Gaceta 34376]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos. 10-2017 y 32-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170628-34376/download"
@@ -21,7 +21,7 @@ huella: "d1c6cef82d18e20c"
 | Tipo de acto | Decreto |
 | Número | 10-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34376 (2017-06-28)\|La Gaceta 34376]] del 2017-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34376 (2017-06-28) - Reforma Código Procesal Penal +2\|La Gaceta 34376]] del 2017-06-28 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 10-2017 y 32-2017 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 170-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35157
 gaceta_fecha: "2020-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35157 (2020-01-25)|La Gaceta 35157]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35157 (2020-01-25) - Reforma Código Tributario, artículo 70 +6|La Gaceta 35157]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 170-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200125-35157/download"
@@ -21,7 +21,7 @@ huella: "679cbf2a99996f80"
 | Tipo de acto | Decreto |
 | Número | 170-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35157 (2020-01-25)\|La Gaceta 35157]] del 2020-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35157 (2020-01-25) - Reforma Código Tributario, artículo 70 +6\|La Gaceta 35157]] del 2020-01-25 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 170-2019 |
 

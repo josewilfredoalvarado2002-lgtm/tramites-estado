@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 756-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37322
 gaceta_fecha: "2026-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37322 (2026-12-16)|La Gaceta 37322]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37322 (2026-12-16) - Reglamento Comprador Público Certificado +3|La Gaceta 37322]]"
 paginas: "A. 7 - 17"
 sumario: "Acuerdo No. 756-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261216-37322/download"
@@ -21,7 +21,7 @@ huella: "eca48bf689f74b92"
 | Tipo de acto | Acuerdo |
 | Número | 756-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37322 (2026-12-16)\|La Gaceta 37322]] del 2026-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37322 (2026-12-16) - Reglamento Comprador Público Certificado +3\|La Gaceta 37322]] del 2026-12-16 |
 | Páginas | A. 7 - 17 |
 | Según el sumario de La Gaceta | Acuerdo No. 756-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 791-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35776
 gaceta_fecha: "2021-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35776 (2021-11-19)|La Gaceta 35776]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35776 (2021-11-19) - Vigencia de la Tarjeta de Identidad +2|La Gaceta 35776]]"
 paginas: "A. 19 - 26"
 sumario: "Acuerdo número 791-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211119-35776/download"
@@ -21,7 +21,7 @@ huella: "c454ab5f151ca412"
 | Tipo de acto | Acuerdo |
 | Número | 791-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35776 (2021-11-19)\|La Gaceta 35776]] del 2021-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35776 (2021-11-19) - Vigencia de la Tarjeta de Identidad +2\|La Gaceta 35776]] del 2021-11-19 |
 | Páginas | A. 19 - 26 |
 | Según el sumario de La Gaceta | Acuerdo número 791-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-596-2020"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35459
 gaceta_fecha: "2020-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35459 (2020-12-14)|La Gaceta 35459]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35459 (2020-12-14) - Reforma Decreto 100-2017 +2|La Gaceta 35459]]"
 paginas: "A. 56"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201214-35459/download"
@@ -21,7 +21,7 @@ huella: "f7c5d1f77aac7682"
 | Tipo de acto | Acuerdo |
 | Número | STSS-596-2020 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35459 (2020-12-14)\|La Gaceta 35459]] del 2020-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35459 (2020-12-14) - Reforma Decreto 100-2017 +2\|La Gaceta 35459]] del 2020-12-14 |
 | Páginas | A. 56 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

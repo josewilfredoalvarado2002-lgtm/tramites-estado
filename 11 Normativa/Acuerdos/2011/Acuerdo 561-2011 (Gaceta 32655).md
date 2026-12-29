@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 561-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32655
 gaceta_fecha: "2011-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32655 (2011-10-29)|La Gaceta 32655]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32655 (2011-10-29) - Precios de los combustibles +5|La Gaceta 32655]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 561-2011, 696-2011, 562- 2011, 690-2011, 693-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111029-32655/download"
@@ -21,7 +21,7 @@ huella: "d50fb284387f4845"
 | Tipo de acto | Acuerdo |
 | Número | 561-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32655 (2011-10-29)\|La Gaceta 32655]] del 2011-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32655 (2011-10-29) - Precios de los combustibles +5\|La Gaceta 32655]] del 2011-10-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 561-2011, 696-2011, 562- 2011, 690-2011, 693-2011. |
 

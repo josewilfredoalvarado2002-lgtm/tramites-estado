@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 148-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36283
 gaceta_fecha: "2023-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36283 (2023-07-17)|La Gaceta 36283]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36283 (2023-07-17) - Nombramientos y cancelaciones (4)|La Gaceta 36283]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo No. 148-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230717-36283/download"
@@ -21,7 +21,7 @@ huella: "9fceed009c5fac0b"
 | Tipo de acto | Acuerdo |
 | Número | 148-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36283 (2023-07-17)\|La Gaceta 36283]] del 2023-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36283 (2023-07-17) - Nombramientos y cancelaciones (4)\|La Gaceta 36283]] del 2023-07-17 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 148-2023 |
 

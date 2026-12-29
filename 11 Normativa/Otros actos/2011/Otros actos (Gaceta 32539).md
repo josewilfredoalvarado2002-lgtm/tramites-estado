@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Nos.: G.D.F.M. -27-2010,G.D.F.
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓNY JUSTICIA"
 gaceta_numero: 32539
 gaceta_fecha: "2011-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32539 (2011-06-11)|La Gaceta 32539]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32539 (2011-06-11) - Dispensas de edictos matrimoniales|La Gaceta 32539]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos.: G.D.F.M. -27-2010,G.D.F.M. -28-2010, G.D.F.M. -29-2010,G.D.F.M. -30-2010 y G.D.F.M. -31-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110611-32539/download"
@@ -21,7 +21,7 @@ huella: "2be3f4a23d5f2b46"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓNY JUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32539 (2011-06-11)\|La Gaceta 32539]] del 2011-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32539 (2011-06-11) - Dispensas de edictos matrimoniales\|La Gaceta 32539]] del 2011-06-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: G.D.F.M. -27-2010,G.D.F.M. -28-2010, G.D.F.M. -29-2010,G.D.F.M. -30-2010 y G.D.F.M. -31-2010. |
 

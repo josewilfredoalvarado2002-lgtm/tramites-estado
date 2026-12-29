@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 540-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 36123
 gaceta_fecha: "2023-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36123 (2023-01-07)|La Gaceta 36123]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36123 (2023-01-07) - Día Nacional contra la Psoriasis +2|La Gaceta 36123]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo Ejecutivo No. 333-2022, Decreto Ejecutivo Número PCM 02-2023 PODER LEGISLATIVO: Decreto No. 115-2022; SECRETARÍA DE FINANZAS: Acuerdo Número 540-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230107-36123-2/download"
@@ -21,7 +21,7 @@ huella: "adae3f1568f3537a"
 | Tipo de acto | Acuerdo |
 | Número | 540-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36123 (2023-01-07)\|La Gaceta 36123]] del 2023-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36123 (2023-01-07) - Día Nacional contra la Psoriasis +2\|La Gaceta 36123]] del 2023-01-07 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 333-2022, Decreto Ejecutivo Número PCM 02-2023 PODER LEGISLATIVO: Decreto No. 115-2022; SECRETARÍA DE FINANZAS: Acuerdo Número 540-2022 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 39-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36851
 gaceta_fecha: "2025-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36851 (2025-05-30)|La Gaceta 36851]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36851 (2025-05-30) - Quinientos años de Trujillo +1|La Gaceta 36851]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 39-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250530-36851/download"
@@ -21,7 +21,7 @@ huella: "a1b9e170575c2d51"
 | Tipo de acto | Decreto |
 | Número | 39-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36851 (2025-05-30)\|La Gaceta 36851]] del 2025-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36851 (2025-05-30) - Quinientos años de Trujillo +1\|La Gaceta 36851]] del 2025-05-30 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 39-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 67-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32458
 gaceta_fecha: "2011-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32458 (2011-03-04)|La Gaceta 32458]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32458 (2011-03-04) - Contrato de energía proyecto Morja +1|La Gaceta 32458]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 67-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110304-32458-2/download"
@@ -21,7 +21,7 @@ huella: "4b4e395d75c1a7d0"
 | Tipo de acto | Decreto |
 | Número | 67-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32458 (2011-03-04)\|La Gaceta 32458]] del 2011-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32458 (2011-03-04) - Contrato de energía proyecto Morja +1\|La Gaceta 32458]] del 2011-03-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 67-2010. |
 

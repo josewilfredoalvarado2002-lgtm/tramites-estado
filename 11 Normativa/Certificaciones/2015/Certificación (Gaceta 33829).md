@@ -6,7 +6,7 @@ titulo: "CERTIFICACION"
 emisor: "No consta en la fuente"
 gaceta_numero: 33829
 gaceta_fecha: "2015-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33829 (2015-09-08)|La Gaceta 33829]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33829 (2015-09-08) - Prórroga de registro de armas +1|La Gaceta 33829]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150908-33829/download"
@@ -21,7 +21,7 @@ huella: "bdd2b7cb55a57a9a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33829 (2015-09-08)\|La Gaceta 33829]] del 2015-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33829 (2015-09-08) - Prórroga de registro de armas +1\|La Gaceta 33829]] del 2015-09-08 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

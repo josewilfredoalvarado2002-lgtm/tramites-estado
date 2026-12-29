@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 042-2012"
 emisor: "INSTITUTO NACIONAL DE CONS E RVA C I Ó N Y D E S A R R O L L O FORESTAL, ÁREAS PRTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 32936
 gaceta_fecha: "2012-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28)|La Gaceta 32936]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28) - Suspensión Ley Carrera Adm. Municipal +2|La Gaceta 32936]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 042-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120928-32936/download"
@@ -21,7 +21,7 @@ huella: "86a1d90cb29a57e0"
 | Tipo de acto | Acuerdo |
 | Número | 042-2012 |
 | Emisor | INSTITUTO NACIONAL DE CONS E RVA C I Ó N Y D E S A R R O L L O FORESTAL, ÁREAS PRTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28)\|La Gaceta 32936]] del 2012-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28) - Suspensión Ley Carrera Adm. Municipal +2\|La Gaceta 32936]] del 2012-09-28 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 042-2012 |
 

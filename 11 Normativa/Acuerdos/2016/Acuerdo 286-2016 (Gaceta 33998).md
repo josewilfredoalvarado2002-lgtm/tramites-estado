@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 286-2016"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33998
 gaceta_fecha: "2016-04-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33998 (2016-04-02)|La Gaceta 33998]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33998 (2016-04-02) - Convenio de compra de maíz blanco +4|La Gaceta 33998]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdos Nos. 1956-2015, 01-2016, 04-2016 54-2016, 286-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160402-33998/download"
@@ -21,7 +21,7 @@ huella: "369d9567b39f016a"
 | Tipo de acto | Acuerdo |
 | Número | 286-2016 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33998 (2016-04-02)\|La Gaceta 33998]] del 2016-04-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33998 (2016-04-02) - Convenio de compra de maíz blanco +4\|La Gaceta 33998]] del 2016-04-02 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1956-2015, 01-2016, 04-2016 54-2016, 286-2016 |
 

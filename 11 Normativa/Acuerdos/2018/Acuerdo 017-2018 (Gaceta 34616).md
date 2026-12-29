@@ -6,7 +6,7 @@ titulo: "ACUERDO-017-2018"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34616
 gaceta_fecha: "2018-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34616 (2018-04-16)|La Gaceta 34616]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34616 (2018-04-16) - Normativa de aprovechamiento de resina +1|La Gaceta 34616]]"
 paginas: "A. 5 - 12"
 sumario: "Acuerdo-040-2017, 017-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180416-34616/download"
@@ -21,7 +21,7 @@ huella: "4c30c85aa350a4fa"
 | Tipo de acto | Acuerdo |
 | Número | 017-2018 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34616 (2018-04-16)\|La Gaceta 34616]] del 2018-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34616 (2018-04-16) - Normativa de aprovechamiento de resina +1\|La Gaceta 34616]] del 2018-04-16 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Acuerdo-040-2017, 017-2018 |
 

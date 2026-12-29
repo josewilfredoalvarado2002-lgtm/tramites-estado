@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 035-A-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32757
 gaceta_fecha: "2012-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32757 (2012-02-25)|La Gaceta 32757]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32757 (2012-02-25) - Contrato de auditoría de préstamo BID +4|La Gaceta 32757]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdos Ejecutivos Nos.: 007-2012, 035- A-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120225-32758/download"
@@ -21,7 +21,7 @@ huella: "beec1fe385b734c0"
 | Tipo de acto | Acuerdo |
 | Número | 035-A-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32757 (2012-02-25)\|La Gaceta 32757]] del 2012-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32757 (2012-02-25) - Contrato de auditoría de préstamo BID +4\|La Gaceta 32757]] del 2012-02-25 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 007-2012, 035- A-2011. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. SAG 133-2023"
 emisor: "No consta en la fuente"
 gaceta_numero: 36320
 gaceta_fecha: "2023-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36320 (2023-08-29)|La Gaceta 36320]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36320 (2023-08-29) - Plan de Manejo de Pesquería de Caracol +1|La Gaceta 36320]]"
 paginas: "A. 1 - 13"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230829-36320/download"
@@ -21,7 +21,7 @@ huella: "20aa917021ffabba"
 | Tipo de acto | Acuerdo |
 | Número | SAG-133-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36320 (2023-08-29)\|La Gaceta 36320]] del 2023-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36320 (2023-08-29) - Plan de Manejo de Pesquería de Caracol +1\|La Gaceta 36320]] del 2023-08-29 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SEDH-001-2025"
 emisor: "Secretaría de Estado en el Despacho de Derechos Humanos"
 gaceta_numero: 36961
 gaceta_fecha: "2025-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36961 (2025-10-08)|La Gaceta 36961]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36961 (2025-10-08) - Obra vial Las Delicias-El Bijagual +2|La Gaceta 36961]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251008-36961/download"
@@ -21,7 +21,7 @@ huella: "d330812454818af5"
 | Tipo de acto | Acuerdo |
 | Número | SEDH-001-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36961 (2025-10-08)\|La Gaceta 36961]] del 2025-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36961 (2025-10-08) - Obra vial Las Delicias-El Bijagual +2\|La Gaceta 36961]] del 2025-10-08 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

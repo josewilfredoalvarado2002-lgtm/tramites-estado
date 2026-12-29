@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 469-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 36058
 gaceta_fecha: "2022-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24)|La Gaceta 36058]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24) - Subsidio al combustible diésel +5|La Gaceta 36058]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo número 469-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221024-36058/download"
@@ -21,7 +21,7 @@ huella: "55bf258f87fd0226"
 | Tipo de acto | Acuerdo |
 | Número | 469-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24)\|La Gaceta 36058]] del 2022-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24) - Subsidio al combustible diésel +5\|La Gaceta 36058]] del 2022-10-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo número 469-2022 |
 

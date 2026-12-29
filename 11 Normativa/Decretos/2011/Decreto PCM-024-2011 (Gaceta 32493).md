@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-024-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32493
 gaceta_fecha: "2011-04-15"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32493 (2011-04-15)|La Gaceta 32493]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32493 (2011-04-15) - Reforma Reglamento de la ONCAE +1|La Gaceta 32493]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo Número: 011-2011 y Decreto Ejecutivo Número PCM-024-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110415-32493/download"
@@ -21,7 +21,7 @@ huella: "6a272554965d703c"
 | Tipo de acto | Decreto |
 | Número | PCM-024-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32493 (2011-04-15)\|La Gaceta 32493]] del 2011-04-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32493 (2011-04-15) - Reforma Reglamento de la ONCAE +1\|La Gaceta 32493]] del 2011-04-15 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número: 011-2011 y Decreto Ejecutivo Número PCM-024-2011. |
 

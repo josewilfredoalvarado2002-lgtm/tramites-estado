@@ -6,7 +6,7 @@ titulo: "DECRETO No. 208-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33270
 gaceta_fecha: "2013-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33270 (2013-11-05)|La Gaceta 33270]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33270 (2013-11-05) - Préstamo a la Municipalidad de Tocoa +1|La Gaceta 33270]]"
 paginas: "A. 3 - 4"
 sumario: "208-2013 Decreta: Declarar el año 2014, “AÑO DEL PRIMER CENTENARIO DE LA MUERTE DEL HISTORIADOR HONDUREÑO ANTONIO RAMÓN VALLEJO BUSTILLO”,fallecido en la ciudad de Tegucigalpa, el día 18 de enero de 1914."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131105-33270/download"
@@ -21,7 +21,7 @@ huella: "791c0e73bd00b930"
 | Tipo de acto | Decreto |
 | Número | 208-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33270 (2013-11-05)\|La Gaceta 33270]] del 2013-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33270 (2013-11-05) - Préstamo a la Municipalidad de Tocoa +1\|La Gaceta 33270]] del 2013-11-05 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | 208-2013 Decreta: Declarar el año 2014, “AÑO DEL PRIMER CENTENARIO DE LA MUERTE DEL HISTORIADOR HONDUREÑO ANTONIO RAMÓN VALLEJO BUSTILLO”,fallecido en la ciudad de Tegucigalpa, el día 18 de enero de 1914. |
 

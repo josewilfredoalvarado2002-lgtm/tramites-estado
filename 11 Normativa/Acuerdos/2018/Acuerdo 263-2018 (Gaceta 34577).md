@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 263-2018"
 emisor: "SECRETARÍA DE SALUD"
 gaceta_numero: 34577
 gaceta_fecha: "2018-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34577 (2018-02-24)|La Gaceta 34577]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34577 (2018-02-24) - Reglamento Auditoría de Fondos de Diputados +1|La Gaceta 34577]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 263-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180224-34577/download"
@@ -21,7 +21,7 @@ huella: "a5e40f149ceae360"
 | Tipo de acto | Acuerdo |
 | Número | 263-2018 |
 | Emisor | SECRETARÍA DE SALUD |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34577 (2018-02-24)\|La Gaceta 34577]] del 2018-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34577 (2018-02-24) - Reglamento Auditoría de Fondos de Diputados +1\|La Gaceta 34577]] del 2018-02-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 263-2018 |
 

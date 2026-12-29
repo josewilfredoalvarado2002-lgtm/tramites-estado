@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 109-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34186
 gaceta_fecha: "2016-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34186 (2016-11-14)|La Gaceta 34186]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34186 (2016-11-14) - Licencias de importación de cebolla +1|La Gaceta 34186]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Números 107-2016, 109-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161114-34186/download"
@@ -21,7 +21,7 @@ huella: "f634971f32877d95"
 | Tipo de acto | Acuerdo |
 | Número | 109-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34186 (2016-11-14)\|La Gaceta 34186]] del 2016-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34186 (2016-11-14) - Licencias de importación de cebolla +1\|La Gaceta 34186]] del 2016-11-14 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Números 107-2016, 109-2016 |
 

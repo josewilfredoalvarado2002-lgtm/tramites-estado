@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 166-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34648
 gaceta_fecha: "2018-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34648 (2018-05-24)|La Gaceta 34648]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34648 (2018-05-24) - Reglamento Tarifas de Marina Mercante +2|La Gaceta 34648]]"
 paginas: "A. 21 - 24"
 sumario: "Acuerdo Ejecutivo No. 166-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180524-34648/download"
@@ -21,7 +21,7 @@ huella: "53b51d9dbd0b2d13"
 | Tipo de acto | Acuerdo |
 | Número | 166-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34648 (2018-05-24)\|La Gaceta 34648]] del 2018-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34648 (2018-05-24) - Reglamento Tarifas de Marina Mercante +2\|La Gaceta 34648]] del 2018-05-24 |
 | Páginas | A. 21 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 166-2018 |
 

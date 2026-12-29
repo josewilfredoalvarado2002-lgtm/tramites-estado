@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 016-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36969
 gaceta_fecha: "2025-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36969 (2025-10-16)|La Gaceta 36969]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36969 (2025-10-16) - Normativa de planes de manejo, ICF +6|La Gaceta 36969]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdos Nos. 016-2025, 079-2025, 083-2025, 089-2025, 097-2025, Acuerdos Institucionales Nos. ICF-091-2025, 092-2025, DE-DCHA-017-2025, DE-DCHA-031-2025, DE-DCHA-032-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251016-36969-2/download"
@@ -21,7 +21,7 @@ huella: "4e1dbaf2d41b0e4c"
 | Tipo de acto | Acuerdo |
 | Número | 016-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36969 (2025-10-16)\|La Gaceta 36969]] del 2025-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36969 (2025-10-16) - Normativa de planes de manejo, ICF +6\|La Gaceta 36969]] del 2025-10-16 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 016-2025, 079-2025, 083-2025, 089-2025, 097-2025, Acuerdos Institucionales Nos. ICF-091-2025, 092-2025, DE-DCHA-017-2025, DE-DCHA-031-2025, DE-DCHA-032-2025 |
 

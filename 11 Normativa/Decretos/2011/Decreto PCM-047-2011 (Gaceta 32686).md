@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-047-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32686
 gaceta_fecha: "2011-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32686 (2011-12-05)|La Gaceta 32686]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32686 (2011-12-05) - Reglamento Ley Especial Simplificación +5|La Gaceta 32686]]"
 paginas: "A. 7 - 9"
 sumario: "Decretos Ejecutivos Nos.: PCM-037-2011,PCM-047-2011 y PCM-075-2011.15678-SE-2011 Acuerda: REGLAMENTO DE LAS SECRETARÍA DE EDUCACIÓN REDES EDUCATIVAS ENHONDURAS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111205-32686/download"
@@ -21,7 +21,7 @@ huella: "7029fd0641fa6a15"
 | Tipo de acto | Decreto |
 | Número | PCM-047-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32686 (2011-12-05)\|La Gaceta 32686]] del 2011-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32686 (2011-12-05) - Reglamento Ley Especial Simplificación +5\|La Gaceta 32686]] del 2011-12-05 |
 | Páginas | A. 7 - 9 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-037-2011,PCM-047-2011 y PCM-075-2011.15678-SE-2011 Acuerda: REGLAMENTO DE LAS SECRETARÍA DE EDUCACIÓN REDES EDUCATIVAS ENHONDURAS. |
 

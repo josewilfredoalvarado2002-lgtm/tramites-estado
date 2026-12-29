@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Universidad Nacional Autónoma de Honduras UNAH"
 gaceta_numero: 35943
 gaceta_fecha: "2022-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35943 (2022-06-07)|La Gaceta 35943]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35943 (2022-06-07) - Tribunal de Sentencia de Roatán +1|La Gaceta 35943]]"
 paginas: "A. 4 - 16"
 sumario: "Certificación del Acta Número CU-E-00405-2022."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220607-35943/download"
@@ -21,7 +21,7 @@ huella: "7982ae1fb773c106"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Universidad Nacional Autónoma de Honduras UNAH |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35943 (2022-06-07)\|La Gaceta 35943]] del 2022-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35943 (2022-06-07) - Tribunal de Sentencia de Roatán +1\|La Gaceta 35943]] del 2022-06-07 |
 | Páginas | A. 4 - 16 |
 | Según el sumario de La Gaceta | Certificación del Acta Número CU-E-00405-2022. |
 

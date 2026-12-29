@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0639"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32884
 gaceta_fecha: "2012-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32884 (2012-07-28)|La Gaceta 32884]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32884 (2012-07-28) - Reforma Acuerdo Ejecutivo 90-2012 +4|La Gaceta 32884]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos.: 0639, 0643-2012.Acuerdo Número 1185-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120728-32884/download"
@@ -21,7 +21,7 @@ huella: "9adf11573d267ca4"
 | Tipo de acto | Acuerdo |
 | Número | 0639 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32884 (2012-07-28)\|La Gaceta 32884]] del 2012-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32884 (2012-07-28) - Reforma Acuerdo Ejecutivo 90-2012 +4\|La Gaceta 32884]] del 2012-07-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 0639, 0643-2012.Acuerdo Número 1185-2011. |
 

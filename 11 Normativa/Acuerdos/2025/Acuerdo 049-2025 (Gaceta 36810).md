@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 049-2025"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 36810
 gaceta_fecha: "2025-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36810 (2025-04-07)|La Gaceta 36810]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36810 (2025-04-07) - Reglamento Comando de Apoyo, Ecosistemas|La Gaceta 36810]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo S.D.N. No. 049-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250407-36810/download"
@@ -21,7 +21,7 @@ huella: "7c80ae32550d503d"
 | Tipo de acto | Acuerdo |
 | Número | 049-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36810 (2025-04-07)\|La Gaceta 36810]] del 2025-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36810 (2025-04-07) - Reglamento Comando de Apoyo, Ecosistemas\|La Gaceta 36810]] del 2025-04-07 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 049-2025 |
 

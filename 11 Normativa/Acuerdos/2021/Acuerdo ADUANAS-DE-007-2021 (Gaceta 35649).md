@@ -6,7 +6,7 @@ titulo: "ACUERDO No. ADUANAS-DE-007-2021"
 emisor: "Administración Aduanera de Honduras"
 gaceta_numero: 35649
 gaceta_fecha: "2021-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35649 (2021-07-07)|La Gaceta 35649]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35649 (2021-07-07) - Comité Técnico Legal de Aduanas +4|La Gaceta 35649]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. ADUANAS-DE-007-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210707-35649/download"
@@ -21,7 +21,7 @@ huella: "48df56c9cbfcda3c"
 | Tipo de acto | Acuerdo |
 | Número | ADUANAS-DE-007-2021 |
 | Emisor | Administración Aduanera de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35649 (2021-07-07)\|La Gaceta 35649]] del 2021-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35649 (2021-07-07) - Comité Técnico Legal de Aduanas +4\|La Gaceta 35649]] del 2021-07-07 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. ADUANAS-DE-007-2021 |
 

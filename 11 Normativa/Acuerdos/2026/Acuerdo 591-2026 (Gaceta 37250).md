@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 591-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37250
 gaceta_fecha: "2026-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19)|La Gaceta 37250]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19) - Proyecto de Presupuesto General 2027 +6|La Gaceta 37250]]"
 paginas: "A. 46 - 47"
 sumario: "Acuerdo Número 591-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260919-37250/download"
@@ -21,7 +21,7 @@ huella: "9c887dab3df681c4"
 | Tipo de acto | Acuerdo |
 | Número | 591-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19)\|La Gaceta 37250]] del 2026-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37250 (2026-09-19) - Proyecto de Presupuesto General 2027 +6\|La Gaceta 37250]] del 2026-09-19 |
 | Páginas | A. 46 - 47 |
 | Según el sumario de La Gaceta | Acuerdo Número 591-2026 |
 

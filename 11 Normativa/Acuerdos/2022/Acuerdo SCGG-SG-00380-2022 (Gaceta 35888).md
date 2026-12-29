@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SCGG-SG-00380-2022"
 emisor: "Secretaría de Estado en el Despacho de Coordinación General de Gobierno"
 gaceta_numero: 35888
 gaceta_fecha: "2022-04-01"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35888 (2022-04-01)|La Gaceta 35888]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35888 (2022-04-01) - Nombramiento de Comandante de Bomberos +1|La Gaceta 35888]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No.SCGG-SG-00380-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220401-35888/download"
@@ -21,7 +21,7 @@ huella: "24492ad1aaa139f4"
 | Tipo de acto | Acuerdo |
 | Número | SCGG-SG-00380-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35888 (2022-04-01)\|La Gaceta 35888]] del 2022-04-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35888 (2022-04-01) - Nombramiento de Comandante de Bomberos +1\|La Gaceta 35888]] del 2022-04-01 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No.SCGG-SG-00380-2022 |
 

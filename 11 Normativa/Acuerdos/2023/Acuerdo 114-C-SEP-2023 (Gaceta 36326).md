@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 114-C-SEP-2023"
 emisor: "Presidencia"
 gaceta_numero: 36326
 gaceta_fecha: "2023-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36326 (2023-09-05)|La Gaceta 36326]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36326 (2023-09-05) - Reforma normativa del Mercado de Divisas +4|La Gaceta 36326]]"
 paginas: "A. 4 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230905-36326/download"
@@ -21,7 +21,7 @@ huella: "231833c9b0f814bb"
 | Tipo de acto | Acuerdo |
 | Número | 114-C-SEP-2023 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36326 (2023-09-05)\|La Gaceta 36326]] del 2023-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36326 (2023-09-05) - Reforma normativa del Mercado de Divisas +4\|La Gaceta 36326]] del 2023-09-05 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

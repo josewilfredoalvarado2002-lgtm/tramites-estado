@@ -6,7 +6,7 @@ titulo: "DECRETO No. 57-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36322
 gaceta_fecha: "2023-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36322 (2023-08-31)|La Gaceta 36322]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36322 (2023-08-31) - Ley de Bases de Datos de ADN|La Gaceta 36322]]"
 paginas: "A. 1 - 20"
 sumario: "Decreto No. 57-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230831-36322/download"
@@ -21,7 +21,7 @@ huella: "5249438cb1dc450c"
 | Tipo de acto | Decreto |
 | Número | 57-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36322 (2023-08-31)\|La Gaceta 36322]] del 2023-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36322 (2023-08-31) - Ley de Bases de Datos de ADN\|La Gaceta 36322]] del 2023-08-31 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 57-2023 |
 

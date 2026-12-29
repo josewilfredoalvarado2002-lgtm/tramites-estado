@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 243-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35024
 gaceta_fecha: "2019-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16)|La Gaceta 35024]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16) - Reglamento de Desfiles Patrios +10|La Gaceta 35024]]"
 paginas: "A. 8"
 sumario: "Acuerdo No. 243-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190816-35024/download"
@@ -21,7 +21,7 @@ huella: "b0c95db17431b141"
 | Tipo de acto | Acuerdo |
 | Número | 243-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16)\|La Gaceta 35024]] del 2019-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35024 (2019-08-16) - Reglamento de Desfiles Patrios +10\|La Gaceta 35024]] del 2019-08-16 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 243-2018 |
 

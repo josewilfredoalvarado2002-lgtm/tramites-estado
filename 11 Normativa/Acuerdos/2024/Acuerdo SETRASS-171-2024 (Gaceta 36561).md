@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS-171-2024"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 36561
 gaceta_fecha: "2024-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36561 (2024-06-15)|La Gaceta 36561]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36561 (2024-06-15) - Renuncia de Director Ejecutivo del IHSS|La Gaceta 36561]]"
 paginas: "A. 1 - 60"
 sumario: "Acuerdo No. SETRASS-171-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240615-36561/download"
@@ -21,7 +21,7 @@ huella: "8c3da90988fb94f5"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-171-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36561 (2024-06-15)\|La Gaceta 36561]] del 2024-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36561 (2024-06-15) - Renuncia de Director Ejecutivo del IHSS\|La Gaceta 36561]] del 2024-06-15 |
 | Páginas | A. 1 - 60 |
 | Según el sumario de La Gaceta | Acuerdo No. SETRASS-171-2024 |
 

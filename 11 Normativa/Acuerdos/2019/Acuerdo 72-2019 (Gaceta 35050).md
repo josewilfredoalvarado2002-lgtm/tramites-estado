@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 72-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35050
 gaceta_fecha: "2019-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16)|La Gaceta 35050]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16) - Reforma Decreto Ejecutivo 007-2019 +5|La Gaceta 35050]]"
 paginas: "A. 8"
 sumario: "No. 71-2019, 72-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190916-35050/download"
@@ -21,7 +21,7 @@ huella: "241f02e3a5ff5e6f"
 | Tipo de acto | Acuerdo |
 | Número | 72-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16)\|La Gaceta 35050]] del 2019-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35050 (2019-09-16) - Reforma Decreto Ejecutivo 007-2019 +5\|La Gaceta 35050]] del 2019-09-16 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | No. 71-2019, 72-2019 |
 

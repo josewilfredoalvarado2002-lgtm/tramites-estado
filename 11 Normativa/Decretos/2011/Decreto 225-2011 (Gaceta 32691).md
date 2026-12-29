@@ -6,7 +6,7 @@ titulo: "DECRETO No. 225-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32691
 gaceta_fecha: "2011-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32691 (2011-12-10)|La Gaceta 32691]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32691 (2011-12-10) - Ley Precios de Transferencia +7|La Gaceta 32691]]"
 paginas: "A. 20 - 34"
 sumario: "Decretos Nos.: 162-2011, 212-2011, 224-2011, 225-2011, 232-2011 y 237-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111210-32691/download"
@@ -21,7 +21,7 @@ huella: "869f1215bfd8ab53"
 | Tipo de acto | Decreto |
 | Número | 225-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32691 (2011-12-10)\|La Gaceta 32691]] del 2011-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32691 (2011-12-10) - Ley Precios de Transferencia +7\|La Gaceta 32691]] del 2011-12-10 |
 | Páginas | A. 20 - 34 |
 | Según el sumario de La Gaceta | Decretos Nos.: 162-2011, 212-2011, 224-2011, 225-2011, 232-2011 y 237-2011 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 278-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37046
 gaceta_fecha: "2026-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37046 (2026-01-17)|La Gaceta 37046]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37046 (2026-01-17) - Plan de Convergencia hacia las NICSP|La Gaceta 37046]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 278-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260117-37046/download"
@@ -21,7 +21,7 @@ huella: "c32234966f6c026a"
 | Tipo de acto | Acuerdo |
 | Número | 278-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37046 (2026-01-17)\|La Gaceta 37046]] del 2026-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37046 (2026-01-17) - Plan de Convergencia hacia las NICSP\|La Gaceta 37046]] del 2026-01-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 278-2025 |
 

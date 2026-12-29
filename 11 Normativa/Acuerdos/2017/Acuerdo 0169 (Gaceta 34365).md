@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0169"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34365
 gaceta_fecha: "2017-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34365 (2017-06-15)|La Gaceta 34365]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34365 (2017-06-15) - Reforma Reglamento Consejo del SENASA +2|La Gaceta 34365]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo Ejecutivo No. 0169"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170615-34365/download"
@@ -21,7 +21,7 @@ huella: "1b9d5891e1499992"
 | Tipo de acto | Acuerdo |
 | Número | 0169 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34365 (2017-06-15)\|La Gaceta 34365]] del 2017-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34365 (2017-06-15) - Reforma Reglamento Consejo del SENASA +2\|La Gaceta 34365]] del 2017-06-15 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0169 |
 

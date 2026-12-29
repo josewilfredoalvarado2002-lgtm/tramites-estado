@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 544-14"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33483
 gaceta_fecha: "2014-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33483 (2014-07-19)|La Gaceta 33483]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33483 (2014-07-19) - Monitoreo pesquero de pepino de mar +2|La Gaceta 33483]]"
 paginas: "A. 1 - 8"
 sumario: "Acuedos Nos.: 544-14 y 547-14.SECRETARÍA DE GOBERNACIÓN Y JUSTICIA: Resolución No. 1762-2008."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140719-33483/download"
@@ -21,7 +21,7 @@ huella: "cbf9874d7eaf2823"
 | Tipo de acto | Acuerdo |
 | Número | 544-14 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33483 (2014-07-19)\|La Gaceta 33483]] del 2014-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33483 (2014-07-19) - Monitoreo pesquero de pepino de mar +2\|La Gaceta 33483]] del 2014-07-19 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuedos Nos.: 544-14 y 547-14.SECRETARÍA DE GOBERNACIÓN Y JUSTICIA: Resolución No. 1762-2008. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-01-2025"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36744
 gaceta_fecha: "2025-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36744 (2025-01-20)|La Gaceta 36744]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36744 (2025-01-20) - Delegaciones (3)|La Gaceta 36744]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos. SEN-145-2024, SEN-146-2024, SEN-01-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250120-36744/download"
@@ -21,7 +21,7 @@ huella: "01a7546b29f90b0b"
 | Tipo de acto | Acuerdo |
 | Número | SEN-01-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36744 (2025-01-20)\|La Gaceta 36744]] del 2025-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36744 (2025-01-20) - Delegaciones (3)\|La Gaceta 36744]] del 2025-01-20 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SEN-145-2024, SEN-146-2024, SEN-01-2025 |
 

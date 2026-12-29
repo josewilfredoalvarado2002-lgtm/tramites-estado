@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 819-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35782
 gaceta_fecha: "2021-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35782 (2021-11-26)|La Gaceta 35782]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35782 (2021-11-26) - Reglamento del Decreto 185-86 +3|La Gaceta 35782]]"
 paginas: "A. 13 - 17"
 sumario: "Acuerdos números 819-2021, 856-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211126-35782/download"
@@ -21,7 +21,7 @@ huella: "327e2fa95fa1cc5a"
 | Tipo de acto | Acuerdo |
 | Número | 819-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35782 (2021-11-26)\|La Gaceta 35782]] del 2021-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35782 (2021-11-26) - Reglamento del Decreto 185-86 +3\|La Gaceta 35782]] del 2021-11-26 |
 | Páginas | A. 13 - 17 |
 | Según el sumario de La Gaceta | Acuerdos números 819-2021, 856-2021 |
 

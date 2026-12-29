@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01/2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32940
 gaceta_fecha: "2012-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32940 (2012-10-04)|La Gaceta 32940]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32940 (2012-10-04) - Precios de los combustibles (6)|La Gaceta 32940]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121004-32940/download"
@@ -21,7 +21,7 @@ huella: "7c7b5ea843616fdd"
 | Tipo de acto | Acuerdo |
 | Número | 01/2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32940 (2012-10-04)\|La Gaceta 32940]] del 2012-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32940 (2012-10-04) - Precios de los combustibles (6)\|La Gaceta 32940]] del 2012-10-04 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

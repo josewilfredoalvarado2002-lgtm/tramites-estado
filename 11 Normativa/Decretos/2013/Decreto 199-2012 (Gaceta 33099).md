@@ -6,7 +6,7 @@ titulo: "DECRETO No. 199-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33099
 gaceta_fecha: "2013-04-15"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33099 (2013-04-15)|La Gaceta 33099]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33099 (2013-04-15) - Ley de Inteligencia Nacional +2|La Gaceta 33099]]"
 paginas: "A. 10 - 12"
 sumario: "Decreto No. 199-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130415-33099/download"
@@ -21,7 +21,7 @@ huella: "fb5e89e80843ac49"
 | Tipo de acto | Decreto |
 | Número | 199-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33099 (2013-04-15)\|La Gaceta 33099]] del 2013-04-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33099 (2013-04-15) - Ley de Inteligencia Nacional +2\|La Gaceta 33099]] del 2013-04-15 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 199-2012. |
 

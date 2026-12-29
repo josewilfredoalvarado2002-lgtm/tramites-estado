@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos números: 564, 583-A, 610, 613
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34484
 gaceta_fecha: "2017-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34484 (2017-11-06)|La Gaceta 34484]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34484 (2017-11-06) - Delegación en Control de Franquicias|La Gaceta 34484]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos números: 564, 583-A, 610, 613"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171006-34484/download"
@@ -21,7 +21,7 @@ huella: "dd6aca4728117b5e"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34484 (2017-11-06)\|La Gaceta 34484]] del 2017-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34484 (2017-11-06) - Delegación en Control de Franquicias\|La Gaceta 34484]] del 2017-11-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos números: 564, 583-A, 610, 613 |
 

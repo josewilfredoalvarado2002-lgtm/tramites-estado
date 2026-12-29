@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 016-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33651
 gaceta_fecha: "2015-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33651 (2015-02-06)|La Gaceta 33651]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33651 (2015-02-06) - Departamento de Precios de Transferencia +1|La Gaceta 33651]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 016-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150206-33651/download"
@@ -21,7 +21,7 @@ huella: "fad2c8f8e1aa8472"
 | Tipo de acto | Acuerdo |
 | Número | 016-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33651 (2015-02-06)\|La Gaceta 33651]] del 2015-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33651 (2015-02-06) - Departamento de Precios de Transferencia +1\|La Gaceta 33651]] del 2015-02-06 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 016-2015. |
 

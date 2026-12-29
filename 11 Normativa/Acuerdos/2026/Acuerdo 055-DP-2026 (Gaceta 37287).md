@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 055-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37287
 gaceta_fecha: "2026-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37287 (2026-11-05)|La Gaceta 37287]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37287 (2026-11-05) - Reglamento del Comité de Conducción +2|La Gaceta 37287]]"
 paginas: "A. 1 - 13"
 sumario: "Acuerdo Ejecutivo Número 055-DP-2026; PODER LEGISLATIVO: Decreto No. 209-2026; SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS Acuerdo Número 688-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261105-27287/download"
@@ -21,7 +21,7 @@ huella: "699dab3f71c14366"
 | Tipo de acto | Acuerdo |
 | Número | 055-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37287 (2026-11-05)\|La Gaceta 37287]] del 2026-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37287 (2026-11-05) - Reglamento del Comité de Conducción +2\|La Gaceta 37287]] del 2026-11-05 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 055-DP-2026; PODER LEGISLATIVO: Decreto No. 209-2026; SECRETARÍA DE ESTADO EN EL DESPACHO DE FINANZAS Acuerdo Número 688-2026 |
 

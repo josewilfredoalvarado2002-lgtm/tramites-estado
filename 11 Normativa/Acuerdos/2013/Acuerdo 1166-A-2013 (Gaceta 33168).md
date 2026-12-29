@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1166-A-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33168
 gaceta_fecha: "2013-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33168 (2013-07-05)|La Gaceta 33168]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33168 (2013-07-05) - Derogación parcial Acuerdo 10-2012 +5|La Gaceta 33168]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. 1166-A-2013, 81-2013 y 82-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130705-33168/download"
@@ -21,7 +21,7 @@ huella: "4a8a3030b81cd7f0"
 | Tipo de acto | Acuerdo |
 | Número | 1166-A-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33168 (2013-07-05)\|La Gaceta 33168]] del 2013-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33168 (2013-07-05) - Derogación parcial Acuerdo 10-2012 +5\|La Gaceta 33168]] del 2013-07-05 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. 1166-A-2013, 81-2013 y 82-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 520-2017"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34407
 gaceta_fecha: "2017-08-03"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34407 (2017-08-03)|La Gaceta 34407]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34407 (2017-08-03) - Delegaciones (3)|La Gaceta 34407]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 520-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170803-34407-2/download"
@@ -21,7 +21,7 @@ huella: "930bcce62501776f"
 | Tipo de acto | Acuerdo |
 | Número | 520-2017 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34407 (2017-08-03)\|La Gaceta 34407]] del 2017-08-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34407 (2017-08-03) - Delegaciones (3)\|La Gaceta 34407]] del 2017-08-03 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 520-2017 |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos CREE - 079, CREE-080, CREE-081
 emisor: "COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE"
 gaceta_numero: 35319
 gaceta_fecha: "2020-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35319 (2020-07-20)|La Gaceta 35319]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35319 (2020-07-20) - Enmienda Acuerdos CREE-073, 074 y 075|La Gaceta 35319]]"
 paginas: "A. 1 - 52"
 sumario: "Acuerdos CREE - 079, CREE-080, CREE-081; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200720-35319/download"
@@ -21,7 +21,7 @@ huella: "8e5f0d48d64ff2c4"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35319 (2020-07-20)\|La Gaceta 35319]] del 2020-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35319 (2020-07-20) - Enmienda Acuerdos CREE-073, 074 y 075\|La Gaceta 35319]] del 2020-07-20 |
 | Páginas | A. 1 - 52 |
 | Según el sumario de La Gaceta | Acuerdos CREE - 079, CREE-080, CREE-081; AVANCE |
 

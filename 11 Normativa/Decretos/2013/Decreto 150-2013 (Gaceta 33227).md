@@ -6,7 +6,7 @@ titulo: "DECRETO No. 150-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33227
 gaceta_fecha: "2013-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33227 (2013-09-12)|La Gaceta 33227]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33227 (2013-09-12) - Canje de Notas con la UNOPS +4|La Gaceta 33227]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Nos.: 150-2013, 154-2013, 155- 2013, 156-2013 y 183-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130912-33227/download"
@@ -21,7 +21,7 @@ huella: "1b4f3668c194968b"
 | Tipo de acto | Decreto |
 | Número | 150-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33227 (2013-09-12)\|La Gaceta 33227]] del 2013-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33227 (2013-09-12) - Canje de Notas con la UNOPS +4\|La Gaceta 33227]] del 2013-09-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 150-2013, 154-2013, 155- 2013, 156-2013 y 183-2013. |
 

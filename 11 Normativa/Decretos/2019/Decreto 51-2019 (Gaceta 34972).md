@@ -6,7 +6,7 @@ titulo: "DECRETO No. 51-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34972
 gaceta_fecha: "2019-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34972 (2019-06-17)|La Gaceta 34972]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34972 (2019-06-17) - Interpretación Ley Fortalecimiento Ingresos +2|La Gaceta 34972]]"
 paginas: "A. 17 - 20"
 sumario: "Decretos Nos. 28-2019, 51-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190617-34972/download"
@@ -21,7 +21,7 @@ huella: "c476c91820dfdcc9"
 | Tipo de acto | Decreto |
 | Número | 51-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34972 (2019-06-17)\|La Gaceta 34972]] del 2019-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34972 (2019-06-17) - Interpretación Ley Fortalecimiento Ingresos +2\|La Gaceta 34972]] del 2019-06-17 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Decretos Nos. 28-2019, 51-2019 |
 

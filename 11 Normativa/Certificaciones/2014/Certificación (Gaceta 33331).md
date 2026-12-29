@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33331
 gaceta_fecha: "2014-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33331 (2014-01-17)|La Gaceta 33331]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33331 (2014-01-17) - Intervención del IHSS +1|La Gaceta 33331]]"
 paginas: "A. 4 - 8"
 sumario: "Certificación."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140117-33331/download"
@@ -21,7 +21,7 @@ huella: "1c400073e4287497"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33331 (2014-01-17)\|La Gaceta 33331]] del 2014-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33331 (2014-01-17) - Intervención del IHSS +1\|La Gaceta 33331]] del 2014-01-17 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Certificación. |
 

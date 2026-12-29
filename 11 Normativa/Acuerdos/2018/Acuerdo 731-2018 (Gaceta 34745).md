@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 731-2018"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34745
 gaceta_fecha: "2018-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34745 (2018-09-14)|La Gaceta 34745]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34745 (2018-09-14) - Reforma Código Penal, artículo 335-B +3|La Gaceta 34745]]"
 paginas: "A. 6"
 sumario: "Acuerdos Ejecutivos número 731-2018, 732"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180914-34745/download"
@@ -21,7 +21,7 @@ huella: "5426728ce2e38682"
 | Tipo de acto | Acuerdo |
 | Número | 731-2018 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34745 (2018-09-14)\|La Gaceta 34745]] del 2018-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34745 (2018-09-14) - Reforma Código Penal, artículo 335-B +3\|La Gaceta 34745]] del 2018-09-14 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos número 731-2018, 732 |
 

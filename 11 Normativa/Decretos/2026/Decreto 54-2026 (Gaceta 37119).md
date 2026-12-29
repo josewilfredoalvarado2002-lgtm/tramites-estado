@@ -6,7 +6,7 @@ titulo: "DECRETO No. 54-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37119
 gaceta_fecha: "2026-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37119 (2026-04-17)|La Gaceta 37119]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37119 (2026-04-17) - Reforma Ley Orgánica del Poder Legislativo +2|La Gaceta 37119]]"
 paginas: "A. 9 - 11"
 sumario: "Decretos Nos. 54-2026, 57-2026."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260417-37119/download"
@@ -21,7 +21,7 @@ huella: "98b8e623930555a3"
 | Tipo de acto | Decreto |
 | Número | 54-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37119 (2026-04-17)\|La Gaceta 37119]] del 2026-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37119 (2026-04-17) - Reforma Ley Orgánica del Poder Legislativo +2\|La Gaceta 37119]] del 2026-04-17 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | Decretos Nos. 54-2026, 57-2026. |
 

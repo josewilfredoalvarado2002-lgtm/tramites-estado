@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Nos. 283-2017, 284-2017, 285-2
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34479
 gaceta_fecha: "2017-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34479 (2017-10-31)|La Gaceta 34479]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34479 (2017-10-31) - Contrato de consultoría 030 en emergencia|La Gaceta 34479]]"
 paginas: "A. 1 - 120"
 sumario: "Acuerdos Nos. 283-2017, 284-2017, 285-2017, 286-2017, 287-2017, 288-2017, 289-2017, 290-2017, 291-2017, 295-2017, 296-2017, 297-2017, 298-2017, 299-2017, 301-2017, 321-2017, 323-2017, 324-2017, 325-2017, 326-2017, 328-2017, 329-2017, 331-2017, 332-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171031-34479/download"
@@ -21,7 +21,7 @@ huella: "3b62bfa90ceb80db"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34479 (2017-10-31)\|La Gaceta 34479]] del 2017-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34479 (2017-10-31) - Contrato de consultoría 030 en emergencia\|La Gaceta 34479]] del 2017-10-31 |
 | Páginas | A. 1 - 120 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 283-2017, 284-2017, 285-2017, 286-2017, 287-2017, 288-2017, 289-2017, 290-2017, 291-2017, 295-2017, 296-2017, 297-2017, 298-2017, 299-2017, 301-2017, 321-2017, 323-2017, 324-2017, 325-2017, 326-2017, 328-2017, 329-2017, 331-2017, 332-2017 |
 

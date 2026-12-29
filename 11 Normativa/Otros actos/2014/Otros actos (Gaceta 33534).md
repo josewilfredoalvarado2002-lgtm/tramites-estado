@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33534
 gaceta_fecha: "2014-09-18"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33534 (2014-09-18)|La Gaceta 33534]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33534 (2014-09-18) - Cancelación de registro de marca +1|La Gaceta 33534]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140918-33534/download"
@@ -21,7 +21,7 @@ huella: "e9f6b7aedcad65f0"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33534 (2014-09-18)\|La Gaceta 33534]] del 2014-09-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33534 (2014-09-18) - Cancelación de registro de marca +1\|La Gaceta 33534]] del 2014-09-18 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

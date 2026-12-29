@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34313
 gaceta_fecha: "2017-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11)|La Gaceta 34313]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11) - Bancos de materiales, COVIHONDURAS +2|La Gaceta 34313]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170411-34313/download"
@@ -21,7 +21,7 @@ huella: "077a6c3b6a359141"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11)\|La Gaceta 34313]] del 2017-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11) - Bancos de materiales, COVIHONDURAS +2\|La Gaceta 34313]] del 2017-04-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

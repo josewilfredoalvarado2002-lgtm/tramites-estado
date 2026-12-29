@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35812
 gaceta_fecha: "2022-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35812 (2022-01-03)|La Gaceta 35812]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35812 (2022-01-03) - Derogación de acuerdo de delegación +3|La Gaceta 35812]]"
 paginas: "A. 6 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220103-35812/download"
@@ -21,7 +21,7 @@ huella: "68ec13d8464f7c45"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35812 (2022-01-03)\|La Gaceta 35812]] del 2022-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35812 (2022-01-03) - Derogación de acuerdo de delegación +3\|La Gaceta 35812]] del 2022-01-03 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

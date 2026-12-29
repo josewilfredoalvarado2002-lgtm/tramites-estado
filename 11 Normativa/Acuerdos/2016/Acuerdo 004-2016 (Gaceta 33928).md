@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 004-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33928
 gaceta_fecha: "2016-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33928 (2016-01-08)|La Gaceta 33928]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33928 (2016-01-08) - Reforma Decreto PCM-02-2007, combustibles +1|La Gaceta 33928]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 004-2016 A. 2-3"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160108-33928/download"
@@ -21,7 +21,7 @@ huella: "6a7374edeb900d1e"
 | Tipo de acto | Acuerdo |
 | Número | 004-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33928 (2016-01-08)\|La Gaceta 33928]] del 2016-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33928 (2016-01-08) - Reforma Decreto PCM-02-2007, combustibles +1\|La Gaceta 33928]] del 2016-01-08 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 004-2016 A. 2-3 |
 

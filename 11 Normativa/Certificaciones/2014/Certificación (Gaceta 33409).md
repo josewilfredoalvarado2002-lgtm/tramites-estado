@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33409
 gaceta_fecha: "2014-04-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33409 (2014-04-23)|La Gaceta 33409]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33409 (2014-04-23) - Personalidad Ministerio Kadosh|La Gaceta 33409]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140423-33409/download"
@@ -21,7 +21,7 @@ huella: "8de3a914281c7e88"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33409 (2014-04-23)\|La Gaceta 33409]] del 2014-04-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33409 (2014-04-23) - Personalidad Ministerio Kadosh\|La Gaceta 33409]] del 2014-04-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

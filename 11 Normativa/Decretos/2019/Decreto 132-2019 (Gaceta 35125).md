@@ -6,7 +6,7 @@ titulo: "DECRETO No. 132-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35125
 gaceta_fecha: "2019-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35125 (2019-12-16)|La Gaceta 35125]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35125 (2019-12-16) - Emergencia Sistema Penitenciario +3|La Gaceta 35125]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos números 8-2019, 132-2019, 137-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191216-35125/download"
@@ -21,7 +21,7 @@ huella: "c732dc133f00e275"
 | Tipo de acto | Decreto |
 | Número | 132-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35125 (2019-12-16)\|La Gaceta 35125]] del 2019-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35125 (2019-12-16) - Emergencia Sistema Penitenciario +3\|La Gaceta 35125]] del 2019-12-16 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos números 8-2019, 132-2019, 137-2019 |
 

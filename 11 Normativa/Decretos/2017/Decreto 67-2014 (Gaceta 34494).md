@@ -6,7 +6,7 @@ titulo: "DECRETO No. 67-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 34494
 gaceta_fecha: "2017-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34494 (2017-11-17)|La Gaceta 34494]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34494 (2017-11-17) - Transferencia de inmueble en La Esperanza +1|La Gaceta 34494]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 67-2014; REGISTRO NACIONAL DE LAS PERSONAS: Acuerdo número 290-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171017-34494/download"
@@ -21,7 +21,7 @@ huella: "cab31fb03b2e5e5d"
 | Tipo de acto | Decreto |
 | Número | 67-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34494 (2017-11-17)\|La Gaceta 34494]] del 2017-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34494 (2017-11-17) - Transferencia de inmueble en La Esperanza +1\|La Gaceta 34494]] del 2017-11-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 67-2014; REGISTRO NACIONAL DE LAS PERSONAS: Acuerdo número 290-2017 |
 

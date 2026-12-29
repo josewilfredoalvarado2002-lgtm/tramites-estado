@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN 2430-2021"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 35783
 gaceta_fecha: "2021-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35783 (2021-11-27)|La Gaceta 35783]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35783 (2021-11-27) - Reglamento Transmisión Resultados Electorales|La Gaceta 35783]]"
 paginas: "A. 1 - 20"
 sumario: "Certificación 2430-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211127-35783/download"
@@ -21,7 +21,7 @@ huella: "316f181701f5efe8"
 | Tipo de acto | Certificación |
 | Número | 2430-2021 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35783 (2021-11-27)\|La Gaceta 35783]] del 2021-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35783 (2021-11-27) - Reglamento Transmisión Resultados Electorales\|La Gaceta 35783]] del 2021-11-27 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Certificación 2430-2021 |
 

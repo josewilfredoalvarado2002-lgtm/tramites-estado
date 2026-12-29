@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SENASA-15-2020"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria SAG-SENASA"
 gaceta_numero: 35346
 gaceta_fecha: "2020-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35346 (2020-08-18)|La Gaceta 35346]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35346 (2020-08-18) - Reforma Reglamento de Tasas del SENASA +2|La Gaceta 35346]]"
 paginas: "A. 18 - 20"
 sumario: "Acuerdos números C.D. SENASA 003-2020, 004-2020, Acuerdo No. SENASA-15-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200818-35346/download"
@@ -21,7 +21,7 @@ huella: "dc59e74c6e0a519f"
 | Tipo de acto | Acuerdo |
 | Número | SENASA-15-2020 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria SAG-SENASA |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35346 (2020-08-18)\|La Gaceta 35346]] del 2020-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35346 (2020-08-18) - Reforma Reglamento de Tasas del SENASA +2\|La Gaceta 35346]] del 2020-08-18 |
 | Páginas | A. 18 - 20 |
 | Según el sumario de La Gaceta | Acuerdos números C.D. SENASA 003-2020, 004-2020, Acuerdo No. SENASA-15-2020 |
 

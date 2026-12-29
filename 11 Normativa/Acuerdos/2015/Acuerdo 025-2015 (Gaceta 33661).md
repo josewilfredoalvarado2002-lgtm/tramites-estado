@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 025-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33661
 gaceta_fecha: "2015-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33661 (2015-02-18)|La Gaceta 33661]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33661 (2015-02-18) - Reforma Acuerdo 383-2014, sanciones +1|La Gaceta 33661]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 025-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150218-33661/download"
@@ -21,7 +21,7 @@ huella: "03a8d90f19893d37"
 | Tipo de acto | Acuerdo |
 | Número | 025-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33661 (2015-02-18)\|La Gaceta 33661]] del 2015-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33661 (2015-02-18) - Reforma Acuerdo 383-2014, sanciones +1\|La Gaceta 33661]] del 2015-02-18 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 025-2015. |
 

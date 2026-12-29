@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-102-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35722
 gaceta_fecha: "2021-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35722 (2021-09-19)|La Gaceta 35722]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35722 (2021-09-19) - Prórroga de restricción de derechos|La Gaceta 35722]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-102-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210919-35722/download"
@@ -21,7 +21,7 @@ huella: "97d63fce6e3b0806"
 | Tipo de acto | Decreto |
 | Número | PCM-102-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35722 (2021-09-19)\|La Gaceta 35722]] del 2021-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35722 (2021-09-19) - Prórroga de restricción de derechos\|La Gaceta 35722]] del 2021-09-19 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-102-2021 |
 

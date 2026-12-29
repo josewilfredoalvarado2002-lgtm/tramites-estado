@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 065-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36891
 gaceta_fecha: "2025-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36891 (2025-07-16)|La Gaceta 36891]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36891 (2025-07-16) - Ascensos en la Policía Nacional +2|La Gaceta 36891]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 065-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250716-36891/download"
@@ -21,7 +21,7 @@ huella: "272c60fabaed64ba"
 | Tipo de acto | Acuerdo |
 | Número | 065-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36891 (2025-07-16)\|La Gaceta 36891]] del 2025-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36891 (2025-07-16) - Ascensos en la Policía Nacional +2\|La Gaceta 36891]] del 2025-07-16 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 065-2025 |
 

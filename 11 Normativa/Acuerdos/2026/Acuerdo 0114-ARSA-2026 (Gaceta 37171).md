@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 0114-ARSA-2026"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 37171
 gaceta_fecha: "2026-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37171 (2026-06-18)|La Gaceta 37171]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37171 (2026-06-18) - Reforma Presupuesto General 2026 +2|La Gaceta 37171]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo Número 0114-ARSA-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260618-37171/download"
@@ -21,7 +21,7 @@ huella: "854f253a4a8fe047"
 | Tipo de acto | Acuerdo |
 | Número | 0114-ARSA-2026 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37171 (2026-06-18)\|La Gaceta 37171]] del 2026-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37171 (2026-06-18) - Reforma Presupuesto General 2026 +2\|La Gaceta 37171]] del 2026-06-18 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Número 0114-ARSA-2026 |
 

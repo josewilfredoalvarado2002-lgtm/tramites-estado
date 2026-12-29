@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 014-2019"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 34990
 gaceta_fecha: "2019-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34990 (2019-07-08)|La Gaceta 34990]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34990 (2019-07-08) - Plan de Manejo Montaña de Comayagua|La Gaceta 34990]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número 014-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190708-34990/download"
@@ -21,7 +21,7 @@ huella: "4bae2efc73574694"
 | Tipo de acto | Acuerdo |
 | Número | 014-2019 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34990 (2019-07-08)\|La Gaceta 34990]] del 2019-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34990 (2019-07-08) - Plan de Manejo Montaña de Comayagua\|La Gaceta 34990]] del 2019-07-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número 014-2019 |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo N°. 001-2026, Reglamento para 
 emisor: "EMPRESA DE CORREOS DE HONDURAS (HONDUCOR)"
 gaceta_numero: 37234
 gaceta_fecha: "2026-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37234 (2026-08-31)|La Gaceta 37234]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37234 (2026-08-31) - Reglamento de Caja Chica de HONDUCOR|La Gaceta 37234]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo N°. 001-2026, Reglamento para la Administración y Control del Fondo de Caja Chica de la Empresa de Correos de Honduras (HONDUCOR)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260831-37234/download"
@@ -21,7 +21,7 @@ huella: "87e35585d7980bb8"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | EMPRESA DE CORREOS DE HONDURAS (HONDUCOR) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37234 (2026-08-31)\|La Gaceta 37234]] del 2026-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37234 (2026-08-31) - Reglamento de Caja Chica de HONDUCOR\|La Gaceta 37234]] del 2026-08-31 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo N°. 001-2026, Reglamento para la Administración y Control del Fondo de Caja Chica de la Empresa de Correos de Honduras (HONDUCOR) |
 

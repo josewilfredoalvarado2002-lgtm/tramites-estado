@@ -6,7 +6,7 @@ titulo: "DECRETO No. 191-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33245
 gaceta_fecha: "2013-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33245 (2013-10-04)|La Gaceta 33245]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33245 (2013-10-04) - Integración del FONAC +5|La Gaceta 33245]]"
 paginas: "A. 7 - 20"
 sumario: "Decreto No. 191-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131004-33245/download"
@@ -21,7 +21,7 @@ huella: "b62325eb638b78d8"
 | Tipo de acto | Decreto |
 | Número | 191-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33245 (2013-10-04)\|La Gaceta 33245]] del 2013-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33245 (2013-10-04) - Integración del FONAC +5\|La Gaceta 33245]] del 2013-10-04 |
 | Páginas | A. 7 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 191-2013. |
 

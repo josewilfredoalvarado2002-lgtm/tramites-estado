@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35074
 gaceta_fecha: "2019-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35074 (2019-10-16)|La Gaceta 35074]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35074 (2019-10-16) - Préstamo del BID, Agua y Saneamiento +5|La Gaceta 35074]]"
 paginas: "A. 6 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191016-35074/download"
@@ -21,7 +21,7 @@ huella: "310488120b234f8f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35074 (2019-10-16)\|La Gaceta 35074]] del 2019-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35074 (2019-10-16) - Préstamo del BID, Agua y Saneamiento +5\|La Gaceta 35074]] del 2019-10-16 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

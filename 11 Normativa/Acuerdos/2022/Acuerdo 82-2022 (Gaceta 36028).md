@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 82-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 36028
 gaceta_fecha: "2022-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36028 (2022-09-14)|La Gaceta 36028]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36028 (2022-09-14) - Premio Nacional Niñez y Adolescencia, DINAF +2|La Gaceta 36028]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Nos. 82-2022, 83-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220914-36028/download"
@@ -21,7 +21,7 @@ huella: "649e474233356b03"
 | Tipo de acto | Acuerdo |
 | Número | 82-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36028 (2022-09-14)\|La Gaceta 36028]] del 2022-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36028 (2022-09-14) - Premio Nacional Niñez y Adolescencia, DINAF +2\|La Gaceta 36028]] del 2022-09-14 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 82-2022, 83-2022 |
 

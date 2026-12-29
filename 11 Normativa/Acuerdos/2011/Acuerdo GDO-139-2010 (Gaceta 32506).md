@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-139-2010"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32506
 gaceta_fecha: "2011-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32506 (2011-05-04)|La Gaceta 32506]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32506 (2011-05-04) - Dispensas de edictos matrimoniales +5|La Gaceta 32506]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: GDO-139-2010, GDO140-2010, GDO-141-2010, GDO-142-2010, GDO-143-2010, GDO-144-2010.y GDO-153-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110504-32506/download"
@@ -21,7 +21,7 @@ huella: "caaa5a0a99e7a6af"
 | Tipo de acto | Acuerdo |
 | Número | GDO-139-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32506 (2011-05-04)\|La Gaceta 32506]] del 2011-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32506 (2011-05-04) - Dispensas de edictos matrimoniales +5\|La Gaceta 32506]] del 2011-05-04 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-139-2010, GDO140-2010, GDO-141-2010, GDO-142-2010, GDO-143-2010, GDO-144-2010.y GDO-153-2010. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 004-2025"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 36986
 gaceta_fecha: "2025-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36986 (2025-11-06)|La Gaceta 36986]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36986 (2025-11-06) - Préstamo BID, Escuela Rural +3|La Gaceta 36986]]"
 paginas: "A. 7 - 16"
 sumario: "Acuerdo Ejecutivo 004-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251106-36986/download"
@@ -21,7 +21,7 @@ huella: "c07e806c1dfcb7d7"
 | Tipo de acto | Acuerdo |
 | Número | 004-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36986 (2025-11-06)\|La Gaceta 36986]] del 2025-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36986 (2025-11-06) - Préstamo BID, Escuela Rural +3\|La Gaceta 36986]] del 2025-11-06 |
 | Páginas | A. 7 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 004-2025 |
 

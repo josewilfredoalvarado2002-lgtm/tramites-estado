@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. N°. 046-2021"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 35796
 gaceta_fecha: "2021-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35796 (2021-12-13)|La Gaceta 35796]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35796 (2021-12-13) - Reforma Reglamento Servicio Médico +2|La Gaceta 35796]]"
 paginas: "A. 13 - 40"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211213-35796-2/download"
@@ -21,7 +21,7 @@ huella: "a760aab833030921"
 | Tipo de acto | Acuerdo |
 | Número | 046-2021 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35796 (2021-12-13)\|La Gaceta 35796]] del 2021-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35796 (2021-12-13) - Reforma Reglamento Servicio Médico +2\|La Gaceta 35796]] del 2021-12-13 |
 | Páginas | A. 13 - 40 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

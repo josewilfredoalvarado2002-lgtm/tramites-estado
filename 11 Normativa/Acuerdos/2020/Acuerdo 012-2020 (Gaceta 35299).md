@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 012-2020"
 emisor: "Agencia de Regulación Sanitaría (ARSA)"
 gaceta_numero: 35299
 gaceta_fecha: "2020-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30)|La Gaceta 35299]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30) - Comercialización de madera de pino +2|La Gaceta 35299]]"
 paginas: "A. 24 - 33"
 sumario: "Acuerdo No. 012-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200630-35299/download"
@@ -21,7 +21,7 @@ huella: "9dc69c63db746656"
 | Tipo de acto | Acuerdo |
 | Número | 012-2020 |
 | Emisor | Agencia de Regulación Sanitaría (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30)\|La Gaceta 35299]] del 2020-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30) - Comercialización de madera de pino +2\|La Gaceta 35299]] del 2020-06-30 |
 | Páginas | A. 24 - 33 |
 | Según el sumario de La Gaceta | Acuerdo No. 012-2020 |
 

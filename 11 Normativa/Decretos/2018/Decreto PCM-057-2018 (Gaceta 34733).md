@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-057-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34733
 gaceta_fecha: "2018-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34733 (2018-08-31)|La Gaceta 34733]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34733 (2018-08-31) - Fideicomiso de INVEST-Honduras +2|La Gaceta 34733]]"
 paginas: "A. 8 - 32"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180831-34733/download"
@@ -21,7 +21,7 @@ huella: "298f555f7dbc06d8"
 | Tipo de acto | Decreto |
 | Número | PCM-057-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34733 (2018-08-31)\|La Gaceta 34733]] del 2018-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34733 (2018-08-31) - Fideicomiso de INVEST-Honduras +2\|La Gaceta 34733]] del 2018-08-31 |
 | Páginas | A. 8 - 32 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

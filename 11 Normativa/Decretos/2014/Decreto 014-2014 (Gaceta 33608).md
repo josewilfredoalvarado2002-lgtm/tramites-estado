@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO No. 014-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33608
 gaceta_fecha: "2014-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33608 (2014-12-16)|La Gaceta 33608]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33608 (2014-12-16) - Reforma Programa de Seguridad de Aviación +2|La Gaceta 33608]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo No. 014-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141216-33608/download"
@@ -21,7 +21,7 @@ huella: "536a08cf37c8f0e1"
 | Tipo de acto | Decreto |
 | Número | 014-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33608 (2014-12-16)\|La Gaceta 33608]] del 2014-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33608 (2014-12-16) - Reforma Programa de Seguridad de Aviación +2\|La Gaceta 33608]] del 2014-12-16 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. 014-2014. |
 

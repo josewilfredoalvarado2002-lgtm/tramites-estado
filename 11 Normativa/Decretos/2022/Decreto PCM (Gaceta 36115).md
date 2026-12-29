@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 30-2022"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36115
 gaceta_fecha: "2022-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36115 (2022-12-29)|La Gaceta 36115]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36115 (2022-12-29) - Subsidio de energía eléctrica 2023|La Gaceta 36115]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM 30-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221229-36115/download"
@@ -21,7 +21,7 @@ huella: "b3030d4c3e1c7bec"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36115 (2022-12-29)\|La Gaceta 36115]] del 2022-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36115 (2022-12-29) - Subsidio de energía eléctrica 2023\|La Gaceta 36115]] del 2022-12-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 30-2022 |
 

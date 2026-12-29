@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 004-2019"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34890
 gaceta_fecha: "2019-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34890 (2019-03-08)|La Gaceta 34890]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34890 (2019-03-08) - Reglamento de Comités de Control Interno +2|La Gaceta 34890]]"
 paginas: "A. 3 - 9"
 sumario: "Acuerdo S.D.N. No. 004-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190308-34890/download"
@@ -21,7 +21,7 @@ huella: "9b2b31d127778c48"
 | Tipo de acto | Acuerdo |
 | Número | 004-2019 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34890 (2019-03-08)\|La Gaceta 34890]] del 2019-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34890 (2019-03-08) - Reglamento de Comités de Control Interno +2\|La Gaceta 34890]] del 2019-03-08 |
 | Páginas | A. 3 - 9 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 004-2019 |
 

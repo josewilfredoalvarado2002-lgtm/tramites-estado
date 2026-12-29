@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 117-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34949
 gaceta_fecha: "2019-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34949 (2019-05-21)|La Gaceta 34949]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34949 (2019-05-21) - Reforma Reglamento del Programa Avícola +3|La Gaceta 34949]]"
 paginas: "A. 5"
 sumario: "Acuerdo No. 117-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190521-34949/download"
@@ -21,7 +21,7 @@ huella: "e21bbbda41a0e69f"
 | Tipo de acto | Acuerdo |
 | Número | 117-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34949 (2019-05-21)\|La Gaceta 34949]] del 2019-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34949 (2019-05-21) - Reforma Reglamento del Programa Avícola +3\|La Gaceta 34949]] del 2019-05-21 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 117-2019 |
 

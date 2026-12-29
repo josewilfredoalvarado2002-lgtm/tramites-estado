@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-034-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32935
 gaceta_fecha: "2012-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32935 (2012-09-27)|La Gaceta 32935]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32935 (2012-09-27) - Derogación parcial Decreto PCM-018-2012 +1|La Gaceta 32935]]"
 paginas: "A. 2 - 4"
 sumario: "Decreto Ejecutivo Número PCM-034-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120927-32935/download"
@@ -21,7 +21,7 @@ huella: "808c649b1d240fe7"
 | Tipo de acto | Decreto |
 | Número | PCM-034-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32935 (2012-09-27)\|La Gaceta 32935]] del 2012-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32935 (2012-09-27) - Derogación parcial Decreto PCM-018-2012 +1\|La Gaceta 32935]] del 2012-09-27 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-034-2012. |
 

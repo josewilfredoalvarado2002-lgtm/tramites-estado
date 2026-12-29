@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 016-SEDIS-2016"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 34034
 gaceta_fecha: "2016-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34034 (2016-05-16)|La Gaceta 34034]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34034 (2016-05-16) - Traslado de fondos del IDECOAS +1|La Gaceta 34034]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 016-SEDIS-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160516-34034/download"
@@ -21,7 +21,7 @@ huella: "e440af0ba9a748b4"
 | Tipo de acto | Acuerdo |
 | Número | 016-SEDIS-2016 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34034 (2016-05-16)\|La Gaceta 34034]] del 2016-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34034 (2016-05-16) - Traslado de fondos del IDECOAS +1\|La Gaceta 34034]] del 2016-05-16 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 016-SEDIS-2016 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-080-2022"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 35873
 gaceta_fecha: "2022-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35873 (2022-03-15)|La Gaceta 35873]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35873 (2022-03-15) - Derogación Ley de Documentos de Seguridad +2|La Gaceta 35873]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo número SAR-080-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220315-35873/download"
@@ -21,7 +21,7 @@ huella: "e1e36d59cdd0cd49"
 | Tipo de acto | Acuerdo |
 | Número | SAR-080-2022 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35873 (2022-03-15)\|La Gaceta 35873]] del 2022-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35873 (2022-03-15) - Derogación Ley de Documentos de Seguridad +2\|La Gaceta 35873]] del 2022-03-15 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo número SAR-080-2022 |
 

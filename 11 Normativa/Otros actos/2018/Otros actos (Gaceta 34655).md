@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos números 161-A, 547-A, 547-B, 
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34655
 gaceta_fecha: "2018-06-01"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34655 (2018-06-01)|La Gaceta 34655]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34655 (2018-06-01) - Delegación de firmas en Finanzas|La Gaceta 34655]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdos números 161-A, 547-A, 547-B, 547-C, 547-D, 547-E"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180601-34655/download"
@@ -21,7 +21,7 @@ huella: "54adac957e566e3d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34655 (2018-06-01)\|La Gaceta 34655]] del 2018-06-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34655 (2018-06-01) - Delegación de firmas en Finanzas\|La Gaceta 34655]] del 2018-06-01 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdos números 161-A, 547-A, 547-B, 547-C, 547-D, 547-E |
 

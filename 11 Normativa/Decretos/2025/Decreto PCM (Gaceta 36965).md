@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 29-2025"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36965
 gaceta_fecha: "2025-10-12"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36965 (2025-10-12)|La Gaceta 36965]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36965 (2025-10-12) - Estado de Emergencia, Francisco Morazán|La Gaceta 36965]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 29-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251012-36965/download"
@@ -21,7 +21,7 @@ huella: "5071f93bfd9692b5"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36965 (2025-10-12)\|La Gaceta 36965]] del 2025-10-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36965 (2025-10-12) - Estado de Emergencia, Francisco Morazán\|La Gaceta 36965]] del 2025-10-12 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 29-2025 |
 

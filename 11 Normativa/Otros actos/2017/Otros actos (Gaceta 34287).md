@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34287
 gaceta_fecha: "2017-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11)|La Gaceta 34287]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11) - Reglamento de Observación Electoral +9|La Gaceta 34287]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170311-34287/download"
@@ -21,7 +21,7 @@ huella: "05b7c2ee2f486b36"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11)\|La Gaceta 34287]] del 2017-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34287 (2017-03-11) - Reglamento de Observación Electoral +9\|La Gaceta 34287]] del 2017-03-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

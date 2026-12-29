@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 018-2014"
 emisor: "Secretaría de Estado de Desarrollo Económico"
 gaceta_numero: 33380
 gaceta_fecha: "2014-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33380 (2014-03-15)|La Gaceta 33380]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33380 (2014-03-15) - Prórroga de medida en ocho departamentos|La Gaceta 33380]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140315-33380/download"
@@ -21,7 +21,7 @@ huella: "a14424cc079cbd93"
 | Tipo de acto | Acuerdo |
 | Número | 018-2014 |
 | Emisor | Secretaría de Estado de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33380 (2014-03-15)\|La Gaceta 33380]] del 2014-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33380 (2014-03-15) - Prórroga de medida en ocho departamentos\|La Gaceta 33380]] del 2014-03-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

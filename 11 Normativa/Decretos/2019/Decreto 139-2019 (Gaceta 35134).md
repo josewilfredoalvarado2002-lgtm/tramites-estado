@@ -6,7 +6,7 @@ titulo: "DECRETO No. 139-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35134
 gaceta_fecha: "2019-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27)|La Gaceta 35134]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27) - Gastos de representación 2019 +4|La Gaceta 35134]]"
 paginas: "A. 5 - 6"
 sumario: "Decreto número 139-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191227-35134/download"
@@ -21,7 +21,7 @@ huella: "5504f8f2382ecd77"
 | Tipo de acto | Decreto |
 | Número | 139-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27)\|La Gaceta 35134]] del 2019-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27) - Gastos de representación 2019 +4\|La Gaceta 35134]] del 2019-12-27 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Decreto número 139-2019 |
 

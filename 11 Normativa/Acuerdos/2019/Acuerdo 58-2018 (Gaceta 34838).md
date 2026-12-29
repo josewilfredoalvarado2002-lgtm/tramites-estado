@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 58-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34838
 gaceta_fecha: "2019-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34838 (2019-01-07)|La Gaceta 34838]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34838 (2019-01-07) - Reforma Reglamento de Tasas del SENASA +25|La Gaceta 34838]]"
 paginas: "A. 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190107-34838/download"
@@ -21,7 +21,7 @@ huella: "d1ec01570dc0b9d0"
 | Tipo de acto | Acuerdo |
 | Número | 58-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34838 (2019-01-07)\|La Gaceta 34838]] del 2019-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34838 (2019-01-07) - Reforma Reglamento de Tasas del SENASA +25\|La Gaceta 34838]] del 2019-01-07 |
 | Páginas | A. 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

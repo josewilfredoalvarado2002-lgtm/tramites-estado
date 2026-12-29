@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 71-2012"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 33001
 gaceta_fecha: "2012-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33001 (2012-12-15)|La Gaceta 33001]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33001 (2012-12-15) - Instrumentos de la OMI|La Gaceta 33001]]"
 paginas: "A. 1 - 4"
 sumario: "DIRECCIÓN GENERAL DE LA MARINA MERCANTE71-2012 Acuerda: Unificar las diversas implementaciones que existen referente a los Instrumentos como ser: Resoluciones, Recomendaciones, Circulares, Enmiendas, Directrices, entre otros, que emanan de la Organización Marítima Internacional enaplicación a los Convenios Internacionales de dicha Organización"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121215-33001/download"
@@ -21,7 +21,7 @@ huella: "6d7b5118ad2b8da6"
 | Tipo de acto | Acuerdo |
 | Número | 71-2012 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33001 (2012-12-15)\|La Gaceta 33001]] del 2012-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33001 (2012-12-15) - Instrumentos de la OMI\|La Gaceta 33001]] del 2012-12-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | DIRECCIÓN GENERAL DE LA MARINA MERCANTE71-2012 Acuerda: Unificar las diversas implementaciones que existen referente a los Instrumentos como ser: Resoluciones, Recomendaciones, Circulares, Enmiendas, Directrices, entre otros, que emanan de la Organización Marítima Internacional enaplicación a los Convenios Internacionales de dicha Organización |
 

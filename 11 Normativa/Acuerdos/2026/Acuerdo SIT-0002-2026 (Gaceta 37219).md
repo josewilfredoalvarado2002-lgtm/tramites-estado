@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO SIT-0002-2026"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURAY TRANSPORTE (SIT)"
 gaceta_numero: 37219
 gaceta_fecha: "2026-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37219 (2026-08-13)|La Gaceta 37219]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37219 (2026-08-13) - Reglamento de Microempresas, MAMIP +2|La Gaceta 37219]]"
 paginas: "A. 10 - 20"
 sumario: "Acuerdo Ejecutivo Número SIT-0002-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260813-37219/download"
@@ -21,7 +21,7 @@ huella: "77b1059093815300"
 | Tipo de acto | Acuerdo |
 | Número | SIT-0002-2026 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURAY TRANSPORTE (SIT) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37219 (2026-08-13)\|La Gaceta 37219]] del 2026-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37219 (2026-08-13) - Reglamento de Microempresas, MAMIP +2\|La Gaceta 37219]] del 2026-08-13 |
 | Páginas | A. 10 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número SIT-0002-2026 |
 

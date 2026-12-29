@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34810
 gaceta_fecha: "2018-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34810 (2018-12-03)|La Gaceta 34810]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34810 (2018-12-03) - Personalidad agua El Aguaje, Lempira|La Gaceta 34810]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181202-34810/download"
@@ -21,7 +21,7 @@ huella: "19a468013eef9b83"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34810 (2018-12-03)\|La Gaceta 34810]] del 2018-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34810 (2018-12-03) - Personalidad agua El Aguaje, Lempira\|La Gaceta 34810]] del 2018-12-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

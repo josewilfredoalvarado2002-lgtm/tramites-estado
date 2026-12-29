@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34336
 gaceta_fecha: "2017-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34336 (2017-05-12)|La Gaceta 34336]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34336 (2017-05-12) - Transferencia a la Coordinación General +2|La Gaceta 34336]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170512-34336/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34336 (2017-05-12)\|La Gaceta 34336]] del 2017-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34336 (2017-05-12) - Transferencia a la Coordinación General +2\|La Gaceta 34336]] del 2017-05-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

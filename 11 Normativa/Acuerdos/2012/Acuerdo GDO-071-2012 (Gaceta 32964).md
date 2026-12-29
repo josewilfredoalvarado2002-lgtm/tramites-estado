@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-071-2012"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN"
 gaceta_numero: 32964
 gaceta_fecha: "2012-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32964 (2012-11-02)|La Gaceta 32964]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32964 (2012-11-02) - Dispensas de edictos matrimoniales (5)|La Gaceta 32964]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: GDO-064-2012, GDO065-2012, GDO-067-2012, GDO-069-2012, GDO-070-2012 y GDO-071-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121102-32964/download"
@@ -21,7 +21,7 @@ huella: "e834746947555e77"
 | Tipo de acto | Acuerdo |
 | Número | GDO-071-2012 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32964 (2012-11-02)\|La Gaceta 32964]] del 2012-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32964 (2012-11-02) - Dispensas de edictos matrimoniales (5)\|La Gaceta 32964]] del 2012-11-02 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-064-2012, GDO065-2012, GDO-067-2012, GDO-069-2012, GDO-070-2012 y GDO-071-2012. |
 

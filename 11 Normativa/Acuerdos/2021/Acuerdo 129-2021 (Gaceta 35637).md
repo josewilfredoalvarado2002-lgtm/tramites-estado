@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 129-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35637
 gaceta_fecha: "2021-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24)|La Gaceta 35637]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24) - Emergencia Climática +5|La Gaceta 35637]]"
 paginas: "A. 9"
 sumario: "Acuerdo Ministerial No. 129-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210624-35637/download"
@@ -21,7 +21,7 @@ huella: "0828f46a4fa86253"
 | Tipo de acto | Acuerdo |
 | Número | 129-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24)\|La Gaceta 35637]] del 2021-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24) - Emergencia Climática +5\|La Gaceta 35637]] del 2021-06-24 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 129-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR-222-2021"
 emisor: "SAR-SERVICIO DE ADMINISTRACIÓN DE RENTAS"
 gaceta_numero: 35782
 gaceta_fecha: "2021-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35782 (2021-11-26)|La Gaceta 35782]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35782 (2021-11-26) - Reglamento del Decreto 185-86 +3|La Gaceta 35782]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. sar-222-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211126-35782/download"
@@ -21,7 +21,7 @@ huella: "15f444451172d17b"
 | Tipo de acto | Acuerdo |
 | Número | SAR-222-2021 |
 | Emisor | SAR-SERVICIO DE ADMINISTRACIÓN DE RENTAS |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35782 (2021-11-26)\|La Gaceta 35782]] del 2021-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35782 (2021-11-26) - Reglamento del Decreto 185-86 +3\|La Gaceta 35782]] del 2021-11-26 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. sar-222-2021 |
 

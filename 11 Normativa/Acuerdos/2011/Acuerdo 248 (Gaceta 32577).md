@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 248"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32577
 gaceta_fecha: "2011-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32577 (2011-07-26)|La Gaceta 32577]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32577 (2011-07-26) - Prórroga del arancel cero al frijol rojo +5|La Gaceta 32577]]"
 paginas: "A. 6"
 sumario: "Acuerdo No. 248."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110726-32577/download"
@@ -21,7 +21,7 @@ huella: "e21e8edc249a3225"
 | Tipo de acto | Acuerdo |
 | Número | 248 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32577 (2011-07-26)\|La Gaceta 32577]] del 2011-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32577 (2011-07-26) - Prórroga del arancel cero al frijol rojo +5\|La Gaceta 32577]] del 2011-07-26 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 248. |
 

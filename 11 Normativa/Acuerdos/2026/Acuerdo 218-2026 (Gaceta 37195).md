@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 218-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG"
 gaceta_numero: 37195
 gaceta_fecha: "2026-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37195 (2026-07-16)|La Gaceta 37195]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37195 (2026-07-16) - Convenio SENASA y OIRSA, cuarentena +5|La Gaceta 37195]]"
 paginas: "A. 23 - 32"
 sumario: "Acuerdos Ejecutivos Números 216-2026, 217-2026, 218-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260716-37195/download"
@@ -21,7 +21,7 @@ huella: "a30103db548371c8"
 | Tipo de acto | Acuerdo |
 | Número | 218-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37195 (2026-07-16)\|La Gaceta 37195]] del 2026-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37195 (2026-07-16) - Convenio SENASA y OIRSA, cuarentena +5\|La Gaceta 37195]] del 2026-07-16 |
 | Páginas | A. 23 - 32 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números 216-2026, 217-2026, 218-2026 |
 

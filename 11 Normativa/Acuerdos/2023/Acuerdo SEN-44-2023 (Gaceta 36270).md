@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-44-2023"
 emisor: "Secretaría de Estado en el Despacho de Energía Renovable y Electricidad"
 gaceta_numero: 36270
 gaceta_fecha: "2023-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36270 (2023-07-01)|La Gaceta 36270]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36270 (2023-07-01) - Delegaciones (5)|La Gaceta 36270]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos. 363-2023, 386-2023, 395-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍA RENOVABLE Y ELECTRICIDAD: Acuerdo No. SEN-44-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230701-36270/download"
@@ -21,7 +21,7 @@ huella: "15db810e07dad35d"
 | Tipo de acto | Acuerdo |
 | Número | SEN-44-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Energía Renovable y Electricidad |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36270 (2023-07-01)\|La Gaceta 36270]] del 2023-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36270 (2023-07-01) - Delegaciones (5)\|La Gaceta 36270]] del 2023-07-01 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 363-2023, 386-2023, 395-2023; SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍA RENOVABLE Y ELECTRICIDAD: Acuerdo No. SEN-44-2023 |
 

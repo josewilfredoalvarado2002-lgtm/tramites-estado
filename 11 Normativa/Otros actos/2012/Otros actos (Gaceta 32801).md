@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 32801
 gaceta_fecha: "2012-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32801 (2012-04-21)|La Gaceta 32801]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32801 (2012-04-21) - Dispensas de edictos matrimoniales +4|La Gaceta 32801]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120421-32801/download"
@@ -21,7 +21,7 @@ huella: "2f195b2ad7bf5277"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32801 (2012-04-21)\|La Gaceta 32801]] del 2012-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32801 (2012-04-21) - Dispensas de edictos matrimoniales +4\|La Gaceta 32801]] del 2012-04-21 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

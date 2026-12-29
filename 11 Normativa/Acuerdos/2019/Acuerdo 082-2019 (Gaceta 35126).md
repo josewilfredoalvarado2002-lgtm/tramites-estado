@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 082-2019"
 emisor: "Agencia de Regulación Sanitaria"
 gaceta_numero: 35126
 gaceta_fecha: "2019-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35126 (2019-12-17)|La Gaceta 35126]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35126 (2019-12-17) - Supresión de COALIANZA +5|La Gaceta 35126]]"
 paginas: "A. 3 - 7"
 sumario: "Acuerdo No. 082-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191217-35126/download"
@@ -21,7 +21,7 @@ huella: "91f8cf4b7991a940"
 | Tipo de acto | Acuerdo |
 | Número | 082-2019 |
 | Emisor | Agencia de Regulación Sanitaria |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35126 (2019-12-17)\|La Gaceta 35126]] del 2019-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35126 (2019-12-17) - Supresión de COALIANZA +5\|La Gaceta 35126]] del 2019-12-17 |
 | Páginas | A. 3 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 082-2019 |
 

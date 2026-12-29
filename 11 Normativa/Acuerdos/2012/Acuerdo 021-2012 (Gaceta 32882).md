@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 021-2012"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32882
 gaceta_fecha: "2012-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32882 (2012-07-26)|La Gaceta 32882]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32882 (2012-07-26) - Reglamento Ley MIPYME|La Gaceta 32882]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ejecutivo No. 021-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120726-32882/download"
@@ -21,7 +21,7 @@ huella: "184e0a3e727af3c3"
 | Tipo de acto | Acuerdo |
 | Número | 021-2012 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32882 (2012-07-26)\|La Gaceta 32882]] del 2012-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32882 (2012-07-26) - Reglamento Ley MIPYME\|La Gaceta 32882]] del 2012-07-26 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 021-2012 |
 

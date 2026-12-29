@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 309-A-2015"
 emisor: "No consta en la fuente"
 gaceta_numero: 33973
 gaceta_fecha: "2016-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33973 (2016-03-01)|La Gaceta 33973]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33973 (2016-03-01) - Cancelaciones en Cuerpo de Bomberos +32|La Gaceta 33973]]"
 paginas: "A. 11 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160301-33973-2/download"
@@ -21,7 +21,7 @@ huella: "8c85b5f23fa542d2"
 | Tipo de acto | Acuerdo |
 | Número | 309-A-2015 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33973 (2016-03-01)\|La Gaceta 33973]] del 2016-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33973 (2016-03-01) - Cancelaciones en Cuerpo de Bomberos +32\|La Gaceta 33973]] del 2016-03-01 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

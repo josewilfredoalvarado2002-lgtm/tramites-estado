@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. CD-IP-004-2016"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 36384
 gaceta_fecha: "2023-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36384 (2023-11-15)|La Gaceta 36384]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36384 (2023-11-15) - Tasas por servicios de firma electrónica +2|La Gaceta 36384]]"
 paginas: "A. 4 - 8"
 sumario: "Certificación, Acuerdo No. CD-IP-004-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231115-36384/download"
@@ -21,7 +21,7 @@ huella: "7bfb6f37836d079e"
 | Tipo de acto | Acuerdo |
 | Número | CD-IP-004-2016 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36384 (2023-11-15)\|La Gaceta 36384]] del 2023-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36384 (2023-11-15) - Tasas por servicios de firma electrónica +2\|La Gaceta 36384]] del 2023-11-15 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. CD-IP-004-2016 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0466"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA"
 gaceta_numero: 33165
 gaceta_fecha: "2013-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33165 (2013-07-02)|La Gaceta 33165]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33165 (2013-07-02) - Contrato vial El Guanábano-Río Dulce +1|La Gaceta 33165]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 0466."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130702-33165/download"
@@ -21,7 +21,7 @@ huella: "c3e2c4b88041e87b"
 | Tipo de acto | Acuerdo |
 | Número | 0466 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33165 (2013-07-02)\|La Gaceta 33165]] del 2013-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33165 (2013-07-02) - Contrato vial El Guanábano-Río Dulce +1\|La Gaceta 33165]] del 2013-07-02 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 0466. |
 

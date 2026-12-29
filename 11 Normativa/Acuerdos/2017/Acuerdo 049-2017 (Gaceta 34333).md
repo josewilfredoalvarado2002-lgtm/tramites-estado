@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 049-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34333
 gaceta_fecha: "2017-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34333 (2017-05-09)|La Gaceta 34333]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34333 (2017-05-09) - Política Nacional de Empleo 2017-2028 +4|La Gaceta 34333]]"
 paginas: "A. 12 - 14"
 sumario: "Decretos Ejecutivos Nos. PCM-029-2017, 030-2017, 031-2017; SECRETARIA DE DESARROLLO ECONOMICO Acuerdos Ministeriales Nos. 048-2017, 049-2017 y 050-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170509-34333/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 049-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34333 (2017-05-09)\|La Gaceta 34333]] del 2017-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34333 (2017-05-09) - Política Nacional de Empleo 2017-2028 +4\|La Gaceta 34333]] del 2017-05-09 |
 | Páginas | A. 12 - 14 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos. PCM-029-2017, 030-2017, 031-2017; SECRETARIA DE DESARROLLO ECONOMICO Acuerdos Ministeriales Nos. 048-2017, 049-2017 y 050-2017 |
 

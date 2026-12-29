@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 063-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36532
 gaceta_fecha: "2024-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36532 (2024-05-13)|La Gaceta 36532]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36532 (2024-05-13) - Constancia Digital de Regímenes Especiales +1|La Gaceta 36532]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Ministerial No. 063-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240513-36532/download"
@@ -21,7 +21,7 @@ huella: "2d6d25761c34fa59"
 | Tipo de acto | Acuerdo |
 | Número | 063-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36532 (2024-05-13)\|La Gaceta 36532]] del 2024-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36532 (2024-05-13) - Constancia Digital de Regímenes Especiales +1\|La Gaceta 36532]] del 2024-05-13 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 063-2024 |
 

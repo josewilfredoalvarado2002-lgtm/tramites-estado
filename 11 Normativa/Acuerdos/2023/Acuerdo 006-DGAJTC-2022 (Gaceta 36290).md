@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 006-DGAJTC-2022"
 emisor: "No consta en la fuente"
 gaceta_numero: 36290
 gaceta_fecha: "2023-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36290 (2023-07-25)|La Gaceta 36290]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36290 (2023-07-25) - Derogación Decreto 57-2020, Procesal Penal +2|La Gaceta 36290]]"
 paginas: "A. 10 - 34"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230725-36290/download"
@@ -21,7 +21,7 @@ huella: "7b17fba8717429f3"
 | Tipo de acto | Acuerdo |
 | Número | 006-DGAJTC-2022 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36290 (2023-07-25)\|La Gaceta 36290]] del 2023-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36290 (2023-07-25) - Derogación Decreto 57-2020, Procesal Penal +2\|La Gaceta 36290]] del 2023-07-25 |
 | Páginas | A. 10 - 34 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

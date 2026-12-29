@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 322"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34133
 gaceta_fecha: "2016-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34133 (2016-09-08)|La Gaceta 34133]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34133 (2016-09-08) - Transferencia a la Presidencia +4|La Gaceta 34133]]"
 paginas: "A. 13 - 16"
 sumario: "Decreto Ejecutivo Número 011-2016,PCM-067-2016, PCM-070-2016 y PCM-072-2016.SECRETARÍA DE FINANZAS: Acuerdo Número. 322"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160908-34133/download"
@@ -21,7 +21,7 @@ huella: "ecc791f2440566d8"
 | Tipo de acto | Acuerdo |
 | Número | 322 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34133 (2016-09-08)\|La Gaceta 34133]] del 2016-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34133 (2016-09-08) - Transferencia a la Presidencia +4\|La Gaceta 34133]] del 2016-09-08 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 011-2016,PCM-067-2016, PCM-070-2016 y PCM-072-2016.SECRETARÍA DE FINANZAS: Acuerdo Número. 322 |
 

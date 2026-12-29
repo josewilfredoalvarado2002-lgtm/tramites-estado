@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 31-2023"
 emisor: "No consta en la fuente"
 gaceta_numero: 36266
 gaceta_fecha: "2023-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36266 (2023-06-27)|La Gaceta 36266]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36266 (2023-06-27) - Reglamento Interno Ejecución Presupuestaria +2|La Gaceta 36266]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230627-36266/download"
@@ -21,7 +21,7 @@ huella: "c8d3d9581ff2778a"
 | Tipo de acto | Decreto |
 | Número | PCM-31-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36266 (2023-06-27)\|La Gaceta 36266]] del 2023-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36266 (2023-06-27) - Reglamento Interno Ejecución Presupuestaria +2\|La Gaceta 36266]] del 2023-06-27 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

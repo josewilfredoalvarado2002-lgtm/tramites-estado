@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-125-2024"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36499
 gaceta_fecha: "2024-04-03"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36499 (2024-04-03)|La Gaceta 36499]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36499 (2024-04-03) - Obra de rehabilitación de carretera +1|La Gaceta 36499]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo Número SAR-125-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240403-36499/download"
@@ -21,7 +21,7 @@ huella: "376c25c9f9bca3e5"
 | Tipo de acto | Acuerdo |
 | Número | SAR-125-2024 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36499 (2024-04-03)\|La Gaceta 36499]] del 2024-04-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36499 (2024-04-03) - Obra de rehabilitación de carretera +1\|La Gaceta 36499]] del 2024-04-03 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número SAR-125-2024 |
 

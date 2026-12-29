@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 299-A-2018"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 34848
 gaceta_fecha: "2019-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34848 (2019-01-18)|La Gaceta 34848]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34848 (2019-01-18) - Reforma Reglamento Industria Militar +2|La Gaceta 34848]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo Ejecutivo No. 299-A-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190118-34848/download"
@@ -21,7 +21,7 @@ huella: "05f68983598724ce"
 | Tipo de acto | Acuerdo |
 | Número | 299-A-2018 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34848 (2019-01-18)\|La Gaceta 34848]] del 2019-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34848 (2019-01-18) - Reforma Reglamento Industria Militar +2\|La Gaceta 34848]] del 2019-01-18 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 299-A-2018 |
 

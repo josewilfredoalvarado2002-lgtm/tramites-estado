@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 144-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34956
 gaceta_fecha: "2019-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34956 (2019-05-29)|La Gaceta 34956]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34956 (2019-05-29) - Reglamento Normas de Presupuesto 2019 +4|La Gaceta 34956]]"
 paginas: "A. 8 - 20"
 sumario: "Acuerdo Ejecutivo No. 144-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190529-34956/download"
@@ -21,7 +21,7 @@ huella: "7256201e31f79513"
 | Tipo de acto | Acuerdo |
 | Número | 144-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34956 (2019-05-29)\|La Gaceta 34956]] del 2019-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34956 (2019-05-29) - Reglamento Normas de Presupuesto 2019 +4\|La Gaceta 34956]] del 2019-05-29 |
 | Páginas | A. 8 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 144-2019 |
 

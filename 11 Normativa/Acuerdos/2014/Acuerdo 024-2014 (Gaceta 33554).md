@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 024-2014"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 33554
 gaceta_fecha: "2014-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33554 (2014-10-13)|La Gaceta 33554]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33554 (2014-10-13) - Prórroga de registro de Técnico Forestal|La Gaceta 33554]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número 024-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141013-33554/download"
@@ -21,7 +21,7 @@ huella: "cb94529c436bdd93"
 | Tipo de acto | Acuerdo |
 | Número | 024-2014 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33554 (2014-10-13)\|La Gaceta 33554]] del 2014-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33554 (2014-10-13) - Prórroga de registro de Técnico Forestal\|La Gaceta 33554]] del 2014-10-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 024-2014. |
 

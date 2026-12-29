@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34673
 gaceta_fecha: "2018-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34673 (2018-06-22)|La Gaceta 34673]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34673 (2018-06-22) - Reforma Decreto PCM-002-2007, combustibles +1|La Gaceta 34673]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180622-34673/download"
@@ -21,7 +21,7 @@ huella: "4bb9acc776378f70"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34673 (2018-06-22)\|La Gaceta 34673]] del 2018-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34673 (2018-06-22) - Reforma Decreto PCM-002-2007, combustibles +1\|La Gaceta 34673]] del 2018-06-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

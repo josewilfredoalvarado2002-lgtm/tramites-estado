@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 003-SRECI-DSM-2026"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 37103
 gaceta_fecha: "2026-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25)|La Gaceta 37103]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25) - Ratificación Acuerdo 001-SRECIDSM-2026 +5|La Gaceta 37103]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo Ejecutivo No. 003-SRECI-DSM-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260325-37103/download"
@@ -21,7 +21,7 @@ huella: "25112f80e4d75982"
 | Tipo de acto | Acuerdo |
 | Número | 003-SRECI-DSM-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25)\|La Gaceta 37103]] del 2026-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25) - Ratificación Acuerdo 001-SRECIDSM-2026 +5\|La Gaceta 37103]] del 2026-03-25 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 003-SRECI-DSM-2026 |
 

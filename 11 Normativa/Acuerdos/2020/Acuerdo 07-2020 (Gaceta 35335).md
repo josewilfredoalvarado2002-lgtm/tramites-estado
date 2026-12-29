@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 07-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35335
 gaceta_fecha: "2020-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35335 (2020-08-06)|La Gaceta 35335]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35335 (2020-08-06) - Nombramiento en Asuntos Presidenciales +5|La Gaceta 35335]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos. 07-2020, 39-2020, 43-2020,44-2020, 51-2020, 54-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200806-35335/download"
@@ -21,7 +21,7 @@ huella: "e8720d61828757a8"
 | Tipo de acto | Acuerdo |
 | Número | 07-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35335 (2020-08-06)\|La Gaceta 35335]] del 2020-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35335 (2020-08-06) - Nombramiento en Asuntos Presidenciales +5\|La Gaceta 35335]] del 2020-08-06 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 07-2020, 39-2020, 43-2020,44-2020, 51-2020, 54-2020 |
 

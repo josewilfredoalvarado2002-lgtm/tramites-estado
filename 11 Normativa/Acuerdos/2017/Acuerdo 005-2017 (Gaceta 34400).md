@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 005-2017"
 emisor: "SECRETARÍA DE SALUD"
 gaceta_numero: 34400
 gaceta_fecha: "2017-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34400 (2017-07-26)|La Gaceta 34400]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34400 (2017-07-26) - Reglamento de Gestores de Salud +3|La Gaceta 34400]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo Ejecutivo No. 005-2017, Acuerdo No. 1732-2017, 1733-2017, 1734-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170726-34400/download"
@@ -21,7 +21,7 @@ huella: "fe3d60c03840f9c8"
 | Tipo de acto | Acuerdo |
 | Número | 005-2017 |
 | Emisor | SECRETARÍA DE SALUD |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34400 (2017-07-26)\|La Gaceta 34400]] del 2017-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34400 (2017-07-26) - Reglamento de Gestores de Salud +3\|La Gaceta 34400]] del 2017-07-26 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 005-2017, Acuerdo No. 1732-2017, 1733-2017, 1734-2017 |
 

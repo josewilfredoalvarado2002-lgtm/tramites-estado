@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 005-SG-2024"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36577
 gaceta_fecha: "2024-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36577 (2024-07-04)|La Gaceta 36577]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36577 (2024-07-04) - Prórroga de restricción de derechos +1|La Gaceta 36577]]"
 paginas: "A. 16 - 20"
 sumario: "Acuerdo No. 005-SG-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240704-36577/download"
@@ -21,7 +21,7 @@ huella: "a409da22b1c4205d"
 | Tipo de acto | Acuerdo |
 | Número | 005-SG-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36577 (2024-07-04)\|La Gaceta 36577]] del 2024-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36577 (2024-07-04) - Prórroga de restricción de derechos +1\|La Gaceta 36577]] del 2024-07-04 |
 | Páginas | A. 16 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 005-SG-2024 |
 

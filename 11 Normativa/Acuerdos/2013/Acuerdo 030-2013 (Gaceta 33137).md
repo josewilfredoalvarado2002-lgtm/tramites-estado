@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 030-2013"
 emisor: "Instituto Naciona de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 33137
 gaceta_fecha: "2013-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30)|La Gaceta 33137]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30) - Préstamo BCIE 2101 +3|La Gaceta 33137]]"
 paginas: "A. 32 - 35"
 sumario: "Acuerdo No. 030-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130530-33137/download"
@@ -21,7 +21,7 @@ huella: "faa19cecabfaf920"
 | Tipo de acto | Acuerdo |
 | Número | 030-2013 |
 | Emisor | Instituto Naciona de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30)\|La Gaceta 33137]] del 2013-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30) - Préstamo BCIE 2101 +3\|La Gaceta 33137]] del 2013-05-30 |
 | Páginas | A. 32 - 35 |
 | Según el sumario de La Gaceta | Acuerdo No. 030-2013. |
 

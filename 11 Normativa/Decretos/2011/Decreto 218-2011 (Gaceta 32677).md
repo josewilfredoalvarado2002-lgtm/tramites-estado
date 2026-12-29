@@ -6,7 +6,7 @@ titulo: "DECRETO No. 218-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32677
 gaceta_fecha: "2011-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32677 (2011-11-24)|La Gaceta 32677]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32677 (2011-11-24) - Contrato de generación distribuida, equipo|La Gaceta 32677]]"
 paginas: "A. 1 - 36"
 sumario: "Decreto No. 218-2011Decreta: Aprobar en todas y cada una de sus partes el CONTRATO No. 57-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111124-32677/download"
@@ -21,7 +21,7 @@ huella: "2b7e045e064f2527"
 | Tipo de acto | Decreto |
 | Número | 218-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32677 (2011-11-24)\|La Gaceta 32677]] del 2011-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32677 (2011-11-24) - Contrato de generación distribuida, equipo\|La Gaceta 32677]] del 2011-11-24 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Decreto No. 218-2011Decreta: Aprobar en todas y cada una de sus partes el CONTRATO No. 57-2011. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33028
 gaceta_fecha: "2013-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33028 (2013-01-18)|La Gaceta 33028]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33028 (2013-01-18) - Delegación para juramentación +1|La Gaceta 33028]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130118-33028/download"
@@ -21,7 +21,7 @@ huella: "dd8bb004c495ec01"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33028 (2013-01-18)\|La Gaceta 33028]] del 2013-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33028 (2013-01-18) - Delegación para juramentación +1\|La Gaceta 33028]] del 2013-01-18 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

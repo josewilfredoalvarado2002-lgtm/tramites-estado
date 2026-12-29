@@ -6,7 +6,7 @@ titulo: "DECRETO No. 69-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33139
 gaceta_fecha: "2013-06-01"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33139 (2013-06-01)|La Gaceta 33139]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33139 (2013-06-01) - Reforma Ley del Cuerpo de Bomberos +3|La Gaceta 33139]]"
 paginas: "A. 2"
 sumario: "Decreto No. 69-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130601-33139/download"
@@ -21,7 +21,7 @@ huella: "c3a528f71dc630cc"
 | Tipo de acto | Decreto |
 | Número | 69-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33139 (2013-06-01)\|La Gaceta 33139]] del 2013-06-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33139 (2013-06-01) - Reforma Ley del Cuerpo de Bomberos +3\|La Gaceta 33139]] del 2013-06-01 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Decreto No. 69-2013. |
 

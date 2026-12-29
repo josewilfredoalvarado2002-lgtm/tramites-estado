@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 171-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35912
 gaceta_fecha: "2022-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35912 (2022-05-02)|La Gaceta 35912]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35912 (2022-05-02) - Emergencia Sanitaria 2022 +12|La Gaceta 35912]]"
 paginas: "A. 5"
 sumario: "Acuerdos Ejecutivos Nos. 004-2022, 308-2022, 310-2022, 313-2022, 170-2022, 171-2022, 208-2022, 015-2022, 016-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220502-35912-2/download"
@@ -21,7 +21,7 @@ huella: "7ded61b0b92225e6"
 | Tipo de acto | Acuerdo |
 | Número | 171-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35912 (2022-05-02)\|La Gaceta 35912]] del 2022-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35912 (2022-05-02) - Emergencia Sanitaria 2022 +12\|La Gaceta 35912]] del 2022-05-02 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 004-2022, 308-2022, 310-2022, 313-2022, 170-2022, 171-2022, 208-2022, 015-2022, 016-2022 |
 

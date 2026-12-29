@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo 00394"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34158
 gaceta_fecha: "2016-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34158 (2016-10-10)|La Gaceta 34158]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34158 (2016-10-10) - Bancos de materiales, El Porvenir y Esquías|La Gaceta 34158]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo 00394"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161010-34158/download"
@@ -21,7 +21,7 @@ huella: "c37f604e831f16eb"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34158 (2016-10-10)\|La Gaceta 34158]] del 2016-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34158 (2016-10-10) - Bancos de materiales, El Porvenir y Esquías\|La Gaceta 34158]] del 2016-10-10 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo 00394 |
 

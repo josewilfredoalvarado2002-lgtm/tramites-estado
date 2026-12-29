@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 033-2022"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 35848
 gaceta_fecha: "2022-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35848 (2022-02-14)|La Gaceta 35848]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35848 (2022-02-14) - Interpretación Código Tributario, art. 113 +2|La Gaceta 35848]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. 033-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220214-35848/download"
@@ -21,7 +21,7 @@ huella: "2a6958684cea8d29"
 | Tipo de acto | Acuerdo |
 | Número | 033-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35848 (2022-02-14)\|La Gaceta 35848]] del 2022-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35848 (2022-02-14) - Interpretación Código Tributario, art. 113 +2\|La Gaceta 35848]] del 2022-02-14 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 033-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 133-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34249
 gaceta_fecha: "2017-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34249 (2017-01-26)|La Gaceta 34249]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34249 (2017-01-26) - Interpretación Decreto 38-2016, mercados +8|La Gaceta 34249]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Ministeriales Nos. 129-2016,130-2016, 131-2016, 132-2016, 133-2016, 134-2016, 135-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170126-34249/download"
@@ -21,7 +21,7 @@ huella: "f2b303e89beb6c07"
 | Tipo de acto | Acuerdo |
 | Número | 133-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34249 (2017-01-26)\|La Gaceta 34249]] del 2017-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34249 (2017-01-26) - Interpretación Decreto 38-2016, mercados +8\|La Gaceta 34249]] del 2017-01-26 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 129-2016,130-2016, 131-2016, 132-2016, 133-2016, 134-2016, 135-2016. |
 

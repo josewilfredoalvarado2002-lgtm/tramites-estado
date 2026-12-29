@@ -6,7 +6,7 @@ titulo: "ACUERDO No.07/2021.- Sesión No.3903 del 3 de junio de"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35731
 gaceta_fecha: "2021-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35731 (2021-09-28)|La Gaceta 35731]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35731 (2021-09-28) - Normativa del Mercado de Divisas|La Gaceta 35731]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 07/2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210928-35731/download"
@@ -21,7 +21,7 @@ huella: "4dcc801cbaf69663"
 | Tipo de acto | Acuerdo |
 | Número | 07/2021 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35731 (2021-09-28)\|La Gaceta 35731]] del 2021-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35731 (2021-09-28) - Normativa del Mercado de Divisas\|La Gaceta 35731]] del 2021-09-28 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 07/2021 |
 

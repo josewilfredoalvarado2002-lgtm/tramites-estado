@@ -6,7 +6,7 @@ titulo: "ACUERDO C.G. No. 017-2024"
 emisor: "Secretaría de Estado en el Despacho de Defensa"
 gaceta_numero: 36723
 gaceta_fecha: "2024-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36723 (2024-12-24)|La Gaceta 36723]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36723 (2024-12-24) - Condecoración Gran Cruz Fuerzas Armadas +1|La Gaceta 36723]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo C.G. No. 017-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241224-36723/download"
@@ -21,7 +21,7 @@ huella: "f1f1d77393382bf2"
 | Tipo de acto | Acuerdo |
 | Número | 017-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36723 (2024-12-24)\|La Gaceta 36723]] del 2024-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36723 (2024-12-24) - Condecoración Gran Cruz Fuerzas Armadas +1\|La Gaceta 36723]] del 2024-12-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo C.G. No. 017-2024 |
 

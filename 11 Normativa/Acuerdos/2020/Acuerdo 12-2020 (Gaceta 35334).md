@@ -6,7 +6,7 @@ titulo: "ACUERDO No.12/2020.- Sesión No.3847 del 24 de julio de"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35334
 gaceta_fecha: "2020-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35334 (2020-08-05)|La Gaceta 35334]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35334 (2020-08-05) - Reforma Reglamento Fondo de Garantía Mipymes|La Gaceta 35334]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo No. 12/2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200805-35334/download"
@@ -21,7 +21,7 @@ huella: "f67e8755c17609ac"
 | Tipo de acto | Acuerdo |
 | Número | 12/2020 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35334 (2020-08-05)\|La Gaceta 35334]] del 2020-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35334 (2020-08-05) - Reforma Reglamento Fondo de Garantía Mipymes\|La Gaceta 35334]] del 2020-08-05 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 12/2020 |
 

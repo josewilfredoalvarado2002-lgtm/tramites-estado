@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 32-2012"
 emisor: "SECRETARÍA DE INDUSTRIA Y COMERCIO"
 gaceta_numero: 32868
 gaceta_fecha: "2012-07-10"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32868 (2012-07-10)|La Gaceta 32868]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32868 (2012-07-10) - Precios de los combustibles (2)|La Gaceta 32868]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 29-2012 y 32-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120710-32868/download"
@@ -21,7 +21,7 @@ huella: "959698fc01cef502"
 | Tipo de acto | Acuerdo |
 | Número | 32-2012 |
 | Emisor | SECRETARÍA DE INDUSTRIA Y COMERCIO |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32868 (2012-07-10)\|La Gaceta 32868]] del 2012-07-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32868 (2012-07-10) - Precios de los combustibles (2)\|La Gaceta 32868]] del 2012-07-10 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 29-2012 y 32-2012. |
 

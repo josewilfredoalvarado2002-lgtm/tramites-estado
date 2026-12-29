@@ -6,7 +6,7 @@ titulo: "DECRETO No. 108-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35797
 gaceta_fecha: "2021-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35797 (2021-12-14)|La Gaceta 35797]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35797 (2021-12-14) - Ratificación Decreto PCM-130-2021 +2|La Gaceta 35797]]"
 paginas: "A. 1 - 8"
 sumario: "Decretos Nos. 108-2021, 109-2021, 111-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211214-35797/download"
@@ -21,7 +21,7 @@ huella: "794cf985645b6a85"
 | Tipo de acto | Decreto |
 | Número | 108-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35797 (2021-12-14)\|La Gaceta 35797]] del 2021-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35797 (2021-12-14) - Ratificación Decreto PCM-130-2021 +2\|La Gaceta 35797]] del 2021-12-14 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 108-2021, 109-2021, 111-2021 |
 

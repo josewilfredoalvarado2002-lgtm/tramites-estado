@@ -6,7 +6,7 @@ titulo: "DECRETO No. 124-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35807
 gaceta_fecha: "2021-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35807 (2021-12-27)|La Gaceta 35807]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35807 (2021-12-27) - Reglamento Ley de Protección al Consumidor +2|La Gaceta 35807]]"
 paginas: "A. 33 - 36"
 sumario: "Decretos Nos. 113-2021, 124-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211227-35807/download"
@@ -21,7 +21,7 @@ huella: "9624842dcd78c509"
 | Tipo de acto | Decreto |
 | Número | 124-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35807 (2021-12-27)\|La Gaceta 35807]] del 2021-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35807 (2021-12-27) - Reglamento Ley de Protección al Consumidor +2\|La Gaceta 35807]] del 2021-12-27 |
 | Páginas | A. 33 - 36 |
 | Según el sumario de La Gaceta | Decretos Nos. 113-2021, 124-2021 |
 

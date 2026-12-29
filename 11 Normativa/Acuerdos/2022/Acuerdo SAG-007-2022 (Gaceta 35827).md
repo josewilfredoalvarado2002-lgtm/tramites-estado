@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-007-2022"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35827
 gaceta_fecha: "2022-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20)|La Gaceta 35827]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20) - Reforma Ley Orgánica del Poder Legislativo +6|La Gaceta 35827]]"
 paginas: "A. 5 - 9"
 sumario: "Acuerdo No. SAG-007-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220120-35827/download"
@@ -21,7 +21,7 @@ huella: "32862d1b0341827c"
 | Tipo de acto | Acuerdo |
 | Número | SAG-007-2022 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20)\|La Gaceta 35827]] del 2022-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20) - Reforma Ley Orgánica del Poder Legislativo +6\|La Gaceta 35827]] del 2022-01-20 |
 | Páginas | A. 5 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-007-2022 |
 

@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34664
 gaceta_fecha: "2018-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34664 (2018-06-12)|La Gaceta 34664]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34664 (2018-06-12) - Delegación de firmas +2|La Gaceta 34664]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180612-34664/download"
@@ -21,7 +21,7 @@ huella: "e06aac9506d5cfd4"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34664 (2018-06-12)\|La Gaceta 34664]] del 2018-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34664 (2018-06-12) - Delegación de firmas +2\|La Gaceta 34664]] del 2018-06-12 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

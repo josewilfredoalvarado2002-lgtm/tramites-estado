@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 450-2023"
 emisor: "AGENCIA DE REGULACIÓN SANITARIA ARSA"
 gaceta_numero: 36292
 gaceta_fecha: "2023-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36292 (2023-07-27)|La Gaceta 36292]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36292 (2023-07-27) - Reglamento de Productos Fitosanitarios|La Gaceta 36292]]"
 paginas: "A. 1 - 36"
 sumario: "Acuerdos No. 450-2023; SERVICIO NACIONAL DE SANIDAD E INOCUIDADAGROALIMENTARIA SENASA: Acuerdos C.D. SENASA 002-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230727-36292/download"
@@ -21,7 +21,7 @@ huella: "0ea96d1488f6c1b7"
 | Tipo de acto | Acuerdo |
 | Número | 450-2023 |
 | Emisor | AGENCIA DE REGULACIÓN SANITARIA ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36292 (2023-07-27)\|La Gaceta 36292]] del 2023-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36292 (2023-07-27) - Reglamento de Productos Fitosanitarios\|La Gaceta 36292]] del 2023-07-27 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Acuerdos No. 450-2023; SERVICIO NACIONAL DE SANIDAD E INOCUIDADAGROALIMENTARIA SENASA: Acuerdos C.D. SENASA 002-2023 |
 

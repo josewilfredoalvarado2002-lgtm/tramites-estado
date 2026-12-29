@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 054-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 34755
 gaceta_fecha: "2018-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34755 (2018-09-27)|La Gaceta 34755]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34755 (2018-09-27) - Gastos de representación 2018 +5|La Gaceta 34755]]"
 paginas: "A. 21 - 22"
 sumario: "Acuerdo Ejecutivo número 054-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180927-34755/download"
@@ -21,7 +21,7 @@ huella: "00dc0c0535f752c1"
 | Tipo de acto | Acuerdo |
 | Número | 054-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34755 (2018-09-27)\|La Gaceta 34755]] del 2018-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34755 (2018-09-27) - Gastos de representación 2018 +5\|La Gaceta 34755]] del 2018-09-27 |
 | Páginas | A. 21 - 22 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 054-2018 |
 

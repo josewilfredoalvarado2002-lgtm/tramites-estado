@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDFM 38-2012"
 emisor: "No consta en la fuente"
 gaceta_numero: 32820
 gaceta_fecha: "2012-05-15"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32820 (2012-05-15)|La Gaceta 32820]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32820 (2012-05-15) - Reforma Ley Electoral +8|La Gaceta 32820]]"
 paginas: "A. 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120515-32820/download"
@@ -21,7 +21,7 @@ huella: "ab60623c0fa45d00"
 | Tipo de acto | Acuerdo |
 | Número | GDFM-38-2012 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32820 (2012-05-15)\|La Gaceta 32820]] del 2012-05-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32820 (2012-05-15) - Reforma Ley Electoral +8\|La Gaceta 32820]] del 2012-05-15 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

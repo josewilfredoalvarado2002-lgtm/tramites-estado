@@ -6,7 +6,7 @@ titulo: "DECRETO N. 57-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34736
 gaceta_fecha: "2018-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04)|La Gaceta 34736]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04) - Reglamento Almacenes Generales de Depósito +6|La Gaceta 34736]]"
 paginas: "A. 30 - 32"
 sumario: "Decreto No. 57-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180904-34736/download"
@@ -21,7 +21,7 @@ huella: "60cdd0565b85c67c"
 | Tipo de acto | Decreto |
 | Número | 57-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04)\|La Gaceta 34736]] del 2018-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34736 (2018-09-04) - Reglamento Almacenes Generales de Depósito +6\|La Gaceta 34736]] del 2018-09-04 |
 | Páginas | A. 30 - 32 |
 | Según el sumario de La Gaceta | Decreto No. 57-2018 |
 

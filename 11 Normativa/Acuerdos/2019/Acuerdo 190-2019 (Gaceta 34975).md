@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 190-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34975
 gaceta_fecha: "2019-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34975 (2019-06-20)|La Gaceta 34975]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34975 (2019-06-20) - Tratado de Libre Comercio con Corea +3|La Gaceta 34975]]"
 paginas: "A. 8 - 11"
 sumario: "Acuerdo No. 190-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190620-34975/download"
@@ -21,7 +21,7 @@ huella: "d9fc909ece7bdbcf"
 | Tipo de acto | Acuerdo |
 | Número | 190-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34975 (2019-06-20)\|La Gaceta 34975]] del 2019-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34975 (2019-06-20) - Tratado de Libre Comercio con Corea +3\|La Gaceta 34975]] del 2019-06-20 |
 | Páginas | A. 8 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 190-2019 |
 

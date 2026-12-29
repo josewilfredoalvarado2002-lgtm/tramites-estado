@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 040"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34006
 gaceta_fecha: "2016-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34006 (2016-04-12)|La Gaceta 34006]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34006 (2016-04-12) - Enmienda de financiación FIDA, PROLENCA +2|La Gaceta 34006]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 040, Acuerdos Nos. 144, 147."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160412-34006-2/download"
@@ -21,7 +21,7 @@ huella: "e52a9ee5ba38053a"
 | Tipo de acto | Acuerdo |
 | Número | 040 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34006 (2016-04-12)\|La Gaceta 34006]] del 2016-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34006 (2016-04-12) - Enmienda de financiación FIDA, PROLENCA +2\|La Gaceta 34006]] del 2016-04-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 040, Acuerdos Nos. 144, 147. |
 

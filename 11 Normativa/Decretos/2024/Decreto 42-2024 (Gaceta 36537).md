@@ -6,7 +6,7 @@ titulo: "DECRETO No. 42-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36537
 gaceta_fecha: "2024-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36537 (2024-05-18)|La Gaceta 36537]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36537 (2024-05-18) - Reglamento Ley de Alerta AMBER +3|La Gaceta 36537]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Nos. 41-2024, 42-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240518-36537/download"
@@ -21,7 +21,7 @@ huella: "c42dea963c7f5002"
 | Tipo de acto | Decreto |
 | Número | 42-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36537 (2024-05-18)\|La Gaceta 36537]] del 2024-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36537 (2024-05-18) - Reglamento Ley de Alerta AMBER +3\|La Gaceta 36537]] del 2024-05-18 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 41-2024, 42-2024 |
 

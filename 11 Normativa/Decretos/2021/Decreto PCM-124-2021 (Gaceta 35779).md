@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-124-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35779
 gaceta_fecha: "2021-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35779 (2021-11-23)|La Gaceta 35779]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35779 (2021-11-23) - Reforma Decreto PCM-077-2020 +1|La Gaceta 35779]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto Ejecutivo número PCM-124-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211123-35779/download"
@@ -21,7 +21,7 @@ huella: "8beecdd3856fd888"
 | Tipo de acto | Decreto |
 | Número | PCM-124-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35779 (2021-11-23)\|La Gaceta 35779]] del 2021-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35779 (2021-11-23) - Reforma Decreto PCM-077-2020 +1\|La Gaceta 35779]] del 2021-11-23 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-124-2021 |
 

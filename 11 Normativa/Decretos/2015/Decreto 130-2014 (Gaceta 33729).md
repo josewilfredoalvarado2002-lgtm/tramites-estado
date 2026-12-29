@@ -6,7 +6,7 @@ titulo: "DECRETO No. 130-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33729
 gaceta_fecha: "2015-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33729 (2015-05-14)|La Gaceta 33729]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33729 (2015-05-14) - Reforma Ley del INJUPEMP +3|La Gaceta 33729]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150514-33729/download"
@@ -21,7 +21,7 @@ huella: "25091435b977b9da"
 | Tipo de acto | Decreto |
 | Número | 130-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33729 (2015-05-14)\|La Gaceta 33729]] del 2015-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33729 (2015-05-14) - Reforma Ley del INJUPEMP +3\|La Gaceta 33729]] del 2015-05-14 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

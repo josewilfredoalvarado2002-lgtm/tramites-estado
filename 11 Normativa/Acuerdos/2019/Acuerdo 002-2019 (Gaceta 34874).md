@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 002-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 34874
 gaceta_fecha: "2019-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34874 (2019-02-18)|La Gaceta 34874]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34874 (2019-02-18) - Gastos de representación 2019 +1|La Gaceta 34874]]"
 paginas: "A. 4"
 sumario: "Acuerdo Ejecutivo número 002-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190218-34874/download"
@@ -21,7 +21,7 @@ huella: "c8b4dca73d155d8c"
 | Tipo de acto | Acuerdo |
 | Número | 002-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34874 (2019-02-18)\|La Gaceta 34874]] del 2019-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34874 (2019-02-18) - Gastos de representación 2019 +1\|La Gaceta 34874]] del 2019-02-18 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 002-2019 |
 

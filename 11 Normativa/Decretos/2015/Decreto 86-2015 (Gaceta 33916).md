@@ -6,7 +6,7 @@ titulo: "DECRETO No. 86-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33916
 gaceta_fecha: "2015-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33916 (2015-12-23)|La Gaceta 33916]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33916 (2015-12-23) - Amnistía en deudas de energía eléctrica +2|La Gaceta 33916]]"
 paginas: "A. 9"
 sumario: "Decreto No. 86-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151223-33916/download"
@@ -21,7 +21,7 @@ huella: "0a8fc2f9fed611f1"
 | Tipo de acto | Decreto |
 | Número | 86-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33916 (2015-12-23)\|La Gaceta 33916]] del 2015-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33916 (2015-12-23) - Amnistía en deudas de energía eléctrica +2\|La Gaceta 33916]] del 2015-12-23 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Decreto No. 86-2015 |
 

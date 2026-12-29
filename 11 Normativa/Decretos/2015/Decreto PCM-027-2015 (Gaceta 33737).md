@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-027-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33737
 gaceta_fecha: "2015-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33737 (2015-05-23)|La Gaceta 33737]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33737 (2015-05-23) - Reforma Ley de Defensa de la Competencia +2|La Gaceta 33737]]"
 paginas: "A. 6 - 7"
 sumario: "Decreto Ejecutivo Número PCM-027-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150523-33737/download"
@@ -21,7 +21,7 @@ huella: "d77fbda598fded30"
 | Tipo de acto | Decreto |
 | Número | PCM-027-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33737 (2015-05-23)\|La Gaceta 33737]] del 2015-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33737 (2015-05-23) - Reforma Ley de Defensa de la Competencia +2\|La Gaceta 33737]] del 2015-05-23 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-027-2015. |
 

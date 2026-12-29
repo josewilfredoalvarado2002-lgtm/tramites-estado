@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0399-SE-2019"
 emisor: "Secretaría de Educación"
 gaceta_numero: 35022
 gaceta_fecha: "2019-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35022 (2019-08-14)|La Gaceta 35022]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35022 (2019-08-14) - Derogación Acuerdo 299-A-2018 +4|La Gaceta 35022]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0399-SE-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190814-35022/download"
@@ -21,7 +21,7 @@ huella: "fcad88dc6b301dd6"
 | Tipo de acto | Acuerdo |
 | Número | 0399-SE-2019 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35022 (2019-08-14)\|La Gaceta 35022]] del 2019-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35022 (2019-08-14) - Derogación Acuerdo 299-A-2018 +4\|La Gaceta 35022]] del 2019-08-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0399-SE-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 042-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34919
 gaceta_fecha: "2019-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34919 (2019-04-11)|La Gaceta 34919]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34919 (2019-04-11) - Addendum al convenio de compra de granos|La Gaceta 34919]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 042-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190411-34919/download"
@@ -21,7 +21,7 @@ huella: "1829fdb7e05ffbfb"
 | Tipo de acto | Acuerdo |
 | Número | 042-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34919 (2019-04-11)\|La Gaceta 34919]] del 2019-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34919 (2019-04-11) - Addendum al convenio de compra de granos\|La Gaceta 34919]] del 2019-04-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 042-2019 |
 

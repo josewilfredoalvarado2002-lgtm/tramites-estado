@@ -6,7 +6,7 @@ titulo: "DECRETO No. 14-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36200
 gaceta_fecha: "2023-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36200 (2023-04-10)|La Gaceta 36200]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36200 (2023-04-10) - Ampliación de la Amnistía Vehicular|La Gaceta 36200]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 14-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230410-36200/download"
@@ -21,7 +21,7 @@ huella: "4bc0923e31da45be"
 | Tipo de acto | Decreto |
 | Número | 14-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36200 (2023-04-10)\|La Gaceta 36200]] del 2023-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36200 (2023-04-10) - Ampliación de la Amnistía Vehicular\|La Gaceta 36200]] del 2023-04-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 14-2023 |
 

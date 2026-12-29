@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 794-2021"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 35567
 gaceta_fecha: "2021-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10)|La Gaceta 35567]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10) - Autorización a la PGR, resolución SAG +6|La Gaceta 35567]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo número 794-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210410-35567/download"
@@ -21,7 +21,7 @@ huella: "00d09a8287fad9ca"
 | Tipo de acto | Acuerdo |
 | Número | 794-2021 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10)\|La Gaceta 35567]] del 2021-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10) - Autorización a la PGR, resolución SAG +6\|La Gaceta 35567]] del 2021-04-10 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo número 794-2021 |
 

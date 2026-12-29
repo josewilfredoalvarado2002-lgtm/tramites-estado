@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-159-2023"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36325
 gaceta_fecha: "2023-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36325 (2023-09-04)|La Gaceta 36325]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36325 (2023-09-04) - Prórroga Comisión Interventora INPREMA +2|La Gaceta 36325]]"
 paginas: "A. 4 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230904-36325/download"
@@ -21,7 +21,7 @@ huella: "664a0285c92315d5"
 | Tipo de acto | Acuerdo |
 | Número | SAG-159-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36325 (2023-09-04)\|La Gaceta 36325]] del 2023-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36325 (2023-09-04) - Prórroga Comisión Interventora INPREMA +2\|La Gaceta 36325]] del 2023-09-04 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

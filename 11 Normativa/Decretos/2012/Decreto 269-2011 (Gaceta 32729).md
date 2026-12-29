@@ -6,7 +6,7 @@ titulo: "DECRETO No. 269-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32729
 gaceta_fecha: "2012-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32729 (2012-01-24)|La Gaceta 32729]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32729 (2012-01-24) - Reforma de la Constitución, artículo 102 +1|La Gaceta 32729]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO269-2011 Decreta: Reformar por adición el Artículo 102 de la CONSTITUCIÓN DE LA REPÚBLICA."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210124-32728/download"
@@ -21,7 +21,7 @@ huella: "1138cbfe8cbd4c4d"
 | Tipo de acto | Decreto |
 | Número | 269-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32729 (2012-01-24)\|La Gaceta 32729]] del 2012-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32729 (2012-01-24) - Reforma de la Constitución, artículo 102 +1\|La Gaceta 32729]] del 2012-01-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO269-2011 Decreta: Reformar por adición el Artículo 102 de la CONSTITUCIÓN DE LA REPÚBLICA. |
 

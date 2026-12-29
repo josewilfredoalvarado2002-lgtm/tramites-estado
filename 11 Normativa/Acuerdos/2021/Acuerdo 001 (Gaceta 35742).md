@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 001"
 emisor: "Agencia Hondureña de Aeronautica Civil"
 gaceta_numero: 35742
 gaceta_fecha: "2021-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35742 (2021-10-09)|La Gaceta 35742]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35742 (2021-10-09) - Traslado de plazas a INSEP +1|La Gaceta 35742]]"
 paginas: "A. 15 - 20"
 sumario: "Acuerdo Ejecutivo No. 001"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211009-35742/download"
@@ -21,7 +21,7 @@ huella: "26952bc1455c6144"
 | Tipo de acto | Acuerdo |
 | Número | 001 |
 | Emisor | Agencia Hondureña de Aeronautica Civil |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35742 (2021-10-09)\|La Gaceta 35742]] del 2021-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35742 (2021-10-09) - Traslado de plazas a INSEP +1\|La Gaceta 35742]] del 2021-10-09 |
 | Páginas | A. 15 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 001 |
 

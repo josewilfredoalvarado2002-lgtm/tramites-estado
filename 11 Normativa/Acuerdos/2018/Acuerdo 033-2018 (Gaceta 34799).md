@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 033-2018"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS YVIDA SILVESTRE"
 gaceta_numero: 34799
 gaceta_fecha: "2018-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20)|La Gaceta 34799]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20) - Reforma Ley Orgánica de la UNAH +4|La Gaceta 34799]]"
 paginas: "A. 26 - 28"
 sumario: "Acuerdo número 033-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181120-34799/download"
@@ -21,7 +21,7 @@ huella: "0f386c83dfe9fcaf"
 | Tipo de acto | Acuerdo |
 | Número | 033-2018 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS YVIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20)\|La Gaceta 34799]] del 2018-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20) - Reforma Ley Orgánica de la UNAH +4\|La Gaceta 34799]] del 2018-11-20 |
 | Páginas | A. 26 - 28 |
 | Según el sumario de La Gaceta | Acuerdo número 033-2018 |
 

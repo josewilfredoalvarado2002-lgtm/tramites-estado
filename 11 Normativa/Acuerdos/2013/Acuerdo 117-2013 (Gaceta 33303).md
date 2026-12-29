@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 117-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33303
 gaceta_fecha: "2013-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33303 (2013-12-13)|La Gaceta 33303]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33303 (2013-12-13) - Uso de donación de Taiwán a Bomberos +1|La Gaceta 33303]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 117-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131213-33303/download"
@@ -21,7 +21,7 @@ huella: "2013875d84af5bde"
 | Tipo de acto | Acuerdo |
 | Número | 117-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33303 (2013-12-13)\|La Gaceta 33303]] del 2013-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33303 (2013-12-13) - Uso de donación de Taiwán a Bomberos +1\|La Gaceta 33303]] del 2013-12-13 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 117-2013. |
 

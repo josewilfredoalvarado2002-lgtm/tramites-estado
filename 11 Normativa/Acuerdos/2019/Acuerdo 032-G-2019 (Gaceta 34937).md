@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 032-G-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 34937
 gaceta_fecha: "2019-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34937 (2019-05-07)|La Gaceta 34937]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34937 (2019-05-07) - Emergencia de energía, litoral Atlántico +6|La Gaceta 34937]]"
 paginas: "A. 30 - 35"
 sumario: "Acuerdos Nos. 032-B-2019, 032-C-2019, 032-D-2019, 032-E-2019, 032-F-2019, 032-G-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190507-34937/download"
@@ -21,7 +21,7 @@ huella: "f8f72640e13c81d6"
 | Tipo de acto | Acuerdo |
 | Número | 032-G-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34937 (2019-05-07)\|La Gaceta 34937]] del 2019-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34937 (2019-05-07) - Emergencia de energía, litoral Atlántico +6\|La Gaceta 34937]] del 2019-05-07 |
 | Páginas | A. 30 - 35 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 032-B-2019, 032-C-2019, 032-D-2019, 032-E-2019, 032-F-2019, 032-G-2019 |
 

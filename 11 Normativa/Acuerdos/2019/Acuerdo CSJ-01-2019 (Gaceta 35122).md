@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CSJ-01-2019."
 emisor: "CORTE SUPREMA DE JUSTICIA"
 gaceta_numero: 35122
 gaceta_fecha: "2019-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35122 (2019-12-12)|La Gaceta 35122]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35122 (2019-12-12) - Reforma Ley del FONAC +4|La Gaceta 35122]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdos Nos. CSJ-01-2019, CSJ-02-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191212-35122/download"
@@ -21,7 +21,7 @@ huella: "4a81223a2ee5d442"
 | Tipo de acto | Acuerdo |
 | Número | CSJ-01-2019 |
 | Emisor | CORTE SUPREMA DE JUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35122 (2019-12-12)\|La Gaceta 35122]] del 2019-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35122 (2019-12-12) - Reforma Ley del FONAC +4\|La Gaceta 35122]] del 2019-12-12 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. CSJ-01-2019, CSJ-02-2019 |
 

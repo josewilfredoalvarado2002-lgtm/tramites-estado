@@ -6,7 +6,7 @@ titulo: "DECRETO No. 93-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34737
 gaceta_fecha: "2018-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34737 (2018-09-05)|La Gaceta 34737]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34737 (2018-09-05) - Financiamiento del IHCAFE +3|La Gaceta 34737]]"
 paginas: "A. 6 - 8"
 sumario: "Decreto No. 93-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180905-34737/download"
@@ -21,7 +21,7 @@ huella: "28e5b2d9c2095f40"
 | Tipo de acto | Decreto |
 | Número | 93-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34737 (2018-09-05)\|La Gaceta 34737]] del 2018-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34737 (2018-09-05) - Financiamiento del IHCAFE +3\|La Gaceta 34737]] del 2018-09-05 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 93-2018 |
 

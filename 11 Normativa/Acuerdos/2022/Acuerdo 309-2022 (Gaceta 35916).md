@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 309-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35916
 gaceta_fecha: "2022-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35916 (2022-05-06)|La Gaceta 35916]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35916 (2022-05-06) - Cancelación de Subcomisionado Nacional +2|La Gaceta 35916]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Nos. 309-2022, 311-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220506-35916/download"
@@ -21,7 +21,7 @@ huella: "b10475b5e05dbe7a"
 | Tipo de acto | Acuerdo |
 | Número | 309-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35916 (2022-05-06)\|La Gaceta 35916]] del 2022-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35916 (2022-05-06) - Cancelación de Subcomisionado Nacional +2\|La Gaceta 35916]] del 2022-05-06 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 309-2022, 311-2022 |
 

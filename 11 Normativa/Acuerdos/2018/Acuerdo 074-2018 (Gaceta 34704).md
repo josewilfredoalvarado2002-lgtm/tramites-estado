@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 074-2018"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34704
 gaceta_fecha: "2018-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34704 (2018-07-28)|La Gaceta 34704]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34704 (2018-07-28) - Resolución de la Unión Aduanera 37-2018|La Gaceta 34704]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 074-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180728-34704/download"
@@ -21,7 +21,7 @@ huella: "8a3309de5b6e8316"
 | Tipo de acto | Acuerdo |
 | Número | 074-2018 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34704 (2018-07-28)\|La Gaceta 34704]] del 2018-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34704 (2018-07-28) - Resolución de la Unión Aduanera 37-2018\|La Gaceta 34704]] del 2018-07-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 074-2018. |
 

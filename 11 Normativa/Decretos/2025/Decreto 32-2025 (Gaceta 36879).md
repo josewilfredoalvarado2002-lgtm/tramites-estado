@@ -6,7 +6,7 @@ titulo: "DECRETO No. 32-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36879
 gaceta_fecha: "2025-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36879 (2025-07-02)|La Gaceta 36879]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36879 (2025-07-02) - Educación Virtual en Nivel Medio +3|La Gaceta 36879]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos. 32-2025, 38-2025,41-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250702-36879/download"
@@ -21,7 +21,7 @@ huella: "cc391268bf7059cd"
 | Tipo de acto | Decreto |
 | Número | 32-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36879 (2025-07-02)\|La Gaceta 36879]] del 2025-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36879 (2025-07-02) - Educación Virtual en Nivel Medio +3\|La Gaceta 36879]] del 2025-07-02 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 32-2025, 38-2025,41-2025 |
 

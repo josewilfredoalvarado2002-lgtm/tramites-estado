@@ -6,7 +6,7 @@ titulo: "DECRETO No. 39-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36552
 gaceta_fecha: "2024-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36552 (2024-06-05)|La Gaceta 36552]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36552 (2024-06-05) - Convenio de Kyoto Revisado (2)|La Gaceta 36552]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 39-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240605-36552/download"
@@ -21,7 +21,7 @@ huella: "d2e78813d78f232b"
 | Tipo de acto | Decreto |
 | Número | 39-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36552 (2024-06-05)\|La Gaceta 36552]] del 2024-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36552 (2024-06-05) - Convenio de Kyoto Revisado (2)\|La Gaceta 36552]] del 2024-06-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 39-2024 |
 

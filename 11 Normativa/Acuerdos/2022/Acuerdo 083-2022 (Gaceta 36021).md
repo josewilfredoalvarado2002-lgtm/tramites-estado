@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 083-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36021
 gaceta_fecha: "2022-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36021 (2022-09-06)|La Gaceta 36021]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36021 (2022-09-06) - Clave catastral +2|La Gaceta 36021]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo Ministerial No. 083-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220906-36021/download"
@@ -21,7 +21,7 @@ huella: "1849c32d6b7c2330"
 | Tipo de acto | Acuerdo |
 | Número | 083-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36021 (2022-09-06)\|La Gaceta 36021]] del 2022-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36021 (2022-09-06) - Clave catastral +2\|La Gaceta 36021]] del 2022-09-06 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 083-2022 |
 

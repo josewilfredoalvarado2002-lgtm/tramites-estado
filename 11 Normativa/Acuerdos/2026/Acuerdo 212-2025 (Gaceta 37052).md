@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 212-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37052
 gaceta_fecha: "2026-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24)|La Gaceta 37052]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24) - Reforma Reglamento Gastos, Misión OMC +25|La Gaceta 37052]]"
 paginas: "A. 5"
 sumario: "Acuerdos Ejecutivos Nos. 208-2025, 209-2025, 210-2025, 211-2025, 212-2025, 329-2025, 356-2025, 361-2025, 362-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260124-37052/download"
@@ -21,7 +21,7 @@ huella: "f80d17fb98390864"
 | Tipo de acto | Acuerdo |
 | Número | 212-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24)\|La Gaceta 37052]] del 2026-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24) - Reforma Reglamento Gastos, Misión OMC +25\|La Gaceta 37052]] del 2026-01-24 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 208-2025, 209-2025, 210-2025, 211-2025, 212-2025, 329-2025, 356-2025, 361-2025, 362-2025 |
 

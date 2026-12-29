@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-093-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32802
 gaceta_fecha: "2012-04-23"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32802 (2012-04-23)|La Gaceta 32802]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32802 (2012-04-23) - Reconstrucción vial Sico-Jardines +1|La Gaceta 32802]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. GDO-093-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120423-32802/download"
@@ -21,7 +21,7 @@ huella: "464ced29de98c352"
 | Tipo de acto | Acuerdo |
 | Número | GDO-093-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32802 (2012-04-23)\|La Gaceta 32802]] del 2012-04-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32802 (2012-04-23) - Reconstrucción vial Sico-Jardines +1\|La Gaceta 32802]] del 2012-04-23 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. GDO-093-2011. |
 

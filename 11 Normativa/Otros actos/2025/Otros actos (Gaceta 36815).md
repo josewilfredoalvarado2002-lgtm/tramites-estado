@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación, Acuerdo; CERTIFICACIÓN
 emisor: "CONSEJO NACIONAL ELECTORAL CNE"
 gaceta_numero: 36815
 gaceta_fecha: "2025-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36815 (2025-04-12)|La Gaceta 36815]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36815 (2025-04-12) - Nuevas autoridades del Partido LIBRE|La Gaceta 36815]]"
 paginas: "A. 1 - 12"
 sumario: "Certificación, Acuerdo; CERTIFICACIÓN 1119-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250412-36815/download"
@@ -21,7 +21,7 @@ huella: "f3eeeb1cfd40e0da"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | CONSEJO NACIONAL ELECTORAL CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36815 (2025-04-12)\|La Gaceta 36815]] del 2025-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36815 (2025-04-12) - Nuevas autoridades del Partido LIBRE\|La Gaceta 36815]] del 2025-04-12 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo; CERTIFICACIÓN 1119-2025 |
 

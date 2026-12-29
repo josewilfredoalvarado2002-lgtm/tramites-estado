@@ -6,7 +6,7 @@ titulo: "DECRETO No. 13-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34350
 gaceta_fecha: "2017-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34350 (2017-05-29)|La Gaceta 34350]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34350 (2017-05-29) - Sesiones del Congreso Nacional +1|La Gaceta 34350]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 13-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170529-34350-2/download"
@@ -21,7 +21,7 @@ huella: "8675d2abf18f03eb"
 | Tipo de acto | Decreto |
 | Número | 13-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34350 (2017-05-29)\|La Gaceta 34350]] del 2017-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34350 (2017-05-29) - Sesiones del Congreso Nacional +1\|La Gaceta 34350]] del 2017-05-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 13-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 444-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33312
 gaceta_fecha: "2013-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33312 (2013-12-24)|La Gaceta 33312]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33312 (2013-12-24) - Restitución de fracción de terreno|La Gaceta 33312]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos.: 444-2013 y 655."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131224-33312/download"
@@ -21,7 +21,7 @@ huella: "676bcafb9688c9b2"
 | Tipo de acto | Acuerdo |
 | Número | 444-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33312 (2013-12-24)\|La Gaceta 33312]] del 2013-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33312 (2013-12-24) - Restitución de fracción de terreno\|La Gaceta 33312]] del 2013-12-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 444-2013 y 655. |
 

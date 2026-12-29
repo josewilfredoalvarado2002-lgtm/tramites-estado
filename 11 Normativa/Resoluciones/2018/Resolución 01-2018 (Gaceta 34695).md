@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 01-2018"
 emisor: "CONGRESO NACIONAL"
 gaceta_numero: 34695
 gaceta_fecha: "2018-07-18"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34695 (2018-07-18)|La Gaceta 34695]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34695 (2018-07-18) - Corrección de errores en decretos|La Gaceta 34695]]"
 paginas: "A. 1 - 8"
 sumario: "Resolución No. 01-2018; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo 0610"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180718-34695/download"
@@ -21,7 +21,7 @@ huella: "1b3e6e182ad1a9f4"
 | Tipo de acto | Resolución |
 | Número | 01-2018 |
 | Emisor | CONGRESO NACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34695 (2018-07-18)\|La Gaceta 34695]] del 2018-07-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34695 (2018-07-18) - Corrección de errores en decretos\|La Gaceta 34695]] del 2018-07-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 01-2018; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo 0610 |
 

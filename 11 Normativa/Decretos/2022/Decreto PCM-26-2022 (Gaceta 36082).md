@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-26-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36082
 gaceta_fecha: "2022-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36082 (2022-11-21)|La Gaceta 36082]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36082 (2022-11-21) - Comisión del Censo Agropecuario Nacional +3|La Gaceta 36082]]"
 paginas: "A. 1 - 8"
 sumario: "Decretos Ejecutivos números PCM-26-2022, 27-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221121-36082/download"
@@ -21,7 +21,7 @@ huella: "835c05e34d52b7b9"
 | Tipo de acto | Decreto |
 | Número | PCM-26-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36082 (2022-11-21)\|La Gaceta 36082]] del 2022-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36082 (2022-11-21) - Comisión del Censo Agropecuario Nacional +3\|La Gaceta 36082]] del 2022-11-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-26-2022, 27-2022 |
 

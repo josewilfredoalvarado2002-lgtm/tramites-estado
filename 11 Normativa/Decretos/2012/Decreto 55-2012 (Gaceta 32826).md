@@ -6,7 +6,7 @@ titulo: "DECRETO No. 55-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32826
 gaceta_fecha: "2012-05-22"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22)|La Gaceta 32826]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22) - Reforma Ley de Municipalidades +3|La Gaceta 32826]]"
 paginas: "A. 17 - 20"
 sumario: "Decretos Nos.: 17-2012, 20-2012,35-2012 y 55-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120522-32826/download"
@@ -21,7 +21,7 @@ huella: "d9b49ec0b0f5b958"
 | Tipo de acto | Decreto |
 | Número | 55-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22)\|La Gaceta 32826]] del 2012-05-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32826 (2012-05-22) - Reforma Ley de Municipalidades +3\|La Gaceta 32826]] del 2012-05-22 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Decretos Nos.: 17-2012, 20-2012,35-2012 y 55-2012. |
 

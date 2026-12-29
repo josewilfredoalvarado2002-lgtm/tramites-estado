@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-048-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33069
 gaceta_fecha: "2013-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33069 (2013-03-07)|La Gaceta 33069]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33069 (2013-03-07) - Concesión del Corredor Turístico|La Gaceta 33069]]"
 paginas: "A. 1 - 233"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130307-33069/download"
@@ -21,7 +21,7 @@ huella: "5213a5b2b3ed7c48"
 | Tipo de acto | Decreto |
 | Número | PCM-048-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33069 (2013-03-07)\|La Gaceta 33069]] del 2013-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33069 (2013-03-07) - Concesión del Corredor Turístico\|La Gaceta 33069]] del 2013-03-07 |
 | Páginas | A. 1 - 233 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

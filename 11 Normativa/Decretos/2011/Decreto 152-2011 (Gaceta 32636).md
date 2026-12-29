@@ -6,7 +6,7 @@ titulo: "DECRETO No. 152-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32636
 gaceta_fecha: "2011-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32636 (2011-10-05)|La Gaceta 32636]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32636 (2011-10-05) - Reglamento Inscripción Partidos Políticos +2|La Gaceta 32636]]"
 paginas: "A. 1 - 4"
 sumario: "152-2011 Decreta: Aprobar en todas y cada una de sus partes el Acuerdo No. 000548, que contiene la “MODIFICACIÓN No.2 AL CONTRATO DE CONSTRUCCIÓN DE OBRAS PARA EL MANTENIMIENTO RUTINARIO: BACHEO, ASFÁLTICO, SELLOS PARCIALES Y OTRAS ACTIVIDADES EN LA RED VIAL PAVIMENTADA: RUTA 25, TEGUCIGALPA-SANTA LUCÍA, DEPARTAMENTO DE FRANCISCO MORAZÁN”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111005-32636/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Decreto |
 | Número | 152-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32636 (2011-10-05)\|La Gaceta 32636]] del 2011-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32636 (2011-10-05) - Reglamento Inscripción Partidos Políticos +2\|La Gaceta 32636]] del 2011-10-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | 152-2011 Decreta: Aprobar en todas y cada una de sus partes el Acuerdo No. 000548, que contiene la “MODIFICACIÓN No.2 AL CONTRATO DE CONSTRUCCIÓN DE OBRAS PARA EL MANTENIMIENTO RUTINARIO: BACHEO, ASFÁLTICO, SELLOS PARCIALES Y OTRAS ACTIVIDADES EN LA RED VIAL PAVIMENTADA: RUTA 25, TEGUCIGALPA-SANTA LUCÍA, DEPARTAMENTO DE FRANCISCO MORAZÁN”. |
 

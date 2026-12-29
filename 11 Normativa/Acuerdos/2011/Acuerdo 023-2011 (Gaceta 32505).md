@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 023-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32505
 gaceta_fecha: "2011-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32505 (2011-05-03)|La Gaceta 32505]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32505 (2011-05-03) - Transacción con la sociedad Astaldi|La Gaceta 32505]]"
 paginas: "A. 1 - 4"
 sumario: "PODER EJECUTIVO023-2011 Acuerda: Autorizar a la Abogada EthelSuyapa Deras Enamorado, en su condición de Procuradora General de la República, para que en nombre del Estado de Honduras llegue a un avenimiento o transacción con la sociedad Mercantil ASTALDI, Sp.A.,del domicilio de Roma, República de Italia, respecto a la Diferencia, a fin de poner término definitivo al procedimiento relacionado en detalle en los considerandos del presente Acuerdo Ejecutivo, quedando a su vez autorizada para comparecer oportunamente y de conformidad con la Legislación aplicable, ante Órgano Competente para esos efectos, en su caso."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110503-32505/download"
@@ -21,7 +21,7 @@ huella: "25d10527b2d34f93"
 | Tipo de acto | Acuerdo |
 | Número | 023-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32505 (2011-05-03)\|La Gaceta 32505]] del 2011-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32505 (2011-05-03) - Transacción con la sociedad Astaldi\|La Gaceta 32505]] del 2011-05-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO023-2011 Acuerda: Autorizar a la Abogada EthelSuyapa Deras Enamorado, en su condición de Procuradora General de la República, para que en nombre del Estado de Honduras llegue a un avenimiento o transacción con la sociedad Mercantil ASTALDI, Sp.A.,del domicilio de Roma, República de Italia, respecto a la Diferencia, a fin de poner término definitivo al procedimiento relacionado en detalle en los considerandos del presente Acuerdo Ejecutivo, quedando a su vez autorizada para comparecer oportunamente y de conformidad con la Legislación aplicable, ante Órgano Competente para esos efectos, en su caso. |
 

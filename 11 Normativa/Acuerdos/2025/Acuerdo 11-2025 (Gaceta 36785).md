@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 11-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36785
 gaceta_fecha: "2025-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36785 (2025-03-08)|La Gaceta 36785]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36785 (2025-03-08) - Ascensos en el Cuerpo de Bomberos +16|La Gaceta 36785]]"
 paginas: "A. 13"
 sumario: "Acuerdos Ejecutivos Nos. 11-2025, 236-2024,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250308-36785/download"
@@ -21,7 +21,7 @@ huella: "5a7e8bb0d7d4f46c"
 | Tipo de acto | Acuerdo |
 | Número | 11-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36785 (2025-03-08)\|La Gaceta 36785]] del 2025-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36785 (2025-03-08) - Ascensos en el Cuerpo de Bomberos +16\|La Gaceta 36785]] del 2025-03-08 |
 | Páginas | A. 13 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 11-2025, 236-2024, |
 

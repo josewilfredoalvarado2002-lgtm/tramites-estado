@@ -6,7 +6,7 @@ titulo: "DECRETO No. 185-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33240
 gaceta_fecha: "2013-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33240 (2013-09-27)|La Gaceta 33240]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33240 (2013-09-27) - Medalla de Oro por labor filantrópica +2|La Gaceta 33240]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 185-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130927-33240/download"
@@ -21,7 +21,7 @@ huella: "90c86e63459f649c"
 | Tipo de acto | Decreto |
 | Número | 185-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33240 (2013-09-27)\|La Gaceta 33240]] del 2013-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33240 (2013-09-27) - Medalla de Oro por labor filantrópica +2\|La Gaceta 33240]] del 2013-09-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 185-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 010-DP-2026"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 37225
 gaceta_fecha: "2026-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37225 (2026-08-20)|La Gaceta 37225]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37225 (2026-08-20) - Delegaciones (2)|La Gaceta 37225]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Nos. 00900-DP-2026, 010-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260820-37225/download"
@@ -21,7 +21,7 @@ huella: "8d7edad1fc4d7f68"
 | Tipo de acto | Acuerdo |
 | Número | 010-DP-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37225 (2026-08-20)\|La Gaceta 37225]] del 2026-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37225 (2026-08-20) - Delegaciones (2)\|La Gaceta 37225]] del 2026-08-20 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 00900-DP-2026, 010-DP-2026 |
 

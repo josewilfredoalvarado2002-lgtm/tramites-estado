@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR-003-2017"
 emisor: "Servicio de Administración de Rentas (SAR)"
 gaceta_numero: 34293
 gaceta_fecha: "2017-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34293 (2017-03-18)|La Gaceta 34293]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34293 (2017-03-18) - Gastos de representación 2017 +2|La Gaceta 34293]]"
 paginas: "A. 3 - 24"
 sumario: "Acuerdo No. SAR-003-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170318-34293/download"
@@ -21,7 +21,7 @@ huella: "57338214b33daf0a"
 | Tipo de acto | Acuerdo |
 | Número | SAR-003-2017 |
 | Emisor | Servicio de Administración de Rentas (SAR) |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34293 (2017-03-18)\|La Gaceta 34293]] del 2017-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34293 (2017-03-18) - Gastos de representación 2017 +2\|La Gaceta 34293]] del 2017-03-18 |
 | Páginas | A. 3 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. SAR-003-2017 |
 

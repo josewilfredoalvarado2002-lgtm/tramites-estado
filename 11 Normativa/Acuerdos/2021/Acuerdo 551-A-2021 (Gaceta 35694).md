@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 551-A-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35694
 gaceta_fecha: "2021-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35694 (2021-08-21)|La Gaceta 35694]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35694 (2021-08-21) - Comité EXPO 2020 Dubái +2|La Gaceta 35694]]"
 paginas: "A. 12"
 sumario: "Acuerdo número 551-A-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210821-35694/download"
@@ -21,7 +21,7 @@ huella: "58e44a66b87218e9"
 | Tipo de acto | Acuerdo |
 | Número | 551-A-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35694 (2021-08-21)\|La Gaceta 35694]] del 2021-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35694 (2021-08-21) - Comité EXPO 2020 Dubái +2\|La Gaceta 35694]] del 2021-08-21 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdo número 551-A-2021 |
 

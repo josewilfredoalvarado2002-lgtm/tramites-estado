@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 055-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35535
 gaceta_fecha: "2021-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35535 (2021-03-05)|La Gaceta 35535]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35535 (2021-03-05) - Precio máximo de venta al consumidor +2|La Gaceta 35535]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ministeriales Nos. 055-2021, 058-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210305-35535/download"
@@ -21,7 +21,7 @@ huella: "3c9c3e5d91cb0254"
 | Tipo de acto | Acuerdo |
 | Número | 055-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35535 (2021-03-05)\|La Gaceta 35535]] del 2021-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35535 (2021-03-05) - Precio máximo de venta al consumidor +2\|La Gaceta 35535]] del 2021-03-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 055-2021, 058-2021 |
 

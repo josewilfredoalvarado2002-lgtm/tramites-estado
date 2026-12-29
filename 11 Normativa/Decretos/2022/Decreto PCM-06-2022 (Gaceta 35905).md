@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-06-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35905
 gaceta_fecha: "2022-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35905 (2022-04-24)|La Gaceta 35905]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35905 (2022-04-24) - Restricción de derechos en Colón|La Gaceta 35905]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-06-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220424-35905/download"
@@ -21,7 +21,7 @@ huella: "b0e8ae81a8350a61"
 | Tipo de acto | Decreto |
 | Número | PCM-06-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35905 (2022-04-24)\|La Gaceta 35905]] del 2022-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35905 (2022-04-24) - Restricción de derechos en Colón\|La Gaceta 35905]] del 2022-04-24 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-06-2022 |
 

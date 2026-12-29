@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-102-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica (CREE)"
 gaceta_numero: 37295
 gaceta_fecha: "2026-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37295 (2026-11-14)|La Gaceta 37295]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37295 (2026-11-14) - Ley de Eliminación de Túmulos +2|La Gaceta 37295]]"
 paginas: "A. 6 - 12"
 sumario: "COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA (CREE)ACUERDO CREE-102-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261114-37295/download"
@@ -21,7 +21,7 @@ huella: "41743897f4636807"
 | Tipo de acto | Acuerdo |
 | Número | CREE-102-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica (CREE) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37295 (2026-11-14)\|La Gaceta 37295]] del 2026-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37295 (2026-11-14) - Ley de Eliminación de Túmulos +2\|La Gaceta 37295]] del 2026-11-14 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA (CREE)ACUERDO CREE-102-2026 |
 

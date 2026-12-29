@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 142-2021"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 35521
 gaceta_fecha: "2021-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35521 (2021-02-19)|La Gaceta 35521]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35521 (2021-02-19) - Delegaciones (6)|La Gaceta 35521]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Nos. 138-2021, 139-2021, 140-2021, 141-2021, 142-2021, 143-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210219-35521/download"
@@ -21,7 +21,7 @@ huella: "782bbc6de1879967"
 | Tipo de acto | Acuerdo |
 | Número | 142-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35521 (2021-02-19)\|La Gaceta 35521]] del 2021-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35521 (2021-02-19) - Delegaciones (6)\|La Gaceta 35521]] del 2021-02-19 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 138-2021, 139-2021, 140-2021, 141-2021, 142-2021, 143-2021 |
 

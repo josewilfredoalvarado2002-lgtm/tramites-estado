@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 507"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33255
 gaceta_fecha: "2013-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33255 (2013-10-17)|La Gaceta 33255]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33255 (2013-10-17) - Préstamo BCIE 1849-C +3|La Gaceta 33255]]"
 paginas: "A. 7"
 sumario: "Acuerdos Ejecutivos Nos.: 488, 507 y 508."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131017-33255/download"
@@ -21,7 +21,7 @@ huella: "ba1bbbc9e1dc3e23"
 | Tipo de acto | Acuerdo |
 | Número | 507 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33255 (2013-10-17)\|La Gaceta 33255]] del 2013-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33255 (2013-10-17) - Préstamo BCIE 1849-C +3\|La Gaceta 33255]] del 2013-10-17 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 488, 507 y 508. |
 

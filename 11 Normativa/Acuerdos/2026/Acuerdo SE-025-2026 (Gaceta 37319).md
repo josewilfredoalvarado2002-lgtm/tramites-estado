@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SE-025-2026"
 emisor: "No consta en la fuente"
 gaceta_numero: 37319
 gaceta_fecha: "2026-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37319 (2026-12-12)|La Gaceta 37319]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37319 (2026-12-12) - Reforma Reglamento Sesiones de la UFTF +4|La Gaceta 37319]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo No. SE-025-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261212-37319/download"
@@ -21,7 +21,7 @@ huella: "7dd757b7618d7628"
 | Tipo de acto | Acuerdo |
 | Número | SE-025-2026 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37319 (2026-12-12)\|La Gaceta 37319]] del 2026-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37319 (2026-12-12) - Reforma Reglamento Sesiones de la UFTF +4\|La Gaceta 37319]] del 2026-12-12 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. SE-025-2026 |
 

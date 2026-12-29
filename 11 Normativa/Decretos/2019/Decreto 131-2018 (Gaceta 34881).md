@@ -6,7 +6,7 @@ titulo: "DECRETO No. 131-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34881
 gaceta_fecha: "2019-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34881 (2019-02-26)|La Gaceta 34881]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34881 (2019-02-26) - Ley de Contribución del Sector Social +2|La Gaceta 34881]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Nos. 131-2018, 133-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190226-34881/download"
@@ -21,7 +21,7 @@ huella: "9de802f197d5516d"
 | Tipo de acto | Decreto |
 | Número | 131-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34881 (2019-02-26)\|La Gaceta 34881]] del 2019-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34881 (2019-02-26) - Ley de Contribución del Sector Social +2\|La Gaceta 34881]] del 2019-02-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 131-2018, 133-2018 |
 

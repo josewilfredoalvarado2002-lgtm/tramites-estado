@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 977-16"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34184
 gaceta_fecha: "2016-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34184 (2016-11-11)|La Gaceta 34184]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34184 (2016-11-11) - Convenio de compra de maíz blanco +6|La Gaceta 34184]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdos Nos. 562-16, 621-16, A-975-16,977-16, 994-16, 996-16, 1006-16"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161111-34184/download"
@@ -21,7 +21,7 @@ huella: "f94d910a3ad1047f"
 | Tipo de acto | Acuerdo |
 | Número | 977-16 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34184 (2016-11-11)\|La Gaceta 34184]] del 2016-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34184 (2016-11-11) - Convenio de compra de maíz blanco +6\|La Gaceta 34184]] del 2016-11-11 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 562-16, 621-16, A-975-16,977-16, 994-16, 996-16, 1006-16 |
 

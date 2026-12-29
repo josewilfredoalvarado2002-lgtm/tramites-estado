@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-024-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35523
 gaceta_fecha: "2021-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35523 (2021-02-21)|La Gaceta 35523]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35523 (2021-02-21) - Prórroga de restricción de derechos|La Gaceta 35523]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-024-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210221-35523/download"
@@ -21,7 +21,7 @@ huella: "a278f9a3af9f42f5"
 | Tipo de acto | Decreto |
 | Número | PCM-024-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35523 (2021-02-21)\|La Gaceta 35523]] del 2021-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35523 (2021-02-21) - Prórroga de restricción de derechos\|La Gaceta 35523]] del 2021-02-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-024-2021 |
 

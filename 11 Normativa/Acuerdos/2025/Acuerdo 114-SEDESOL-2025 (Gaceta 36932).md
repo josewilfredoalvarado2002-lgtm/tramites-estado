@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 114-SEDESOL-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social"
 gaceta_numero: 36932
 gaceta_fecha: "2025-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36932 (2025-09-02)|La Gaceta 36932]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36932 (2025-09-02) - Reglamento para la Liquidación de Insumos|La Gaceta 36932]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial No. 114-SEDESOL-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250902-36932/download"
@@ -21,7 +21,7 @@ huella: "6596d3d63e227b15"
 | Tipo de acto | Acuerdo |
 | Número | 114-SEDESOL-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36932 (2025-09-02)\|La Gaceta 36932]] del 2025-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36932 (2025-09-02) - Reglamento para la Liquidación de Insumos\|La Gaceta 36932]] del 2025-09-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 114-SEDESOL-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 55-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37131
 gaceta_fecha: "2026-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37131 (2026-05-02)|La Gaceta 37131]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37131 (2026-05-02) - Subsidio a gasolina y diésel +4|La Gaceta 37131]]"
 paginas: "A. 17 - 19"
 sumario: "Decreto No. 55-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260502-37131/download"
@@ -21,7 +21,7 @@ huella: "1324c5a0a5e37410"
 | Tipo de acto | Decreto |
 | Número | 55-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37131 (2026-05-02)\|La Gaceta 37131]] del 2026-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37131 (2026-05-02) - Subsidio a gasolina y diésel +4\|La Gaceta 37131]] del 2026-05-02 |
 | Páginas | A. 17 - 19 |
 | Según el sumario de La Gaceta | Decreto No. 55-2026 |
 

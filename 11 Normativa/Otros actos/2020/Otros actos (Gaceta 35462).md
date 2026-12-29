@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35462
 gaceta_fecha: "2020-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35462 (2020-12-17)|La Gaceta 35462]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35462 (2020-12-17) - Procedimientos de Pequeña Minería Metálica +3|La Gaceta 35462]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201217-35462/download"
@@ -21,7 +21,7 @@ huella: "697b0fa4d5121a62"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35462 (2020-12-17)\|La Gaceta 35462]] del 2020-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35462 (2020-12-17) - Procedimientos de Pequeña Minería Metálica +3\|La Gaceta 35462]] del 2020-12-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 158-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35477
 gaceta_fecha: "2021-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35477 (2021-01-04)|La Gaceta 35477]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35477 (2021-01-04) - Ampliación presupuestaria de la Presidencia +27|La Gaceta 35477]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto No. 158-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210104-35477/download"
@@ -21,7 +21,7 @@ huella: "3116c7c2737431b3"
 | Tipo de acto | Decreto |
 | Número | 158-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35477 (2021-01-04)\|La Gaceta 35477]] del 2021-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35477 (2021-01-04) - Ampliación presupuestaria de la Presidencia +27\|La Gaceta 35477]] del 2021-01-04 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto No. 158-2020 |
 

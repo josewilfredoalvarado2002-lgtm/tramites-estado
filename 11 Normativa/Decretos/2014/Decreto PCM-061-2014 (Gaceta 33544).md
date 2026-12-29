@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-061-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33544
 gaceta_fecha: "2014-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33544 (2014-09-30)|La Gaceta 33544]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33544 (2014-09-30) - Programa de Infraestructura y Bosque|La Gaceta 33544]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140930-33544/download"
@@ -21,7 +21,7 @@ huella: "9884f25463c55da9"
 | Tipo de acto | Decreto |
 | Número | PCM-061-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33544 (2014-09-30)\|La Gaceta 33544]] del 2014-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33544 (2014-09-30) - Programa de Infraestructura y Bosque\|La Gaceta 33544]] del 2014-09-30 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

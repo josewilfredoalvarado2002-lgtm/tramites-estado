@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-19-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33739
 gaceta_fecha: "2015-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33739 (2015-05-26)|La Gaceta 33739]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33739 (2015-05-26) - Reforma Decreto PCM-067-2014, vivienda +3|La Gaceta 33739]]"
 paginas: "A. 3 - 5"
 sumario: "Decreto Ejecutivo Número PCM-19-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150526-33739/download"
@@ -21,7 +21,7 @@ huella: "6d9137c415206c07"
 | Tipo de acto | Decreto |
 | Número | PCM-19-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33739 (2015-05-26)\|La Gaceta 33739]] del 2015-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33739 (2015-05-26) - Reforma Decreto PCM-067-2014, vivienda +3\|La Gaceta 33739]] del 2015-05-26 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-19-2015. |
 

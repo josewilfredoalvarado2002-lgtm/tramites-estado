@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-124-2026"
 emisor: "Comisión Reguladora de Energía Electrica (CREE)"
 gaceta_numero: 37326
 gaceta_fecha: "2026-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21)|La Gaceta 37326]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21) - Reforma Reglamento de Tarifas, CREE +4|La Gaceta 37326]]"
 paginas: "A. 31 - 38"
 sumario: "Acuerdos CREE-113-2026, CREE-124-2026, CREE-132-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261221-37326/download"
@@ -21,7 +21,7 @@ huella: "34c5028a1029600b"
 | Tipo de acto | Acuerdo |
 | Número | CREE-124-2026 |
 | Emisor | Comisión Reguladora de Energía Electrica (CREE) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21)\|La Gaceta 37326]] del 2026-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21) - Reforma Reglamento de Tarifas, CREE +4\|La Gaceta 37326]] del 2026-12-21 |
 | Páginas | A. 31 - 38 |
 | Según el sumario de La Gaceta | Acuerdos CREE-113-2026, CREE-124-2026, CREE-132-2026 |
 

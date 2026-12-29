@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0173"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34374
 gaceta_fecha: "2017-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34374 (2017-06-26)|La Gaceta 34374]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34374 (2017-06-26) - Crédito 234.664 con UniCredit Bank +1|La Gaceta 34374]]"
 paginas: "A. 30 - 32"
 sumario: "Acuerdo 0173"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170626-34374/download"
@@ -21,7 +21,7 @@ huella: "464df48e5e9a36a5"
 | Tipo de acto | Acuerdo |
 | Número | 0173 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34374 (2017-06-26)\|La Gaceta 34374]] del 2017-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34374 (2017-06-26) - Crédito 234.664 con UniCredit Bank +1\|La Gaceta 34374]] del 2017-06-26 |
 | Páginas | A. 30 - 32 |
 | Según el sumario de La Gaceta | Acuerdo 0173 |
 

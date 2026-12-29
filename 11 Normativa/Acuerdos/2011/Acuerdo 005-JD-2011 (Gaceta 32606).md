@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 005-JD-2011"
 emisor: "INSTITUTO HONDUREÑO DE SEGURIDAD SOCIAL"
 gaceta_numero: 32606
 gaceta_fecha: "2011-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32606 (2011-08-29)|La Gaceta 32606]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32606 (2011-08-29) - Reglamento de emisión de bonos +6|La Gaceta 32606]]"
 paginas: "A. 8 - 20"
 sumario: "Acuerdo No. 005-JD-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110829-32606/download"
@@ -21,7 +21,7 @@ huella: "84c09993e8d2340c"
 | Tipo de acto | Acuerdo |
 | Número | 005-JD-2011 |
 | Emisor | INSTITUTO HONDUREÑO DE SEGURIDAD SOCIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32606 (2011-08-29)\|La Gaceta 32606]] del 2011-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32606 (2011-08-29) - Reglamento de emisión de bonos +6\|La Gaceta 32606]] del 2011-08-29 |
 | Páginas | A. 8 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 005-JD-2011. |
 

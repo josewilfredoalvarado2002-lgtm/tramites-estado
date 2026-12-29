@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 671-A-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34522
 gaceta_fecha: "2017-12-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34522 (2017-12-20)|La Gaceta 34522]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34522 (2017-12-20) - Reforma Decretos 203-93 y 238-2001 +5|La Gaceta 34522]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdos Ejecutivos No. 655-2017, 671-A-2017; SECRETARÍA DE EDUCACIÓN: Acuerdos Ejecutivos No. 034-SEP-2017, 035-SEP-2017; CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS, CONSUCOOP: Acuerdo J.D. 02-11-15-2017; PODER LEGISLATIVO: Decreto No. 72-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171220-34522/download"
@@ -21,7 +21,7 @@ huella: "62a17627a3750d3d"
 | Tipo de acto | Acuerdo |
 | Número | 671-A-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34522 (2017-12-20)\|La Gaceta 34522]] del 2017-12-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34522 (2017-12-20) - Reforma Decretos 203-93 y 238-2001 +5\|La Gaceta 34522]] del 2017-12-20 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos No. 655-2017, 671-A-2017; SECRETARÍA DE EDUCACIÓN: Acuerdos Ejecutivos No. 034-SEP-2017, 035-SEP-2017; CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS, CONSUCOOP: Acuerdo J.D. 02-11-15-2017; PODER LEGISLATIVO: Decreto No. 72-2017 |
 

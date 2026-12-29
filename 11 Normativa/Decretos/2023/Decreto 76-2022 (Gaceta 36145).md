@@ -6,7 +6,7 @@ titulo: "DECRETO No. 76-2022"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36145
 gaceta_fecha: "2023-02-02"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36145 (2023-02-02)|La Gaceta 36145]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36145 (2023-02-02) - Cantarranas, Ciudad Histórica y Cultural|La Gaceta 36145]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 76-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230202-36145/download"
@@ -21,7 +21,7 @@ huella: "8fdb85aee297f829"
 | Tipo de acto | Decreto |
 | Número | 76-2022 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36145 (2023-02-02)\|La Gaceta 36145]] del 2023-02-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36145 (2023-02-02) - Cantarranas, Ciudad Histórica y Cultural\|La Gaceta 36145]] del 2023-02-02 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 76-2022 |
 

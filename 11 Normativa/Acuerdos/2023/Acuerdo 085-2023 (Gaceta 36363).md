@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 085-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO"
 gaceta_numero: 36363
 gaceta_fecha: "2023-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36363 (2023-10-20)|La Gaceta 36363]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36363 (2023-10-20) - Resoluciones de integración centroamericana (2)|La Gaceta 36363]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdos Ministeriales Nos. 085-2023, 086-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231020-36363/download"
@@ -21,7 +21,7 @@ huella: "a3bfb40c7889e140"
 | Tipo de acto | Acuerdo |
 | Número | 085-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36363 (2023-10-20)\|La Gaceta 36363]] del 2023-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36363 (2023-10-20) - Resoluciones de integración centroamericana (2)\|La Gaceta 36363]] del 2023-10-20 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 085-2023, 086-2023 |
 

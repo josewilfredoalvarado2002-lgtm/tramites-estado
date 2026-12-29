@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0289-A"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34823
 gaceta_fecha: "2018-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34823 (2018-12-18)|La Gaceta 34823]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34823 (2018-12-18) - Resolución de la Unión Aduanera 45-2018 +1|La Gaceta 34823]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ministerial No. 139-2018; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo 0289-A"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181218-34823/download"
@@ -21,7 +21,7 @@ huella: "727c53ac826e48b7"
 | Tipo de acto | Acuerdo |
 | Número | 0289-A |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34823 (2018-12-18)\|La Gaceta 34823]] del 2018-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34823 (2018-12-18) - Resolución de la Unión Aduanera 45-2018 +1\|La Gaceta 34823]] del 2018-12-18 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 139-2018; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo 0289-A |
 

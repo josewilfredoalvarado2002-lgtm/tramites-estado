@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 526-2018"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34659
 gaceta_fecha: "2018-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34659 (2018-06-06)|La Gaceta 34659]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34659 (2018-06-06) - Integración del CATT, transporte terrestre|La Gaceta 34659]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo número 526-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180606-34659/download"
@@ -21,7 +21,7 @@ huella: "1e5912246d9a43fc"
 | Tipo de acto | Acuerdo |
 | Número | 526-2018 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34659 (2018-06-06)\|La Gaceta 34659]] del 2018-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34659 (2018-06-06) - Integración del CATT, transporte terrestre\|La Gaceta 34659]] del 2018-06-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 526-2018 |
 

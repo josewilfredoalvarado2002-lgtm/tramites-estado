@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 933-16"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34092
 gaceta_fecha: "2016-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34092 (2016-07-22)|La Gaceta 34092]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34092 (2016-07-22) - Plan de Manejo de Pesca, caracol gigante +1|La Gaceta 34092]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo No. 933-16"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160722-34092/download"
@@ -21,7 +21,7 @@ huella: "528934b45a1535ff"
 | Tipo de acto | Acuerdo |
 | Número | 933-16 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34092 (2016-07-22)\|La Gaceta 34092]] del 2016-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34092 (2016-07-22) - Plan de Manejo de Pesca, caracol gigante +1\|La Gaceta 34092]] del 2016-07-22 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo No. 933-16 |
 

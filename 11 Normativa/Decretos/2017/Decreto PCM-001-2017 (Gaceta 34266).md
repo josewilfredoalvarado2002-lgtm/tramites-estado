@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-001-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34266
 gaceta_fecha: "2017-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34266 (2017-02-15)|La Gaceta 34266]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34266 (2017-02-15) - Reglamento Ley de Eficiencia, artículo 28 +3|La Gaceta 34266]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Ejecutivos números PCM-001-2017, 015-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170215-34266/download"
@@ -21,7 +21,7 @@ huella: "6af0ab1c08885a2a"
 | Tipo de acto | Decreto |
 | Número | PCM-001-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34266 (2017-02-15)\|La Gaceta 34266]] del 2017-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34266 (2017-02-15) - Reglamento Ley de Eficiencia, artículo 28 +3\|La Gaceta 34266]] del 2017-02-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-001-2017, 015-2017 |
 

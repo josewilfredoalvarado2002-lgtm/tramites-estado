@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 48-2025"
 emisor: "HEROICO Y BENEMÉRITO CUERPO DE BOMBEROS DE HONDURAS"
 gaceta_numero: 36985
 gaceta_fecha: "2025-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05)|La Gaceta 36985]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05) - Normativa para la Educación Cooperativa +6|La Gaceta 36985]]"
 paginas: "A. 20"
 sumario: "Acuerdo No. 48-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251105-36985/download"
@@ -21,7 +21,7 @@ huella: "4210592cd4f03eb4"
 | Tipo de acto | Acuerdo |
 | Número | 48-2025 |
 | Emisor | HEROICO Y BENEMÉRITO CUERPO DE BOMBEROS DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05)\|La Gaceta 36985]] del 2025-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05) - Normativa para la Educación Cooperativa +6\|La Gaceta 36985]] del 2025-11-05 |
 | Páginas | A. 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 48-2025 |
 

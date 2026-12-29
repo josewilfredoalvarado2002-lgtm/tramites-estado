@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS-233-2026"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 37129
 gaceta_fecha: "2026-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37129 (2026-04-29)|La Gaceta 37129]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37129 (2026-04-29) - Límites, Refugio de Vida Silvestre Puca +2|La Gaceta 37129]]"
 paginas: "A. 21 - 28"
 sumario: "Acuerdo No. SETRASS-233-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260429-37129/download"
@@ -21,7 +21,7 @@ huella: "c124f5fcf2133aa2"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-233-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37129 (2026-04-29)\|La Gaceta 37129]] del 2026-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37129 (2026-04-29) - Límites, Refugio de Vida Silvestre Puca +2\|La Gaceta 37129]] del 2026-04-29 |
 | Páginas | A. 21 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. SETRASS-233-2026 |
 

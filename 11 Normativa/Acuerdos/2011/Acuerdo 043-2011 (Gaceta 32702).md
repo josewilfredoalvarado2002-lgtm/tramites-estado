@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 043-2011"
 emisor: "Secretaría de Estado en"
 gaceta_numero: 32702
 gaceta_fecha: "2011-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32702 (2011-12-23)|La Gaceta 32702]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32702 (2011-12-23) - Medidas de seguridad en Cancillería +1|La Gaceta 32702]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 326-SRH.SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR YPOBLACIÓN: Acuerdo No. 043-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111223-32702/download"
@@ -21,7 +21,7 @@ huella: "a85650231cd010d3"
 | Tipo de acto | Acuerdo |
 | Número | 043-2011 |
 | Emisor | Secretaría de Estado en |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32702 (2011-12-23)\|La Gaceta 32702]] del 2011-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32702 (2011-12-23) - Medidas de seguridad en Cancillería +1\|La Gaceta 32702]] del 2011-12-23 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 326-SRH.SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR YPOBLACIÓN: Acuerdo No. 043-2011. |
 

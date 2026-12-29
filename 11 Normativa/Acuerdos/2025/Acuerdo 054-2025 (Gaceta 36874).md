@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 054-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36874
 gaceta_fecha: "2025-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36874 (2025-06-26)|La Gaceta 36874]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36874 (2025-06-26) - Reglamento de Ayuda Social de SENACIT +7|La Gaceta 36874]]"
 paginas: "A. 20 - 23"
 sumario: "Acuerdos Nos. 053-2025, 054-2025, DE-DCHA-033-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250626-36874/download"
@@ -21,7 +21,7 @@ huella: "c11146536cd8fe4d"
 | Tipo de acto | Acuerdo |
 | Número | 054-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36874 (2025-06-26)\|La Gaceta 36874]] del 2025-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36874 (2025-06-26) - Reglamento de Ayuda Social de SENACIT +7\|La Gaceta 36874]] del 2025-06-26 |
 | Páginas | A. 20 - 23 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 053-2025, 054-2025, DE-DCHA-033-2025 |
 

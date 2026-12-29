@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-048-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32571
 gaceta_fecha: "2011-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32571 (2011-07-19)|La Gaceta 32571]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32571 (2011-07-19) - Unidad de Cambio Climático en Finanzas|La Gaceta 32571]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo No.: PCM-048-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110719-32571/download"
@@ -21,7 +21,7 @@ huella: "ec40e67484df079b"
 | Tipo de acto | Decreto |
 | Número | PCM-048-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32571 (2011-07-19)\|La Gaceta 32571]] del 2011-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32571 (2011-07-19) - Unidad de Cambio Climático en Finanzas\|La Gaceta 32571]] del 2011-07-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No.: PCM-048-2011. |
 

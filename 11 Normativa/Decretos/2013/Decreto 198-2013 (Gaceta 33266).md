@@ -6,7 +6,7 @@ titulo: "DECRETO No. 198-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33266
 gaceta_fecha: "2013-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33266 (2013-10-31)|La Gaceta 33266]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33266 (2013-10-31) - Renovación de arrendamiento, El Gorrión +1|La Gaceta 33266]]"
 paginas: "A. 1 - 9"
 sumario: "198- 2013 Decreta: Aprobar en todas y cada una de las partes la Renovación de CONTRATO DE ARRENDAMIENTO DE UN TERRENO DE NATURALEZA J URÍDICA NACIONAL APTO PARA EL CULTIVO DE CAMARÓN EN LA ZONA SUR DEL PAÍS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131031-33266/download"
@@ -21,7 +21,7 @@ huella: "24234d8a8da1915a"
 | Tipo de acto | Decreto |
 | Número | 198-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33266 (2013-10-31)\|La Gaceta 33266]] del 2013-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33266 (2013-10-31) - Renovación de arrendamiento, El Gorrión +1\|La Gaceta 33266]] del 2013-10-31 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | 198- 2013 Decreta: Aprobar en todas y cada una de las partes la Renovación de CONTRATO DE ARRENDAMIENTO DE UN TERRENO DE NATURALEZA J URÍDICA NACIONAL APTO PARA EL CULTIVO DE CAMARÓN EN LA ZONA SUR DEL PAÍS. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 095-SEN-2021"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35803
 gaceta_fecha: "2021-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35803 (2021-12-21)|La Gaceta 35803]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35803 (2021-12-21) - Reforma Decreto PCM-082-2021, EXPO 2020 +2|La Gaceta 35803]]"
 paginas: "A. 6 - 15"
 sumario: "Acuerdo No. 095-SEN-2021 CNE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211221-35803/download"
@@ -21,7 +21,7 @@ huella: "2f61558f0e4ceb2b"
 | Tipo de acto | Acuerdo |
 | Número | 095-SEN-2021 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35803 (2021-12-21)\|La Gaceta 35803]] del 2021-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35803 (2021-12-21) - Reforma Decreto PCM-082-2021, EXPO 2020 +2\|La Gaceta 35803]] del 2021-12-21 |
 | Páginas | A. 6 - 15 |
 | Según el sumario de La Gaceta | Acuerdo No. 095-SEN-2021 CNE |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34965
 gaceta_fecha: "2019-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34965 (2019-06-08)|La Gaceta 34965]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34965 (2019-06-08) - Supervisión carretera Teupasenti +1|La Gaceta 34965]]"
 paginas: "A. 15 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190608-34965/download"
@@ -21,7 +21,7 @@ huella: "6f8bf78c1867afe9"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34965 (2019-06-08)\|La Gaceta 34965]] del 2019-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34965 (2019-06-08) - Supervisión carretera Teupasenti +1\|La Gaceta 34965]] del 2019-06-08 |
 | Páginas | A. 15 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

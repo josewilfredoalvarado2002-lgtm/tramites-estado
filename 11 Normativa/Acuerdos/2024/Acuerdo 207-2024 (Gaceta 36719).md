@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 207-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36719
 gaceta_fecha: "2024-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36719 (2024-12-19)|La Gaceta 36719]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36719 (2024-12-19) - Adenda Acuerdo 67-2024, veda|La Gaceta 36719]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241219-36719-2/download"
@@ -21,7 +21,7 @@ huella: "17a55cfc59fc2bd2"
 | Tipo de acto | Acuerdo |
 | Número | 207-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36719 (2024-12-19)\|La Gaceta 36719]] del 2024-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36719 (2024-12-19) - Adenda Acuerdo 67-2024, veda\|La Gaceta 36719]] del 2024-12-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

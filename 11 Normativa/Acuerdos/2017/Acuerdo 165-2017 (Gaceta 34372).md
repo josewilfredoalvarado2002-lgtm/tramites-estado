@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 165-2017"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34372
 gaceta_fecha: "2017-06-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34372 (2017-06-23)|La Gaceta 34372]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34372 (2017-06-23) - Contratos de embalses de agua (2)|La Gaceta 34372]]"
 paginas: "A. 6 - 12"
 sumario: "Acuerdo No. 164-2017, 165-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170623-34372/download"
@@ -21,7 +21,7 @@ huella: "d58cfc8bb0592456"
 | Tipo de acto | Acuerdo |
 | Número | 165-2017 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34372 (2017-06-23)\|La Gaceta 34372]] del 2017-06-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34372 (2017-06-23) - Contratos de embalses de agua (2)\|La Gaceta 34372]] del 2017-06-23 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 164-2017, 165-2017 |
 

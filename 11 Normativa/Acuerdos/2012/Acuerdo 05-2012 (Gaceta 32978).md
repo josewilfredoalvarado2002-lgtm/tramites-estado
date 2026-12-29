@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 05-2012"
 emisor: "Secretaría de Estado Interior y Población"
 gaceta_numero: 32978
 gaceta_fecha: "2012-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32978 (2012-11-19)|La Gaceta 32978]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32978 (2012-11-19) - Contrato de bacheo CA-4, Santa Rosa de Copán +5|La Gaceta 32978]]"
 paginas: "A. 7"
 sumario: "Acuerdos Nos.: 03-2012, 04-2012, 05-2012 y 06-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121119-32978/download"
@@ -21,7 +21,7 @@ huella: "d160d83ca3b3d567"
 | Tipo de acto | Acuerdo |
 | Número | 05-2012 |
 | Emisor | Secretaría de Estado Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32978 (2012-11-19)\|La Gaceta 32978]] del 2012-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32978 (2012-11-19) - Contrato de bacheo CA-4, Santa Rosa de Copán +5\|La Gaceta 32978]] del 2012-11-19 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 03-2012, 04-2012, 05-2012 y 06-2012. |
 

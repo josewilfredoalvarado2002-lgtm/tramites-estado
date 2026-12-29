@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-234-2023"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36400
 gaceta_fecha: "2023-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36400 (2023-12-04)|La Gaceta 36400]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36400 (2023-12-04) - Licencias de importación de cebolla +1|La Gaceta 36400]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. SAG-234-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231204-36400/download"
@@ -21,7 +21,7 @@ huella: "b020d2ece0b3eaf2"
 | Tipo de acto | Acuerdo |
 | Número | SAG-234-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36400 (2023-12-04)\|La Gaceta 36400]] del 2023-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36400 (2023-12-04) - Licencias de importación de cebolla +1\|La Gaceta 36400]] del 2023-12-04 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-234-2023 |
 

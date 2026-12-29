@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34537
 gaceta_fecha: "2018-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34537 (2018-01-09)|La Gaceta 34537]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34537 (2018-01-09) - Reglamento Megaparque Campo de Parada +1|La Gaceta 34537]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180109-34537/download"
@@ -21,7 +21,7 @@ huella: "185437465fd0edf5"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34537 (2018-01-09)\|La Gaceta 34537]] del 2018-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34537 (2018-01-09) - Reglamento Megaparque Campo de Parada +1\|La Gaceta 34537]] del 2018-01-09 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

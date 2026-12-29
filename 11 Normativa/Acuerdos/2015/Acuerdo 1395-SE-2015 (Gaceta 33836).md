@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL N°. 1395-SE-2015"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33836
 gaceta_fecha: "2015-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33836 (2015-09-17)|La Gaceta 33836]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33836 (2015-09-17) - Participación en la gestión educativa +1|La Gaceta 33836]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 1395-SE-2015 A. 1-2"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150917-33836/download"
@@ -21,7 +21,7 @@ huella: "a7b747baf4426552"
 | Tipo de acto | Acuerdo |
 | Número | 1395-SE-2015 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33836 (2015-09-17)\|La Gaceta 33836]] del 2015-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33836 (2015-09-17) - Participación en la gestión educativa +1\|La Gaceta 33836]] del 2015-09-17 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 1395-SE-2015 A. 1-2 |
 

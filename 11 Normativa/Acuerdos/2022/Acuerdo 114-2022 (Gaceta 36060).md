@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 114-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36060
 gaceta_fecha: "2022-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36060 (2022-10-26)|La Gaceta 36060]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36060 (2022-10-26) - Reforma Reglamento Técnico Bioseguridad +1|La Gaceta 36060]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ministerial No. 114-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221026-36060/download"
@@ -21,7 +21,7 @@ huella: "84b71130be4f5b84"
 | Tipo de acto | Acuerdo |
 | Número | 114-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36060 (2022-10-26)\|La Gaceta 36060]] del 2022-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36060 (2022-10-26) - Reforma Reglamento Técnico Bioseguridad +1\|La Gaceta 36060]] del 2022-10-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 114-2022 |
 

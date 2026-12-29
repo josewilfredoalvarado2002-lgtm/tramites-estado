@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-021-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35519
 gaceta_fecha: "2021-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35519 (2021-02-17)|La Gaceta 35519]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35519 (2021-02-17) - Reforma Decreto PCM-111-2020, Transparencia|La Gaceta 35519]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-021-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210217-35519/download"
@@ -21,7 +21,7 @@ huella: "19f7b7cdd3e8bdde"
 | Tipo de acto | Decreto |
 | Número | PCM-021-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35519 (2021-02-17)\|La Gaceta 35519]] del 2021-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35519 (2021-02-17) - Reforma Decreto PCM-111-2020, Transparencia\|La Gaceta 35519]] del 2021-02-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-021-2021 |
 

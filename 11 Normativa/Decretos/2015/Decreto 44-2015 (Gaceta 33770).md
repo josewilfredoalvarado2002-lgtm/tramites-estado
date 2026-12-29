@@ -6,7 +6,7 @@ titulo: "DECRETO No. 44-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33770
 gaceta_fecha: "2015-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33770 (2015-07-01)|La Gaceta 33770]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33770 (2015-07-01) - Organigrama de Finanzas +2|La Gaceta 33770]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 44-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150701-33770/download"
@@ -21,7 +21,7 @@ huella: "135dc780c049cfdc"
 | Tipo de acto | Decreto |
 | Número | 44-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33770 (2015-07-01)\|La Gaceta 33770]] del 2015-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33770 (2015-07-01) - Organigrama de Finanzas +2\|La Gaceta 33770]] del 2015-07-01 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 44-2015. |
 

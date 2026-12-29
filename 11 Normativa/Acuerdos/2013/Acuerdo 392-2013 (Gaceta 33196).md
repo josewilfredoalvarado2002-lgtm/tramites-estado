@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 392-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33196
 gaceta_fecha: "2013-08-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33196 (2013-08-07)|La Gaceta 33196]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33196 (2013-08-07) - Convenio Financiero con el Banco Mundial +3|La Gaceta 33196]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Números: 392-2013,386,389 y 383."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130807-33196/download"
@@ -21,7 +21,7 @@ huella: "660cacea3be307cf"
 | Tipo de acto | Acuerdo |
 | Número | 392-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33196 (2013-08-07)\|La Gaceta 33196]] del 2013-08-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33196 (2013-08-07) - Convenio Financiero con el Banco Mundial +3\|La Gaceta 33196]] del 2013-08-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números: 392-2013,386,389 y 383. |
 

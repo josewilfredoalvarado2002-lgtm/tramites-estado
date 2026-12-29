@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 11-2024"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36514
 gaceta_fecha: "2024-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36514 (2024-04-20)|La Gaceta 36514]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36514 (2024-04-20) - Emergencia, incendio Hospital de Roatán|La Gaceta 36514]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 11-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240420-36514/download"
@@ -21,7 +21,7 @@ huella: "45ab4c6b80f39e37"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36514 (2024-04-20)\|La Gaceta 36514]] del 2024-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36514 (2024-04-20) - Emergencia, incendio Hospital de Roatán\|La Gaceta 36514]] del 2024-04-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 11-2024 |
 

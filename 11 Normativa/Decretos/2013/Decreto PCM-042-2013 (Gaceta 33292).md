@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-042-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33292
 gaceta_fecha: "2013-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33292 (2013-11-30)|La Gaceta 33292]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33292 (2013-11-30) - Convenio Defensa, Fuerzas Armadas e IPM +3|La Gaceta 33292]]"
 paginas: "A. 8 - 12"
 sumario: "Decreto Ejecutivo Número PCM-042-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131130-33292/download"
@@ -21,7 +21,7 @@ huella: "ec5b2e26cea2b3b5"
 | Tipo de acto | Decreto |
 | Número | PCM-042-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33292 (2013-11-30)\|La Gaceta 33292]] del 2013-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33292 (2013-11-30) - Convenio Defensa, Fuerzas Armadas e IPM +3\|La Gaceta 33292]] del 2013-11-30 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-042-2013. |
 

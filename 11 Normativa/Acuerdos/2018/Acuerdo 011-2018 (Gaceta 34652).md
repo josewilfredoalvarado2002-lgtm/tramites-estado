@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-011-2018"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34652
 gaceta_fecha: "2018-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34652 (2018-05-29)|La Gaceta 34652]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34652 (2018-05-29) - Áreas forestales nacionales, ICF +2|La Gaceta 34652]]"
 paginas: "A. 9 - 16"
 sumario: "Acuerdos números- 025-2017, 009-2018 y 011-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180529-34652/download"
@@ -21,7 +21,7 @@ huella: "169c7ebd7c2d23b7"
 | Tipo de acto | Acuerdo |
 | Número | 011-2018 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34652 (2018-05-29)\|La Gaceta 34652]] del 2018-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34652 (2018-05-29) - Áreas forestales nacionales, ICF +2\|La Gaceta 34652]] del 2018-05-29 |
 | Páginas | A. 9 - 16 |
 | Según el sumario de La Gaceta | Acuerdos números- 025-2017, 009-2018 y 011-2018. |
 

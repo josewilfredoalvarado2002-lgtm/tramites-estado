@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Nos. CD SENASA 01-2018, 02-201
 emisor: "SAG-SENASA SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA"
 gaceta_numero: 34550
 gaceta_fecha: "2018-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34550 (2018-01-24)|La Gaceta 34550]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34550 (2018-01-24) - Reglamento Establecimientos Importadores|La Gaceta 34550]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdos Nos. CD SENASA 01-2018, 02-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180124-34550/download"
@@ -21,7 +21,7 @@ huella: "a4766423814b31c6"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SAG-SENASA SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34550 (2018-01-24)\|La Gaceta 34550]] del 2018-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34550 (2018-01-24) - Reglamento Establecimientos Importadores\|La Gaceta 34550]] del 2018-01-24 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Nos. CD SENASA 01-2018, 02-2018 |
 

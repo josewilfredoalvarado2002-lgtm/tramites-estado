@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 001-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36787
 gaceta_fecha: "2025-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36787 (2025-03-11)|La Gaceta 36787]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36787 (2025-03-11) - Fuerzas Armadas, proceso electoral|La Gaceta 36787]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 001-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250311-36787/download"
@@ -21,7 +21,7 @@ huella: "76df06ee475490a2"
 | Tipo de acto | Acuerdo |
 | Número | 001-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36787 (2025-03-11)\|La Gaceta 36787]] del 2025-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36787 (2025-03-11) - Fuerzas Armadas, proceso electoral\|La Gaceta 36787]] del 2025-03-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 001-2025 |
 

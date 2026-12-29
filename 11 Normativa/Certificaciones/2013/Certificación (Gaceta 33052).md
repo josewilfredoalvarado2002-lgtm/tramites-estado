@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33052
 gaceta_fecha: "2013-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33052 (2013-02-15)|La Gaceta 33052]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33052 (2013-02-15) - Personalidad jurídica agua Campo Nuevo|La Gaceta 33052]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130215-33052/download"
@@ -21,7 +21,7 @@ huella: "fd0711c43334b8ca"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33052 (2013-02-15)\|La Gaceta 33052]] del 2013-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33052 (2013-02-15) - Personalidad jurídica agua Campo Nuevo\|La Gaceta 33052]] del 2013-02-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

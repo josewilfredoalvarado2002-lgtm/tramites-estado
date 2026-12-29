@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 226-2017"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34366
 gaceta_fecha: "2017-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34366 (2017-06-16)|La Gaceta 34366]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34366 (2017-06-16) - Reglamento Dirección de Bienes del Estado|La Gaceta 34366]]"
 paginas: "A. 1 - 28"
 sumario: "Acuerdo número 226-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170616-34366-2/download"
@@ -21,7 +21,7 @@ huella: "c547e8a6071b5238"
 | Tipo de acto | Acuerdo |
 | Número | 226-2017 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34366 (2017-06-16)\|La Gaceta 34366]] del 2017-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34366 (2017-06-16) - Reglamento Dirección de Bienes del Estado\|La Gaceta 34366]] del 2017-06-16 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | Acuerdo número 226-2017 |
 

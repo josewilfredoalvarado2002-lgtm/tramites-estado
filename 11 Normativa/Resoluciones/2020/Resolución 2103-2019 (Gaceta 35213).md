@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Resolución No. 2103-2019"
 emisor: "SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 35213
 gaceta_fecha: "2020-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35213 (2020-03-30)|La Gaceta 35213]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35213 (2020-03-30) - Personalidad agua Santa Rosa, San Antonio|La Gaceta 35213]]"
 paginas: "A. 1 - 8"
 sumario: "Resolución No. 2103-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200330-35213/download"
@@ -21,7 +21,7 @@ huella: "78d04523a1c83631"
 | Tipo de acto | Resolución |
 | Número | 2103-2019 |
 | Emisor | SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35213 (2020-03-30)\|La Gaceta 35213]] del 2020-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35213 (2020-03-30) - Personalidad agua Santa Rosa, San Antonio\|La Gaceta 35213]] del 2020-03-30 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 2103-2019 |
 

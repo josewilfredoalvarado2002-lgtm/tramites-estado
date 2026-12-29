@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL 010-SEDESOL-2022"
 emisor: "Secretaría de Desarrollo Social"
 gaceta_numero: 36006
 gaceta_fecha: "2022-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36006 (2022-08-19)|La Gaceta 36006]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36006 (2022-08-19) - TLC México, incorporación al orden interno +2|La Gaceta 36006]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo Ministerial No. 010-SEDESOL-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220819-36006/download"
@@ -21,7 +21,7 @@ huella: "eba77d4c6f99caa1"
 | Tipo de acto | Acuerdo |
 | Número | 010-SEDESOL-2022 |
 | Emisor | Secretaría de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36006 (2022-08-19)\|La Gaceta 36006]] del 2022-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36006 (2022-08-19) - TLC México, incorporación al orden interno +2\|La Gaceta 36006]] del 2022-08-19 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 010-SEDESOL-2022 |
 

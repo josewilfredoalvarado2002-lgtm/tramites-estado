@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-002-2020"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35185
 gaceta_fecha: "2020-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35185 (2020-02-26)|La Gaceta 35185]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35185 (2020-02-26) - Certificación de acuerdo de Aduanas +2|La Gaceta 35185]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200226-35185/download"
@@ -21,7 +21,7 @@ huella: "7f4799161e0ba3dd"
 | Tipo de acto | Acuerdo |
 | Número | STSS-002-2020 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35185 (2020-02-26)\|La Gaceta 35185]] del 2020-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35185 (2020-02-26) - Certificación de acuerdo de Aduanas +2\|La Gaceta 35185]] del 2020-02-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

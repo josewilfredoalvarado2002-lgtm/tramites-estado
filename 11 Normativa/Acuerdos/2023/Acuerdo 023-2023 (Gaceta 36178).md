@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 023-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36178
 gaceta_fecha: "2023-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36178 (2023-03-13)|La Gaceta 36178]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36178 (2023-03-13) - Nombramiento Director Información y Prensa +3|La Gaceta 36178]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Nos. 450-2022, 455-2022, 456-2022; SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 023-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230313-36178/download"
@@ -21,7 +21,7 @@ huella: "3d5d0494b61786d0"
 | Tipo de acto | Acuerdo |
 | Número | 023-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36178 (2023-03-13)\|La Gaceta 36178]] del 2023-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36178 (2023-03-13) - Nombramiento Director Información y Prensa +3\|La Gaceta 36178]] del 2023-03-13 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 450-2022, 455-2022, 456-2022; SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 023-2023 |
 

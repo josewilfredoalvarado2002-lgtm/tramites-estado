@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SEN-189-2026"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 37318
 gaceta_fecha: "2026-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11)|La Gaceta 37318]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11) - Reforma Reglamento Valores de la ENEE +7|La Gaceta 37318]]"
 paginas: "A. 13 - 17"
 sumario: "Acuerdo Ejecutivo No. SEN-189-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261211-37318/download"
@@ -21,7 +21,7 @@ huella: "1b25a0b496679d2f"
 | Tipo de acto | Acuerdo |
 | Número | SEN-189-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11)\|La Gaceta 37318]] del 2026-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11) - Reforma Reglamento Valores de la ENEE +7\|La Gaceta 37318]] del 2026-12-11 |
 | Páginas | A. 13 - 17 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. SEN-189-2026 |
 

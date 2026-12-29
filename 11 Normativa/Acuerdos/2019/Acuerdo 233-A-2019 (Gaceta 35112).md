@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 233-A-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35112
 gaceta_fecha: "2019-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30)|La Gaceta 35112]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30) - Reforma Reglamento de Bonos RBCP-2016 +7|La Gaceta 35112]]"
 paginas: "A. 10 - 11"
 sumario: "Acuerdos Nos. 233-A-2019, 236-C-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191130-35112/download"
@@ -21,7 +21,7 @@ huella: "3d4f8fdc00f885e3"
 | Tipo de acto | Acuerdo |
 | Número | 233-A-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30)\|La Gaceta 35112]] del 2019-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30) - Reforma Reglamento de Bonos RBCP-2016 +7\|La Gaceta 35112]] del 2019-11-30 |
 | Páginas | A. 10 - 11 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 233-A-2019, 236-C-2019 |
 

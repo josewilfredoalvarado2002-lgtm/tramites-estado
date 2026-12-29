@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 25-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32942
 gaceta_fecha: "2012-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32942 (2012-10-06)|La Gaceta 32942]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32942 (2012-10-06) - Ampliación de plazo de obras de 2011 +4|La Gaceta 32942]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Nos.: 23-2012, 24-2012 y 25-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121006-32942/download"
@@ -21,7 +21,7 @@ huella: "fb73b0568b9a7281"
 | Tipo de acto | Acuerdo |
 | Número | 25-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32942 (2012-10-06)\|La Gaceta 32942]] del 2012-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32942 (2012-10-06) - Ampliación de plazo de obras de 2011 +4\|La Gaceta 32942]] del 2012-10-06 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 23-2012, 24-2012 y 25-2012. |
 

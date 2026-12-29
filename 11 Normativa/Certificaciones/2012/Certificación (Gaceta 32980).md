@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 32980
 gaceta_fecha: "2012-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32980 (2012-11-21)|La Gaceta 32980]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32980 (2012-11-21) - Personalidad Fundación Manos de Amor +1|La Gaceta 32980]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121121-32980/download"
@@ -21,7 +21,7 @@ huella: "48d384720beaeb27"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32980 (2012-11-21)\|La Gaceta 32980]] del 2012-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32980 (2012-11-21) - Personalidad Fundación Manos de Amor +1\|La Gaceta 32980]] del 2012-11-21 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

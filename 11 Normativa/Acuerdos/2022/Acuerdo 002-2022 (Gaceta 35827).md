@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 002-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35827
 gaceta_fecha: "2022-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20)|La Gaceta 35827]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20) - Reforma Ley Orgánica del Poder Legislativo +6|La Gaceta 35827]]"
 paginas: "A. 13 - 16"
 sumario: "Acuerdo Ejecutivo Número 002-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220120-35827/download"
@@ -21,7 +21,7 @@ huella: "0ddfe764774e7df5"
 | Tipo de acto | Acuerdo |
 | Número | 002-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20)\|La Gaceta 35827]] del 2022-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20) - Reforma Ley Orgánica del Poder Legislativo +6\|La Gaceta 35827]] del 2022-01-20 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 002-2022 |
 

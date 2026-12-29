@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SEDIS-003-2015"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 33652
 gaceta_fecha: "2015-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33652 (2015-02-07)|La Gaceta 33652]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33652 (2015-02-07) - Reglamento Operativo de Transferencias +6|La Gaceta 33652]]"
 paginas: "A. 6 - 32"
 sumario: "Acuerdo Ejecutivo No. SEDIS-003-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150207-33652/download"
@@ -21,7 +21,7 @@ huella: "8eb87642833fb844"
 | Tipo de acto | Acuerdo |
 | Número | SEDIS-003-2015 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33652 (2015-02-07)\|La Gaceta 33652]] del 2015-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33652 (2015-02-07) - Reglamento Operativo de Transferencias +6\|La Gaceta 33652]] del 2015-02-07 |
 | Páginas | A. 6 - 32 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. SEDIS-003-2015. |
 

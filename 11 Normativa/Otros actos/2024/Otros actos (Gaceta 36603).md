@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: AGENCIA HONDUREÑA DE AERONÁUTICA CIVI
 emisor: "No consta en la fuente"
 gaceta_numero: 36603
 gaceta_fecha: "2024-08-03"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36603 (2024-08-03)|La Gaceta 36603]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36603 (2024-08-03) - Enmienda RAC-03, Meteorología Aeronáutica|La Gaceta 36603]]"
 paginas: "A. 1 - 272"
 sumario: "AGENCIA HONDUREÑA DE AERONÁUTICA CIVILRESOLUCIÓN, RAC-03"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240803-36603/download"
@@ -21,7 +21,7 @@ huella: "d2a6ec1b13f63595"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36603 (2024-08-03)\|La Gaceta 36603]] del 2024-08-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36603 (2024-08-03) - Enmienda RAC-03, Meteorología Aeronáutica\|La Gaceta 36603]] del 2024-08-03 |
 | Páginas | A. 1 - 272 |
 | Según el sumario de La Gaceta | AGENCIA HONDUREÑA DE AERONÁUTICA CIVILRESOLUCIÓN, RAC-03 |
 

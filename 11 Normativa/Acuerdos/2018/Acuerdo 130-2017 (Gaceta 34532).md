@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 130-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34532
 gaceta_fecha: "2018-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34532 (2018-01-03)|La Gaceta 34532]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34532 (2018-01-03) - Resoluciones de la Unión Aduanera +1|La Gaceta 34532]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 130-2017, 131-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180103-34532/download"
@@ -21,7 +21,7 @@ huella: "7150938b6931f82b"
 | Tipo de acto | Acuerdo |
 | Número | 130-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34532 (2018-01-03)\|La Gaceta 34532]] del 2018-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34532 (2018-01-03) - Resoluciones de la Unión Aduanera +1\|La Gaceta 34532]] del 2018-01-03 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 130-2017, 131-2017 |
 

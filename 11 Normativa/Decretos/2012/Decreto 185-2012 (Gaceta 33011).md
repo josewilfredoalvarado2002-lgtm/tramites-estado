@@ -6,7 +6,7 @@ titulo: "DECRETO No. 185-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33011
 gaceta_fecha: "2012-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33011 (2012-12-28)|La Gaceta 33011]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33011 (2012-12-28) - Ley de Propiedad en Condominio +5|La Gaceta 33011]]"
 paginas: "A. 16"
 sumario: "Decretos Nos.: 86-2011, 138-2012, 164-2012, 177-2012, 179-2012 y 185-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121228-33011/download"
@@ -21,7 +21,7 @@ huella: "9739e5879520bdfb"
 | Tipo de acto | Decreto |
 | Número | 185-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33011 (2012-12-28)\|La Gaceta 33011]] del 2012-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33011 (2012-12-28) - Ley de Propiedad en Condominio +5\|La Gaceta 33011]] del 2012-12-28 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Decretos Nos.: 86-2011, 138-2012, 164-2012, 177-2012, 179-2012 y 185-2012. |
 

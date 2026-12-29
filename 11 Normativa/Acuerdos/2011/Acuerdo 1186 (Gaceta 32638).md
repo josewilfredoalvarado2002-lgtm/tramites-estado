@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 1186"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32638
 gaceta_fecha: "2011-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07)|La Gaceta 32638]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07) - Reforma Reglamento de Valores Gubernamentales +8|La Gaceta 32638]]"
 paginas: "A. 12"
 sumario: "Acuerdo No. 1186."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111007-32638/download"
@@ -21,7 +21,7 @@ huella: "78347fbe4d9983b0"
 | Tipo de acto | Acuerdo |
 | Número | 1186 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07)\|La Gaceta 32638]] del 2011-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07) - Reforma Reglamento de Valores Gubernamentales +8\|La Gaceta 32638]] del 2011-10-07 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 1186. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 230-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36785
 gaceta_fecha: "2025-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36785 (2025-03-08)|La Gaceta 36785]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36785 (2025-03-08) - Ascensos en el Cuerpo de Bomberos +16|La Gaceta 36785]]"
 paginas: "A. 12"
 sumario: "Acuerdos Ejecutivos Nos. 217-2022, 218-2022, 219-2022, 220-2022, 221-2022, 222-2022, 223-2022, 230-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250308-36785/download"
@@ -21,7 +21,7 @@ huella: "a577d9357d506b17"
 | Tipo de acto | Acuerdo |
 | Número | 230-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36785 (2025-03-08)\|La Gaceta 36785]] del 2025-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36785 (2025-03-08) - Ascensos en el Cuerpo de Bomberos +16\|La Gaceta 36785]] del 2025-03-08 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 217-2022, 218-2022, 219-2022, 220-2022, 221-2022, 222-2022, 223-2022, 230-2024 |
 

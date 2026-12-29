@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-032-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34988
 gaceta_fecha: "2019-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34988 (2019-07-05)|La Gaceta 34988]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34988 (2019-07-05) - Financiamiento BID, eliminación de malaria +4|La Gaceta 34988]]"
 paginas: "A. 7 - 11"
 sumario: "Decreto Ejecutivo número 007-2019Decretos Ejecutivos números PCM-032-2019, 033-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190705-34988/download"
@@ -21,7 +21,7 @@ huella: "d4ae9fb51b64dacd"
 | Tipo de acto | Decreto |
 | Número | PCM-032-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34988 (2019-07-05)\|La Gaceta 34988]] del 2019-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34988 (2019-07-05) - Financiamiento BID, eliminación de malaria +4\|La Gaceta 34988]] del 2019-07-05 |
 | Páginas | A. 7 - 11 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número 007-2019Decretos Ejecutivos números PCM-032-2019, 033-2019 |
 

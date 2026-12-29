@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35232
 gaceta_fecha: "2020-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35232 (2020-04-22)|La Gaceta 35232]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35232 (2020-04-22) - Personalidad agua Sabana Larga, Olancho|La Gaceta 35232]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200422-35232/download"
@@ -21,7 +21,7 @@ huella: "68f6f948e6fc1702"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35232 (2020-04-22)\|La Gaceta 35232]] del 2020-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35232 (2020-04-22) - Personalidad agua Sabana Larga, Olancho\|La Gaceta 35232]] del 2020-04-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

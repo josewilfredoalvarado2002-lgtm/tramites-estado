@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 145-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36981
 gaceta_fecha: "2025-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36981 (2025-10-31)|La Gaceta 36981]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36981 (2025-10-31) - Comisión Permanente del Congreso Nacional +3|La Gaceta 36981]]"
 paginas: "A. 3"
 sumario: "Acuerdo Ejecutivo No. 145-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251031-36981/download"
@@ -21,7 +21,7 @@ huella: "6fb30638e5345659"
 | Tipo de acto | Acuerdo |
 | Número | 145-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36981 (2025-10-31)\|La Gaceta 36981]] del 2025-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36981 (2025-10-31) - Comisión Permanente del Congreso Nacional +3\|La Gaceta 36981]] del 2025-10-31 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 145-2025 |
 

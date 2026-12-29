@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 120-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36797
 gaceta_fecha: "2025-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36797 (2025-03-22)|La Gaceta 36797]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36797 (2025-03-22) - Obra vial El Tomate-Orica +2|La Gaceta 36797]]"
 paginas: "A. 2"
 sumario: "Acuerdo Ejecutivo No. 26-2025Acuerdo Ministerial No. 120-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250322-36797/download"
@@ -21,7 +21,7 @@ huella: "5e42bf02e9aacc5c"
 | Tipo de acto | Acuerdo |
 | Número | 120-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36797 (2025-03-22)\|La Gaceta 36797]] del 2025-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36797 (2025-03-22) - Obra vial El Tomate-Orica +2\|La Gaceta 36797]] del 2025-03-22 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 26-2025Acuerdo Ministerial No. 120-2025 |
 

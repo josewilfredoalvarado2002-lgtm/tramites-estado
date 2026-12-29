@@ -6,7 +6,7 @@ titulo: "ACUERDO Nº. 026-2012"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 32828
 gaceta_fecha: "2012-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32828 (2012-05-24)|La Gaceta 32828]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32828 (2012-05-24) - Reforma Reglamento Ley de Cooperativas +13|La Gaceta 32828]]"
 paginas: "A. 121 - 122"
 sumario: "Acuerdos Nos.: 023-2012, 026-2012, 29-2012,31-2012, 033-2012 y 034-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120524-32828/download"
@@ -21,7 +21,7 @@ huella: "1e8eac24cfc28cae"
 | Tipo de acto | Acuerdo |
 | Número | 026-2012 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32828 (2012-05-24)\|La Gaceta 32828]] del 2012-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32828 (2012-05-24) - Reforma Reglamento Ley de Cooperativas +13\|La Gaceta 32828]] del 2012-05-24 |
 | Páginas | A. 121 - 122 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 023-2012, 026-2012, 29-2012,31-2012, 033-2012 y 034-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 49-2017"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34313
 gaceta_fecha: "2017-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11)|La Gaceta 34313]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11) - Bancos de materiales, COVIHONDURAS +2|La Gaceta 34313]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. 49-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170411-34313/download"
@@ -21,7 +21,7 @@ huella: "928ec0563311e24d"
 | Tipo de acto | Acuerdo |
 | Número | 49-2017 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11)\|La Gaceta 34313]] del 2017-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11) - Bancos de materiales, COVIHONDURAS +2\|La Gaceta 34313]] del 2017-04-11 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 49-2017 |
 

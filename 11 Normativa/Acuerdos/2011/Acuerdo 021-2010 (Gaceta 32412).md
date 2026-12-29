@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 021-2010"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32412
 gaceta_fecha: "2011-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32412 (2011-01-10)|La Gaceta 32412]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32412 (2011-01-10) - Contratación directa, Policía Nacional +3|La Gaceta 32412]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 021-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110110-32412/download"
@@ -21,7 +21,7 @@ huella: "0fab73fab7d6bd9c"
 | Tipo de acto | Acuerdo |
 | Número | 021-2010 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32412 (2011-01-10)\|La Gaceta 32412]] del 2011-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32412 (2011-01-10) - Contratación directa, Policía Nacional +3\|La Gaceta 32412]] del 2011-01-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 021-2010. |
 

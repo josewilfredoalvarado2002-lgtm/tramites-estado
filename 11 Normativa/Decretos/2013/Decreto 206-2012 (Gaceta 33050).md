@@ -6,7 +6,7 @@ titulo: "DECRETO No. 206-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33050
 gaceta_fecha: "2013-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33050 (2013-02-13)|La Gaceta 33050]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33050 (2013-02-13) - Ley Especial de Apoyo a la MIPYME +3|La Gaceta 33050]]"
 paginas: "A. 59 - 64"
 sumario: "Decreta: LEY ESPECIAL DE REACTIVACIÓN ECONÓMICA MEDIANTE EL APOYO A LA MICRO, PEQUEÑA Y MEDIANA EMPRESA INCLUYENDO EL SECTOR AGROPECUARIO.Decretos Nos.: 214-2012 y 206-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130213-33050/download"
@@ -21,7 +21,7 @@ huella: "f08bbb57671d7ef5"
 | Tipo de acto | Decreto |
 | Número | 206-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33050 (2013-02-13)\|La Gaceta 33050]] del 2013-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33050 (2013-02-13) - Ley Especial de Apoyo a la MIPYME +3\|La Gaceta 33050]] del 2013-02-13 |
 | Páginas | A. 59 - 64 |
 | Según el sumario de La Gaceta | Decreta: LEY ESPECIAL DE REACTIVACIÓN ECONÓMICA MEDIANTE EL APOYO A LA MICRO, PEQUEÑA Y MEDIANA EMPRESA INCLUYENDO EL SECTOR AGROPECUARIO.Decretos Nos.: 214-2012 y 206-2012. |
 

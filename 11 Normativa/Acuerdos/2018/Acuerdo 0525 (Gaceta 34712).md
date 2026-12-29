@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0525"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34712
 gaceta_fecha: "2018-08-07"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34712 (2018-08-07)|La Gaceta 34712]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34712 (2018-08-07) - Bancos de materiales, Yusguare-El Corpus|La Gaceta 34712]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0525"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180807-34712/download"
@@ -21,7 +21,7 @@ huella: "9afd1bd1e9a2de05"
 | Tipo de acto | Acuerdo |
 | Número | 0525 |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34712 (2018-08-07)\|La Gaceta 34712]] del 2018-08-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34712 (2018-08-07) - Bancos de materiales, Yusguare-El Corpus\|La Gaceta 34712]] del 2018-08-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0525 |
 

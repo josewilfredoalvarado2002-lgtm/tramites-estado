@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 262-2017"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34367
 gaceta_fecha: "2017-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34367 (2017-06-17)|La Gaceta 34367]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34367 (2017-06-17) - Instructivo del Impuesto sobre Ventas|La Gaceta 34367]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 262-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170617-34367/download"
@@ -21,7 +21,7 @@ huella: "0a4e1e91d71b5998"
 | Tipo de acto | Acuerdo |
 | Número | 262-2017 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34367 (2017-06-17)\|La Gaceta 34367]] del 2017-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34367 (2017-06-17) - Instructivo del Impuesto sobre Ventas\|La Gaceta 34367]] del 2017-06-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 262-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO IHCIETI-DE-028-2025"
 emisor: "Instituto Hondureño de Ciencias, Tecnología e Innovación (IHCIETI)"
 gaceta_numero: 36963
 gaceta_fecha: "2025-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36963 (2025-10-10)|La Gaceta 36963]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36963 (2025-10-10) - Reforma Reglamento Ayuda Social de SENACIT|La Gaceta 36963]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Número IHCIETI-DE-028-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251010-36963/download"
@@ -21,7 +21,7 @@ huella: "7a84796c5ff93a64"
 | Tipo de acto | Acuerdo |
 | Número | IHCIETI-DE-028-2025 |
 | Emisor | Instituto Hondureño de Ciencias, Tecnología e Innovación (IHCIETI) |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36963 (2025-10-10)\|La Gaceta 36963]] del 2025-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36963 (2025-10-10) - Reforma Reglamento Ayuda Social de SENACIT\|La Gaceta 36963]] del 2025-10-10 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Número IHCIETI-DE-028-2025 |
 

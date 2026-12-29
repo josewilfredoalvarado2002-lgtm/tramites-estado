@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 219-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35431
 gaceta_fecha: "2020-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16)|La Gaceta 35431]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16) - Reforma Decreto PCM-061-2020 +7|La Gaceta 35431]]"
 paginas: "A. 18 - 20"
 sumario: "Acuerdo Ministerial número 219-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201116-35431/download"
@@ -21,7 +21,7 @@ huella: "692728aaf1c5e72b"
 | Tipo de acto | Acuerdo |
 | Número | 219-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16)\|La Gaceta 35431]] del 2020-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35431 (2020-11-16) - Reforma Decreto PCM-061-2020 +7\|La Gaceta 35431]] del 2020-11-16 |
 | Páginas | A. 18 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 219-2020 |
 

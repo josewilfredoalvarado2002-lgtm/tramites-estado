@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 60-2016"
 emisor: "Instituto Hondureño de Turismo"
 gaceta_numero: 34106
 gaceta_fecha: "2016-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34106 (2016-08-08)|La Gaceta 34106]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34106 (2016-08-08) - Reforma Reglamento de Bonos ENEE 2014 +3|La Gaceta 34106]]"
 paginas: "A. 3"
 sumario: "Acuerdo Ejecutivo No. 26-2016; INSTITUTO HONDUREÑO DE TURISMO: Acuerdo No. 60-2016; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdos Ejecutivos Nos. GS-01-2016, GS-02"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160808-34106/download"
@@ -21,7 +21,7 @@ huella: "8e4a48cb7ed3f763"
 | Tipo de acto | Acuerdo |
 | Número | 60-2016 |
 | Emisor | Instituto Hondureño de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34106 (2016-08-08)\|La Gaceta 34106]] del 2016-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34106 (2016-08-08) - Reforma Reglamento de Bonos ENEE 2014 +3\|La Gaceta 34106]] del 2016-08-08 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 26-2016; INSTITUTO HONDUREÑO DE TURISMO: Acuerdo No. 60-2016; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdos Ejecutivos Nos. GS-01-2016, GS-02 |
 

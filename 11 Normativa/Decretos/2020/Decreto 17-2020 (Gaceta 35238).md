@@ -6,7 +6,7 @@ titulo: "DECRETO No. 17-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35238
 gaceta_fecha: "2020-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35238 (2020-04-29)|La Gaceta 35238]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35238 (2020-04-29) - Reforma Decreto 198-2018, San Pedro Sula +5|La Gaceta 35238]]"
 paginas: "A. 1 - 18"
 sumario: "Decretos Nos. 17-2020, 37-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200429-35238/download"
@@ -21,7 +21,7 @@ huella: "a47ade2a1578183c"
 | Tipo de acto | Decreto |
 | Número | 17-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35238 (2020-04-29)\|La Gaceta 35238]] del 2020-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35238 (2020-04-29) - Reforma Decreto 198-2018, San Pedro Sula +5\|La Gaceta 35238]] del 2020-04-29 |
 | Páginas | A. 1 - 18 |
 | Según el sumario de La Gaceta | Decretos Nos. 17-2020, 37-2020 |
 

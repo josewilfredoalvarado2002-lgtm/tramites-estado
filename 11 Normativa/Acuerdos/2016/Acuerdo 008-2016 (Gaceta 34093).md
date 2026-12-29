@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 008-2016"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 34093
 gaceta_fecha: "2016-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34093 (2016-07-23)|La Gaceta 34093]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34093 (2016-07-23) - Estructura del Instituto Nacional Agrario +1|La Gaceta 34093]]"
 paginas: "A. 5 - 7"
 sumario: "Acuerdo Número 008-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160723-34093/download"
@@ -21,7 +21,7 @@ huella: "6732cabafffa50d4"
 | Tipo de acto | Acuerdo |
 | Número | 008-2016 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34093 (2016-07-23)\|La Gaceta 34093]] del 2016-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34093 (2016-07-23) - Estructura del Instituto Nacional Agrario +1\|La Gaceta 34093]] del 2016-07-23 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Número 008-2016 |
 

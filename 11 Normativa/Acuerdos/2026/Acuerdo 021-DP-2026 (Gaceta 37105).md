@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 021-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37105
 gaceta_fecha: "2026-03-27"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37105 (2026-03-27)|La Gaceta 37105]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37105 (2026-03-27) - Reforma Ley de Municipalidades +6|La Gaceta 37105]]"
 paginas: "A. 9 - 11"
 sumario: "Decreto Ejecutivo Número PCM-007-2026 Acuerdo Ejecutivo Número 021-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260327-37105/download"
@@ -21,7 +21,7 @@ huella: "7b207e299643985c"
 | Tipo de acto | Acuerdo |
 | Número | 021-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37105 (2026-03-27)\|La Gaceta 37105]] del 2026-03-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37105 (2026-03-27) - Reforma Ley de Municipalidades +6\|La Gaceta 37105]] del 2026-03-27 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-007-2026 Acuerdo Ejecutivo Número 021-DP-2026 |
 

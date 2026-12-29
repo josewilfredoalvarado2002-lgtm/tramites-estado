@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 36950
 gaceta_fecha: "2025-09-24"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36950 (2025-09-24)|La Gaceta 36950]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36950 (2025-09-24) - Estructura de la Administración Aduanera +2|La Gaceta 36950]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250924-36950/download"
@@ -21,7 +21,7 @@ huella: "260bb08f7e230280"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36950 (2025-09-24)\|La Gaceta 36950]] del 2025-09-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36950 (2025-09-24) - Estructura de la Administración Aduanera +2\|La Gaceta 36950]] del 2025-09-24 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 38-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 33149
 gaceta_fecha: "2013-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33149 (2013-06-13)|La Gaceta 33149]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33149 (2013-06-13) - Ley Marco de Políticas Públicas Sociales|La Gaceta 33149]]"
 paginas: "A. 1 - 12"
 sumario: "PODER LEGISLATIVO38-2011 Decreta: LEY MARCO DE POLÍTICASPÚBLICAS EN MATERIA SOCIAL."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130613-33149/download"
@@ -21,7 +21,7 @@ huella: "5ecf2b64766f8a77"
 | Tipo de acto | Decreto |
 | Número | 38-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33149 (2013-06-13)\|La Gaceta 33149]] del 2013-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33149 (2013-06-13) - Ley Marco de Políticas Públicas Sociales\|La Gaceta 33149]] del 2013-06-13 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO38-2011 Decreta: LEY MARCO DE POLÍTICASPÚBLICAS EN MATERIA SOCIAL. |
 

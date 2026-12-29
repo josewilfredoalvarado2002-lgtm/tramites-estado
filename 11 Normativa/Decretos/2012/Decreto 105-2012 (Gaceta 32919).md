@@ -6,7 +6,7 @@ titulo: "DECRETO No. 105-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32919
 gaceta_fecha: "2012-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32919 (2012-09-07)|La Gaceta 32919]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32919 (2012-09-07) - Reglamento de Transmisión de Resultados TREP +5|La Gaceta 32919]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 105-2012 y 110-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120907-32919/download"
@@ -21,7 +21,7 @@ huella: "bf4baab9be228832"
 | Tipo de acto | Decreto |
 | Número | 105-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32919 (2012-09-07)\|La Gaceta 32919]] del 2012-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32919 (2012-09-07) - Reglamento de Transmisión de Resultados TREP +5\|La Gaceta 32919]] del 2012-09-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 105-2012 y 110-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGA-014-2019"
 emisor: "MINISTERIO PÚBLICO"
 gaceta_numero: 35149
 gaceta_fecha: "2020-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35149 (2020-01-15)|La Gaceta 35149]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35149 (2020-01-15) - Gestión de solicitudes de información, MP|La Gaceta 35149]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo número FGA-014-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200115-35149/download"
@@ -21,7 +21,7 @@ huella: "aea0b6d85d8648e4"
 | Tipo de acto | Acuerdo |
 | Número | FGA-014-2019 |
 | Emisor | MINISTERIO PÚBLICO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35149 (2020-01-15)\|La Gaceta 35149]] del 2020-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35149 (2020-01-15) - Gestión de solicitudes de información, MP\|La Gaceta 35149]] del 2020-01-15 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo número FGA-014-2019 |
 

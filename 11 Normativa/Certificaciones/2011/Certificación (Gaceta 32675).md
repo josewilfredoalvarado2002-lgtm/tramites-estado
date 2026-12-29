@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 32675
 gaceta_fecha: "2011-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32675 (2011-11-22)|La Gaceta 32675]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32675 (2011-11-22) - Personalidad jurídica junta agua La Unión|La Gaceta 32675]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111122-32675/download"
@@ -21,7 +21,7 @@ huella: "464c3752dcf7bc90"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32675 (2011-11-22)\|La Gaceta 32675]] del 2011-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32675 (2011-11-22) - Personalidad jurídica junta agua La Unión\|La Gaceta 32675]] del 2011-11-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

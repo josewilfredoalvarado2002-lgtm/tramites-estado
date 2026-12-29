@@ -6,7 +6,7 @@ titulo: "DECRETO No. 108-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35499
 gaceta_fecha: "2021-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35499 (2021-01-27)|La Gaceta 35499]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35499 (2021-01-27) - Reforma Ley de Financiamiento de Partidos +5|La Gaceta 35499]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Nos. 143-2019, 108-2020, 1832020, 187-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210127-35499/download"
@@ -21,7 +21,7 @@ huella: "e5b36b12b4797e22"
 | Tipo de acto | Decreto |
 | Número | 108-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35499 (2021-01-27)\|La Gaceta 35499]] del 2021-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35499 (2021-01-27) - Reforma Ley de Financiamiento de Partidos +5\|La Gaceta 35499]] del 2021-01-27 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 143-2019, 108-2020, 1832020, 187-2020 |
 

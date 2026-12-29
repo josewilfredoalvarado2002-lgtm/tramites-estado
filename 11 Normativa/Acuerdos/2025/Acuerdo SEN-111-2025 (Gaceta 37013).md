@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL SEN-111-2025"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 37013
 gaceta_fecha: "2025-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37013 (2025-12-08)|La Gaceta 37013]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37013 (2025-12-08) - Guía de Proyectos con Energía Renovable +1|La Gaceta 37013]]"
 paginas: "A. 13 - 20"
 sumario: "Acuerdo SEN-110-2025,Acuerdo Ministerial SEN-111-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251208-37013/download"
@@ -21,7 +21,7 @@ huella: "b55b4e2b630e79e2"
 | Tipo de acto | Acuerdo |
 | Número | SEN-111-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37013 (2025-12-08)\|La Gaceta 37013]] del 2025-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37013 (2025-12-08) - Guía de Proyectos con Energía Renovable +1\|La Gaceta 37013]] del 2025-12-08 |
 | Páginas | A. 13 - 20 |
 | Según el sumario de La Gaceta | Acuerdo SEN-110-2025,Acuerdo Ministerial SEN-111-2025 |
 

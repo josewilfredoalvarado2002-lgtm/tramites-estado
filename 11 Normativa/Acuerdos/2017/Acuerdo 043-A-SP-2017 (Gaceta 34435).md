@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 043-A-SP-2017"
 emisor: "Presidencia"
 gaceta_numero: 34435
 gaceta_fecha: "2017-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34435 (2017-09-05)|La Gaceta 34435]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34435 (2017-09-05) - Reglamento de bienes de Educación +2|La Gaceta 34435]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo número 043-A-SP-2017 y 043-SP-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170905-34435/download"
@@ -21,7 +21,7 @@ huella: "8506913810afbbb6"
 | Tipo de acto | Acuerdo |
 | Número | 043-A-SP-2017 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34435 (2017-09-05)\|La Gaceta 34435]] del 2017-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34435 (2017-09-05) - Reglamento de bienes de Educación +2\|La Gaceta 34435]] del 2017-09-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo número 043-A-SP-2017 y 043-SP-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 118-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36841
 gaceta_fecha: "2025-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36841 (2025-05-19)|La Gaceta 36841]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36841 (2025-05-19) - Prórroga de restricción de derechos +4|La Gaceta 36841]]"
 paginas: "A. 16 - 18"
 sumario: "Decreto Ejecutivo Número PCM 18-2025Acuerdo Ejecutivo Número 118-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250519-36841/download"
@@ -21,7 +21,7 @@ huella: "0e8b4f9bb362cdf9"
 | Tipo de acto | Acuerdo |
 | Número | 118-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36841 (2025-05-19)\|La Gaceta 36841]] del 2025-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36841 (2025-05-19) - Prórroga de restricción de derechos +4\|La Gaceta 36841]] del 2025-05-19 |
 | Páginas | A. 16 - 18 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 18-2025Acuerdo Ejecutivo Número 118-2025 |
 

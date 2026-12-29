@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 065-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34673
 gaceta_fecha: "2018-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34673 (2018-06-22)|La Gaceta 34673]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34673 (2018-06-22) - Reforma Decreto PCM-002-2007, combustibles +1|La Gaceta 34673]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 065-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180622-34673/download"
@@ -21,7 +21,7 @@ huella: "51304ad94d2479fa"
 | Tipo de acto | Acuerdo |
 | Número | 065-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34673 (2018-06-22)\|La Gaceta 34673]] del 2018-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34673 (2018-06-22) - Reforma Decreto PCM-002-2007, combustibles +1\|La Gaceta 34673]] del 2018-06-22 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 065-2018 |
 

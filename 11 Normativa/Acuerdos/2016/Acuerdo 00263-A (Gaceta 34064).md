@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 00263-A"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34064
 gaceta_fecha: "2016-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34064 (2016-06-20)|La Gaceta 34064]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34064 (2016-06-20) - Reglamento Ley de Transporte Terrestre +6|La Gaceta 34064]]"
 paginas: "A. 4 - 28"
 sumario: "Acuerdo Ejecutivo No. 00263-A"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160620-34064/download"
@@ -21,7 +21,7 @@ huella: "02c972ab30a0b60e"
 | Tipo de acto | Acuerdo |
 | Número | 00263-A |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34064 (2016-06-20)\|La Gaceta 34064]] del 2016-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34064 (2016-06-20) - Reglamento Ley de Transporte Terrestre +6\|La Gaceta 34064]] del 2016-06-20 |
 | Páginas | A. 4 - 28 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 00263-A |
 

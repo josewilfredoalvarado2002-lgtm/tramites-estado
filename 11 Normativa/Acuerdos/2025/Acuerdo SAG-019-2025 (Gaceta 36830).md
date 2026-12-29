@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-019-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36830
 gaceta_fecha: "2025-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36830 (2025-05-06)|La Gaceta 36830]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36830 (2025-05-06) - Reglamento de Exoneraciones +1|La Gaceta 36830]]"
 paginas: "A. 28"
 sumario: "Acuerdo No. SAG-019-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250506-36830/download"
@@ -21,7 +21,7 @@ huella: "0970e04552f78e76"
 | Tipo de acto | Acuerdo |
 | Número | SAG-019-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36830 (2025-05-06)\|La Gaceta 36830]] del 2025-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36830 (2025-05-06) - Reglamento de Exoneraciones +1\|La Gaceta 36830]] del 2025-05-06 |
 | Páginas | A. 28 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-019-2025 |
 

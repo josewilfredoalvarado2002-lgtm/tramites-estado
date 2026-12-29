@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 683-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36717
 gaceta_fecha: "2024-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36717 (2024-12-17)|La Gaceta 36717]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36717 (2024-12-17) - Reforma Reglamento del Presupuesto +8|La Gaceta 36717]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Ejecutivos Números 683-2024, 684-2024, 685-2024, 686-2024, 687-2024, 689-2024, 691-2024, 702-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241217-36717/download"
@@ -21,7 +21,7 @@ huella: "a9851c8dca842dbe"
 | Tipo de acto | Acuerdo |
 | Número | 683-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36717 (2024-12-17)\|La Gaceta 36717]] del 2024-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36717 (2024-12-17) - Reforma Reglamento del Presupuesto +8\|La Gaceta 36717]] del 2024-12-17 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números 683-2024, 684-2024, 685-2024, 686-2024, 687-2024, 689-2024, 691-2024, 702-2024 |
 

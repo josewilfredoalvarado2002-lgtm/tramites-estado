@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0292-SE-2019"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34964
 gaceta_fecha: "2019-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34964 (2019-06-07)|La Gaceta 34964]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34964 (2019-06-07) - Terminación de fideicomiso migratorio +3|La Gaceta 34964]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos. 0292-SE-2019, 0293-SE-2019, 0294-SE-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190607-34964/download"
@@ -21,7 +21,7 @@ huella: "0696692038e35cda"
 | Tipo de acto | Acuerdo |
 | Número | 0292-SE-2019 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34964 (2019-06-07)\|La Gaceta 34964]] del 2019-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34964 (2019-06-07) - Terminación de fideicomiso migratorio +3\|La Gaceta 34964]] del 2019-06-07 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 0292-SE-2019, 0293-SE-2019, 0294-SE-2019 |
 

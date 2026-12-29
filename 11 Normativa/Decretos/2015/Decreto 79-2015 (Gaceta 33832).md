@@ -6,7 +6,7 @@ titulo: "DECRETO No. 79-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33832
 gaceta_fecha: "2015-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33832 (2015-09-11)|La Gaceta 33832]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33832 (2015-09-11) - Reglamento del CEDIJ +3|La Gaceta 33832]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150911-33832/download"
@@ -21,7 +21,7 @@ huella: "ed427b8175955b5a"
 | Tipo de acto | Decreto |
 | Número | 79-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33832 (2015-09-11)\|La Gaceta 33832]] del 2015-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33832 (2015-09-11) - Reglamento del CEDIJ +3\|La Gaceta 33832]] del 2015-09-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

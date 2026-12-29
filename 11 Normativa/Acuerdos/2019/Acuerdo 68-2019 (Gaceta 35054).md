@@ -6,7 +6,7 @@ titulo: "ACUERDO 68-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35054
 gaceta_fecha: "2019-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35054 (2019-09-20)|La Gaceta 35054]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35054 (2019-09-20) - Recursos del Programa Presidencial +1|La Gaceta 35054]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 68-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190920-35054/download"
@@ -21,7 +21,7 @@ huella: "1eb4b76d2372e50b"
 | Tipo de acto | Acuerdo |
 | Número | 68-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35054 (2019-09-20)\|La Gaceta 35054]] del 2019-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35054 (2019-09-20) - Recursos del Programa Presidencial +1\|La Gaceta 35054]] del 2019-09-20 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 68-2019 |
 

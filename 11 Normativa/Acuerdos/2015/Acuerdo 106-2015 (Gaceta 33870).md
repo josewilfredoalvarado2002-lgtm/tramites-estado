@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 106-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33870
 gaceta_fecha: "2015-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33870 (2015-10-30)|La Gaceta 33870]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33870 (2015-10-30) - Contingente de maíz amarillo|La Gaceta 33870]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número 106-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151030-33870/download"
@@ -21,7 +21,7 @@ huella: "eef488f43ef777b7"
 | Tipo de acto | Acuerdo |
 | Número | 106-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33870 (2015-10-30)\|La Gaceta 33870]] del 2015-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33870 (2015-10-30) - Contingente de maíz amarillo\|La Gaceta 33870]] del 2015-10-30 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 106-2015. |
 

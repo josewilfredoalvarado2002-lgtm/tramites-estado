@@ -6,7 +6,7 @@ titulo: "DECRETO No. 4-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33080
 gaceta_fecha: "2013-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33080 (2013-03-20)|La Gaceta 33080]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33080 (2013-03-20) - Autorización al SANAA, Préstamo BCIE 1746-A|La Gaceta 33080]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130320-33080/download"
@@ -21,7 +21,7 @@ huella: "e812083f58055b97"
 | Tipo de acto | Decreto |
 | Número | 4-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33080 (2013-03-20)\|La Gaceta 33080]] del 2013-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33080 (2013-03-20) - Autorización al SANAA, Préstamo BCIE 1746-A\|La Gaceta 33080]] del 2013-03-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

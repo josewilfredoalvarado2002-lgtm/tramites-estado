@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 055-2010"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32537
 gaceta_fecha: "2011-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32537 (2011-06-08)|La Gaceta 32537]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32537 (2011-06-08) - Dispensas de edictos matrimoniales (5)|La Gaceta 32537]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: GDO-033-2011, 211, 054-2010, 055-2010, 51-2010 y 52-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110608-32537/download"
@@ -21,7 +21,7 @@ huella: "ce0535b510b66b84"
 | Tipo de acto | Acuerdo |
 | Número | 055-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32537 (2011-06-08)\|La Gaceta 32537]] del 2011-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32537 (2011-06-08) - Dispensas de edictos matrimoniales (5)\|La Gaceta 32537]] del 2011-06-08 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-033-2011, 211, 054-2010, 055-2010, 51-2010 y 52-2010. |
 

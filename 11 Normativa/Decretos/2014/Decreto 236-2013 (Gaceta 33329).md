@@ -6,7 +6,7 @@ titulo: "DECRETO No. 236-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33329
 gaceta_fecha: "2014-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33329 (2014-01-15)|La Gaceta 33329]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33329 (2014-01-15) - Exoneración de deuda con el SANAA +3|La Gaceta 33329]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140115-33329/download"
@@ -21,7 +21,7 @@ huella: "31e8363945f4df96"
 | Tipo de acto | Decreto |
 | Número | 236-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33329 (2014-01-15)\|La Gaceta 33329]] del 2014-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33329 (2014-01-15) - Exoneración de deuda con el SANAA +3\|La Gaceta 33329]] del 2014-01-15 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

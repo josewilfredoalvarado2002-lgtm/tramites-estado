@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 07-AD-11"
 emisor: "Secretaría de Relaciones Exteriores"
 gaceta_numero: 32728
 gaceta_fecha: "2012-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32728 (2012-01-23)|La Gaceta 32728]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32728 (2012-01-23) - Departamento de Residuos Sólidos +1|La Gaceta 32728]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 07-AD-11."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210123-32727/download"
@@ -21,7 +21,7 @@ huella: "6f9758b3f5ce9a83"
 | Tipo de acto | Acuerdo |
 | Número | 07-AD-11 |
 | Emisor | Secretaría de Relaciones Exteriores |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32728 (2012-01-23)\|La Gaceta 32728]] del 2012-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32728 (2012-01-23) - Departamento de Residuos Sólidos +1\|La Gaceta 32728]] del 2012-01-23 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 07-AD-11. |
 

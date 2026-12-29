@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 639"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33316
 gaceta_fecha: "2013-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33316 (2013-12-30)|La Gaceta 33316]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33316 (2013-12-30) - Ley Ordenamiento Finanzas Públicas +7|La Gaceta 33316]]"
 paginas: "A. 23 - 24"
 sumario: "Acuerdo Ejecutivo Número 639."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131230-33316/download"
@@ -21,7 +21,7 @@ huella: "e532d9c8e9ae93ca"
 | Tipo de acto | Acuerdo |
 | Número | 639 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33316 (2013-12-30)\|La Gaceta 33316]] del 2013-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33316 (2013-12-30) - Ley Ordenamiento Finanzas Públicas +7\|La Gaceta 33316]] del 2013-12-30 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 639. |
 

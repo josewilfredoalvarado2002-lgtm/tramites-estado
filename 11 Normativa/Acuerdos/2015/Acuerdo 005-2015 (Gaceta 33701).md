@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 005-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33701
 gaceta_fecha: "2015-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33701 (2015-04-09)|La Gaceta 33701]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33701 (2015-04-09) - Delegación al Procurador General +1|La Gaceta 33701]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo No. 005-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150409-33701/download"
@@ -21,7 +21,7 @@ huella: "9e863025b55b4398"
 | Tipo de acto | Acuerdo |
 | Número | 005-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33701 (2015-04-09)\|La Gaceta 33701]] del 2015-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33701 (2015-04-09) - Delegación al Procurador General +1\|La Gaceta 33701]] del 2015-04-09 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 005-2015 |
 

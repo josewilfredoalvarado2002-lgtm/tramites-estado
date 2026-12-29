@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33923
 gaceta_fecha: "2016-01-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33923 (2016-01-02)|La Gaceta 33923]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33923 (2016-01-02) - Plazos de ejecución presupuestaria 2015 +2|La Gaceta 33923]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160102-33923/download"
@@ -21,7 +21,7 @@ huella: "7caeeb9dc9619a7c"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33923 (2016-01-02)\|La Gaceta 33923]] del 2016-01-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33923 (2016-01-02) - Plazos de ejecución presupuestaria 2015 +2\|La Gaceta 33923]] del 2016-01-02 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

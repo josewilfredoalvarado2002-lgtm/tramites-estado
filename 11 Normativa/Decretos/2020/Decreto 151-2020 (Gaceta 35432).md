@@ -6,7 +6,7 @@ titulo: "DECRETO No. 151-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35432
 gaceta_fecha: "2020-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35432 (2020-11-17)|La Gaceta 35432]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35432 (2020-11-17) - Reforma Decreto 55-2020, Reglas Fiscales +2|La Gaceta 35432]]"
 paginas: "A. 5 - 48"
 sumario: "Decretos Nos. 148-2020, 151-2020, 152-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201117-35432/download"
@@ -21,7 +21,7 @@ huella: "d372e8894d1d1ffc"
 | Tipo de acto | Decreto |
 | Número | 151-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35432 (2020-11-17)\|La Gaceta 35432]] del 2020-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35432 (2020-11-17) - Reforma Decreto 55-2020, Reglas Fiscales +2\|La Gaceta 35432]] del 2020-11-17 |
 | Páginas | A. 5 - 48 |
 | Según el sumario de La Gaceta | Decretos Nos. 148-2020, 151-2020, 152-2020 |
 

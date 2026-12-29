@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 006-2014"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 33448
 gaceta_fecha: "2014-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33448 (2014-06-09)|La Gaceta 33448]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33448 (2014-06-09) - Parque Natural La Montañita, vida silvestre +1|La Gaceta 33448]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Número 006-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140609-33448/download"
@@ -21,7 +21,7 @@ huella: "5e3e1a3db0682bba"
 | Tipo de acto | Acuerdo |
 | Número | 006-2014 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33448 (2014-06-09)\|La Gaceta 33448]] del 2014-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33448 (2014-06-09) - Parque Natural La Montañita, vida silvestre +1\|La Gaceta 33448]] del 2014-06-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Número 006-2014. |
 

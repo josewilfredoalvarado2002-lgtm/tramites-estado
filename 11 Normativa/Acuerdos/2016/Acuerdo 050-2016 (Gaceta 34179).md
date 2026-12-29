@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 050-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34179
 gaceta_fecha: "2016-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34179 (2016-11-05)|La Gaceta 34179]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34179 (2016-11-05) - Resolución COMIECO 375-2016 +1|La Gaceta 34179]]"
 paginas: "A. 2 - 116"
 sumario: "Acuerdos Ministeriales No. 050-2016,051-2016, 052-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161105-34179/download"
@@ -21,7 +21,7 @@ huella: "5af1967212f940c9"
 | Tipo de acto | Acuerdo |
 | Número | 050-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34179 (2016-11-05)\|La Gaceta 34179]] del 2016-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34179 (2016-11-05) - Resolución COMIECO 375-2016 +1\|La Gaceta 34179]] del 2016-11-05 |
 | Páginas | A. 2 - 116 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales No. 050-2016,051-2016, 052-2016 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 489-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34422
 gaceta_fecha: "2017-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34422 (2017-08-21)|La Gaceta 34422]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34422 (2017-08-21) - Reglamento Nacionalización de Mercancías +2|La Gaceta 34422]]"
 paginas: "A. 4 - 8"
 sumario: "Decreto No. 61-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 489-2017; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 0304"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170821-34422/download"
@@ -21,7 +21,7 @@ huella: "903c39a65541d356"
 | Tipo de acto | Acuerdo |
 | Número | 489-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34422 (2017-08-21)\|La Gaceta 34422]] del 2017-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34422 (2017-08-21) - Reglamento Nacionalización de Mercancías +2\|La Gaceta 34422]] del 2017-08-21 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 61-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 489-2017; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 0304 |
 

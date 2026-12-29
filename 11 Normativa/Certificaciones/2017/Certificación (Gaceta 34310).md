@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34310
 gaceta_fecha: "2017-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34310 (2017-04-07)|La Gaceta 34310]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34310 (2017-04-07) - Gastos de representación 2017 +2|La Gaceta 34310]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170407-34310/download"
@@ -21,7 +21,7 @@ huella: "d3eb528615a3279c"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34310 (2017-04-07)\|La Gaceta 34310]] del 2017-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34310 (2017-04-07) - Gastos de representación 2017 +2\|La Gaceta 34310]] del 2017-04-07 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

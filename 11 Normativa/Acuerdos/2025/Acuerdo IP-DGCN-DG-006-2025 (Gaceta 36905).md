@@ -6,7 +6,7 @@ titulo: "ACUERDO No. IP-DGCN-DG-006-2025"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 36905
 gaceta_fecha: "2025-08-01"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36905 (2025-08-01)|La Gaceta 36905]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36905 (2025-08-01) - Convenios Corredor CA-13 La Ceiba-Castilla +1|La Gaceta 36905]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo No. IP-DGCN-DG-006-2025, Comunicado, Acuerdo No. IP-DGCN DG-007-2025, Comunicado"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250801-36905/download"
@@ -21,7 +21,7 @@ huella: "a2c331211b09578c"
 | Tipo de acto | Acuerdo |
 | Número | IP-DGCN-DG-006-2025 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36905 (2025-08-01)\|La Gaceta 36905]] del 2025-08-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36905 (2025-08-01) - Convenios Corredor CA-13 La Ceiba-Castilla +1\|La Gaceta 36905]] del 2025-08-01 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. IP-DGCN-DG-006-2025, Comunicado, Acuerdo No. IP-DGCN DG-007-2025, Comunicado |
 

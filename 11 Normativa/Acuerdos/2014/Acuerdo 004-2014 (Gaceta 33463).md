@@ -6,7 +6,7 @@ titulo: "ACUERDO 004-2014"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33463
 gaceta_fecha: "2014-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33463 (2014-06-26)|La Gaceta 33463]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33463 (2014-06-26) - Suspensión Ley del INJUPEMP +2|La Gaceta 33463]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo 004-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140626-33463/download"
@@ -21,7 +21,7 @@ huella: "37aa983fa371d5a2"
 | Tipo de acto | Acuerdo |
 | Número | 004-2014 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33463 (2014-06-26)\|La Gaceta 33463]] del 2014-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33463 (2014-06-26) - Suspensión Ley del INJUPEMP +2\|La Gaceta 33463]] del 2014-06-26 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo 004-2014 |
 

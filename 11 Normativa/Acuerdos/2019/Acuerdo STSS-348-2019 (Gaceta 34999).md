@@ -6,7 +6,7 @@ titulo: "ACUERDO N. STSS-348-2019"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34999
 gaceta_fecha: "2019-07-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34999 (2019-07-18)|La Gaceta 34999]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34999 (2019-07-18) - Plan Estratégico del Sector Educación +6|La Gaceta 34999]]"
 paginas: "A. 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190718-34999/download"
@@ -21,7 +21,7 @@ huella: "91229335198a1b56"
 | Tipo de acto | Acuerdo |
 | Número | STSS-348-2019 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34999 (2019-07-18)\|La Gaceta 34999]] del 2019-07-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34999 (2019-07-18) - Plan Estratégico del Sector Educación +6\|La Gaceta 34999]] del 2019-07-18 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

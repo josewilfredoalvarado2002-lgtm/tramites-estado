@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 047-2014"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33439
 gaceta_fecha: "2014-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33439 (2014-05-29)|La Gaceta 33439]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33439 (2014-05-29) - Cuotas de azúcar y carne de bovino +1|La Gaceta 33439]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ministeriales Nos.: 046-2014 y 047-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140529-33439/download"
@@ -21,7 +21,7 @@ huella: "6987be47a6712237"
 | Tipo de acto | Acuerdo |
 | Número | 047-2014 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33439 (2014-05-29)\|La Gaceta 33439]] del 2014-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33439 (2014-05-29) - Cuotas de azúcar y carne de bovino +1\|La Gaceta 33439]] del 2014-05-29 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos.: 046-2014 y 047-2014. |
 

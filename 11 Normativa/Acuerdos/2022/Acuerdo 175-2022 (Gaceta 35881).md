@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 175-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35881
 gaceta_fecha: "2022-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35881 (2022-03-24)|La Gaceta 35881]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35881 (2022-03-24) - Sitio de Vida Silvestre Iriona Limón +3|La Gaceta 35881]]"
 paginas: "A. 20"
 sumario: "Acuerdo Ejecutivo No. 175-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220324-35881/download"
@@ -21,7 +21,7 @@ huella: "0c9acaa09f6d8494"
 | Tipo de acto | Acuerdo |
 | Número | 175-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35881 (2022-03-24)\|La Gaceta 35881]] del 2022-03-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35881 (2022-03-24) - Sitio de Vida Silvestre Iriona Limón +3\|La Gaceta 35881]] del 2022-03-24 |
 | Páginas | A. 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 175-2022 |
 

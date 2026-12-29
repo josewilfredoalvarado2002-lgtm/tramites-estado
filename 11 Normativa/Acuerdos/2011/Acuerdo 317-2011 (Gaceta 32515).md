@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 317-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32515
 gaceta_fecha: "2011-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32515 (2011-05-14)|La Gaceta 32515]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32515 (2011-05-14) - Precios de los combustibles +3|La Gaceta 32515]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 314-2011, 310-2011, 317-2011 y Resolución No. 224-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110514-32515/download"
@@ -21,7 +21,7 @@ huella: "ff0d4fb3c0dc91fb"
 | Tipo de acto | Acuerdo |
 | Número | 317-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32515 (2011-05-14)\|La Gaceta 32515]] del 2011-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32515 (2011-05-14) - Precios de los combustibles +3\|La Gaceta 32515]] del 2011-05-14 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 314-2011, 310-2011, 317-2011 y Resolución No. 224-2011. |
 

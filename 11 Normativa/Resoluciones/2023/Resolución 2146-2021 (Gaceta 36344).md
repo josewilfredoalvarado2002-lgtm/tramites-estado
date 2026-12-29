@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 2146-2021"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36344
 gaceta_fecha: "2023-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36344 (2023-09-27)|La Gaceta 36344]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36344 (2023-09-27) - Personalidad jurídica agua Santa Rosita +1|La Gaceta 36344]]"
 paginas: "A. 7 - 8"
 sumario: "Certificación, Resolución No. 1473-2021, 2146-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230927-36344/download"
@@ -21,7 +21,7 @@ huella: "818ef92f4048db55"
 | Tipo de acto | Resolución |
 | Número | 2146-2021 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36344 (2023-09-27)\|La Gaceta 36344]] del 2023-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36344 (2023-09-27) - Personalidad jurídica agua Santa Rosita +1\|La Gaceta 36344]] del 2023-09-27 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1473-2021, 2146-2021 |
 

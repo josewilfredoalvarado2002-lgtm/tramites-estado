@@ -6,7 +6,7 @@ titulo: "DECRETO No. 97-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34214
 gaceta_fecha: "2016-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34214 (2016-12-16)|La Gaceta 34214]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34214 (2016-12-16) - Ley de Conservación del Recurso Hídrico +2|La Gaceta 34214]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 97-2016; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 07-2016; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161216-34214/download"
@@ -21,7 +21,7 @@ huella: "fdb74d93efb9ec5c"
 | Tipo de acto | Decreto |
 | Número | 97-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34214 (2016-12-16)\|La Gaceta 34214]] del 2016-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34214 (2016-12-16) - Ley de Conservación del Recurso Hídrico +2\|La Gaceta 34214]] del 2016-12-16 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 97-2016; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 07-2016; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
 

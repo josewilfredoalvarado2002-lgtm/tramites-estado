@@ -6,7 +6,7 @@ titulo: "DECRETO No. 111-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34482
 gaceta_fecha: "2017-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34482 (2017-11-03)|La Gaceta 34482]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34482 (2017-11-03) - Reglamento Unidad de Proyección Social|La Gaceta 34482]]"
 paginas: "A. 1 - 32"
 sumario: "Decreto No. 111-2017; PODER EJECUTIVO: Acuerdo Ejecutivo Número 030-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171003-34482/download"
@@ -21,7 +21,7 @@ huella: "ec44eead1fa10664"
 | Tipo de acto | Decreto |
 | Número | 111-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34482 (2017-11-03)\|La Gaceta 34482]] del 2017-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34482 (2017-11-03) - Reglamento Unidad de Proyección Social\|La Gaceta 34482]] del 2017-11-03 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Decreto No. 111-2017; PODER EJECUTIVO: Acuerdo Ejecutivo Número 030-2014 |
 

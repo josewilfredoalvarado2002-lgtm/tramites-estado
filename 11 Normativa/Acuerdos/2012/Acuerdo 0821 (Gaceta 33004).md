@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0821"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33004
 gaceta_fecha: "2012-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33004 (2012-12-19)|La Gaceta 33004]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33004 (2012-12-19) - Donación de terreno para Salud +4|La Gaceta 33004]]"
 paginas: "A. 5"
 sumario: "Acuerdos Números: 0774/2012, 0784, 0821 y 0822.CORTE SUPREMA DE JUSTICIA: Acuerdos Nos.: 03-2012.SECRETARÍA DE ESTADO EN ELDESPACHO DEL INTERIOR Y POBLACIÓN: Acuerdo No. 521-2011 B-52 y (13/2011 S-B)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121219-33004/download"
@@ -21,7 +21,7 @@ huella: "2cd613d9d8d182be"
 | Tipo de acto | Acuerdo |
 | Número | 0821 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33004 (2012-12-19)\|La Gaceta 33004]] del 2012-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33004 (2012-12-19) - Donación de terreno para Salud +4\|La Gaceta 33004]] del 2012-12-19 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Números: 0774/2012, 0784, 0821 y 0822.CORTE SUPREMA DE JUSTICIA: Acuerdos Nos.: 03-2012.SECRETARÍA DE ESTADO EN ELDESPACHO DEL INTERIOR Y POBLACIÓN: Acuerdo No. 521-2011 B-52 y (13/2011 S-B). |
 

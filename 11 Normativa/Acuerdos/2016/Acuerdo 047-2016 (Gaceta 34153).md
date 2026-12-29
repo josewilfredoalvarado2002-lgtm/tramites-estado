@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 047-2016"
 emisor: "Presidencia de la República"
 gaceta_numero: 34153
 gaceta_fecha: "2016-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34153 (2016-10-04)|La Gaceta 34153]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34153 (2016-10-04) - Gastos de representación 2016 +2|La Gaceta 34153]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos.: 047-2016 y 056-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161004-34153/download"
@@ -21,7 +21,7 @@ huella: "b104f8ab549ab035"
 | Tipo de acto | Acuerdo |
 | Número | 047-2016 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34153 (2016-10-04)\|La Gaceta 34153]] del 2016-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34153 (2016-10-04) - Gastos de representación 2016 +2\|La Gaceta 34153]] del 2016-10-04 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 047-2016 y 056-2016. |
 

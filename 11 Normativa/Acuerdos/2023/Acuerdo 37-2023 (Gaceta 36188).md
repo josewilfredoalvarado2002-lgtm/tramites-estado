@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 37-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36188
 gaceta_fecha: "2023-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36188 (2023-03-24)|La Gaceta 36188]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36188 (2023-03-24) - Cancelación en Gestión de Riesgos +3|La Gaceta 36188]]"
 paginas: "A. 6 - 16"
 sumario: "Acuerdo Ejecutivo No. 36-2023, Acuerdos Nos. 165-2023, 213-2023; PODER EJECUTIVO: Acuerdo Ejecutivo No. 37-2023; COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA: Acuerdo CREE-30-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230324-36188/download"
@@ -21,7 +21,7 @@ huella: "836017505c2f3994"
 | Tipo de acto | Acuerdo |
 | Número | 37-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36188 (2023-03-24)\|La Gaceta 36188]] del 2023-03-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36188 (2023-03-24) - Cancelación en Gestión de Riesgos +3\|La Gaceta 36188]] del 2023-03-24 |
 | Páginas | A. 6 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 36-2023, Acuerdos Nos. 165-2023, 213-2023; PODER EJECUTIVO: Acuerdo Ejecutivo No. 37-2023; COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA: Acuerdo CREE-30-2023 |
 

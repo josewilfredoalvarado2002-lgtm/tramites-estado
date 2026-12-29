@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. GS 02-2016"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34106
 gaceta_fecha: "2016-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34106 (2016-08-08)|La Gaceta 34106]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34106 (2016-08-08) - Reforma Reglamento de Bonos ENEE 2014 +3|La Gaceta 34106]]"
 paginas: "A. 6 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160808-34106/download"
@@ -21,7 +21,7 @@ huella: "cb6914fe97265715"
 | Tipo de acto | Acuerdo |
 | Número | GS-02-2016 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34106 (2016-08-08)\|La Gaceta 34106]] del 2016-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34106 (2016-08-08) - Reforma Reglamento de Bonos ENEE 2014 +3\|La Gaceta 34106]] del 2016-08-08 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

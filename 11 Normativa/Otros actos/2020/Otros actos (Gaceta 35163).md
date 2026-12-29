@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos números: 626-2019, 189-2020; 
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 35163
 gaceta_fecha: "2020-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35163 (2020-01-31)|La Gaceta 35163]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35163 (2020-01-31) - Delegación de firma en Finanzas|La Gaceta 35163]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdos números: 626-2019, 189-2020; Acuerdos CREE-031, 032,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200131-35163/download"
@@ -21,7 +21,7 @@ huella: "0275da0eaa91a917"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35163 (2020-01-31)\|La Gaceta 35163]] del 2020-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35163 (2020-01-31) - Delegación de firma en Finanzas\|La Gaceta 35163]] del 2020-01-31 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdos números: 626-2019, 189-2020; Acuerdos CREE-031, 032, |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34081
 gaceta_fecha: "2016-07-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34081 (2016-07-09)|La Gaceta 34081]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34081 (2016-07-09) - Renovación de licencias ORACLE +2|La Gaceta 34081]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160709-34081/download"
@@ -21,7 +21,7 @@ huella: "5999452bc1da722d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34081 (2016-07-09)\|La Gaceta 34081]] del 2016-07-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34081 (2016-07-09) - Renovación de licencias ORACLE +2\|La Gaceta 34081]] del 2016-07-09 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

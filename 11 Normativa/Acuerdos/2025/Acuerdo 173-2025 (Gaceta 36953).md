@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 173-2025"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 36953
 gaceta_fecha: "2025-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36953 (2025-09-27)|La Gaceta 36953]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36953 (2025-09-27) - Reglamento para la Farmacovigilancia +2|La Gaceta 36953]]"
 paginas: "A. 27 - 28"
 sumario: "Acuerdo S.D.N. No. 173-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250927-36953/download"
@@ -21,7 +21,7 @@ huella: "b3d1da020f1113b7"
 | Tipo de acto | Acuerdo |
 | Número | 173-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36953 (2025-09-27)\|La Gaceta 36953]] del 2025-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36953 (2025-09-27) - Reglamento para la Farmacovigilancia +2\|La Gaceta 36953]] del 2025-09-27 |
 | Páginas | A. 27 - 28 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 173-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 241-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32726
 gaceta_fecha: "2012-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32726 (2012-01-20)|La Gaceta 32726]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32726 (2012-01-20) - Reforma Decreto 176-2010, artículo 106 +4|La Gaceta 32726]]"
 paginas: "A. 6 - 8"
 sumario: "222-2011Decreta: Aprobar la ampliación del Presupuesto de Recursos y Gastos delINSTITUTO NACIONAL DE ESTADÍSTICA (INE) para el Ejercicio Fiscal 2011, por lasuma de TRES MILLONES QUINIENTOS MIL LEMPIRAS (L.3,500,000.00), loscuales serán utilizados para incrementar el Objeto de Gasto 24200 Estudios, Investigaciones y Análisis de Factibilidad. Decretos Nos.: 228-2011 y 241-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210120-32725/download"
@@ -21,7 +21,7 @@ huella: "7fe588c192bbbf28"
 | Tipo de acto | Decreto |
 | Número | 241-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32726 (2012-01-20)\|La Gaceta 32726]] del 2012-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32726 (2012-01-20) - Reforma Decreto 176-2010, artículo 106 +4\|La Gaceta 32726]] del 2012-01-20 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | 222-2011Decreta: Aprobar la ampliación del Presupuesto de Recursos y Gastos delINSTITUTO NACIONAL DE ESTADÍSTICA (INE) para el Ejercicio Fiscal 2011, por lasuma de TRES MILLONES QUINIENTOS MIL LEMPIRAS (L.3,500,000.00), loscuales serán utilizados para incrementar el Objeto de Gasto 24200 Estudios, Investigaciones y Análisis de Factibilidad. Decretos Nos.: 228-2011 y 241-2011. |
 

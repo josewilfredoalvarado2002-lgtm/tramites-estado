@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 32557
 gaceta_fecha: "2011-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32557 (2011-07-02)|La Gaceta 32557]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32557 (2011-07-02) - Personalidades jurídicas (2)|La Gaceta 32557]]"
 paginas: "A. 5 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110702-32557/download"
@@ -21,7 +21,7 @@ huella: "22fe1b34117f7971"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32557 (2011-07-02)\|La Gaceta 32557]] del 2011-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32557 (2011-07-02) - Personalidades jurídicas (2)\|La Gaceta 32557]] del 2011-07-02 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

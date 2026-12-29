@@ -6,7 +6,7 @@ titulo: "DECRETO No. 266-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32410
 gaceta_fecha: "2011-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32410 (2011-01-07)|La Gaceta 32410]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32410 (2011-01-07) - Préstamo del BID +9|La Gaceta 32410]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 266-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110107-32410/download"
@@ -21,7 +21,7 @@ huella: "a16ce6e80ffc831c"
 | Tipo de acto | Decreto |
 | Número | 266-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32410 (2011-01-07)\|La Gaceta 32410]] del 2011-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32410 (2011-01-07) - Préstamo del BID +9\|La Gaceta 32410]] del 2011-01-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 266-2010. |
 

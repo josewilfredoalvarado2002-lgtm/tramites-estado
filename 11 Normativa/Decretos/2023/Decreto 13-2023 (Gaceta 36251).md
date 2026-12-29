@@ -6,7 +6,7 @@ titulo: "DECRETO No. 13-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36251
 gaceta_fecha: "2023-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36251 (2023-06-10)|La Gaceta 36251]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36251 (2023-06-10) - Ascenso a Capitán de Corbeta +3|La Gaceta 36251]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos. 13-2023, 27-2023, 28-2023, 153-2022."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230610-36251/download"
@@ -21,7 +21,7 @@ huella: "2a5db19af70ce78c"
 | Tipo de acto | Decreto |
 | Número | 13-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36251 (2023-06-10)\|La Gaceta 36251]] del 2023-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36251 (2023-06-10) - Ascenso a Capitán de Corbeta +3\|La Gaceta 36251]] del 2023-06-10 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 13-2023, 27-2023, 28-2023, 153-2022. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 089-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34747
 gaceta_fecha: "2018-09-18"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34747 (2018-09-18)|La Gaceta 34747]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34747 (2018-09-18) - Norma de Supervisión de Cooperativas +2|La Gaceta 34747]]"
 paginas: "A. 35 - 36"
 sumario: "Acuerdo Ministerial No. 089-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180918-34747/download"
@@ -21,7 +21,7 @@ huella: "a12bb147f3b5095b"
 | Tipo de acto | Acuerdo |
 | Número | 089-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34747 (2018-09-18)\|La Gaceta 34747]] del 2018-09-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34747 (2018-09-18) - Norma de Supervisión de Cooperativas +2\|La Gaceta 34747]] del 2018-09-18 |
 | Páginas | A. 35 - 36 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 089-2018 |
 

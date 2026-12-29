@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 19-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36577
 gaceta_fecha: "2024-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36577 (2024-07-04)|La Gaceta 36577]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36577 (2024-07-04) - Prórroga de restricción de derechos +1|La Gaceta 36577]]"
 paginas: "A. 1 - 15"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240704-36577/download"
@@ -21,7 +21,7 @@ huella: "b0dee06df7f28aca"
 | Tipo de acto | Decreto |
 | Número | PCM-19-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36577 (2024-07-04)\|La Gaceta 36577]] del 2024-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36577 (2024-07-04) - Prórroga de restricción de derechos +1\|La Gaceta 36577]] del 2024-07-04 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

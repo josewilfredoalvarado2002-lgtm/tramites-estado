@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 032-L-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 34935
 gaceta_fecha: "2019-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34935 (2019-05-04)|La Gaceta 34935]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34935 (2019-05-04) - Contratos de emergencia (6)|La Gaceta 34935]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdos Nos. 032-L-2019, 032-M-2019, 032-N-2019, 032-O-2019, 032-P-2019, 032-Q-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190504-34935/download"
@@ -21,7 +21,7 @@ huella: "b4a0ca8a6b3393f1"
 | Tipo de acto | Acuerdo |
 | Número | 032-L-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34935 (2019-05-04)\|La Gaceta 34935]] del 2019-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34935 (2019-05-04) - Contratos de emergencia (6)\|La Gaceta 34935]] del 2019-05-04 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 032-L-2019, 032-M-2019, 032-N-2019, 032-O-2019, 032-P-2019, 032-Q-2019 |
 

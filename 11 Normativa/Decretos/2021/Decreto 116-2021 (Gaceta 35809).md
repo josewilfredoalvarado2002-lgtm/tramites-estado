@@ -6,7 +6,7 @@ titulo: "DECRETO No. 116-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35809
 gaceta_fecha: "2021-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35809 (2021-12-29)|La Gaceta 35809]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35809 (2021-12-29) - Reforma Ley de Transporte Terrestre +3|La Gaceta 35809]]"
 paginas: "A. 10 - 12"
 sumario: "Decretos Nos. 110-2021, 116-2021, 135-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211229-35809/download"
@@ -21,7 +21,7 @@ huella: "012ab6055d6bd1ec"
 | Tipo de acto | Decreto |
 | Número | 116-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35809 (2021-12-29)\|La Gaceta 35809]] del 2021-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35809 (2021-12-29) - Reforma Ley de Transporte Terrestre +3\|La Gaceta 35809]] del 2021-12-29 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos. 110-2021, 116-2021, 135-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 134-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34830
 gaceta_fecha: "2018-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34830 (2018-12-27)|La Gaceta 34830]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34830 (2018-12-27) - Préstamo del BCIE, inversiones estratégicas +18|La Gaceta 34830]]"
 paginas: "A. 6"
 sumario: "Acuerdos Nos. 48-2018, 90-A-2018, 90-B-2018, 97-2018, 132-2018, 133-2018, 134-2018, 135-2018, 136-2018, 137-2018, 147-2018, 151-2018, 151-A-2018, 152-2018, 190-A-2018, 193-2018, 195-2018, 206-2018.SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo Número 821"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181227-34830/download"
@@ -21,7 +21,7 @@ huella: "bed8ba08d1e9384e"
 | Tipo de acto | Acuerdo |
 | Número | 134-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34830 (2018-12-27)\|La Gaceta 34830]] del 2018-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34830 (2018-12-27) - Préstamo del BCIE, inversiones estratégicas +18\|La Gaceta 34830]] del 2018-12-27 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 48-2018, 90-A-2018, 90-B-2018, 97-2018, 132-2018, 133-2018, 134-2018, 135-2018, 136-2018, 137-2018, 147-2018, 151-2018, 151-A-2018, 152-2018, 190-A-2018, 193-2018, 195-2018, 206-2018.SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo Número 821 |
 

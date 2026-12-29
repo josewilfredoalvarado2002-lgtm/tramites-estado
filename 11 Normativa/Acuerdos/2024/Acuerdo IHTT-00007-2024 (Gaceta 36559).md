@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. IHTT-00007-2024"
 emisor: "Instituto Hondureño del Transporte Terrestre IHTT"
 gaceta_numero: 36559
 gaceta_fecha: "2024-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36559 (2024-06-13)|La Gaceta 36559]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36559 (2024-06-13) - Reforma Reglamento Ley Industria Eléctrica +3|La Gaceta 36559]]"
 paginas: "A. 14 - 16"
 sumario: "Acuerdos de Delegación Nos.IHTT-00005-2024, IHTT-00006-2024, IHTT-00007-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240613-36559/download"
@@ -21,7 +21,7 @@ huella: "b292ddbda1bc7999"
 | Tipo de acto | Acuerdo |
 | Número | IHTT-00007-2024 |
 | Emisor | Instituto Hondureño del Transporte Terrestre IHTT |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36559 (2024-06-13)\|La Gaceta 36559]] del 2024-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36559 (2024-06-13) - Reforma Reglamento Ley Industria Eléctrica +3\|La Gaceta 36559]] del 2024-06-13 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Acuerdos de Delegación Nos.IHTT-00005-2024, IHTT-00006-2024, IHTT-00007-2024 |
 

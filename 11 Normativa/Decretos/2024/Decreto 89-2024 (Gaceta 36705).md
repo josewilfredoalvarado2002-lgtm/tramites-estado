@@ -6,7 +6,7 @@ titulo: "DECRETO No. 89-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36705
 gaceta_fecha: "2024-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36705 (2024-12-03)|La Gaceta 36705]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36705 (2024-12-03) - Autorización de viaje +2|La Gaceta 36705]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 89-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241203-36705/download"
@@ -21,7 +21,7 @@ huella: "3d5e41a45ca92775"
 | Tipo de acto | Decreto |
 | Número | 89-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36705 (2024-12-03)\|La Gaceta 36705]] del 2024-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36705 (2024-12-03) - Autorización de viaje +2\|La Gaceta 36705]] del 2024-12-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 89-2024 |
 

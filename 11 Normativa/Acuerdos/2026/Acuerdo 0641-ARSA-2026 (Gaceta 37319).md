@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 0641-ARSA-2026"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 37319
 gaceta_fecha: "2026-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37319 (2026-12-12)|La Gaceta 37319]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37319 (2026-12-12) - Reforma Reglamento Sesiones de la UFTF +4|La Gaceta 37319]]"
 paginas: "A. 6 - 9"
 sumario: "Acuerdo Número 0641-ARSA-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261212-37319/download"
@@ -21,7 +21,7 @@ huella: "e1aeb72ec49a5ed1"
 | Tipo de acto | Acuerdo |
 | Número | 0641-ARSA-2026 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37319 (2026-12-12)\|La Gaceta 37319]] del 2026-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37319 (2026-12-12) - Reforma Reglamento Sesiones de la UFTF +4\|La Gaceta 37319]] del 2026-12-12 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | Acuerdo Número 0641-ARSA-2026 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 61-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32840
 gaceta_fecha: "2012-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07)|La Gaceta 32840]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07) - Contratación directa de Seguridad, DNIC +9|La Gaceta 32840]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 61-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120607-32840/download"
@@ -21,7 +21,7 @@ huella: "346abcee44fb511b"
 | Tipo de acto | Decreto |
 | Número | 61-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07)\|La Gaceta 32840]] del 2012-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07) - Contratación directa de Seguridad, DNIC +9\|La Gaceta 32840]] del 2012-06-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 61-2012. |
 

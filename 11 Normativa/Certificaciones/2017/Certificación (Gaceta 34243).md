@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Comisión Nacional de Bancos y Seguros"
 gaceta_numero: 34243
 gaceta_fecha: "2017-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34243 (2017-01-19)|La Gaceta 34243]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34243 (2017-01-19) - Normas de Adecuación de Capital|La Gaceta 34243]]"
 paginas: "A. 1 - 12"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170119-34243/download"
@@ -21,7 +21,7 @@ huella: "4a13724f7aaf13ea"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Comisión Nacional de Bancos y Seguros |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34243 (2017-01-19)\|La Gaceta 34243]] del 2017-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34243 (2017-01-19) - Normas de Adecuación de Capital\|La Gaceta 34243]] del 2017-01-19 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Certificación |
 

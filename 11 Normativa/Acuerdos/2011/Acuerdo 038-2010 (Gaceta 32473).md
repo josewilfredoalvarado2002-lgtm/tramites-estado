@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 038-2010"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32473
 gaceta_fecha: "2011-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32473 (2011-03-22)|La Gaceta 32473]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32473 (2011-03-22) - Año de la Seguridad Alimentaria 2011 +5|La Gaceta 32473]]"
 paginas: "A. 14 - 16"
 sumario: "Decretos Ejecutivos Nos.: PCM 005-2011,PCM 006-2011, PCM-007-2011, PCM010-2011, PCM-011-2011 y Acuerdo Ejecutivo 038-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110322-32473/download"
@@ -21,7 +21,7 @@ huella: "91983f3a1491fecf"
 | Tipo de acto | Acuerdo |
 | Número | 038-2010 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32473 (2011-03-22)\|La Gaceta 32473]] del 2011-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32473 (2011-03-22) - Año de la Seguridad Alimentaria 2011 +5\|La Gaceta 32473]] del 2011-03-22 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM 005-2011,PCM 006-2011, PCM-007-2011, PCM010-2011, PCM-011-2011 y Acuerdo Ejecutivo 038-2010. |
 

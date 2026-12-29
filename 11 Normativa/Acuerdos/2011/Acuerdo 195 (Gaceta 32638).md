@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 195"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA"
 gaceta_numero: 32638
 gaceta_fecha: "2011-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07)|La Gaceta 32638]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07) - Reforma Reglamento de Valores Gubernamentales +8|La Gaceta 32638]]"
 paginas: "A. 11"
 sumario: "Acuerdos Nos.: 192, 194, 195 y 196 ."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111007-32638/download"
@@ -21,7 +21,7 @@ huella: "2da1b5c1bac791bd"
 | Tipo de acto | Acuerdo |
 | Número | 195 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07)\|La Gaceta 32638]] del 2011-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07) - Reforma Reglamento de Valores Gubernamentales +8\|La Gaceta 32638]] del 2011-10-07 |
 | Páginas | A. 11 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 192, 194, 195 y 196 . |
 

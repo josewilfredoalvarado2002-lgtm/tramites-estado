@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR-005-2017"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 34229
 gaceta_fecha: "2017-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34229 (2017-01-03)|La Gaceta 34229]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34229 (2017-01-03) - Estructura Organizacional del SAR +2|La Gaceta 34229]]"
 paginas: "A. 7 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170103-34229/download"
@@ -21,7 +21,7 @@ huella: "54e8f128247b9a82"
 | Tipo de acto | Acuerdo |
 | Número | SAR-005-2017 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34229 (2017-01-03)\|La Gaceta 34229]] del 2017-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34229 (2017-01-03) - Estructura Organizacional del SAR +2\|La Gaceta 34229]] del 2017-01-03 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

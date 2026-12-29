@@ -6,7 +6,7 @@ titulo: "DECRETO No. 150-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36861
 gaceta_fecha: "2025-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36861 (2025-06-11)|La Gaceta 36861]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36861 (2025-06-11) - Amnistía Tributaria Municipal +3|La Gaceta 36861]]"
 paginas: "A. 37 - 39"
 sumario: "Decretos Nos. 150-2022, 44-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250611-36861/download"
@@ -21,7 +21,7 @@ huella: "30d31a2b52b3622b"
 | Tipo de acto | Decreto |
 | Número | 150-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36861 (2025-06-11)\|La Gaceta 36861]] del 2025-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36861 (2025-06-11) - Amnistía Tributaria Municipal +3\|La Gaceta 36861]] del 2025-06-11 |
 | Páginas | A. 37 - 39 |
 | Según el sumario de La Gaceta | Decretos Nos. 150-2022, 44-2025 |
 

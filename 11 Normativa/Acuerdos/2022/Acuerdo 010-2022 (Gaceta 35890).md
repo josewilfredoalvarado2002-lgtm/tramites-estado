@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 010-2022"
 emisor: "Instituto Nacional de Conservación Forestal ICF"
 gaceta_numero: 35890
 gaceta_fecha: "2022-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35890 (2022-04-04)|La Gaceta 35890]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35890 (2022-04-04) - Reforma Amnistía Vehicular +4|La Gaceta 35890]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. 010-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220404-35890/download"
@@ -21,7 +21,7 @@ huella: "3d2cbb5f99ee8d1e"
 | Tipo de acto | Acuerdo |
 | Número | 010-2022 |
 | Emisor | Instituto Nacional de Conservación Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35890 (2022-04-04)\|La Gaceta 35890]] del 2022-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35890 (2022-04-04) - Reforma Amnistía Vehicular +4\|La Gaceta 35890]] del 2022-04-04 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 010-2022 |
 

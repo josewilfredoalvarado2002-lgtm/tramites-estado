@@ -6,7 +6,7 @@ titulo: "ACUERDO C.G. 023-2025"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 37032
 gaceta_fecha: "2025-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37032 (2025-12-31)|La Gaceta 37032]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37032 (2025-12-31) - Reforma Reglamento Servicio Eléctrico +12|La Gaceta 37032]]"
 paginas: "A. 27 - 28"
 sumario: "Acuerdos C.G. Nos. 018-2025, 019-2025,020-2025, 021-2025, 022-2025, 023-2025,024-2025, 025-2025, 026-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251231-37032/download"
@@ -21,7 +21,7 @@ huella: "2679b113f8135e14"
 | Tipo de acto | Acuerdo |
 | Número | 023-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37032 (2025-12-31)\|La Gaceta 37032]] del 2025-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37032 (2025-12-31) - Reforma Reglamento Servicio Eléctrico +12\|La Gaceta 37032]] del 2025-12-31 |
 | Páginas | A. 27 - 28 |
 | Según el sumario de La Gaceta | Acuerdos C.G. Nos. 018-2025, 019-2025,020-2025, 021-2025, 022-2025, 023-2025,024-2025, 025-2025, 026-2025 |
 

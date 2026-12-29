@@ -6,7 +6,7 @@ titulo: "DECRETO No. 43-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33835
 gaceta_fecha: "2015-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33835 (2015-09-16)|La Gaceta 33835]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33835 (2015-09-16) - Ley Limitación de Telecom. en Penales|La Gaceta 33835]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150916-33835/download"
@@ -21,7 +21,7 @@ huella: "e8eca27cd198fdd4"
 | Tipo de acto | Decreto |
 | Número | 43-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33835 (2015-09-16)\|La Gaceta 33835]] del 2015-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33835 (2015-09-16) - Ley Limitación de Telecom. en Penales\|La Gaceta 33835]] del 2015-09-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

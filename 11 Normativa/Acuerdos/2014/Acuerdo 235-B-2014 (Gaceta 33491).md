@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 235-B-2014"
 emisor: "SECRETARÍA DE ESTADO EN LOSDESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN YDESCENTRALIZACIÓN"
 gaceta_numero: 33491
 gaceta_fecha: "2014-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33491 (2014-07-29)|La Gaceta 33491]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33491 (2014-07-29) - Nombramientos y cancelaciones (11)|La Gaceta 33491]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 235-B-2014, 235-C-2014, 235-D-2014, 236-B-2014, 236-C-2014, 236-D-2014, 237-2014, 238-2014, 241-A-2014, 242-2014 y 243-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140729-33491/download"
@@ -21,7 +21,7 @@ huella: "3eceada49142ace3"
 | Tipo de acto | Acuerdo |
 | Número | 235-B-2014 |
 | Emisor | SECRETARÍA DE ESTADO EN LOSDESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN YDESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33491 (2014-07-29)\|La Gaceta 33491]] del 2014-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33491 (2014-07-29) - Nombramientos y cancelaciones (11)\|La Gaceta 33491]] del 2014-07-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 235-B-2014, 235-C-2014, 235-D-2014, 236-B-2014, 236-C-2014, 236-D-2014, 237-2014, 238-2014, 241-A-2014, 242-2014 y 243-2014. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 110-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36338
 gaceta_fecha: "2023-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36338 (2023-09-20)|La Gaceta 36338]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36338 (2023-09-20) - Nombramiento de Gerente Administrativo +9|La Gaceta 36338]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 107-2023,110-2023, 114-2023, 119-2023, 124-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230920-36338/download"
@@ -21,7 +21,7 @@ huella: "d5ff3484652f271d"
 | Tipo de acto | Acuerdo |
 | Número | 110-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36338 (2023-09-20)\|La Gaceta 36338]] del 2023-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36338 (2023-09-20) - Nombramiento de Gerente Administrativo +9\|La Gaceta 36338]] del 2023-09-20 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 107-2023,110-2023, 114-2023, 119-2023, 124-2023 |
 

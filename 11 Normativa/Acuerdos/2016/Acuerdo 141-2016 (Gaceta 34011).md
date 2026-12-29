@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 141-2016"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34011
 gaceta_fecha: "2016-04-19"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34011 (2016-04-19)|La Gaceta 34011]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34011 (2016-04-19) - Planilla de Delegados Fiscales de la DARA|La Gaceta 34011]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo Número 141-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160419-34011/download"
@@ -21,7 +21,7 @@ huella: "3241a2b0e1495b2e"
 | Tipo de acto | Acuerdo |
 | Número | 141-2016 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34011 (2016-04-19)\|La Gaceta 34011]] del 2016-04-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34011 (2016-04-19) - Planilla de Delegados Fiscales de la DARA\|La Gaceta 34011]] del 2016-04-19 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Número 141-2016 |
 

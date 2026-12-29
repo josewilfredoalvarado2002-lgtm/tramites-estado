@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 221-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35001
 gaceta_fecha: "2019-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20)|La Gaceta 35001]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20) - Subasta de chatarra del Estado +9|La Gaceta 35001]]"
 paginas: "A. 20"
 sumario: "Resolución No. 665-2019Acuerdo No. 221-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190720-35001/download"
@@ -21,7 +21,7 @@ huella: "1dab5ef833d001b5"
 | Tipo de acto | Acuerdo |
 | Número | 221-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20)\|La Gaceta 35001]] del 2019-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35001 (2019-07-20) - Subasta de chatarra del Estado +9\|La Gaceta 35001]] del 2019-07-20 |
 | Páginas | A. 20 |
 | Según el sumario de La Gaceta | Resolución No. 665-2019Acuerdo No. 221-2018 |
 

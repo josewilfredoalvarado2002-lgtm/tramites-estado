@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-024-2019"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34960
 gaceta_fecha: "2019-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34960 (2019-06-03)|La Gaceta 34960]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34960 (2019-06-03) - Mesas Nacionales de Salud y Educación +1|La Gaceta 34960]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Ejecutivos números PCM-024-2019, 025-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190603-34960/download"
@@ -21,7 +21,7 @@ huella: "513b757f6217e0ae"
 | Tipo de acto | Decreto |
 | Número | PCM-024-2019 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34960 (2019-06-03)\|La Gaceta 34960]] del 2019-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34960 (2019-06-03) - Mesas Nacionales de Salud y Educación +1\|La Gaceta 34960]] del 2019-06-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-024-2019, 025-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 010-2010"
 emisor: "Secretaría de Estado en"
 gaceta_numero: 32591
 gaceta_fecha: "2011-08-11"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32591 (2011-08-11)|La Gaceta 32591]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32591 (2011-08-11) - Dispensas de edictos matrimoniales (8)|La Gaceta 32591]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 004-2010, 006-2010,007-2010, 008-2010, 009-2010, 010-2010, 011-2010 y 005-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110811-32591/download"
@@ -21,7 +21,7 @@ huella: "4b718dc0fbd40009"
 | Tipo de acto | Acuerdo |
 | Número | 010-2010 |
 | Emisor | Secretaría de Estado en |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32591 (2011-08-11)\|La Gaceta 32591]] del 2011-08-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32591 (2011-08-11) - Dispensas de edictos matrimoniales (8)\|La Gaceta 32591]] del 2011-08-11 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 004-2010, 006-2010,007-2010, 008-2010, 009-2010, 010-2010, 011-2010 y 005-2010. |
 

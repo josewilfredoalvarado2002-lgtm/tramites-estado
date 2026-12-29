@@ -6,7 +6,7 @@ titulo: "DECRETO No. 22-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35885
 gaceta_fecha: "2022-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35885 (2022-03-29)|La Gaceta 35885]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35885 (2022-03-29) - Día de la Verdad, la Memoria y la Justicia|La Gaceta 35885]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 22-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220329-35885/download"
@@ -21,7 +21,7 @@ huella: "8274c73ffc6b49c6"
 | Tipo de acto | Decreto |
 | Número | 22-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35885 (2022-03-29)\|La Gaceta 35885]] del 2022-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35885 (2022-03-29) - Día de la Verdad, la Memoria y la Justicia\|La Gaceta 35885]] del 2022-03-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 22-2022 |
 

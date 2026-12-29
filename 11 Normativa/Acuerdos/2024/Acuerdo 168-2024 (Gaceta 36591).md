@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 168-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36591
 gaceta_fecha: "2024-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36591 (2024-07-20)|La Gaceta 36591]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36591 (2024-07-20) - Ratificación de actos administrativos +2|La Gaceta 36591]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo No. 168-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240720-36591/download"
@@ -21,7 +21,7 @@ huella: "6b5fdc0b4b093f97"
 | Tipo de acto | Acuerdo |
 | Número | 168-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36591 (2024-07-20)\|La Gaceta 36591]] del 2024-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36591 (2024-07-20) - Ratificación de actos administrativos +2\|La Gaceta 36591]] del 2024-07-20 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 168-2024 |
 

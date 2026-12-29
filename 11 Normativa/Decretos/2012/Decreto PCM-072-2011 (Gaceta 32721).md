@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-072-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32721
 gaceta_fecha: "2012-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32721 (2012-01-14)|La Gaceta 32721]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32721 (2012-01-14) - Reforma Decreto PCM-015-2011, interventora +4|La Gaceta 32721]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo Número PCM-072-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210114-32720/download"
@@ -21,7 +21,7 @@ huella: "77ce2d0a2cbc20cd"
 | Tipo de acto | Decreto |
 | Número | PCM-072-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32721 (2012-01-14)\|La Gaceta 32721]] del 2012-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32721 (2012-01-14) - Reforma Decreto PCM-015-2011, interventora +4\|La Gaceta 32721]] del 2012-01-14 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-072-2011. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0420"
 emisor: "Secretaría de Estado en los Despachos de Obras Públicas, Transporte y Vivienda “SOPTRAVI”"
 gaceta_numero: 32817
 gaceta_fecha: "2012-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32817 (2012-05-11)|La Gaceta 32817]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32817 (2012-05-11) - Reglamento Clínicas Móviles Escolares +5|La Gaceta 32817]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 0420."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120511-32817/download"
@@ -21,7 +21,7 @@ huella: "a65e23d6afc420cc"
 | Tipo de acto | Acuerdo |
 | Número | 0420 |
 | Emisor | Secretaría de Estado en los Despachos de Obras Públicas, Transporte y Vivienda “SOPTRAVI” |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32817 (2012-05-11)\|La Gaceta 32817]] del 2012-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32817 (2012-05-11) - Reglamento Clínicas Móviles Escolares +5\|La Gaceta 32817]] del 2012-05-11 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 0420. |
 

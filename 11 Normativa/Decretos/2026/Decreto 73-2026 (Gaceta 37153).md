@@ -6,7 +6,7 @@ titulo: "DECRETO No. 73-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37153
 gaceta_fecha: "2026-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37153 (2026-05-28)|La Gaceta 37153]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37153 (2026-05-28) - Ley del Retorno de Migrantes|La Gaceta 37153]]"
 paginas: "A. 1 - 32"
 sumario: "Decreto No. 73-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260528-37153/download"
@@ -21,7 +21,7 @@ huella: "26d1c2a8fc9cbd78"
 | Tipo de acto | Decreto |
 | Número | 73-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37153 (2026-05-28)\|La Gaceta 37153]] del 2026-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37153 (2026-05-28) - Ley del Retorno de Migrantes\|La Gaceta 37153]] del 2026-05-28 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Decreto No. 73-2026 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33561
 gaceta_fecha: "2014-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33561 (2014-10-22)|La Gaceta 33561]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33561 (2014-10-22) - Publicación de solicitud a costa de parte +2|La Gaceta 33561]]"
 paginas: "A. 2 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141022-33561/download"
@@ -21,7 +21,7 @@ huella: "7b9a4198eeabed90"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33561 (2014-10-22)\|La Gaceta 33561]] del 2014-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33561 (2014-10-22) - Publicación de solicitud a costa de parte +2\|La Gaceta 33561]] del 2014-10-22 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

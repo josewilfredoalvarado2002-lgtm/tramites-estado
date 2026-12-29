@@ -6,7 +6,7 @@ titulo: "ACUERDO 002-2020"
 emisor: "Comisión Interventora del Instituto Nacional Penitenciario"
 gaceta_numero: 35502
 gaceta_fecha: "2021-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35502 (2021-01-30)|La Gaceta 35502]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35502 (2021-01-30) - Reforma Reglamento Carrera Penitenciaria +2|La Gaceta 35502]]"
 paginas: "A. 10 - 16"
 sumario: "Acuerdos 01-2020, 002-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210130-35502/download"
@@ -21,7 +21,7 @@ huella: "d21a7c66b54038d7"
 | Tipo de acto | Acuerdo |
 | Número | 002-2020 |
 | Emisor | Comisión Interventora del Instituto Nacional Penitenciario |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35502 (2021-01-30)\|La Gaceta 35502]] del 2021-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35502 (2021-01-30) - Reforma Reglamento Carrera Penitenciaria +2\|La Gaceta 35502]] del 2021-01-30 |
 | Páginas | A. 10 - 16 |
 | Según el sumario de La Gaceta | Acuerdos 01-2020, 002-2020 |
 

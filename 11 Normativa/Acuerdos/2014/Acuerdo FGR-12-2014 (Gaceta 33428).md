@@ -6,7 +6,7 @@ titulo: "ACUERDO FGR-12-2014"
 emisor: "Ministerio Público"
 gaceta_numero: 33428
 gaceta_fecha: "2014-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33428 (2014-05-16)|La Gaceta 33428]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33428 (2014-05-16) - Reglamento Especial de la ATIC +11|La Gaceta 33428]]"
 paginas: "A. 168 - 184"
 sumario: "MINISTERIO PÚBLICOFGR-12-2014 Acuerda: REGLAMENTO ESPECIAL DE ORGANIZACIÓN Y FUNCIONAMIENTO DE LA AGENCIA TÉCNICA DE INVESTIGACIÓN CRIMINAL (ATIC)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140516-33428/download"
@@ -21,7 +21,7 @@ huella: "3dc43c9d2d04af06"
 | Tipo de acto | Acuerdo |
 | Número | FGR-12-2014 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33428 (2014-05-16)\|La Gaceta 33428]] del 2014-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33428 (2014-05-16) - Reglamento Especial de la ATIC +11\|La Gaceta 33428]] del 2014-05-16 |
 | Páginas | A. 168 - 184 |
 | Según el sumario de La Gaceta | MINISTERIO PÚBLICOFGR-12-2014 Acuerda: REGLAMENTO ESPECIAL DE ORGANIZACIÓN Y FUNCIONAMIENTO DE LA AGENCIA TÉCNICA DE INVESTIGACIÓN CRIMINAL (ATIC). |
 

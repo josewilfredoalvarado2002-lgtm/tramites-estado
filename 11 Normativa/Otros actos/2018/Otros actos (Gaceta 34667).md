@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34667
 gaceta_fecha: "2018-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34667 (2018-06-15)|La Gaceta 34667]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34667 (2018-06-15) - Delegación en Subsecretaria de Finanzas +1|La Gaceta 34667]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180615-34667/download"
@@ -21,7 +21,7 @@ huella: "b2140c682fef0ffa"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34667 (2018-06-15)\|La Gaceta 34667]] del 2018-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34667 (2018-06-15) - Delegación en Subsecretaria de Finanzas +1\|La Gaceta 34667]] del 2018-06-15 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO C.G. N°. 152-2024"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 36653
 gaceta_fecha: "2024-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36653 (2024-09-30)|La Gaceta 36653]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36653 (2024-09-30) - Ascenso a Alférez de Fragata|La Gaceta 36653]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo C.G. No. 152-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240930-36653/download"
@@ -21,7 +21,7 @@ huella: "f7d056b9b1b80ff8"
 | Tipo de acto | Acuerdo |
 | Número | 152-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36653 (2024-09-30)\|La Gaceta 36653]] del 2024-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36653 (2024-09-30) - Ascenso a Alférez de Fragata\|La Gaceta 36653]] del 2024-09-30 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo C.G. No. 152-2024 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 112-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32574
 gaceta_fecha: "2011-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32574 (2011-07-22)|La Gaceta 32574]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32574 (2011-07-22) - Reforma Ley Marco de Telecomunicaciones +2|La Gaceta 32574]]"
 paginas: "A. 1 - 5"
 sumario: "PODER LEGISLATIVO112-2011 Decreta: Reformar el Artículo 38 y el literal g) del Artículo 44 de la LEY MARCO DELSECTOR DE TELECOMUNICACIONES."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110722-32574/download"
@@ -21,7 +21,7 @@ huella: "2550ec51180ae164"
 | Tipo de acto | Decreto |
 | Número | 112-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32574 (2011-07-22)\|La Gaceta 32574]] del 2011-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32574 (2011-07-22) - Reforma Ley Marco de Telecomunicaciones +2\|La Gaceta 32574]] del 2011-07-22 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO112-2011 Decreta: Reformar el Artículo 38 y el literal g) del Artículo 44 de la LEY MARCO DELSECTOR DE TELECOMUNICACIONES. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 117-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36261
 gaceta_fecha: "2023-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36261 (2023-06-22)|La Gaceta 36261]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36261 (2023-06-22) - Derogación Acuerdo 446-2022 +3|La Gaceta 36261]]"
 paginas: "A. 7"
 sumario: "Acuerdo Ejecutivo No. 117-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230622-36261/download"
@@ -21,7 +21,7 @@ huella: "3b06a64054e3ca64"
 | Tipo de acto | Acuerdo |
 | Número | 117-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36261 (2023-06-22)\|La Gaceta 36261]] del 2023-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36261 (2023-06-22) - Derogación Acuerdo 446-2022 +3\|La Gaceta 36261]] del 2023-06-22 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 117-2023 |
 

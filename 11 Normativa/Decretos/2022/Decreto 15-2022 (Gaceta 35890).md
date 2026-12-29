@@ -6,7 +6,7 @@ titulo: "DECRETO No. 15-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35890
 gaceta_fecha: "2022-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35890 (2022-04-04)|La Gaceta 35890]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35890 (2022-04-04) - Reforma Amnistía Vehicular +4|La Gaceta 35890]]"
 paginas: "A. 8 - 12"
 sumario: "Decreto No. 15-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220404-35890/download"
@@ -21,7 +21,7 @@ huella: "d97b7444a19915db"
 | Tipo de acto | Decreto |
 | Número | 15-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35890 (2022-04-04)\|La Gaceta 35890]] del 2022-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35890 (2022-04-04) - Reforma Amnistía Vehicular +4\|La Gaceta 35890]] del 2022-04-04 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 15-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 0777-SE-2018"
 emisor: "SECRETARÍA DE EDUCACIÓN"
 gaceta_numero: 34817
 gaceta_fecha: "2018-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34817 (2018-12-11)|La Gaceta 34817]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34817 (2018-12-11) - Manuales de procesos y procedimientos (3)|La Gaceta 34817]]"
 paginas: "A. 1 - 85"
 sumario: "Acuerdos Ministeriales Nos. 0777-SE-2018, 0778-SE-2018, 0780-SE-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181211-34817/download"
@@ -21,7 +21,7 @@ huella: "04bee4aad970d217"
 | Tipo de acto | Acuerdo |
 | Número | 0777-SE-2018 |
 | Emisor | SECRETARÍA DE EDUCACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34817 (2018-12-11)\|La Gaceta 34817]] del 2018-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34817 (2018-12-11) - Manuales de procesos y procedimientos (3)\|La Gaceta 34817]] del 2018-12-11 |
 | Páginas | A. 1 - 85 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 0777-SE-2018, 0778-SE-2018, 0780-SE-2018 |
 

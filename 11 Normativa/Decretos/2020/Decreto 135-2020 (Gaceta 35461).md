@@ -6,7 +6,7 @@ titulo: "DECRETO No. 135-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35461
 gaceta_fecha: "2020-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35461 (2020-12-16)|La Gaceta 35461]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35461 (2020-12-16) - Reforma Ley General de Minería +1|La Gaceta 35461]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto No. 135-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201216-35461/download"
@@ -21,7 +21,7 @@ huella: "3d91dccdb7cd0108"
 | Tipo de acto | Decreto |
 | Número | 135-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35461 (2020-12-16)\|La Gaceta 35461]] del 2020-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35461 (2020-12-16) - Reforma Ley General de Minería +1\|La Gaceta 35461]] del 2020-12-16 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 135-2020 |
 

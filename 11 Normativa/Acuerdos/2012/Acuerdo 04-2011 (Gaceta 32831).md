@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 04-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32831
 gaceta_fecha: "2012-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32831 (2012-05-28)|La Gaceta 32831]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32831 (2012-05-28) - Manual Planes de Manejo Forestal +6|La Gaceta 32831]]"
 paginas: "A. 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120528-32831/download"
@@ -21,7 +21,7 @@ huella: "8b812157d1c8a88f"
 | Tipo de acto | Acuerdo |
 | Número | 04-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32831 (2012-05-28)\|La Gaceta 32831]] del 2012-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32831 (2012-05-28) - Manual Planes de Manejo Forestal +6\|La Gaceta 32831]] del 2012-05-28 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

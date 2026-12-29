@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 098-2020"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 35286
 gaceta_fecha: "2020-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35286 (2020-06-17)|La Gaceta 35286]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35286 (2020-06-17) - Transporte de carga costarricense|La Gaceta 35286]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 098-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200617-35286/download"
@@ -21,7 +21,7 @@ huella: "3904235588f0f39a"
 | Tipo de acto | Acuerdo |
 | Número | 098-2020 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35286 (2020-06-17)\|La Gaceta 35286]] del 2020-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35286 (2020-06-17) - Transporte de carga costarricense\|La Gaceta 35286]] del 2020-06-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 098-2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 278-2014"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOSDE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33493
 gaceta_fecha: "2014-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33493 (2014-07-31)|La Gaceta 33493]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33493 (2014-07-31) - Nombramientos y cancelaciones (10)|La Gaceta 33493]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Nos.: 267-2014, 268-2014, 269-2014, 270-2014,271-2014, 272-2014, 275-2014, 276-2014, 277-2014 y 278-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140731-33493/download"
@@ -21,7 +21,7 @@ huella: "afb4e91096b5d059"
 | Tipo de acto | Acuerdo |
 | Número | 278-2014 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOSDE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33493 (2014-07-31)\|La Gaceta 33493]] del 2014-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33493 (2014-07-31) - Nombramientos y cancelaciones (10)\|La Gaceta 33493]] del 2014-07-31 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 267-2014, 268-2014, 269-2014, 270-2014,271-2014, 272-2014, 275-2014, 276-2014, 277-2014 y 278-2014. |
 

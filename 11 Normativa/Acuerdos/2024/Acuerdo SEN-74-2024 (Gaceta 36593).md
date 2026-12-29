@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-74-2024"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36593
 gaceta_fecha: "2024-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36593 (2024-07-23)|La Gaceta 36593]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36593 (2024-07-23) - Reforma Ley de Hondureños Migrantes +3|La Gaceta 36593]]"
 paginas: "A. 7"
 sumario: "Acuerdos Nos. SEN-74-2024, SEN-75-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240723-36593/download"
@@ -21,7 +21,7 @@ huella: "a05b14326db20c4d"
 | Tipo de acto | Acuerdo |
 | Número | SEN-74-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36593 (2024-07-23)\|La Gaceta 36593]] del 2024-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36593 (2024-07-23) - Reforma Ley de Hondureños Migrantes +3\|La Gaceta 36593]] del 2024-07-23 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SEN-74-2024, SEN-75-2024 |
 

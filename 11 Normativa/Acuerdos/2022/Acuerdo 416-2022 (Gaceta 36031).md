@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 416-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 36031
 gaceta_fecha: "2022-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36031 (2022-09-19)|La Gaceta 36031]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36031 (2022-09-19) - Dirección General de Información y Prensa +2|La Gaceta 36031]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Ejecutivos Nos. 415-2022, 416-2022, 417-2022, 418-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220919-36031/download"
@@ -21,7 +21,7 @@ huella: "6121a012cef780a8"
 | Tipo de acto | Acuerdo |
 | Número | 416-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36031 (2022-09-19)\|La Gaceta 36031]] del 2022-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36031 (2022-09-19) - Dirección General de Información y Prensa +2\|La Gaceta 36031]] del 2022-09-19 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 415-2022, 416-2022, 417-2022, 418-2022 |
 

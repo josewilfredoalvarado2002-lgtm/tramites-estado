@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DNII-003-2020"
 emisor: "Dirección Nacional de Investigación e Inteligencia División de Seguridad Aeroportuaria"
 gaceta_numero: 35388
 gaceta_fecha: "2020-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35388 (2020-10-01)|La Gaceta 35388]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35388 (2020-10-01) - Operadores de radiodifusión y televisión +4|La Gaceta 35388]]"
 paginas: "A. 10 - 12"
 sumario: "Decreto No. 112-2020; DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA, DIVISIÓN DE SEGURIDAD AEROPORTUARIA: Acuerdos Nos. DNII-001-2020, DNII-002-2020, DNII-003-2020, DNII-004-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201001-35388/download"
@@ -21,7 +21,7 @@ huella: "1a2ee897952ed182"
 | Tipo de acto | Acuerdo |
 | Número | DNII-003-2020 |
 | Emisor | Dirección Nacional de Investigación e Inteligencia División de Seguridad Aeroportuaria |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35388 (2020-10-01)\|La Gaceta 35388]] del 2020-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35388 (2020-10-01) - Operadores de radiodifusión y televisión +4\|La Gaceta 35388]] del 2020-10-01 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 112-2020; DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA, DIVISIÓN DE SEGURIDAD AEROPORTUARIA: Acuerdos Nos. DNII-001-2020, DNII-002-2020, DNII-003-2020, DNII-004-2020 |
 

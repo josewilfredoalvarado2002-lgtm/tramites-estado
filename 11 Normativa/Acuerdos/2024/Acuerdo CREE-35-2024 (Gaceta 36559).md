@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-35-2024"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36559
 gaceta_fecha: "2024-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36559 (2024-06-13)|La Gaceta 36559]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36559 (2024-06-13) - Reforma Reglamento Ley Industria Eléctrica +3|La Gaceta 36559]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo CREE-35-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240613-36559/download"
@@ -21,7 +21,7 @@ huella: "320235e2569f972c"
 | Tipo de acto | Acuerdo |
 | Número | CREE-35-2024 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36559 (2024-06-13)\|La Gaceta 36559]] del 2024-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36559 (2024-06-13) - Reforma Reglamento Ley Industria Eléctrica +3\|La Gaceta 36559]] del 2024-06-13 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo CREE-35-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO COPRISAO No. 7-2017"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34378
 gaceta_fecha: "2017-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30)|La Gaceta 34378]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30) - Ley Cuenta del Desafío del Milenio +11|La Gaceta 34378]]"
 paginas: "A. 13 - 14"
 sumario: "Acuerdo No. 067-2017Acuerdo CICSI-001"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170630-34378/download"
@@ -21,7 +21,7 @@ huella: "70dd9d0eb0e879f7"
 | Tipo de acto | Acuerdo |
 | Número | 7-2017 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30)\|La Gaceta 34378]] del 2017-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30) - Ley Cuenta del Desafío del Milenio +11\|La Gaceta 34378]] del 2017-06-30 |
 | Páginas | A. 13 - 14 |
 | Según el sumario de La Gaceta | Acuerdo No. 067-2017Acuerdo CICSI-001 |
 

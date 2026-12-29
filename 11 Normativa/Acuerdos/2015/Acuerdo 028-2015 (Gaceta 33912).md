@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 028-2015"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 33912
 gaceta_fecha: "2015-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18)|La Gaceta 33912]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18) - Reglamento Licencias No Comerciales +3|La Gaceta 33912]]"
 paginas: "A. 73 - 76"
 sumario: "Acuerdo Número 028-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151218-33912/download"
@@ -21,7 +21,7 @@ huella: "c0f49da93f8c22c2"
 | Tipo de acto | Acuerdo |
 | Número | 028-2015 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18)\|La Gaceta 33912]] del 2015-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18) - Reglamento Licencias No Comerciales +3\|La Gaceta 33912]] del 2015-12-18 |
 | Páginas | A. 73 - 76 |
 | Según el sumario de La Gaceta | Acuerdo Número 028-2015. |
 

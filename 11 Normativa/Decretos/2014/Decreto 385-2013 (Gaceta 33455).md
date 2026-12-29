@@ -6,7 +6,7 @@ titulo: "DECRETO No. 385-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33455
 gaceta_fecha: "2014-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33455 (2014-06-17)|La Gaceta 33455]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33455 (2014-06-17) - Comisión de Reforma Administración Pública +2|La Gaceta 33455]]"
 paginas: "A. 8 - 40"
 sumario: "Decreto No. 385-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140617-33455/download"
@@ -21,7 +21,7 @@ huella: "74a881c233237237"
 | Tipo de acto | Decreto |
 | Número | 385-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33455 (2014-06-17)\|La Gaceta 33455]] del 2014-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33455 (2014-06-17) - Comisión de Reforma Administración Pública +2\|La Gaceta 33455]] del 2014-06-17 |
 | Páginas | A. 8 - 40 |
 | Según el sumario de La Gaceta | Decreto No. 385-2013. |
 

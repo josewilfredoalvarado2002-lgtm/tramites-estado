@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Nos.21-2016, 22-2016, 23-2016,
 emisor: "SECRETARIA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACION Y DESCENTRALIZACION"
 gaceta_numero: 34070
 gaceta_fecha: "2016-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34070 (2016-06-27)|La Gaceta 34070]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34070 (2016-06-27) - Nombramiento de personal|La Gaceta 34070]]"
 paginas: "A. 1 - 18"
 sumario: "Acuerdos Nos.21-2016, 22-2016, 23-2016, 29-D-2016, 29-E-2016, 29-G-2016, 29-H-2016, 38-A-2016, 38-B-2016, 38-C-2016, 40-2016, 43-2016, 205-2016, 212-2016, 213-2016, 214-2016.; OTROS"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160627-34070/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARIA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACION Y DESCENTRALIZACION |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34070 (2016-06-27)\|La Gaceta 34070]] del 2016-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34070 (2016-06-27) - Nombramiento de personal\|La Gaceta 34070]] del 2016-06-27 |
 | Páginas | A. 1 - 18 |
 | Según el sumario de La Gaceta | Acuerdos Nos.21-2016, 22-2016, 23-2016, 29-D-2016, 29-E-2016, 29-G-2016, 29-H-2016, 38-A-2016, 38-B-2016, 38-C-2016, 40-2016, 43-2016, 205-2016, 212-2016, 213-2016, 214-2016.; OTROS |
 

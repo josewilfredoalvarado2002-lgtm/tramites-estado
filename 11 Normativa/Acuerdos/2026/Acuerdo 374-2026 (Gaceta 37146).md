@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 374-2026"
 emisor: "Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente"
 gaceta_numero: 37146
 gaceta_fecha: "2026-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37146 (2026-05-20)|La Gaceta 37146]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37146 (2026-05-20) - Reglamento de Importación de Mascotas +2|La Gaceta 37146]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial Nº. 374-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260520-37146/download"
@@ -21,7 +21,7 @@ huella: "94979b20d9028889"
 | Tipo de acto | Acuerdo |
 | Número | 374-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37146 (2026-05-20)\|La Gaceta 37146]] del 2026-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37146 (2026-05-20) - Reglamento de Importación de Mascotas +2\|La Gaceta 37146]] del 2026-05-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial Nº. 374-2026 |
 

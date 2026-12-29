@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 29-2017"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36423
 gaceta_fecha: "2024-01-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36423 (2024-01-02)|La Gaceta 36423]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36423 (2024-01-02) - Personalidad jurídica agua Llano Alegre|La Gaceta 36423]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 29-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240102-36423/download"
@@ -21,7 +21,7 @@ huella: "567b5f7657c1e927"
 | Tipo de acto | Resolución |
 | Número | 29-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36423 (2024-01-02)\|La Gaceta 36423]] del 2024-01-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36423 (2024-01-02) - Personalidad jurídica agua Llano Alegre\|La Gaceta 36423]] del 2024-01-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 29-2017 |
 

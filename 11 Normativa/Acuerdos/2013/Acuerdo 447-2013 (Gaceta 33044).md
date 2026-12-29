@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 447-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33044
 gaceta_fecha: "2013-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33044 (2013-02-06)|La Gaceta 33044]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33044 (2013-02-06) - Presupuesto General 2013 +3|La Gaceta 33044]]"
 paginas: "A. 66"
 sumario: "Acuerdo No. 447-2013 y 215-83-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130206-33044/download"
@@ -21,7 +21,7 @@ huella: "3b73c2418a370e6f"
 | Tipo de acto | Acuerdo |
 | Número | 447-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33044 (2013-02-06)\|La Gaceta 33044]] del 2013-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33044 (2013-02-06) - Presupuesto General 2013 +3\|La Gaceta 33044]] del 2013-02-06 |
 | Páginas | A. 66 |
 | Según el sumario de La Gaceta | Acuerdo No. 447-2013 y 215-83-2012. |
 

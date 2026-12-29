@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 128-2012"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 33023
 gaceta_fecha: "2013-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33023 (2013-01-12)|La Gaceta 33023]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33023 (2013-01-12) - Derogación Acuerdo 306-2008 +1|La Gaceta 33023]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 128-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130112-33023/download"
@@ -21,7 +21,7 @@ huella: "9047231a3a71105b"
 | Tipo de acto | Acuerdo |
 | Número | 128-2012 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33023 (2013-01-12)\|La Gaceta 33023]] del 2013-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33023 (2013-01-12) - Derogación Acuerdo 306-2008 +1\|La Gaceta 33023]] del 2013-01-12 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 128-2012. |
 

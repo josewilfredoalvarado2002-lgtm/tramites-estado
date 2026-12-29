@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. SAG-003-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36756
 gaceta_fecha: "2025-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36756 (2025-02-03)|La Gaceta 36756]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36756 (2025-02-03) - Pesquería del caracol rosado 2025|La Gaceta 36756]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo Ministerial No. SAG-003-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250203-36756/download"
@@ -21,7 +21,7 @@ huella: "7a6edd277f3e0472"
 | Tipo de acto | Acuerdo |
 | Número | SAG-003-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36756 (2025-02-03)\|La Gaceta 36756]] del 2025-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36756 (2025-02-03) - Pesquería del caracol rosado 2025\|La Gaceta 36756]] del 2025-02-03 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. SAG-003-2025 |
 

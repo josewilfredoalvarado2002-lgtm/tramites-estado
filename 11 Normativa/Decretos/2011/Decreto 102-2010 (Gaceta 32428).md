@@ -6,7 +6,7 @@ titulo: "DECRETO No. 102-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32428
 gaceta_fecha: "2011-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28)|La Gaceta 32428]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28) - Reforma Ley del Servicio Exterior +3|La Gaceta 32428]]"
 paginas: "A. 3 - 10"
 sumario: "Decretos Nos.: 102-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110128-32428/download"
@@ -21,7 +21,7 @@ huella: "e263382ea3bc1d47"
 | Tipo de acto | Decreto |
 | Número | 102-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28)\|La Gaceta 32428]] del 2011-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32428 (2011-01-28) - Reforma Ley del Servicio Exterior +3\|La Gaceta 32428]] del 2011-01-28 |
 | Páginas | A. 3 - 10 |
 | Según el sumario de La Gaceta | Decretos Nos.: 102-2010. |
 

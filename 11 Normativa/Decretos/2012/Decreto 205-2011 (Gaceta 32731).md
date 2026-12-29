@@ -6,7 +6,7 @@ titulo: "DECRETO No. 205-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32731
 gaceta_fecha: "2012-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32731 (2012-01-26)|La Gaceta 32731]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32731 (2012-01-26) - Ley de Fondos de Garantía Recíproca +13|La Gaceta 32731]]"
 paginas: "A. 2 - 10"
 sumario: "Decretos Nos.: 125-2011, 205-2011, 221-2011, 236-2011, 243-2011, 249-2011, 234-2011 y 256-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210126-32730/download"
@@ -21,7 +21,7 @@ huella: "eaf83dbc8366d359"
 | Tipo de acto | Decreto |
 | Número | 205-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32731 (2012-01-26)\|La Gaceta 32731]] del 2012-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32731 (2012-01-26) - Ley de Fondos de Garantía Recíproca +13\|La Gaceta 32731]] del 2012-01-26 |
 | Páginas | A. 2 - 10 |
 | Según el sumario de La Gaceta | Decretos Nos.: 125-2011, 205-2011, 221-2011, 236-2011, 243-2011, 249-2011, 234-2011 y 256-2011. |
 

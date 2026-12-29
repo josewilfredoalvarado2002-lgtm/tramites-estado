@@ -6,7 +6,7 @@ titulo: "DECRETO No. 143-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35825
 gaceta_fecha: "2022-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35825 (2022-01-18)|La Gaceta 35825]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35825 (2022-01-18) - Reforma Decreto 124-2021 +2|La Gaceta 35825]]"
 paginas: "A. 8 - 11"
 sumario: "Decreto No. 114-2021Decreto No. 143-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220118-35825/download"
@@ -21,7 +21,7 @@ huella: "d342ef3ab2949e9b"
 | Tipo de acto | Decreto |
 | Número | 143-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35825 (2022-01-18)\|La Gaceta 35825]] del 2022-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35825 (2022-01-18) - Reforma Decreto 124-2021 +2\|La Gaceta 35825]] del 2022-01-18 |
 | Páginas | A. 8 - 11 |
 | Según el sumario de La Gaceta | Decreto No. 114-2021Decreto No. 143-2021 |
 

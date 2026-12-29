@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 39-2017"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN"
 gaceta_numero: 34308
 gaceta_fecha: "2017-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34308 (2017-04-05)|La Gaceta 34308]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34308 (2017-04-05) - Nombramientos y cancelaciones (10)|La Gaceta 34308]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdos Nos. 10-2017, 11-2017, 33-2017, 34-2017, 35-2017, 36-2017, 37-2017, 38-2017,39-2017, 39-A-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170405-34308/download"
@@ -21,7 +21,7 @@ huella: "2d33c038910026da"
 | Tipo de acto | Acuerdo |
 | Número | 39-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34308 (2017-04-05)\|La Gaceta 34308]] del 2017-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34308 (2017-04-05) - Nombramientos y cancelaciones (10)\|La Gaceta 34308]] del 2017-04-05 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 10-2017, 11-2017, 33-2017, 34-2017, 35-2017, 36-2017, 37-2017, 38-2017,39-2017, 39-A-2017 |
 

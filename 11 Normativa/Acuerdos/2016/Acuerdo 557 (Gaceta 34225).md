@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 557"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34225
 gaceta_fecha: "2016-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34225 (2016-12-29)|La Gaceta 34225]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34225 (2016-12-29) - Ley Uso de Establecimientos Escolares +2|La Gaceta 34225]]"
 paginas: "A. 28"
 sumario: "Decretos números: 7-2014 y 160-2016; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo No. 557"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161229-34225/download"
@@ -21,7 +21,7 @@ huella: "044edf7ed96a8fd2"
 | Tipo de acto | Acuerdo |
 | Número | 557 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34225 (2016-12-29)\|La Gaceta 34225]] del 2016-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34225 (2016-12-29) - Ley Uso de Establecimientos Escolares +2\|La Gaceta 34225]] del 2016-12-29 |
 | Páginas | A. 28 |
 | Según el sumario de La Gaceta | Decretos números: 7-2014 y 160-2016; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo No. 557 |
 

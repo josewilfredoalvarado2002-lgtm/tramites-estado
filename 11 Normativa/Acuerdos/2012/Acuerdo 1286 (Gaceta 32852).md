@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 1286"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32852
 gaceta_fecha: "2012-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32852 (2012-06-21)|La Gaceta 32852]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32852 (2012-06-21) - Préstamo del BCIE +2|La Gaceta 32852]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 1286Acuerdos Ejecutivos Nos.: 0586 y 0556."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120621-32852/download"
@@ -21,7 +21,7 @@ huella: "58bd8c5f47a521ef"
 | Tipo de acto | Acuerdo |
 | Número | 1286 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32852 (2012-06-21)\|La Gaceta 32852]] del 2012-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32852 (2012-06-21) - Préstamo del BCIE +2\|La Gaceta 32852]] del 2012-06-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 1286Acuerdos Ejecutivos Nos.: 0586 y 0556. |
 

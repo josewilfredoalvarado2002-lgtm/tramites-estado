@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SEDH-001-2024"
 emisor: "Secretaría de Estado en el Despacho de Derechos Humanos"
 gaceta_numero: 37050
 gaceta_fecha: "2026-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37050 (2026-01-22)|La Gaceta 37050]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37050 (2026-01-22) - Ley de Prevención al Embarazo Adolescente +9|La Gaceta 37050]]"
 paginas: "A. 28 - 30"
 sumario: "Acuerdos Ejecutivos Nos. SEDH-001-2024, SEDH-002-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260122-37050/download"
@@ -21,7 +21,7 @@ huella: "f3a54fba69448f4d"
 | Tipo de acto | Acuerdo |
 | Número | SEDH-001-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37050 (2026-01-22)\|La Gaceta 37050]] del 2026-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37050 (2026-01-22) - Ley de Prevención al Embarazo Adolescente +9\|La Gaceta 37050]] del 2026-01-22 |
 | Páginas | A. 28 - 30 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. SEDH-001-2024, SEDH-002-2024 |
 

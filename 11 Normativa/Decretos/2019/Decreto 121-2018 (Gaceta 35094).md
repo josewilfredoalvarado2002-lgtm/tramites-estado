@@ -6,7 +6,7 @@ titulo: "DECRETO No. 121-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 35094
 gaceta_fecha: "2019-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35094 (2019-11-09)|La Gaceta 35094]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35094 (2019-11-09) - Donación de inmueble al Poder Judicial +1|La Gaceta 35094]]"
 paginas: "A. 8"
 sumario: "Decreto No. 121-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191109-35094/download"
@@ -21,7 +21,7 @@ huella: "ec8383e0b78688ff"
 | Tipo de acto | Decreto |
 | Número | 121-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35094 (2019-11-09)\|La Gaceta 35094]] del 2019-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35094 (2019-11-09) - Donación de inmueble al Poder Judicial +1\|La Gaceta 35094]] del 2019-11-09 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Decreto No. 121-2018 |
 

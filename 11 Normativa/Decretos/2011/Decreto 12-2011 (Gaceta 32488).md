@@ -6,7 +6,7 @@ titulo: "DECRETO No. 12-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32488
 gaceta_fecha: "2011-04-08"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32488 (2011-04-08)|La Gaceta 32488]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32488 (2011-04-08) - Reforma Ley Control del Tabaco +1|La Gaceta 32488]]"
 paginas: "A. 16"
 sumario: "Decretos Nos.: 19-2011 y 12-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110408-32488/download"
@@ -21,7 +21,7 @@ huella: "417b7fe163b2c435"
 | Tipo de acto | Decreto |
 | Número | 12-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32488 (2011-04-08)\|La Gaceta 32488]] del 2011-04-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32488 (2011-04-08) - Reforma Ley Control del Tabaco +1\|La Gaceta 32488]] del 2011-04-08 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Decretos Nos.: 19-2011 y 12-2011. |
 

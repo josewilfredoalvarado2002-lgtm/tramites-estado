@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 078-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36486
 gaceta_fecha: "2024-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36486 (2024-03-15)|La Gaceta 36486]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36486 (2024-03-15) - Nombramiento de Gerente Administrativo +3|La Gaceta 36486]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 078-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240315-36486/download"
@@ -21,7 +21,7 @@ huella: "d874b5553e1f79a9"
 | Tipo de acto | Acuerdo |
 | Número | 078-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36486 (2024-03-15)\|La Gaceta 36486]] del 2024-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36486 (2024-03-15) - Nombramiento de Gerente Administrativo +3\|La Gaceta 36486]] del 2024-03-15 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 078-2024 |
 

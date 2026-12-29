@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 25-2026"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 37052
 gaceta_fecha: "2026-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24)|La Gaceta 37052]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24) - Reforma Reglamento Gastos, Misión OMC +25|La Gaceta 37052]]"
 paginas: "A. 53 - 54"
 sumario: "Acuerdo No. 25-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260124-37052/download"
@@ -21,7 +21,7 @@ huella: "94a3eea5e7f7d50b"
 | Tipo de acto | Acuerdo |
 | Número | 25-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24)\|La Gaceta 37052]] del 2026-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24) - Reforma Reglamento Gastos, Misión OMC +25\|La Gaceta 37052]] del 2026-01-24 |
 | Páginas | A. 53 - 54 |
 | Según el sumario de La Gaceta | Acuerdo No. 25-2026 |
 

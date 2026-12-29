@@ -6,7 +6,7 @@ titulo: "DECRETO No. 185-2020"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35588
 gaceta_fecha: "2021-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35588 (2021-05-03)|La Gaceta 35588]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35588 (2021-05-03) - Contrato de operación de energía|La Gaceta 35588]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 185-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210503-35588/download"
@@ -21,7 +21,7 @@ huella: "14edaa3f2807a0db"
 | Tipo de acto | Decreto |
 | Número | 185-2020 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35588 (2021-05-03)\|La Gaceta 35588]] del 2021-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35588 (2021-05-03) - Contrato de operación de energía\|La Gaceta 35588]] del 2021-05-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 185-2020 |
 

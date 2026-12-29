@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-053-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35616
 gaceta_fecha: "2021-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35616 (2021-06-02)|La Gaceta 35616]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35616 (2021-06-02) - Reforma Decreto PCM-077-2020 +3|La Gaceta 35616]]"
 paginas: "A. 8 - 13"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210602-35616/download"
@@ -21,7 +21,7 @@ huella: "66963b0b4eaf64ef"
 | Tipo de acto | Decreto |
 | Número | PCM-053-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35616 (2021-06-02)\|La Gaceta 35616]] del 2021-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35616 (2021-06-02) - Reforma Decreto PCM-077-2020 +3\|La Gaceta 35616]] del 2021-06-02 |
 | Páginas | A. 8 - 13 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-030-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34333
 gaceta_fecha: "2017-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34333 (2017-05-09)|La Gaceta 34333]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34333 (2017-05-09) - Política Nacional de Empleo 2017-2028 +4|La Gaceta 34333]]"
 paginas: "A. 4 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170509-34333/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Decreto |
 | Número | PCM-030-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34333 (2017-05-09)\|La Gaceta 34333]] del 2017-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34333 (2017-05-09) - Política Nacional de Empleo 2017-2028 +4\|La Gaceta 34333]] del 2017-05-09 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

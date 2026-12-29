@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-157-2023"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36421
 gaceta_fecha: "2023-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36421 (2023-12-29)|La Gaceta 36421]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36421 (2023-12-29) - Ajuste tarifario de la ENEE|La Gaceta 36421]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CREE-157-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231229-36421-2/download"
@@ -21,7 +21,7 @@ huella: "72a43dd67b8365e9"
 | Tipo de acto | Acuerdo |
 | Número | CREE-157-2023 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36421 (2023-12-29)\|La Gaceta 36421]] del 2023-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36421 (2023-12-29) - Ajuste tarifario de la ENEE\|La Gaceta 36421]] del 2023-12-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CREE-157-2023 |
 

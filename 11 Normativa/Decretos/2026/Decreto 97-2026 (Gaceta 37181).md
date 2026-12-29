@@ -6,7 +6,7 @@ titulo: "DECRETO No. 97-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37181
 gaceta_fecha: "2026-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37181 (2026-06-30)|La Gaceta 37181]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37181 (2026-06-30) - Reforma Ley de la Empresa Nacional Portuaria +12|La Gaceta 37181]]"
 paginas: "A. 11 - 12"
 sumario: "Decretos Nos. 97-2026, 99-2026, 100-2026, 102-2026, 103-2026, 106-2026, 111-2026, 112-2026, 113-2026, 114-2026, 115-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260630-37181/download"
@@ -21,7 +21,7 @@ huella: "e3c943ee2d563340"
 | Tipo de acto | Decreto |
 | Número | 97-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37181 (2026-06-30)\|La Gaceta 37181]] del 2026-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37181 (2026-06-30) - Reforma Ley de la Empresa Nacional Portuaria +12\|La Gaceta 37181]] del 2026-06-30 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos. 97-2026, 99-2026, 100-2026, 102-2026, 103-2026, 106-2026, 111-2026, 112-2026, 113-2026, 114-2026, 115-2026 |
 

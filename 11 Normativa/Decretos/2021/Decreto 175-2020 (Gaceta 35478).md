@@ -6,7 +6,7 @@ titulo: "DECRETO No. 175-2020"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35478
 gaceta_fecha: "2021-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35478 (2021-01-05)|La Gaceta 35478]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35478 (2021-01-05) - Contrato carretera Catacamas-Talgua +2|La Gaceta 35478]]"
 paginas: "A. 1 - 22"
 sumario: "Decreto No. 175-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210105-35478/download"
@@ -21,7 +21,7 @@ huella: "921683c78ad3fa50"
 | Tipo de acto | Decreto |
 | Número | 175-2020 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35478 (2021-01-05)\|La Gaceta 35478]] del 2021-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35478 (2021-01-05) - Contrato carretera Catacamas-Talgua +2\|La Gaceta 35478]] del 2021-01-05 |
 | Páginas | A. 1 - 22 |
 | Según el sumario de La Gaceta | Decreto No. 175-2020 |
 

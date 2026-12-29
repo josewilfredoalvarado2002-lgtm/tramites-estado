@@ -6,7 +6,7 @@ titulo: "DECRETO No. 25-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36256
 gaceta_fecha: "2023-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36256 (2023-06-16)|La Gaceta 36256]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36256 (2023-06-16) - Exoneración, Municipalidad de Protección|La Gaceta 36256]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 25-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230616-36256/download"
@@ -21,7 +21,7 @@ huella: "57d7d8b1f55c3035"
 | Tipo de acto | Decreto |
 | Número | 25-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36256 (2023-06-16)\|La Gaceta 36256]] del 2023-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36256 (2023-06-16) - Exoneración, Municipalidad de Protección\|La Gaceta 36256]] del 2023-06-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 25-2023 |
 

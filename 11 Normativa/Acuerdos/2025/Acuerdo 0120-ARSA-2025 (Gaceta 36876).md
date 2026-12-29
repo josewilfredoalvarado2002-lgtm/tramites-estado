@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0120-ARSA-2025"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36876
 gaceta_fecha: "2025-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36876 (2025-06-28)|La Gaceta 36876]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36876 (2025-06-28) - Pesca Industrial de Escama +1|La Gaceta 36876]]"
 paginas: "A. 8"
 sumario: "Acuerdo No. 0120-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250628-36876/download"
@@ -21,7 +21,7 @@ huella: "f4a3231da965efb2"
 | Tipo de acto | Acuerdo |
 | Número | 0120-ARSA-2025 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36876 (2025-06-28)\|La Gaceta 36876]] del 2025-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36876 (2025-06-28) - Pesca Industrial de Escama +1\|La Gaceta 36876]] del 2025-06-28 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 0120-ARSA-2025 |
 

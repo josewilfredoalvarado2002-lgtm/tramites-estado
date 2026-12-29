@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0812"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32939
 gaceta_fecha: "2012-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02)|La Gaceta 32939]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02) - Asignación al Despacho Presidencial +7|La Gaceta 32939]]"
 paginas: "A. 5"
 sumario: "Acuerdos Ejecutivos Nos.: 0755-2012, 0775,0810, 0811, y 0812.Acuerdo No. 789.2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121002-32939/download"
@@ -21,7 +21,7 @@ huella: "d68dd693c4468a8e"
 | Tipo de acto | Acuerdo |
 | Número | 0812 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02)\|La Gaceta 32939]] del 2012-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02) - Asignación al Despacho Presidencial +7\|La Gaceta 32939]] del 2012-10-02 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 0755-2012, 0775,0810, 0811, y 0812.Acuerdo No. 789.2012. |
 

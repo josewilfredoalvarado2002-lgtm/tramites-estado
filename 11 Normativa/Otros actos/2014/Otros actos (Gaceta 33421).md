@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33421
 gaceta_fecha: "2014-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33421 (2014-05-08)|La Gaceta 33421]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33421 (2014-05-08) - Nombramiento de Secretaria General +1|La Gaceta 33421]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140508-33421/download"
@@ -21,7 +21,7 @@ huella: "838d21022891a7f5"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33421 (2014-05-08)\|La Gaceta 33421]] del 2014-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33421 (2014-05-08) - Nombramiento de Secretaria General +1\|La Gaceta 33421]] del 2014-05-08 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

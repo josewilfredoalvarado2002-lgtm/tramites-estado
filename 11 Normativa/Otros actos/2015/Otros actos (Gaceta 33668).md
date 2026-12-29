@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33668
 gaceta_fecha: "2015-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33668 (2015-02-26)|La Gaceta 33668]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33668 (2015-02-26) - Delegaciones de Finanzas +3|La Gaceta 33668]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150226-33668/download"
@@ -21,7 +21,7 @@ huella: "dc82d639b5366c25"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33668 (2015-02-26)\|La Gaceta 33668]] del 2015-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33668 (2015-02-26) - Delegaciones de Finanzas +3\|La Gaceta 33668]] del 2015-02-26 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

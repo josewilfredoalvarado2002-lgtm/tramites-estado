@@ -6,7 +6,7 @@ titulo: "DECRETO No. 45-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35242
 gaceta_fecha: "2020-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35242 (2020-05-04)|La Gaceta 35242]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35242 (2020-05-04) - Reforma Ley de Auxilio al Sector Productivo +5|La Gaceta 35242]]"
 paginas: "A. 27 - 30"
 sumario: "Decretos Nos. 40-2020, 42-2020, 43-2020, 44-2020, 45-2020SAG-SENASASERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA: Acuerdo /Senasa No. 006-2020; SECRETARÍA DE SEGURIDAD: Acuerdos números 0400-2020, 0507-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200504-35242-2/download"
@@ -21,7 +21,7 @@ huella: "2e3bee16add39c50"
 | Tipo de acto | Decreto |
 | Número | 45-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35242 (2020-05-04)\|La Gaceta 35242]] del 2020-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35242 (2020-05-04) - Reforma Ley de Auxilio al Sector Productivo +5\|La Gaceta 35242]] del 2020-05-04 |
 | Páginas | A. 27 - 30 |
 | Según el sumario de La Gaceta | Decretos Nos. 40-2020, 42-2020, 43-2020, 44-2020, 45-2020SAG-SENASASERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA: Acuerdo /Senasa No. 006-2020; SECRETARÍA DE SEGURIDAD: Acuerdos números 0400-2020, 0507-2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 58-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35896
 gaceta_fecha: "2022-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35896 (2022-04-11)|La Gaceta 35896]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35896 (2022-04-11) - Nombramientos y cancelaciones (4)|La Gaceta 35896]]"
 paginas: "A. 3"
 sumario: "Acuerdo Ejecutivo No. 37-2022, 57-2022, 58-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220411-35896/download"
@@ -21,7 +21,7 @@ huella: "affefd86dc498bd6"
 | Tipo de acto | Acuerdo |
 | Número | 58-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35896 (2022-04-11)\|La Gaceta 35896]] del 2022-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35896 (2022-04-11) - Nombramientos y cancelaciones (4)\|La Gaceta 35896]] del 2022-04-11 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 37-2022, 57-2022, 58-2022 |
 

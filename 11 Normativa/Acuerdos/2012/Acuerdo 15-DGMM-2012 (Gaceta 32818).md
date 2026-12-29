@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 15-DGMM/2012"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 32818
 gaceta_fecha: "2012-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32818 (2012-05-12)|La Gaceta 32818]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32818 (2012-05-12) - Reglamento Clínicas Médicas Móviles +3|La Gaceta 32818]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo No. 15-DGMM/2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120512-32818/download"
@@ -21,7 +21,7 @@ huella: "39877e2ab0eb99ef"
 | Tipo de acto | Acuerdo |
 | Número | 15-DGMM/2012 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32818 (2012-05-12)\|La Gaceta 32818]] del 2012-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32818 (2012-05-12) - Reglamento Clínicas Médicas Móviles +3\|La Gaceta 32818]] del 2012-05-12 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 15-DGMM/2012. |
 

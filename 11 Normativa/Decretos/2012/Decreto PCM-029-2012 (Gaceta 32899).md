@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-029-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32899
 gaceta_fecha: "2012-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32899 (2012-08-15)|La Gaceta 32899]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32899 (2012-08-15) - Reducción del gasto público 2012 +1|La Gaceta 32899]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120815-32899/download"
@@ -21,7 +21,7 @@ huella: "721911d6c2687137"
 | Tipo de acto | Decreto |
 | Número | PCM-029-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32899 (2012-08-15)\|La Gaceta 32899]] del 2012-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32899 (2012-08-15) - Reducción del gasto público 2012 +1\|La Gaceta 32899]] del 2012-08-15 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

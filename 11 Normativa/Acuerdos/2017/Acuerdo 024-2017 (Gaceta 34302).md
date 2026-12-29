@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 024-2017"
 emisor: "Presidencia de la República"
 gaceta_numero: 34302
 gaceta_fecha: "2017-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34302 (2017-03-29)|La Gaceta 34302]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34302 (2017-03-29) - Contratos de consultoría en emergencia +7|La Gaceta 34302]]"
 paginas: "A. 18 - 19"
 sumario: "Acuerdo Ejecutivo 024-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170329-34302/download"
@@ -21,7 +21,7 @@ huella: "792c94901e841147"
 | Tipo de acto | Acuerdo |
 | Número | 024-2017 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34302 (2017-03-29)\|La Gaceta 34302]] del 2017-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34302 (2017-03-29) - Contratos de consultoría en emergencia +7\|La Gaceta 34302]] del 2017-03-29 |
 | Páginas | A. 18 - 19 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 024-2017 |
 

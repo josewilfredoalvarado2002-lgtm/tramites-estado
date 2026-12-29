@@ -6,7 +6,7 @@ titulo: "ACUERDO OPCE No. 067-2026"
 emisor: "No consta en la fuente"
 gaceta_numero: 37260
 gaceta_fecha: "2026-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37260 (2026-10-01)|La Gaceta 37260]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37260 (2026-10-01) - Subsidio a gasolina y diésel +4|La Gaceta 37260]]"
 paginas: "A. 12 - 15"
 sumario: "Acuerdo OPCE No. 067-2026 SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261001-37260/download"
@@ -21,7 +21,7 @@ huella: "6665d8dc695464d0"
 | Tipo de acto | Acuerdo |
 | Número | 067-2026 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37260 (2026-10-01)\|La Gaceta 37260]] del 2026-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37260 (2026-10-01) - Subsidio a gasolina y diésel +4\|La Gaceta 37260]] del 2026-10-01 |
 | Páginas | A. 12 - 15 |
 | Según el sumario de La Gaceta | Acuerdo OPCE No. 067-2026 SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
 

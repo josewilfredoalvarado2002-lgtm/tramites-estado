@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 210-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36680
 gaceta_fecha: "2024-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36680 (2024-11-04)|La Gaceta 36680]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36680 (2024-11-04) - Nombramientos y cancelaciones (9)|La Gaceta 36680]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 228-2023,210-2024, 215-2024,216-2024, 218-2024, 219-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241104-36680/download"
@@ -21,7 +21,7 @@ huella: "7fbd7f7dd756fb4b"
 | Tipo de acto | Acuerdo |
 | Número | 210-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36680 (2024-11-04)\|La Gaceta 36680]] del 2024-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36680 (2024-11-04) - Nombramientos y cancelaciones (9)\|La Gaceta 36680]] del 2024-11-04 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 228-2023,210-2024, 215-2024,216-2024, 218-2024, 219-2024 |
 

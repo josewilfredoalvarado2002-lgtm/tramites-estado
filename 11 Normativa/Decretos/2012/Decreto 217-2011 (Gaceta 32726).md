@@ -6,7 +6,7 @@ titulo: "DECRETO No. 217-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32726
 gaceta_fecha: "2012-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32726 (2012-01-20)|La Gaceta 32726]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32726 (2012-01-20) - Reforma Decreto 176-2010, artículo 106 +4|La Gaceta 32726]]"
 paginas: "A. 2 - 3"
 sumario: "217-2011 Decreta: Aprobar la creación de la carrera de Bachillerato Técnico Industrial enMecánica Automotriz, en el Centro de Educación Marco Aurelio Soto, del municipiode San José de Colinas, departamento de Santa Bárbara."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210120-32725/download"
@@ -21,7 +21,7 @@ huella: "35689ac56ba5dd11"
 | Tipo de acto | Decreto |
 | Número | 217-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32726 (2012-01-20)\|La Gaceta 32726]] del 2012-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32726 (2012-01-20) - Reforma Decreto 176-2010, artículo 106 +4\|La Gaceta 32726]] del 2012-01-20 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | 217-2011 Decreta: Aprobar la creación de la carrera de Bachillerato Técnico Industrial enMecánica Automotriz, en el Centro de Educación Marco Aurelio Soto, del municipiode San José de Colinas, departamento de Santa Bárbara. |
 

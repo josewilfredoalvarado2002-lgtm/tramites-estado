@@ -6,7 +6,7 @@ titulo: "DECRETO No. 58-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33507
 gaceta_fecha: "2014-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16)|La Gaceta 33507]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16) - Reforma Presupuesto General 2014 +4|La Gaceta 33507]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Nos.: 58-2014 y 59-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140816-33507/download"
@@ -21,7 +21,7 @@ huella: "34159545fe92417c"
 | Tipo de acto | Decreto |
 | Número | 58-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16)\|La Gaceta 33507]] del 2014-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16) - Reforma Presupuesto General 2014 +4\|La Gaceta 33507]] del 2014-08-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 58-2014 y 59-2014. |
 

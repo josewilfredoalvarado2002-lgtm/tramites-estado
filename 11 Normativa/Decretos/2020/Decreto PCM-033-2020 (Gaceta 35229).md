@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-033-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35229
 gaceta_fecha: "2020-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35229 (2020-04-18)|La Gaceta 35229]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35229 (2020-04-18) - Prórroga de restricción de derechos|La Gaceta 35229]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-033-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200418-35229/download"
@@ -21,7 +21,7 @@ huella: "ac828c05616e0c31"
 | Tipo de acto | Decreto |
 | Número | PCM-033-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35229 (2020-04-18)\|La Gaceta 35229]] del 2020-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35229 (2020-04-18) - Prórroga de restricción de derechos\|La Gaceta 35229]] del 2020-04-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-033-2020 |
 

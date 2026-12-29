@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 109-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36652
 gaceta_fecha: "2024-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36652 (2024-09-28)|La Gaceta 36652]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36652 (2024-09-28) - Sesiones Ordinarias del Congreso Nacional +3|La Gaceta 36652]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo Ministerial No. 109-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240928-36652/download"
@@ -21,7 +21,7 @@ huella: "97a7e23cb392c73c"
 | Tipo de acto | Acuerdo |
 | Número | 109-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36652 (2024-09-28)\|La Gaceta 36652]] del 2024-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36652 (2024-09-28) - Sesiones Ordinarias del Congreso Nacional +3\|La Gaceta 36652]] del 2024-09-28 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 109-2024 |
 

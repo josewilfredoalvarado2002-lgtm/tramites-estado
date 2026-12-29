@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0987-SE-2018"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34931
 gaceta_fecha: "2019-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29)|La Gaceta 34931]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29) - Reglamento Especial de Minería Artesanal +6|La Gaceta 34931]]"
 paginas: "A. 11 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190429-34931/download"
@@ -21,7 +21,7 @@ huella: "982e8a5472828c1e"
 | Tipo de acto | Acuerdo |
 | Número | 0987-SE-2018 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29)\|La Gaceta 34931]] del 2019-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29) - Reglamento Especial de Minería Artesanal +6\|La Gaceta 34931]] del 2019-04-29 |
 | Páginas | A. 11 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

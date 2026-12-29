@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 179-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36856
 gaceta_fecha: "2025-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05)|La Gaceta 36856]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05) - Reforma Ley de Tarjetas de Crédito +5|La Gaceta 36856]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 179-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250605-36856/download"
@@ -21,7 +21,7 @@ huella: "58fdb62bfef5eac3"
 | Tipo de acto | Acuerdo |
 | Número | 179-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05)\|La Gaceta 36856]] del 2025-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05) - Reforma Ley de Tarjetas de Crédito +5\|La Gaceta 36856]] del 2025-06-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 179-2025 |
 

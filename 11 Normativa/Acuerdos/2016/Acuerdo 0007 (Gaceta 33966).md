@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0007"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33966
 gaceta_fecha: "2016-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33966 (2016-02-22)|La Gaceta 33966]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33966 (2016-02-22) - Acuerdo con UNICEF, familiares dependientes +3|La Gaceta 33966]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. 0007"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160222-33966/download"
@@ -21,7 +21,7 @@ huella: "a700ffce66d5ed0b"
 | Tipo de acto | Acuerdo |
 | Número | 0007 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33966 (2016-02-22)\|La Gaceta 33966]] del 2016-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33966 (2016-02-22) - Acuerdo con UNICEF, familiares dependientes +3\|La Gaceta 33966]] del 2016-02-22 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0007 |
 

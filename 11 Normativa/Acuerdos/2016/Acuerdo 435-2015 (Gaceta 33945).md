@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO. 435-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33945
 gaceta_fecha: "2016-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33945 (2016-01-28)|La Gaceta 33945]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33945 (2016-01-28) - Traslados y cambios de personal +7|La Gaceta 33945]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos: 411-2015, 412-2015, 413-2015, 435-2015, 002-2016, 003, 011-2016, y 341."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160128-33945/download"
@@ -21,7 +21,7 @@ huella: "745cfa551450cefb"
 | Tipo de acto | Acuerdo |
 | Número | 435-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33945 (2016-01-28)\|La Gaceta 33945]] del 2016-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33945 (2016-01-28) - Traslados y cambios de personal +7\|La Gaceta 33945]] del 2016-01-28 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos: 411-2015, 412-2015, 413-2015, 435-2015, 002-2016, 003, 011-2016, y 341. |
 

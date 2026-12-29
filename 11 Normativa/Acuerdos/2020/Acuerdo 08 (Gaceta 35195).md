@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 08"
 emisor: "COLEGIO PROFESIONAL SUPERACIÓN MAGISTERIAL HONDUREÑO - COLPROSUMAH"
 gaceta_numero: 35195
 gaceta_fecha: "2020-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35195 (2020-03-09)|La Gaceta 35195]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35195 (2020-03-09) - Reglamento Fondo de Auxilio del COLPROSUMAH +2|La Gaceta 35195]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo número 08; SECRETARÍA DE FINANZAS: Acuerdos Ejecutivos números 193-2020, 196-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200307-35195/download"
@@ -21,7 +21,7 @@ huella: "91576bc6317ba7b2"
 | Tipo de acto | Acuerdo |
 | Número | 08 |
 | Emisor | COLEGIO PROFESIONAL SUPERACIÓN MAGISTERIAL HONDUREÑO - COLPROSUMAH |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35195 (2020-03-09)\|La Gaceta 35195]] del 2020-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35195 (2020-03-09) - Reglamento Fondo de Auxilio del COLPROSUMAH +2\|La Gaceta 35195]] del 2020-03-09 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo número 08; SECRETARÍA DE FINANZAS: Acuerdos Ejecutivos números 193-2020, 196-2020 |
 

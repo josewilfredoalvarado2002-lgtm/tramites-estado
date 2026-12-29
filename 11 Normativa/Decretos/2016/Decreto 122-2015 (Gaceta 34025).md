@@ -6,7 +6,7 @@ titulo: "DECRETO No. 122-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34025
 gaceta_fecha: "2016-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34025 (2016-05-05)|La Gaceta 34025]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34025 (2016-05-05) - Contrato 263-2014 de energía +2|La Gaceta 34025]]"
 paginas: "A. 1 - 60"
 sumario: "Decreto No. 122-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160505-34025/download"
@@ -21,7 +21,7 @@ huella: "0191646d9f39c646"
 | Tipo de acto | Decreto |
 | Número | 122-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34025 (2016-05-05)\|La Gaceta 34025]] del 2016-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34025 (2016-05-05) - Contrato 263-2014 de energía +2\|La Gaceta 34025]] del 2016-05-05 |
 | Páginas | A. 1 - 60 |
 | Según el sumario de La Gaceta | Decreto No. 122-2015 |
 

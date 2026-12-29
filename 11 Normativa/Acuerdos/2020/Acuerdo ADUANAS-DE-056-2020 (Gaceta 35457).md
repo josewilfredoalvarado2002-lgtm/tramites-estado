@@ -6,7 +6,7 @@ titulo: "ACUERDO No. ADUANAS-DE-056-2020"
 emisor: "Administración Aduanera de Honduras ADUANAS"
 gaceta_numero: 35457
 gaceta_fecha: "2020-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35457 (2020-12-12)|La Gaceta 35457]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35457 (2020-12-12) - Asignación mensual, Aduana Tecún Umán +4|La Gaceta 35457]]"
 paginas: "A. 4 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201212-35457/download"
@@ -21,7 +21,7 @@ huella: "d382a85e38486f9a"
 | Tipo de acto | Acuerdo |
 | Número | ADUANAS-DE-056-2020 |
 | Emisor | Administración Aduanera de Honduras ADUANAS |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35457 (2020-12-12)\|La Gaceta 35457]] del 2020-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35457 (2020-12-12) - Asignación mensual, Aduana Tecún Umán +4\|La Gaceta 35457]] del 2020-12-12 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

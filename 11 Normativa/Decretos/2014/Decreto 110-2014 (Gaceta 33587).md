@@ -6,7 +6,7 @@ titulo: "DECRETO No. 110-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33587
 gaceta_fecha: "2014-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33587 (2014-11-21)|La Gaceta 33587]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33587 (2014-11-21) - Reforma Ley del Ministerio Público +4|La Gaceta 33587]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141121-33587/download"
@@ -21,7 +21,7 @@ huella: "7e6fada868841a78"
 | Tipo de acto | Decreto |
 | Número | 110-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33587 (2014-11-21)\|La Gaceta 33587]] del 2014-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33587 (2014-11-21) - Reforma Ley del Ministerio Público +4\|La Gaceta 33587]] del 2014-11-21 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

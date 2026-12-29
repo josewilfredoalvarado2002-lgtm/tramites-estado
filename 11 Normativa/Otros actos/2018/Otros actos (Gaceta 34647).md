@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34647
 gaceta_fecha: "2018-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34647 (2018-05-23)|La Gaceta 34647]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34647 (2018-05-23) - Reglamento de Retribución por Riesgo +2|La Gaceta 34647]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180523-34647/download"
@@ -21,7 +21,7 @@ huella: "085e28dae8d0fd8b"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34647 (2018-05-23)\|La Gaceta 34647]] del 2018-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34647 (2018-05-23) - Reglamento de Retribución por Riesgo +2\|La Gaceta 34647]] del 2018-05-23 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. DE-PRONADERS 000-2026"
 emisor: "PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS)"
 gaceta_numero: 37215
 gaceta_fecha: "2026-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37215 (2026-08-08)|La Gaceta 37215]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37215 (2026-08-08) - Derogación Manual Operativo de PRONADERS|La Gaceta 37215]]"
 paginas: "A. 1 - 28"
 sumario: "Acuerdo No. DE-PRONADERS 000-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260808-37215/download"
@@ -21,7 +21,7 @@ huella: "e6f535f74b8a2ec1"
 | Tipo de acto | Acuerdo |
 | Número | DE-PRONADERS |
 | Emisor | PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37215 (2026-08-08)\|La Gaceta 37215]] del 2026-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37215 (2026-08-08) - Derogación Manual Operativo de PRONADERS\|La Gaceta 37215]] del 2026-08-08 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. DE-PRONADERS 000-2026 |
 

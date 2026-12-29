@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-036-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32959
 gaceta_fecha: "2012-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32959 (2012-10-27)|La Gaceta 32959]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32959 (2012-10-27) - Emergencia en el Sistema Educativo +2|La Gaceta 32959]]"
 paginas: "A. 28 - 32"
 sumario: "Decreto Ejecutivo No. PCM-036-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121027-32959/download"
@@ -21,7 +21,7 @@ huella: "06d6d7e32b70bf09"
 | Tipo de acto | Decreto |
 | Número | PCM-036-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32959 (2012-10-27)\|La Gaceta 32959]] del 2012-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32959 (2012-10-27) - Emergencia en el Sistema Educativo +2\|La Gaceta 32959]] del 2012-10-27 |
 | Páginas | A. 28 - 32 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. PCM-036-2012. |
 

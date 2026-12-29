@@ -6,7 +6,7 @@ titulo: "DECRETO No. 219-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37275
 gaceta_fecha: "2026-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37275 (2026-10-22)|La Gaceta 37275]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37275 (2026-10-22) - Reforma Ley Congreso Nacional Infantil +8|La Gaceta 37275]]"
 paginas: "A. 15 - 16"
 sumario: "Decretos Nos. 216-2026, 219-2026, 220-2026, 221-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261022-37275/download"
@@ -21,7 +21,7 @@ huella: "8bebeece61499c6e"
 | Tipo de acto | Decreto |
 | Número | 219-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37275 (2026-10-22)\|La Gaceta 37275]] del 2026-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37275 (2026-10-22) - Reforma Ley Congreso Nacional Infantil +8\|La Gaceta 37275]] del 2026-10-22 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Decretos Nos. 216-2026, 219-2026, 220-2026, 221-2026 |
 

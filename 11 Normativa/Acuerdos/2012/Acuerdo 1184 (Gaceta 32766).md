@@ -6,7 +6,7 @@ titulo: "ACUERDO No.1184"
 emisor: "Dirección Ejecutiva de Ingresos"
 gaceta_numero: 32766
 gaceta_fecha: "2012-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32766 (2012-03-07)|La Gaceta 32766]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32766 (2012-03-07) - Convenio de Crédito con UniCredit Bank +1|La Gaceta 32766]]"
 paginas: "A. 1 - 23"
 sumario: "Acuerdo No. 1184"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120307-32766/download"
@@ -21,7 +21,7 @@ huella: "0d997565cd2411a1"
 | Tipo de acto | Acuerdo |
 | Número | 1184 |
 | Emisor | Dirección Ejecutiva de Ingresos |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32766 (2012-03-07)\|La Gaceta 32766]] del 2012-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32766 (2012-03-07) - Convenio de Crédito con UniCredit Bank +1\|La Gaceta 32766]] del 2012-03-07 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | Acuerdo No. 1184 |
 

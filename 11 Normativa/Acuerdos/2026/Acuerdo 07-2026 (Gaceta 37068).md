@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE No. 07-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 37068
 gaceta_fecha: "2026-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12)|La Gaceta 37068]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12) - Ley Especial de Emergencia Vial +12|La Gaceta 37068]]"
 paginas: "A. 25 - 30"
 sumario: "Acuerdos Nos. CREE-04-2026, CREE-07-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260212-37068/download"
@@ -21,7 +21,7 @@ huella: "fe8f0a9359f6c0f5"
 | Tipo de acto | Acuerdo |
 | Número | 07-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12)\|La Gaceta 37068]] del 2026-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12) - Ley Especial de Emergencia Vial +12\|La Gaceta 37068]] del 2026-02-12 |
 | Páginas | A. 25 - 30 |
 | Según el sumario de La Gaceta | Acuerdos Nos. CREE-04-2026, CREE-07-2026 |
 

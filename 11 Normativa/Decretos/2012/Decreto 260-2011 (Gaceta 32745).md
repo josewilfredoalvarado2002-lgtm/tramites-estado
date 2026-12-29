@@ -6,7 +6,7 @@ titulo: "DECRETO No. 260-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32745
 gaceta_fecha: "2012-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32745 (2012-02-11)|La Gaceta 32745]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32745 (2012-02-11) - Amnistía para deudas con el Estado +7|La Gaceta 32745]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 260-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120211-32746/download"
@@ -21,7 +21,7 @@ huella: "55673acdbc33830e"
 | Tipo de acto | Decreto |
 | Número | 260-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32745 (2012-02-11)\|La Gaceta 32745]] del 2012-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32745 (2012-02-11) - Amnistía para deudas con el Estado +7\|La Gaceta 32745]] del 2012-02-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 260-2011. |
 

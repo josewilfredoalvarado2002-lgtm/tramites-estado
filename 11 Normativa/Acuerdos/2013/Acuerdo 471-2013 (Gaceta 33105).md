@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 471-2013"
 emisor: "Secretaría de Estado Salud"
 gaceta_numero: 33105
 gaceta_fecha: "2013-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33105 (2013-04-22)|La Gaceta 33105]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33105 (2013-04-22) - Ampliación de plazo Comisión Interventora +7|La Gaceta 33105]]"
 paginas: "A. 12"
 sumario: "Acuerdos Nos. 471-2013, 472-2013, 473-2013, 0451-2013 y 4228."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130422-33105/download"
@@ -21,7 +21,7 @@ huella: "540b50119afa42ab"
 | Tipo de acto | Acuerdo |
 | Número | 471-2013 |
 | Emisor | Secretaría de Estado Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33105 (2013-04-22)\|La Gaceta 33105]] del 2013-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33105 (2013-04-22) - Ampliación de plazo Comisión Interventora +7\|La Gaceta 33105]] del 2013-04-22 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 471-2013, 472-2013, 473-2013, 0451-2013 y 4228. |
 

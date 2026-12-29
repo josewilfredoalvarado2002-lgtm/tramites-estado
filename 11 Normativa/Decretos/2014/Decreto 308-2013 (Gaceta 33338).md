@@ -6,7 +6,7 @@ titulo: "DECRETO No. 308-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33338
 gaceta_fecha: "2014-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33338 (2014-01-25)|La Gaceta 33338]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33338 (2014-01-25) - Reconocimiento a empleadas del Congreso +3|La Gaceta 33338]]"
 paginas: "A. 2"
 sumario: "Decretos Nos.: 294-2013 y 308-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140125-33338/download"
@@ -21,7 +21,7 @@ huella: "8bd26bf676b71a4b"
 | Tipo de acto | Decreto |
 | Número | 308-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33338 (2014-01-25)\|La Gaceta 33338]] del 2014-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33338 (2014-01-25) - Reconocimiento a empleadas del Congreso +3\|La Gaceta 33338]] del 2014-01-25 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 294-2013 y 308-2013. |
 

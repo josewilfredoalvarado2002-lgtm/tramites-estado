@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 04-2018"
 emisor: "Poder Judicial Acuerdo de aprobación del Reglamento de la Supervisión General del Poder Judicial"
 gaceta_numero: 34845
 gaceta_fecha: "2019-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34845 (2019-01-15)|La Gaceta 34845]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34845 (2019-01-15) - Interpretación de la Amnistía Vehicular +5|La Gaceta 34845]]"
 paginas: "A. 7 - 21"
 sumario: "Acuerdo No. 04-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190115-34845/download"
@@ -21,7 +21,7 @@ huella: "c0ca8909c5061f57"
 | Tipo de acto | Acuerdo |
 | Número | 04-2018 |
 | Emisor | Poder Judicial Acuerdo de aprobación del Reglamento de la Supervisión General del Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34845 (2019-01-15)\|La Gaceta 34845]] del 2019-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34845 (2019-01-15) - Interpretación de la Amnistía Vehicular +5\|La Gaceta 34845]] del 2019-01-15 |
 | Páginas | A. 7 - 21 |
 | Según el sumario de La Gaceta | Acuerdo No. 04-2018 |
 

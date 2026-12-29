@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 03-2018"
 emisor: "CORTE SUPREMA DE JUSTICIA"
 gaceta_numero: 34805
 gaceta_fecha: "2018-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34805 (2018-11-27)|La Gaceta 34805]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34805 (2018-11-27) - Gastos de representación 2018 +2|La Gaceta 34805]]"
 paginas: "A. 3 - 32"
 sumario: "Acuerdo No. 03-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181127-347805/download"
@@ -21,7 +21,7 @@ huella: "8b5b16cdbe222b22"
 | Tipo de acto | Acuerdo |
 | Número | 03-2018 |
 | Emisor | CORTE SUPREMA DE JUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34805 (2018-11-27)\|La Gaceta 34805]] del 2018-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34805 (2018-11-27) - Gastos de representación 2018 +2\|La Gaceta 34805]] del 2018-11-27 |
 | Páginas | A. 3 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. 03-2018 |
 

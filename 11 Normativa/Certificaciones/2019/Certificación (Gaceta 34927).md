@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34927
 gaceta_fecha: "2019-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34927 (2019-04-24)|La Gaceta 34927]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34927 (2019-04-24) - Personalidad agua Sisiguara, La Paz|La Gaceta 34927]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190424-34927/download"
@@ -21,7 +21,7 @@ huella: "b10c3fc009093854"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34927 (2019-04-24)\|La Gaceta 34927]] del 2019-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34927 (2019-04-24) - Personalidad agua Sisiguara, La Paz\|La Gaceta 34927]] del 2019-04-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

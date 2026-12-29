@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Comisión Nacional de Bancos y Seguros"
 gaceta_numero: 33556
 gaceta_fecha: "2014-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33556 (2014-10-15)|La Gaceta 33556]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33556 (2014-10-15) - Reforma Reglamento de Inversión de Pensiones +2|La Gaceta 33556]]"
 paginas: "A. 5 - 16"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141015-33556/download"
@@ -21,7 +21,7 @@ huella: "1f514338a22348eb"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Comisión Nacional de Bancos y Seguros |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33556 (2014-10-15)\|La Gaceta 33556]] del 2014-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33556 (2014-10-15) - Reforma Reglamento de Inversión de Pensiones +2\|La Gaceta 33556]] del 2014-10-15 |
 | Páginas | A. 5 - 16 |
 | Según el sumario de La Gaceta | Certificación |
 

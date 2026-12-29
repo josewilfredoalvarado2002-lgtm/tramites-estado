@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33064
 gaceta_fecha: "2013-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33064 (2013-03-01)|La Gaceta 33064]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33064 (2013-03-01) - Personalidad jurídica agua El Diamante|La Gaceta 33064]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130301-33064/download"
@@ -21,7 +21,7 @@ huella: "b309316de83ed108"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33064 (2013-03-01)\|La Gaceta 33064]] del 2013-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33064 (2013-03-01) - Personalidad jurídica agua El Diamante\|La Gaceta 33064]] del 2013-03-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

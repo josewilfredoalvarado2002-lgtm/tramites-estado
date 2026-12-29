@@ -6,7 +6,7 @@ titulo: "DECRETO No. 42-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36314
 gaceta_fecha: "2023-08-22"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36314 (2023-08-22)|La Gaceta 36314]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36314 (2023-08-22) - Supervisión de Túnel San Juan Bosco|La Gaceta 36314]]"
 paginas: "A. 1 - 24"
 sumario: "Decreto No. 42-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230822-36314/download"
@@ -21,7 +21,7 @@ huella: "5d3e80cf3cc558fb"
 | Tipo de acto | Decreto |
 | Número | 42-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36314 (2023-08-22)\|La Gaceta 36314]] del 2023-08-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36314 (2023-08-22) - Supervisión de Túnel San Juan Bosco\|La Gaceta 36314]] del 2023-08-22 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Decreto No. 42-2023 |
 

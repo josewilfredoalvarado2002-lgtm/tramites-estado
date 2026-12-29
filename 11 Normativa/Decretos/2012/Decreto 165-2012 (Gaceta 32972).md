@@ -6,7 +6,7 @@ titulo: "DECRETO No. 165-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32972
 gaceta_fecha: "2012-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32972 (2012-11-12)|La Gaceta 32972]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32972 (2012-11-12) - Reglamento de Escrutinio Primarias +1|La Gaceta 32972]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto No. 165-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121112-32972/download"
@@ -21,7 +21,7 @@ huella: "e20756de1dae9b67"
 | Tipo de acto | Decreto |
 | Número | 165-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32972 (2012-11-12)\|La Gaceta 32972]] del 2012-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32972 (2012-11-12) - Reglamento de Escrutinio Primarias +1\|La Gaceta 32972]] del 2012-11-12 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 165-2012. |
 

@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35272
 gaceta_fecha: "2020-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35272 (2020-06-03)|La Gaceta 35272]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35272 (2020-06-03) - Interpretación Ley del Impuesto sobre Ventas +1|La Gaceta 35272]]"
 paginas: "A. 1 - 23"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200603-35272/download"
@@ -21,7 +21,7 @@ huella: "b9f61090ad77ecc4"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35272 (2020-06-03)\|La Gaceta 35272]] del 2020-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35272 (2020-06-03) - Interpretación Ley del Impuesto sobre Ventas +1\|La Gaceta 35272]] del 2020-06-03 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

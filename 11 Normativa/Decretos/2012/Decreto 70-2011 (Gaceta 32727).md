@@ -6,7 +6,7 @@ titulo: "DECRETO No. 70-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32727
 gaceta_fecha: "2012-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32727 (2012-01-21)|La Gaceta 32727]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32727 (2012-01-21) - Contrato carretera Tegucigalpa-Catacamas +2|La Gaceta 32727]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 70-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210121-32726/download"
@@ -21,7 +21,7 @@ huella: "6adc4acfa3733d52"
 | Tipo de acto | Decreto |
 | Número | 70-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32727 (2012-01-21)\|La Gaceta 32727]] del 2012-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32727 (2012-01-21) - Contrato carretera Tegucigalpa-Catacamas +2\|La Gaceta 32727]] del 2012-01-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 70-2011. |
 

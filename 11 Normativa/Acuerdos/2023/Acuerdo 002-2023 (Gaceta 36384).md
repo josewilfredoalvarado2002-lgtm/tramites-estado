@@ -6,7 +6,7 @@ titulo: "ACUERDO SETUR No. 002-2023"
 emisor: "Secretaría de Estado en el Despacho de Turismo"
 gaceta_numero: 36384
 gaceta_fecha: "2023-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36384 (2023-11-15)|La Gaceta 36384]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36384 (2023-11-15) - Tasas por servicios de firma electrónica +2|La Gaceta 36384]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo SETUR No. 001-2023, SETUR No. 002-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231115-36384/download"
@@ -21,7 +21,7 @@ huella: "a8a72dcd7b8711bf"
 | Tipo de acto | Acuerdo |
 | Número | 002-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36384 (2023-11-15)\|La Gaceta 36384]] del 2023-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36384 (2023-11-15) - Tasas por servicios de firma electrónica +2\|La Gaceta 36384]] del 2023-11-15 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo SETUR No. 001-2023, SETUR No. 002-2023 |
 

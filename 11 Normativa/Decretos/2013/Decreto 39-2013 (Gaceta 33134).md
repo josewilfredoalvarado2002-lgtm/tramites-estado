@@ -6,7 +6,7 @@ titulo: "DECRETO No. 39-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33134
 gaceta_fecha: "2013-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33134 (2013-05-27)|La Gaceta 33134]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33134 (2013-05-27) - Convenio UNIDROIT Bienes Culturales Robados|La Gaceta 33134]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130527-33134/download"
@@ -21,7 +21,7 @@ huella: "6d01e784d27d2b0a"
 | Tipo de acto | Decreto |
 | Número | 39-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33134 (2013-05-27)\|La Gaceta 33134]] del 2013-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33134 (2013-05-27) - Convenio UNIDROIT Bienes Culturales Robados\|La Gaceta 33134]] del 2013-05-27 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

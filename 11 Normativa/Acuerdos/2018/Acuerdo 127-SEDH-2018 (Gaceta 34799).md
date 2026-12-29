@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 127-SEDH-2018"
 emisor: "Secretaría de Derechos Humanos"
 gaceta_numero: 34799
 gaceta_fecha: "2018-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20)|La Gaceta 34799]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20) - Reforma Ley Orgánica de la UNAH +4|La Gaceta 34799]]"
 paginas: "A. 25 - 26"
 sumario: "Acuerdo número 127-SEDH-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181120-34799/download"
@@ -21,7 +21,7 @@ huella: "eb88c6f7eb101b78"
 | Tipo de acto | Acuerdo |
 | Número | 127-SEDH-2018 |
 | Emisor | Secretaría de Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20)\|La Gaceta 34799]] del 2018-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20) - Reforma Ley Orgánica de la UNAH +4\|La Gaceta 34799]] del 2018-11-20 |
 | Páginas | A. 25 - 26 |
 | Según el sumario de La Gaceta | Acuerdo número 127-SEDH-2018 |
 

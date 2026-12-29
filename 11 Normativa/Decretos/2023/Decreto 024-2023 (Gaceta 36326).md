@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO No.024-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36326
 gaceta_fecha: "2023-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36326 (2023-09-05)|La Gaceta 36326]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36326 (2023-09-05) - Reforma normativa del Mercado de Divisas +4|La Gaceta 36326]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos. 024-2023, 169-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230905-36326/download"
@@ -21,7 +21,7 @@ huella: "ebb32a1a3c7233d1"
 | Tipo de acto | Decreto |
 | Número | 024-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36326 (2023-09-05)\|La Gaceta 36326]] del 2023-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36326 (2023-09-05) - Reforma normativa del Mercado de Divisas +4\|La Gaceta 36326]] del 2023-09-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 024-2023, 169-2023 |
 

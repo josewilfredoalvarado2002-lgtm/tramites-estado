@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DGMM/010-2022"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 36023
 gaceta_fecha: "2022-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36023 (2022-09-08)|La Gaceta 36023]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36023 (2022-09-08) - Reforma Reglamento Centros de Formación +5|La Gaceta 36023]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. DGMM/010-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220908-36023/download"
@@ -21,7 +21,7 @@ huella: "9cc6fe90f75b3090"
 | Tipo de acto | Acuerdo |
 | Número | DGMM/010-2022 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36023 (2022-09-08)\|La Gaceta 36023]] del 2022-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36023 (2022-09-08) - Reforma Reglamento Centros de Formación +5\|La Gaceta 36023]] del 2022-09-08 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. DGMM/010-2022 |
 

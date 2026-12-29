@@ -6,7 +6,7 @@ titulo: "DECRETO No. 96-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34545
 gaceta_fecha: "2018-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34545 (2018-01-18)|La Gaceta 34545]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34545 (2018-01-18) - Reforma Código Procesal Penal, artículo 57 +1|La Gaceta 34545]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 96-2017, 102-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180118-34545/download"
@@ -21,7 +21,7 @@ huella: "7b8802832b1a0b41"
 | Tipo de acto | Decreto |
 | Número | 96-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34545 (2018-01-18)\|La Gaceta 34545]] del 2018-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34545 (2018-01-18) - Reforma Código Procesal Penal, artículo 57 +1\|La Gaceta 34545]] del 2018-01-18 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 96-2017, 102-2017 |
 

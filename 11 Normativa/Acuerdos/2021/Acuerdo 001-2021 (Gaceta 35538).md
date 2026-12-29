@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2021"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 35538
 gaceta_fecha: "2021-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35538 (2021-03-08)|La Gaceta 35538]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35538 (2021-03-08) - Periodo de pesca|La Gaceta 35538]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 001-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210308-35538/download"
@@ -21,7 +21,7 @@ huella: "3b94678a730b2764"
 | Tipo de acto | Acuerdo |
 | Número | 001-2021 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35538 (2021-03-08)\|La Gaceta 35538]] del 2021-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35538 (2021-03-08) - Periodo de pesca\|La Gaceta 35538]] del 2021-03-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2021 |
 

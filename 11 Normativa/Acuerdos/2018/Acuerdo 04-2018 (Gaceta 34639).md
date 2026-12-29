@@ -6,7 +6,7 @@ titulo: "ACUERDO No.04/2018.- Sesión No.3726 del 3 de mayo"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 34639
 gaceta_fecha: "2018-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34639 (2018-05-14)|La Gaceta 34639]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34639 (2018-05-14) - Reglamento Inversiones de Aseguradoras +2|La Gaceta 34639]]"
 paginas: "A. 1 - 11"
 sumario: "Acuerdo No. 04/2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180514-34639/download"
@@ -21,7 +21,7 @@ huella: "dd2300b5432470c4"
 | Tipo de acto | Acuerdo |
 | Número | 04/2018 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34639 (2018-05-14)\|La Gaceta 34639]] del 2018-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34639 (2018-05-14) - Reglamento Inversiones de Aseguradoras +2\|La Gaceta 34639]] del 2018-05-14 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 04/2018 |
 

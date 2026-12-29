@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN DE ACUERDO No. SOJD-IHSS-074-XII"
 emisor: "INSTITUTO HONDUREÑO DE SEGURIDAD SOCIAL"
 gaceta_numero: 36373
 gaceta_fecha: "2023-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36373 (2023-11-02)|La Gaceta 36373]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36373 (2023-11-02) - Derogación de protocolos del IHSS|La Gaceta 36373]]"
 paginas: "A. 1 - 100"
 sumario: "Certificación de Acuerdo No. SOJD-IHSS-074-XII"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231102-36373/download"
@@ -21,7 +21,7 @@ huella: "f8a89b5db3fbca92"
 | Tipo de acto | Certificación |
 | Número | SOJD-IHSS-074-XII |
 | Emisor | INSTITUTO HONDUREÑO DE SEGURIDAD SOCIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36373 (2023-11-02)\|La Gaceta 36373]] del 2023-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36373 (2023-11-02) - Derogación de protocolos del IHSS\|La Gaceta 36373]] del 2023-11-02 |
 | Páginas | A. 1 - 100 |
 | Según el sumario de La Gaceta | Certificación de Acuerdo No. SOJD-IHSS-074-XII |
 

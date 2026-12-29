@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 253-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36442
 gaceta_fecha: "2024-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36442 (2024-01-24)|La Gaceta 36442]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36442 (2024-01-24) - Ascensos en el Cuerpo de Bomberos +14|La Gaceta 36442]]"
 paginas: "A. 9"
 sumario: "Acuerdos Ejecutivos Nos. 253-2023, 02-2024, 04-2024, 05-2024, 07-2024, 08-2024, 16-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240124-36442/download"
@@ -21,7 +21,7 @@ huella: "6c171044d19fa026"
 | Tipo de acto | Acuerdo |
 | Número | 253-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36442 (2024-01-24)\|La Gaceta 36442]] del 2024-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36442 (2024-01-24) - Ascensos en el Cuerpo de Bomberos +14\|La Gaceta 36442]] del 2024-01-24 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 253-2023, 02-2024, 04-2024, 05-2024, 07-2024, 08-2024, 16-2024 |
 

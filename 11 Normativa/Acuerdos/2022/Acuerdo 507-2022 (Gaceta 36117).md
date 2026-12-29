@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 507-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 36117
 gaceta_fecha: "2022-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36117 (2022-12-31)|La Gaceta 36117]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36117 (2022-12-31) - Cancelación de Asistente de Comunicaciones +2|La Gaceta 36117]]"
 paginas: "A. 1"
 sumario: "Acuerdo Número 507-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221231-36117/download"
@@ -21,7 +21,7 @@ huella: "a810b63bea1e9f57"
 | Tipo de acto | Acuerdo |
 | Número | 507-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36117 (2022-12-31)\|La Gaceta 36117]] del 2022-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36117 (2022-12-31) - Cancelación de Asistente de Comunicaciones +2\|La Gaceta 36117]] del 2022-12-31 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Número 507-2022 |
 

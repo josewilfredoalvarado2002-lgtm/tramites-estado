@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DNII-RH-002-2019"
 emisor: "CONSEJO NACIONAL DE DEFENSA Y SEGURIDAD DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA"
 gaceta_numero: 35130
 gaceta_fecha: "2019-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35130 (2019-12-21)|La Gaceta 35130]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35130 (2019-12-21) - Estatuto de miembros de la DNII|La Gaceta 35130]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo No. DNII-RH-002-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191221-35130/download"
@@ -21,7 +21,7 @@ huella: "341db51d9c59e0f8"
 | Tipo de acto | Acuerdo |
 | Número | DNII-RH-002-2019 |
 | Emisor | CONSEJO NACIONAL DE DEFENSA Y SEGURIDAD DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35130 (2019-12-21)\|La Gaceta 35130]] del 2019-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35130 (2019-12-21) - Estatuto de miembros de la DNII\|La Gaceta 35130]] del 2019-12-21 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. DNII-RH-002-2019 |
 

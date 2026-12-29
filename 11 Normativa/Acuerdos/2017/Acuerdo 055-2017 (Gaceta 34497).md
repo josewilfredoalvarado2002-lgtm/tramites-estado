@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 055-2017"
 emisor: "Presidencia"
 gaceta_numero: 34497
 gaceta_fecha: "2017-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21)|La Gaceta 34497]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21) - Reforma Acuerdo Ejecutivo 052-2016 +3|La Gaceta 34497]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 639-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo No. 055-2017 SECRETARÍA DE TRABAJO Y SEGURIDAD SOCIAL: Certificación del Acuerdo No. STSS-159-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-075-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171021-34497/download"
@@ -21,7 +21,7 @@ huella: "6c77266ca2b892f6"
 | Tipo de acto | Acuerdo |
 | Número | 055-2017 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21)\|La Gaceta 34497]] del 2017-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21) - Reforma Acuerdo Ejecutivo 052-2016 +3\|La Gaceta 34497]] del 2017-11-21 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 639-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo No. 055-2017 SECRETARÍA DE TRABAJO Y SEGURIDAD SOCIAL: Certificación del Acuerdo No. STSS-159-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-075-2017 |
 

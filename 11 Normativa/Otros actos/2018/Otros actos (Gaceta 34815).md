@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34815
 gaceta_fecha: "2018-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08)|La Gaceta 34815]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08) - Reglamento de Trazabilidad Agropecuaria +2|La Gaceta 34815]]"
 paginas: "A. 1 - 23"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181208-34815/download"
@@ -21,7 +21,7 @@ huella: "47ef8a134bfde8fa"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08)\|La Gaceta 34815]] del 2018-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08) - Reglamento de Trazabilidad Agropecuaria +2\|La Gaceta 34815]] del 2018-12-08 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

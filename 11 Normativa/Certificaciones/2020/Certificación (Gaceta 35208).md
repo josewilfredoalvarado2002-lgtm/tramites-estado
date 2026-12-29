@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 35208
 gaceta_fecha: "2020-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35208 (2020-03-24)|La Gaceta 35208]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35208 (2020-03-24) - Personalidad agua La Cañada, Danlí|La Gaceta 35208]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200324-35208/download"
@@ -21,7 +21,7 @@ huella: "83909e69006b6e37"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35208 (2020-03-24)\|La Gaceta 35208]] del 2020-03-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35208 (2020-03-24) - Personalidad agua La Cañada, Danlí\|La Gaceta 35208]] del 2020-03-24 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

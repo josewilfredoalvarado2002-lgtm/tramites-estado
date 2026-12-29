@@ -6,7 +6,7 @@ titulo: "DECRETO No. 127-2020"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35404
 gaceta_fecha: "2020-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35404 (2020-10-19)|La Gaceta 35404]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35404 (2020-10-19) - Tratado de Prohibición de Armas Nucleares|La Gaceta 35404]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto No. 127-2020; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo 0316"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201019-35404/download"
@@ -21,7 +21,7 @@ huella: "6b9897545c4450cf"
 | Tipo de acto | Decreto |
 | Número | 127-2020 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35404 (2020-10-19)\|La Gaceta 35404]] del 2020-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35404 (2020-10-19) - Tratado de Prohibición de Armas Nucleares\|La Gaceta 35404]] del 2020-10-19 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 127-2020; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo 0316 |
 

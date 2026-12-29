@@ -6,7 +6,7 @@ titulo: "DECRETO No. 14-2018"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34640
 gaceta_fecha: "2018-05-15"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34640 (2018-05-15)|La Gaceta 34640]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34640 (2018-05-15) - Convención sobre Accidente Nuclear|La Gaceta 34640]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto No. 14-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180515-34640/download"
@@ -21,7 +21,7 @@ huella: "8de9067c18f692f0"
 | Tipo de acto | Decreto |
 | Número | 14-2018 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34640 (2018-05-15)\|La Gaceta 34640]] del 2018-05-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34640 (2018-05-15) - Convención sobre Accidente Nuclear\|La Gaceta 34640]] del 2018-05-15 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 14-2018 |
 

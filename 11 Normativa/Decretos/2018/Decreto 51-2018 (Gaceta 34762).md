@@ -6,7 +6,7 @@ titulo: "DECRETO No. 51-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34762
 gaceta_fecha: "2018-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34762 (2018-10-06)|La Gaceta 34762]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34762 (2018-10-06) - Amnistía Tributaria y Aduanera +3|La Gaceta 34762]]"
 paginas: "A. 5 - 16"
 sumario: "Acuerdos Ministeriales Nos. 106-2018, 107-2018 y 108-2018.PODER LEGISLATIVO: Decreto No. 51-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181006-34762/download"
@@ -21,7 +21,7 @@ huella: "c14accbd4975a01f"
 | Tipo de acto | Decreto |
 | Número | 51-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34762 (2018-10-06)\|La Gaceta 34762]] del 2018-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34762 (2018-10-06) - Amnistía Tributaria y Aduanera +3\|La Gaceta 34762]] del 2018-10-06 |
 | Páginas | A. 5 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 106-2018, 107-2018 y 108-2018.PODER LEGISLATIVO: Decreto No. 51-2018 |
 

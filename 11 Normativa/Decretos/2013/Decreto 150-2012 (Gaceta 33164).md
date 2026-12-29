@@ -6,7 +6,7 @@ titulo: "DECRETO No. 150-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33164
 gaceta_fecha: "2013-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33164 (2013-07-01)|La Gaceta 33164]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33164 (2013-07-01) - Diputada Emérita +3|La Gaceta 33164]]"
 paginas: "A. 82 - 83"
 sumario: "Decreto No. 150-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130701-33164/download"
@@ -21,7 +21,7 @@ huella: "6164c93cb3159513"
 | Tipo de acto | Decreto |
 | Número | 150-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33164 (2013-07-01)\|La Gaceta 33164]] del 2013-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33164 (2013-07-01) - Diputada Emérita +3\|La Gaceta 33164]] del 2013-07-01 |
 | Páginas | A. 82 - 83 |
 | Según el sumario de La Gaceta | Decreto No. 150-2012. |
 

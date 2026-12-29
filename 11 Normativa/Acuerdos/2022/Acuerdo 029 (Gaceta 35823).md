@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación, Acuerdo No. 029"
 emisor: "ALCALDIA MUNICIPAL DEL DISTRITO CENTRAL"
 gaceta_numero: 35823
 gaceta_fecha: "2022-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35823 (2022-01-15)|La Gaceta 35823]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35823 (2022-01-15) - Reforma Plan de Arbitrios 2020|La Gaceta 35823]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Acuerdo No. 029"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220114-35823/download"
@@ -21,7 +21,7 @@ huella: "1fa539ee9b9938d8"
 | Tipo de acto | Acuerdo |
 | Número | 029 |
 | Emisor | ALCALDIA MUNICIPAL DEL DISTRITO CENTRAL |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35823 (2022-01-15)\|La Gaceta 35823]] del 2022-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35823 (2022-01-15) - Reforma Plan de Arbitrios 2020\|La Gaceta 35823]] del 2022-01-15 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. 029 |
 

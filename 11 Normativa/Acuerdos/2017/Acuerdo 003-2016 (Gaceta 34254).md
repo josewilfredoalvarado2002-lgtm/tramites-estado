@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 003-2016"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 34254
 gaceta_fecha: "2017-02-01"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34254 (2017-02-01)|La Gaceta 34254]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34254 (2017-02-01) - Suma máxima asegurada FOSEDE 2017 +1|La Gaceta 34254]]"
 paginas: "A. 1"
 sumario: "Servicio Nacional de Sanidad e Inocuidad AgroalimentariaAcuerdo Número 003-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170201-34254/download"
@@ -21,7 +21,7 @@ huella: "4e6b1b56175e9fc6"
 | Tipo de acto | Acuerdo |
 | Número | 003-2016 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34254 (2017-02-01)\|La Gaceta 34254]] del 2017-02-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34254 (2017-02-01) - Suma máxima asegurada FOSEDE 2017 +1\|La Gaceta 34254]] del 2017-02-01 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Servicio Nacional de Sanidad e Inocuidad AgroalimentariaAcuerdo Número 003-2016 |
 

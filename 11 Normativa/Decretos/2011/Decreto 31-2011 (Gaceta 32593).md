@@ -6,7 +6,7 @@ titulo: "DECRETO No. 31-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32593
 gaceta_fecha: "2011-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32593 (2011-08-13)|La Gaceta 32593]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32593 (2011-08-13) - Contrato supervisión CA-5 Norte, Comayagua +1|La Gaceta 32593]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto No. 31-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110813-32593/download"
@@ -21,7 +21,7 @@ huella: "7ab4e1a0defc04f2"
 | Tipo de acto | Decreto |
 | Número | 31-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32593 (2011-08-13)\|La Gaceta 32593]] del 2011-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32593 (2011-08-13) - Contrato supervisión CA-5 Norte, Comayagua +1\|La Gaceta 32593]] del 2011-08-13 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 31-2011. |
 

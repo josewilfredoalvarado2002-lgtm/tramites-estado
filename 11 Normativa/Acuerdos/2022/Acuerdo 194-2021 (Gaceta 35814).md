@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 194-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35814
 gaceta_fecha: "2022-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35814 (2022-01-05)|La Gaceta 35814]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35814 (2022-01-05) - Reforma Manual para la Transparencia +3|La Gaceta 35814]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos. 192-2021, 193-2021, 194-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220105-35814/download"
@@ -21,7 +21,7 @@ huella: "2da80e67e0a3a172"
 | Tipo de acto | Acuerdo |
 | Número | 194-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35814 (2022-01-05)\|La Gaceta 35814]] del 2022-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35814 (2022-01-05) - Reforma Manual para la Transparencia +3\|La Gaceta 35814]] del 2022-01-05 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 192-2021, 193-2021, 194-2021 |
 

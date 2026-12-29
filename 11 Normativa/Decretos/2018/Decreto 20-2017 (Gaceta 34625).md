@@ -6,7 +6,7 @@ titulo: "DECRETO No. 20-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34625
 gaceta_fecha: "2018-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34625 (2018-04-26)|La Gaceta 34625]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34625 (2018-04-26) - Reforma Código Procesal Penal, artículo 184 +1|La Gaceta 34625]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 20-2017; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo número 022-SEDIS-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180426-34625/download"
@@ -21,7 +21,7 @@ huella: "62d45bf60082062a"
 | Tipo de acto | Decreto |
 | Número | 20-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34625 (2018-04-26)\|La Gaceta 34625]] del 2018-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34625 (2018-04-26) - Reforma Código Procesal Penal, artículo 184 +1\|La Gaceta 34625]] del 2018-04-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 20-2017; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo número 022-SEDIS-2018 |
 

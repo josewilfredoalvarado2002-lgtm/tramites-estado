@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0877"
 emisor: "No consta en la fuente"
 gaceta_numero: 32880
 gaceta_fecha: "2012-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32880 (2012-07-24)|La Gaceta 32880]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32880 (2012-07-24) - Normas de descanso de la Gente de Mar +2|La Gaceta 32880]]"
 paginas: "A. 4 - 6"
 sumario: "SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA “SOPTRAVI”Acuerdo No. 0877"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120724-32880/download"
@@ -21,7 +21,7 @@ huella: "86b9e3b157107b1b"
 | Tipo de acto | Acuerdo |
 | Número | 0877 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32880 (2012-07-24)\|La Gaceta 32880]] del 2012-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32880 (2012-07-24) - Normas de descanso de la Gente de Mar +2\|La Gaceta 32880]] del 2012-07-24 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA “SOPTRAVI”Acuerdo No. 0877 |
 

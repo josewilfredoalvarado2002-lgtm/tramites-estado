@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-054-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32609
 gaceta_fecha: "2011-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32609 (2011-09-01)|La Gaceta 32609]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32609 (2011-09-01) - Reforma de decreto ejecutivo del ICF +2|La Gaceta 32609]]"
 paginas: "A. 9 - 12"
 sumario: "Decretos Nos. PCM-052-2011, PCM-053-2011 y PCM-054-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110901-32609/download"
@@ -21,7 +21,7 @@ huella: "5df5a803d68a8d12"
 | Tipo de acto | Decreto |
 | Número | PCM-054-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32609 (2011-09-01)\|La Gaceta 32609]] del 2011-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32609 (2011-09-01) - Reforma de decreto ejecutivo del ICF +2\|La Gaceta 32609]] del 2011-09-01 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos. PCM-052-2011, PCM-053-2011 y PCM-054-2011. |
 

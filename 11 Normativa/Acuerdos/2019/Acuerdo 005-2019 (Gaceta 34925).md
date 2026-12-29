@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 005-2019"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34925
 gaceta_fecha: "2019-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34925 (2019-04-22)|La Gaceta 34925]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34925 (2019-04-22) - Sellos en obras intervenidas por la Alcaldía +1|La Gaceta 34925]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo número 005-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190422-34925/download"
@@ -21,7 +21,7 @@ huella: "e8c736e07c46eb55"
 | Tipo de acto | Acuerdo |
 | Número | 005-2019 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34925 (2019-04-22)\|La Gaceta 34925]] del 2019-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34925 (2019-04-22) - Sellos en obras intervenidas por la Alcaldía +1\|La Gaceta 34925]] del 2019-04-22 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo número 005-2019 |
 

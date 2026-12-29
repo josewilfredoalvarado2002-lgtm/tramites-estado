@@ -6,7 +6,7 @@ titulo: "DECRETO No. 74-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34160
 gaceta_fecha: "2016-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34160 (2016-10-13)|La Gaceta 34160]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34160 (2016-10-13) - Contrato de energía Río Petacón +1|La Gaceta 34160]]"
 paginas: "A. 11 - 16"
 sumario: "Decretos Nos.: 73-2016 y 74-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161013-34160/download"
@@ -21,7 +21,7 @@ huella: "94ea1a34aa63f61f"
 | Tipo de acto | Decreto |
 | Número | 74-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34160 (2016-10-13)\|La Gaceta 34160]] del 2016-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34160 (2016-10-13) - Contrato de energía Río Petacón +1\|La Gaceta 34160]] del 2016-10-13 |
 | Páginas | A. 11 - 16 |
 | Según el sumario de La Gaceta | Decretos Nos.: 73-2016 y 74-2016. |
 

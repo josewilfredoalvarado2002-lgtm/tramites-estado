@@ -6,7 +6,7 @@ titulo: "DECRETO No. 77-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34208
 gaceta_fecha: "2016-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34208 (2016-12-09)|La Gaceta 34208]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34208 (2016-12-09) - Reglamento Fortificación de Azúcar +3|La Gaceta 34208]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 77-2015; SECRETARÍA DE FINANZAS: Acuerdos Números 492 y 493; SECRETARÍA DE COORDINACIÓN GENERAL DE GOBIERNO: Acuerdo Ejecutivo No. 106-SEDIS-2016; SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD: Acuerdo No. 4667; SECRETARÍA DE ESTADO EN LOS DE DESPACHOS DE AGRICULTURAY GANADERÍA: Acuerdo No. A-998-16"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161209-34208/download"
@@ -21,7 +21,7 @@ huella: "13904a8ebf15f18a"
 | Tipo de acto | Decreto |
 | Número | 77-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34208 (2016-12-09)\|La Gaceta 34208]] del 2016-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34208 (2016-12-09) - Reglamento Fortificación de Azúcar +3\|La Gaceta 34208]] del 2016-12-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 77-2015; SECRETARÍA DE FINANZAS: Acuerdos Números 492 y 493; SECRETARÍA DE COORDINACIÓN GENERAL DE GOBIERNO: Acuerdo Ejecutivo No. 106-SEDIS-2016; SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD: Acuerdo No. 4667; SECRETARÍA DE ESTADO EN LOS DE DESPACHOS DE AGRICULTURAY GANADERÍA: Acuerdo No. A-998-16 |
 

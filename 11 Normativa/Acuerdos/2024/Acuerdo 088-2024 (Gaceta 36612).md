@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 088-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36612
 gaceta_fecha: "2024-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36612 (2024-08-14)|La Gaceta 36612]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36612 (2024-08-14) - Donación de inmueble a la SIT +2|La Gaceta 36612]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ministerial No. 088-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240814-36612/download"
@@ -21,7 +21,7 @@ huella: "94034cfced42ee9e"
 | Tipo de acto | Acuerdo |
 | Número | 088-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36612 (2024-08-14)\|La Gaceta 36612]] del 2024-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36612 (2024-08-14) - Donación de inmueble a la SIT +2\|La Gaceta 36612]] del 2024-08-14 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 088-2024 |
 

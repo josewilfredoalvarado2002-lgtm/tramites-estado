@@ -6,7 +6,7 @@ titulo: "DECRETO No. 140-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33610
 gaceta_fecha: "2014-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33610 (2014-12-18)|La Gaceta 33610]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33610 (2014-12-18) - Presupuesto General 2015 +3|La Gaceta 33610]]"
 paginas: "A. 1 - 56"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141218-33610/download"
@@ -21,7 +21,7 @@ huella: "b5808921f3865d1e"
 | Tipo de acto | Decreto |
 | Número | 140-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33610 (2014-12-18)\|La Gaceta 33610]] del 2014-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33610 (2014-12-18) - Presupuesto General 2015 +3\|La Gaceta 33610]] del 2014-12-18 |
 | Páginas | A. 1 - 56 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

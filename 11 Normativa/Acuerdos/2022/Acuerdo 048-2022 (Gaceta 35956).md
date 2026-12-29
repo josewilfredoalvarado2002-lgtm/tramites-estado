@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 048-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35956
 gaceta_fecha: "2022-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35956 (2022-06-22)|La Gaceta 35956]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35956 (2022-06-22) - Contingente de maíz blanco +3|La Gaceta 35956]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 048-2022, 049-2022, 051-2022; INSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL - ICF: Acuerdo No. 018-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220622-35956/download"
@@ -21,7 +21,7 @@ huella: "6954e3032c7afabe"
 | Tipo de acto | Acuerdo |
 | Número | 048-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35956 (2022-06-22)\|La Gaceta 35956]] del 2022-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35956 (2022-06-22) - Contingente de maíz blanco +3\|La Gaceta 35956]] del 2022-06-22 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 048-2022, 049-2022, 051-2022; INSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL - ICF: Acuerdo No. 018-2022 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 3-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33816
 gaceta_fecha: "2015-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33816 (2015-08-24)|La Gaceta 33816]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33816 (2015-08-24) - Contrato de Préstamo del KfW|La Gaceta 33816]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150824-33816/download"
@@ -21,7 +21,7 @@ huella: "02bb87c3fbd3d9d3"
 | Tipo de acto | Decreto |
 | Número | 3-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33816 (2015-08-24)\|La Gaceta 33816]] del 2015-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33816 (2015-08-24) - Contrato de Préstamo del KfW\|La Gaceta 33816]] del 2015-08-24 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

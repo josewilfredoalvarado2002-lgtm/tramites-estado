@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Tribunal Superior de Cuentas"
 gaceta_numero: 35175
 gaceta_fecha: "2020-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35175 (2020-02-14)|La Gaceta 35175]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35175 (2020-02-14) - Reforma Ley de Zona Libre de Puerto Cortés +3|La Gaceta 35175]]"
 paginas: "A. 30"
 sumario: "Certificación de Acuerdo Administrativo No. 002/2019-TSC."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200214-35175/download"
@@ -21,7 +21,7 @@ huella: "f3f441953f9e41f1"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Tribunal Superior de Cuentas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35175 (2020-02-14)\|La Gaceta 35175]] del 2020-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35175 (2020-02-14) - Reforma Ley de Zona Libre de Puerto Cortés +3\|La Gaceta 35175]] del 2020-02-14 |
 | Páginas | A. 30 |
 | Según el sumario de La Gaceta | Certificación de Acuerdo Administrativo No. 002/2019-TSC. |
 

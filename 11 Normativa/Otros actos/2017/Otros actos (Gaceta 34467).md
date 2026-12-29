@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto No. 46-2017; Fe de Errata; Decr
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34467
 gaceta_fecha: "2017-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34467 (2017-10-16)|La Gaceta 34467]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34467 (2017-10-16) - Convenio Marco de Cooperación de la CNBS|La Gaceta 34467]]"
 paginas: "A. 1 - 72"
 sumario: "Decreto No. 46-2017; Fe de Errata; Decreto Ejecutivo Número PCM-065-2017; Certiﬁcación del Acuerdo No. 020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171016-34467/download"
@@ -21,7 +21,7 @@ huella: "603f11f65e1a1b6d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34467 (2017-10-16)\|La Gaceta 34467]] del 2017-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34467 (2017-10-16) - Convenio Marco de Cooperación de la CNBS\|La Gaceta 34467]] del 2017-10-16 |
 | Páginas | A. 1 - 72 |
 | Según el sumario de La Gaceta | Decreto No. 46-2017; Fe de Errata; Decreto Ejecutivo Número PCM-065-2017; Certiﬁcación del Acuerdo No. 020 |
 

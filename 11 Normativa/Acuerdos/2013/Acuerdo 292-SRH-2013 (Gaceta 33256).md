@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 292-SRH-2013"
 emisor: "Secretaría de Relaciones Exteriores"
 gaceta_numero: 33256
 gaceta_fecha: "2013-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33256 (2013-10-18)|La Gaceta 33256]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33256 (2013-10-18) - Contrato de crédito con Citibank +3|La Gaceta 33256]]"
 paginas: "A. 29 - 64"
 sumario: "SECRETARÍA DE RELACIONES EXTERIORES292-SRH-2013 Acuerda: Aprobar el Manual de Perfil de Puestos del Servicio Exterior de Honduras"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131018-33256/download"
@@ -21,7 +21,7 @@ huella: "24461ee2c891ad18"
 | Tipo de acto | Acuerdo |
 | Número | 292-SRH-2013 |
 | Emisor | Secretaría de Relaciones Exteriores |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33256 (2013-10-18)\|La Gaceta 33256]] del 2013-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33256 (2013-10-18) - Contrato de crédito con Citibank +3\|La Gaceta 33256]] del 2013-10-18 |
 | Páginas | A. 29 - 64 |
 | Según el sumario de La Gaceta | SECRETARÍA DE RELACIONES EXTERIORES292-SRH-2013 Acuerda: Aprobar el Manual de Perfil de Puestos del Servicio Exterior de Honduras |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Consejo Nacional Supervisor de Cooperativas CONSUCOOP ACUERDO No. J.D. 002-17-07-2025"
 gaceta_numero: 36985
 gaceta_fecha: "2025-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05)|La Gaceta 36985]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05) - Normativa para la Educación Cooperativa +6|La Gaceta 36985]]"
 paginas: "A. 10 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251105-36985/download"
@@ -21,7 +21,7 @@ huella: "e38194c95e951148"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Consejo Nacional Supervisor de Cooperativas CONSUCOOP ACUERDO No. J.D. 002-17-07-2025 |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05)\|La Gaceta 36985]] del 2025-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05) - Normativa para la Educación Cooperativa +6\|La Gaceta 36985]] del 2025-11-05 |
 | Páginas | A. 10 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

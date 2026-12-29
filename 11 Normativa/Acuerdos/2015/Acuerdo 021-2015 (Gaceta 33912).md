@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 021-2015"
 emisor: "Instituto de Conservación Forestal ICF"
 gaceta_numero: 33912
 gaceta_fecha: "2015-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18)|La Gaceta 33912]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18) - Reglamento Licencias No Comerciales +3|La Gaceta 33912]]"
 paginas: "A. 72 - 73"
 sumario: "Acuerdo No. 021-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151218-33912/download"
@@ -21,7 +21,7 @@ huella: "40cf83ac16f1e807"
 | Tipo de acto | Acuerdo |
 | Número | 021-2015 |
 | Emisor | Instituto de Conservación Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18)\|La Gaceta 33912]] del 2015-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33912 (2015-12-18) - Reglamento Licencias No Comerciales +3\|La Gaceta 33912]] del 2015-12-18 |
 | Páginas | A. 72 - 73 |
 | Según el sumario de La Gaceta | Acuerdo No. 021-2015. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 297-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33577
 gaceta_fecha: "2014-11-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33577 (2014-11-10)|La Gaceta 33577]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33577 (2014-11-10) - Ley de Cambio Climático +3|La Gaceta 33577]]"
 paginas: "A. 3 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141110-33577/download"
@@ -21,7 +21,7 @@ huella: "f37a936702c58f5f"
 | Tipo de acto | Decreto |
 | Número | 297-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33577 (2014-11-10)\|La Gaceta 33577]] del 2014-11-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33577 (2014-11-10) - Ley de Cambio Climático +3\|La Gaceta 33577]] del 2014-11-10 |
 | Páginas | A. 3 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

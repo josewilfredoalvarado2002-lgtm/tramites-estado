@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 017-A-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 35004
 gaceta_fecha: "2019-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35004 (2019-07-24)|La Gaceta 35004]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35004 (2019-07-24) - Reforma Reglamento de Contaminación Marina +1|La Gaceta 35004]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número 017-A-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190724-35004/download"
@@ -21,7 +21,7 @@ huella: "d2f2a2d1144eec76"
 | Tipo de acto | Acuerdo |
 | Número | 017-A-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35004 (2019-07-24)\|La Gaceta 35004]] del 2019-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35004 (2019-07-24) - Reforma Reglamento de Contaminación Marina +1\|La Gaceta 35004]] del 2019-07-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 017-A-2019 |
 

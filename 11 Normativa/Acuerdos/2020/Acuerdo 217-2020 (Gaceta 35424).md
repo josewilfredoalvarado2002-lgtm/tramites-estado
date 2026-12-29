@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 217-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35424
 gaceta_fecha: "2020-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35424 (2020-11-09)|La Gaceta 35424]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35424 (2020-11-09) - Reciprocidad con Costa Rica +1|La Gaceta 35424]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Ministeriales Nos. 215-2020, 217-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201109-35424/download"
@@ -21,7 +21,7 @@ huella: "f6996b44e5d5ecbf"
 | Tipo de acto | Acuerdo |
 | Número | 217-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35424 (2020-11-09)\|La Gaceta 35424]] del 2020-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35424 (2020-11-09) - Reciprocidad con Costa Rica +1\|La Gaceta 35424]] del 2020-11-09 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 215-2020, 217-2020 |
 

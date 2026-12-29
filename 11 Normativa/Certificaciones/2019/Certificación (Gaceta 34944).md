@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34944
 gaceta_fecha: "2019-05-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34944 (2019-05-15)|La Gaceta 34944]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34944 (2019-05-15) - Personalidad agua Birichiche, Siguatepeque|La Gaceta 34944]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190515-34944/download"
@@ -21,7 +21,7 @@ huella: "c52a9012babc5ab3"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34944 (2019-05-15)\|La Gaceta 34944]] del 2019-05-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34944 (2019-05-15) - Personalidad agua Birichiche, Siguatepeque\|La Gaceta 34944]] del 2019-05-15 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

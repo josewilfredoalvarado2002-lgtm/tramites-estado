@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 584-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33281
 gaceta_fecha: "2013-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33281 (2013-11-18)|La Gaceta 33281]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33281 (2013-11-18) - Préstamo temporal del Banco Central +2|La Gaceta 33281]]"
 paginas: "A. 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131118-33281/download"
@@ -21,7 +21,7 @@ huella: "e8843ea1d69310e4"
 | Tipo de acto | Acuerdo |
 | Número | 584-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33281 (2013-11-18)\|La Gaceta 33281]] del 2013-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33281 (2013-11-18) - Préstamo temporal del Banco Central +2\|La Gaceta 33281]] del 2013-11-18 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

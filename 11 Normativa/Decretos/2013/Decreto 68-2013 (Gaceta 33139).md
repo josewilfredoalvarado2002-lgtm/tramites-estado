@@ -6,7 +6,7 @@ titulo: "DECRETO No. 68-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33139
 gaceta_fecha: "2013-06-01"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33139 (2013-06-01)|La Gaceta 33139]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33139 (2013-06-01) - Reforma Ley del Cuerpo de Bomberos +3|La Gaceta 33139]]"
 paginas: "A. 1 - 2"
 sumario: "PODER LEGISLATIVO68-2013 Decreta: Reformar el Artículo 55 del Decreto No. 294-93, de fecha 8 de noviembre de 1993, contentivo de la LEY DEL HEROICOY BENEMÉRITO CUERPO DE BOMBEROS DE HONDURAS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130601-33139/download"
@@ -21,7 +21,7 @@ huella: "2e300f6c10368944"
 | Tipo de acto | Decreto |
 | Número | 68-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33139 (2013-06-01)\|La Gaceta 33139]] del 2013-06-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33139 (2013-06-01) - Reforma Ley del Cuerpo de Bomberos +3\|La Gaceta 33139]] del 2013-06-01 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO68-2013 Decreta: Reformar el Artículo 55 del Decreto No. 294-93, de fecha 8 de noviembre de 1993, contentivo de la LEY DEL HEROICOY BENEMÉRITO CUERPO DE BOMBEROS DE HONDURAS. |
 

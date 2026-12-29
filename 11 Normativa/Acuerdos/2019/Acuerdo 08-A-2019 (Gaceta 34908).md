@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 08-A-2019"
 emisor: "SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 34908
 gaceta_fecha: "2019-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34908 (2019-03-29)|La Gaceta 34908]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34908 (2019-03-29) - Acta con las Centrales Obreras +6|La Gaceta 34908]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos. 08-A-2019, 18-2019, 19-2019, 21-2019, 22-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190329-34908/download"
@@ -21,7 +21,7 @@ huella: "13812c285a5ccbe4"
 | Tipo de acto | Acuerdo |
 | Número | 08-A-2019 |
 | Emisor | SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34908 (2019-03-29)\|La Gaceta 34908]] del 2019-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34908 (2019-03-29) - Acta con las Centrales Obreras +6\|La Gaceta 34908]] del 2019-03-29 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 08-A-2019, 18-2019, 19-2019, 21-2019, 22-2019 |
 

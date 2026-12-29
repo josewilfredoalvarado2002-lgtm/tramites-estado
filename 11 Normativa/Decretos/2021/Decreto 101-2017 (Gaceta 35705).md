@@ -6,7 +6,7 @@ titulo: "DECRETO No. 101-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 35705
 gaceta_fecha: "2021-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35705 (2021-09-01)|La Gaceta 35705]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35705 (2021-09-01) - Subvención del Banco Mundial +3|La Gaceta 35705]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 101-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210901-35705/download"
@@ -21,7 +21,7 @@ huella: "a6a9f604327ed033"
 | Tipo de acto | Decreto |
 | Número | 101-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35705 (2021-09-01)\|La Gaceta 35705]] del 2021-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35705 (2021-09-01) - Subvención del Banco Mundial +3\|La Gaceta 35705]] del 2021-09-01 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 101-2017 |
 

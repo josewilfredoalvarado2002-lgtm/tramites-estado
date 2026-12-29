@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 123-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36682
 gaceta_fecha: "2024-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36682 (2024-11-06)|La Gaceta 36682]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36682 (2024-11-06) - Reglamento de Ayudas Sociales +1|La Gaceta 36682]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 123-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241106-36682/download"
@@ -21,7 +21,7 @@ huella: "1e4b0494f5ea23da"
 | Tipo de acto | Acuerdo |
 | Número | 123-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36682 (2024-11-06)\|La Gaceta 36682]] del 2024-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36682 (2024-11-06) - Reglamento de Ayudas Sociales +1\|La Gaceta 36682]] del 2024-11-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 123-2024 |
 

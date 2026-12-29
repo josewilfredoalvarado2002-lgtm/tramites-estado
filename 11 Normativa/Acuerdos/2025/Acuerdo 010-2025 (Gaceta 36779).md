@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 010-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36779
 gaceta_fecha: "2025-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36779 (2025-03-01)|La Gaceta 36779]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36779 (2025-03-01) - Reforma Acuerdo Ministerial 003-2025 +1|La Gaceta 36779]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 010-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250301-36779/download"
@@ -21,7 +21,7 @@ huella: "0bb1421a912c1648"
 | Tipo de acto | Acuerdo |
 | Número | 010-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36779 (2025-03-01)\|La Gaceta 36779]] del 2025-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36779 (2025-03-01) - Reforma Acuerdo Ministerial 003-2025 +1\|La Gaceta 36779]] del 2025-03-01 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 010-2025 |
 

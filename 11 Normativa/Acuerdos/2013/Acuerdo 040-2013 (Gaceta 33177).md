@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 040-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33177
 gaceta_fecha: "2013-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33177 (2013-07-16)|La Gaceta 33177]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33177 (2013-07-16) - Reglamento Ley Rescate Sector Comunicaciones +1|La Gaceta 33177]]"
 paginas: "A. 1 - 4"
 sumario: "PODER EJECUTIVO040-2013 Acuerda: “REGLAMENTO DE LA LEY DE RESCATE, PROMOCIÓN Y FOMENTO DEL SECTOR DE LAS COMUNICACIONES”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130716-33177/download"
@@ -21,7 +21,7 @@ huella: "ca4fcd101e021475"
 | Tipo de acto | Acuerdo |
 | Número | 040-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33177 (2013-07-16)\|La Gaceta 33177]] del 2013-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33177 (2013-07-16) - Reglamento Ley Rescate Sector Comunicaciones +1\|La Gaceta 33177]] del 2013-07-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO040-2013 Acuerda: “REGLAMENTO DE LA LEY DE RESCATE, PROMOCIÓN Y FOMENTO DEL SECTOR DE LAS COMUNICACIONES”. |
 

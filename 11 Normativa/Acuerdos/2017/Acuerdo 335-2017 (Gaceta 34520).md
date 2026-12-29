@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 335-2017"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34520
 gaceta_fecha: "2017-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34520 (2017-12-18)|La Gaceta 34520]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34520 (2017-12-18) - Declaratoria de Elecciones Generales 2017 +1|La Gaceta 34520]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo 335-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 22-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171218-34520/download"
@@ -21,7 +21,7 @@ huella: "97c33127351e9394"
 | Tipo de acto | Acuerdo |
 | Número | 335-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34520 (2017-12-18)\|La Gaceta 34520]] del 2017-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34520 (2017-12-18) - Declaratoria de Elecciones Generales 2017 +1\|La Gaceta 34520]] del 2017-12-18 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo 335-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 22-2017 |
 

@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34013
 gaceta_fecha: "2016-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34013 (2016-04-21)|La Gaceta 34013]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34013 (2016-04-21) - Reglamento de Vivienda de Interés Social +1|La Gaceta 34013]]"
 paginas: "A. 1 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160421-34013/download"
@@ -21,7 +21,7 @@ huella: "3553a25ce905fb37"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34013 (2016-04-21)\|La Gaceta 34013]] del 2016-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34013 (2016-04-21) - Reglamento de Vivienda de Interés Social +1\|La Gaceta 34013]] del 2016-04-21 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

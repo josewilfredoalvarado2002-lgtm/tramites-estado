@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 087-2017"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34442
 gaceta_fecha: "2017-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34442 (2017-09-13)|La Gaceta 34442]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34442 (2017-09-13) - Contingentes de importación devueltos +1|La Gaceta 34442]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 087-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170913-34442/download"
@@ -21,7 +21,7 @@ huella: "f1b26b393beb0144"
 | Tipo de acto | Acuerdo |
 | Número | 087-2017 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34442 (2017-09-13)\|La Gaceta 34442]] del 2017-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34442 (2017-09-13) - Contingentes de importación devueltos +1\|La Gaceta 34442]] del 2017-09-13 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 087-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 082-SEDESOL-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social"
 gaceta_numero: 36915
 gaceta_fecha: "2025-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36915 (2025-08-13)|La Gaceta 36915]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36915 (2025-08-13) - Reglamento del Bono Llegaste a Casa +1|La Gaceta 36915]]"
 paginas: "A. 11 - 15"
 sumario: "Acuerdos Ministeriales Nos. 003-A-SEDESOL-2025, 082-SEDESOL-2025."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250813-36915/download"
@@ -21,7 +21,7 @@ huella: "cb4f93e9bfeb0e99"
 | Tipo de acto | Acuerdo |
 | Número | 082-SEDESOL-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36915 (2025-08-13)\|La Gaceta 36915]] del 2025-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36915 (2025-08-13) - Reglamento del Bono Llegaste a Casa +1\|La Gaceta 36915]] del 2025-08-13 |
 | Páginas | A. 11 - 15 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 003-A-SEDESOL-2025, 082-SEDESOL-2025. |
 

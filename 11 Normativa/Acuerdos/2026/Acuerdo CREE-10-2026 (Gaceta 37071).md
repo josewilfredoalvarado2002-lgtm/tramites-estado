@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-10-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 37071
 gaceta_fecha: "2026-02-16"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37071 (2026-02-16)|La Gaceta 37071]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37071 (2026-02-16) - Revocación Acuerdo CREE-36-2025|La Gaceta 37071]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CREE-10-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260216-37071/download"
@@ -21,7 +21,7 @@ huella: "88e418093e7abae0"
 | Tipo de acto | Acuerdo |
 | Número | CREE-10-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37071 (2026-02-16)\|La Gaceta 37071]] del 2026-02-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37071 (2026-02-16) - Revocación Acuerdo CREE-36-2025\|La Gaceta 37071]] del 2026-02-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CREE-10-2026 |
 

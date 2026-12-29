@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CSJ-02-2026"
 emisor: "Poder Judicial"
 gaceta_numero: 37088
 gaceta_fecha: "2026-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37088 (2026-03-07)|La Gaceta 37088]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37088 (2026-03-07) - Reglamento de Viáticos del Poder Judicial +2|La Gaceta 37088]]"
 paginas: "A. 1 - 13"
 sumario: "Acuerdo No. CSJ-02-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260307-37088/download"
@@ -21,7 +21,7 @@ huella: "8d3c2f162b3db943"
 | Tipo de acto | Acuerdo |
 | Número | CSJ-02-2026 |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37088 (2026-03-07)\|La Gaceta 37088]] del 2026-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37088 (2026-03-07) - Reglamento de Viáticos del Poder Judicial +2\|La Gaceta 37088]] del 2026-03-07 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Acuerdo No. CSJ-02-2026 |
 

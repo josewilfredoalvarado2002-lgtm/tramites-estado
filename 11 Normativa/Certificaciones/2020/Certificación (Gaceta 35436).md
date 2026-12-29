@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Comisión Nacional de Bancos y Seguros"
 gaceta_numero: 35436
 gaceta_fecha: "2020-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35436 (2020-11-21)|La Gaceta 35436]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35436 (2020-11-21) - Aumento de capital de Banco de Honduras +3|La Gaceta 35436]]"
 paginas: "A. 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201121-35436/download"
@@ -21,7 +21,7 @@ huella: "47fe09cbc55e6a3c"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Comisión Nacional de Bancos y Seguros |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35436 (2020-11-21)\|La Gaceta 35436]] del 2020-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35436 (2020-11-21) - Aumento de capital de Banco de Honduras +3\|La Gaceta 35436]] del 2020-11-21 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

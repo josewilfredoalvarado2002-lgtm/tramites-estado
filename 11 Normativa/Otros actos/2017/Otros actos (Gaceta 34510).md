@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34510
 gaceta_fecha: "2017-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34510 (2017-12-06)|La Gaceta 34510]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34510 (2017-12-06) - Reforma Reglamento de Nulidad Electoral +2|La Gaceta 34510]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171206-34510/download"
@@ -21,7 +21,7 @@ huella: "49aeb4fd51bebf96"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34510 (2017-12-06)\|La Gaceta 34510]] del 2017-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34510 (2017-12-06) - Reforma Reglamento de Nulidad Electoral +2\|La Gaceta 34510]] del 2017-12-06 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

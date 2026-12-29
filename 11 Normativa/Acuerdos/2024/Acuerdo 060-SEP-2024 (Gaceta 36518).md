@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO NÚMERO 060-SEP-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36518
 gaceta_fecha: "2024-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36518 (2024-04-25)|La Gaceta 36518]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36518 (2024-04-25) - Reforma Acuerdo 011-SEP-2024, arrendamiento|La Gaceta 36518]]"
 paginas: "A. 1 - 16"
 sumario: "Certificación, Acuerdo Número 060-SEP-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240425-36518/download"
@@ -21,7 +21,7 @@ huella: "c8c70419a4bef0d3"
 | Tipo de acto | Acuerdo |
 | Número | 060-SEP-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36518 (2024-04-25)\|La Gaceta 36518]] del 2024-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36518 (2024-04-25) - Reforma Acuerdo 011-SEP-2024, arrendamiento\|La Gaceta 36518]] del 2024-04-25 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo Número 060-SEP-2024 |
 

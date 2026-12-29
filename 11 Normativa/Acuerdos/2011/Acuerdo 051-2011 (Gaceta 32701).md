@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 051-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32701
 gaceta_fecha: "2011-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32701 (2011-12-22)|La Gaceta 32701]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32701 (2011-12-22) - Ley del INPREMA +28|La Gaceta 32701]]"
 paginas: "A. 139"
 sumario: "Acuerdos Nos. 75-2011, 3791-2011,4049-2011, 4051-2011, 4054-2011,4056-2011, 049-2011, 050-2011, 0532011, 054-2011, 051-2011 y 052-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111222-32701/download"
@@ -21,7 +21,7 @@ huella: "e2330989811d7b82"
 | Tipo de acto | Acuerdo |
 | Número | 051-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32701 (2011-12-22)\|La Gaceta 32701]] del 2011-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32701 (2011-12-22) - Ley del INPREMA +28\|La Gaceta 32701]] del 2011-12-22 |
 | Páginas | A. 139 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 75-2011, 3791-2011,4049-2011, 4051-2011, 4054-2011,4056-2011, 049-2011, 050-2011, 0532011, 054-2011, 051-2011 y 052-2011. |
 

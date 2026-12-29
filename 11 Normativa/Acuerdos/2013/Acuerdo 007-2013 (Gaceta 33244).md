@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 007-2013"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 33244
 gaceta_fecha: "2013-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33244 (2013-10-02)|La Gaceta 33244]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33244 (2013-10-02) - Contratación directa de la SERNA +3|La Gaceta 33244]]"
 paginas: "A. 3"
 sumario: "Acuerdo Ejecutivo Número 007-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131002-33244/download"
@@ -21,7 +21,7 @@ huella: "b25e4ae4fcaf2d4f"
 | Tipo de acto | Acuerdo |
 | Número | 007-2013 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33244 (2013-10-02)\|La Gaceta 33244]] del 2013-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33244 (2013-10-02) - Contratación directa de la SERNA +3\|La Gaceta 33244]] del 2013-10-02 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 007-2013. |
 

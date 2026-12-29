@@ -6,7 +6,7 @@ titulo: "DECRETO No. 56-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34743
 gaceta_fecha: "2018-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34743 (2018-09-12)|La Gaceta 34743]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34743 (2018-09-12) - Reforma Decreto 36-2018, sesiones +7|La Gaceta 34743]]"
 paginas: "A. 27 - 28"
 sumario: "Decretos Nos. 18-2018, 45-2018, 56-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180912-34743/download"
@@ -21,7 +21,7 @@ huella: "271eb6a912288514"
 | Tipo de acto | Decreto |
 | Número | 56-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34743 (2018-09-12)\|La Gaceta 34743]] del 2018-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34743 (2018-09-12) - Reforma Decreto 36-2018, sesiones +7\|La Gaceta 34743]] del 2018-09-12 |
 | Páginas | A. 27 - 28 |
 | Según el sumario de La Gaceta | Decretos Nos. 18-2018, 45-2018, 56-2018 |
 

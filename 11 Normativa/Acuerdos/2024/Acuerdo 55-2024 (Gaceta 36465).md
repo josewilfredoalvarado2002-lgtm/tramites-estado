@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 55-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36465
 gaceta_fecha: "2024-02-20"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36465 (2024-02-20)|La Gaceta 36465]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36465 (2024-02-20) - Resolución de integración centroamericana +2|La Gaceta 36465]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ministerial No. 55-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240220-36465/download"
@@ -21,7 +21,7 @@ huella: "b2cf90db018275e2"
 | Tipo de acto | Acuerdo |
 | Número | 55-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36465 (2024-02-20)\|La Gaceta 36465]] del 2024-02-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36465 (2024-02-20) - Resolución de integración centroamericana +2\|La Gaceta 36465]] del 2024-02-20 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 55-2024 |
 

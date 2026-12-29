@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 32644
 gaceta_fecha: "2011-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32644 (2011-10-15)|La Gaceta 32644]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32644 (2011-10-15) - Premios Plan de Nación y Presupuesto +6|La Gaceta 32644]]"
 paginas: "A. 57 - 60"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111015-32644/download"
@@ -21,7 +21,7 @@ huella: "2584af9de61a7d09"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32644 (2011-10-15)\|La Gaceta 32644]] del 2011-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32644 (2011-10-15) - Premios Plan de Nación y Presupuesto +6\|La Gaceta 32644]] del 2011-10-15 |
 | Páginas | A. 57 - 60 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 053-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34998
 gaceta_fecha: "2019-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34998 (2019-07-17)|La Gaceta 34998]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34998 (2019-07-17) - Licencias de importación de cebolla +2|La Gaceta 34998]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo número 053-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190717-34998/download"
@@ -21,7 +21,7 @@ huella: "91471eaec8f1c30d"
 | Tipo de acto | Acuerdo |
 | Número | 053-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34998 (2019-07-17)\|La Gaceta 34998]] del 2019-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34998 (2019-07-17) - Licencias de importación de cebolla +2\|La Gaceta 34998]] del 2019-07-17 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número 053-2019 |
 

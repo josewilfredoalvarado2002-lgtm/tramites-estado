@@ -6,7 +6,7 @@ titulo: "DECRETO No. 11-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34377
 gaceta_fecha: "2017-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34377 (2017-06-29)|La Gaceta 34377]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34377 (2017-06-29) - Expropiación Colonia 19 de Abril, Trujillo +4|La Gaceta 34377]]"
 paginas: "A. 15 - 16"
 sumario: "Decreto No. 11-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170629-34377/download"
@@ -21,7 +21,7 @@ huella: "2bbf3bbdfa011309"
 | Tipo de acto | Decreto |
 | Número | 11-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34377 (2017-06-29)\|La Gaceta 34377]] del 2017-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34377 (2017-06-29) - Expropiación Colonia 19 de Abril, Trujillo +4\|La Gaceta 34377]] del 2017-06-29 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 11-2017 |
 

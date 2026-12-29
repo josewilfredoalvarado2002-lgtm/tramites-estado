@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34382
 gaceta_fecha: "2017-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34382 (2017-07-05)|La Gaceta 34382]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34382 (2017-07-05) - Límites del Parque Azul Meámbar +3|La Gaceta 34382]]"
 paginas: "A. 10 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170705-34382/download"
@@ -21,7 +21,7 @@ huella: "73974d067477375b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34382 (2017-07-05)\|La Gaceta 34382]] del 2017-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34382 (2017-07-05) - Límites del Parque Azul Meámbar +3\|La Gaceta 34382]] del 2017-07-05 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

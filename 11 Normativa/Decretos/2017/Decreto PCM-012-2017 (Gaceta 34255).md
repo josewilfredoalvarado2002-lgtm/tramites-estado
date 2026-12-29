@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-012-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34255
 gaceta_fecha: "2017-02-02"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34255 (2017-02-02)|La Gaceta 34255]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34255 (2017-02-02) - Pagos del servicio aduanero|La Gaceta 34255]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-012-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170202-34255/download"
@@ -21,7 +21,7 @@ huella: "84db4659621530d2"
 | Tipo de acto | Decreto |
 | Número | PCM-012-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34255 (2017-02-02)\|La Gaceta 34255]] del 2017-02-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34255 (2017-02-02) - Pagos del servicio aduanero\|La Gaceta 34255]] del 2017-02-02 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-012-2017 |
 

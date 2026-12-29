@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-11-2021"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 35562
 gaceta_fecha: "2021-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35562 (2021-04-05)|La Gaceta 35562]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35562 (2021-04-05) - Manual de Recuento Jurisdiccional +1|La Gaceta 35562]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo CREE-11-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210405-35562/download"
@@ -21,7 +21,7 @@ huella: "d477fa82479ccaa5"
 | Tipo de acto | Acuerdo |
 | Número | CREE-11-2021 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35562 (2021-04-05)\|La Gaceta 35562]] del 2021-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35562 (2021-04-05) - Manual de Recuento Jurisdiccional +1\|La Gaceta 35562]] del 2021-04-05 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo CREE-11-2021 |
 

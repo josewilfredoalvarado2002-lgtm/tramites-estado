@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO No. 070-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34490
 gaceta_fecha: "2017-11-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34490 (2017-11-13)|La Gaceta 34490]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34490 (2017-11-13) - Reforma Reglamento del Poder Ejecutivo +2|La Gaceta 34490]]"
 paginas: "A. 3 - 9"
 sumario: "Decreto No. 122-2017; PODER EJECUTIVO: Decreto Ejecutivo No. 070-2017, Decreto Ejecutivo número PCM-073-2017; SECRETARÍA DE FINANZAS: Acuerdo número: 635"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171013-34490/download"
@@ -21,7 +21,7 @@ huella: "5b1e1db22fb4dc72"
 | Tipo de acto | Decreto |
 | Número | 070-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34490 (2017-11-13)\|La Gaceta 34490]] del 2017-11-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34490 (2017-11-13) - Reforma Reglamento del Poder Ejecutivo +2\|La Gaceta 34490]] del 2017-11-13 |
 | Páginas | A. 3 - 9 |
 | Según el sumario de La Gaceta | Decreto No. 122-2017; PODER EJECUTIVO: Decreto Ejecutivo No. 070-2017, Decreto Ejecutivo número PCM-073-2017; SECRETARÍA DE FINANZAS: Acuerdo número: 635 |
 

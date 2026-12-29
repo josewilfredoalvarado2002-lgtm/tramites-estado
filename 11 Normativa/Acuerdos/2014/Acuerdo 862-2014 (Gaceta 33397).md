@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 862-2014"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33397
 gaceta_fecha: "2014-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33397 (2014-04-04)|La Gaceta 33397]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33397 (2014-04-04) - Regidor municipal|La Gaceta 33397]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140404-33397/download"
@@ -21,7 +21,7 @@ huella: "b511e8f4c6a27288"
 | Tipo de acto | Acuerdo |
 | Número | 862-2014 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33397 (2014-04-04)\|La Gaceta 33397]] del 2014-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33397 (2014-04-04) - Regidor municipal\|La Gaceta 33397]] del 2014-04-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0514"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34649
 gaceta_fecha: "2018-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34649 (2018-05-25)|La Gaceta 34649]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34649 (2018-05-25) - Escritura con Palmerola International +3|La Gaceta 34649]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo No. 0514"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180525-34649/download"
@@ -21,7 +21,7 @@ huella: "6c86f4e28c7a8ab3"
 | Tipo de acto | Acuerdo |
 | Número | 0514 |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34649 (2018-05-25)\|La Gaceta 34649]] del 2018-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34649 (2018-05-25) - Escritura con Palmerola International +3\|La Gaceta 34649]] del 2018-05-25 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0514 |
 

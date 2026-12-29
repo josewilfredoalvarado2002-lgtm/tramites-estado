@@ -6,7 +6,7 @@ titulo: "DECRETO No. 209-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32724
 gaceta_fecha: "2012-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32724 (2012-01-18)|La Gaceta 32724]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32724 (2012-01-18) - Convenio del CATHALAC +1|La Gaceta 32724]]"
 paginas: "A. 5 - 8"
 sumario: "209-2011Decreta: Aprobar en todas y cada una de sus partes el Acuerdo N. 17-DGTC defecha 14 de julio de 2011, enviado por el Poder Ejecutivo a través de la Secretaríade Estado en el Despacho de Relaciones Exteriores, mismo que contiene el“TRATADO DE LA INTEGRACIÓN SOCIAL CENTROAMERICANA (TRATADO DE SAN SALVADOR)”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210118-32723/download"
@@ -21,7 +21,7 @@ huella: "c2b83ee70b08b9e6"
 | Tipo de acto | Decreto |
 | Número | 209-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32724 (2012-01-18)\|La Gaceta 32724]] del 2012-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32724 (2012-01-18) - Convenio del CATHALAC +1\|La Gaceta 32724]] del 2012-01-18 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | 209-2011Decreta: Aprobar en todas y cada una de sus partes el Acuerdo N. 17-DGTC defecha 14 de julio de 2011, enviado por el Poder Ejecutivo a través de la Secretaríade Estado en el Despacho de Relaciones Exteriores, mismo que contiene el“TRATADO DE LA INTEGRACIÓN SOCIAL CENTROAMERICANA (TRATADO DE SAN SALVADOR)”. |
 

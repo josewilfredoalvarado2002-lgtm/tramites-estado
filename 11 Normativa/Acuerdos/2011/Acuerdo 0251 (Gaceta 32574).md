@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0251"
 emisor: "Secretaría de Salud"
 gaceta_numero: 32574
 gaceta_fecha: "2011-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32574 (2011-07-22)|La Gaceta 32574]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32574 (2011-07-22) - Reforma Ley Marco de Telecomunicaciones +2|La Gaceta 32574]]"
 paginas: "A. 5 - 17"
 sumario: "SECRETARÍA DE SALUD0251Acuerda: Aprobar en cada una de sus partes LA POLÍTICA DE CALIDAD DELSISTEMA NACIONAL DE CALIDAD EN SALUD."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110722-32574/download"
@@ -21,7 +21,7 @@ huella: "e391f1c36e949b6c"
 | Tipo de acto | Acuerdo |
 | Número | 0251 |
 | Emisor | Secretaría de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32574 (2011-07-22)\|La Gaceta 32574]] del 2011-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32574 (2011-07-22) - Reforma Ley Marco de Telecomunicaciones +2\|La Gaceta 32574]] del 2011-07-22 |
 | Páginas | A. 5 - 17 |
 | Según el sumario de La Gaceta | SECRETARÍA DE SALUD0251Acuerda: Aprobar en cada una de sus partes LA POLÍTICA DE CALIDAD DELSISTEMA NACIONAL DE CALIDAD EN SALUD. |
 

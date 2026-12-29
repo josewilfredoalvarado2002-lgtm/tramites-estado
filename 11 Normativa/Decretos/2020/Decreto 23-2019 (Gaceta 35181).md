@@ -6,7 +6,7 @@ titulo: "DECRETO No. 23-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35181
 gaceta_fecha: "2020-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35181 (2020-02-21)|La Gaceta 35181]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35181 (2020-02-21) - Auditoría externa Bono Vida Mejor|La Gaceta 35181]]"
 paginas: "A. 1 - 56"
 sumario: "Decreto No. 23-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200221-35181/download"
@@ -21,7 +21,7 @@ huella: "c79d0e275416a67a"
 | Tipo de acto | Decreto |
 | Número | 23-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35181 (2020-02-21)\|La Gaceta 35181]] del 2020-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35181 (2020-02-21) - Auditoría externa Bono Vida Mejor\|La Gaceta 35181]] del 2020-02-21 |
 | Páginas | A. 1 - 56 |
 | Según el sumario de La Gaceta | Decreto No. 23-2019 |
 

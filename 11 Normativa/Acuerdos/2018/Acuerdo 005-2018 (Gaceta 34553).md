@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 005-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 34553
 gaceta_fecha: "2018-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34553 (2018-01-27)|La Gaceta 34553]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34553 (2018-01-27) - Contrato de energía y aguas nacionales +2|La Gaceta 34553]]"
 paginas: "A. 18 - 20"
 sumario: "Acuerdo Ejecutivo número 005-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180127-34553/download"
@@ -21,7 +21,7 @@ huella: "1c7289b68fe6b578"
 | Tipo de acto | Acuerdo |
 | Número | 005-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34553 (2018-01-27)\|La Gaceta 34553]] del 2018-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34553 (2018-01-27) - Contrato de energía y aguas nacionales +2\|La Gaceta 34553]] del 2018-01-27 |
 | Páginas | A. 18 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 005-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 309-2018"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34596
 gaceta_fecha: "2018-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34596 (2018-03-19)|La Gaceta 34596]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34596 (2018-03-19) - Fideicomiso de vivienda con BANHPROVI +2|La Gaceta 34596]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdos Nos. 303-2018, 309-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180319-34596/download"
@@ -21,7 +21,7 @@ huella: "2b257ab750cf9e6e"
 | Tipo de acto | Acuerdo |
 | Número | 309-2018 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34596 (2018-03-19)\|La Gaceta 34596]] del 2018-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34596 (2018-03-19) - Fideicomiso de vivienda con BANHPROVI +2\|La Gaceta 34596]] del 2018-03-19 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 303-2018, 309-2018 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-115-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35426
 gaceta_fecha: "2020-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35426 (2020-11-11)|La Gaceta 35426]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35426 (2020-11-11) - Ley de Gestión Electrónica Judicial +1|La Gaceta 35426]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-115-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201111-35426/download"
@@ -21,7 +21,7 @@ huella: "5497f1176c362364"
 | Tipo de acto | Decreto |
 | Número | PCM-115-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35426 (2020-11-11)\|La Gaceta 35426]] del 2020-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35426 (2020-11-11) - Ley de Gestión Electrónica Judicial +1\|La Gaceta 35426]] del 2020-11-11 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-115-2020 |
 

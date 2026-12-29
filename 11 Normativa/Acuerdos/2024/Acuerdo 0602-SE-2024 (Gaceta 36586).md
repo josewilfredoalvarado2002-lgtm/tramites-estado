@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 0602-SE-2024"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36586
 gaceta_fecha: "2024-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36586 (2024-07-15)|La Gaceta 36586]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36586 (2024-07-15) - Oficina de Gestión Artística y Cultural +4|La Gaceta 36586]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo Ministerial No. 0602-SE-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240715-36586/download"
@@ -21,7 +21,7 @@ huella: "3d63d01a83737a86"
 | Tipo de acto | Acuerdo |
 | Número | 0602-SE-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36586 (2024-07-15)\|La Gaceta 36586]] del 2024-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36586 (2024-07-15) - Oficina de Gestión Artística y Cultural +4\|La Gaceta 36586]] del 2024-07-15 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 0602-SE-2024 |
 

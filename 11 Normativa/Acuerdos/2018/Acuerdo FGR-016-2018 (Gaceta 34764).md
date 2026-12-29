@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-016-2018"
 emisor: "Ministerio Público Fiscalía General de la República"
 gaceta_numero: 34764
 gaceta_fecha: "2018-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34764 (2018-10-09)|La Gaceta 34764]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34764 (2018-10-09) - Delegaciones del Fiscal General +1|La Gaceta 34764]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. FGR-016-2018; INSTITUTO DE LA PROPIEDAD: Certificación del Acuerdo Número CD IP-006-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181009-34764/download"
@@ -21,7 +21,7 @@ huella: "ee94991c1b0e91bf"
 | Tipo de acto | Acuerdo |
 | Número | FGR-016-2018 |
 | Emisor | Ministerio Público Fiscalía General de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34764 (2018-10-09)\|La Gaceta 34764]] del 2018-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34764 (2018-10-09) - Delegaciones del Fiscal General +1\|La Gaceta 34764]] del 2018-10-09 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-016-2018; INSTITUTO DE LA PROPIEDAD: Certificación del Acuerdo Número CD IP-006-2018. |
 

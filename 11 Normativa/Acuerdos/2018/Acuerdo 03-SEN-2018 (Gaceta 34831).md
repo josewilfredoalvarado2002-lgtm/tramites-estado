@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 03-SEN-2018"
 emisor: "SECRETARÍA DE ENERGÍA"
 gaceta_numero: 34831
 gaceta_fecha: "2018-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34831 (2018-12-28)|La Gaceta 34831]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34831 (2018-12-28) - Reglamento Ley de Patronatos +11|La Gaceta 34831]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos. 03-SEN-2018, 04-SEN-2018, 05-SEN-2018, 06-SEN-2018, 08-SEN-2018,12-SEN-2018, 13-SEN-2018, SEN-14-2018; SECRETARÍA DE TURISMO: Acuerdo No. 006-2018, Acuerdo SETUR No. 009-2018; PODER LEGISLATIVO"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181228-34831/download"
@@ -21,7 +21,7 @@ huella: "f44ef6122e95a247"
 | Tipo de acto | Acuerdo |
 | Número | 03-SEN-2018 |
 | Emisor | SECRETARÍA DE ENERGÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34831 (2018-12-28)\|La Gaceta 34831]] del 2018-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34831 (2018-12-28) - Reglamento Ley de Patronatos +11\|La Gaceta 34831]] del 2018-12-28 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 03-SEN-2018, 04-SEN-2018, 05-SEN-2018, 06-SEN-2018, 08-SEN-2018,12-SEN-2018, 13-SEN-2018, SEN-14-2018; SECRETARÍA DE TURISMO: Acuerdo No. 006-2018, Acuerdo SETUR No. 009-2018; PODER LEGISLATIVO |
 

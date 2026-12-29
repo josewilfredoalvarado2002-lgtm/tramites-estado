@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 014-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 34910
 gaceta_fecha: "2019-04-01"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34910 (2019-04-01)|La Gaceta 34910]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34910 (2019-04-01) - Reglamento Electoral Estudiantil +1|La Gaceta 34910]]"
 paginas: "A. 29 - 32"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190401-34910/download"
@@ -21,7 +21,7 @@ huella: "656c2670c8c1f164"
 | Tipo de acto | Acuerdo |
 | Número | 014-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34910 (2019-04-01)\|La Gaceta 34910]] del 2019-04-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34910 (2019-04-01) - Reglamento Electoral Estudiantil +1\|La Gaceta 34910]] del 2019-04-01 |
 | Páginas | A. 29 - 32 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 1695"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32725
 gaceta_fecha: "2012-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32725 (2012-01-19)|La Gaceta 32725]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32725 (2012-01-19) - Préstamo Temporal PATH Fase II +3|La Gaceta 32725]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 1523, 1685, 1686 y 1695."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210119-32724/download"
@@ -21,7 +21,7 @@ huella: "c6f40703f90980de"
 | Tipo de acto | Acuerdo |
 | Número | 1695 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32725 (2012-01-19)\|La Gaceta 32725]] del 2012-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32725 (2012-01-19) - Préstamo Temporal PATH Fase II +3\|La Gaceta 32725]] del 2012-01-19 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1523, 1685, 1686 y 1695. |
 

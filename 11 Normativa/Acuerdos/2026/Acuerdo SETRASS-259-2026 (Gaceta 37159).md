@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS-259-2026"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 37159
 gaceta_fecha: "2026-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37159 (2026-06-04)|La Gaceta 37159]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37159 (2026-06-04) - Reglamento Disposiciones del Presupuesto +3|La Gaceta 37159]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdo No. SETRASS-259-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260604-37159/download"
@@ -21,7 +21,7 @@ huella: "6f33150a58daf895"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-259-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37159 (2026-06-04)\|La Gaceta 37159]] del 2026-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37159 (2026-06-04) - Reglamento Disposiciones del Presupuesto +3\|La Gaceta 37159]] del 2026-06-04 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. SETRASS-259-2026 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 36992
 gaceta_fecha: "2025-11-13"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36992 (2025-11-13)|La Gaceta 36992]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36992 (2025-11-13) - Reglamento del Sistema de Becas, UNAH|La Gaceta 36992]]"
 paginas: "A. 1 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251113-36992/download"
@@ -21,7 +21,7 @@ huella: "ec7a05d61313185a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36992 (2025-11-13)\|La Gaceta 36992]] del 2025-11-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36992 (2025-11-13) - Reglamento del Sistema de Becas, UNAH\|La Gaceta 36992]] del 2025-11-13 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

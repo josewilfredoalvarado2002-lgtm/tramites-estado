@@ -6,7 +6,7 @@ titulo: "DECRETO No. 209-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33010
 gaceta_fecha: "2012-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33010 (2012-12-27)|La Gaceta 33010]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33010 (2012-12-27) - Prórroga del Presupuesto General 2012 +2|La Gaceta 33010]]"
 paginas: "A. 2"
 sumario: "Decretos Nos.: 203-2012 y 209-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121227-33010/download"
@@ -21,7 +21,7 @@ huella: "6c69fa4315439fa8"
 | Tipo de acto | Decreto |
 | Número | 209-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33010 (2012-12-27)\|La Gaceta 33010]] del 2012-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33010 (2012-12-27) - Prórroga del Presupuesto General 2012 +2\|La Gaceta 33010]] del 2012-12-27 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 203-2012 y 209-2012. |
 

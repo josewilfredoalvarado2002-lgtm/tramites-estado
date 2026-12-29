@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 248-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33664
 gaceta_fecha: "2015-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33664 (2015-02-21)|La Gaceta 33664]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33664 (2015-02-21) - Período de pesca industrial +4|La Gaceta 33664]]"
 paginas: "A. 6"
 sumario: "Acuerdos Nos.: 001-15, A-03-15 y 248-15."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150221-33664/download"
@@ -21,7 +21,7 @@ huella: "55815af26faabb6d"
 | Tipo de acto | Acuerdo |
 | Número | 248-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33664 (2015-02-21)\|La Gaceta 33664]] del 2015-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33664 (2015-02-21) - Período de pesca industrial +4\|La Gaceta 33664]] del 2015-02-21 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 001-15, A-03-15 y 248-15. |
 

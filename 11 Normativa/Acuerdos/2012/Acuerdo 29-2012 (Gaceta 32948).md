@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 29-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32948
 gaceta_fecha: "2012-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32948 (2012-10-15)|La Gaceta 32948]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32948 (2012-10-15) - Contrato vial Dos Caminos-El Crique +1|La Gaceta 32948]]"
 paginas: "A. 4"
 sumario: "PODER LEGISLATIVO113-2012Decreta: Aprobar en todas y cada una desus partes la MODIFICACIÓN No. 3 AL CONTRATO DE CONSTRUCCIÓNOBRAS DE MEJORAMIENTO Y PAVIMENTACIÓN NUEVA EN ELCAMINO: DOS CAMINOS – EL MILAGRO - EL CRIQUE, LONGITUD8.00 KILÓMETROS: LOCALIZADO EN LOS MUNICIPIOS DE VILLANUEVA, SAN MANUEL, LA LIMA, DEPARTAMENTO DE CORTÉS.SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN.Acuerdo No. 29-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121015-32948/download"
@@ -21,7 +21,7 @@ huella: "0c00bbd3c7252157"
 | Tipo de acto | Acuerdo |
 | Número | 29-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32948 (2012-10-15)\|La Gaceta 32948]] del 2012-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32948 (2012-10-15) - Contrato vial Dos Caminos-El Crique +1\|La Gaceta 32948]] del 2012-10-15 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO113-2012Decreta: Aprobar en todas y cada una desus partes la MODIFICACIÓN No. 3 AL CONTRATO DE CONSTRUCCIÓNOBRAS DE MEJORAMIENTO Y PAVIMENTACIÓN NUEVA EN ELCAMINO: DOS CAMINOS – EL MILAGRO - EL CRIQUE, LONGITUD8.00 KILÓMETROS: LOCALIZADO EN LOS MUNICIPIOS DE VILLANUEVA, SAN MANUEL, LA LIMA, DEPARTAMENTO DE CORTÉS.SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN.Acuerdo No. 29-2012 |
 

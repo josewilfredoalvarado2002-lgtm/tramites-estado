@@ -6,7 +6,7 @@ titulo: "ACUERDO COPRISAO No. 5-2017"
 emisor: "Procuraduría General de la República COPRISAO"
 gaceta_numero: 34378
 gaceta_fecha: "2017-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30)|La Gaceta 34378]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30) - Ley Cuenta del Desafío del Milenio +11|La Gaceta 34378]]"
 paginas: "A. 10 - 11"
 sumario: "Acuerdo No. 44-2017 y 45-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170630-34378/download"
@@ -21,7 +21,7 @@ huella: "9eb7fb198d99799a"
 | Tipo de acto | Acuerdo |
 | Número | 5-2017 |
 | Emisor | Procuraduría General de la República COPRISAO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30)\|La Gaceta 34378]] del 2017-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30) - Ley Cuenta del Desafío del Milenio +11\|La Gaceta 34378]] del 2017-06-30 |
 | Páginas | A. 10 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 44-2017 y 45-2017 |
 

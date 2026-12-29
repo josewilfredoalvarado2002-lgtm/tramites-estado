@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 40867-SE-2011"
 emisor: "Secretaría de Educación"
 gaceta_numero: 32486
 gaceta_fecha: "2011-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32486 (2011-04-06)|La Gaceta 32486]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32486 (2011-04-06) - Comités de Ahorro de Energía +1|La Gaceta 32486]]"
 paginas: "A. 4 - 16"
 sumario: "Acuerdo No. 40867-SE-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110406-32486/download"
@@ -21,7 +21,7 @@ huella: "ebdd147f8e632240"
 | Tipo de acto | Acuerdo |
 | Número | 40867-SE-2011 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32486 (2011-04-06)\|La Gaceta 32486]] del 2011-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32486 (2011-04-06) - Comités de Ahorro de Energía +1\|La Gaceta 32486]] del 2011-04-06 |
 | Páginas | A. 4 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 40867-SE-2011. |
 

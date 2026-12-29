@@ -6,7 +6,7 @@ titulo: "DECRETO No. 3-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35500
 gaceta_fecha: "2021-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35500 (2021-01-28)|La Gaceta 35500]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35500 (2021-01-28) - Interés Nacional, Terminal de Omoa +3|La Gaceta 35500]]"
 paginas: "A. 9 - 11"
 sumario: "Decretos Nos. 170-2020, 2-2021, 3-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210128-35500/download"
@@ -21,7 +21,7 @@ huella: "f30cbf7e16ddbe37"
 | Tipo de acto | Decreto |
 | Número | 3-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35500 (2021-01-28)\|La Gaceta 35500]] del 2021-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35500 (2021-01-28) - Interés Nacional, Terminal de Omoa +3\|La Gaceta 35500]] del 2021-01-28 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | Decretos Nos. 170-2020, 2-2021, 3-2021 |
 

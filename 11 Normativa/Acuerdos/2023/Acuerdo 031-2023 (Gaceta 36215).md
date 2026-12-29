@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 031-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36215
 gaceta_fecha: "2023-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36215 (2023-04-28)|La Gaceta 36215]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36215 (2023-04-28) - Delegaciones (4)|La Gaceta 36215]]"
 paginas: "A. 6 - 9"
 sumario: "Acuerdos Ministeriales Nos. 029-2023, 030-2023, 031-2023, 032-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230428-36215/download"
@@ -21,7 +21,7 @@ huella: "274dfcd2de1ce40a"
 | Tipo de acto | Acuerdo |
 | Número | 031-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36215 (2023-04-28)\|La Gaceta 36215]] del 2023-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36215 (2023-04-28) - Delegaciones (4)\|La Gaceta 36215]] del 2023-04-28 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 029-2023, 030-2023, 031-2023, 032-2023 |
 

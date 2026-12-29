@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33113
 gaceta_fecha: "2013-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02)|La Gaceta 33113]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02) - Contrato comercial COPECO-001-2012 +5|La Gaceta 33113]]"
 paginas: "A. 133 - 136"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130502-33113/download"
@@ -21,7 +21,7 @@ huella: "3e53d860c07a7c69"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02)\|La Gaceta 33113]] del 2013-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02) - Contrato comercial COPECO-001-2012 +5\|La Gaceta 33113]] del 2013-05-02 |
 | Páginas | A. 133 - 136 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

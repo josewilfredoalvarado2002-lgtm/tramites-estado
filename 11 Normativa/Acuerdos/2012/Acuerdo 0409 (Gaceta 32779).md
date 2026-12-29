@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0409"
 emisor: "SECRETARÍA DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA"
 gaceta_numero: 32779
 gaceta_fecha: "2012-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32779 (2012-03-22)|La Gaceta 32779]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32779 (2012-03-22) - Bancos de materiales, San Esteban|La Gaceta 32779]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0409."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120322-32779/download"
@@ -21,7 +21,7 @@ huella: "c18479993cd10af8"
 | Tipo de acto | Acuerdo |
 | Número | 0409 |
 | Emisor | SECRETARÍA DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32779 (2012-03-22)\|La Gaceta 32779]] del 2012-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32779 (2012-03-22) - Bancos de materiales, San Esteban\|La Gaceta 32779]] del 2012-03-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0409. |
 

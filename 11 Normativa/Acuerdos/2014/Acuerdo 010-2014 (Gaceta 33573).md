@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 010-2014"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33573
 gaceta_fecha: "2014-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33573 (2014-11-05)|La Gaceta 33573]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33573 (2014-11-05) - Reglamento de Multas Forestales +2|La Gaceta 33573]]"
 paginas: "A. 12 - 17"
 sumario: "Acuerdo Número 010-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141105-33573/download"
@@ -21,7 +21,7 @@ huella: "32d5cc9018cb0e22"
 | Tipo de acto | Acuerdo |
 | Número | 010-2014 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33573 (2014-11-05)\|La Gaceta 33573]] del 2014-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33573 (2014-11-05) - Reglamento de Multas Forestales +2\|La Gaceta 33573]] del 2014-11-05 |
 | Páginas | A. 12 - 17 |
 | Según el sumario de La Gaceta | Acuerdo Número 010-2014 |
 

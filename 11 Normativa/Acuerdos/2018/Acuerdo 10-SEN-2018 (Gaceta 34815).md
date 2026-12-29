@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 10-SEN-2018"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 34815
 gaceta_fecha: "2018-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08)|La Gaceta 34815]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08) - Reglamento de Trazabilidad Agropecuaria +2|La Gaceta 34815]]"
 paginas: "A. 24 - 25"
 sumario: "Acuerdos Nos. C.D. SENASA-006-2018, 007-2018; SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍA: Acuerdos Nos. 10-SEN-2018, SEN-11-SEN-2018; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo 1243"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181208-34815/download"
@@ -21,7 +21,7 @@ huella: "1081f2ac6d103cfc"
 | Tipo de acto | Acuerdo |
 | Número | 10-SEN-2018 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08)\|La Gaceta 34815]] del 2018-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34815 (2018-12-08) - Reglamento de Trazabilidad Agropecuaria +2\|La Gaceta 34815]] del 2018-12-08 |
 | Páginas | A. 24 - 25 |
 | Según el sumario de La Gaceta | Acuerdos Nos. C.D. SENASA-006-2018, 007-2018; SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍA: Acuerdos Nos. 10-SEN-2018, SEN-11-SEN-2018; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo 1243 |
 

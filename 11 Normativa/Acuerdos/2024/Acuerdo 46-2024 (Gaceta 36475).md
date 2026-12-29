@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 46-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36475
 gaceta_fecha: "2024-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02)|La Gaceta 36475]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02) - Reglamento de Vehículos de PROASOL +4|La Gaceta 36475]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo Ejecutivo No. 46-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240302-36475/download"
@@ -21,7 +21,7 @@ huella: "d83f4ad3021a8d0a"
 | Tipo de acto | Acuerdo |
 | Número | 46-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02)\|La Gaceta 36475]] del 2024-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02) - Reglamento de Vehículos de PROASOL +4\|La Gaceta 36475]] del 2024-03-02 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 46-2024 |
 

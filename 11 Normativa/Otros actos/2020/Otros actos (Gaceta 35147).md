@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo CREE-028"
 emisor: "COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE"
 gaceta_numero: 35147
 gaceta_fecha: "2020-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35147 (2020-01-13)|La Gaceta 35147]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35147 (2020-01-13) - Reforma Resolución CREE-050|La Gaceta 35147]]"
 paginas: "A. 1 - 32"
 sumario: "Acuerdo CREE-028"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200113-35147/download"
@@ -21,7 +21,7 @@ huella: "3a9b427039fa5c2a"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35147 (2020-01-13)\|La Gaceta 35147]] del 2020-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35147 (2020-01-13) - Reforma Resolución CREE-050\|La Gaceta 35147]] del 2020-01-13 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Acuerdo CREE-028 |
 

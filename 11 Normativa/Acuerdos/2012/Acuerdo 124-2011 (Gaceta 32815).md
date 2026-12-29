@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 124-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32815
 gaceta_fecha: "2012-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32815 (2012-05-09)|La Gaceta 32815]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32815 (2012-05-09) - Nombramientos y cancelaciones +6|La Gaceta 32815]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 123-2011, 124-2011,125-2011, 128-2011 y 129-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120509-32815/download"
@@ -21,7 +21,7 @@ huella: "0fa194ee63f51388"
 | Tipo de acto | Acuerdo |
 | Número | 124-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32815 (2012-05-09)\|La Gaceta 32815]] del 2012-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32815 (2012-05-09) - Nombramientos y cancelaciones +6\|La Gaceta 32815]] del 2012-05-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 123-2011, 124-2011,125-2011, 128-2011 y 129-2011. |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos números 322, 323"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34967
 gaceta_fecha: "2019-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34967 (2019-06-11)|La Gaceta 34967]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34967 (2019-06-11) - Delegación de funciones en Finanzas|La Gaceta 34967]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos números 322, 323"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190611-34967/download"
@@ -21,7 +21,7 @@ huella: "6fea9257d582684d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34967 (2019-06-11)\|La Gaceta 34967]] del 2019-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34967 (2019-06-11) - Delegación de funciones en Finanzas\|La Gaceta 34967]] del 2019-06-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos números 322, 323 |
 

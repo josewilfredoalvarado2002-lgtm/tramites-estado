@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-2020"
 emisor: "Administración Aduanera de Honduras"
 gaceta_numero: 35162
 gaceta_fecha: "2020-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35162 (2020-01-30)|La Gaceta 35162]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35162 (2020-01-30) - Renuncia de Gerente en Derechos Humanos +6|La Gaceta 35162]]"
 paginas: "A. 3 - 5"
 sumario: "Acuerdos Nos. 01-2020Acuerdo No. ADUANAS-DE-07-2020,Acuerdo No. ADUANAS-DE-008-2020,Acuerdo No. ADUANAS-DE-11-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200130-35162/download"
@@ -21,7 +21,7 @@ huella: "f78c82ca6b235ebb"
 | Tipo de acto | Acuerdo |
 | Número | 01-2020 |
 | Emisor | Administración Aduanera de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35162 (2020-01-30)\|La Gaceta 35162]] del 2020-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35162 (2020-01-30) - Renuncia de Gerente en Derechos Humanos +6\|La Gaceta 35162]] del 2020-01-30 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 01-2020Acuerdo No. ADUANAS-DE-07-2020,Acuerdo No. ADUANAS-DE-008-2020,Acuerdo No. ADUANAS-DE-11-2020 |
 

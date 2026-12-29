@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-05-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33672
 gaceta_fecha: "2015-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33672 (2015-03-03)|La Gaceta 33672]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33672 (2015-03-03) - Programa Crédito Solidario +6|La Gaceta 33672]]"
 paginas: "A. 20 - 23"
 sumario: "Decretos Nos.: 88-2013 y 119-2014.PODER EJECUTIVO: Decretos Ejecutivos Nos.: PCM-05-2015,06-2015, 07-2015, 08-2015 y 09-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150303-33672/download"
@@ -21,7 +21,7 @@ huella: "1c8bf9c2f0ca7912"
 | Tipo de acto | Decreto |
 | Número | PCM-05-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33672 (2015-03-03)\|La Gaceta 33672]] del 2015-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33672 (2015-03-03) - Programa Crédito Solidario +6\|La Gaceta 33672]] del 2015-03-03 |
 | Páginas | A. 20 - 23 |
 | Según el sumario de La Gaceta | Decretos Nos.: 88-2013 y 119-2014.PODER EJECUTIVO: Decretos Ejecutivos Nos.: PCM-05-2015,06-2015, 07-2015, 08-2015 y 09-2015 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-050-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33033
 gaceta_fecha: "2013-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33033 (2013-01-24)|La Gaceta 33033]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33033 (2013-01-24) - Reforma Ley de Seguridad Poblacional +7|La Gaceta 33033]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-050-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130124-33033/download"
@@ -21,7 +21,7 @@ huella: "2e35cd80450531be"
 | Tipo de acto | Decreto |
 | Número | PCM-050-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33033 (2013-01-24)\|La Gaceta 33033]] del 2013-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33033 (2013-01-24) - Reforma Ley de Seguridad Poblacional +7\|La Gaceta 33033]] del 2013-01-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-050-2012. |
 

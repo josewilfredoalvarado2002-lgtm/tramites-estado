@@ -6,7 +6,7 @@ titulo: "ACUERDO No.876-2014"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33385
 gaceta_fecha: "2014-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33385 (2014-03-21)|La Gaceta 33385]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33385 (2014-03-21) - Precio del Gas Licuado de Petróleo +1|La Gaceta 33385]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. 876-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140321-33385/download"
@@ -21,7 +21,7 @@ huella: "46dc90fa72e0148b"
 | Tipo de acto | Acuerdo |
 | Número | 876-2014 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33385 (2014-03-21)\|La Gaceta 33385]] del 2014-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33385 (2014-03-21) - Precio del Gas Licuado de Petróleo +1\|La Gaceta 33385]] del 2014-03-21 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. 876-2014. |
 

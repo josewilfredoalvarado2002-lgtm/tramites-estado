@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 440-2016"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34159
 gaceta_fecha: "2016-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34159 (2016-10-11)|La Gaceta 34159]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34159 (2016-10-11) - Instructivo del Impuesto sobre Ventas|La Gaceta 34159]]"
 paginas: "A. 1 - 36"
 sumario: "Acuerdo No. 440-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161011-34159/download"
@@ -21,7 +21,7 @@ huella: "ff7201200cedd94b"
 | Tipo de acto | Acuerdo |
 | Número | 440-2016 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34159 (2016-10-11)\|La Gaceta 34159]] del 2016-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34159 (2016-10-11) - Instructivo del Impuesto sobre Ventas\|La Gaceta 34159]] del 2016-10-11 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Acuerdo No. 440-2016. |
 

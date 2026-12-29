@@ -6,7 +6,7 @@ titulo: "ACUERDO C.G. No. 021-2024"
 emisor: "Secretaría de Estado en el Despacho de Defensa"
 gaceta_numero: 36737
 gaceta_fecha: "2025-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36737 (2025-01-11)|La Gaceta 36737]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36737 (2025-01-11) - Ascensos en las Fuerzas Armadas (6)|La Gaceta 36737]]"
 paginas: "A. 20 - 23"
 sumario: "Acuerdos C.G. No. 019-2024, 020-2024, 021-2024, 022-2024, 023-2024, 025-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250111-36737/download"
@@ -21,7 +21,7 @@ huella: "1f39cd613bd71a0d"
 | Tipo de acto | Acuerdo |
 | Número | 021-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36737 (2025-01-11)\|La Gaceta 36737]] del 2025-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36737 (2025-01-11) - Ascensos en las Fuerzas Armadas (6)\|La Gaceta 36737]] del 2025-01-11 |
 | Páginas | A. 20 - 23 |
 | Según el sumario de La Gaceta | Acuerdos C.G. No. 019-2024, 020-2024, 021-2024, 022-2024, 023-2024, 025-2024 |
 

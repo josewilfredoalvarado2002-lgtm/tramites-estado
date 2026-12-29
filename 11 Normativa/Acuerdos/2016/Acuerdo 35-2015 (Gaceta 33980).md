@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 35-2015"
 emisor: "No consta en la fuente"
 gaceta_numero: 33980
 gaceta_fecha: "2016-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33980 (2016-03-09)|La Gaceta 33980]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33980 (2016-03-09) - Reglamento de Sanciones a Cooperativas +3|La Gaceta 33980]]"
 paginas: "A. 1"
 sumario: "ECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 35-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160309-33980-2/download"
@@ -21,7 +21,7 @@ huella: "85543de69cc04115"
 | Tipo de acto | Acuerdo |
 | Número | 35-2015 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33980 (2016-03-09)\|La Gaceta 33980]] del 2016-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33980 (2016-03-09) - Reglamento de Sanciones a Cooperativas +3\|La Gaceta 33980]] del 2016-03-09 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | ECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 35-2015 |
 

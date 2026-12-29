@@ -6,7 +6,7 @@ titulo: "ACUERDO INHGEOMIN No. SG-111-2024"
 emisor: "Instituto Hondureño de Geología y Minas INHGEOMIN"
 gaceta_numero: 36691
 gaceta_fecha: "2024-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36691 (2024-11-16)|La Gaceta 36691]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36691 (2024-11-16) - Reglamento del Fondo de Beneficio Social +1|La Gaceta 36691]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo INHGEOMIN No. SG-111-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241116-36691/download"
@@ -21,7 +21,7 @@ huella: "3494d15f2faced68"
 | Tipo de acto | Acuerdo |
 | Número | SG-111-2024 |
 | Emisor | Instituto Hondureño de Geología y Minas INHGEOMIN |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36691 (2024-11-16)\|La Gaceta 36691]] del 2024-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36691 (2024-11-16) - Reglamento del Fondo de Beneficio Social +1\|La Gaceta 36691]] del 2024-11-16 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo INHGEOMIN No. SG-111-2024 |
 

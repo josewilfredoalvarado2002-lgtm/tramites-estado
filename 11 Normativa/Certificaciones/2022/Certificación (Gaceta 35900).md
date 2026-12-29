@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35900
 gaceta_fecha: "2022-04-19"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35900 (2022-04-19)|La Gaceta 35900]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35900 (2022-04-19) - Personalidad jurídica agua Sabanetas|La Gaceta 35900]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220419-35900/download"
@@ -21,7 +21,7 @@ huella: "73b0a786fdf29dd7"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35900 (2022-04-19)\|La Gaceta 35900]] del 2022-04-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35900 (2022-04-19) - Personalidad jurídica agua Sabanetas\|La Gaceta 35900]] del 2022-04-19 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

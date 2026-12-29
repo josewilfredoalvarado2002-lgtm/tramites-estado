@@ -6,7 +6,7 @@ titulo: "ACUERDO SDN No. 019E-2022"
 emisor: "Secretaría de Estado en los Despachos de Defensa Nacional"
 gaceta_numero: 35942
 gaceta_fecha: "2022-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35942 (2022-06-06)|La Gaceta 35942]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35942 (2022-06-06) - Reforma Reglamento Mercado de Divisas +10|La Gaceta 35942]]"
 paginas: "A. 5"
 sumario: "Acuerdos SDN No. 019A-2022, 019B-2022, 019C-2022, 019D-2022, 019E-2022, 019F-2022, 019H-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220606-35942/download"
@@ -21,7 +21,7 @@ huella: "044aeec6fce56188"
 | Tipo de acto | Acuerdo |
 | Número | 019E-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35942 (2022-06-06)\|La Gaceta 35942]] del 2022-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35942 (2022-06-06) - Reforma Reglamento Mercado de Divisas +10\|La Gaceta 35942]] del 2022-06-06 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos SDN No. 019A-2022, 019B-2022, 019C-2022, 019D-2022, 019E-2022, 019F-2022, 019H-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No.09/2022.- Sesión No.3972 del 2 de junio"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35942
 gaceta_fecha: "2022-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35942 (2022-06-06)|La Gaceta 35942]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35942 (2022-06-06) - Reforma Reglamento Mercado de Divisas +10|La Gaceta 35942]]"
 paginas: "A. 6 - 14"
 sumario: "Acuerdos Nos. 09/2022, 10/2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220606-35942/download"
@@ -21,7 +21,7 @@ huella: "e98eaf230c9ca802"
 | Tipo de acto | Acuerdo |
 | Número | 09/2022 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35942 (2022-06-06)\|La Gaceta 35942]] del 2022-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35942 (2022-06-06) - Reforma Reglamento Mercado de Divisas +10\|La Gaceta 35942]] del 2022-06-06 |
 | Páginas | A. 6 - 14 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 09/2022, 10/2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 008-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34266
 gaceta_fecha: "2017-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34266 (2017-02-15)|La Gaceta 34266]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34266 (2017-02-15) - Reglamento Ley de Eficiencia, artículo 28 +3|La Gaceta 34266]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo No. 008-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170215-34266/download"
@@ -21,7 +21,7 @@ huella: "1ebbc95f49d232c8"
 | Tipo de acto | Acuerdo |
 | Número | 008-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34266 (2017-02-15)\|La Gaceta 34266]] del 2017-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34266 (2017-02-15) - Reglamento Ley de Eficiencia, artículo 28 +3\|La Gaceta 34266]] del 2017-02-15 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 008-2017 |
 

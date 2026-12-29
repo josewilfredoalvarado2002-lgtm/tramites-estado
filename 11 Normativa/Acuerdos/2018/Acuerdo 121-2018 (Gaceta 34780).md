@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 121-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34780
 gaceta_fecha: "2018-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34780 (2018-10-29)|La Gaceta 34780]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34780 (2018-10-29) - Contingentes arancelarios 2019 +5|La Gaceta 34780]]"
 paginas: "A. 5 - 7"
 sumario: "Acuerdos Ministeriales Nos. 120-2018, 121-2018, 122-2018, 123-2018, 124-2018; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo número-030-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181029-34780/download"
@@ -21,7 +21,7 @@ huella: "837e2200f6129ff3"
 | Tipo de acto | Acuerdo |
 | Número | 121-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34780 (2018-10-29)\|La Gaceta 34780]] del 2018-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34780 (2018-10-29) - Contingentes arancelarios 2019 +5\|La Gaceta 34780]] del 2018-10-29 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 120-2018, 121-2018, 122-2018, 123-2018, 124-2018; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo número-030-2018 |
 

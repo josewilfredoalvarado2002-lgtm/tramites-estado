@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 85-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35348
 gaceta_fecha: "2020-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35348 (2020-08-20)|La Gaceta 35348]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35348 (2020-08-20) - Subsecretario de Promoción y Mercadeo +9|La Gaceta 35348]]"
 paginas: "A. 6"
 sumario: "Acuerdos números 65-2020, 66-2020, 67-2020, 68-2020, 69-2020, 78-2020,84-2020, 85-2020, 86-2020, 127-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200820-35348/download"
@@ -21,7 +21,7 @@ huella: "1e8145eddd3edad3"
 | Tipo de acto | Acuerdo |
 | Número | 85-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35348 (2020-08-20)\|La Gaceta 35348]] del 2020-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35348 (2020-08-20) - Subsecretario de Promoción y Mercadeo +9\|La Gaceta 35348]] del 2020-08-20 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos números 65-2020, 66-2020, 67-2020, 68-2020, 69-2020, 78-2020,84-2020, 85-2020, 86-2020, 127-2019 |
 

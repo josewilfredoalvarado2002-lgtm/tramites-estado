@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 00011-DGAJT-C-2017"
 emisor: "SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL"
 gaceta_numero: 34547
 gaceta_fecha: "2018-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34547 (2018-01-20)|La Gaceta 34547]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34547 (2018-01-20) - Acuerdo de Cooperación con Rusia|La Gaceta 34547]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 00011-DGAJT-C-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180120-34547/download"
@@ -21,7 +21,7 @@ huella: "e68b5d4d26f30d7b"
 | Tipo de acto | Acuerdo |
 | Número | 00011-DGAJT-C-2017 |
 | Emisor | SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34547 (2018-01-20)\|La Gaceta 34547]] del 2018-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34547 (2018-01-20) - Acuerdo de Cooperación con Rusia\|La Gaceta 34547]] del 2018-01-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 00011-DGAJT-C-2017 |
 

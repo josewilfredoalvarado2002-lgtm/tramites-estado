@@ -6,7 +6,7 @@ titulo: "DECRETO No. 135-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32936
 gaceta_fecha: "2012-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28)|La Gaceta 32936]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28) - Suspensión Ley Carrera Adm. Municipal +2|La Gaceta 32936]]"
 paginas: "A. 2 - 3"
 sumario: "Decretos Nos.: 131-2012 y 135-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120928-32936/download"
@@ -21,7 +21,7 @@ huella: "7960bc2f43197aec"
 | Tipo de acto | Decreto |
 | Número | 135-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28)\|La Gaceta 32936]] del 2012-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32936 (2012-09-28) - Suspensión Ley Carrera Adm. Municipal +2\|La Gaceta 32936]] del 2012-09-28 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos.: 131-2012 y 135-2012. |
 

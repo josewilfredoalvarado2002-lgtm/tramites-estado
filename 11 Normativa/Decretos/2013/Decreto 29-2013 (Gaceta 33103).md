@@ -6,7 +6,7 @@ titulo: "DECRETO No. 29-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33103
 gaceta_fecha: "2013-04-19"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33103 (2013-04-19)|La Gaceta 33103]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33103 (2013-04-19) - Reglamento de Ayudas Sociales +1|La Gaceta 33103]]"
 paginas: "A. 1 - 77"
 sumario: "PODER LEGISLATIVO29-2013 Decreta: Aprobar en todas y cada una de las partes los Contratos de facilidad de Crédito, suscritos el 19 de febrero de 2013 entre el ING BANK N.V. con el apoyo de EKSPORT KREDIT FONDEN (EKF) por un monto de veintidós millones cuatrocientos noventa y ocho mil novecientos sesenta y dos Euros (EUR 22,498,962.00) y el ING BANK N.V. por un monto de tres millones ochocientos noventa y siete mil ciento setenta y siete Euros (EUR. 3,897,177.00), en su condición de Prestamista y el Gobierno de la República de Honduras en su condición de Prestatario del financiamiento para la ejecución del “Proyecto Modernización de Equipamiento para Observación Medioambiental y de Protección Civil Fase II”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130419-33103/download"
@@ -21,7 +21,7 @@ huella: "f18b6b3dfde350d2"
 | Tipo de acto | Decreto |
 | Número | 29-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33103 (2013-04-19)\|La Gaceta 33103]] del 2013-04-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33103 (2013-04-19) - Reglamento de Ayudas Sociales +1\|La Gaceta 33103]] del 2013-04-19 |
 | Páginas | A. 1 - 77 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO29-2013 Decreta: Aprobar en todas y cada una de las partes los Contratos de facilidad de Crédito, suscritos el 19 de febrero de 2013 entre el ING BANK N.V. con el apoyo de EKSPORT KREDIT FONDEN (EKF) por un monto de veintidós millones cuatrocientos noventa y ocho mil novecientos sesenta y dos Euros (EUR 22,498,962.00) y el ING BANK N.V. por un monto de tres millones ochocientos noventa y siete mil ciento setenta y siete Euros (EUR. 3,897,177.00), en su condición de Prestamista y el Gobierno de la República de Honduras en su condición de Prestatario del financiamiento para la ejecución del “Proyecto Modernización de Equipamiento para Observación Medioambiental y de Protección Civil Fase II”. |
 

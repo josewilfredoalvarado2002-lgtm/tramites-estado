@@ -6,7 +6,7 @@ titulo: "DECRETO No. 178-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33233
 gaceta_fecha: "2013-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33233 (2013-09-19)|La Gaceta 33233]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33233 (2013-09-19) - Revisión de expedientes de la SERNA +2|La Gaceta 33233]]"
 paginas: "A. 1 - 2"
 sumario: "PODER LEGISLATIVO178-2013 Decreta: La Secretaría de Estado en el Despacho de Recursos Naturales y Ambiente (SERNA), debe practicar una revisión de oficio a los expedientes administrativos de todos aquellos proyectos de generación de energía renovable (eólica, hídrica, solar y cualquier otra similar). Decreto No. 214-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130919-33233/download"
@@ -21,7 +21,7 @@ huella: "ff49084157596ccb"
 | Tipo de acto | Decreto |
 | Número | 178-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33233 (2013-09-19)\|La Gaceta 33233]] del 2013-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33233 (2013-09-19) - Revisión de expedientes de la SERNA +2\|La Gaceta 33233]] del 2013-09-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO178-2013 Decreta: La Secretaría de Estado en el Despacho de Recursos Naturales y Ambiente (SERNA), debe practicar una revisión de oficio a los expedientes administrativos de todos aquellos proyectos de generación de energía renovable (eólica, hídrica, solar y cualquier otra similar). Decreto No. 214-2013 |
 

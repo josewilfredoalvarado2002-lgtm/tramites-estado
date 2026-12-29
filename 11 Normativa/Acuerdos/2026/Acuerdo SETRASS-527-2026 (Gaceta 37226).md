@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS-527-2026"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 37226
 gaceta_fecha: "2026-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37226 (2026-08-21)|La Gaceta 37226]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37226 (2026-08-21) - Regulación del Decreto PCM-014-2026 +1|La Gaceta 37226]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo No. SETRASS-527-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260821-37226/download"
@@ -21,7 +21,7 @@ huella: "5a2c6bdd4ad2f5ea"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-527-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37226 (2026-08-21)\|La Gaceta 37226]] del 2026-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37226 (2026-08-21) - Regulación del Decreto PCM-014-2026 +1\|La Gaceta 37226]] del 2026-08-21 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo No. SETRASS-527-2026 |
 

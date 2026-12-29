@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 35881
 gaceta_fecha: "2022-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35881 (2022-03-24)|La Gaceta 35881]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35881 (2022-03-24) - Sitio de Vida Silvestre Iriona Limón +3|La Gaceta 35881]]"
 paginas: "A. 6 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220324-35881/download"
@@ -21,7 +21,7 @@ huella: "c188641ff86dd936"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35881 (2022-03-24)\|La Gaceta 35881]] del 2022-03-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35881 (2022-03-24) - Sitio de Vida Silvestre Iriona Limón +3\|La Gaceta 35881]] del 2022-03-24 |
 | Páginas | A. 6 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

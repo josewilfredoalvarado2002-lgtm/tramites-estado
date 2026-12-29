@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 217-2019"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35096
 gaceta_fecha: "2019-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12)|La Gaceta 35096]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12) - Política Pública de Educación Inclusiva +4|La Gaceta 35096]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdo Ejecutivo No. 217-2019, 218-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191112-35096/download"
@@ -21,7 +21,7 @@ huella: "9f68d4057d59bb53"
 | Tipo de acto | Acuerdo |
 | Número | 217-2019 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12)\|La Gaceta 35096]] del 2019-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12) - Política Pública de Educación Inclusiva +4\|La Gaceta 35096]] del 2019-11-12 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 217-2019, 218-2019 |
 

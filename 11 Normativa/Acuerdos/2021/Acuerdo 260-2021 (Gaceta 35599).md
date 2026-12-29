@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 260-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35599
 gaceta_fecha: "2021-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14)|La Gaceta 35599]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14) - Reforma Ley Elecciones Primarias 2021 +5|La Gaceta 35599]]"
 paginas: "A. 10 - 20"
 sumario: "Acuerdo No. 260-2021, Acuerdo Número 489-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210514-35599/download"
@@ -21,7 +21,7 @@ huella: "4edb85d8c74b0ace"
 | Tipo de acto | Acuerdo |
 | Número | 260-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14)\|La Gaceta 35599]] del 2021-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35599 (2021-05-14) - Reforma Ley Elecciones Primarias 2021 +5\|La Gaceta 35599]] del 2021-05-14 |
 | Páginas | A. 10 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 260-2021, Acuerdo Número 489-2020 |
 

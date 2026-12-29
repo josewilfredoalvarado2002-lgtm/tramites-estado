@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 0645-ARSA-2026"
 emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 37318
 gaceta_fecha: "2026-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11)|La Gaceta 37318]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11) - Reforma Reglamento Valores de la ENEE +7|La Gaceta 37318]]"
 paginas: "A. 40 - 44"
 sumario: "Acuerdos Nos. 0645-ARSA-2026, 0646-ARSA-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261211-37318/download"
@@ -21,7 +21,7 @@ huella: "c9603861c7a7949f"
 | Tipo de acto | Acuerdo |
 | Número | 0645-ARSA-2026 |
 | Emisor | Agencia de Regulación Sanitaria (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11)\|La Gaceta 37318]] del 2026-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11) - Reforma Reglamento Valores de la ENEE +7\|La Gaceta 37318]] del 2026-12-11 |
 | Páginas | A. 40 - 44 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 0645-ARSA-2026, 0646-ARSA-2026 |
 

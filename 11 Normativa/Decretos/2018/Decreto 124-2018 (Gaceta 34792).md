@@ -6,7 +6,7 @@ titulo: "DECRETO No. 124-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34792
 gaceta_fecha: "2018-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34792 (2018-11-12)|La Gaceta 34792]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34792 (2018-11-12) - Reforma Reglamento de Facturación +4|La Gaceta 34792]]"
 paginas: "A. 3 - 5"
 sumario: "Decretos Nos. 123-2018, 124-2018, 155-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181112-34792/download"
@@ -21,7 +21,7 @@ huella: "708de2b96ed75a11"
 | Tipo de acto | Decreto |
 | Número | 124-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34792 (2018-11-12)\|La Gaceta 34792]] del 2018-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34792 (2018-11-12) - Reforma Reglamento de Facturación +4\|La Gaceta 34792]] del 2018-11-12 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 123-2018, 124-2018, 155-2018 |
 

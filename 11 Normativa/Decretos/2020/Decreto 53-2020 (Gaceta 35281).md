@@ -6,7 +6,7 @@ titulo: "DECRETO No. 53-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35281
 gaceta_fecha: "2020-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35281 (2020-06-12)|La Gaceta 35281]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35281 (2020-06-12) - Reforma Ley del Ministerio Público +2|La Gaceta 35281]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 53-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200612-35281/download"
@@ -21,7 +21,7 @@ huella: "d6a2d29c825e8862"
 | Tipo de acto | Decreto |
 | Número | 53-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35281 (2020-06-12)\|La Gaceta 35281]] del 2020-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35281 (2020-06-12) - Reforma Ley del Ministerio Público +2\|La Gaceta 35281]] del 2020-06-12 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 53-2020 |
 

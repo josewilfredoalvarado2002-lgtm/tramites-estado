@@ -6,7 +6,7 @@ titulo: "DECRETO No. 255-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37295
 gaceta_fecha: "2026-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37295 (2026-11-14)|La Gaceta 37295]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37295 (2026-11-14) - Ley de Eliminación de Túmulos +2|La Gaceta 37295]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos. 255-2026, 257-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261114-37295/download"
@@ -21,7 +21,7 @@ huella: "5cb54aa6170ce38f"
 | Tipo de acto | Decreto |
 | Número | 255-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37295 (2026-11-14)\|La Gaceta 37295]] del 2026-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37295 (2026-11-14) - Ley de Eliminación de Túmulos +2\|La Gaceta 37295]] del 2026-11-14 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 255-2026, 257-2026 |
 

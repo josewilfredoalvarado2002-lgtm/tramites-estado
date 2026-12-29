@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Consejo Nacional Eléctoral CNE"
 gaceta_numero: 35710
 gaceta_fecha: "2021-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35710 (2021-09-06)|La Gaceta 35710]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35710 (2021-09-06) - Endeudamiento de Municipalidad de Danlí +2|La Gaceta 35710]]"
 paginas: "A. 6 - 16"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210906-35710/download"
@@ -21,7 +21,7 @@ huella: "d4f3e81730b5041c"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Consejo Nacional Eléctoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35710 (2021-09-06)\|La Gaceta 35710]] del 2021-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35710 (2021-09-06) - Endeudamiento de Municipalidad de Danlí +2\|La Gaceta 35710]] del 2021-09-06 |
 | Páginas | A. 6 - 16 |
 | Según el sumario de La Gaceta | Certificación |
 

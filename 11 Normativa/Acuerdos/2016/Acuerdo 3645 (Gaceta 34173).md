@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 3645"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 34173
 gaceta_fecha: "2016-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34173 (2016-10-29)|La Gaceta 34173]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34173 (2016-10-29) - Enmienda Préstamo FIDA I-899-HN +3|La Gaceta 34173]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 3645"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161029-34173/download"
@@ -21,7 +21,7 @@ huella: "9664da020cdcbf71"
 | Tipo de acto | Acuerdo |
 | Número | 3645 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34173 (2016-10-29)\|La Gaceta 34173]] del 2016-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34173 (2016-10-29) - Enmienda Préstamo FIDA I-899-HN +3\|La Gaceta 34173]] del 2016-10-29 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 3645 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-012-2017"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34630
 gaceta_fecha: "2018-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34630 (2018-05-03)|La Gaceta 34630]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34630 (2018-05-03) - Estrategia de Cuencas Hidrográficas +1|La Gaceta 34630]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo número-012-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180503-34630/download"
@@ -21,7 +21,7 @@ huella: "71cefcb4944d54bb"
 | Tipo de acto | Acuerdo |
 | Número | 012-2017 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34630 (2018-05-03)\|La Gaceta 34630]] del 2018-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34630 (2018-05-03) - Estrategia de Cuencas Hidrográficas +1\|La Gaceta 34630]] del 2018-05-03 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número-012-2017 |
 

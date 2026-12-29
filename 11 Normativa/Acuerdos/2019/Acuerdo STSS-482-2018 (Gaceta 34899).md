@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-482-2018"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34899
 gaceta_fecha: "2019-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34899 (2019-03-19)|La Gaceta 34899]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34899 (2019-03-19) - Miembros del Consejo Directivo del INFOP +4|La Gaceta 34899]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos. STSS-482-2018, STSS-487-2018, STSS-506-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190319-34899/download"
@@ -21,7 +21,7 @@ huella: "6d2e5a5080bab1fc"
 | Tipo de acto | Acuerdo |
 | Número | STSS-482-2018 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34899 (2019-03-19)\|La Gaceta 34899]] del 2019-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34899 (2019-03-19) - Miembros del Consejo Directivo del INFOP +4\|La Gaceta 34899]] del 2019-03-19 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos. STSS-482-2018, STSS-487-2018, STSS-506-2018 |
 

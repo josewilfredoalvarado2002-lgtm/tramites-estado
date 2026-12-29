@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 204-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35400
 gaceta_fecha: "2020-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35400 (2020-10-15)|La Gaceta 35400]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35400 (2020-10-15) - Requisitos de contingentes de importación +3|La Gaceta 35400]]"
 paginas: "A. 12"
 sumario: "Acuerdo Ministerial No. 049-SEDIS-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 202-2020, 203-2020, 204-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201015-35400/download"
@@ -21,7 +21,7 @@ huella: "b5bd7f1834e4cc57"
 | Tipo de acto | Acuerdo |
 | Número | 204-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35400 (2020-10-15)\|La Gaceta 35400]] del 2020-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35400 (2020-10-15) - Requisitos de contingentes de importación +3\|La Gaceta 35400]] del 2020-10-15 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 049-SEDIS-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 202-2020, 203-2020, 204-2020 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 133-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32956
 gaceta_fecha: "2012-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32956 (2012-10-24)|La Gaceta 32956]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32956 (2012-10-24) - Contrato supervisión CA-4 a San José de Copán +1|La Gaceta 32956]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto No. 133-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121024-32956/download"
@@ -21,7 +21,7 @@ huella: "aa914ce36c2cd6ef"
 | Tipo de acto | Decreto |
 | Número | 133-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32956 (2012-10-24)\|La Gaceta 32956]] del 2012-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32956 (2012-10-24) - Contrato supervisión CA-4 a San José de Copán +1\|La Gaceta 32956]] del 2012-10-24 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 133-2012 |
 

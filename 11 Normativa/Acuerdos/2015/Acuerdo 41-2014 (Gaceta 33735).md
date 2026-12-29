@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 41-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33735
 gaceta_fecha: "2015-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33735 (2015-05-21)|La Gaceta 33735]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33735 (2015-05-21) - Reglamento Ley sobre Firmas Electrónicas +2|La Gaceta 33735]]"
 paginas: "A. 14 - 34"
 sumario: "Acuerdo Ejecutivo Número 41-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150521-33735/download"
@@ -21,7 +21,7 @@ huella: "2d521a5ce6067b0e"
 | Tipo de acto | Acuerdo |
 | Número | 41-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33735 (2015-05-21)\|La Gaceta 33735]] del 2015-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33735 (2015-05-21) - Reglamento Ley sobre Firmas Electrónicas +2\|La Gaceta 33735]] del 2015-05-21 |
 | Páginas | A. 14 - 34 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 41-2014. |
 

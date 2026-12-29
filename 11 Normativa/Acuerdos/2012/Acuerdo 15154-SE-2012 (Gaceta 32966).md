@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 15154-SE-2012"
 emisor: "Secretaría de Educación"
 gaceta_numero: 32966
 gaceta_fecha: "2012-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32966 (2012-11-05)|La Gaceta 32966]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32966 (2012-11-05) - Reglamento Bachillerato Técnico Profesional +5|La Gaceta 32966]]"
 paginas: "A. 6 - 13"
 sumario: "Acuerdo. Nos.: 15154-SE-2012, 15155- SE-2012 y 15575-SE-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121105-32966/download"
@@ -21,7 +21,7 @@ huella: "97eace9446cd4563"
 | Tipo de acto | Acuerdo |
 | Número | 15154-SE-2012 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32966 (2012-11-05)\|La Gaceta 32966]] del 2012-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32966 (2012-11-05) - Reglamento Bachillerato Técnico Profesional +5\|La Gaceta 32966]] del 2012-11-05 |
 | Páginas | A. 6 - 13 |
 | Según el sumario de La Gaceta | Acuerdo. Nos.: 15154-SE-2012, 15155- SE-2012 y 15575-SE-2012. |
 

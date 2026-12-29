@@ -6,7 +6,7 @@ titulo: "DECRETO No. 23-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36259
 gaceta_fecha: "2023-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36259 (2023-06-20)|La Gaceta 36259]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36259 (2023-06-20) - Ratificación Decreto PCM-10-2023|La Gaceta 36259]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 23-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230620-36259/download"
@@ -21,7 +21,7 @@ huella: "46eeb801c821b4a7"
 | Tipo de acto | Decreto |
 | Número | 23-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36259 (2023-06-20)\|La Gaceta 36259]] del 2023-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36259 (2023-06-20) - Ratificación Decreto PCM-10-2023\|La Gaceta 36259]] del 2023-06-20 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 23-2023 |
 

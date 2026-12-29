@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 0008-ARSA-2025"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36844
 gaceta_fecha: "2025-05-22"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36844 (2025-05-22)|La Gaceta 36844]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36844 (2025-05-22) - Proyecto Mercados Saludables|La Gaceta 36844]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número 0008-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250522-36844/download"
@@ -21,7 +21,7 @@ huella: "3958a40ed357fd2a"
 | Tipo de acto | Acuerdo |
 | Número | 0008-ARSA-2025 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36844 (2025-05-22)\|La Gaceta 36844]] del 2025-05-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36844 (2025-05-22) - Proyecto Mercados Saludables\|La Gaceta 36844]] del 2025-05-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 0008-ARSA-2025 |
 

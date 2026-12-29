@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 144-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33718
 gaceta_fecha: "2015-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33718 (2015-04-30)|La Gaceta 33718]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33718 (2015-04-30) - Ley Profesiones No Financieras Designadas +17|La Gaceta 33718]]"
 paginas: "A. 37 - 38"
 sumario: "Acuerdos Nos.: 1-A-2015, 1-B-2015, 1-C-2015, 1-D-2015, 1-EEE-2015, 141-2015, 142-2015, 143-2015, 144-2015, 145-2015, 146-2015, 2125-2014, 2126- 014,2133-2014 y 2150-2014. A.34-39"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150430-33718/download"
@@ -21,7 +21,7 @@ huella: "0545092b0e5a7fcb"
 | Tipo de acto | Acuerdo |
 | Número | 144-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33718 (2015-04-30)\|La Gaceta 33718]] del 2015-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33718 (2015-04-30) - Ley Profesiones No Financieras Designadas +17\|La Gaceta 33718]] del 2015-04-30 |
 | Páginas | A. 37 - 38 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1-A-2015, 1-B-2015, 1-C-2015, 1-D-2015, 1-EEE-2015, 141-2015, 142-2015, 143-2015, 144-2015, 145-2015, 146-2015, 2125-2014, 2126- 014,2133-2014 y 2150-2014. A.34-39 |
 

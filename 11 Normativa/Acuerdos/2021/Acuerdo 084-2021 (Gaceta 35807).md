@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 084-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35807
 gaceta_fecha: "2021-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35807 (2021-12-27)|La Gaceta 35807]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35807 (2021-12-27) - Reglamento Ley de Protección al Consumidor +2|La Gaceta 35807]]"
 paginas: "A. 1 - 29"
 sumario: "Acuerdo No. 084-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211227-35807/download"
@@ -21,7 +21,7 @@ huella: "cf5133a7a0fb2b48"
 | Tipo de acto | Acuerdo |
 | Número | 084-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35807 (2021-12-27)\|La Gaceta 35807]] del 2021-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35807 (2021-12-27) - Reglamento Ley de Protección al Consumidor +2\|La Gaceta 35807]] del 2021-12-27 |
 | Páginas | A. 1 - 29 |
 | Según el sumario de La Gaceta | Acuerdo No. 084-2021 |
 

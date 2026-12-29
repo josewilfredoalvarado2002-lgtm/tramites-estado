@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0643-SE-18"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34862
 gaceta_fecha: "2019-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34862 (2019-02-04)|La Gaceta 34862]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34862 (2019-02-04) - Licitación privada de la Industria Militar +2|La Gaceta 34862]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdo No. 0643-SE-18"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190204-34862/download"
@@ -21,7 +21,7 @@ huella: "7327f0158d19dec9"
 | Tipo de acto | Acuerdo |
 | Número | 0643-SE-18 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34862 (2019-02-04)\|La Gaceta 34862]] del 2019-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34862 (2019-02-04) - Licitación privada de la Industria Militar +2\|La Gaceta 34862]] del 2019-02-04 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 0643-SE-18 |
 

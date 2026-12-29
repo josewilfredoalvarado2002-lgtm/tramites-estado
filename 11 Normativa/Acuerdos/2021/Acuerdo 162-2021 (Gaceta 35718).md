@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 162-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35718
 gaceta_fecha: "2021-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35718 (2021-09-14)|La Gaceta 35718]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35718 (2021-09-14) - Resolución COMIECO 449-2021 +2|La Gaceta 35718]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Ministeriales nos. 162-2021, 163-2021, 164-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210914-35718/download"
@@ -21,7 +21,7 @@ huella: "92628b16f392f9b6"
 | Tipo de acto | Acuerdo |
 | Número | 162-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35718 (2021-09-14)\|La Gaceta 35718]] del 2021-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35718 (2021-09-14) - Resolución COMIECO 449-2021 +2\|La Gaceta 35718]] del 2021-09-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales nos. 162-2021, 163-2021, 164-2021 |
 

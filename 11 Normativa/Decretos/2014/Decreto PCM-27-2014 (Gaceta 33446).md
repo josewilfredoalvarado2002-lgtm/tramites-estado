@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM-27-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33446
 gaceta_fecha: "2014-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33446 (2014-06-06)|La Gaceta 33446]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33446 (2014-06-06) - Reforma Reglamento de Viáticos Judicial +8|La Gaceta 33446]]"
 paginas: "A. 34 - 40"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140606-33446/download"
@@ -21,7 +21,7 @@ huella: "f92eb2f811d1c9d9"
 | Tipo de acto | Decreto |
 | Número | PCM-27-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33446 (2014-06-06)\|La Gaceta 33446]] del 2014-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33446 (2014-06-06) - Reforma Reglamento de Viáticos Judicial +8\|La Gaceta 33446]] del 2014-06-06 |
 | Páginas | A. 34 - 40 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

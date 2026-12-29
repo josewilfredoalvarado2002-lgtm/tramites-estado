@@ -6,7 +6,7 @@ titulo: "ACUERDO N. STSS-357-2019"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35023
 gaceta_fecha: "2019-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15)|La Gaceta 35023]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15) - Programa Con Chamba Vivís Mejor +4|La Gaceta 35023]]"
 paginas: "A. 12 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190815-35023/download"
@@ -21,7 +21,7 @@ huella: "05b2467843a11f19"
 | Tipo de acto | Acuerdo |
 | Número | STSS-357-2019 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15)\|La Gaceta 35023]] del 2019-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15) - Programa Con Chamba Vivís Mejor +4\|La Gaceta 35023]] del 2019-08-15 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 18-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32819
 gaceta_fecha: "2012-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32819 (2012-05-14)|La Gaceta 32819]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32819 (2012-05-14) - Modificación de contrato, Préstamo BID 1565|La Gaceta 32819]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto No.: 18-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120514-32819/download"
@@ -21,7 +21,7 @@ huella: "b29e21917eb44f47"
 | Tipo de acto | Decreto |
 | Número | 18-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32819 (2012-05-14)\|La Gaceta 32819]] del 2012-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32819 (2012-05-14) - Modificación de contrato, Préstamo BID 1565\|La Gaceta 32819]] del 2012-05-14 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto No.: 18-2012. |
 

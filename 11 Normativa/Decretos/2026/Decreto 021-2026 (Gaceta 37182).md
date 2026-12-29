@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 021-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37182
 gaceta_fecha: "2026-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37182 (2026-07-01)|La Gaceta 37182]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37182 (2026-07-01) - Subsidio a la energía eléctrica +6|La Gaceta 37182]]"
 paginas: "A. 6 - 9"
 sumario: "Decretos Ejecutivos Números 020-2026, 021-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260701-37182/download"
@@ -21,7 +21,7 @@ huella: "ef26ba6fb0e485ec"
 | Tipo de acto | Decreto |
 | Número | 021-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37182 (2026-07-01)\|La Gaceta 37182]] del 2026-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37182 (2026-07-01) - Subsidio a la energía eléctrica +6\|La Gaceta 37182]] del 2026-07-01 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números 020-2026, 021-2026 |
 

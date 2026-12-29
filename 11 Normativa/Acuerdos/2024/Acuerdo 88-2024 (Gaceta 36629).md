@@ -6,7 +6,7 @@ titulo: "ACUERDO INHGEOMIN No. 88/2024"
 emisor: "Instituto Hondureño de Geología y Minas “INHGEOMIN”"
 gaceta_numero: 36629
 gaceta_fecha: "2024-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36629 (2024-09-03)|La Gaceta 36629]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36629 (2024-09-03) - Sistema de Gestión Minera Municipal|La Gaceta 36629]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo INHGEOMIN No. 88/2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240903-36629/download"
@@ -21,7 +21,7 @@ huella: "7c5480f3ebb2b699"
 | Tipo de acto | Acuerdo |
 | Número | 88/2024 |
 | Emisor | Instituto Hondureño de Geología y Minas “INHGEOMIN” |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36629 (2024-09-03)\|La Gaceta 36629]] del 2024-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36629 (2024-09-03) - Sistema de Gestión Minera Municipal\|La Gaceta 36629]] del 2024-09-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo INHGEOMIN No. 88/2024 |
 

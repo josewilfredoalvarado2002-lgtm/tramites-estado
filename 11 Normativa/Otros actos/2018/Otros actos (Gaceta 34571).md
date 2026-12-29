@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34571
 gaceta_fecha: "2018-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34571 (2018-02-17)|La Gaceta 34571]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34571 (2018-02-17) - Fe de errata, Gaceta 34446 +1|La Gaceta 34571]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180217-34571/download"
@@ -21,7 +21,7 @@ huella: "33473facc205ec95"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34571 (2018-02-17)\|La Gaceta 34571]] del 2018-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34571 (2018-02-17) - Fe de errata, Gaceta 34446 +1\|La Gaceta 34571]] del 2018-02-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

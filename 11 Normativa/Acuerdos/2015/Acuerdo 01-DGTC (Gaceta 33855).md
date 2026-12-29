@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-DGTC"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 33855
 gaceta_fecha: "2015-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33855 (2015-10-10)|La Gaceta 33855]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33855 (2015-10-10) - Memorándum sobre Marco de Acción Regional|La Gaceta 33855]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 01-DGTC."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151010-33855/download"
@@ -21,7 +21,7 @@ huella: "9da1b0f157499a7c"
 | Tipo de acto | Acuerdo |
 | Número | 01-DGTC |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33855 (2015-10-10)\|La Gaceta 33855]] del 2015-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33855 (2015-10-10) - Memorándum sobre Marco de Acción Regional\|La Gaceta 33855]] del 2015-10-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 01-DGTC. |
 

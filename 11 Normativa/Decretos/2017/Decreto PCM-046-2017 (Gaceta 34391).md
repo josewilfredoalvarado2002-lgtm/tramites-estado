@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-046-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34391
 gaceta_fecha: "2017-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34391 (2017-07-15)|La Gaceta 34391]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34391 (2017-07-15) - Autorización a COALIANZA para fideicomiso +2|La Gaceta 34391]]"
 paginas: "A. 2 - 7"
 sumario: "Decreto No. 27-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-046-2017; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos No. 07-2017, 08-2017, 09-2017Resolución No. 954-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170715-34391/download"
@@ -21,7 +21,7 @@ huella: "c5555a8cfee09a9b"
 | Tipo de acto | Decreto |
 | Número | PCM-046-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34391 (2017-07-15)\|La Gaceta 34391]] del 2017-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34391 (2017-07-15) - Autorización a COALIANZA para fideicomiso +2\|La Gaceta 34391]] del 2017-07-15 |
 | Páginas | A. 2 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 27-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-046-2017; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos No. 07-2017, 08-2017, 09-2017Resolución No. 954-2016 |
 

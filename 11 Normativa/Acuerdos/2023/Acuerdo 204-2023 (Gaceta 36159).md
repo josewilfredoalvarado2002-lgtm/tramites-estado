@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 204-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36159
 gaceta_fecha: "2023-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36159 (2023-02-18)|La Gaceta 36159]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36159 (2023-02-18) - Derogación de acuerdos de delegación +3|La Gaceta 36159]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo No. 204-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230218-36159/download"
@@ -21,7 +21,7 @@ huella: "9097a05eeadd083e"
 | Tipo de acto | Acuerdo |
 | Número | 204-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36159 (2023-02-18)\|La Gaceta 36159]] del 2023-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36159 (2023-02-18) - Derogación de acuerdos de delegación +3\|La Gaceta 36159]] del 2023-02-18 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 204-2023 |
 

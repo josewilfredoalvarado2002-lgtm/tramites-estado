@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 24-2022"
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 36036
 gaceta_fecha: "2022-09-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36036 (2022-09-24)|La Gaceta 36036]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36036 (2022-09-24) - Emergencia por temporada ciclónica|La Gaceta 36036]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 24-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220924-36036/download"
@@ -21,7 +21,7 @@ huella: "f7ffb6da89ab9f36"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36036 (2022-09-24)\|La Gaceta 36036]] del 2022-09-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36036 (2022-09-24) - Emergencia por temporada ciclónica\|La Gaceta 36036]] del 2022-09-24 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 24-2022 |
 

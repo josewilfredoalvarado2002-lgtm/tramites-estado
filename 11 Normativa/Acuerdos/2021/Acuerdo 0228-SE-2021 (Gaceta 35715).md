@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 0228-SE-2021"
 emisor: "SECRETARÍA DE EDUCACIÓN"
 gaceta_numero: 35715
 gaceta_fecha: "2021-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35715 (2021-09-11)|La Gaceta 35715]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35715 (2021-09-11) - Reglamento Comité de Profesionalización|La Gaceta 35715]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial No. 0228-SE-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210911-35715/download"
@@ -21,7 +21,7 @@ huella: "a720724d4c12068c"
 | Tipo de acto | Acuerdo |
 | Número | 0228-SE-2021 |
 | Emisor | SECRETARÍA DE EDUCACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35715 (2021-09-11)\|La Gaceta 35715]] del 2021-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35715 (2021-09-11) - Reglamento Comité de Profesionalización\|La Gaceta 35715]] del 2021-09-11 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 0228-SE-2021 |
 

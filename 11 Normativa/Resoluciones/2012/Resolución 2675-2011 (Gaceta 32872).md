@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 2675-2011"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 32872
 gaceta_fecha: "2012-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32872 (2012-07-14)|La Gaceta 32872]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32872 (2012-07-14) - Manual de Inventario de Bienes de la UNAH +1|La Gaceta 32872]]"
 paginas: "A. 1 - 5"
 sumario: "Resolución No. 2675-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120714-32872/download"
@@ -21,7 +21,7 @@ huella: "5d8110098576c448"
 | Tipo de acto | Resolución |
 | Número | 2675-2011 |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32872 (2012-07-14)\|La Gaceta 32872]] del 2012-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32872 (2012-07-14) - Manual de Inventario de Bienes de la UNAH +1\|La Gaceta 32872]] del 2012-07-14 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Resolución No. 2675-2011. |
 

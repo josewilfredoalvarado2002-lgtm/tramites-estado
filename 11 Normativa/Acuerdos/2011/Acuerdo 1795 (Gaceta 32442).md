@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 1795"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32442
 gaceta_fecha: "2011-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32442 (2011-02-14)|La Gaceta 32442]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32442 (2011-02-14) - Reglamento Ley de Proyectos de Energía +3|La Gaceta 32442]]"
 paginas: "A. 40 - 41"
 sumario: "Acuerdo Ejecutivo No. 1795 y 1832."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110214-32442/download"
@@ -21,7 +21,7 @@ huella: "01fe3dcd16b1b611"
 | Tipo de acto | Acuerdo |
 | Número | 1795 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32442 (2011-02-14)\|La Gaceta 32442]] del 2011-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32442 (2011-02-14) - Reglamento Ley de Proyectos de Energía +3\|La Gaceta 32442]] del 2011-02-14 |
 | Páginas | A. 40 - 41 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 1795 y 1832. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM-028-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33455
 gaceta_fecha: "2014-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33455 (2014-06-17)|La Gaceta 33455]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33455 (2014-06-17) - Comisión de Reforma Administración Pública +2|La Gaceta 33455]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Ejecutivos Nos.: PCM-028-2014 y PCM-029-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140617-33455/download"
@@ -21,7 +21,7 @@ huella: "ca701a9981a46c1c"
 | Tipo de acto | Decreto |
 | Número | PCM-028-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33455 (2014-06-17)\|La Gaceta 33455]] del 2014-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33455 (2014-06-17) - Comisión de Reforma Administración Pública +2\|La Gaceta 33455]] del 2014-06-17 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-028-2014 y PCM-029-2014. |
 

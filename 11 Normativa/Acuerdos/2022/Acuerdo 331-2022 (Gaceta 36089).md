@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 331-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 36089
 gaceta_fecha: "2022-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36089 (2022-11-29)|La Gaceta 36089]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36089 (2022-11-29) - Nombramientos y cancelaciones (3)|La Gaceta 36089]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos.145-2022, 331-2022, 457-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221129-36089/download"
@@ -21,7 +21,7 @@ huella: "de48df359541fc1f"
 | Tipo de acto | Acuerdo |
 | Número | 331-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36089 (2022-11-29)\|La Gaceta 36089]] del 2022-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36089 (2022-11-29) - Nombramientos y cancelaciones (3)\|La Gaceta 36089]] del 2022-11-29 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.145-2022, 331-2022, 457-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0409"
 emisor: "No consta en la fuente"
 gaceta_numero: 32564
 gaceta_fecha: "2011-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32564 (2011-07-11)|La Gaceta 32564]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32564 (2011-07-11) - Tarifa de transporte en clase ejecutiva +1|La Gaceta 32564]]"
 paginas: "A. 1 - 2"
 sumario: "SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA “SOPTRAVI”.Acuerdo No. 0409."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110711-32564/download"
@@ -21,7 +21,7 @@ huella: "23d3929bded43396"
 | Tipo de acto | Acuerdo |
 | Número | 0409 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32564 (2011-07-11)\|La Gaceta 32564]] del 2011-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32564 (2011-07-11) - Tarifa de transporte en clase ejecutiva +1\|La Gaceta 32564]] del 2011-07-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS,TRANSPORTE Y VIVIENDA “SOPTRAVI”.Acuerdo No. 0409. |
 

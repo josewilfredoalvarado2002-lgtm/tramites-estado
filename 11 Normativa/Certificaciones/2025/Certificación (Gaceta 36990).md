@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 36990
 gaceta_fecha: "2025-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36990 (2025-11-11)|La Gaceta 36990]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36990 (2025-11-11) - Modificación de delegación, Exoneraciones +2|La Gaceta 36990]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251111-36990/download"
@@ -21,7 +21,7 @@ huella: "9d0f9ce08b31b5bb"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36990 (2025-11-11)\|La Gaceta 36990]] del 2025-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36990 (2025-11-11) - Modificación de delegación, Exoneraciones +2\|La Gaceta 36990]] del 2025-11-11 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

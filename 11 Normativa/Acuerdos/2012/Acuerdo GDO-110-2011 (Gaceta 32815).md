@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-110-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32815
 gaceta_fecha: "2012-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32815 (2012-05-09)|La Gaceta 32815]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32815 (2012-05-09) - Nombramientos y cancelaciones +6|La Gaceta 32815]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: GDO-110-2011 y GDO-111-2011. (GDFM 22-2011, GDFM 04-2012,GDFM 20-2011, GDFM 21-2011, GDFM 23-2011, Sección “B”)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120509-32815/download"
@@ -21,7 +21,7 @@ huella: "fa9fab168931748f"
 | Tipo de acto | Acuerdo |
 | Número | GDO-110-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32815 (2012-05-09)\|La Gaceta 32815]] del 2012-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32815 (2012-05-09) - Nombramientos y cancelaciones +6\|La Gaceta 32815]] del 2012-05-09 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-110-2011 y GDO-111-2011. (GDFM 22-2011, GDFM 04-2012,GDFM 20-2011, GDFM 21-2011, GDFM 23-2011, Sección “B”). |
 

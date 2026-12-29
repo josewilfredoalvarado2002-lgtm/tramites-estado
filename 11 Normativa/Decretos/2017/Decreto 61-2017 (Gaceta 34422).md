@@ -6,7 +6,7 @@ titulo: "DECRETO No. 61-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34422
 gaceta_fecha: "2017-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34422 (2017-08-21)|La Gaceta 34422]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34422 (2017-08-21) - Reglamento Nacionalización de Mercancías +2|La Gaceta 34422]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 61-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 489-2017; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 0304"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170821-34422/download"
@@ -21,7 +21,7 @@ huella: "1edaefd3de419a8c"
 | Tipo de acto | Decreto |
 | Número | 61-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34422 (2017-08-21)\|La Gaceta 34422]] del 2017-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34422 (2017-08-21) - Reglamento Nacionalización de Mercancías +2\|La Gaceta 34422]] del 2017-08-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 61-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 489-2017; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 0304 |
 

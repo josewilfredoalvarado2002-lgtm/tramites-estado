@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 207"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32521
 gaceta_fecha: "2011-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32521 (2011-05-21)|La Gaceta 32521]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32521 (2011-05-21) - Suscripción de préstamo con un banco +6|La Gaceta 32521]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos.: GDO-166-2010, 207 y 208."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110521-32521/download"
@@ -21,7 +21,7 @@ huella: "48ccc8d99b92e0ca"
 | Tipo de acto | Acuerdo |
 | Número | 207 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32521 (2011-05-21)\|La Gaceta 32521]] del 2011-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32521 (2011-05-21) - Suscripción de préstamo con un banco +6\|La Gaceta 32521]] del 2011-05-21 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-166-2010, 207 y 208. |
 

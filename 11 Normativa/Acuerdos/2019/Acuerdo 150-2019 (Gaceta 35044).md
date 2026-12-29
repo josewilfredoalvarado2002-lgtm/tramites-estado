@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 150-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35044
 gaceta_fecha: "2019-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35044 (2019-09-09)|La Gaceta 35044]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35044 (2019-09-09) - Reglamento de Caja Chica +16|La Gaceta 35044]]"
 paginas: "A. 34 - 48"
 sumario: "Acuerdo No. 150-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190909-35044/download"
@@ -21,7 +21,7 @@ huella: "efde33ffb78a031f"
 | Tipo de acto | Acuerdo |
 | Número | 150-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35044 (2019-09-09)\|La Gaceta 35044]] del 2019-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35044 (2019-09-09) - Reglamento de Caja Chica +16\|La Gaceta 35044]] del 2019-09-09 |
 | Páginas | A. 34 - 48 |
 | Según el sumario de La Gaceta | Acuerdo No. 150-2019 |
 

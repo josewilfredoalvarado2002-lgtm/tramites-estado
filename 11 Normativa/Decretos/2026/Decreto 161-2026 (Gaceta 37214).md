@@ -6,7 +6,7 @@ titulo: "DECRETO No. 161-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37214
 gaceta_fecha: "2026-08-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37214 (2026-08-07)|La Gaceta 37214]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37214 (2026-08-07) - Reforma Presupuesto General 2026|La Gaceta 37214]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 161-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260807-37214/download"
@@ -21,7 +21,7 @@ huella: "4783ba6e292a037d"
 | Tipo de acto | Decreto |
 | Número | 161-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37214 (2026-08-07)\|La Gaceta 37214]] del 2026-08-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37214 (2026-08-07) - Reforma Presupuesto General 2026\|La Gaceta 37214]] del 2026-08-07 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 161-2026 |
 

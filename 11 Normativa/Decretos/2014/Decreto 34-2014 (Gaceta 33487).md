@@ -6,7 +6,7 @@ titulo: "DECRETO No. 34-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33487
 gaceta_fecha: "2014-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33487 (2014-07-24)|La Gaceta 33487]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33487 (2014-07-24) - Reforma Ley Forestal, artículo 106 +13|La Gaceta 33487]]"
 paginas: "A. 4 - 11"
 sumario: "Decretos Nos.: 365-2013, 27-2014, 34-2014.PODER EJECUTIVO: Decreto Ejecutivo Número PCM-021-2014.SECRETARÍA DE ESTADO EN LOS DESPACHOSDE DERECHOS HUMANOS, JUSTICIA, GOBENACIÓN Y DESCENTRALIZACIÓN.Acuerdos Nos.: 32-2014, 33-2014, 34-2014, 40-2014, 422014, 43-2014, 44-2014, 45-2014, 46-2014, 47-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140724-33487/download"
@@ -21,7 +21,7 @@ huella: "d084b10efb4bbcaa"
 | Tipo de acto | Decreto |
 | Número | 34-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33487 (2014-07-24)\|La Gaceta 33487]] del 2014-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33487 (2014-07-24) - Reforma Ley Forestal, artículo 106 +13\|La Gaceta 33487]] del 2014-07-24 |
 | Páginas | A. 4 - 11 |
 | Según el sumario de La Gaceta | Decretos Nos.: 365-2013, 27-2014, 34-2014.PODER EJECUTIVO: Decreto Ejecutivo Número PCM-021-2014.SECRETARÍA DE ESTADO EN LOS DESPACHOSDE DERECHOS HUMANOS, JUSTICIA, GOBENACIÓN Y DESCENTRALIZACIÓN.Acuerdos Nos.: 32-2014, 33-2014, 34-2014, 40-2014, 422014, 43-2014, 44-2014, 45-2014, 46-2014, 47-2014. |
 

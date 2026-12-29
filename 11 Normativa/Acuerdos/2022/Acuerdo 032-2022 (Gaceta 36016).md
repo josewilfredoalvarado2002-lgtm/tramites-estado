@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 032-2022"
 emisor: "Instituto Nacional de Conservación Forestal ICF"
 gaceta_numero: 36016
 gaceta_fecha: "2022-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31)|La Gaceta 36016]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31) - Derogación Decreto 73-2014, sesión congreso +3|La Gaceta 36016]]"
 paginas: "A. 3 - 12"
 sumario: "Acuerdo No. 032-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220831-36016/download"
@@ -21,7 +21,7 @@ huella: "792ff89e890621da"
 | Tipo de acto | Acuerdo |
 | Número | 032-2022 |
 | Emisor | Instituto Nacional de Conservación Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31)\|La Gaceta 36016]] del 2022-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36016 (2022-08-31) - Derogación Decreto 73-2014, sesión congreso +3\|La Gaceta 36016]] del 2022-08-31 |
 | Páginas | A. 3 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 032-2022 |
 

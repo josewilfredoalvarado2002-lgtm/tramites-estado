@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 067-DP-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32497
 gaceta_fecha: "2011-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32497 (2011-04-20)|La Gaceta 32497]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32497 (2011-04-20) - Reforma Reglamento Bono 10 Mil|La Gaceta 32497]]"
 paginas: "A. 1 - 24"
 sumario: "PODER EJECUTIVO067-DP-2011 Acuerda: Reformar el “REGLAMENTODE OPERACIONES DEL PROGRAMA PRESIDENCIAL DE SALUD, EDUCACIÓN Y NUTRICIÓN “BONO 10,000”; reformas que fueron aprobadas po el Gabinete Social, el que en adelante deberá leerse en su totalidad."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110420-32497/download"
@@ -21,7 +21,7 @@ huella: "7f17e5a824415bde"
 | Tipo de acto | Acuerdo |
 | Número | 067-DP-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32497 (2011-04-20)\|La Gaceta 32497]] del 2011-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32497 (2011-04-20) - Reforma Reglamento Bono 10 Mil\|La Gaceta 32497]] del 2011-04-20 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO067-DP-2011 Acuerda: Reformar el “REGLAMENTODE OPERACIONES DEL PROGRAMA PRESIDENCIAL DE SALUD, EDUCACIÓN Y NUTRICIÓN “BONO 10,000”; reformas que fueron aprobadas po el Gabinete Social, el que en adelante deberá leerse en su totalidad. |
 

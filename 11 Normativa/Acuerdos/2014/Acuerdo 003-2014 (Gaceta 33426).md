@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 003-2014"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 33426
 gaceta_fecha: "2014-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33426 (2014-05-14)|La Gaceta 33426]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33426 (2014-05-14) - Préstamo BID 3103-BL-HO +2|La Gaceta 33426]]"
 paginas: "A. 25 - 26"
 sumario: "TRIBUNAL SUPREMO ELECTORAL003-2014 Acuerda: CANCELAR LA INSCRIPCIÓN Y PERSONALIDAD JURÍDICA, del Partido Político Alianza Patriótica Hondureña (LA ALIANZA).004-2014 Acuerda: Cancelar la Inscripción y Personalidad Jurídica, del Partido Político Frente Amplio Político Electoral en Resistencia (FAPER)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140514-33426/download"
@@ -21,7 +21,7 @@ huella: "4c6ee57b3189a7ec"
 | Tipo de acto | Acuerdo |
 | Número | 003-2014 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33426 (2014-05-14)\|La Gaceta 33426]] del 2014-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33426 (2014-05-14) - Préstamo BID 3103-BL-HO +2\|La Gaceta 33426]] del 2014-05-14 |
 | Páginas | A. 25 - 26 |
 | Según el sumario de La Gaceta | TRIBUNAL SUPREMO ELECTORAL003-2014 Acuerda: CANCELAR LA INSCRIPCIÓN Y PERSONALIDAD JURÍDICA, del Partido Político Alianza Patriótica Hondureña (LA ALIANZA).004-2014 Acuerda: Cancelar la Inscripción y Personalidad Jurídica, del Partido Político Frente Amplio Político Electoral en Resistencia (FAPER). |
 

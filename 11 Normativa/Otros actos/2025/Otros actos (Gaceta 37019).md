@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Nos. CSJ 01-2025, CSJ 02-2025,
 emisor: "PODER JUDICIAL"
 gaceta_numero: 37019
 gaceta_fecha: "2025-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37019 (2025-12-15)|La Gaceta 37019]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37019 (2025-12-15) - Reglamento Fondos Reintegrables, Judicial|La Gaceta 37019]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdos Nos. CSJ 01-2025, CSJ 02-2025,CSJ 03-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251215-37019/download"
@@ -21,7 +21,7 @@ huella: "6946eef9c9ba1dca"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | PODER JUDICIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37019 (2025-12-15)\|La Gaceta 37019]] del 2025-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37019 (2025-12-15) - Reglamento Fondos Reintegrables, Judicial\|La Gaceta 37019]] del 2025-12-15 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Nos. CSJ 01-2025, CSJ 02-2025,CSJ 03-2025 |
 

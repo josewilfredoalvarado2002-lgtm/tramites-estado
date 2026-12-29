@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32840
 gaceta_fecha: "2012-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07)|La Gaceta 32840]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07) - Contratación directa de Seguridad, DNIC +9|La Gaceta 32840]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 334, 335, 001, 002, 003, 005 y 006."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120607-32840/download"
@@ -21,7 +21,7 @@ huella: "b8fc3b739204c1eb"
 | Tipo de acto | Acuerdo |
 | Número | 001 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07)\|La Gaceta 32840]] del 2012-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32840 (2012-06-07) - Contratación directa de Seguridad, DNIC +9\|La Gaceta 32840]] del 2012-06-07 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 334, 335, 001, 002, 003, 005 y 006. |
 

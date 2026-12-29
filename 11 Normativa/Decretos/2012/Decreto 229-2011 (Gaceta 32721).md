@@ -6,7 +6,7 @@ titulo: "DECRETO No. 229-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32721
 gaceta_fecha: "2012-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32721 (2012-01-14)|La Gaceta 32721]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32721 (2012-01-14) - Reforma Decreto PCM-015-2011, interventora +4|La Gaceta 32721]]"
 paginas: "A. 5 - 6"
 sumario: "Decreto No. 195-2011Decreto No. 229-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210114-32720/download"
@@ -21,7 +21,7 @@ huella: "3ffd5f7b3d1b73df"
 | Tipo de acto | Decreto |
 | Número | 229-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32721 (2012-01-14)\|La Gaceta 32721]] del 2012-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32721 (2012-01-14) - Reforma Decreto PCM-015-2011, interventora +4\|La Gaceta 32721]] del 2012-01-14 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 195-2011Decreto No. 229-2011 |
 

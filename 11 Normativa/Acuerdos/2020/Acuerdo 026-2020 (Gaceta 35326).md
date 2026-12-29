@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 026-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35326
 gaceta_fecha: "2020-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35326 (2020-07-27)|La Gaceta 35326]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35326 (2020-07-27) - Medidas por crisis de finanzas públicas +2|La Gaceta 35326]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo No. 026-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200727-35326/download"
@@ -21,7 +21,7 @@ huella: "370d9be59c69c703"
 | Tipo de acto | Acuerdo |
 | Número | 026-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35326 (2020-07-27)\|La Gaceta 35326]] del 2020-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35326 (2020-07-27) - Medidas por crisis de finanzas públicas +2\|La Gaceta 35326]] del 2020-07-27 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 026-2020 |
 

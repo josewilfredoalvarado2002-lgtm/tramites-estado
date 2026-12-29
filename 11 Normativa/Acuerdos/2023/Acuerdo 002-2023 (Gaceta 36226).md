@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-2023"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36226
 gaceta_fecha: "2023-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36226 (2023-05-12)|La Gaceta 36226]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36226 (2023-05-12) - Zona de Protección, Microcuenca El Aguadero +2|La Gaceta 36226]]"
 paginas: "A. 8 - 10"
 sumario: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICFDE-DCHA-001-2023, DE-DCHA-002-2023, DE-DCHA-003-2023, DE-DCHA-004-2023,DE-DCHA-005-2023, DE-DCHA-006-2023, Acuerdo No. 002-2023, Acuerdo Número -005-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230512-36226/download"
@@ -21,7 +21,7 @@ huella: "42488bb1dffa82c5"
 | Tipo de acto | Acuerdo |
 | Número | 002-2023 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36226 (2023-05-12)\|La Gaceta 36226]] del 2023-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36226 (2023-05-12) - Zona de Protección, Microcuenca El Aguadero +2\|La Gaceta 36226]] del 2023-05-12 |
 | Páginas | A. 8 - 10 |
 | Según el sumario de La Gaceta | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICFDE-DCHA-001-2023, DE-DCHA-002-2023, DE-DCHA-003-2023, DE-DCHA-004-2023,DE-DCHA-005-2023, DE-DCHA-006-2023, Acuerdo No. 002-2023, Acuerdo Número -005-2023 |
 

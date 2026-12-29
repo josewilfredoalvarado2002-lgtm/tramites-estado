@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 05-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36422
 gaceta_fecha: "2023-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36422 (2023-12-30)|La Gaceta 36422]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36422 (2023-12-30) - Subsidio al Gas Licuado de Petróleo|La Gaceta 36422]]"
 paginas: "A. 1 - 12"
 sumario: "Decretos Ejecutivos Números 05-2023,PCM 57-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231230-36422/download"
@@ -21,7 +21,7 @@ huella: "bef1551c242342e6"
 | Tipo de acto | Decreto |
 | Número | 05-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36422 (2023-12-30)\|La Gaceta 36422]] del 2023-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36422 (2023-12-30) - Subsidio al Gas Licuado de Petróleo\|La Gaceta 36422]] del 2023-12-30 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números 05-2023,PCM 57-2023 |
 

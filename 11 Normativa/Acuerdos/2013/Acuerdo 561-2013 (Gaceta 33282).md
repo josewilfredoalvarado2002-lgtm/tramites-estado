@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 561-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33282
 gaceta_fecha: "2013-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33282 (2013-11-19)|La Gaceta 33282]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33282 (2013-11-19) - Reforma Acuerdo Ejecutivo 040-2013 +2|La Gaceta 33282]]"
 paginas: "A. 2 - 12"
 sumario: "Acuerdos Ejecutivos Nos.: 577, 578 y 561-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131119-33282/download"
@@ -21,7 +21,7 @@ huella: "350ac9fd7bd21188"
 | Tipo de acto | Acuerdo |
 | Número | 561-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33282 (2013-11-19)\|La Gaceta 33282]] del 2013-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33282 (2013-11-19) - Reforma Acuerdo Ejecutivo 040-2013 +2\|La Gaceta 33282]] del 2013-11-19 |
 | Páginas | A. 2 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 577, 578 y 561-2013. |
 

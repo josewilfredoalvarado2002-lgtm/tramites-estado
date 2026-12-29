@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 356-14"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33454
 gaceta_fecha: "2014-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33454 (2014-06-16)|La Gaceta 33454]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33454 (2014-06-16) - Reglamento de la Ley de Cooperativas +3|La Gaceta 33454]]"
 paginas: "A. 14 - 15"
 sumario: "Acuerdo No. 356-14"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140616-33454/download"
@@ -21,7 +21,7 @@ huella: "1a5534ee9d260309"
 | Tipo de acto | Acuerdo |
 | Número | 356-14 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33454 (2014-06-16)\|La Gaceta 33454]] del 2014-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33454 (2014-06-16) - Reglamento de la Ley de Cooperativas +3\|La Gaceta 33454]] del 2014-06-16 |
 | Páginas | A. 14 - 15 |
 | Según el sumario de La Gaceta | Acuerdo No. 356-14 |
 

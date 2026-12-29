@@ -6,7 +6,7 @@ titulo: "DECRETO No. 113-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33593
 gaceta_fecha: "2014-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33593 (2014-11-28)|La Gaceta 33593]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33593 (2014-11-28) - Contrato de energía Pacific Solar +8|La Gaceta 33593]]"
 paginas: "A. 1 - 19"
 sumario: "Decretos Nos.: 113-2014 y 114-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141128-33593/download"
@@ -21,7 +21,7 @@ huella: "702211018855a582"
 | Tipo de acto | Decreto |
 | Número | 113-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33593 (2014-11-28)\|La Gaceta 33593]] del 2014-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33593 (2014-11-28) - Contrato de energía Pacific Solar +8\|La Gaceta 33593]] del 2014-11-28 |
 | Páginas | A. 1 - 19 |
 | Según el sumario de La Gaceta | Decretos Nos.: 113-2014 y 114-2014. |
 

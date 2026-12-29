@@ -6,7 +6,7 @@ titulo: "ACUERDO No. PCSJ-40-2024"
 emisor: "Poder Judicial"
 gaceta_numero: 36702
 gaceta_fecha: "2024-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36702 (2024-11-29)|La Gaceta 36702]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36702 (2024-11-29) - Modelo de Despachos Judiciales Abiertos +2|La Gaceta 36702]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos. PCSJ-40-2024,PCSJ-41-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241129-36702/download"
@@ -21,7 +21,7 @@ huella: "ca17ce51dcc583b2"
 | Tipo de acto | Acuerdo |
 | Número | PCSJ-40-2024 |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36702 (2024-11-29)\|La Gaceta 36702]] del 2024-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36702 (2024-11-29) - Modelo de Despachos Judiciales Abiertos +2\|La Gaceta 36702]] del 2024-11-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. PCSJ-40-2024,PCSJ-41-2024 |
 

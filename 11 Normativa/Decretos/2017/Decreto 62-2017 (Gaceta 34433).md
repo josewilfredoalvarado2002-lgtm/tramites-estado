@@ -6,7 +6,7 @@ titulo: "DECRETO No. 62-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34433
 gaceta_fecha: "2017-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34433 (2017-09-02)|La Gaceta 34433]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34433 (2017-09-02) - Derogación Decreto 306-2013, fideicomiso +1|La Gaceta 34433]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 62-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170902-34433/download"
@@ -21,7 +21,7 @@ huella: "b39c778f50db4c91"
 | Tipo de acto | Decreto |
 | Número | 62-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34433 (2017-09-02)\|La Gaceta 34433]] del 2017-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34433 (2017-09-02) - Derogación Decreto 306-2013, fideicomiso +1\|La Gaceta 34433]] del 2017-09-02 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 62-2017 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 112-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34826
 gaceta_fecha: "2018-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34826 (2018-12-21)|La Gaceta 34826]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34826 (2018-12-21) - Interpretación Ley del IPM, artículo 71 +5|La Gaceta 34826]]"
 paginas: "A. 13 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181221-34826/download"
@@ -21,7 +21,7 @@ huella: "e22758d603c857e0"
 | Tipo de acto | Decreto |
 | Número | 112-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34826 (2018-12-21)\|La Gaceta 34826]] del 2018-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34826 (2018-12-21) - Interpretación Ley del IPM, artículo 71 +5\|La Gaceta 34826]] del 2018-12-21 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

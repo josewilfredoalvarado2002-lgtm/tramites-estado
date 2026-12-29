@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35518
 gaceta_fecha: "2021-02-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35518 (2021-02-16)|La Gaceta 35518]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35518 (2021-02-16) - Personalidad agua Güisayote, La Labor +1|La Gaceta 35518]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210216-35518/download"
@@ -21,7 +21,7 @@ huella: "b3d82e9b3ca31f7b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35518 (2021-02-16)\|La Gaceta 35518]] del 2021-02-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35518 (2021-02-16) - Personalidad agua Güisayote, La Labor +1\|La Gaceta 35518]] del 2021-02-16 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 35293
 gaceta_fecha: "2020-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35293 (2020-06-24)|La Gaceta 35293]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35293 (2020-06-24) - Extensión de plazos a extranjeros +1|La Gaceta 35293]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200624-35293/download"
@@ -21,7 +21,7 @@ huella: "27508cb16e84bf37"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35293 (2020-06-24)\|La Gaceta 35293]] del 2020-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35293 (2020-06-24) - Extensión de plazos a extranjeros +1\|La Gaceta 35293]] del 2020-06-24 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

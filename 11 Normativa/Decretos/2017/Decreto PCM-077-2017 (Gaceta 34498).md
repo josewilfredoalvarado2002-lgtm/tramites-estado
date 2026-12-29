@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-077-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34498
 gaceta_fecha: "2017-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34498 (2017-11-22)|La Gaceta 34498]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34498 (2017-11-22) - Reforma Decreto PCM-057-2017, Código Verde +4|La Gaceta 34498]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-077-2017; INSTITUTO DE CONSERVACIÓN FORESTAL: Acuerdos 017-2017, 021-2017, 029-2016,033-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171022-34498/download"
@@ -21,7 +21,7 @@ huella: "1a59b190e8266b1e"
 | Tipo de acto | Decreto |
 | Número | PCM-077-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34498 (2017-11-22)\|La Gaceta 34498]] del 2017-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34498 (2017-11-22) - Reforma Decreto PCM-057-2017, Código Verde +4\|La Gaceta 34498]] del 2017-11-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-077-2017; INSTITUTO DE CONSERVACIÓN FORESTAL: Acuerdos 017-2017, 021-2017, 029-2016,033-2017 |
 

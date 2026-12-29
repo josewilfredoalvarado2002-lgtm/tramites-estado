@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO No. 079-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34716
 gaceta_fecha: "2018-08-11"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34716 (2018-08-11)|La Gaceta 34716]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34716 (2018-08-11) - Despacho de Asuntos Jurídicos +3|La Gaceta 34716]]"
 paginas: "A. 5 - 6"
 sumario: "Decreto Ejecutivo Número PCM-052-2018 SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Número No. 079-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo No.190-B-2018; SECRETARÍA DE ENERGÍA, RECURSOS, NATURALES, AMBIENTE Y MINAS: Acuerdo No. 2163-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180811-34716/download"
@@ -21,7 +21,7 @@ huella: "fe32a81694895a81"
 | Tipo de acto | Acuerdo |
 | Número | 079-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34716 (2018-08-11)\|La Gaceta 34716]] del 2018-08-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34716 (2018-08-11) - Despacho de Asuntos Jurídicos +3\|La Gaceta 34716]] del 2018-08-11 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-052-2018 SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Número No. 079-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo No.190-B-2018; SECRETARÍA DE ENERGÍA, RECURSOS, NATURALES, AMBIENTE Y MINAS: Acuerdo No. 2163-2014 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-014-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34612
 gaceta_fecha: "2018-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34612 (2018-04-10)|La Gaceta 34612]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34612 (2018-04-10) - Reglamento Certificados de Embarcaciones +2|La Gaceta 34612]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdos DGMM No. 03-2018, 004/2018; PODER EJECUTIVO: Decreto Ejecutivo número PCM-014-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180410-34612/download"
@@ -21,7 +21,7 @@ huella: "33360380e737ebcc"
 | Tipo de acto | Decreto |
 | Número | PCM-014-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34612 (2018-04-10)\|La Gaceta 34612]] del 2018-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34612 (2018-04-10) - Reglamento Certificados de Embarcaciones +2\|La Gaceta 34612]] del 2018-04-10 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdos DGMM No. 03-2018, 004/2018; PODER EJECUTIVO: Decreto Ejecutivo número PCM-014-2018 |
 

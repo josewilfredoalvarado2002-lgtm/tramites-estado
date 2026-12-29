@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 02/2016"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 34021
 gaceta_fecha: "2016-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34021 (2016-04-30)|La Gaceta 34021]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34021 (2016-04-30) - Reforma Presupuesto General 2016 +1|La Gaceta 34021]]"
 paginas: "A. 1 - 13"
 sumario: "Acuerdo No. 02/2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160430-34021/download"
@@ -21,7 +21,7 @@ huella: "091873d055c3a4b7"
 | Tipo de acto | Acuerdo |
 | Número | 02/2016 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34021 (2016-04-30)\|La Gaceta 34021]] del 2016-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34021 (2016-04-30) - Reforma Presupuesto General 2016 +1\|La Gaceta 34021]] del 2016-04-30 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Acuerdo No. 02/2016 |
 

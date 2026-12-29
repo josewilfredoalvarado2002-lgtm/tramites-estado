@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0658"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33911
 gaceta_fecha: "2015-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33911 (2015-12-17)|La Gaceta 33911]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33911 (2015-12-17) - Modificación presupuestaria, Gabinete Social +1|La Gaceta 33911]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos.: 0658."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151217-33911/download"
@@ -21,7 +21,7 @@ huella: "3af054284c41c3a3"
 | Tipo de acto | Acuerdo |
 | Número | 0658 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33911 (2015-12-17)\|La Gaceta 33911]] del 2015-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33911 (2015-12-17) - Modificación presupuestaria, Gabinete Social +1\|La Gaceta 33911]] del 2015-12-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 0658. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 369-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33386
 gaceta_fecha: "2014-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33386 (2014-03-22)|La Gaceta 33386]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33386 (2014-03-22) - Contratos de fideicomiso de COALIANZA|La Gaceta 33386]]"
 paginas: "A. 1 - 164"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140322-33386/download"
@@ -21,7 +21,7 @@ huella: "f08fa01e14a78201"
 | Tipo de acto | Decreto |
 | Número | 369-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33386 (2014-03-22)\|La Gaceta 33386]] del 2014-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33386 (2014-03-22) - Contratos de fideicomiso de COALIANZA\|La Gaceta 33386]] del 2014-03-22 |
 | Páginas | A. 1 - 164 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

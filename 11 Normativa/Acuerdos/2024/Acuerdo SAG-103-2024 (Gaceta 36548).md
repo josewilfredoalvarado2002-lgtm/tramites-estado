@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-103-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36548
 gaceta_fecha: "2024-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36548 (2024-05-31)|La Gaceta 36548]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36548 (2024-05-31) - Gasolina Superior de 97 RON +4|La Gaceta 36548]]"
 paginas: "A. 14 - 15"
 sumario: "Acuerdo No. SAG-103-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240531-36548/download"
@@ -21,7 +21,7 @@ huella: "9ca0a92854a7e046"
 | Tipo de acto | Acuerdo |
 | Número | SAG-103-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36548 (2024-05-31)\|La Gaceta 36548]] del 2024-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36548 (2024-05-31) - Gasolina Superior de 97 RON +4\|La Gaceta 36548]] del 2024-05-31 |
 | Páginas | A. 14 - 15 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-103-2024 |
 

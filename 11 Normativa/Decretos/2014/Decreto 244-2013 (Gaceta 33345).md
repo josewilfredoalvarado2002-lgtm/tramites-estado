@@ -6,7 +6,7 @@ titulo: "DECRETO No. 244-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33345
 gaceta_fecha: "2014-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33345 (2014-02-03)|La Gaceta 33345]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33345 (2014-02-03) - Contrato de Préstamo 001-2013 de la SAG +2|La Gaceta 33345]]"
 paginas: "A. 3 - 18"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140203-33345/download"
@@ -21,7 +21,7 @@ huella: "ce1071a386c8e27b"
 | Tipo de acto | Decreto |
 | Número | 244-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33345 (2014-02-03)\|La Gaceta 33345]] del 2014-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33345 (2014-02-03) - Contrato de Préstamo 001-2013 de la SAG +2\|La Gaceta 33345]] del 2014-02-03 |
 | Páginas | A. 3 - 18 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

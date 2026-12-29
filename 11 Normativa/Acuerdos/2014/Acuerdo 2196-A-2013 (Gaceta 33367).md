@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2196-A-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33367
 gaceta_fecha: "2014-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28)|La Gaceta 33367]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28) - Reorganización de la Administración Pública +5|La Gaceta 33367]]"
 paginas: "A. 1 - 111"
 sumario: "Acuerdo No. 2196-A-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140228-33367/download"
@@ -21,7 +21,7 @@ huella: "33fefe12cef4414c"
 | Tipo de acto | Acuerdo |
 | Número | 2196-A-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28)\|La Gaceta 33367]] del 2014-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28) - Reorganización de la Administración Pública +5\|La Gaceta 33367]] del 2014-02-28 |
 | Páginas | A. 1 - 111 |
 | Según el sumario de La Gaceta | Acuerdo No. 2196-A-2013. |
 

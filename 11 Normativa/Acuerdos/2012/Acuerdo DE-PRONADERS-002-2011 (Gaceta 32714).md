@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DE-PRONADERS-002-2011"
 emisor: "No consta en la fuente"
 gaceta_numero: 32714
 gaceta_fecha: "2012-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32714 (2012-01-06)|La Gaceta 32714]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32714 (2012-01-06) - Manual Operativo de DINADERS +1|La Gaceta 32714]]"
 paginas: "A. 2 - 20"
 sumario: "PROGRAMA NACIONAL DE DESARROLLO RURAL SOSTENIBLE “PRONADERS”Acuerdo No. DE-PRONADERS-002-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210106-32713/download"
@@ -21,7 +21,7 @@ huella: "eb41bf2ddcbdf765"
 | Tipo de acto | Acuerdo |
 | Número | DE-PRONADERS-002-2011 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32714 (2012-01-06)\|La Gaceta 32714]] del 2012-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32714 (2012-01-06) - Manual Operativo de DINADERS +1\|La Gaceta 32714]] del 2012-01-06 |
 | Páginas | A. 2 - 20 |
 | Según el sumario de La Gaceta | PROGRAMA NACIONAL DE DESARROLLO RURAL SOSTENIBLE “PRONADERS”Acuerdo No. DE-PRONADERS-002-2011. |
 

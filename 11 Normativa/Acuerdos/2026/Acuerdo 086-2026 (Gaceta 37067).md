@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 086-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37067
 gaceta_fecha: "2026-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37067 (2026-02-11)|La Gaceta 37067]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37067 (2026-02-11) - Nombramiento de Vicepresidente del BCH|La Gaceta 37067]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número 086-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260211-37067/download"
@@ -21,7 +21,7 @@ huella: "1e18f2291089a5a3"
 | Tipo de acto | Acuerdo |
 | Número | 086-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37067 (2026-02-11)\|La Gaceta 37067]] del 2026-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37067 (2026-02-11) - Nombramiento de Vicepresidente del BCH\|La Gaceta 37067]] del 2026-02-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 086-2026 |
 

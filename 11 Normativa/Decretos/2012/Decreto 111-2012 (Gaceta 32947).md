@@ -6,7 +6,7 @@ titulo: "DECRETO No. 111-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32947
 gaceta_fecha: "2012-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32947 (2012-10-13)|La Gaceta 32947]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32947 (2012-10-13) - Contrato supervisión Juticalpa-La Empalizada|La Gaceta 32947]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 111-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121013-32947/download"
@@ -21,7 +21,7 @@ huella: "5cf9b7c3c626c3f2"
 | Tipo de acto | Decreto |
 | Número | 111-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32947 (2012-10-13)\|La Gaceta 32947]] del 2012-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32947 (2012-10-13) - Contrato supervisión Juticalpa-La Empalizada\|La Gaceta 32947]] del 2012-10-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 111-2012. |
 

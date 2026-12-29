@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 0039-SE-2013"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33032
 gaceta_fecha: "2013-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33032 (2013-01-23)|La Gaceta 33032]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33032 (2013-01-23) - Rendición de cuentas de matrícula gratis|La Gaceta 33032]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 0039-SE-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130123-33032/download"
@@ -21,7 +21,7 @@ huella: "da1192aa90ba4bdc"
 | Tipo de acto | Acuerdo |
 | Número | 0039-SE-2013 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33032 (2013-01-23)\|La Gaceta 33032]] del 2013-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33032 (2013-01-23) - Rendición de cuentas de matrícula gratis\|La Gaceta 33032]] del 2013-01-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 0039-SE-2013. |
 

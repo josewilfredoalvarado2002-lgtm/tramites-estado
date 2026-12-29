@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 031-2018"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34859
 gaceta_fecha: "2019-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31)|La Gaceta 34859]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31) - Derogación Decreto 221-2009, Escuela Normal +12|La Gaceta 34859]]"
 paginas: "A. 19"
 sumario: "Acuerdo número 031-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190131-34859/download"
@@ -21,7 +21,7 @@ huella: "96edb504c34c819d"
 | Tipo de acto | Acuerdo |
 | Número | 031-2018 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31)\|La Gaceta 34859]] del 2019-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34859 (2019-01-31) - Derogación Decreto 221-2009, Escuela Normal +12\|La Gaceta 34859]] del 2019-01-31 |
 | Páginas | A. 19 |
 | Según el sumario de La Gaceta | Acuerdo número 031-2018 |
 

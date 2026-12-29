@@ -6,7 +6,7 @@ titulo: "ACUERDO SAR 411-2018"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 34774
 gaceta_fecha: "2018-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34774 (2018-10-22)|La Gaceta 34774]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34774 (2018-10-22) - Reglamento de Lotería Fiscal +2|La Gaceta 34774]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ejecutivo No. 280-2018; SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo No. SAR-309-2018, 411-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181022-34774/download"
@@ -21,7 +21,7 @@ huella: "a6405f31d0cfe01f"
 | Tipo de acto | Acuerdo |
 | Número | 411-2018 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34774 (2018-10-22)\|La Gaceta 34774]] del 2018-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34774 (2018-10-22) - Reglamento de Lotería Fiscal +2\|La Gaceta 34774]] del 2018-10-22 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 280-2018; SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo No. SAR-309-2018, 411-2018 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-066-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35321
 gaceta_fecha: "2020-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35321 (2020-07-22)|La Gaceta 35321]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35321 (2020-07-22) - Medidas por emergencia sanitaria +1|La Gaceta 35321]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Ejecutivos números PCM-066-2020, PCM-067-2020."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200722-35321/download"
@@ -21,7 +21,7 @@ huella: "1068dac1eae8952e"
 | Tipo de acto | Decreto |
 | Número | PCM-066-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35321 (2020-07-22)\|La Gaceta 35321]] del 2020-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35321 (2020-07-22) - Medidas por emergencia sanitaria +1\|La Gaceta 35321]] del 2020-07-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-066-2020, PCM-067-2020. |
 

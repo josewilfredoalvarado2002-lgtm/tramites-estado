@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-048-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35269
 gaceta_fecha: "2020-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35269 (2020-05-31)|La Gaceta 35269]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35269 (2020-05-31) - Prórroga de restricción de garantías +2|La Gaceta 35269]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-048-2020; SECRETARÍA DE DESARROLLO ECONÓMICO Acuerdos Nos. 053-2020, 055-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200531-35269-2/download"
@@ -21,7 +21,7 @@ huella: "e2a374484b443b20"
 | Tipo de acto | Decreto |
 | Número | PCM-048-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35269 (2020-05-31)\|La Gaceta 35269]] del 2020-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35269 (2020-05-31) - Prórroga de restricción de garantías +2\|La Gaceta 35269]] del 2020-05-31 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-048-2020; SECRETARÍA DE DESARROLLO ECONÓMICO Acuerdos Nos. 053-2020, 055-2020 |
 

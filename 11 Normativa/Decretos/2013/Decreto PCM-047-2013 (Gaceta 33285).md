@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-047-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33285
 gaceta_fecha: "2013-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33285 (2013-11-22)|La Gaceta 33285]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33285 (2013-11-22) - Reforma Decreto 63-2013, carretera El Obispo +7|La Gaceta 33285]]"
 paginas: "A. 3 - 8"
 sumario: "PODER EJECUTIVOPCM-047-2013 Decreta: Autorizar a la COMISIÓN PARALA PROMOCIÓN DE LA ALIANZA PÚBLICO-PRIVADA (COALIANZA) yla EMPRESA NACIONAL PORTUARIA (ENP), para que suscriban en conjunto conBANCO ATLÁNTIDA, S.A. la ADENDA NÚMERO UNO (1)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131122-33285/download"
@@ -21,7 +21,7 @@ huella: "b57a915cc704bd02"
 | Tipo de acto | Decreto |
 | Número | PCM-047-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33285 (2013-11-22)\|La Gaceta 33285]] del 2013-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33285 (2013-11-22) - Reforma Decreto 63-2013, carretera El Obispo +7\|La Gaceta 33285]] del 2013-11-22 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-047-2013 Decreta: Autorizar a la COMISIÓN PARALA PROMOCIÓN DE LA ALIANZA PÚBLICO-PRIVADA (COALIANZA) yla EMPRESA NACIONAL PORTUARIA (ENP), para que suscriban en conjunto conBANCO ATLÁNTIDA, S.A. la ADENDA NÚMERO UNO (1). |
 

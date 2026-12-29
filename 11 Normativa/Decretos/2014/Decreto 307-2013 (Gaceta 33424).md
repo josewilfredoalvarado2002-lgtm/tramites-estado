@@ -6,7 +6,7 @@ titulo: "DECRETO No. 307-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33424
 gaceta_fecha: "2014-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33424 (2014-05-12)|La Gaceta 33424]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33424 (2014-05-12) - Compra de frijol por el IHMA +1|La Gaceta 33424]]"
 paginas: "A. 1 - 13"
 sumario: "PODER LEGISLATIVO307-2013 Decreta: Aprobar en todas y cada una de sus partes el CONTRATO DE FIDEICOMISO PARA LA ADMINISTRACIÓN DEL PROYECTO “CENTRO CÍVICO GUBERNAMENTAL”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140512-33424/download"
@@ -21,7 +21,7 @@ huella: "8b3f5ee9361de1da"
 | Tipo de acto | Decreto |
 | Número | 307-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33424 (2014-05-12)\|La Gaceta 33424]] del 2014-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33424 (2014-05-12) - Compra de frijol por el IHMA +1\|La Gaceta 33424]] del 2014-05-12 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO307-2013 Decreta: Aprobar en todas y cada una de sus partes el CONTRATO DE FIDEICOMISO PARA LA ADMINISTRACIÓN DEL PROYECTO “CENTRO CÍVICO GUBERNAMENTAL”. |
 

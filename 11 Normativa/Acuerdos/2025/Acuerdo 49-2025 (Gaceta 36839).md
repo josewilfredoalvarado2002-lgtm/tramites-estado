@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 49-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36839
 gaceta_fecha: "2025-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36839 (2025-05-16)|La Gaceta 36839]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36839 (2025-05-16) - Nombramientos en el INFOP +2|La Gaceta 36839]]"
 paginas: "A. 4"
 sumario: "Acuerdos Ejecutivos Nos. 117-2025,45-2025, 49-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250516-36839/download"
@@ -21,7 +21,7 @@ huella: "ae6ae3d784a60d96"
 | Tipo de acto | Acuerdo |
 | Número | 49-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36839 (2025-05-16)\|La Gaceta 36839]] del 2025-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36839 (2025-05-16) - Nombramientos en el INFOP +2\|La Gaceta 36839]] del 2025-05-16 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 117-2025,45-2025, 49-2025 |
 

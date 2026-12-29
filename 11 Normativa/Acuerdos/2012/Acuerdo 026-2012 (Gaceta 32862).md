@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 026-2012"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 32862
 gaceta_fecha: "2012-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32862 (2012-07-03)|La Gaceta 32862]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32862 (2012-07-03) - Solicitud de indulto +1|La Gaceta 32862]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Número 026-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120703-32862/download"
@@ -21,7 +21,7 @@ huella: "131651d59ff6a054"
 | Tipo de acto | Acuerdo |
 | Número | 026-2012 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32862 (2012-07-03)\|La Gaceta 32862]] del 2012-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32862 (2012-07-03) - Solicitud de indulto +1\|La Gaceta 32862]] del 2012-07-03 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 026-2012. |
 

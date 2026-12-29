@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 00256"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34727
 gaceta_fecha: "2018-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34727 (2018-08-24)|La Gaceta 34727]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34727 (2018-08-24) - Bancos de materiales, Queiroz Galvao +7|La Gaceta 34727]]"
 paginas: "A. 6 - 9"
 sumario: "Acuerdos Nos. 0105, 0003, 00256, 00392, 00417; COPRISAO: Acuerdos Nos. 18-2018, 20-2018; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdo No. 165-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180824-34727/download"
@@ -21,7 +21,7 @@ huella: "0f0322510a4e7928"
 | Tipo de acto | Acuerdo |
 | Número | 00256 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34727 (2018-08-24)\|La Gaceta 34727]] del 2018-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34727 (2018-08-24) - Bancos de materiales, Queiroz Galvao +7\|La Gaceta 34727]] del 2018-08-24 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 0105, 0003, 00256, 00392, 00417; COPRISAO: Acuerdos Nos. 18-2018, 20-2018; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdo No. 165-2018 |
 

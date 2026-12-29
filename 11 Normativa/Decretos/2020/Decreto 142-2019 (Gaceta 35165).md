@@ -6,7 +6,7 @@ titulo: "DECRETO No. 142-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35165
 gaceta_fecha: "2020-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35165 (2020-02-03)|La Gaceta 35165]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35165 (2020-02-03) - Prórroga para deudores de BANADESA +1|La Gaceta 35165]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos números 142-2019, 159-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200203-35165/download"
@@ -21,7 +21,7 @@ huella: "413e29bbedfd3212"
 | Tipo de acto | Decreto |
 | Número | 142-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35165 (2020-02-03)\|La Gaceta 35165]] del 2020-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35165 (2020-02-03) - Prórroga para deudores de BANADESA +1\|La Gaceta 35165]] del 2020-02-03 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos números 142-2019, 159-2018 |
 

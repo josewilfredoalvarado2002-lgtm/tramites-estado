@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. CNE-001-2021"
 emisor: "Consejo Nacional de Educación"
 gaceta_numero: 35763
 gaceta_fecha: "2021-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35763 (2021-11-04)|La Gaceta 35763]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35763 (2021-11-04) - Escritura de liberación de gravamen +5|La Gaceta 35763]]"
 paginas: "A. 17 - 36"
 sumario: "Acuerdo Ejecutivo No. CNE-001-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211104-35763/download"
@@ -21,7 +21,7 @@ huella: "a737c4122a065dd8"
 | Tipo de acto | Acuerdo |
 | Número | CNE-001-2021 |
 | Emisor | Consejo Nacional de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35763 (2021-11-04)\|La Gaceta 35763]] del 2021-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35763 (2021-11-04) - Escritura de liberación de gravamen +5\|La Gaceta 35763]] del 2021-11-04 |
 | Páginas | A. 17 - 36 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. CNE-001-2021 |
 

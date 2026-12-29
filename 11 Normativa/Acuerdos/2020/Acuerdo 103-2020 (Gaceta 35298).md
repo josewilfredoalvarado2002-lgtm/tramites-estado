@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 103-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35298
 gaceta_fecha: "2020-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35298 (2020-06-29)|La Gaceta 35298]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35298 (2020-06-29) - Préstamo BCIE 2239 +3|La Gaceta 35298]]"
 paginas: "A. 51 - 52"
 sumario: "Acuerdos Ministeriales Nos. 102-2020,103-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200629-35298/download"
@@ -21,7 +21,7 @@ huella: "83085a43d6f2c782"
 | Tipo de acto | Acuerdo |
 | Número | 103-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35298 (2020-06-29)\|La Gaceta 35298]] del 2020-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35298 (2020-06-29) - Préstamo BCIE 2239 +3\|La Gaceta 35298]] del 2020-06-29 |
 | Páginas | A. 51 - 52 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 102-2020,103-2020 |
 

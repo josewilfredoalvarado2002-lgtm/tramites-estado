@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-052-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33861
 gaceta_fecha: "2015-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33861 (2015-10-19)|La Gaceta 33861]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33861 (2015-10-19) - Delegaciones (3)|La Gaceta 33861]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto Ejecutivo Número PCM-052-2015. A.1-12; INSTITUTO DE CONSERVACIÓN FORESTAL: Acuerdo Número 023-2015.SECRETARÍA DE SEGURIDAD: Acuerdo Número 0947-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151019-33861/download"
@@ -21,7 +21,7 @@ huella: "7acf8df3f43a68f9"
 | Tipo de acto | Decreto |
 | Número | PCM-052-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33861 (2015-10-19)\|La Gaceta 33861]] del 2015-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33861 (2015-10-19) - Delegaciones (3)\|La Gaceta 33861]] del 2015-10-19 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-052-2015. A.1-12; INSTITUTO DE CONSERVACIÓN FORESTAL: Acuerdo Número 023-2015.SECRETARÍA DE SEGURIDAD: Acuerdo Número 0947-2015 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 107-A-DP-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33174
 gaceta_fecha: "2013-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12)|La Gaceta 33174]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12) - Reglamento Reservas Naturales Privadas +3|La Gaceta 33174]]"
 paginas: "A. 10 - 16"
 sumario: "Acuerdos Ejecutivos Nos.: 007-D-2013 y107-A-DP-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130712-33174/download"
@@ -21,7 +21,7 @@ huella: "c2744f067c2373c4"
 | Tipo de acto | Acuerdo |
 | Número | 107-A-DP-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12)\|La Gaceta 33174]] del 2013-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12) - Reglamento Reservas Naturales Privadas +3\|La Gaceta 33174]] del 2013-07-12 |
 | Páginas | A. 10 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 007-D-2013 y107-A-DP-2013. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 137-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34807
 gaceta_fecha: "2018-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34807 (2018-11-29)|La Gaceta 34807]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34807 (2018-11-29) - Reglamento Unión de Notarios de Honduras +1|La Gaceta 34807]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto No. 137-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181129-347807/download"
@@ -21,7 +21,7 @@ huella: "07151648174c2ae3"
 | Tipo de acto | Decreto |
 | Número | 137-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34807 (2018-11-29)\|La Gaceta 34807]] del 2018-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34807 (2018-11-29) - Reglamento Unión de Notarios de Honduras +1\|La Gaceta 34807]] del 2018-11-29 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 137-2018 |
 

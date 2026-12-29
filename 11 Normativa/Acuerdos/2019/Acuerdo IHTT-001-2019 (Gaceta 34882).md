@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO IHTT-001-2019"
 emisor: "Instituto Hondureño del Transporte Terrestre"
 gaceta_numero: 34882
 gaceta_fecha: "2019-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34882 (2019-02-27)|La Gaceta 34882]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34882 (2019-02-27) - Autorización a Municipalidad de Gracias +9|La Gaceta 34882]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número IHTT-001-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190227-34882/download"
@@ -21,7 +21,7 @@ huella: "fc74ce357bfa748e"
 | Tipo de acto | Acuerdo |
 | Número | IHTT-001-2019 |
 | Emisor | Instituto Hondureño del Transporte Terrestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34882 (2019-02-27)\|La Gaceta 34882]] del 2019-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34882 (2019-02-27) - Autorización a Municipalidad de Gracias +9\|La Gaceta 34882]] del 2019-02-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número IHTT-001-2019 |
 

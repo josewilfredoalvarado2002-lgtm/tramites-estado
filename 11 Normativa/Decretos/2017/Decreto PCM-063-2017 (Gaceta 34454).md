@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM-063-2017"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34454
 gaceta_fecha: "2017-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34454 (2017-09-28)|La Gaceta 34454]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34454 (2017-09-28) - Reforma Decreto PCM-047-2016, obras|La Gaceta 34454]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-063-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170928-34454/download"
@@ -21,7 +21,7 @@ huella: "93b359aae1f9286a"
 | Tipo de acto | Decreto |
 | Número | PCM-063-2017 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34454 (2017-09-28)\|La Gaceta 34454]] del 2017-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34454 (2017-09-28) - Reforma Decreto PCM-047-2016, obras\|La Gaceta 34454]] del 2017-09-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-063-2017 |
 

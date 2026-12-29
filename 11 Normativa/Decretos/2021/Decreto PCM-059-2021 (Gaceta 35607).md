@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-059-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35607
 gaceta_fecha: "2021-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35607 (2021-05-23)|La Gaceta 35607]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35607 (2021-05-23) - Prórroga de restricción de derechos|La Gaceta 35607]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-059-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210523-35607/download"
@@ -21,7 +21,7 @@ huella: "36a913e4a63c1cb3"
 | Tipo de acto | Decreto |
 | Número | PCM-059-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35607 (2021-05-23)\|La Gaceta 35607]] del 2021-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35607 (2021-05-23) - Prórroga de restricción de derechos\|La Gaceta 35607]] del 2021-05-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-059-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 012-2010"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 32425
 gaceta_fecha: "2011-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25)|La Gaceta 32425]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25) - Reforma artículo 5 de la Constitución +3|La Gaceta 32425]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 012-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110125-32425/download"
@@ -21,7 +21,7 @@ huella: "4ddf7f7908d2f511"
 | Tipo de acto | Acuerdo |
 | Número | 012-2010 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25)\|La Gaceta 32425]] del 2011-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32425 (2011-01-25) - Reforma artículo 5 de la Constitución +3\|La Gaceta 32425]] del 2011-01-25 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 012-2010. |
 

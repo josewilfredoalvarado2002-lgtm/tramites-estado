@@ -6,7 +6,7 @@ titulo: "DECRETO No. 124-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35098
 gaceta_fecha: "2019-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35098 (2019-11-14)|La Gaceta 35098]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35098 (2019-11-14) - Contratación directa de Seguridad +1|La Gaceta 35098]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 124-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191114-35098/download"
@@ -21,7 +21,7 @@ huella: "3f4ce2add000f836"
 | Tipo de acto | Decreto |
 | Número | 124-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35098 (2019-11-14)\|La Gaceta 35098]] del 2019-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35098 (2019-11-14) - Contratación directa de Seguridad +1\|La Gaceta 35098]] del 2019-11-14 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 124-2019 |
 

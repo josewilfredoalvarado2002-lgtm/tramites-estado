@@ -6,7 +6,7 @@ titulo: "ACUERDO No.15615-SE-12"
 emisor: "Secretaría de Educación"
 gaceta_numero: 32982
 gaceta_fecha: "2012-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32982 (2012-11-23)|La Gaceta 32982]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32982 (2012-11-23) - Evaluación del Rendimiento Académico +2|La Gaceta 32982]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 15615-SE-12."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121123-32982/download"
@@ -21,7 +21,7 @@ huella: "d6358f6ee6d38f66"
 | Tipo de acto | Acuerdo |
 | Número | 15615-SE-12 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32982 (2012-11-23)\|La Gaceta 32982]] del 2012-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32982 (2012-11-23) - Evaluación del Rendimiento Académico +2\|La Gaceta 32982]] del 2012-11-23 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 15615-SE-12. |
 

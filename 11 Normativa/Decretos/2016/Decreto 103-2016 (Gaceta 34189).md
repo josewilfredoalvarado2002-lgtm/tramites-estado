@@ -6,7 +6,7 @@ titulo: "DECRETO No. 103-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34189
 gaceta_fecha: "2016-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34189 (2016-11-17)|La Gaceta 34189]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34189 (2016-11-17) - Supervisión Anillo Periférico Tegucigalpa|La Gaceta 34189]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 103-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161117-34189/download"
@@ -21,7 +21,7 @@ huella: "89b8ecff26929fda"
 | Tipo de acto | Decreto |
 | Número | 103-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34189 (2016-11-17)\|La Gaceta 34189]] del 2016-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34189 (2016-11-17) - Supervisión Anillo Periférico Tegucigalpa\|La Gaceta 34189]] del 2016-11-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 103-2016 |
 

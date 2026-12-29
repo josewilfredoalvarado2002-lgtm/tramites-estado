@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 463-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33754
 gaceta_fecha: "2015-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12)|La Gaceta 33754]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12) - Pago de viáticos y pasajes +7|La Gaceta 33754]]"
 paginas: "A. 6"
 sumario: "Acuerdos Nos.: 250-15, 316-15, 362-14, 463-15."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150612-33754/download"
@@ -21,7 +21,7 @@ huella: "a6a6663520b02b7b"
 | Tipo de acto | Acuerdo |
 | Número | 463-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12)\|La Gaceta 33754]] del 2015-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12) - Pago de viáticos y pasajes +7\|La Gaceta 33754]] del 2015-06-12 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 250-15, 316-15, 362-14, 463-15. |
 

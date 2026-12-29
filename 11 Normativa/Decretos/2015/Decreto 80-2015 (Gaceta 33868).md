@@ -6,7 +6,7 @@ titulo: "DECRETO No. 80-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33868
 gaceta_fecha: "2015-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33868 (2015-10-28)|La Gaceta 33868]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33868 (2015-10-28) - Reglamento Tribunal de Honor Militar +3|La Gaceta 33868]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 80-2015.SECRETARÍA DE DEFENSA NACIONAL: Acuerdos Nos.: S.D.N. 0732, S.D.N. No. 0733 y S.D.N."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151028-33868/download"
@@ -21,7 +21,7 @@ huella: "7f362aa9c38381b3"
 | Tipo de acto | Decreto |
 | Número | 80-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33868 (2015-10-28)\|La Gaceta 33868]] del 2015-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33868 (2015-10-28) - Reglamento Tribunal de Honor Militar +3\|La Gaceta 33868]] del 2015-10-28 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 80-2015.SECRETARÍA DE DEFENSA NACIONAL: Acuerdos Nos.: S.D.N. 0732, S.D.N. No. 0733 y S.D.N. |
 

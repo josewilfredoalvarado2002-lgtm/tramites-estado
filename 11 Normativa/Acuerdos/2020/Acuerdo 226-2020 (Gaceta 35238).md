@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 226-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35238
 gaceta_fecha: "2020-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35238 (2020-04-29)|La Gaceta 35238]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35238 (2020-04-29) - Reforma Decreto 198-2018, San Pedro Sula +5|La Gaceta 35238]]"
 paginas: "A. 27 - 28"
 sumario: "Acuerdos Ejecutivos números 205-2020, 226-2020, 229-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200429-35238/download"
@@ -21,7 +21,7 @@ huella: "4356989f796cf774"
 | Tipo de acto | Acuerdo |
 | Número | 226-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35238 (2020-04-29)\|La Gaceta 35238]] del 2020-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35238 (2020-04-29) - Reforma Decreto 198-2018, San Pedro Sula +5\|La Gaceta 35238]] del 2020-04-29 |
 | Páginas | A. 27 - 28 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 205-2020, 226-2020, 229-2020 |
 

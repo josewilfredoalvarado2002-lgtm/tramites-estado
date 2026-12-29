@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 163-2021"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35792
 gaceta_fecha: "2021-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35792 (2021-12-08)|La Gaceta 35792]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35792 (2021-12-08) - Reforma Reglamentos de Fondos de Garantía (3)|La Gaceta 35792]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 163-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211208-35792/download"
@@ -21,7 +21,7 @@ huella: "482c3b8a7b10e235"
 | Tipo de acto | Acuerdo |
 | Número | 163-2021 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35792 (2021-12-08)\|La Gaceta 35792]] del 2021-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35792 (2021-12-08) - Reforma Reglamentos de Fondos de Garantía (3)\|La Gaceta 35792]] del 2021-12-08 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 163-2021 |
 

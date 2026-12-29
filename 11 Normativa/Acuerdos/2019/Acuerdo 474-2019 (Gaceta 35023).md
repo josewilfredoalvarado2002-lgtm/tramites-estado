@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 474-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35023
 gaceta_fecha: "2019-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15)|La Gaceta 35023]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15) - Programa Con Chamba Vivís Mejor +4|La Gaceta 35023]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo Ejecutivo número 474-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190815-35023/download"
@@ -21,7 +21,7 @@ huella: "da0d72836e687ab2"
 | Tipo de acto | Acuerdo |
 | Número | 474-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15)\|La Gaceta 35023]] del 2019-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35023 (2019-08-15) - Programa Con Chamba Vivís Mejor +4\|La Gaceta 35023]] del 2019-08-15 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 474-2019 |
 

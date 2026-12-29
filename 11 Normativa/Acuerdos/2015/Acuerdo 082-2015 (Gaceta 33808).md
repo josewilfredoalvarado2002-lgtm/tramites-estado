@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 082-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33808
 gaceta_fecha: "2015-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33808 (2015-08-14)|La Gaceta 33808]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33808 (2015-08-14) - Publicación Resolución COMIECO-COSEFIN|La Gaceta 33808]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150814-33808/download"
@@ -21,7 +21,7 @@ huella: "de34d693ddb3c390"
 | Tipo de acto | Acuerdo |
 | Número | 082-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33808 (2015-08-14)\|La Gaceta 33808]] del 2015-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33808 (2015-08-14) - Publicación Resolución COMIECO-COSEFIN\|La Gaceta 33808]] del 2015-08-14 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

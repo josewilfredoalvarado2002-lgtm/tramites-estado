@@ -6,7 +6,7 @@ titulo: "DECRETO No. 134-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33708
 gaceta_fecha: "2015-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33708 (2015-04-18)|La Gaceta 33708]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33708 (2015-04-18) - Contrato de energía renovable 066-2014 +1|La Gaceta 33708]]"
 paginas: "A. 1 - 67"
 sumario: "Decreto No. 134-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150418-33708/download"
@@ -21,7 +21,7 @@ huella: "d8440bfc94319b40"
 | Tipo de acto | Decreto |
 | Número | 134-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33708 (2015-04-18)\|La Gaceta 33708]] del 2015-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33708 (2015-04-18) - Contrato de energía renovable 066-2014 +1\|La Gaceta 33708]] del 2015-04-18 |
 | Páginas | A. 1 - 67 |
 | Según el sumario de La Gaceta | Decreto No. 134-2014 |
 

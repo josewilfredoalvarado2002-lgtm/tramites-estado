@@ -6,7 +6,7 @@ titulo: "DECRETO No. 191-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32703
 gaceta_fecha: "2011-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32703 (2011-12-24)|La Gaceta 32703]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32703 (2011-12-24) - Contrato CA-5 Norte, La Barca-Pimienta +1|La Gaceta 32703]]"
 paginas: "A. 1 - 3"
 sumario: "PODER LEGISLATIVO191-2011 Decreta: Aprobar en toda y cada una de sus partes la Modificación No.1. al CONTRATO DE CONSULTORÍA PARA LA SUPERVISIÓN DEL PROYECTO: “PROGRAMA DE MEJORAMIENTO DEL CORREDOR ATLÁNTICO DEL PLAN PUEBLA PANAMÁ CA-5 NORTE, SECCIÓN III: LABARCA-PIMIENTA NORTE”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111224-32703/download"
@@ -21,7 +21,7 @@ huella: "7f27426b97edb563"
 | Tipo de acto | Decreto |
 | Número | 191-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32703 (2011-12-24)\|La Gaceta 32703]] del 2011-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32703 (2011-12-24) - Contrato CA-5 Norte, La Barca-Pimienta +1\|La Gaceta 32703]] del 2011-12-24 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO191-2011 Decreta: Aprobar en toda y cada una de sus partes la Modificación No.1. al CONTRATO DE CONSULTORÍA PARA LA SUPERVISIÓN DEL PROYECTO: “PROGRAMA DE MEJORAMIENTO DEL CORREDOR ATLÁNTICO DEL PLAN PUEBLA PANAMÁ CA-5 NORTE, SECCIÓN III: LABARCA-PIMIENTA NORTE”. |
 

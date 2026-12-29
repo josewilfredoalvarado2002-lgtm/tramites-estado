@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM-086-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34198
 gaceta_fecha: "2016-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34198 (2016-11-28)|La Gaceta 34198]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34198 (2016-11-28) - Emergencia en la ENEE +3|La Gaceta 34198]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo PCM-086-2016; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo Número 068-2016; SECRETARÍA DE SEGURIDAD: Acuerdos Ejecutivos Nos. 008-2016, 009-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161128-34198/download"
@@ -21,7 +21,7 @@ huella: "35cbb379e1a1ceb9"
 | Tipo de acto | Decreto |
 | Número | PCM-086-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34198 (2016-11-28)\|La Gaceta 34198]] del 2016-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34198 (2016-11-28) - Emergencia en la ENEE +3\|La Gaceta 34198]] del 2016-11-28 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo PCM-086-2016; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo Número 068-2016; SECRETARÍA DE SEGURIDAD: Acuerdos Ejecutivos Nos. 008-2016, 009-2016 |
 

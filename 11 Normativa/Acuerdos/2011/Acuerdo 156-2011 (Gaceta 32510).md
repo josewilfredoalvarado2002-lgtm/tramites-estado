@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 156-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32510
 gaceta_fecha: "2011-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32510 (2011-05-09)|La Gaceta 32510]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32510 (2011-05-09) - Precios de los combustibles (6)|La Gaceta 32510]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 156-2011, 160-2011 y 163-2011.Resolución No. 247-2011.Edictos: Acuerdos Nos.: 54 y 41."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110509-32510/download"
@@ -21,7 +21,7 @@ huella: "e8667a0fad21fcc6"
 | Tipo de acto | Acuerdo |
 | Número | 156-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32510 (2011-05-09)\|La Gaceta 32510]] del 2011-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32510 (2011-05-09) - Precios de los combustibles (6)\|La Gaceta 32510]] del 2011-05-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 156-2011, 160-2011 y 163-2011.Resolución No. 247-2011.Edictos: Acuerdos Nos.: 54 y 41. |
 

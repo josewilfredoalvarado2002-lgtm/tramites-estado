@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-016-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33987
 gaceta_fecha: "2016-03-17"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33987 (2016-03-17)|La Gaceta 33987]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33987 (2016-03-17) - Acuerdos del Consejo Universitario +13|La Gaceta 33987]]"
 paginas: "A. 16 - 444"
 sumario: "Decreto Ejecutivo Número PCM-016-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160317-33987/download"
@@ -21,7 +21,7 @@ huella: "2541343c9ea66e3a"
 | Tipo de acto | Decreto |
 | Número | PCM-016-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33987 (2016-03-17)\|La Gaceta 33987]] del 2016-03-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33987 (2016-03-17) - Acuerdos del Consejo Universitario +13\|La Gaceta 33987]] del 2016-03-17 |
 | Páginas | A. 16 - 444 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-016-2016 |
 

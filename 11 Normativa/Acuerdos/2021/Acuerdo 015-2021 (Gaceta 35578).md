@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 015-2021"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 35578
 gaceta_fecha: "2021-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35578 (2021-04-21)|La Gaceta 35578]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35578 (2021-04-21) - Reglamento Programa de Desarrollo Agrícola +1|La Gaceta 35578]]"
 paginas: "A. 5 - 40"
 sumario: "Acuerdo S.D.N. No. 015-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210421-35578/download"
@@ -21,7 +21,7 @@ huella: "f647129977a9a2ed"
 | Tipo de acto | Acuerdo |
 | Número | 015-2021 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35578 (2021-04-21)\|La Gaceta 35578]] del 2021-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35578 (2021-04-21) - Reglamento Programa de Desarrollo Agrícola +1\|La Gaceta 35578]] del 2021-04-21 |
 | Páginas | A. 5 - 40 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 015-2021 |
 

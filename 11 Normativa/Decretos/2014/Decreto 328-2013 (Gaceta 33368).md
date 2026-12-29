@@ -6,7 +6,7 @@ titulo: "DECRETO No. 328-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33368
 gaceta_fecha: "2014-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33368 (2014-03-01)|La Gaceta 33368]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33368 (2014-03-01) - Contrato de energía ENEE-ECAE 033-2011|La Gaceta 33368]]"
 paginas: "A. 1 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140301-33368/download"
@@ -21,7 +21,7 @@ huella: "423635e71d0b37ce"
 | Tipo de acto | Decreto |
 | Número | 328-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33368 (2014-03-01)\|La Gaceta 33368]] del 2014-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33368 (2014-03-01) - Contrato de energía ENEE-ECAE 033-2011\|La Gaceta 33368]] del 2014-03-01 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

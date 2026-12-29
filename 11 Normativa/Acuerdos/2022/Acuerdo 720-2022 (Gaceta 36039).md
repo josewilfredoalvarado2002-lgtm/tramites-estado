@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 720-2022"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36039
 gaceta_fecha: "2022-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36039 (2022-09-28)|La Gaceta 36039]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36039 (2022-09-28) - Reglamento de Becas +1|La Gaceta 36039]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 720-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220928-36039/download"
@@ -21,7 +21,7 @@ huella: "393bdffeedff41be"
 | Tipo de acto | Acuerdo |
 | Número | 720-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36039 (2022-09-28)\|La Gaceta 36039]] del 2022-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36039 (2022-09-28) - Reglamento de Becas +1\|La Gaceta 36039]] del 2022-09-28 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 720-2022 |
 

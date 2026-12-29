@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34508
 gaceta_fecha: "2017-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34508 (2017-12-04)|La Gaceta 34508]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34508 (2017-12-04) - Delegaciones (2)|La Gaceta 34508]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171204-34508/download"
@@ -21,7 +21,7 @@ huella: "d85e33758bb05762"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34508 (2017-12-04)\|La Gaceta 34508]] del 2017-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34508 (2017-12-04) - Delegaciones (2)\|La Gaceta 34508]] del 2017-12-04 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

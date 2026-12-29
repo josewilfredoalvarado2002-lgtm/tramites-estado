@@ -6,7 +6,7 @@ titulo: "ACUERDO No. ADUANAS-DE-057-2021"
 emisor: "Administración Aduanera de Honduras"
 gaceta_numero: 35813
 gaceta_fecha: "2022-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35813 (2022-01-04)|La Gaceta 35813]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35813 (2022-01-04) - Derogación Acuerdo Ejecutivo 110-2021 +8|La Gaceta 35813]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220104-35813/download"
@@ -21,7 +21,7 @@ huella: "590d2c62dfe0c77e"
 | Tipo de acto | Acuerdo |
 | Número | ADUANAS-DE-057-2021 |
 | Emisor | Administración Aduanera de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35813 (2022-01-04)\|La Gaceta 35813]] del 2022-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35813 (2022-01-04) - Derogación Acuerdo Ejecutivo 110-2021 +8\|La Gaceta 35813]] del 2022-01-04 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

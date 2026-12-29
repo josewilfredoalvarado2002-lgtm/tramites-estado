@@ -6,7 +6,7 @@ titulo: "DECRETO No. 414-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37327
 gaceta_fecha: "2026-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37327 (2026-12-22)|La Gaceta 37327]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37327 (2026-12-22) - Presupuesto General 2027|La Gaceta 37327]]"
 paginas: "A. 1 - 232"
 sumario: "Decreto No. 414-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261222-37327/download"
@@ -21,7 +21,7 @@ huella: "12d77e52ae06041a"
 | Tipo de acto | Decreto |
 | Número | 414-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37327 (2026-12-22)\|La Gaceta 37327]] del 2026-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37327 (2026-12-22) - Presupuesto General 2027\|La Gaceta 37327]] del 2026-12-22 |
 | Páginas | A. 1 - 232 |
 | Según el sumario de La Gaceta | Decreto No. 414-2026 |
 

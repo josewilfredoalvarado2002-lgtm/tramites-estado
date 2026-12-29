@@ -6,7 +6,7 @@ titulo: "ACUERDO No. PCSJ-42-2022"
 emisor: "Corte Suprema de Justicia"
 gaceta_numero: 36080
 gaceta_fecha: "2022-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36080 (2022-11-18)|La Gaceta 36080]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36080 (2022-11-18) - Habilitación de días inhábiles|La Gaceta 36080]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. PCSJ-42-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221118-36080/download"
@@ -21,7 +21,7 @@ huella: "7d627542d5a307ac"
 | Tipo de acto | Acuerdo |
 | Número | PCSJ-42-2022 |
 | Emisor | Corte Suprema de Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36080 (2022-11-18)\|La Gaceta 36080]] del 2022-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36080 (2022-11-18) - Habilitación de días inhábiles\|La Gaceta 36080]] del 2022-11-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. PCSJ-42-2022 |
 

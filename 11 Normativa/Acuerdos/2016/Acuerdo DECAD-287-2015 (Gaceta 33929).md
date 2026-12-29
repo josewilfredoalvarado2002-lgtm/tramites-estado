@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. DECAD-287-2015"
 emisor: "Dirección Ejecutiva de Cultura, Artes y Deportes"
 gaceta_numero: 33929
 gaceta_fecha: "2016-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33929 (2016-01-09)|La Gaceta 33929]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33929 (2016-01-09) - Comisión de Salario Mínimo y convenio +4|La Gaceta 33929]]"
 paginas: "A. 8 - 14"
 sumario: "Acuerdos Ejecutivos Nos.: DECAD-286- 2015 y DECAD-287-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160109-33929/download"
@@ -21,7 +21,7 @@ huella: "6c9172ecae6c55c1"
 | Tipo de acto | Acuerdo |
 | Número | DECAD-287-2015 |
 | Emisor | Dirección Ejecutiva de Cultura, Artes y Deportes |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33929 (2016-01-09)\|La Gaceta 33929]] del 2016-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33929 (2016-01-09) - Comisión de Salario Mínimo y convenio +4\|La Gaceta 33929]] del 2016-01-09 |
 | Páginas | A. 8 - 14 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: DECAD-286- 2015 y DECAD-287-2015. |
 

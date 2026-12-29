@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-136-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35809
 gaceta_fecha: "2021-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35809 (2021-12-29)|La Gaceta 35809]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35809 (2021-12-29) - Reforma Ley de Transporte Terrestre +3|La Gaceta 35809]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo Número PCM-136-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211229-35809/download"
@@ -21,7 +21,7 @@ huella: "b87648f05e0eb368"
 | Tipo de acto | Decreto |
 | Número | PCM-136-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35809 (2021-12-29)\|La Gaceta 35809]] del 2021-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35809 (2021-12-29) - Reforma Ley de Transporte Terrestre +3\|La Gaceta 35809]] del 2021-12-29 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-136-2021 |
 

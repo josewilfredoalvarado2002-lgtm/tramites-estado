@@ -6,7 +6,7 @@ titulo: "DECRETO No. 18-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34020
 gaceta_fecha: "2016-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34020 (2016-04-29)|La Gaceta 34020]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34020 (2016-04-29) - Reforma Ley de Policía y Convivencia +3|La Gaceta 34020]]"
 paginas: "A. 15 - 16"
 sumario: "Decreto No. 36-2016, 18-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160429-34020-2/download"
@@ -21,7 +21,7 @@ huella: "8d6d3b36f9afcb4c"
 | Tipo de acto | Decreto |
 | Número | 18-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34020 (2016-04-29)\|La Gaceta 34020]] del 2016-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34020 (2016-04-29) - Reforma Ley de Policía y Convivencia +3\|La Gaceta 34020]] del 2016-04-29 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 36-2016, 18-2016 |
 

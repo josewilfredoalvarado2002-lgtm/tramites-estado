@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 51-A-2014"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 33509
 gaceta_fecha: "2014-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33509 (2014-08-19)|La Gaceta 33509]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33509 (2014-08-19) - Nombramientos y cancelaciones (2)|La Gaceta 33509]]"
 paginas: "A. 5"
 sumario: "Acuerdo No. 51-A-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140819-33509/download"
@@ -21,7 +21,7 @@ huella: "006f9ec0182a3a99"
 | Tipo de acto | Acuerdo |
 | Número | 51-A-2014 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33509 (2014-08-19)\|La Gaceta 33509]] del 2014-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33509 (2014-08-19) - Nombramientos y cancelaciones (2)\|La Gaceta 33509]] del 2014-08-19 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 51-A-2014. |
 

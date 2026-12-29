@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 23-DGAJTC-2026"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 37251
 gaceta_fecha: "2026-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21)|La Gaceta 37251]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21) - Pinalejo, Cuna del Cardamomo +7|La Gaceta 37251]]"
 paginas: "A. 33 - 37"
 sumario: "Acuerdo Ejecutivo No. 23-DGAJTC-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260921-37251/download"
@@ -21,7 +21,7 @@ huella: "c076325a86fdda3f"
 | Tipo de acto | Acuerdo |
 | Número | 23-DGAJTC-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21)\|La Gaceta 37251]] del 2026-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21) - Pinalejo, Cuna del Cardamomo +7\|La Gaceta 37251]] del 2026-09-21 |
 | Páginas | A. 33 - 37 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 23-DGAJTC-2026 |
 

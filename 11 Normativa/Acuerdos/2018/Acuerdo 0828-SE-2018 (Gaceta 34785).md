@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0828-SE-2018"
 emisor: "SECRETARÍA DE EDUCACIÓN"
 gaceta_numero: 34785
 gaceta_fecha: "2018-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34785 (2018-11-03)|La Gaceta 34785]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34785 (2018-11-03) - Autoevaluación de los Bachilleratos|La Gaceta 34785]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 0828-SE-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181103-34785/download"
@@ -21,7 +21,7 @@ huella: "5c7bd6d78c524148"
 | Tipo de acto | Acuerdo |
 | Número | 0828-SE-2018 |
 | Emisor | SECRETARÍA DE EDUCACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34785 (2018-11-03)\|La Gaceta 34785]] del 2018-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34785 (2018-11-03) - Autoevaluación de los Bachilleratos\|La Gaceta 34785]] del 2018-11-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 0828-SE-2018 |
 

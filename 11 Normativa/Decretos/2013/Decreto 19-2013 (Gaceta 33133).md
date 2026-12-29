@@ -6,7 +6,7 @@ titulo: "DECRETO No. 19-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33133
 gaceta_fecha: "2013-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33133 (2013-05-25)|La Gaceta 33133]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33133 (2013-05-25) - Contrata de aguas El Molo|La Gaceta 33133]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130525-33133/download"
@@ -21,7 +21,7 @@ huella: "1942679cabc1a8f3"
 | Tipo de acto | Decreto |
 | Número | 19-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33133 (2013-05-25)\|La Gaceta 33133]] del 2013-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33133 (2013-05-25) - Contrata de aguas El Molo\|La Gaceta 33133]] del 2013-05-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-161-2019"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34952
 gaceta_fecha: "2019-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34952 (2019-05-24)|La Gaceta 34952]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34952 (2019-05-24) - Terminación de contratos de servicios +14|La Gaceta 34952]]"
 paginas: "A. 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190524-34952/download"
@@ -21,7 +21,7 @@ huella: "0a8db5c8f41ffa26"
 | Tipo de acto | Acuerdo |
 | Número | STSS-161-2019 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34952 (2019-05-24)\|La Gaceta 34952]] del 2019-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34952 (2019-05-24) - Terminación de contratos de servicios +14\|La Gaceta 34952]] del 2019-05-24 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

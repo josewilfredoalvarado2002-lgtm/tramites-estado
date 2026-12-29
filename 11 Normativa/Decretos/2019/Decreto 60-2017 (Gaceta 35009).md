@@ -6,7 +6,7 @@ titulo: "DECRETO No. 60-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 35009
 gaceta_fecha: "2019-07-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35009 (2019-07-30)|La Gaceta 35009]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35009 (2019-07-30) - Reforma Decreto PCM-033-2018 +1|La Gaceta 35009]]"
 paginas: "A. 1 - 63"
 sumario: "Decreto No. 60-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190730-35009/download"
@@ -21,7 +21,7 @@ huella: "96c27161f2507ac2"
 | Tipo de acto | Decreto |
 | Número | 60-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35009 (2019-07-30)\|La Gaceta 35009]] del 2019-07-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35009 (2019-07-30) - Reforma Decreto PCM-033-2018 +1\|La Gaceta 35009]] del 2019-07-30 |
 | Páginas | A. 1 - 63 |
 | Según el sumario de La Gaceta | Decreto No. 60-2017 |
 

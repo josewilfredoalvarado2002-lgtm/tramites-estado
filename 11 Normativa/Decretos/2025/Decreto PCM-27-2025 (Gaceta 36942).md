@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 27-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36942
 gaceta_fecha: "2025-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36942 (2025-09-13)|La Gaceta 36942]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36942 (2025-09-13) - Proyecto de Presupuesto General 2026 +1|La Gaceta 36942]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250913-36942/download"
@@ -21,7 +21,7 @@ huella: "fda89848c4f64d6e"
 | Tipo de acto | Decreto |
 | Número | PCM-27-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36942 (2025-09-13)\|La Gaceta 36942]] del 2025-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36942 (2025-09-13) - Proyecto de Presupuesto General 2026 +1\|La Gaceta 36942]] del 2025-09-13 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

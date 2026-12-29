@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 015-2018"
 emisor: "No consta en la fuente"
 gaceta_numero: 34578
 gaceta_fecha: "2018-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34578 (2018-02-26)|La Gaceta 34578]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34578 (2018-02-26) - Zona de regularización, refugio silvestre +2|La Gaceta 34578]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180226-34578-2/download"
@@ -21,7 +21,7 @@ huella: "1d4ca3b9d10bb5e2"
 | Tipo de acto | Acuerdo |
 | Número | 015-2018 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34578 (2018-02-26)\|La Gaceta 34578]] del 2018-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34578 (2018-02-26) - Zona de regularización, refugio silvestre +2\|La Gaceta 34578]] del 2018-02-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

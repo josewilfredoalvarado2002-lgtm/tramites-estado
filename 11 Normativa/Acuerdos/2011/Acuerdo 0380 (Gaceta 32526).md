@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0380"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32526
 gaceta_fecha: "2011-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32526 (2011-05-27)|La Gaceta 32526]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32526 (2011-05-27) - Préstamo del Fondo OPEC (OFID) +6|La Gaceta 32526]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos.: 0380, 0388."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110527-32526/download"
@@ -21,7 +21,7 @@ huella: "862bd0a9156d1d4e"
 | Tipo de acto | Acuerdo |
 | Número | 0380 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32526 (2011-05-27)\|La Gaceta 32526]] del 2011-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32526 (2011-05-27) - Préstamo del Fondo OPEC (OFID) +6\|La Gaceta 32526]] del 2011-05-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 0380, 0388. |
 

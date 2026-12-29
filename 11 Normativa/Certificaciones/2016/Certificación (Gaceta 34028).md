@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34028
 gaceta_fecha: "2016-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34028 (2016-05-09)|La Gaceta 34028]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34028 (2016-05-09) - Reforma Reglamento Carrera del MP +2|La Gaceta 34028]]"
 paginas: "A. 139 - 140"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160509-34028/download"
@@ -21,7 +21,7 @@ huella: "595add018d92516b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34028 (2016-05-09)\|La Gaceta 34028]] del 2016-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34028 (2016-05-09) - Reforma Reglamento Carrera del MP +2\|La Gaceta 34028]] del 2016-05-09 |
 | Páginas | A. 139 - 140 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

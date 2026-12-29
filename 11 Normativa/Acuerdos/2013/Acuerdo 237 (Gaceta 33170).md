@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 237"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33170
 gaceta_fecha: "2013-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33170 (2013-07-08)|La Gaceta 33170]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33170 (2013-07-08) - Convenio Financiero con el Banco Mundial +4|La Gaceta 33170]]"
 paginas: "A. 4"
 sumario: "Acuerdo No.: 015-2013.Acuerdos Ejecutivos Nos.: 237, 238, 241 y 242"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130708-33170/download"
@@ -21,7 +21,7 @@ huella: "bb979f2ac109aa51"
 | Tipo de acto | Acuerdo |
 | Número | 237 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33170 (2013-07-08)\|La Gaceta 33170]] del 2013-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33170 (2013-07-08) - Convenio Financiero con el Banco Mundial +4\|La Gaceta 33170]] del 2013-07-08 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No.: 015-2013.Acuerdos Ejecutivos Nos.: 237, 238, 241 y 242 |
 

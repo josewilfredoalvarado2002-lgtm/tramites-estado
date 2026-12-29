@@ -6,7 +6,7 @@ titulo: "DECRETO No. 71-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34060
 gaceta_fecha: "2016-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34060 (2016-06-15)|La Gaceta 34060]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34060 (2016-06-15) - Contrato de Concesión de Palmerola +3|La Gaceta 34060]]"
 paginas: "A. 1 - 479"
 sumario: "Decreto No. 71-2016 A. 1-477"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160615-34060/download"
@@ -21,7 +21,7 @@ huella: "e7483dd48e35f511"
 | Tipo de acto | Decreto |
 | Número | 71-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34060 (2016-06-15)\|La Gaceta 34060]] del 2016-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34060 (2016-06-15) - Contrato de Concesión de Palmerola +3\|La Gaceta 34060]] del 2016-06-15 |
 | Páginas | A. 1 - 479 |
 | Según el sumario de La Gaceta | Decreto No. 71-2016 A. 1-477 |
 

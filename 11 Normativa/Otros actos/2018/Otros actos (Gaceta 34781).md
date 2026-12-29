@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación"
 emisor: "UNIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS"
 gaceta_numero: 34781
 gaceta_fecha: "2018-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34781 (2018-10-30)|La Gaceta 34781]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34781 (2018-10-30) - Dictamen del Consejo Universitario|La Gaceta 34781]]"
 paginas: "A. 1 - 36"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181030-34781/download"
@@ -21,7 +21,7 @@ huella: "b77f3b4c445b436d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | UNIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34781 (2018-10-30)\|La Gaceta 34781]] del 2018-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34781 (2018-10-30) - Dictamen del Consejo Universitario\|La Gaceta 34781]] del 2018-10-30 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Certificación |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 40-2017"
 emisor: "Instituto Hondureño de Turismo"
 gaceta_numero: 34388
 gaceta_fecha: "2017-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34388 (2017-07-12)|La Gaceta 34388]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34388 (2017-07-12) - Línea de crédito con ING Bank +1|La Gaceta 34388]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Ejecutivo Número 173; INSTITUTO HONDUREÑO DE TURISMO: Acuerdo No. 40-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170712-34388/download"
@@ -21,7 +21,7 @@ huella: "618578e80c5c7e4e"
 | Tipo de acto | Acuerdo |
 | Número | 40-2017 |
 | Emisor | Instituto Hondureño de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34388 (2017-07-12)\|La Gaceta 34388]] del 2017-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34388 (2017-07-12) - Línea de crédito con ING Bank +1\|La Gaceta 34388]] del 2017-07-12 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 173; INSTITUTO HONDUREÑO DE TURISMO: Acuerdo No. 40-2017 |
 

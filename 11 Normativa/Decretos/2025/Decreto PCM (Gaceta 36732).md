@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 03-2025"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36732
 gaceta_fecha: "2025-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36732 (2025-01-06)|La Gaceta 36732]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36732 (2025-01-06) - Prórroga de restricción de derechos|La Gaceta 36732]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto Ejecutivo Número PCM 03-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250106-36732/download"
@@ -21,7 +21,7 @@ huella: "78140788f20473b0"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36732 (2025-01-06)\|La Gaceta 36732]] del 2025-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36732 (2025-01-06) - Prórroga de restricción de derechos\|La Gaceta 36732]] del 2025-01-06 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 03-2025 |
 

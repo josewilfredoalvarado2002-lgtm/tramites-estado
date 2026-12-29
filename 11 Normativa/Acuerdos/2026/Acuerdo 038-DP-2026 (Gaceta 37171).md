@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 038-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37171
 gaceta_fecha: "2026-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37171 (2026-06-18)|La Gaceta 37171]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37171 (2026-06-18) - Reforma Presupuesto General 2026 +2|La Gaceta 37171]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo Número 038-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260618-37171/download"
@@ -21,7 +21,7 @@ huella: "deec18e174902c34"
 | Tipo de acto | Acuerdo |
 | Número | 038-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37171 (2026-06-18)\|La Gaceta 37171]] del 2026-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37171 (2026-06-18) - Reforma Presupuesto General 2026 +2\|La Gaceta 37171]] del 2026-06-18 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 038-DP-2026 |
 

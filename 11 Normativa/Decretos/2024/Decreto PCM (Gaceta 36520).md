@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 12-2024"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36520
 gaceta_fecha: "2024-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36520 (2024-04-27)|La Gaceta 36520]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36520 (2024-04-27) - Marco Macro Fiscal 2025-2028|La Gaceta 36520]]"
 paginas: "A. 1 - 136"
 sumario: "Decreto Ejecutivo Número PCM 12-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240427-36520/download"
@@ -21,7 +21,7 @@ huella: "3ec93b6e8319236a"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36520 (2024-04-27)\|La Gaceta 36520]] del 2024-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36520 (2024-04-27) - Marco Macro Fiscal 2025-2028\|La Gaceta 36520]] del 2024-04-27 |
 | Páginas | A. 1 - 136 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 12-2024 |
 

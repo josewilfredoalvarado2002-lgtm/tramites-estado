@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Alcaldía Municipal del Distrito Central (AMDC)"
 gaceta_numero: 37292
 gaceta_fecha: "2026-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37292 (2026-11-11)|La Gaceta 37292]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37292 (2026-11-11) - Encargos funcionales (15)|La Gaceta 37292]]"
 paginas: "A. 27 - 32"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261111-37292/download"
@@ -21,7 +21,7 @@ huella: "bba3482d2650ba2a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Alcaldía Municipal del Distrito Central (AMDC) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37292 (2026-11-11)\|La Gaceta 37292]] del 2026-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37292 (2026-11-11) - Encargos funcionales (15)\|La Gaceta 37292]] del 2026-11-11 |
 | Páginas | A. 27 - 32 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 105-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34776
 gaceta_fecha: "2018-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34776 (2018-10-24)|La Gaceta 34776]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34776 (2018-10-24) - Día de la Cruzada Niños a una Voz +1|La Gaceta 34776]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Inhgeomin No. 064/09/2018; PODER LEGISLATIVO: Decreto No. 105-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181024-34776/download"
@@ -21,7 +21,7 @@ huella: "4e4a8f68bb64c714"
 | Tipo de acto | Decreto |
 | Número | 105-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34776 (2018-10-24)\|La Gaceta 34776]] del 2018-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34776 (2018-10-24) - Día de la Cruzada Niños a una Voz +1\|La Gaceta 34776]] del 2018-10-24 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Inhgeomin No. 064/09/2018; PODER LEGISLATIVO: Decreto No. 105-2018 |
 

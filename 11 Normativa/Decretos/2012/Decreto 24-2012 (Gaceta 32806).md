@@ -6,7 +6,7 @@ titulo: "DECRETO No. 24-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32806
 gaceta_fecha: "2012-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32806 (2012-04-27)|La Gaceta 32806]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32806 (2012-04-27) - Interpretación Ley Alianza Público-Privada +2|La Gaceta 32806]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 24-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120427-32806/download"
@@ -21,7 +21,7 @@ huella: "e33892897f381c0a"
 | Tipo de acto | Decreto |
 | Número | 24-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32806 (2012-04-27)\|La Gaceta 32806]] del 2012-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32806 (2012-04-27) - Interpretación Ley Alianza Público-Privada +2\|La Gaceta 32806]] del 2012-04-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 24-2012. |
 

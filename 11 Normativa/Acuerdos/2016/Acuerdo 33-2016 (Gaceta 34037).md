@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 33-2016"
 emisor: "Secretaría de Derechos Gobernación y Descentralización"
 gaceta_numero: 34037
 gaceta_fecha: "2016-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34037 (2016-05-19)|La Gaceta 34037]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34037 (2016-05-19) - Manual Operativo del Bono Vida Mejor +5|La Gaceta 34037]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 33-2016, 34-2016, 35-2016 36-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160519-34037/download"
@@ -21,7 +21,7 @@ huella: "510a2ee2c66271e6"
 | Tipo de acto | Acuerdo |
 | Número | 33-2016 |
 | Emisor | Secretaría de Derechos Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34037 (2016-05-19)\|La Gaceta 34037]] del 2016-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34037 (2016-05-19) - Manual Operativo del Bono Vida Mejor +5\|La Gaceta 34037]] del 2016-05-19 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 33-2016, 34-2016, 35-2016 36-2016 |
 

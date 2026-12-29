@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 003-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33071
 gaceta_fecha: "2013-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33071 (2013-03-09)|La Gaceta 33071]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33071 (2013-03-09) - Emergencia en centros del IHNFA +1|La Gaceta 33071]]"
 paginas: "A. 7 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130309-33071/download"
@@ -21,7 +21,7 @@ huella: "f082f358a35077f8"
 | Tipo de acto | Acuerdo |
 | Número | 003-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33071 (2013-03-09)\|La Gaceta 33071]] del 2013-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33071 (2013-03-09) - Emergencia en centros del IHNFA +1\|La Gaceta 33071]] del 2013-03-09 |
 | Páginas | A. 7 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

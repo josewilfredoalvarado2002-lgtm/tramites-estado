@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL SEN-110-2024"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36675
 gaceta_fecha: "2024-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36675 (2024-10-29)|La Gaceta 36675]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36675 (2024-10-29) - Reglamento Eficiencia de Refrigeradores +4|La Gaceta 36675]]"
 paginas: "A. 6 - 11"
 sumario: "Acuerdo Ejecutivo Número 623-2024; SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍA: Acuerdo Ministerial SEN-110-2024; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE: Acuerdo Ministerial No. 950-2024; AGENCIA DE REGULACIÓN SANITARIA ARSA: Acuerdo No. 0489-ARSA-2024; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo No. 046-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241029-36675/download"
@@ -21,7 +21,7 @@ huella: "b1de8bc541eb6ee7"
 | Tipo de acto | Acuerdo |
 | Número | SEN-110-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36675 (2024-10-29)\|La Gaceta 36675]] del 2024-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36675 (2024-10-29) - Reglamento Eficiencia de Refrigeradores +4\|La Gaceta 36675]] del 2024-10-29 |
 | Páginas | A. 6 - 11 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 623-2024; SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍA: Acuerdo Ministerial SEN-110-2024; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE: Acuerdo Ministerial No. 950-2024; AGENCIA DE REGULACIÓN SANITARIA ARSA: Acuerdo No. 0489-ARSA-2024; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo No. 046-2024 |
 

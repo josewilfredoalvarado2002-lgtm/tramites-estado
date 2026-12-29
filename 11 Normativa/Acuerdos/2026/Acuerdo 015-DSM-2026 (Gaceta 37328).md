@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 015-DSM-2026"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 37328
 gaceta_fecha: "2026-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37328 (2026-12-23)|La Gaceta 37328]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37328 (2026-12-23) - Ascensos en la Policía Nacional (3)|La Gaceta 37328]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Número 015-DSM-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261223-37328/download"
@@ -21,7 +21,7 @@ huella: "26ee9ad14fea1d71"
 | Tipo de acto | Acuerdo |
 | Número | 015-DSM-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37328 (2026-12-23)\|La Gaceta 37328]] del 2026-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37328 (2026-12-23) - Ascensos en la Policía Nacional (3)\|La Gaceta 37328]] del 2026-12-23 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Número 015-DSM-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-72-2024"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 36584
 gaceta_fecha: "2024-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36584 (2024-07-12)|La Gaceta 36584]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36584 (2024-07-12) - Contratación directa del CNE, vehículos +1|La Gaceta 36584]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. SEN-72-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240712-36584/download"
@@ -21,7 +21,7 @@ huella: "245f94c9b6c95ca0"
 | Tipo de acto | Acuerdo |
 | Número | SEN-72-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36584 (2024-07-12)\|La Gaceta 36584]] del 2024-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36584 (2024-07-12) - Contratación directa del CNE, vehículos +1\|La Gaceta 36584]] del 2024-07-12 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-72-2024 |
 

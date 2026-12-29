@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 16-2025"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36809
 gaceta_fecha: "2025-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36809 (2025-04-05)|La Gaceta 36809]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36809 (2025-04-05) - Prórroga de restricción de derechos|La Gaceta 36809]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto Ejecutivo Número PCM 16-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250405-36809/download"
@@ -21,7 +21,7 @@ huella: "7db89aa5be80402e"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36809 (2025-04-05)\|La Gaceta 36809]] del 2025-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36809 (2025-04-05) - Prórroga de restricción de derechos\|La Gaceta 36809]] del 2025-04-05 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 16-2025 |
 

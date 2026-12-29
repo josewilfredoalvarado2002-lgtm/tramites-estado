@@ -6,7 +6,7 @@ titulo: "DECRETO No. 84-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35322
 gaceta_fecha: "2020-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35322 (2020-07-23)|La Gaceta 35322]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35322 (2020-07-23) - Reforma Ley de Auxilio al Sector Productivo +5|La Gaceta 35322]]"
 paginas: "A. 5 - 6"
 sumario: "Decretos Legislativos Nos. 82-2020, 84-2020, 90-2020."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200723-35322/download"
@@ -21,7 +21,7 @@ huella: "0a092efabc5e6d3f"
 | Tipo de acto | Decreto |
 | Número | 84-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35322 (2020-07-23)\|La Gaceta 35322]] del 2020-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35322 (2020-07-23) - Reforma Ley de Auxilio al Sector Productivo +5\|La Gaceta 35322]] del 2020-07-23 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Decretos Legislativos Nos. 82-2020, 84-2020, 90-2020. |
 

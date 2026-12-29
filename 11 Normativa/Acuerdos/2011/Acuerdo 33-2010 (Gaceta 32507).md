@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 33-2010"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32507
 gaceta_fecha: "2011-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32507 (2011-05-05)|La Gaceta 32507]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32507 (2011-05-05) - Dispensas de edictos matrimoniales (5)|La Gaceta 32507]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 32-2010, 33-2010, 34-2010, 35-2010, 8-2010 y 457-2011(B-15 y 16)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110505-32507/download"
@@ -21,7 +21,7 @@ huella: "d173dd549dbcbb8d"
 | Tipo de acto | Acuerdo |
 | Número | 33-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32507 (2011-05-05)\|La Gaceta 32507]] del 2011-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32507 (2011-05-05) - Dispensas de edictos matrimoniales (5)\|La Gaceta 32507]] del 2011-05-05 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 32-2010, 33-2010, 34-2010, 35-2010, 8-2010 y 457-2011(B-15 y 16). |
 

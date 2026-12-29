@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 20-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36869
 gaceta_fecha: "2025-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36869 (2025-06-20)|La Gaceta 36869]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36869 (2025-06-20) - Emergencia en todo el territorio nacional +2|La Gaceta 36869]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250620-36869/download"
@@ -21,7 +21,7 @@ huella: "17be6f1d2c5b3e36"
 | Tipo de acto | Decreto |
 | Número | PCM-20-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36869 (2025-06-20)\|La Gaceta 36869]] del 2025-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36869 (2025-06-20) - Emergencia en todo el territorio nacional +2\|La Gaceta 36869]] del 2025-06-20 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

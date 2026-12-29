@@ -6,7 +6,7 @@ titulo: "DECRETO No. 25-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36974
 gaceta_fecha: "2025-10-23"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36974 (2025-10-23)|La Gaceta 36974]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36974 (2025-10-23) - Partida a Fundación Hogar Los Ángeles|La Gaceta 36974]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 25-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251023-36974/download"
@@ -21,7 +21,7 @@ huella: "81d43671d09fea20"
 | Tipo de acto | Decreto |
 | Número | 25-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36974 (2025-10-23)\|La Gaceta 36974]] del 2025-10-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36974 (2025-10-23) - Partida a Fundación Hogar Los Ángeles\|La Gaceta 36974]] del 2025-10-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 25-2025 |
 

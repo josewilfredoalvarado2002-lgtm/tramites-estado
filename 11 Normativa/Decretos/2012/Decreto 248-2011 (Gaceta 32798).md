@@ -6,7 +6,7 @@ titulo: "DECRETO No. 248-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32798
 gaceta_fecha: "2012-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32798 (2012-04-18)|La Gaceta 32798]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32798 (2012-04-18) - Reforma artículo 222 del Código Penal +3|La Gaceta 32798]]"
 paginas: "A. 4 - 5"
 sumario: "Decretos Nos.: 15-2012, 16-2012, 19-2012 y 248-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120418-32798/download"
@@ -21,7 +21,7 @@ huella: "99ffe1f388566ad2"
 | Tipo de acto | Decreto |
 | Número | 248-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32798 (2012-04-18)\|La Gaceta 32798]] del 2012-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32798 (2012-04-18) - Reforma artículo 222 del Código Penal +3\|La Gaceta 32798]] del 2012-04-18 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos.: 15-2012, 16-2012, 19-2012 y 248-2011. |
 

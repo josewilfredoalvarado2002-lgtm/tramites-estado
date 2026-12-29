@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO SEN-82-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36949
 gaceta_fecha: "2025-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36949 (2025-09-23)|La Gaceta 36949]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36949 (2025-09-23) - Reglamento Negociación de Valores|La Gaceta 36949]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Ejecutivo SEN-82-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250923-36949/download"
@@ -21,7 +21,7 @@ huella: "6ecb119cbd9a29bd"
 | Tipo de acto | Acuerdo |
 | Número | SEN-82-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36949 (2025-09-23)\|La Gaceta 36949]] del 2025-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36949 (2025-09-23) - Reglamento Negociación de Valores\|La Gaceta 36949]] del 2025-09-23 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo SEN-82-2025 |
 

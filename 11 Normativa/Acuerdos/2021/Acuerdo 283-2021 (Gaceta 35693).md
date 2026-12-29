@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 283-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35693
 gaceta_fecha: "2021-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35693 (2021-08-20)|La Gaceta 35693]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35693 (2021-08-20) - Reforma Decreto 97-2018 +1|La Gaceta 35693]]"
 paginas: "A. 4 - 20"
 sumario: "Acuerdo número 283-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210820-35693/download"
@@ -21,7 +21,7 @@ huella: "708a4ac7d29e4a15"
 | Tipo de acto | Acuerdo |
 | Número | 283-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35693 (2021-08-20)\|La Gaceta 35693]] del 2021-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35693 (2021-08-20) - Reforma Decreto 97-2018 +1\|La Gaceta 35693]] del 2021-08-20 |
 | Páginas | A. 4 - 20 |
 | Según el sumario de La Gaceta | Acuerdo número 283-2021 |
 

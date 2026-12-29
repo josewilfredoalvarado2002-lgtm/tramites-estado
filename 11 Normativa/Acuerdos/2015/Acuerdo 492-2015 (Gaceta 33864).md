@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. 492-2015"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 33864
 gaceta_fecha: "2015-10-23"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33864 (2015-10-23)|La Gaceta 33864]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33864 (2015-10-23) - Ampliación presupuestaria 2015 +4|La Gaceta 33864]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Ejecutivos Nos.: 505, 493-2015,Acuerdos Nos.:499-2015, 492-2015.SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 062-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151023-33864/download"
@@ -21,7 +21,7 @@ huella: "0d00b07395d102a1"
 | Tipo de acto | Acuerdo |
 | Número | 492-2015 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33864 (2015-10-23)\|La Gaceta 33864]] del 2015-10-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33864 (2015-10-23) - Ampliación presupuestaria 2015 +4\|La Gaceta 33864]] del 2015-10-23 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 505, 493-2015,Acuerdos Nos.:499-2015, 492-2015.SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 062-2015. |
 

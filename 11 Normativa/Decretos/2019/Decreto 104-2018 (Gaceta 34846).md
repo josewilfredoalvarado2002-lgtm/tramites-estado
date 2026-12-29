@@ -6,7 +6,7 @@ titulo: "DECRETO No. 104-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34846
 gaceta_fecha: "2019-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34846 (2019-01-16)|La Gaceta 34846]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34846 (2019-01-16) - Fideicomiso turístico con BANHPROVI +1|La Gaceta 34846]]"
 paginas: "A. 4 - 60"
 sumario: "Decreto No. 104-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190116-34846/download"
@@ -21,7 +21,7 @@ huella: "0b7e365b44ee65aa"
 | Tipo de acto | Decreto |
 | Número | 104-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34846 (2019-01-16)\|La Gaceta 34846]] del 2019-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34846 (2019-01-16) - Fideicomiso turístico con BANHPROVI +1\|La Gaceta 34846]] del 2019-01-16 |
 | Páginas | A. 4 - 60 |
 | Según el sumario de La Gaceta | Decreto No. 104-2018 |
 

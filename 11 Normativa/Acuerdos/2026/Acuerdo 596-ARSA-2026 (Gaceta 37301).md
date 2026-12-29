@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 596-ARSA-2026"
 emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 37301
 gaceta_fecha: "2026-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37301 (2026-11-21)|La Gaceta 37301]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37301 (2026-11-21) - Contratación Temporal de Energía, Sequías +2|La Gaceta 37301]]"
 paginas: "A. 1 - 4"
 sumario: "AGENCIA DE REGULACIÓN SANITARIA (ARSA)ACUERDO NÚMERO 596-ARSA-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261121-37301/download"
@@ -21,7 +21,7 @@ huella: "b60a3f16baad5519"
 | Tipo de acto | Acuerdo |
 | Número | 596-ARSA-2026 |
 | Emisor | Agencia de Regulación Sanitaria (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37301 (2026-11-21)\|La Gaceta 37301]] del 2026-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37301 (2026-11-21) - Contratación Temporal de Energía, Sequías +2\|La Gaceta 37301]] del 2026-11-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | AGENCIA DE REGULACIÓN SANITARIA (ARSA)ACUERDO NÚMERO 596-ARSA-2026 |
 

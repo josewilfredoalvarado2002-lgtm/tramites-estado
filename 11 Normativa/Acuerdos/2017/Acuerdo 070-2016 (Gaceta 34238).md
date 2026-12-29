@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 070-2016"
 emisor: "Presidencia"
 gaceta_numero: 34238
 gaceta_fecha: "2017-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34238 (2017-01-13)|La Gaceta 34238]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34238 (2017-01-13) - Salario mínimo 2017 +2|La Gaceta 34238]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número 070-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170113-34238/download"
@@ -21,7 +21,7 @@ huella: "bc82982f93fae4da"
 | Tipo de acto | Acuerdo |
 | Número | 070-2016 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34238 (2017-01-13)\|La Gaceta 34238]] del 2017-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34238 (2017-01-13) - Salario mínimo 2017 +2\|La Gaceta 34238]] del 2017-01-13 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 070-2016. |
 

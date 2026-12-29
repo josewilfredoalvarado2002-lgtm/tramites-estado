@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0198"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 35682
 gaceta_fecha: "2021-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35682 (2021-08-09)|La Gaceta 35682]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35682 (2021-08-09) - Autorización a la PGR, escritura pública +2|La Gaceta 35682]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdo 0256Acuerdo Ejecutivo No. 0198"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210809-35682/download"
@@ -21,7 +21,7 @@ huella: "554152b636b7278d"
 | Tipo de acto | Acuerdo |
 | Número | 0198 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35682 (2021-08-09)\|La Gaceta 35682]] del 2021-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35682 (2021-08-09) - Autorización a la PGR, escritura pública +2\|La Gaceta 35682]] del 2021-08-09 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdo 0256Acuerdo Ejecutivo No. 0198 |
 

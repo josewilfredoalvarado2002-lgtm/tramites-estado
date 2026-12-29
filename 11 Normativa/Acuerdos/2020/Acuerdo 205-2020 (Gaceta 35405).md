@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 205-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35405
 gaceta_fecha: "2020-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35405 (2020-10-20)|La Gaceta 35405]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35405 (2020-10-20) - Cuotas de recuperación farmacéuticas +6|La Gaceta 35405]]"
 paginas: "A. 20"
 sumario: "Resolución de Pleno No. 3-2020; SECRETARÍA DE FINANZAS: Acuerdos números 193-A-2020, 455-2020, 463-2020; SECRETARÍA DE SALUD: Acuerdo No. 1556-2020; AGENCIA DE REGULACIÓN SANITARIA (ARSA)Acuerdo No. 037-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 205-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201020-35405/download"
@@ -21,7 +21,7 @@ huella: "7edb9b8e642c1882"
 | Tipo de acto | Acuerdo |
 | Número | 205-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35405 (2020-10-20)\|La Gaceta 35405]] del 2020-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35405 (2020-10-20) - Cuotas de recuperación farmacéuticas +6\|La Gaceta 35405]] del 2020-10-20 |
 | Páginas | A. 20 |
 | Según el sumario de La Gaceta | Resolución de Pleno No. 3-2020; SECRETARÍA DE FINANZAS: Acuerdos números 193-A-2020, 455-2020, 463-2020; SECRETARÍA DE SALUD: Acuerdo No. 1556-2020; AGENCIA DE REGULACIÓN SANITARIA (ARSA)Acuerdo No. 037-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 205-2020 |
 

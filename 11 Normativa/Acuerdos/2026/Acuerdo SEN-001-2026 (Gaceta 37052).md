@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-001-2026"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 37052
 gaceta_fecha: "2026-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24)|La Gaceta 37052]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24) - Reforma Reglamento Gastos, Misión OMC +25|La Gaceta 37052]]"
 paginas: "A. 55"
 sumario: "Acuerdos Nos. SEN-001-2026, SEN-002-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260124-37052/download"
@@ -21,7 +21,7 @@ huella: "f272b35edf4b3d93"
 | Tipo de acto | Acuerdo |
 | Número | SEN-001-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24)\|La Gaceta 37052]] del 2026-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37052 (2026-01-24) - Reforma Reglamento Gastos, Misión OMC +25\|La Gaceta 37052]] del 2026-01-24 |
 | Páginas | A. 55 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SEN-001-2026, SEN-002-2026 |
 

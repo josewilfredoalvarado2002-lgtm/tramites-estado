@@ -6,7 +6,7 @@ titulo: "DECRETO No. 247-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32417
 gaceta_fecha: "2011-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32417 (2011-01-15)|La Gaceta 32417]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32417 (2011-01-15) - Ley de Órganos Jurisdiccionales +1|La Gaceta 32417]]"
 paginas: "A. 2 - 8"
 sumario: "247-2010 Decreta: LEY ESPECIAL DE ÓRGANOSJURISDICCIONALES CON COMPETENCIA TERRITORIAL NACIONALEN MATERIA PENAL."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110115-32417-2/download"
@@ -21,7 +21,7 @@ huella: "469cc91f18f48f99"
 | Tipo de acto | Decreto |
 | Número | 247-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32417 (2011-01-15)\|La Gaceta 32417]] del 2011-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32417 (2011-01-15) - Ley de Órganos Jurisdiccionales +1\|La Gaceta 32417]] del 2011-01-15 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | 247-2010 Decreta: LEY ESPECIAL DE ÓRGANOSJURISDICCIONALES CON COMPETENCIA TERRITORIAL NACIONALEN MATERIA PENAL. |
 

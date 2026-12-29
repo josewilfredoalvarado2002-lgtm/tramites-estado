@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 008-2020"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 35466
 gaceta_fecha: "2020-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35466 (2020-12-21)|La Gaceta 35466]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35466 (2020-12-21) - Reforma Ley Micro y Pequeña Empresa +4|La Gaceta 35466]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdos Ejecutivos Nos. 004-2020, 008-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201221-35466/download"
@@ -21,7 +21,7 @@ huella: "17db6707fb0b5202"
 | Tipo de acto | Acuerdo |
 | Número | 008-2020 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35466 (2020-12-21)\|La Gaceta 35466]] del 2020-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35466 (2020-12-21) - Reforma Ley Micro y Pequeña Empresa +4\|La Gaceta 35466]] del 2020-12-21 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 004-2020, 008-2020 |
 

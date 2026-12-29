@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-009-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32804
 gaceta_fecha: "2012-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32804 (2012-04-25)|La Gaceta 32804]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32804 (2012-04-25) - Dispensas de edictos matrimoniales (7)|La Gaceta 32804]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: GDO-084-2011,GDO-005-2012, GDO-006-2012,GDO-007-2012, GDO-008-2012,GDO-009-2012 y GDO-010-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120425-32804/download"
@@ -21,7 +21,7 @@ huella: "85706218759b3e31"
 | Tipo de acto | Acuerdo |
 | Número | GDO-009-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32804 (2012-04-25)\|La Gaceta 32804]] del 2012-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32804 (2012-04-25) - Dispensas de edictos matrimoniales (7)\|La Gaceta 32804]] del 2012-04-25 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-084-2011,GDO-005-2012, GDO-006-2012,GDO-007-2012, GDO-008-2012,GDO-009-2012 y GDO-010-2012. |
 

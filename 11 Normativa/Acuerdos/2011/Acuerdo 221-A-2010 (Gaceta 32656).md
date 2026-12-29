@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 221-A-2010"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32656
 gaceta_fecha: "2011-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32656 (2011-10-31)|La Gaceta 32656]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32656 (2011-10-31) - Reconocimiento Nacional al Patriotismo +12|La Gaceta 32656]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos.: 41-A-2011, 44-2011,45-2011,47-2011, 59-2011, 60-2011,62-2011, 63-2011, 221-A-2010,221-B-2010, 3735-A-2011 y 033-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111031-32656/download"
@@ -21,7 +21,7 @@ huella: "23f5c26ede171510"
 | Tipo de acto | Acuerdo |
 | Número | 221-A-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32656 (2011-10-31)\|La Gaceta 32656]] del 2011-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32656 (2011-10-31) - Reconocimiento Nacional al Patriotismo +12\|La Gaceta 32656]] del 2011-10-31 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 41-A-2011, 44-2011,45-2011,47-2011, 59-2011, 60-2011,62-2011, 63-2011, 221-A-2010,221-B-2010, 3735-A-2011 y 033-2011. |
 

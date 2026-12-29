@@ -6,7 +6,7 @@ titulo: "DECRETO No. 239-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32692
 gaceta_fecha: "2011-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32692 (2011-12-12)|La Gaceta 32692]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32692 (2011-12-12) - Ley Consejo Nacional de Defensa y Seguridad +1|La Gaceta 32692]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO239-2011 Decreta: LEY ESPECIAL DELCONSEJO NACIONAL DE DEFENSA Y SEGURIDAD."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111212-32692/download"
@@ -21,7 +21,7 @@ huella: "5a251df79fd2e385"
 | Tipo de acto | Decreto |
 | Número | 239-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32692 (2011-12-12)\|La Gaceta 32692]] del 2011-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32692 (2011-12-12) - Ley Consejo Nacional de Defensa y Seguridad +1\|La Gaceta 32692]] del 2011-12-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO239-2011 Decreta: LEY ESPECIAL DELCONSEJO NACIONAL DE DEFENSA Y SEGURIDAD. |
 

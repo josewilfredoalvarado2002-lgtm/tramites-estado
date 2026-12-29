@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 400-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37288
 gaceta_fecha: "2026-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37288 (2026-11-06)|La Gaceta 37288]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37288 (2026-11-06) - Ley de la Bandera Pro-Vida +3|La Gaceta 37288]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo 400-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261106-37288/download"
@@ -21,7 +21,7 @@ huella: "696cd512c583d32a"
 | Tipo de acto | Acuerdo |
 | Número | 400-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37288 (2026-11-06)\|La Gaceta 37288]] del 2026-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37288 (2026-11-06) - Ley de la Bandera Pro-Vida +3\|La Gaceta 37288]] del 2026-11-06 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 400-2026 |
 

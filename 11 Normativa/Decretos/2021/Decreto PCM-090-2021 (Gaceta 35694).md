@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-090-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35694
 gaceta_fecha: "2021-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35694 (2021-08-21)|La Gaceta 35694]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35694 (2021-08-21) - Comité EXPO 2020 Dubái +2|La Gaceta 35694]]"
 paginas: "A. 7 - 11"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210821-35694/download"
@@ -21,7 +21,7 @@ huella: "b2c9b5725fec2f96"
 | Tipo de acto | Decreto |
 | Número | PCM-090-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35694 (2021-08-21)\|La Gaceta 35694]] del 2021-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35694 (2021-08-21) - Comité EXPO 2020 Dubái +2\|La Gaceta 35694]] del 2021-08-21 |
 | Páginas | A. 7 - 11 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

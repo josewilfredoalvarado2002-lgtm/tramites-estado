@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Universidad Nacional Autónoma de Honduras"
 gaceta_numero: 35605
 gaceta_fecha: "2021-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35605 (2021-05-21)|La Gaceta 35605]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35605 (2021-05-21) - Reglamento de Plus o Sobresueldos +4|La Gaceta 35605]]"
 paginas: "A. 5 - 11"
 sumario: "Certificación del Acuerdo No. CU-E-025-03-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210521-35605/download"
@@ -21,7 +21,7 @@ huella: "e8d09656484ee4cb"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Universidad Nacional Autónoma de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35605 (2021-05-21)\|La Gaceta 35605]] del 2021-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35605 (2021-05-21) - Reglamento de Plus o Sobresueldos +4\|La Gaceta 35605]] del 2021-05-21 |
 | Páginas | A. 5 - 11 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo No. CU-E-025-03-2021 |
 

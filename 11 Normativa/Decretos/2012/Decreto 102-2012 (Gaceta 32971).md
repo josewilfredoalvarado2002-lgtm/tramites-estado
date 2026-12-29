@@ -6,7 +6,7 @@ titulo: "DECRETO No. 102-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32971
 gaceta_fecha: "2012-11-10"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32971 (2012-11-10)|La Gaceta 32971]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32971 (2012-11-10) - Préstamo a la Municipalidad Villa San Antonio +3|La Gaceta 32971]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Nos.: 102-2012, 124-2012, 147-2012 y 175-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121110-32971/download"
@@ -21,7 +21,7 @@ huella: "2b7891c0837b4a23"
 | Tipo de acto | Decreto |
 | Número | 102-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32971 (2012-11-10)\|La Gaceta 32971]] del 2012-11-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32971 (2012-11-10) - Préstamo a la Municipalidad Villa San Antonio +3\|La Gaceta 32971]] del 2012-11-10 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos.: 102-2012, 124-2012, 147-2012 y 175-2012. |
 

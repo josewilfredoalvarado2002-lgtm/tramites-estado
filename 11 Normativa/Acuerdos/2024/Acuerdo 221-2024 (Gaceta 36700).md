@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 221-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36700
 gaceta_fecha: "2024-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36700 (2024-11-27)|La Gaceta 36700]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36700 (2024-11-27) - Validación de Levantamiento Catastral +4|La Gaceta 36700]]"
 paginas: "A. 15 - 18"
 sumario: "Acuerdo Ejecutivo No. 221-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241127-36700/download"
@@ -21,7 +21,7 @@ huella: "b4595268d03ed8e2"
 | Tipo de acto | Acuerdo |
 | Número | 221-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36700 (2024-11-27)\|La Gaceta 36700]] del 2024-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36700 (2024-11-27) - Validación de Levantamiento Catastral +4\|La Gaceta 36700]] del 2024-11-27 |
 | Páginas | A. 15 - 18 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 221-2024 |
 

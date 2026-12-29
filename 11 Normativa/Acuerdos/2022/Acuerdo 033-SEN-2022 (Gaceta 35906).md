@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 033-SEN-2022"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35906
 gaceta_fecha: "2022-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35906 (2022-04-25)|La Gaceta 35906]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35906 (2022-04-25) - Plan de Estudio, Banca y Finanzas +1|La Gaceta 35906]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 033-SEN-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220425-35906/download"
@@ -21,7 +21,7 @@ huella: "f018f44f58ffc483"
 | Tipo de acto | Acuerdo |
 | Número | 033-SEN-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35906 (2022-04-25)\|La Gaceta 35906]] del 2022-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35906 (2022-04-25) - Plan de Estudio, Banca y Finanzas +1\|La Gaceta 35906]] del 2022-04-25 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 033-SEN-2022 |
 

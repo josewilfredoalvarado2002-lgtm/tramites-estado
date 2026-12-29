@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 750-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE"
 gaceta_numero: 36345
 gaceta_fecha: "2023-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36345 (2023-09-28)|La Gaceta 36345]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36345 (2023-09-28) - Día Nacional del Técnico en Anestesia +3|La Gaceta 36345]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 750-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230928-36345/download"
@@ -21,7 +21,7 @@ huella: "e799138409dacaae"
 | Tipo de acto | Acuerdo |
 | Número | 750-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36345 (2023-09-28)\|La Gaceta 36345]] del 2023-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36345 (2023-09-28) - Día Nacional del Técnico en Anestesia +3\|La Gaceta 36345]] del 2023-09-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 750-2023 |
 

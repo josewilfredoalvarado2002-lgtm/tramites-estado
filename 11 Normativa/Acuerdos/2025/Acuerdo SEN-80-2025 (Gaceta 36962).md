@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-80-2025"
 emisor: "Secretaría de Estado en el Despacho de Energia"
 gaceta_numero: 36962
 gaceta_fecha: "2025-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36962 (2025-10-09)|La Gaceta 36962]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36962 (2025-10-09) - Contingentes arancelarios +3|La Gaceta 36962]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. SEN-80-2025, SEN-84-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251009-36962/download"
@@ -21,7 +21,7 @@ huella: "016cb5478b2766f4"
 | Tipo de acto | Acuerdo |
 | Número | SEN-80-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Energia |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36962 (2025-10-09)\|La Gaceta 36962]] del 2025-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36962 (2025-10-09) - Contingentes arancelarios +3\|La Gaceta 36962]] del 2025-10-09 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. SEN-80-2025, SEN-84-2025 |
 

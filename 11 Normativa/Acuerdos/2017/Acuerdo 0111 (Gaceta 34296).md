@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0111"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34296
 gaceta_fecha: "2017-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34296 (2017-03-22)|La Gaceta 34296]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34296 (2017-03-22) - Bancos de materiales, COVIHONDURAS|La Gaceta 34296]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0111"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170322-34296/download"
@@ -21,7 +21,7 @@ huella: "288b5ffc44eee144"
 | Tipo de acto | Acuerdo |
 | Número | 0111 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34296 (2017-03-22)\|La Gaceta 34296]] del 2017-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34296 (2017-03-22) - Bancos de materiales, COVIHONDURAS\|La Gaceta 34296]] del 2017-03-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0111 |
 

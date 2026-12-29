@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 28-2017"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34278
 gaceta_fecha: "2017-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34278 (2017-03-01)|La Gaceta 34278]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34278 (2017-03-01) - Reglamento de Agua del Distrito Central +3|La Gaceta 34278]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos. 27-2017 y 28-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170301-34278/download"
@@ -21,7 +21,7 @@ huella: "bd709abd5181a565"
 | Tipo de acto | Acuerdo |
 | Número | 28-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34278 (2017-03-01)\|La Gaceta 34278]] del 2017-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34278 (2017-03-01) - Reglamento de Agua del Distrito Central +3\|La Gaceta 34278]] del 2017-03-01 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 27-2017 y 28-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 029-A-2017"
 emisor: "Presidencia de la República"
 gaceta_numero: 34357
 gaceta_fecha: "2017-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34357 (2017-06-06)|La Gaceta 34357]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34357 (2017-06-06) - Gastos de representación 2017 +2|La Gaceta 34357]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdos Ejecutivos números 029-2017 029-A-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170606-34357/download"
@@ -21,7 +21,7 @@ huella: "daf538fb27bf8469"
 | Tipo de acto | Acuerdo |
 | Número | 029-A-2017 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34357 (2017-06-06)\|La Gaceta 34357]] del 2017-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34357 (2017-06-06) - Gastos de representación 2017 +2\|La Gaceta 34357]] del 2017-06-06 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 029-2017 029-A-2017 |
 

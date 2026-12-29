@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos de Agricultura"
 gaceta_numero: 32850
 gaceta_fecha: "2012-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32850 (2012-06-19)|La Gaceta 32850]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32850 (2012-06-19) - Declaratoria de Zona Arqueológica +1|La Gaceta 32850]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120619-32850/download"
@@ -21,7 +21,7 @@ huella: "d6594846a6cd60bc"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32850 (2012-06-19)\|La Gaceta 32850]] del 2012-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32850 (2012-06-19) - Declaratoria de Zona Arqueológica +1\|La Gaceta 32850]] del 2012-06-19 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

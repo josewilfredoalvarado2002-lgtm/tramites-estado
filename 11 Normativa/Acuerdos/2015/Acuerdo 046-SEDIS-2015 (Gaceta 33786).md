@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 046-SEDIS-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33786
 gaceta_fecha: "2015-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33786 (2015-07-20)|La Gaceta 33786]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33786 (2015-07-20) - Terminal Portuaria de Punta Castilla +2|La Gaceta 33786]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo Ejecutivo Número 046-SEDIS-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150720-33786/download"
@@ -21,7 +21,7 @@ huella: "6c5bee6ce78038ea"
 | Tipo de acto | Acuerdo |
 | Número | 046-SEDIS-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33786 (2015-07-20)\|La Gaceta 33786]] del 2015-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33786 (2015-07-20) - Terminal Portuaria de Punta Castilla +2\|La Gaceta 33786]] del 2015-07-20 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 046-SEDIS-2015. |
 

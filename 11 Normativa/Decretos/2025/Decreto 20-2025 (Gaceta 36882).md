@@ -6,7 +6,7 @@ titulo: "DECRETO No. 20-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36882
 gaceta_fecha: "2025-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36882 (2025-07-05)|La Gaceta 36882]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36882 (2025-07-05) - Préstamo BCIE 2336|La Gaceta 36882]]"
 paginas: "A. 1 - 64"
 sumario: "Decreto No. 20-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250705-36882/download"
@@ -21,7 +21,7 @@ huella: "c3771387eb6a6753"
 | Tipo de acto | Decreto |
 | Número | 20-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36882 (2025-07-05)\|La Gaceta 36882]] del 2025-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36882 (2025-07-05) - Préstamo BCIE 2336\|La Gaceta 36882]] del 2025-07-05 |
 | Páginas | A. 1 - 64 |
 | Según el sumario de La Gaceta | Decreto No. 20-2025 |
 

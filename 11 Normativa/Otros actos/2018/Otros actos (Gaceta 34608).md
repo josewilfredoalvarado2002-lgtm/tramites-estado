@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo 0173"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34608
 gaceta_fecha: "2018-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34608 (2018-04-05)|La Gaceta 34608]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34608 (2018-04-05) - Bancos de materiales, COVIHONDURAS|La Gaceta 34608]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 0173"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180409-34608/download"
@@ -21,7 +21,7 @@ huella: "1720f70d38be1c5d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34608 (2018-04-05)\|La Gaceta 34608]] del 2018-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34608 (2018-04-05) - Bancos de materiales, COVIHONDURAS\|La Gaceta 34608]] del 2018-04-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo 0173 |
 

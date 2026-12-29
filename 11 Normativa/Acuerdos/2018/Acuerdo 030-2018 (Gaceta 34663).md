@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 030-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 34663
 gaceta_fecha: "2018-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34663 (2018-06-11)|La Gaceta 34663]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34663 (2018-06-11) - Gastos de representación 2018 +2|La Gaceta 34663]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos números 030-2018, 030-A-2018, 030-B-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180611-34663/download"
@@ -21,7 +21,7 @@ huella: "591f0520927853e3"
 | Tipo de acto | Acuerdo |
 | Número | 030-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34663 (2018-06-11)\|La Gaceta 34663]] del 2018-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34663 (2018-06-11) - Gastos de representación 2018 +2\|La Gaceta 34663]] del 2018-06-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 030-2018, 030-A-2018, 030-B-2018 |
 

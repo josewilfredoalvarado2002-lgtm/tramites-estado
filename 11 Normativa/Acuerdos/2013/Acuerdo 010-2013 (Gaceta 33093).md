@@ -6,7 +6,7 @@ titulo: "ACUERDO 010-2013"
 emisor: "No consta en la fuente"
 gaceta_numero: 33093
 gaceta_fecha: "2013-04-08"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33093 (2013-04-08)|La Gaceta 33093]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33093 (2013-04-08) - Ley Especial de Juicio Político +2|La Gaceta 33093]]"
 paginas: "A. 8 - 12"
 sumario: "010-2013 INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF). Acuerda: Establecer como periodo de vigencia de todo Plan de Manejo Forestal la Rotación o turno biológico equivalente a cuarenta (40) años o la rotación económica de conformidad a las prescripciones silvícolas de acuerdo al interés delpropietario."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130408-33093/download"
@@ -21,7 +21,7 @@ huella: "20d79f4123335a12"
 | Tipo de acto | Acuerdo |
 | Número | 010-2013 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33093 (2013-04-08)\|La Gaceta 33093]] del 2013-04-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33093 (2013-04-08) - Ley Especial de Juicio Político +2\|La Gaceta 33093]] del 2013-04-08 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | 010-2013 INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF). Acuerda: Establecer como periodo de vigencia de todo Plan de Manejo Forestal la Rotación o turno biológico equivalente a cuarenta (40) años o la rotación económica de conformidad a las prescripciones silvícolas de acuerdo al interés delpropietario. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 051-SP-2015"
 emisor: "Presidencia"
 gaceta_numero: 34297
 gaceta_fecha: "2017-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34297 (2017-03-23)|La Gaceta 34297]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34297 (2017-03-23) - Política de Control Interno +3|La Gaceta 34297]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo Ejecutivo Número 051-SP-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170323-34297-2/download"
@@ -21,7 +21,7 @@ huella: "02c94ad088a93474"
 | Tipo de acto | Acuerdo |
 | Número | 051-SP-2015 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34297 (2017-03-23)\|La Gaceta 34297]] del 2017-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34297 (2017-03-23) - Política de Control Interno +3\|La Gaceta 34297]] del 2017-03-23 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 051-SP-2015 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 43-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34114
 gaceta_fecha: "2016-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34114 (2016-08-17)|La Gaceta 34114]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34114 (2016-08-17) - Anexo VI del Convenio MARPOL +2|La Gaceta 34114]]"
 paginas: "A. 66 - 72"
 sumario: "Decretos No. 41-2016, 42-2016, 43-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160817-34114/download"
@@ -21,7 +21,7 @@ huella: "27b18a7c275286d9"
 | Tipo de acto | Decreto |
 | Número | 43-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34114 (2016-08-17)\|La Gaceta 34114]] del 2016-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34114 (2016-08-17) - Anexo VI del Convenio MARPOL +2\|La Gaceta 34114]] del 2016-08-17 |
 | Páginas | A. 66 - 72 |
 | Según el sumario de La Gaceta | Decretos No. 41-2016, 42-2016, 43-2016 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1093-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33878
 gaceta_fecha: "2015-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09)|La Gaceta 33878]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09) - Anexo III del Convenio MARPOL +7|La Gaceta 33878]]"
 paginas: "A. 42 - 48"
 sumario: "Acuerdo No. 1093-15"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151109-33878/download"
@@ -21,7 +21,7 @@ huella: "43085215f7ebdd60"
 | Tipo de acto | Acuerdo |
 | Número | 1093-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09)\|La Gaceta 33878]] del 2015-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33878 (2015-11-09) - Anexo III del Convenio MARPOL +7\|La Gaceta 33878]] del 2015-11-09 |
 | Páginas | A. 42 - 48 |
 | Según el sumario de La Gaceta | Acuerdo No. 1093-15 |
 

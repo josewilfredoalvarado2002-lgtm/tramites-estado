@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2943-SE-2024"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36711
 gaceta_fecha: "2024-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36711 (2024-12-10)|La Gaceta 36711]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36711 (2024-12-10) - Lineamientos del año académico 2025|La Gaceta 36711]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 2943-SE-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241210-36711/download"
@@ -21,7 +21,7 @@ huella: "3f8bed4ecb2511fc"
 | Tipo de acto | Acuerdo |
 | Número | 2943-SE-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36711 (2024-12-10)\|La Gaceta 36711]] del 2024-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36711 (2024-12-10) - Lineamientos del año académico 2025\|La Gaceta 36711]] del 2024-12-10 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 2943-SE-2024 |
 

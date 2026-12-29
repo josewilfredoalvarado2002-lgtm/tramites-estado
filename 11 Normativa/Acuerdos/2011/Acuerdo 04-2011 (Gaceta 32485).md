@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 04-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32485
 gaceta_fecha: "2011-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32485 (2011-04-05)|La Gaceta 32485]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32485 (2011-04-05) - Dispensas de edictos matrimoniales (6)|La Gaceta 32485]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos.: 01-2011, 02-2011, 03-2011, 04-2011, 05-2011, 06-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110405-32485/download"
@@ -21,7 +21,7 @@ huella: "f04e74e59c927e78"
 | Tipo de acto | Acuerdo |
 | Número | 04-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32485 (2011-04-05)\|La Gaceta 32485]] del 2011-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32485 (2011-04-05) - Dispensas de edictos matrimoniales (6)\|La Gaceta 32485]] del 2011-04-05 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 01-2011, 02-2011, 03-2011, 04-2011, 05-2011, 06-2011. |
 

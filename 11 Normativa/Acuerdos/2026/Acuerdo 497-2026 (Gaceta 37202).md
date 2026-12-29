@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 497-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37202
 gaceta_fecha: "2026-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37202 (2026-07-24)|La Gaceta 37202]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37202 (2026-07-24) - Financiamiento AIF, Finanzas Públicas|La Gaceta 37202]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo Ejecutivo Número 497-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260724-37202/download"
@@ -21,7 +21,7 @@ huella: "86b82b99a52557eb"
 | Tipo de acto | Acuerdo |
 | Número | 497-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37202 (2026-07-24)\|La Gaceta 37202]] del 2026-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37202 (2026-07-24) - Financiamiento AIF, Finanzas Públicas\|La Gaceta 37202]] del 2026-07-24 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 497-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 008-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36888
 gaceta_fecha: "2025-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36888 (2025-07-12)|La Gaceta 36888]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36888 (2025-07-12) - Reforma Reglamento de Tasas del SENASA +1|La Gaceta 36888]]"
 paginas: "A. 17 - 28"
 sumario: "Acuerdo No. 008-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250712-36888/download"
@@ -21,7 +21,7 @@ huella: "7bbef7b7d0552ea5"
 | Tipo de acto | Acuerdo |
 | Número | 008-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36888 (2025-07-12)\|La Gaceta 36888]] del 2025-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36888 (2025-07-12) - Reforma Reglamento de Tasas del SENASA +1\|La Gaceta 36888]] del 2025-07-12 |
 | Páginas | A. 17 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. 008-2025 |
 

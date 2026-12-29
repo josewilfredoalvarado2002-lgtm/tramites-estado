@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 36-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33934
 gaceta_fecha: "2016-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33934 (2016-01-15)|La Gaceta 33934]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33934 (2016-01-15) - Reglamento Ley contra la Trata de Personas +1|La Gaceta 33934]]"
 paginas: "A. 1 - 27"
 sumario: "Acuerdo Ejecutivo No. 36-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160115-33934/download"
@@ -21,7 +21,7 @@ huella: "a574ab7fd35aff14"
 | Tipo de acto | Acuerdo |
 | Número | 36-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33934 (2016-01-15)\|La Gaceta 33934]] del 2016-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33934 (2016-01-15) - Reglamento Ley contra la Trata de Personas +1\|La Gaceta 33934]] del 2016-01-15 |
 | Páginas | A. 1 - 27 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 36-2015. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 679-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33564
 gaceta_fecha: "2014-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25)|La Gaceta 33564]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25) - Reglamento Ley de Generación de Empleo +11|La Gaceta 33564]]"
 paginas: "A. 9 - 15"
 sumario: "Acuerdo Ejecutivo Número 679-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141025-33564/download"
@@ -21,7 +21,7 @@ huella: "55bc11b86322e816"
 | Tipo de acto | Acuerdo |
 | Número | 679-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25)\|La Gaceta 33564]] del 2014-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25) - Reglamento Ley de Generación de Empleo +11\|La Gaceta 33564]] del 2014-10-25 |
 | Páginas | A. 9 - 15 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 679-2014. |
 

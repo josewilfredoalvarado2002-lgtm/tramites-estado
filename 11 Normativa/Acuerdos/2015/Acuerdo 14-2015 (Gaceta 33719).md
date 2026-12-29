@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 14-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33719
 gaceta_fecha: "2015-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33719 (2015-05-02)|La Gaceta 33719]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33719 (2015-05-02) - Supresión de visado con Rusia +2|La Gaceta 33719]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. 14-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150502-33719/download"
@@ -21,7 +21,7 @@ huella: "1f422685cda900aa"
 | Tipo de acto | Acuerdo |
 | Número | 14-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33719 (2015-05-02)\|La Gaceta 33719]] del 2015-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33719 (2015-05-02) - Supresión de visado con Rusia +2\|La Gaceta 33719]] del 2015-05-02 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. 14-2015. |
 

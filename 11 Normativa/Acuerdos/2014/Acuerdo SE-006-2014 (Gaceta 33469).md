@@ -6,7 +6,7 @@ titulo: "ACUERDO SE-006-2014"
 emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 33469
 gaceta_fecha: "2014-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33469 (2014-07-03)|La Gaceta 33469]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33469 (2014-07-03) - Convenio de acceso a la información pública|La Gaceta 33469]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo SE-006-2014.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURAY SERVICIOS PÚBLICOS"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140703-33469/download"
@@ -21,7 +21,7 @@ huella: "664948ccf81c1d03"
 | Tipo de acto | Acuerdo |
 | Número | SE-006-2014 |
 | Emisor | Instituto de Acceso a la Información Pública |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33469 (2014-07-03)\|La Gaceta 33469]] del 2014-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33469 (2014-07-03) - Convenio de acceso a la información pública\|La Gaceta 33469]] del 2014-07-03 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo SE-006-2014.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURAY SERVICIOS PÚBLICOS |
 

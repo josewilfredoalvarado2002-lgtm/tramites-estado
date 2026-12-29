@@ -6,7 +6,7 @@ titulo: "DECRETO No. 366-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33434
 gaceta_fecha: "2014-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33434 (2014-05-23)|La Gaceta 33434]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33434 (2014-05-23) - Día de la Reconciliación +3|La Gaceta 33434]]"
 paginas: "A. 2 - 14"
 sumario: "366-2013 Decreta: Aprobar en todas y cada una de sus partes LA MODIFICACIÓN No. 4 CONTRATO DE CONSTRUCCIÓN DEL PROYECTO: REHABILITACIÓN Y PAVIMENTACIÓN DE LA CARRETERA TEGUCIGALPA - CATACAMAS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140523-33434/download"
@@ -21,7 +21,7 @@ huella: "6342e5a7a3568745"
 | Tipo de acto | Decreto |
 | Número | 366-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33434 (2014-05-23)\|La Gaceta 33434]] del 2014-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33434 (2014-05-23) - Día de la Reconciliación +3\|La Gaceta 33434]] del 2014-05-23 |
 | Páginas | A. 2 - 14 |
 | Según el sumario de La Gaceta | 366-2013 Decreta: Aprobar en todas y cada una de sus partes LA MODIFICACIÓN No. 4 CONTRATO DE CONSTRUCCIÓN DEL PROYECTO: REHABILITACIÓN Y PAVIMENTACIÓN DE LA CARRETERA TEGUCIGALPA - CATACAMAS. |
 

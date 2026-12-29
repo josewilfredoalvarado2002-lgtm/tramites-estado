@@ -6,7 +6,7 @@ titulo: "DECRETO No. 229-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33065
 gaceta_fecha: "2013-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33065 (2013-03-02)|La Gaceta 33065]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33065 (2013-03-02) - Contrato Energía Eólica, adenda|La Gaceta 33065]]"
 paginas: "A. 1 - 32"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130302-33065/download"
@@ -21,7 +21,7 @@ huella: "a75d4f6150181303"
 | Tipo de acto | Decreto |
 | Número | 229-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33065 (2013-03-02)\|La Gaceta 33065]] del 2013-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33065 (2013-03-02) - Contrato Energía Eólica, adenda\|La Gaceta 33065]] del 2013-03-02 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

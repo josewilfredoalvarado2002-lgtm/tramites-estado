@@ -6,7 +6,7 @@ titulo: "DECRETO No. 178-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34290
 gaceta_fecha: "2017-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34290 (2017-03-15)|La Gaceta 34290]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34290 (2017-03-15) - Ley de Inspección de Trabajo|La Gaceta 34290]]"
 paginas: "A. 1 - 24"
 sumario: "Decreto No. 178-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170315-34290/download"
@@ -21,7 +21,7 @@ huella: "27cfcf26d39bc036"
 | Tipo de acto | Decreto |
 | Número | 178-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34290 (2017-03-15)\|La Gaceta 34290]] del 2017-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34290 (2017-03-15) - Ley de Inspección de Trabajo\|La Gaceta 34290]] del 2017-03-15 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Decreto No. 178-2016 |
 

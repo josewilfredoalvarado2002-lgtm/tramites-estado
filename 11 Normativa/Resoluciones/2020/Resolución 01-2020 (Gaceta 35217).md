@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 01-2020"
 emisor: "Congreso Nacional"
 gaceta_numero: 35217
 gaceta_fecha: "2020-04-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35217 (2020-04-03)|La Gaceta 35217]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35217 (2020-04-03) - Ley de Auxilio al Sector Productivo +3|La Gaceta 35217]]"
 paginas: "A. 27 - 28"
 sumario: "No. 01-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200403-35217/download"
@@ -21,7 +21,7 @@ huella: "a2030fa39d41eb2f"
 | Tipo de acto | Resolución |
 | Número | 01-2020 |
 | Emisor | Congreso Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35217 (2020-04-03)\|La Gaceta 35217]] del 2020-04-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35217 (2020-04-03) - Ley de Auxilio al Sector Productivo +3\|La Gaceta 35217]] del 2020-04-03 |
 | Páginas | A. 27 - 28 |
 | Según el sumario de La Gaceta | No. 01-2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 1743"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32744
 gaceta_fecha: "2012-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32744 (2012-02-10)|La Gaceta 32744]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32744 (2012-02-10) - Reforma del Fondo Monetario Internacional|La Gaceta 32744]]"
 paginas: "A. 1 - 8"
 sumario: "SECRETARÍA DE FINANZAS1743 Acuerda: Aprobar en todas y cada una de sus partes la Resolución No.66-2, contentiva de la “Decimocuarta Revisión General de Cuotas y Reforma del Directorio Ejecutivo del Fondo Monetario Internacional”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120210-32745/download"
@@ -21,7 +21,7 @@ huella: "7a692f7f8082d2ec"
 | Tipo de acto | Acuerdo |
 | Número | 1743 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32744 (2012-02-10)\|La Gaceta 32744]] del 2012-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32744 (2012-02-10) - Reforma del Fondo Monetario Internacional\|La Gaceta 32744]] del 2012-02-10 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | SECRETARÍA DE FINANZAS1743 Acuerda: Aprobar en todas y cada una de sus partes la Resolución No.66-2, contentiva de la “Decimocuarta Revisión General de Cuotas y Reforma del Directorio Ejecutivo del Fondo Monetario Internacional”. |
 

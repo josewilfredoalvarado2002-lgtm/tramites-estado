@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1264-12"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33104
 gaceta_fecha: "2013-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20)|La Gaceta 33104]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20) - Suspensión de concesiones mineras +3|La Gaceta 33104]]"
 paginas: "A. 58 - 60"
 sumario: "Acuerdo No. 1264-12."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130420-33104/download"
@@ -21,7 +21,7 @@ huella: "e480bedf43da7d10"
 | Tipo de acto | Acuerdo |
 | Número | 1264-12 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20)\|La Gaceta 33104]] del 2013-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20) - Suspensión de concesiones mineras +3\|La Gaceta 33104]] del 2013-04-20 |
 | Páginas | A. 58 - 60 |
 | Según el sumario de La Gaceta | Acuerdo No. 1264-12. |
 

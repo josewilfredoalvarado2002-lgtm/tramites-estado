@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33472
 gaceta_fecha: "2014-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33472 (2014-07-07)|La Gaceta 33472]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33472 (2014-07-07) - Personalidad patronato Villa Foresta|La Gaceta 33472]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140707-33472/download"
@@ -21,7 +21,7 @@ huella: "42dc7879acc20179"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33472 (2014-07-07)\|La Gaceta 33472]] del 2014-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33472 (2014-07-07) - Personalidad patronato Villa Foresta\|La Gaceta 33472]] del 2014-07-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 86-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33812
 gaceta_fecha: "2015-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33812 (2015-08-19)|La Gaceta 33812]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33812 (2015-08-19) - Reforma Acuerdo 046-2014, firmas|La Gaceta 33812]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150819-33812/download"
@@ -21,7 +21,7 @@ huella: "360fb69d7cb7df63"
 | Tipo de acto | Acuerdo |
 | Número | 86-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33812 (2015-08-19)\|La Gaceta 33812]] del 2015-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33812 (2015-08-19) - Reforma Acuerdo 046-2014, firmas\|La Gaceta 33812]] del 2015-08-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

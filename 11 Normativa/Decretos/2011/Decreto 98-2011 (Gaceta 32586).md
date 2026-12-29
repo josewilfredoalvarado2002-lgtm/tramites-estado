@@ -6,7 +6,7 @@ titulo: "DECRETO No. 98-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32586
 gaceta_fecha: "2011-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32586 (2011-08-05)|La Gaceta 32586]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32586 (2011-08-05) - Jardín de Niños Luz y Esperanza +4|La Gaceta 32586]]"
 paginas: "A. 3 - 10"
 sumario: "Decretos Nos.: 90-2011, 97-2011, 98-2011, 99-2011y 100-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110805-32586/download"
@@ -21,7 +21,7 @@ huella: "6d84aa508f004f37"
 | Tipo de acto | Decreto |
 | Número | 98-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32586 (2011-08-05)\|La Gaceta 32586]] del 2011-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32586 (2011-08-05) - Jardín de Niños Luz y Esperanza +4\|La Gaceta 32586]] del 2011-08-05 |
 | Páginas | A. 3 - 10 |
 | Según el sumario de La Gaceta | Decretos Nos.: 90-2011, 97-2011, 98-2011, 99-2011y 100-2011. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-DGAC-2017"
 emisor: "SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL"
 gaceta_numero: 34574
 gaceta_fecha: "2018-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34574 (2018-02-21)|La Gaceta 34574]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34574 (2018-02-21) - Reglamento de la Matrícula Consular +3|La Gaceta 34574]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 001-DGAC-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180221-34574-2/download"
@@ -21,7 +21,7 @@ huella: "70b6351b7c8df4e7"
 | Tipo de acto | Acuerdo |
 | Número | 001-DGAC-2017 |
 | Emisor | SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34574 (2018-02-21)\|La Gaceta 34574]] del 2018-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34574 (2018-02-21) - Reglamento de la Matrícula Consular +3\|La Gaceta 34574]] del 2018-02-21 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-DGAC-2017 |
 

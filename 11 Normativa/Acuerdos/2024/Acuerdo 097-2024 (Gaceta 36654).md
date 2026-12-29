@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 097-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36654
 gaceta_fecha: "2024-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36654 (2024-10-01)|La Gaceta 36654]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36654 (2024-10-01) - Resolución de integración centroamericana +2|La Gaceta 36654]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Ministeriales Nos. 095-2024, 096-2024, 097-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241001-36654/download"
@@ -21,7 +21,7 @@ huella: "6212057705b4459f"
 | Tipo de acto | Acuerdo |
 | Número | 097-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36654 (2024-10-01)\|La Gaceta 36654]] del 2024-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36654 (2024-10-01) - Resolución de integración centroamericana +2\|La Gaceta 36654]] del 2024-10-01 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 095-2024, 096-2024, 097-2024 |
 

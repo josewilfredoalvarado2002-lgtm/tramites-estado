@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33819
 gaceta_fecha: "2015-08-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33819 (2015-08-27)|La Gaceta 33819]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33819 (2015-08-27) - Reforma de Estatutos de los Baha'is|La Gaceta 33819]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150827-33819/download"
@@ -21,7 +21,7 @@ huella: "89887b2f0df9b773"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33819 (2015-08-27)\|La Gaceta 33819]] del 2015-08-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33819 (2015-08-27) - Reforma de Estatutos de los Baha'is\|La Gaceta 33819]] del 2015-08-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

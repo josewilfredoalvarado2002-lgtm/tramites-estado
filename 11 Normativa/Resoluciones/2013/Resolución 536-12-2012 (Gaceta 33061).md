@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No.536-12/2012.- Sesión No.3446 del 20 de diciembre"
 emisor: "No consta en la fuente"
 gaceta_numero: 33061
 gaceta_fecha: "2013-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33061 (2013-02-26)|La Gaceta 33061]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33061 (2013-02-26) - Emisión de Letras del Banco Central +6|La Gaceta 33061]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130226-33061/download"
@@ -21,7 +21,7 @@ huella: "b7de2957e64bc4c3"
 | Tipo de acto | Resolución |
 | Número | 536-12/2012 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33061 (2013-02-26)\|La Gaceta 33061]] del 2013-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33061 (2013-02-26) - Emisión de Letras del Banco Central +6\|La Gaceta 33061]] del 2013-02-26 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

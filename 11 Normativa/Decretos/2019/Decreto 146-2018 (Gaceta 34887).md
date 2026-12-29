@@ -6,7 +6,7 @@ titulo: "DECRETO No. 146-2018"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34887
 gaceta_fecha: "2019-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34887 (2019-03-05)|La Gaceta 34887]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34887 (2019-03-05) - Convenio Carretera de Occidente, Lote 2|La Gaceta 34887]]"
 paginas: "A. 1 - 104"
 sumario: "Decreto No. 146-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190305-34887/download"
@@ -21,7 +21,7 @@ huella: "acc71f09f84fcc75"
 | Tipo de acto | Decreto |
 | Número | 146-2018 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34887 (2019-03-05)\|La Gaceta 34887]] del 2019-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34887 (2019-03-05) - Convenio Carretera de Occidente, Lote 2\|La Gaceta 34887]] del 2019-03-05 |
 | Páginas | A. 1 - 104 |
 | Según el sumario de La Gaceta | Decreto No. 146-2018 |
 

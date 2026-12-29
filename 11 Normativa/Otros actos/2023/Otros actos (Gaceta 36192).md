@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos DNII-No. 015-2023, DNII-No. 04
 emisor: "DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA"
 gaceta_numero: 36192
 gaceta_fecha: "2023-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36192 (2023-03-29)|La Gaceta 36192]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36192 (2023-03-29) - Estatuto de la Carrera de la DNII|La Gaceta 36192]]"
 paginas: "A. 1 - 36"
 sumario: "Acuerdos DNII-No. 015-2023, DNII-No. 040-202"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230329-36192/download"
@@ -21,7 +21,7 @@ huella: "a6c7276797adac84"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36192 (2023-03-29)\|La Gaceta 36192]] del 2023-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36192 (2023-03-29) - Estatuto de la Carrera de la DNII\|La Gaceta 36192]] del 2023-03-29 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Acuerdos DNII-No. 015-2023, DNII-No. 040-202 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 66-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33137
 gaceta_fecha: "2013-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30)|La Gaceta 33137]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30) - Préstamo BCIE 2101 +3|La Gaceta 33137]]"
 paginas: "A. 1 - 30"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130530-33137/download"
@@ -21,7 +21,7 @@ huella: "0b42b07d3955b312"
 | Tipo de acto | Decreto |
 | Número | 66-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30)\|La Gaceta 33137]] del 2013-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33137 (2013-05-30) - Préstamo BCIE 2101 +3\|La Gaceta 33137]] del 2013-05-30 |
 | Páginas | A. 1 - 30 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

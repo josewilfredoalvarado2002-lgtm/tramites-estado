@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR-478-2019"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 35117
 gaceta_fecha: "2019-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35117 (2019-12-06)|La Gaceta 35117]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35117 (2019-12-06) - Ley de Cinematografía +5|La Gaceta 35117]]"
 paginas: "A. 6"
 sumario: "Acuerdo No. SAR-478-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191206-35117/download"
@@ -21,7 +21,7 @@ huella: "863d1fe76fa781ba"
 | Tipo de acto | Acuerdo |
 | Número | SAR-478-2019 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35117 (2019-12-06)\|La Gaceta 35117]] del 2019-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35117 (2019-12-06) - Ley de Cinematografía +5\|La Gaceta 35117]] del 2019-12-06 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdo No. SAR-478-2019 |
 

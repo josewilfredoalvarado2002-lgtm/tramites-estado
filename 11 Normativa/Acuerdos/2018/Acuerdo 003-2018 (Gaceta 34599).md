@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 003-2018"
 emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 34599
 gaceta_fecha: "2018-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34599 (2018-03-22)|La Gaceta 34599]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34599 (2018-03-22) - Prórroga Reglamento Transitorio de ARSA +4|La Gaceta 34599]]"
 paginas: "A. 11 - 12"
 sumario: "Fiscalía General de la República Acuerdos Nos. FGR-003-2018, FGR-004-2018, FGR-005-2018, FGR-006-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180322-34599/download"
@@ -21,7 +21,7 @@ huella: "50ca64ee028210ba"
 | Tipo de acto | Acuerdo |
 | Número | 003-2018 |
 | Emisor | Agencia de Regulación Sanitaria (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34599 (2018-03-22)\|La Gaceta 34599]] del 2018-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34599 (2018-03-22) - Prórroga Reglamento Transitorio de ARSA +4\|La Gaceta 34599]] del 2018-03-22 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Fiscalía General de la República Acuerdos Nos. FGR-003-2018, FGR-004-2018, FGR-005-2018, FGR-006-2018 |
 

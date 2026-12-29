@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO SDN No. 009-2016"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34056
 gaceta_fecha: "2016-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34056 (2016-06-10)|La Gaceta 34056]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34056 (2016-06-10) - Ampliación presupuestaria del Poder Judicial +2|La Gaceta 34056]]"
 paginas: "A. 8"
 sumario: "Acuerdo Ejecutivo SDN No. 009-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160610-34056/download"
@@ -21,7 +21,7 @@ huella: "af1ba92d28c4f279"
 | Tipo de acto | Acuerdo |
 | Número | 009-2016 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34056 (2016-06-10)\|La Gaceta 34056]] del 2016-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34056 (2016-06-10) - Ampliación presupuestaria del Poder Judicial +2\|La Gaceta 34056]] del 2016-06-10 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo SDN No. 009-2016 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-066-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35648
 gaceta_fecha: "2021-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35648 (2021-07-06)|La Gaceta 35648]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35648 (2021-07-06) - Reforma Decreto PCM-062-2020|La Gaceta 35648]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-066-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210706-35648/download"
@@ -21,7 +21,7 @@ huella: "1edc63db157e7cbe"
 | Tipo de acto | Decreto |
 | Número | PCM-066-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35648 (2021-07-06)\|La Gaceta 35648]] del 2021-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35648 (2021-07-06) - Reforma Decreto PCM-062-2020\|La Gaceta 35648]] del 2021-07-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-066-2021 |
 

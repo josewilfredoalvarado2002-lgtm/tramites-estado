@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 164-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32511
 gaceta_fecha: "2011-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32511 (2011-05-10)|La Gaceta 32511]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32511 (2011-05-10) - Autorización a jefe de Bomberos +1|La Gaceta 32511]]"
 paginas: "A. 2 - 12"
 sumario: "Resolución No. 164-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110510-32511/download"
@@ -21,7 +21,7 @@ huella: "fec806fd121f5a5e"
 | Tipo de acto | Acuerdo |
 | Número | 164-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32511 (2011-05-10)\|La Gaceta 32511]] del 2011-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32511 (2011-05-10) - Autorización a jefe de Bomberos +1\|La Gaceta 32511]] del 2011-05-10 |
 | Páginas | A. 2 - 12 |
 | Según el sumario de La Gaceta | Resolución No. 164-2011. |
 

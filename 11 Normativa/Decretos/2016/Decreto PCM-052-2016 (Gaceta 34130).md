@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-052-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34130
 gaceta_fecha: "2016-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34130 (2016-09-04)|La Gaceta 34130]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34130 (2016-09-04) - Emergencia por azolvamiento de ríos +3|La Gaceta 34130]]"
 paginas: "A. 4 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160904-34130/download"
@@ -21,7 +21,7 @@ huella: "7979eaa958ee7ea3"
 | Tipo de acto | Decreto |
 | Número | PCM-052-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34130 (2016-09-04)\|La Gaceta 34130]] del 2016-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34130 (2016-09-04) - Emergencia por azolvamiento de ríos +3\|La Gaceta 34130]] del 2016-09-04 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

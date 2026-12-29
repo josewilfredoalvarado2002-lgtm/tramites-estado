@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 354-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35843
 gaceta_fecha: "2022-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35843 (2022-02-08)|La Gaceta 35843]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35843 (2022-02-08) - Elección de Procurador General +2|La Gaceta 35843]]"
 paginas: "A. 2"
 sumario: "Acuerdo No. 354-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220208-35843/download"
@@ -21,7 +21,7 @@ huella: "edea6a509db0bb51"
 | Tipo de acto | Acuerdo |
 | Número | 354-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35843 (2022-02-08)\|La Gaceta 35843]] del 2022-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35843 (2022-02-08) - Elección de Procurador General +2\|La Gaceta 35843]] del 2022-02-08 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 354-2021 |
 

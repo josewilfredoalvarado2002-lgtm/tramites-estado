@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO SDN No. 029-2016"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34324
 gaceta_fecha: "2017-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34324 (2017-04-27)|La Gaceta 34324]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34324 (2017-04-27) - Gastos de representación de la AHAC +2|La Gaceta 34324]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo Ejecutivo SDN No. 029-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170427-34324/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 029-2016 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34324 (2017-04-27)\|La Gaceta 34324]] del 2017-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34324 (2017-04-27) - Gastos de representación de la AHAC +2\|La Gaceta 34324]] del 2017-04-27 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo SDN No. 029-2016 |
 

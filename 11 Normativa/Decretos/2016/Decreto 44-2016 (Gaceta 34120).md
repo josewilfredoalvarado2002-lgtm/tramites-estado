@@ -6,7 +6,7 @@ titulo: "DECRETO No. 44-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34120
 gaceta_fecha: "2016-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34120 (2016-08-24)|La Gaceta 34120]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34120 (2016-08-24) - Convenio sobre Adopción Internacional +1|La Gaceta 34120]]"
 paginas: "A. 1 - 11"
 sumario: "Decreto No. 44-2016; SECRETARÍA DE DERECHOSHUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN: Resolución No. 562-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160824-34120/download"
@@ -21,7 +21,7 @@ huella: "7d41fb70ea4797a9"
 | Tipo de acto | Decreto |
 | Número | 44-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34120 (2016-08-24)\|La Gaceta 34120]] del 2016-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34120 (2016-08-24) - Convenio sobre Adopción Internacional +1\|La Gaceta 34120]] del 2016-08-24 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Decreto No. 44-2016; SECRETARÍA DE DERECHOSHUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN: Resolución No. 562-2016 |
 

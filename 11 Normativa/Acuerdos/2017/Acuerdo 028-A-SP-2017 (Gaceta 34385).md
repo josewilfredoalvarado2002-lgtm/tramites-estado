@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 028-A-SP-2017"
 emisor: "Presidencia"
 gaceta_numero: 34385
 gaceta_fecha: "2017-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34385 (2017-07-08)|La Gaceta 34385]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34385 (2017-07-08) - Canal Universitario UTV, Canal Estatal +1|La Gaceta 34385]]"
 paginas: "A. 3 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170708-34385/download"
@@ -21,7 +21,7 @@ huella: "3820c40783fc49b8"
 | Tipo de acto | Acuerdo |
 | Número | 028-A-SP-2017 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34385 (2017-07-08)\|La Gaceta 34385]] del 2017-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34385 (2017-07-08) - Canal Universitario UTV, Canal Estatal +1\|La Gaceta 34385]] del 2017-07-08 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

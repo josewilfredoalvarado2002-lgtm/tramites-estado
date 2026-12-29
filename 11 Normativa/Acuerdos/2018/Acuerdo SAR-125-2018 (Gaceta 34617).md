@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-125-2018"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 34617
 gaceta_fecha: "2018-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34617 (2018-04-17)|La Gaceta 34617]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34617 (2018-04-17) - Reforma Presupuesto 2018, artículo 112 +1|La Gaceta 34617]]"
 paginas: "A. 2 - 4"
 sumario: "Decreto No. 24-2018; SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo Número SAR-125-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180417-34617/download"
@@ -21,7 +21,7 @@ huella: "ee81f42ecd63de23"
 | Tipo de acto | Acuerdo |
 | Número | SAR-125-2018 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34617 (2018-04-17)\|La Gaceta 34617]] del 2018-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34617 (2018-04-17) - Reforma Presupuesto 2018, artículo 112 +1\|La Gaceta 34617]] del 2018-04-17 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 24-2018; SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo Número SAR-125-2018 |
 

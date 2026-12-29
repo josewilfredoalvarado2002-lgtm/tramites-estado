@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 033-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37154
 gaceta_fecha: "2026-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37154 (2026-05-29)|La Gaceta 37154]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37154 (2026-05-29) - Marco Macro Fiscal 2027-2030 +10|La Gaceta 37154]]"
 paginas: "A. 341 - 343"
 sumario: "Decretos Ejecutivos Números PCM 009-2026, PCM 010-2026, 015-2026Acuerdos Ejecutivos Números 033-DP-2026, 034-DP-2026; PODER LEGISLATIVO: Decretos Nos. 71-2026, 72-2026, 74-2026, 80-2026, 82-2026, SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL: Acuerdo C.G. No. 002-2026; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260529-37154/download"
@@ -21,7 +21,7 @@ huella: "2b25bcb5d4a3ae33"
 | Tipo de acto | Acuerdo |
 | Número | 033-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37154 (2026-05-29)\|La Gaceta 37154]] del 2026-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37154 (2026-05-29) - Marco Macro Fiscal 2027-2030 +10\|La Gaceta 37154]] del 2026-05-29 |
 | Páginas | A. 341 - 343 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números PCM 009-2026, PCM 010-2026, 015-2026Acuerdos Ejecutivos Números 033-DP-2026, 034-DP-2026; PODER LEGISLATIVO: Decretos Nos. 71-2026, 72-2026, 74-2026, 80-2026, 82-2026, SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL: Acuerdo C.G. No. 002-2026; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF) |
 

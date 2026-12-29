@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1024-2022"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36119
 gaceta_fecha: "2023-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36119 (2023-01-03)|La Gaceta 36119]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36119 (2023-01-03) - Personalidad jurídica agua Llano Grande|La Gaceta 36119]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1024-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230103-36119/download"
@@ -21,7 +21,7 @@ huella: "1b498a5114951cc6"
 | Tipo de acto | Resolución |
 | Número | 1024-2022 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36119 (2023-01-03)\|La Gaceta 36119]] del 2023-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36119 (2023-01-03) - Personalidad jurídica agua Llano Grande\|La Gaceta 36119]] del 2023-01-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1024-2022 |
 

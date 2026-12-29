@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 079-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36018
 gaceta_fecha: "2022-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36018 (2022-09-02)|La Gaceta 36018]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36018 (2022-09-02) - Contingente de arroz granza +4|La Gaceta 36018]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número 079-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220902-36018/download"
@@ -21,7 +21,7 @@ huella: "5340301088142229"
 | Tipo de acto | Acuerdo |
 | Número | 079-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36018 (2022-09-02)\|La Gaceta 36018]] del 2022-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36018 (2022-09-02) - Contingente de arroz granza +4\|La Gaceta 36018]] del 2022-09-02 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número 079-2022 |
 

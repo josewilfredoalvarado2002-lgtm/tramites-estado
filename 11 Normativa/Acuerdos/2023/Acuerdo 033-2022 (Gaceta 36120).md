@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 033-2022"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36120
 gaceta_fecha: "2023-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36120 (2023-01-04)|La Gaceta 36120]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36120 (2023-01-04) - Transferencia de fondos al INE|La Gaceta 36120]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 033-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230104-36120/download"
@@ -21,7 +21,7 @@ huella: "b26425a274e894f8"
 | Tipo de acto | Acuerdo |
 | Número | 033-2022 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36120 (2023-01-04)\|La Gaceta 36120]] del 2023-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36120 (2023-01-04) - Transferencia de fondos al INE\|La Gaceta 36120]] del 2023-01-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 033-2022 |
 

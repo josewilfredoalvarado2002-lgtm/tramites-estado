@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 597"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33284
 gaceta_fecha: "2013-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33284 (2013-11-21)|La Gaceta 33284]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33284 (2013-11-21) - Préstamo del BID +1|La Gaceta 33284]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 597.Acuerdo Número 573."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131121-33284/download"
@@ -21,7 +21,7 @@ huella: "bb0f81a194a32d12"
 | Tipo de acto | Acuerdo |
 | Número | 597 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33284 (2013-11-21)\|La Gaceta 33284]] del 2013-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33284 (2013-11-21) - Préstamo del BID +1\|La Gaceta 33284]] del 2013-11-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 597.Acuerdo Número 573. |
 

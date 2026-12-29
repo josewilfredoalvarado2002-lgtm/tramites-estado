@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 208-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34336
 gaceta_fecha: "2017-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34336 (2017-05-12)|La Gaceta 34336]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34336 (2017-05-12) - Transferencia a la Coordinación General +2|La Gaceta 34336]]"
 paginas: "A. 5 - 12"
 sumario: "Decreto Ejecutivo número 208-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170512-34336/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Decreto |
 | Número | 208-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34336 (2017-05-12)\|La Gaceta 34336]] del 2017-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34336 (2017-05-12) - Transferencia a la Coordinación General +2\|La Gaceta 34336]] del 2017-05-12 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número 208-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 099-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32707
 gaceta_fecha: "2011-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32707 (2011-12-29)|La Gaceta 32707]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32707 (2011-12-29) - Precios de los combustibles +4|La Gaceta 32707]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 097-2011, 098-2011, 099-2011, 710-2011 y ResoluciónNo. 897-2011. SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR YPOBLACIÓN"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111229-32707/download"
@@ -21,7 +21,7 @@ huella: "9f7c1ac9962bfe75"
 | Tipo de acto | Acuerdo |
 | Número | 099-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32707 (2011-12-29)\|La Gaceta 32707]] del 2011-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32707 (2011-12-29) - Precios de los combustibles +4\|La Gaceta 32707]] del 2011-12-29 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 097-2011, 098-2011, 099-2011, 710-2011 y ResoluciónNo. 897-2011. SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR YPOBLACIÓN |
 

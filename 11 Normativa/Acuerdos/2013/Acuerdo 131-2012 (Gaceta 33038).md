@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 131-2012"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 33038
 gaceta_fecha: "2013-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33038 (2013-01-30)|La Gaceta 33038]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33038 (2013-01-30) - Asueto para empleados públicos +3|La Gaceta 33038]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 131-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130130-33038/download"
@@ -21,7 +21,7 @@ huella: "e649581e7c97617a"
 | Tipo de acto | Acuerdo |
 | Número | 131-2012 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33038 (2013-01-30)\|La Gaceta 33038]] del 2013-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33038 (2013-01-30) - Asueto para empleados públicos +3\|La Gaceta 33038]] del 2013-01-30 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 131-2012. |
 

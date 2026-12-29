@@ -6,7 +6,7 @@ titulo: "DECRETO No. 55-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33113
 gaceta_fecha: "2013-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02)|La Gaceta 33113]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02) - Contrato comercial COPECO-001-2012 +5|La Gaceta 33113]]"
 paginas: "A. 1 - 129"
 sumario: "Decreto No. 55-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130502-33113/download"
@@ -21,7 +21,7 @@ huella: "0f808e20d24fe05a"
 | Tipo de acto | Decreto |
 | Número | 55-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02)\|La Gaceta 33113]] del 2013-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02) - Contrato comercial COPECO-001-2012 +5\|La Gaceta 33113]] del 2013-05-02 |
 | Páginas | A. 1 - 129 |
 | Según el sumario de La Gaceta | Decreto No. 55-2013. |
 

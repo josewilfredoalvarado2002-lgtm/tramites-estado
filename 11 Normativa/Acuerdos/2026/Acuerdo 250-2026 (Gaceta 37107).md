@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 250-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37107
 gaceta_fecha: "2026-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37107 (2026-03-30)|La Gaceta 37107]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37107 (2026-03-30) - Asignación a Fundación y Asilo de Ancianos +22|La Gaceta 37107]]"
 paginas: "A. 14 - 15"
 sumario: "Acuerdos Ejecutivos Nos. 209-2026, 219-2026, 229-2026, 235-2026, 236-2026, 237-2026, 238-2026, 240-2026, 241-2026, 242-2026, 243-2026, 244-2026, 246-2026, 250-2026, 251-2026, 253-2026, 255-2026, 256-2026, 257-2026."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260330-37107/download"
@@ -21,7 +21,7 @@ huella: "43fb6d16d7f1852f"
 | Tipo de acto | Acuerdo |
 | Número | 250-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37107 (2026-03-30)\|La Gaceta 37107]] del 2026-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37107 (2026-03-30) - Asignación a Fundación y Asilo de Ancianos +22\|La Gaceta 37107]] del 2026-03-30 |
 | Páginas | A. 14 - 15 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 209-2026, 219-2026, 229-2026, 235-2026, 236-2026, 237-2026, 238-2026, 240-2026, 241-2026, 242-2026, 243-2026, 244-2026, 246-2026, 250-2026, 251-2026, 253-2026, 255-2026, 256-2026, 257-2026. |
 

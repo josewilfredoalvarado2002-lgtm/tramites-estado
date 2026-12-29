@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 300"
 emisor: "Secretaría de Salud"
 gaceta_numero: 33740
 gaceta_fecha: "2015-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33740 (2015-05-27)|La Gaceta 33740]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33740 (2015-05-27) - Directrices de Selección de Medicamentos +1|La Gaceta 33740]]"
 paginas: "A. 1 - 103"
 sumario: "Acuerdo Ministerial No. 300."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150527-33740/download"
@@ -21,7 +21,7 @@ huella: "c5af52beb0eadd21"
 | Tipo de acto | Acuerdo |
 | Número | 300 |
 | Emisor | Secretaría de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33740 (2015-05-27)\|La Gaceta 33740]] del 2015-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33740 (2015-05-27) - Directrices de Selección de Medicamentos +1\|La Gaceta 33740]] del 2015-05-27 |
 | Páginas | A. 1 - 103 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 300. |
 

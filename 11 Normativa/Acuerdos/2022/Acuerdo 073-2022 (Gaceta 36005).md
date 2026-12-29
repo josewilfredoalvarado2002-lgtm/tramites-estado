@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 073-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36005
 gaceta_fecha: "2022-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36005 (2022-08-18)|La Gaceta 36005]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36005 (2022-08-18) - Resolución COMIECO 459-2022|La Gaceta 36005]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial No. 073-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220818-36005/download"
@@ -21,7 +21,7 @@ huella: "610a15d44854b33c"
 | Tipo de acto | Acuerdo |
 | Número | 073-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36005 (2022-08-18)\|La Gaceta 36005]] del 2022-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36005 (2022-08-18) - Resolución COMIECO 459-2022\|La Gaceta 36005]] del 2022-08-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 073-2022 |
 

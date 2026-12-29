@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34219
 gaceta_fecha: "2016-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34219 (2016-12-22)|La Gaceta 34219]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34219 (2016-12-22) - Consultoría para proyectos APP, COALIANZA +3|La Gaceta 34219]]"
 paginas: "A. 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161222-34219/download"
@@ -21,7 +21,7 @@ huella: "9024a7d761cb1cb9"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34219 (2016-12-22)\|La Gaceta 34219]] del 2016-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34219 (2016-12-22) - Consultoría para proyectos APP, COALIANZA +3\|La Gaceta 34219]] del 2016-12-22 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

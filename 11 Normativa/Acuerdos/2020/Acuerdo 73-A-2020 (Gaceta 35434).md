@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 73-A-2020"
 emisor: "SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 35434
 gaceta_fecha: "2020-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35434 (2020-11-19)|La Gaceta 35434]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35434 (2020-11-19) - Precios máximos de la canasta básica +5|La Gaceta 35434]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 73-A-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201119-35434/download"
@@ -21,7 +21,7 @@ huella: "39cd31e4c7f67a69"
 | Tipo de acto | Acuerdo |
 | Número | 73-A-2020 |
 | Emisor | SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35434 (2020-11-19)\|La Gaceta 35434]] del 2020-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35434 (2020-11-19) - Precios máximos de la canasta básica +5\|La Gaceta 35434]] del 2020-11-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 73-A-2020 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 04-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 36079
 gaceta_fecha: "2022-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36079 (2022-11-17)|La Gaceta 36079]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36079 (2022-11-17) - Contratación directa, Casa Presidencial +1|La Gaceta 36079]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto Ejecutivo Número 04-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221117-36079/download"
@@ -21,7 +21,7 @@ huella: "df225c5a4186309d"
 | Tipo de acto | Decreto |
 | Número | 04-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36079 (2022-11-17)\|La Gaceta 36079]] del 2022-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36079 (2022-11-17) - Contratación directa, Casa Presidencial +1\|La Gaceta 36079]] del 2022-11-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 04-2022 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 58-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32566
 gaceta_fecha: "2011-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32566 (2011-07-13)|La Gaceta 32566]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32566 (2011-07-13) - Ley Especial Inversión en Infraestructura +2|La Gaceta 32566]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto No. 58-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110713-32566/download"
@@ -21,7 +21,7 @@ huella: "1b8c8c18bc81058e"
 | Tipo de acto | Decreto |
 | Número | 58-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32566 (2011-07-13)\|La Gaceta 32566]] del 2011-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32566 (2011-07-13) - Ley Especial Inversión en Infraestructura +2\|La Gaceta 32566]] del 2011-07-13 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto No. 58-2011 |
 

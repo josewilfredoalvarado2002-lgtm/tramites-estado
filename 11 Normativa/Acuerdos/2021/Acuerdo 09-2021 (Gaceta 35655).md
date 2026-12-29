@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 09/2021.- Sesión No.3909 del 1 de julio de"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35655
 gaceta_fecha: "2021-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35655 (2021-07-13)|La Gaceta 35655]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35655 (2021-07-13) - Reforma Reglamento Fondo de Garantía Mipymes +3|La Gaceta 35655]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. 09/2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210713-35655/download"
@@ -21,7 +21,7 @@ huella: "27f789cf9eb00e95"
 | Tipo de acto | Acuerdo |
 | Número | 09/2021 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35655 (2021-07-13)\|La Gaceta 35655]] del 2021-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35655 (2021-07-13) - Reforma Reglamento Fondo de Garantía Mipymes +3\|La Gaceta 35655]] del 2021-07-13 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 09/2021 |
 

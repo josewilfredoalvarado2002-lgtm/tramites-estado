@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-008-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34863
 gaceta_fecha: "2019-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05)|La Gaceta 34863]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05) - Reforma Decreto PCM-077-2018 +4|La Gaceta 34863]]"
 paginas: "A. 11 - 13"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190205-34863/download"
@@ -21,7 +21,7 @@ huella: "b782e905ca5491f1"
 | Tipo de acto | Decreto |
 | Número | PCM-008-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05)\|La Gaceta 34863]] del 2019-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05) - Reforma Decreto PCM-077-2018 +4\|La Gaceta 34863]] del 2019-02-05 |
 | Páginas | A. 11 - 13 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

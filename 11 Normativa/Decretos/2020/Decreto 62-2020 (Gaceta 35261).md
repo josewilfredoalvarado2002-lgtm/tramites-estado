@@ -6,7 +6,7 @@ titulo: "DECRETO No. 62-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35261
 gaceta_fecha: "2020-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35261 (2020-05-23)|La Gaceta 35261]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35261 (2020-05-23) - Ley de Uso Obligatorio de Mascarillas +2|La Gaceta 35261]]"
 paginas: "A. 5 - 16"
 sumario: "Decretos Nos. 58-2020, 62-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 046-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200523-35261-2/download"
@@ -21,7 +21,7 @@ huella: "ebc2220fd0cb191a"
 | Tipo de acto | Decreto |
 | Número | 62-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35261 (2020-05-23)\|La Gaceta 35261]] del 2020-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35261 (2020-05-23) - Ley de Uso Obligatorio de Mascarillas +2\|La Gaceta 35261]] del 2020-05-23 |
 | Páginas | A. 5 - 16 |
 | Según el sumario de La Gaceta | Decretos Nos. 58-2020, 62-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 046-2020 |
 

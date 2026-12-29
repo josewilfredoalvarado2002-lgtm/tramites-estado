@@ -6,7 +6,7 @@ titulo: "DECRETO No. 93-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33941
 gaceta_fecha: "2016-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33941 (2016-01-23)|La Gaceta 33941]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33941 (2016-01-23) - Ley de Beneficios para Vivienda Social|La Gaceta 33941]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No.93-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160123-33941/download"
@@ -21,7 +21,7 @@ huella: "dbbad1923150d501"
 | Tipo de acto | Decreto |
 | Número | 93-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33941 (2016-01-23)\|La Gaceta 33941]] del 2016-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33941 (2016-01-23) - Ley de Beneficios para Vivienda Social\|La Gaceta 33941]] del 2016-01-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No.93-2015 |
 

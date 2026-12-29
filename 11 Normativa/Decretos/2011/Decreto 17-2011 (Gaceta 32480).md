@@ -6,7 +6,7 @@ titulo: "DECRETO No. 17-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32480
 gaceta_fecha: "2011-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32480 (2011-03-30)|La Gaceta 32480]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32480 (2011-03-30) - Ampliación presupuestaria de la ENP +1|La Gaceta 32480]]"
 paginas: "A. 1 - 23"
 sumario: "Decretos Nos.: 17-2011 y 20-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110330-32480/download"
@@ -21,7 +21,7 @@ huella: "f84bd707a3babe79"
 | Tipo de acto | Decreto |
 | Número | 17-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32480 (2011-03-30)\|La Gaceta 32480]] del 2011-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32480 (2011-03-30) - Ampliación presupuestaria de la ENP +1\|La Gaceta 32480]] del 2011-03-30 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | Decretos Nos.: 17-2011 y 20-2011. |
 

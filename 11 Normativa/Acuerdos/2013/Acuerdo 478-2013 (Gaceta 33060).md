@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 478-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33060
 gaceta_fecha: "2013-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33060 (2013-02-25)|La Gaceta 33060]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33060 (2013-02-25) - Contrato supervisión Catacamas-Río Tinto +1|La Gaceta 33060]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo No. 478-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130225-33060/download"
@@ -21,7 +21,7 @@ huella: "21c3394db7c54c9c"
 | Tipo de acto | Acuerdo |
 | Número | 478-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33060 (2013-02-25)\|La Gaceta 33060]] del 2013-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33060 (2013-02-25) - Contrato supervisión Catacamas-Río Tinto +1\|La Gaceta 33060]] del 2013-02-25 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 478-2013 |
 

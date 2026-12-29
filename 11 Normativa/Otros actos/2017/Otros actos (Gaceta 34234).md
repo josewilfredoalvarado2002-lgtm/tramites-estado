@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34234
 gaceta_fecha: "2017-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34234 (2017-01-09)|La Gaceta 34234]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34234 (2017-01-09) - Formularios de concesiones mineras +3|La Gaceta 34234]]"
 paginas: "A. 1 - 57"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170109-34234/download"
@@ -21,7 +21,7 @@ huella: "15810e348d92a3eb"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34234 (2017-01-09)\|La Gaceta 34234]] del 2017-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34234 (2017-01-09) - Formularios de concesiones mineras +3\|La Gaceta 34234]] del 2017-01-09 |
 | Páginas | A. 1 - 57 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

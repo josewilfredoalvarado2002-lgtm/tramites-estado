@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 129-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37062
 gaceta_fecha: "2026-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37062 (2026-02-05)|La Gaceta 37062]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37062 (2026-02-05) - Financiamiento del Presupuesto 2026|La Gaceta 37062]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número 129-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260205-37062/download"
@@ -21,7 +21,7 @@ huella: "d1d66f7854902a77"
 | Tipo de acto | Acuerdo |
 | Número | 129-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37062 (2026-02-05)\|La Gaceta 37062]] del 2026-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37062 (2026-02-05) - Financiamiento del Presupuesto 2026\|La Gaceta 37062]] del 2026-02-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 129-2026 |
 

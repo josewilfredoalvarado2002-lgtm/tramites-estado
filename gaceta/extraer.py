@@ -16,6 +16,7 @@ import time
 import urllib.error
 from zoneinfo import ZoneInfo
 
+from . import nombres as N
 from . import reparar as R
 from . import texto as T
 from .listado import MESES, parsear_ediciones, tamano_mb, url_mes
@@ -141,6 +142,8 @@ def procesar(ed, cfg, hoy, previo=None, hechas=None):
     for ruta, contenido in notas.items():
         escribir(ruta, contenido)
     borrar_anteriores(previo or {}, datos["notas"])
+    if (previo or {}).get("ruta") not in (None, datos["ruta"]):
+        datos["ruta_previa"] = previo["ruta"]   # la quita nombres.py, que le pone el tema a la nueva
     return {**reg, **datos}
 
 
@@ -224,6 +227,7 @@ def main():
         anterior = (ahora.year, ahora.month - 1) if ahora.month > 1 else (ahora.year - 1, 12)
         if eds and not falta and solo is None and (anio, mes) < anterior:
             completos.add(clave)
+    N.nombrar(hechas)
     estado["meses_completos"] = sorted(completos)
     estado["ultima_corrida"] = ahora.strftime("%Y-%m-%d %H:%M")
     escribir("estado/gaceta.json", json.dumps(estado, ensure_ascii=False, indent=1, sort_keys=True))

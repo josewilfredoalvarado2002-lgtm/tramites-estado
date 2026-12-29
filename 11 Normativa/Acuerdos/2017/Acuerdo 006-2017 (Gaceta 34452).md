@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo DGMM No. 006-2017."
 emisor: "DIRECCION GENERAL DE LA MARINA MERCANTE"
 gaceta_numero: 34452
 gaceta_fecha: "2017-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34452 (2017-09-26)|La Gaceta 34452]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34452 (2017-09-26) - Reglamento Centros de Formación Marítima|La Gaceta 34452]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo DGMM No. 006-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170926-34452/download"
@@ -21,7 +21,7 @@ huella: "4f2c98fab9e361f8"
 | Tipo de acto | Acuerdo |
 | Número | 006-2017 |
 | Emisor | DIRECCION GENERAL DE LA MARINA MERCANTE |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34452 (2017-09-26)\|La Gaceta 34452]] del 2017-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34452 (2017-09-26) - Reglamento Centros de Formación Marítima\|La Gaceta 34452]] del 2017-09-26 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 006-2017. |
 

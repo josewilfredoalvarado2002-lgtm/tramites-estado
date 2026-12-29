@@ -6,7 +6,7 @@ titulo: "DECRETO No. 96-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32877
 gaceta_fecha: "2012-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32877 (2012-07-20)|La Gaceta 32877]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32877 (2012-07-20) - Ley Antievasión Impuesto Sobre la Renta|La Gaceta 32877]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 96-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120720-32877/download"
@@ -21,7 +21,7 @@ huella: "f3d16a015bcbedab"
 | Tipo de acto | Decreto |
 | Número | 96-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32877 (2012-07-20)\|La Gaceta 32877]] del 2012-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32877 (2012-07-20) - Ley Antievasión Impuesto Sobre la Renta\|La Gaceta 32877]] del 2012-07-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 96-2012. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 3-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34421
 gaceta_fecha: "2017-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34421 (2017-08-19)|La Gaceta 34421]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34421 (2017-08-19) - Contrato 230-2014 de energía|La Gaceta 34421]]"
 paginas: "A. 1 - 52"
 sumario: "Decreto No. 3-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170819-34421/download"
@@ -21,7 +21,7 @@ huella: "554c1df49fcb2b10"
 | Tipo de acto | Decreto |
 | Número | 3-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34421 (2017-08-19)\|La Gaceta 34421]] del 2017-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34421 (2017-08-19) - Contrato 230-2014 de energía\|La Gaceta 34421]] del 2017-08-19 |
 | Páginas | A. 1 - 52 |
 | Según el sumario de La Gaceta | Decreto No. 3-2017 |
 

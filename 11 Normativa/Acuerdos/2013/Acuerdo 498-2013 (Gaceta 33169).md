@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 498-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33169
 gaceta_fecha: "2013-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06)|La Gaceta 33169]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06) - Reglamento Condecoraciones de Bomberos +4|La Gaceta 33169]]"
 paginas: "A. 12 - 19"
 sumario: "Acuerdos Ministeriales Nos.: 498-2013,499-2013 y 500-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130706-33169/download"
@@ -21,7 +21,7 @@ huella: "37b4eacd9f2773d4"
 | Tipo de acto | Acuerdo |
 | Número | 498-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06)\|La Gaceta 33169]] del 2013-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33169 (2013-07-06) - Reglamento Condecoraciones de Bomberos +4\|La Gaceta 33169]] del 2013-07-06 |
 | Páginas | A. 12 - 19 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos.: 498-2013,499-2013 y 500-2013. |
 

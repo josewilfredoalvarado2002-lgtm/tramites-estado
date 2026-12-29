@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-41-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36357
 gaceta_fecha: "2023-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36357 (2023-10-13)|La Gaceta 36357]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36357 (2023-10-13) - Secretaría de Niñez, Adolescencia y Familia +1|La Gaceta 36357]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto Ejecutivo numero PCM-41-2023Acuerdo Ejecutivo número 245-223"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231013-36357/download"
@@ -21,7 +21,7 @@ huella: "4123f3d1a5921fe0"
 | Tipo de acto | Decreto |
 | Número | PCM-41-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36357 (2023-10-13)\|La Gaceta 36357]] del 2023-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36357 (2023-10-13) - Secretaría de Niñez, Adolescencia y Familia +1\|La Gaceta 36357]] del 2023-10-13 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo numero PCM-41-2023Acuerdo Ejecutivo número 245-223 |
 

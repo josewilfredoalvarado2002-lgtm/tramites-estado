@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 001-2015"
 emisor: "INSTITUTO HONDUREÑO PARA LA PREVENCIÓN DEL ALCOHOLISMO, DROGADICCIÓN Y FARMACODEPENDENCIA (IHADFA)"
 gaceta_numero: 33839
 gaceta_fecha: "2015-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33839 (2015-09-21)|La Gaceta 33839]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33839 (2015-09-21) - Reglamento de Centros de Drogodependencia +1|La Gaceta 33839]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Número 001-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150921-33839/download"
@@ -21,7 +21,7 @@ huella: "d6dc4b17903ab5ae"
 | Tipo de acto | Acuerdo |
 | Número | 001-2015 |
 | Emisor | INSTITUTO HONDUREÑO PARA LA PREVENCIÓN DEL ALCOHOLISMO, DROGADICCIÓN Y FARMACODEPENDENCIA (IHADFA) |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33839 (2015-09-21)\|La Gaceta 33839]] del 2015-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33839 (2015-09-21) - Reglamento de Centros de Drogodependencia +1\|La Gaceta 33839]] del 2015-09-21 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Número 001-2015. |
 

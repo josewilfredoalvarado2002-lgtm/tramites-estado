@@ -6,7 +6,7 @@ titulo: "DECRETO No. 34-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36856
 gaceta_fecha: "2025-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05)|La Gaceta 36856]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05) - Reforma Ley de Tarjetas de Crédito +5|La Gaceta 36856]]"
 paginas: "A. 14 - 16"
 sumario: "Decreto No. 34-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250605-36856/download"
@@ -21,7 +21,7 @@ huella: "7279932296247d06"
 | Tipo de acto | Decreto |
 | Número | 34-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05)\|La Gaceta 36856]] del 2025-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05) - Reforma Ley de Tarjetas de Crédito +5\|La Gaceta 36856]] del 2025-06-05 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 34-2025 |
 

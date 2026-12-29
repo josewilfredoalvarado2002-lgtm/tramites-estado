@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DGRP-DG-IP-005-2025"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 36958
 gaceta_fecha: "2025-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36958 (2025-10-04)|La Gaceta 36958]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36958 (2025-10-04) - Comité de Apoyo de Bonos Temáticos +5|La Gaceta 36958]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdos Nos. DGRP-DG-IP-005-2025, Comunicado, DGRP-DG-IP-006-2025, Comunicado"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251004-36958/download"
@@ -21,7 +21,7 @@ huella: "0cfc1de4a458fe7e"
 | Tipo de acto | Acuerdo |
 | Número | DGRP-DG-IP-005-2025 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36958 (2025-10-04)\|La Gaceta 36958]] del 2025-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36958 (2025-10-04) - Comité de Apoyo de Bonos Temáticos +5\|La Gaceta 36958]] del 2025-10-04 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. DGRP-DG-IP-005-2025, Comunicado, DGRP-DG-IP-006-2025, Comunicado |
 

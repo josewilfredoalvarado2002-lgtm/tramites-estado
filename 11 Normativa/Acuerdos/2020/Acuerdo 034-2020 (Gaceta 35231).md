@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 034-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35231
 gaceta_fecha: "2020-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21)|La Gaceta 35231]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21) - Crédito al Gobierno con fondos Stand-By +6|La Gaceta 35231]]"
 paginas: "A. 13 - 15"
 sumario: "Decreto Ejecutivo número PCM-034-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200421-35231/download"
@@ -21,7 +21,7 @@ huella: "5312e5e31dfacfc6"
 | Tipo de acto | Acuerdo |
 | Número | 034-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21)\|La Gaceta 35231]] del 2020-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21) - Crédito al Gobierno con fondos Stand-By +6\|La Gaceta 35231]] del 2020-04-21 |
 | Páginas | A. 13 - 15 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-034-2020 |
 

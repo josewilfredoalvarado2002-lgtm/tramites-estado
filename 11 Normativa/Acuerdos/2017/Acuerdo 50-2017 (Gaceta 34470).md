@@ -6,7 +6,7 @@ titulo: "ACUERDO INHGEOMIN No. 50/2017"
 emisor: "Instituto Hondureño de Geología y Minas INHGEOMIN"
 gaceta_numero: 34470
 gaceta_fecha: "2017-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34470 (2017-10-19)|La Gaceta 34470]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34470 (2017-10-19) - Revocación de delegación, INHGEOMIN +2|La Gaceta 34470]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos INHGEOMIN Nos. 46/2017, 49/2017 y 50/2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171019-34470/download"
@@ -21,7 +21,7 @@ huella: "0eadf2b4b7300a0d"
 | Tipo de acto | Acuerdo |
 | Número | 50/2017 |
 | Emisor | Instituto Hondureño de Geología y Minas INHGEOMIN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34470 (2017-10-19)\|La Gaceta 34470]] del 2017-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34470 (2017-10-19) - Revocación de delegación, INHGEOMIN +2\|La Gaceta 34470]] del 2017-10-19 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos INHGEOMIN Nos. 46/2017, 49/2017 y 50/2017. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 79-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37141
 gaceta_fecha: "2026-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37141 (2026-05-14)|La Gaceta 37141]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37141 (2026-05-14) - Ascensos en las Fuerzas Armadas|La Gaceta 37141]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 79-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260514-37141/download"
@@ -21,7 +21,7 @@ huella: "da94e1c3b097586d"
 | Tipo de acto | Decreto |
 | Número | 79-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37141 (2026-05-14)\|La Gaceta 37141]] del 2026-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37141 (2026-05-14) - Ascensos en las Fuerzas Armadas\|La Gaceta 37141]] del 2026-05-14 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 79-2026 |
 

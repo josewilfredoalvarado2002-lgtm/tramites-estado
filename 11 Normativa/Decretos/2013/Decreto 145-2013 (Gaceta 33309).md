@@ -6,7 +6,7 @@ titulo: "DECRETO No. 145-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33309
 gaceta_fecha: "2013-12-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33309 (2013-12-20)|La Gaceta 33309]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33309 (2013-12-20) - Ley Reconversión de Deuda +2|La Gaceta 33309]]"
 paginas: "A. 1 - 5"
 sumario: "PODER LEGISLATIVO145-2013 Decreta: LEY DE PROMOCIÓN DEL DESARROLLO Y RECONVERSIÓN DE DEUDA PÚBLICA."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131220-33309/download"
@@ -21,7 +21,7 @@ huella: "8922b3f3def9aefe"
 | Tipo de acto | Decreto |
 | Número | 145-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33309 (2013-12-20)\|La Gaceta 33309]] del 2013-12-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33309 (2013-12-20) - Ley Reconversión de Deuda +2\|La Gaceta 33309]] del 2013-12-20 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO145-2013 Decreta: LEY DE PROMOCIÓN DEL DESARROLLO Y RECONVERSIÓN DE DEUDA PÚBLICA. |
 

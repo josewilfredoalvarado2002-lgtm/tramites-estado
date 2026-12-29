@@ -6,7 +6,7 @@ titulo: "DECRETO No. 173-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35178
 gaceta_fecha: "2020-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35178 (2020-02-18)|La Gaceta 35178]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35178 (2020-02-18) - Ley Marco de Vivienda|La Gaceta 35178]]"
 paginas: "A. 1 - 24"
 sumario: "Decreto No. 173-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200218-35178/download"
@@ -21,7 +21,7 @@ huella: "51341828fd3960bb"
 | Tipo de acto | Decreto |
 | Número | 173-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35178 (2020-02-18)\|La Gaceta 35178]] del 2020-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35178 (2020-02-18) - Ley Marco de Vivienda\|La Gaceta 35178]] del 2020-02-18 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Decreto No. 173-2019 |
 

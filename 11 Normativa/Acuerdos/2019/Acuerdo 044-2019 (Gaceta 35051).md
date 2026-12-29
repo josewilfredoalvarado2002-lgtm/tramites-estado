@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 044-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 35051
 gaceta_fecha: "2019-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35051 (2019-09-17)|La Gaceta 35051]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35051 (2019-09-17) - Transferencia a Agricultura y Ganadería +5|La Gaceta 35051]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdo Ejecutivo número 044-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190917-35051/download"
@@ -21,7 +21,7 @@ huella: "7960c746e2a5f91b"
 | Tipo de acto | Acuerdo |
 | Número | 044-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35051 (2019-09-17)\|La Gaceta 35051]] del 2019-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35051 (2019-09-17) - Transferencia a Agricultura y Ganadería +5\|La Gaceta 35051]] del 2019-09-17 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 044-2019 |
 

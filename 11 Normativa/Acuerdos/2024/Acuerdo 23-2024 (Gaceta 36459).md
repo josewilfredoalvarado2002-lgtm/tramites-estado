@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 23-2024"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36459
 gaceta_fecha: "2024-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36459 (2024-02-13)|La Gaceta 36459]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36459 (2024-02-13) - Papel de seguridad del año 2022 +4|La Gaceta 36459]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo No. 23-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240213-36459/download"
@@ -21,7 +21,7 @@ huella: "dd9c7c23c80d47b8"
 | Tipo de acto | Acuerdo |
 | Número | 23-2024 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36459 (2024-02-13)\|La Gaceta 36459]] del 2024-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36459 (2024-02-13) - Papel de seguridad del año 2022 +4\|La Gaceta 36459]] del 2024-02-13 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 23-2024 |
 

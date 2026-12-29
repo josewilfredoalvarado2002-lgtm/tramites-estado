@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 408-2016"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34210
 gaceta_fecha: "2016-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34210 (2016-12-12)|La Gaceta 34210]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34210 (2016-12-12) - Cancelación de gravamen hipotecario +1|La Gaceta 34210]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Número 408-2016; SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo No. 0693-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161212-34210/download"
@@ -21,7 +21,7 @@ huella: "ec988cbafc84fb00"
 | Tipo de acto | Acuerdo |
 | Número | 408-2016 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34210 (2016-12-12)\|La Gaceta 34210]] del 2016-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34210 (2016-12-12) - Cancelación de gravamen hipotecario +1\|La Gaceta 34210]] del 2016-12-12 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Número 408-2016; SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo No. 0693-2016 |
 

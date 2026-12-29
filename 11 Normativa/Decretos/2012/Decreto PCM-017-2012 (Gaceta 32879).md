@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-017-2012"
 emisor: "Presidencia de la República"
 gaceta_numero: 32879
 gaceta_fecha: "2012-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32879 (2012-07-23)|La Gaceta 32879]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32879 (2012-07-23) - Unidad de Recuperación de Especies, SERNA|La Gaceta 32879]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM-017-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120723-32879/download"
@@ -21,7 +21,7 @@ huella: "a388ad2422a0ece6"
 | Tipo de acto | Decreto |
 | Número | PCM-017-2012 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32879 (2012-07-23)\|La Gaceta 32879]] del 2012-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32879 (2012-07-23) - Unidad de Recuperación de Especies, SERNA\|La Gaceta 32879]] del 2012-07-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-017-2012. |
 

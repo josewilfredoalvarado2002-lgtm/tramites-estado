@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34896
 gaceta_fecha: "2019-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34896 (2019-03-15)|La Gaceta 34896]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34896 (2019-03-15) - Personalidad agua Valle de Ángeles, Comayagua|La Gaceta 34896]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190315-34896/download"
@@ -21,7 +21,7 @@ huella: "cb53ca129ca435a2"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34896 (2019-03-15)\|La Gaceta 34896]] del 2019-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34896 (2019-03-15) - Personalidad agua Valle de Ángeles, Comayagua\|La Gaceta 34896]] del 2019-03-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

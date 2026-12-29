@@ -6,7 +6,7 @@ titulo: "ACUERDO-026-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36943
 gaceta_fecha: "2025-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36943 (2025-09-16)|La Gaceta 36943]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36943 (2025-09-16) - Veda de guara roja y guara verde +3|La Gaceta 36943]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdos Nos. 026-2025, 039-2025,040-2025, 072-2025, Acuerdos deDeclaratoria DE-DCHA-009-2025,DE-DCHA-044-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250916-36943/download"
@@ -21,7 +21,7 @@ huella: "5a5dda98a910abec"
 | Tipo de acto | Acuerdo |
 | Número | 026-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36943 (2025-09-16)\|La Gaceta 36943]] del 2025-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36943 (2025-09-16) - Veda de guara roja y guara verde +3\|La Gaceta 36943]] del 2025-09-16 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 026-2025, 039-2025,040-2025, 072-2025, Acuerdos deDeclaratoria DE-DCHA-009-2025,DE-DCHA-044-2025 |
 

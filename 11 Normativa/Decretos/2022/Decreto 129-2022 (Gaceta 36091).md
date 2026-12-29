@@ -6,7 +6,7 @@ titulo: "DECRETO No. 129-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36091
 gaceta_fecha: "2022-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36091 (2022-12-01)|La Gaceta 36091]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36091 (2022-12-01) - Ley Programa de Caminos Productivos +2|La Gaceta 36091]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto No. 129-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221201-36091/download"
@@ -21,7 +21,7 @@ huella: "220e273f947462cc"
 | Tipo de acto | Decreto |
 | Número | 129-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36091 (2022-12-01)\|La Gaceta 36091]] del 2022-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36091 (2022-12-01) - Ley Programa de Caminos Productivos +2\|La Gaceta 36091]] del 2022-12-01 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 129-2022 |
 

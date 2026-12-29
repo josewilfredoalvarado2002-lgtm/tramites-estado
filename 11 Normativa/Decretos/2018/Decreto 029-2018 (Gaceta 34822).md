@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 029-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34822
 gaceta_fecha: "2018-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34822 (2018-12-17)|La Gaceta 34822]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34822 (2018-12-17) - Reforma Decreto Ejecutivo 013-2018 +2|La Gaceta 34822]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo No. 1515-2018; SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo número SAR-479-2018; PODER EJECUTIVO: Decreto Ejecutivo número 029-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181217-34822/download"
@@ -21,7 +21,7 @@ huella: "66301793f28d3b49"
 | Tipo de acto | Decreto |
 | Número | 029-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34822 (2018-12-17)\|La Gaceta 34822]] del 2018-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34822 (2018-12-17) - Reforma Decreto Ejecutivo 013-2018 +2\|La Gaceta 34822]] del 2018-12-17 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 1515-2018; SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo número SAR-479-2018; PODER EJECUTIVO: Decreto Ejecutivo número 029-2018 |
 

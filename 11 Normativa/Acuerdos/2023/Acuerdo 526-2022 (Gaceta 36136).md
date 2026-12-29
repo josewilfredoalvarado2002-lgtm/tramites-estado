@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 526-2022"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 36136
 gaceta_fecha: "2023-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36136 (2023-01-23)|La Gaceta 36136]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36136 (2023-01-23) - Fondo Rotatorio de Finanzas +4|La Gaceta 36136]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 526-2022; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE: Acuerdos Ministeriales Nos. 321-2023322-2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdos Nos. 168-2023, 173-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230123-36136/download"
@@ -21,7 +21,7 @@ huella: "ebc39617660dddbd"
 | Tipo de acto | Acuerdo |
 | Número | 526-2022 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36136 (2023-01-23)\|La Gaceta 36136]] del 2023-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36136 (2023-01-23) - Fondo Rotatorio de Finanzas +4\|La Gaceta 36136]] del 2023-01-23 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 526-2022; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE: Acuerdos Ministeriales Nos. 321-2023322-2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdos Nos. 168-2023, 173-2023 |
 

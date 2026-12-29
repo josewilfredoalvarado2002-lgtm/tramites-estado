@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 010-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37108
 gaceta_fecha: "2026-03-31"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37108 (2026-03-31)|La Gaceta 37108]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37108 (2026-03-31) - Subsidio a la energía eléctrica 2026|La Gaceta 37108]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número 010-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260331-37108/download"
@@ -21,7 +21,7 @@ huella: "0c1cc4b5e212e155"
 | Tipo de acto | Decreto |
 | Número | 010-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37108 (2026-03-31)\|La Gaceta 37108]] del 2026-03-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37108 (2026-03-31) - Subsidio a la energía eléctrica 2026\|La Gaceta 37108]] del 2026-03-31 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 010-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 75-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36874
 gaceta_fecha: "2025-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36874 (2025-06-26)|La Gaceta 36874]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36874 (2025-06-26) - Reglamento de Ayuda Social de SENACIT +7|La Gaceta 36874]]"
 paginas: "A. 24"
 sumario: "Acuerdos Ejecutivos Nos. 75-2025, 75-A-2025, 75-B-2025, 75-C-2025Acuerdo No. 254-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250626-36874/download"
@@ -21,7 +21,7 @@ huella: "28f9a5652bebd0a8"
 | Tipo de acto | Acuerdo |
 | Número | 75-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36874 (2025-06-26)\|La Gaceta 36874]] del 2025-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36874 (2025-06-26) - Reglamento de Ayuda Social de SENACIT +7\|La Gaceta 36874]] del 2025-06-26 |
 | Páginas | A. 24 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 75-2025, 75-A-2025, 75-B-2025, 75-C-2025Acuerdo No. 254-2025 |
 

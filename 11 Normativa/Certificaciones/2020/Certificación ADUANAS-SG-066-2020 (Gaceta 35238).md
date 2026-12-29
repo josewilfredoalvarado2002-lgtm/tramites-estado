@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN No. ADUANAS-SG-066-2020"
 emisor: "Administración Aduanera de Honduras"
 gaceta_numero: 35238
 gaceta_fecha: "2020-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35238 (2020-04-29)|La Gaceta 35238]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35238 (2020-04-29) - Reforma Decreto 198-2018, San Pedro Sula +5|La Gaceta 35238]]"
 paginas: "A. 23 - 25"
 sumario: "Certificación No. ADUANAS-SG-066-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200429-35238/download"
@@ -21,7 +21,7 @@ huella: "66ce6b1448c87fd0"
 | Tipo de acto | Certificación |
 | Número | ADUANAS-SG-066-2020 |
 | Emisor | Administración Aduanera de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35238 (2020-04-29)\|La Gaceta 35238]] del 2020-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35238 (2020-04-29) - Reforma Decreto 198-2018, San Pedro Sula +5\|La Gaceta 35238]] del 2020-04-29 |
 | Páginas | A. 23 - 25 |
 | Según el sumario de La Gaceta | Certificación No. ADUANAS-SG-066-2020 |
 

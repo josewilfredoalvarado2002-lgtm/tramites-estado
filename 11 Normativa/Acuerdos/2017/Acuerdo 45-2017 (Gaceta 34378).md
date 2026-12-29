@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 45-2017"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34378
 gaceta_fecha: "2017-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30)|La Gaceta 34378]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30) - Ley Cuenta del Desafío del Milenio +11|La Gaceta 34378]]"
 paginas: "A. 2"
 sumario: "Acuerdo No. 44-2017 y 45-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170630-34378/download"
@@ -21,7 +21,7 @@ huella: "64f2ec7b09e1a735"
 | Tipo de acto | Acuerdo |
 | Número | 45-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30)\|La Gaceta 34378]] del 2017-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34378 (2017-06-30) - Ley Cuenta del Desafío del Milenio +11\|La Gaceta 34378]] del 2017-06-30 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 44-2017 y 45-2017 |
 

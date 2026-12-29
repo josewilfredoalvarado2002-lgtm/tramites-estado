@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33813
 gaceta_fecha: "2015-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33813 (2015-08-20)|La Gaceta 33813]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33813 (2015-08-20) - Personalidad agua Altos del Sector 10|La Gaceta 33813]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150820-33813/download"
@@ -21,7 +21,7 @@ huella: "5674241bd1b48ac0"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33813 (2015-08-20)\|La Gaceta 33813]] del 2015-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33813 (2015-08-20) - Personalidad agua Altos del Sector 10\|La Gaceta 33813]] del 2015-08-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

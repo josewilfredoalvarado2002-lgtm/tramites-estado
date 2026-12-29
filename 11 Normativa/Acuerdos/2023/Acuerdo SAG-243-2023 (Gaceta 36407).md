@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-243-2023"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36407
 gaceta_fecha: "2023-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36407 (2023-12-12)|La Gaceta 36407]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36407 (2023-12-12) - Nombramiento Secretaria General del IP +3|La Gaceta 36407]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. SAG-243-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231212-36407/download"
@@ -21,7 +21,7 @@ huella: "ba7f334db5abd9a0"
 | Tipo de acto | Acuerdo |
 | Número | SAG-243-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36407 (2023-12-12)\|La Gaceta 36407]] del 2023-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36407 (2023-12-12) - Nombramiento Secretaria General del IP +3\|La Gaceta 36407]] del 2023-12-12 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-243-2023 |
 

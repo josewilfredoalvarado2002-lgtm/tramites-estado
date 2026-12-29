@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-037-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35557
 gaceta_fecha: "2021-03-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35557 (2021-03-28)|La Gaceta 35557]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35557 (2021-03-28) - Prórroga de restricción de derechos|La Gaceta 35557]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-037-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210328-35557/download"
@@ -21,7 +21,7 @@ huella: "6be2a945d50bca98"
 | Tipo de acto | Decreto |
 | Número | PCM-037-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35557 (2021-03-28)\|La Gaceta 35557]] del 2021-03-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35557 (2021-03-28) - Prórroga de restricción de derechos\|La Gaceta 35557]] del 2021-03-28 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-037-2021 |
 

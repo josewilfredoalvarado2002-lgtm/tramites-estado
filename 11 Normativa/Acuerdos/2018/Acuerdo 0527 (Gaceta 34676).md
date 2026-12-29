@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0527"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34676
 gaceta_fecha: "2018-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34676 (2018-06-26)|La Gaceta 34676]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34676 (2018-06-26) - Bancos de materiales, La Barca-Pimienta|La Gaceta 34676]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0527"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180626-34676/download"
@@ -21,7 +21,7 @@ huella: "7c7d142872e343b8"
 | Tipo de acto | Acuerdo |
 | Número | 0527 |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34676 (2018-06-26)\|La Gaceta 34676]] del 2018-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34676 (2018-06-26) - Bancos de materiales, La Barca-Pimienta\|La Gaceta 34676]] del 2018-06-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0527 |
 

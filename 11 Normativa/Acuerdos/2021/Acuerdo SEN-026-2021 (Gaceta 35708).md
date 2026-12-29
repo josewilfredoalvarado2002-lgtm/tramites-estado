@@ -6,7 +6,7 @@ titulo: "ACUERDO SEN-026-2021"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35708
 gaceta_fecha: "2021-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35708 (2021-09-04)|La Gaceta 35708]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35708 (2021-09-04) - Escritura pública del Estado +1|La Gaceta 35708]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo SEN-026-2021“Guía Orientativa de SeguridadRadiológica para Señalización deInstalaciones Radiactivas”"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210904-35708/download"
@@ -21,7 +21,7 @@ huella: "c224cd9d970e71f9"
 | Tipo de acto | Acuerdo |
 | Número | SEN-026-2021 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35708 (2021-09-04)\|La Gaceta 35708]] del 2021-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35708 (2021-09-04) - Escritura pública del Estado +1\|La Gaceta 35708]] del 2021-09-04 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo SEN-026-2021“Guía Orientativa de SeguridadRadiológica para Señalización deInstalaciones Radiactivas” |
 

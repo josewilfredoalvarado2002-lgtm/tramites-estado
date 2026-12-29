@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 090-2012"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32736
 gaceta_fecha: "2012-02-01"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32736 (2012-02-01)|La Gaceta 32736]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32736 (2012-02-01) - Emisión de bonos 2012 +1|La Gaceta 32736]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos.: 090-2012 y 090-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120201-32736-2/download"
@@ -21,7 +21,7 @@ huella: "c21ef3dbc4159bc2"
 | Tipo de acto | Acuerdo |
 | Número | 090-2012 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32736 (2012-02-01)\|La Gaceta 32736]] del 2012-02-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32736 (2012-02-01) - Emisión de bonos 2012 +1\|La Gaceta 32736]] del 2012-02-01 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 090-2012 y 090-2012. |
 

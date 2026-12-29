@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 01-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36470
 gaceta_fecha: "2024-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36470 (2024-02-26)|La Gaceta 36470]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36470 (2024-02-26) - Subsidio a combustibles +1|La Gaceta 36470]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto Ejecutivo Número 01-2024Acuerdo Ejecutivo Número 004-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240226-36470/download"
@@ -21,7 +21,7 @@ huella: "f95f9c2421853d4e"
 | Tipo de acto | Decreto |
 | Número | 01-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36470 (2024-02-26)\|La Gaceta 36470]] del 2024-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36470 (2024-02-26) - Subsidio a combustibles +1\|La Gaceta 36470]] del 2024-02-26 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 01-2024Acuerdo Ejecutivo Número 004-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 19/2020.- Sesión No. 3859 del 8 de octubre"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35407
 gaceta_fecha: "2020-10-23"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35407 (2020-10-23)|La Gaceta 35407]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35407 (2020-10-23) - Reglamento de Firmas Autorizadas del BCH +1|La Gaceta 35407]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdos Nos. 19/2020, 20/2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201023-35407/download"
@@ -21,7 +21,7 @@ huella: "7170494d9e960db5"
 | Tipo de acto | Acuerdo |
 | Número | 19/2020 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35407 (2020-10-23)\|La Gaceta 35407]] del 2020-10-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35407 (2020-10-23) - Reglamento de Firmas Autorizadas del BCH +1\|La Gaceta 35407]] del 2020-10-23 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 19/2020, 20/2020 |
 

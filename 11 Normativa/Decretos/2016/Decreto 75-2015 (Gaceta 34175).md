@@ -6,7 +6,7 @@ titulo: "DECRETO No. 75-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34175
 gaceta_fecha: "2016-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34175 (2016-11-01)|La Gaceta 34175]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34175 (2016-11-01) - Oficina de Cambio Climático Clima Plus +4|La Gaceta 34175]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 75-2015, 96-2015, 140-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161101-34175/download"
@@ -21,7 +21,7 @@ huella: "eb7428034e984836"
 | Tipo de acto | Decreto |
 | Número | 75-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34175 (2016-11-01)\|La Gaceta 34175]] del 2016-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34175 (2016-11-01) - Oficina de Cambio Climático Clima Plus +4\|La Gaceta 34175]] del 2016-11-01 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 75-2015, 96-2015, 140-2015 |
 

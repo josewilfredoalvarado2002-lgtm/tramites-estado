@@ -6,7 +6,7 @@ titulo: "DECRETO No. 147-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33230
 gaceta_fecha: "2013-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33230 (2013-09-16)|La Gaceta 33230]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33230 (2013-09-16) - Contrato vial CA11-El Paraíso, Copán +2|La Gaceta 33230]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto No. 147-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130916-33230/download"
@@ -21,7 +21,7 @@ huella: "6a52c921ec81c09d"
 | Tipo de acto | Decreto |
 | Número | 147-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33230 (2013-09-16)\|La Gaceta 33230]] del 2013-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33230 (2013-09-16) - Contrato vial CA11-El Paraíso, Copán +2\|La Gaceta 33230]] del 2013-09-16 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 147-2013. |
 

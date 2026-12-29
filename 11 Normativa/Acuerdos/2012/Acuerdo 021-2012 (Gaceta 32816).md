@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 021-2012"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre “ICF”"
 gaceta_numero: 32816
 gaceta_fecha: "2012-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32816 (2012-05-10)|La Gaceta 32816]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32816 (2012-05-10) - Reglamento Subastas de Inmuebles del Banco +1|La Gaceta 32816]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120510-32816/download"
@@ -21,7 +21,7 @@ huella: "8acd3d89acc8007c"
 | Tipo de acto | Acuerdo |
 | Número | 021-2012 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre “ICF” |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32816 (2012-05-10)\|La Gaceta 32816]] del 2012-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32816 (2012-05-10) - Reglamento Subastas de Inmuebles del Banco +1\|La Gaceta 32816]] del 2012-05-10 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

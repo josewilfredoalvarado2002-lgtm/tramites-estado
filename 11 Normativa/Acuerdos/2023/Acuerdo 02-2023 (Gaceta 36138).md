@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 02-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36138
 gaceta_fecha: "2023-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36138 (2023-01-25)|La Gaceta 36138]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36138 (2023-01-25) - Autorización a la PGR, escritura pública|La Gaceta 36138]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ejecutivo Número 02-2023, Decreto Ejecutivo PCM 05-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230125-36138/download"
@@ -21,7 +21,7 @@ huella: "8c6b3486e106d1f6"
 | Tipo de acto | Acuerdo |
 | Número | 02-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36138 (2023-01-25)\|La Gaceta 36138]] del 2023-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36138 (2023-01-25) - Autorización a la PGR, escritura pública\|La Gaceta 36138]] del 2023-01-25 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 02-2023, Decreto Ejecutivo PCM 05-2023 |
 

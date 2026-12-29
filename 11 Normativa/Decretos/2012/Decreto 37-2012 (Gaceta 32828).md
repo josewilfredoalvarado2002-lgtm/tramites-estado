@@ -6,7 +6,7 @@ titulo: "DECRETO No. 37-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32828
 gaceta_fecha: "2012-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32828 (2012-05-24)|La Gaceta 32828]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32828 (2012-05-24) - Reforma Reglamento Ley de Cooperativas +13|La Gaceta 32828]]"
 paginas: "A. 5 - 7"
 sumario: "Decretos Nos.: 25-2012, 34-2012,36-2012, 37-2012, 48-2012 y 51-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120524-32828/download"
@@ -21,7 +21,7 @@ huella: "750df488c0ed655c"
 | Tipo de acto | Decreto |
 | Número | 37-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32828 (2012-05-24)\|La Gaceta 32828]] del 2012-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32828 (2012-05-24) - Reforma Reglamento Ley de Cooperativas +13\|La Gaceta 32828]] del 2012-05-24 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Decretos Nos.: 25-2012, 34-2012,36-2012, 37-2012, 48-2012 y 51-2012 |
 

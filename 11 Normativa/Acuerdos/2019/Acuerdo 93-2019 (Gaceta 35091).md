@@ -6,7 +6,7 @@ titulo: "ACUERDO 93-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35091
 gaceta_fecha: "2019-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35091 (2019-11-06)|La Gaceta 35091]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35091 (2019-11-06) - Licencias de importación de cebolla +2|La Gaceta 35091]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos. 91-2019, 93-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191106-35091/download"
@@ -21,7 +21,7 @@ huella: "2f9f3ef3480ff50f"
 | Tipo de acto | Acuerdo |
 | Número | 93-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35091 (2019-11-06)\|La Gaceta 35091]] del 2019-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35091 (2019-11-06) - Licencias de importación de cebolla +2\|La Gaceta 35091]] del 2019-11-06 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 91-2019, 93-2019 |
 

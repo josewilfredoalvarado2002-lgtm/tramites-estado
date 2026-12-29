@@ -6,7 +6,7 @@ titulo: "DECRETO No. 147-2022"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36103
 gaceta_fecha: "2022-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36103 (2022-12-15)|La Gaceta 36103]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36103 (2022-12-15) - Facultad presupuestaria a Finanzas|La Gaceta 36103]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 147-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221215-36103/download"
@@ -21,7 +21,7 @@ huella: "dc5d241823ed5508"
 | Tipo de acto | Decreto |
 | Número | 147-2022 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36103 (2022-12-15)\|La Gaceta 36103]] del 2022-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36103 (2022-12-15) - Facultad presupuestaria a Finanzas\|La Gaceta 36103]] del 2022-12-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 147-2022 |
 

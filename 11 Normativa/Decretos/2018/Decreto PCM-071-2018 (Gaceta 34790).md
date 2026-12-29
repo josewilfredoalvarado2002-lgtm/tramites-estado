@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-071-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34790
 gaceta_fecha: "2018-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34790 (2018-11-09)|La Gaceta 34790]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34790 (2018-11-09) - Transferencia a Gabinete de Seguridad +5|La Gaceta 34790]]"
 paginas: "A. 32 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181109-34790/download"
@@ -21,7 +21,7 @@ huella: "52cd82e1d7740183"
 | Tipo de acto | Decreto |
 | Número | PCM-071-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34790 (2018-11-09)\|La Gaceta 34790]] del 2018-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34790 (2018-11-09) - Transferencia a Gabinete de Seguridad +5\|La Gaceta 34790]] del 2018-11-09 |
 | Páginas | A. 32 - 36 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

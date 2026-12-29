@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO INA-001-2011"
 emisor: "Instituto Nacional Agrario"
 gaceta_numero: 32735
 gaceta_fecha: "2012-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32735 (2012-01-31)|La Gaceta 32735]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32735 (2012-01-31) - Reforma Reglamento Oficinas Agrarias|La Gaceta 32735]]"
 paginas: "A. 1 - 4"
 sumario: "INSTITUTO NACIONAL AGRARIOINA-001-2011Acuerda: Reformar el Artículo 5 del Reglamento de Organización y Funcionamiento de las OficinasRegionales Agrarias."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210131-32734/download"
@@ -21,7 +21,7 @@ huella: "4c6f56fcabf72ee0"
 | Tipo de acto | Acuerdo |
 | Número | INA-001-2011 |
 | Emisor | Instituto Nacional Agrario |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32735 (2012-01-31)\|La Gaceta 32735]] del 2012-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32735 (2012-01-31) - Reforma Reglamento Oficinas Agrarias\|La Gaceta 32735]] del 2012-01-31 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | INSTITUTO NACIONAL AGRARIOINA-001-2011Acuerda: Reformar el Artículo 5 del Reglamento de Organización y Funcionamiento de las OficinasRegionales Agrarias. |
 

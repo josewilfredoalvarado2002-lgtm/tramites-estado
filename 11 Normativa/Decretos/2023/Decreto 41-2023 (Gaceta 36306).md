@@ -6,7 +6,7 @@ titulo: "DECRETO No. 41-2023"
 emisor: "Poder Legislativo"
 gaceta_numero: 36306
 gaceta_fecha: "2023-08-12"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36306 (2023-08-12)|La Gaceta 36306]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36306 (2023-08-12) - Ratificación Decreto PCM-33-2023 +1|La Gaceta 36306]]"
 paginas: "A. 11 - 12"
 sumario: "Decreto No. 44-2023, 41-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230812-36306/download"
@@ -21,7 +21,7 @@ huella: "393f80fe3d35a975"
 | Tipo de acto | Decreto |
 | Número | 41-2023 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36306 (2023-08-12)\|La Gaceta 36306]] del 2023-08-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36306 (2023-08-12) - Ratificación Decreto PCM-33-2023 +1\|La Gaceta 36306]] del 2023-08-12 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 44-2023, 41-2023 |
 

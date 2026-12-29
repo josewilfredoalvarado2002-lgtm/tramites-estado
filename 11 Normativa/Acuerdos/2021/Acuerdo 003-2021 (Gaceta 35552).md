@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 003-2021"
 emisor: "AGENCIA DE REGULACIÓN SANITARIA (ARSA)"
 gaceta_numero: 35552
 gaceta_fecha: "2021-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35552 (2021-03-23)|La Gaceta 35552]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35552 (2021-03-23) - Cuotas de recuperación de Licencia Sanitaria +1|La Gaceta 35552]]"
 paginas: "A. 1 - 26"
 sumario: "Acuerdo No. 003-2021 Acuerdo No. 005-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210323-35552/download"
@@ -21,7 +21,7 @@ huella: "932f8366fff272c7"
 | Tipo de acto | Acuerdo |
 | Número | 003-2021 |
 | Emisor | AGENCIA DE REGULACIÓN SANITARIA (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35552 (2021-03-23)\|La Gaceta 35552]] del 2021-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35552 (2021-03-23) - Cuotas de recuperación de Licencia Sanitaria +1\|La Gaceta 35552]] del 2021-03-23 |
 | Páginas | A. 1 - 26 |
 | Según el sumario de La Gaceta | Acuerdo No. 003-2021 Acuerdo No. 005-2021 |
 

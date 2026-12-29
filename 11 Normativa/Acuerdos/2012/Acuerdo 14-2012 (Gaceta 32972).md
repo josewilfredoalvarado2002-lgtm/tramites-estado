@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 14-2012"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 32972
 gaceta_fecha: "2012-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32972 (2012-11-12)|La Gaceta 32972]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32972 (2012-11-12) - Reglamento de Escrutinio Primarias +1|La Gaceta 32972]]"
 paginas: "A. 17 - 24"
 sumario: "Acuerdo Número 14-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121112-32972/download"
@@ -21,7 +21,7 @@ huella: "a5472d46d8704e9f"
 | Tipo de acto | Acuerdo |
 | Número | 14-2012 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32972 (2012-11-12)\|La Gaceta 32972]] del 2012-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32972 (2012-11-12) - Reglamento de Escrutinio Primarias +1\|La Gaceta 32972]] del 2012-11-12 |
 | Páginas | A. 17 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Número 14-2012. |
 

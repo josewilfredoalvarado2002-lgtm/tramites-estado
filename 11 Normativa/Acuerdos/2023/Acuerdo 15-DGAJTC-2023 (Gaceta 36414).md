@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NO. 15-DGAJTC-2023"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36414
 gaceta_fecha: "2023-12-20"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36414 (2023-12-20)|La Gaceta 36414]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36414 (2023-12-20) - Supresión de Visas de pasaportes +1|La Gaceta 36414]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Ejecutivos Nos. 14-DGAJTC -2023, 15-DGAJTC-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231220-36414/download"
@@ -21,7 +21,7 @@ huella: "d12bb778653001e2"
 | Tipo de acto | Acuerdo |
 | Número | 15-DGAJTC-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36414 (2023-12-20)\|La Gaceta 36414]] del 2023-12-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36414 (2023-12-20) - Supresión de Visas de pasaportes +1\|La Gaceta 36414]] del 2023-12-20 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 14-DGAJTC -2023, 15-DGAJTC-2023 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR-124-2022"
 emisor: "SERVICIO DE ADMINISTRACIÓN DE RENTAS"
 gaceta_numero: 36451
 gaceta_fecha: "2024-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36451 (2024-02-03)|La Gaceta 36451]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36451 (2024-02-03) - Clasificación de información reservada +1|La Gaceta 36451]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. SAR-124-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240203-36451/download"
@@ -21,7 +21,7 @@ huella: "4b0438f78f02235e"
 | Tipo de acto | Acuerdo |
 | Número | SAR-124-2022 |
 | Emisor | SERVICIO DE ADMINISTRACIÓN DE RENTAS |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36451 (2024-02-03)\|La Gaceta 36451]] del 2024-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36451 (2024-02-03) - Clasificación de información reservada +1\|La Gaceta 36451]] del 2024-02-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. SAR-124-2022 |
 

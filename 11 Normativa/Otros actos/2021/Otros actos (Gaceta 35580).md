@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo 0219, Acuerdo 0195; AVANCE"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 35580
 gaceta_fecha: "2021-04-23"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35580 (2021-04-23)|La Gaceta 35580]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35580 (2021-04-23) - Unidad Coordinadora de Fondos Externos|La Gaceta 35580]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo 0219, Acuerdo 0195; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210423-35580/download"
@@ -21,7 +21,7 @@ huella: "3f76465bc6d83cec"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35580 (2021-04-23)\|La Gaceta 35580]] del 2021-04-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35580 (2021-04-23) - Unidad Coordinadora de Fondos Externos\|La Gaceta 35580]] del 2021-04-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo 0219, Acuerdo 0195; AVANCE |
 

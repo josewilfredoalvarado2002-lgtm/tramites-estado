@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 3581"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 33873
 gaceta_fecha: "2015-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33873 (2015-11-03)|La Gaceta 33873]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33873 (2015-11-03) - Programa de Asistencia Farmacéutica|La Gaceta 33873]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 3581."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151103-33873/download"
@@ -21,7 +21,7 @@ huella: "9794c67963cdf11a"
 | Tipo de acto | Acuerdo |
 | Número | 3581 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33873 (2015-11-03)\|La Gaceta 33873]] del 2015-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33873 (2015-11-03) - Programa de Asistencia Farmacéutica\|La Gaceta 33873]] del 2015-11-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 3581. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 187-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33031
 gaceta_fecha: "2013-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-01-22)|La Gaceta 33031]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-01-22) - Suspensión de exoneraciones aduaneras +4|La Gaceta 33031]]"
 paginas: "A. 7 - 12"
 sumario: "Decreta: Aprobar en todo y cada una de sus partes el “CONTRATO DE OPERACIÓNPARA LA GENERACIÓN DE POTENCIA Y ENERGÍA ELÉCTRICA”..Decretos Nos.: 187-2012, 188-2012,216-2012 y 220-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130222-33031/download"
@@ -21,7 +21,7 @@ huella: "f3fe7f730c1325e6"
 | Tipo de acto | Decreto |
 | Número | 187-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-01-22)\|La Gaceta 33031]] del 2013-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33031 (2013-01-22) - Suspensión de exoneraciones aduaneras +4\|La Gaceta 33031]] del 2013-01-22 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Decreta: Aprobar en todo y cada una de sus partes el “CONTRATO DE OPERACIÓNPARA LA GENERACIÓN DE POTENCIA Y ENERGÍA ELÉCTRICA”..Decretos Nos.: 187-2012, 188-2012,216-2012 y 220-2012. |
 

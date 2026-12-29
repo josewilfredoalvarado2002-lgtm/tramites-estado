@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación, Resolución No. 2620-20
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36175
 gaceta_fecha: "2023-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36175 (2023-03-09)|La Gaceta 36175]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36175 (2023-03-09) - Personalidad jurídica agua La Laguna Villa|La Gaceta 36175]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 2620-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230309-36175/download"
@@ -21,7 +21,7 @@ huella: "4d642bc4107f4d69"
 | Tipo de acto | Resolución |
 | Número | 2620-2022 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36175 (2023-03-09)\|La Gaceta 36175]] del 2023-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36175 (2023-03-09) - Personalidad jurídica agua La Laguna Villa\|La Gaceta 36175]] del 2023-03-09 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 2620-2022 |
 

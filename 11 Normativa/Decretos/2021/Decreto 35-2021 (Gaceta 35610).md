@@ -6,7 +6,7 @@ titulo: "DECRETO No. 35-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35610
 gaceta_fecha: "2021-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35610 (2021-05-26)|La Gaceta 35610]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35610 (2021-05-26) - Ley Electoral|La Gaceta 35610]]"
 paginas: "A. 1 - 148"
 sumario: "Decreto No. 35-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210526-35610/download"
@@ -21,7 +21,7 @@ huella: "935b8e7467e75893"
 | Tipo de acto | Decreto |
 | Número | 35-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35610 (2021-05-26)\|La Gaceta 35610]] del 2021-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35610 (2021-05-26) - Ley Electoral\|La Gaceta 35610]] del 2021-05-26 |
 | Páginas | A. 1 - 148 |
 | Según el sumario de La Gaceta | Decreto No. 35-2021 |
 

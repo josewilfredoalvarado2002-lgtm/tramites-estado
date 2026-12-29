@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-713-14"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33583
 gaceta_fecha: "2014-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33583 (2014-11-17)|La Gaceta 33583]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33583 (2014-11-17) - Reforma monitoreo de pepino de mar +4|La Gaceta 33583]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. A-713-14."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141117-33583/download"
@@ -21,7 +21,7 @@ huella: "639fed5141985ebd"
 | Tipo de acto | Acuerdo |
 | Número | A-713-14 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33583 (2014-11-17)\|La Gaceta 33583]] del 2014-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33583 (2014-11-17) - Reforma monitoreo de pepino de mar +4\|La Gaceta 33583]] del 2014-11-17 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. A-713-14. |
 

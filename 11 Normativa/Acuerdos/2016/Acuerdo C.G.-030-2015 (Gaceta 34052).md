@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. C.G. 030-2015"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional República de Honduras"
 gaceta_numero: 34052
 gaceta_fecha: "2016-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34052 (2016-06-06)|La Gaceta 34052]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34052 (2016-06-06) - Unidad de Respaldo a la MACCIH +3|La Gaceta 34052]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160606-34052/download"
@@ -21,7 +21,7 @@ huella: "ded1ef501c645e90"
 | Tipo de acto | Acuerdo |
 | Número | C.G.-030-2015 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34052 (2016-06-06)\|La Gaceta 34052]] del 2016-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34052 (2016-06-06) - Unidad de Respaldo a la MACCIH +3\|La Gaceta 34052]] del 2016-06-06 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

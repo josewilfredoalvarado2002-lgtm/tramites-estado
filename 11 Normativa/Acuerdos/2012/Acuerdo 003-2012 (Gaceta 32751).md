@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 003-2012"
 emisor: "SECRETARÍA NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 32751
 gaceta_fecha: "2012-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32751 (2012-02-18)|La Gaceta 32751]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32751 (2012-02-18) - Costo Marginal de Generación 2012 +1|La Gaceta 32751]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo Número 003-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120218-32752/download"
@@ -21,7 +21,7 @@ huella: "fa13ff6d62b3ab4c"
 | Tipo de acto | Acuerdo |
 | Número | 003-2012 |
 | Emisor | SECRETARÍA NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32751 (2012-02-18)\|La Gaceta 32751]] del 2012-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32751 (2012-02-18) - Costo Marginal de Generación 2012 +1\|La Gaceta 32751]] del 2012-02-18 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número 003-2012. |
 

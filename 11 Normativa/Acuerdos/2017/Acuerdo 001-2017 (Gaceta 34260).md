@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.M. No. 001-2017"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34260
 gaceta_fecha: "2017-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34260 (2017-02-08)|La Gaceta 34260]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34260 (2017-02-08) - Reglamento de Certificación Militar +1|La Gaceta 34260]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo S.D.M. No. 001-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170207-34260/download"
@@ -21,7 +21,7 @@ huella: "99e41bfdf5c86306"
 | Tipo de acto | Acuerdo |
 | Número | 001-2017 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34260 (2017-02-08)\|La Gaceta 34260]] del 2017-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34260 (2017-02-08) - Reglamento de Certificación Militar +1\|La Gaceta 34260]] del 2017-02-08 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo S.D.M. No. 001-2017 |
 

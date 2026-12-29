@@ -6,7 +6,7 @@ titulo: "DECRETO No. 10-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35190
 gaceta_fecha: "2020-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35190 (2020-03-03)|La Gaceta 35190]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35190 (2020-03-03) - Excepción a restricciones del Presupuesto +7|La Gaceta 35190]]"
 paginas: "A. 13 - 14"
 sumario: "Acuerdo Ejecutivo No. 05-2019; SECRETARÍA DE RECURSOS NATURALES Y AMBIENTE: Acuerdo CIAPEB 001-2018, 0346-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 008-2020, 0009-2020, 010-2020; PODER LEGISLATIVO: Decretos Nos. 10-2020, 22-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200303-35190/download"
@@ -21,7 +21,7 @@ huella: "78fbec5ac5d85c23"
 | Tipo de acto | Decreto |
 | Número | 10-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35190 (2020-03-03)\|La Gaceta 35190]] del 2020-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35190 (2020-03-03) - Excepción a restricciones del Presupuesto +7\|La Gaceta 35190]] del 2020-03-03 |
 | Páginas | A. 13 - 14 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 05-2019; SECRETARÍA DE RECURSOS NATURALES Y AMBIENTE: Acuerdo CIAPEB 001-2018, 0346-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 008-2020, 0009-2020, 010-2020; PODER LEGISLATIVO: Decretos Nos. 10-2020, 22-2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 0672-SE-2018"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34742
 gaceta_fecha: "2018-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34742 (2018-09-11)|La Gaceta 34742]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34742 (2018-09-11) - Manual de Selección de Proyectos, SEDIS +2|La Gaceta 34742]]"
 paginas: "A. 12 - 16"
 sumario: "Acuerdo Ministerial No. 0672-SE-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180911-34742/download"
@@ -21,7 +21,7 @@ huella: "09b3c2ad8dbd8621"
 | Tipo de acto | Acuerdo |
 | Número | 0672-SE-2018 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34742 (2018-09-11)\|La Gaceta 34742]] del 2018-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34742 (2018-09-11) - Manual de Selección de Proyectos, SEDIS +2\|La Gaceta 34742]] del 2018-09-11 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 0672-SE-2018 |
 

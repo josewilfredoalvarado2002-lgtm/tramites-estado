@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 004-SG-2019"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 35112
 gaceta_fecha: "2019-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30)|La Gaceta 35112]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30) - Reforma Reglamento de Bonos RBCP-2016 +7|La Gaceta 35112]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo Ministerial No. 004-SG-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191130-35112/download"
@@ -21,7 +21,7 @@ huella: "80c2bab8d856b293"
 | Tipo de acto | Acuerdo |
 | Número | 004-SG-2019 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30)\|La Gaceta 35112]] del 2019-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30) - Reforma Reglamento de Bonos RBCP-2016 +7\|La Gaceta 35112]] del 2019-11-30 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 004-SG-2019 |
 

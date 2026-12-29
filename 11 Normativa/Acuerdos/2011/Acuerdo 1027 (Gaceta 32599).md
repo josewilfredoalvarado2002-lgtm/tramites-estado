@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 1027"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32599
 gaceta_fecha: "2011-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32599 (2011-08-20)|La Gaceta 32599]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32599 (2011-08-20) - Suscripción de préstamo con el BCIE +2|La Gaceta 32599]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Nos.: 0861, 0970 y Acuerdo Ministerial No.1027.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA Acuerdos Nos.: 12-2010, 17-2010, 18-2010,19-2010, 15 y 16. (B-59-60)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110820-32599/download"
@@ -21,7 +21,7 @@ huella: "87d0b695b14f2699"
 | Tipo de acto | Acuerdo |
 | Número | 1027 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32599 (2011-08-20)\|La Gaceta 32599]] del 2011-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32599 (2011-08-20) - Suscripción de préstamo con el BCIE +2\|La Gaceta 32599]] del 2011-08-20 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 0861, 0970 y Acuerdo Ministerial No.1027.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA Acuerdos Nos.: 12-2010, 17-2010, 18-2010,19-2010, 15 y 16. (B-59-60). |
 

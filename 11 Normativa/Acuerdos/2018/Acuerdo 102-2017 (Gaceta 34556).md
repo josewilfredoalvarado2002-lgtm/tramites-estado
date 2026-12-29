@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 102-2017"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34556
 gaceta_fecha: "2018-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34556 (2018-01-31)|La Gaceta 34556]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34556 (2018-01-31) - Modificación de nombramientos +4|La Gaceta 34556]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos. 99-2017, 100-2017, 101-2017, 102-2017, 01-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180131-34556/download"
@@ -21,7 +21,7 @@ huella: "e908b778347f50d3"
 | Tipo de acto | Acuerdo |
 | Número | 102-2017 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34556 (2018-01-31)\|La Gaceta 34556]] del 2018-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34556 (2018-01-31) - Modificación de nombramientos +4\|La Gaceta 34556]] del 2018-01-31 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 99-2017, 100-2017, 101-2017, 102-2017, 01-2018 |
 

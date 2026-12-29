@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 010-2011"
 emisor: "No consta en la fuente"
 gaceta_numero: 32565
 gaceta_fecha: "2011-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32565 (2011-07-12)|La Gaceta 32565]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32565 (2011-07-12) - Estructura del CIPF|La Gaceta 32565]]"
 paginas: "A. 1 - 4"
 sumario: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo Número 010-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110712-32565/download"
@@ -21,7 +21,7 @@ huella: "6218806359490425"
 | Tipo de acto | Acuerdo |
 | Número | 010-2011 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32565 (2011-07-12)\|La Gaceta 32565]] del 2011-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32565 (2011-07-12) - Estructura del CIPF\|La Gaceta 32565]] del 2011-07-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo Número 010-2011 |
 

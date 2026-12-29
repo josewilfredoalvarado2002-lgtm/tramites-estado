@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-66-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 37209
 gaceta_fecha: "2026-08-01"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37209 (2026-08-01)|La Gaceta 37209]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37209 (2026-08-01) - Ajuste tarifario de la ENEE|La Gaceta 37209]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo CREE-66-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260801-37209/download"
@@ -21,7 +21,7 @@ huella: "c138edcc8d7b7c50"
 | Tipo de acto | Acuerdo |
 | Número | CREE-66-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37209 (2026-08-01)\|La Gaceta 37209]] del 2026-08-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37209 (2026-08-01) - Ajuste tarifario de la ENEE\|La Gaceta 37209]] del 2026-08-01 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo CREE-66-2026 |
 

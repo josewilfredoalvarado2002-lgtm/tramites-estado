@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 041-2016; SECRETARÍA DE SE
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIAY FAMILIA, DINAF"
 gaceta_numero: 34148
 gaceta_fecha: "2016-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34148 (2016-09-27)|La Gaceta 34148]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34148 (2016-09-27) - Delegación en Oficial Jurídico|La Gaceta 34148]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 041-2016; SECRETARÍA DE SEGURIDAD: Licitaciones SEDS-No. 010/2016, 011/2016,012/2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160927-34148/download"
@@ -21,7 +21,7 @@ huella: "04398b724e912945"
 | Tipo de acto | Acuerdo |
 | Número | 041-2016SECRETARÍA |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIAY FAMILIA, DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34148 (2016-09-27)\|La Gaceta 34148]] del 2016-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34148 (2016-09-27) - Delegación en Oficial Jurídico\|La Gaceta 34148]] del 2016-09-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 041-2016; SECRETARÍA DE SEGURIDAD: Licitaciones SEDS-No. 010/2016, 011/2016,012/2016 |
 

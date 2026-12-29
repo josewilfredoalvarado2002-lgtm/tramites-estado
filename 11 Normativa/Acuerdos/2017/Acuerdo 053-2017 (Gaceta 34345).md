@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 053-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34345
 gaceta_fecha: "2017-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34345 (2017-05-23)|La Gaceta 34345]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34345 (2017-05-23) - Reglamento de vehículos de la DICTA +1|La Gaceta 34345]]"
 paginas: "A. 8"
 sumario: "Acuerdo No. 053-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170523-34345/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 053-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34345 (2017-05-23)\|La Gaceta 34345]] del 2017-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34345 (2017-05-23) - Reglamento de vehículos de la DICTA +1\|La Gaceta 34345]] del 2017-05-23 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 053-2017 |
 

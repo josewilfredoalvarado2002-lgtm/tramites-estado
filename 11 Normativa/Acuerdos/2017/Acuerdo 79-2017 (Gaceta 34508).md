@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 79-2017"
 emisor: "Dirección de Niñez Adolescencia y Familia DINAF"
 gaceta_numero: 34508
 gaceta_fecha: "2017-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34508 (2017-12-04)|La Gaceta 34508]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34508 (2017-12-04) - Delegaciones (2)|La Gaceta 34508]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo número. 063-2017; DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA: Acuerdo Ejecutivo No. 79-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171204-34508/download"
@@ -21,7 +21,7 @@ huella: "54986e9036362927"
 | Tipo de acto | Acuerdo |
 | Número | 79-2017 |
 | Emisor | Dirección de Niñez Adolescencia y Familia DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34508 (2017-12-04)\|La Gaceta 34508]] del 2017-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34508 (2017-12-04) - Delegaciones (2)\|La Gaceta 34508]] del 2017-12-04 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número. 063-2017; DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA: Acuerdo Ejecutivo No. 79-2017 |
 

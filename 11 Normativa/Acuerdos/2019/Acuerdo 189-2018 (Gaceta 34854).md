@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 189-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34854
 gaceta_fecha: "2019-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34854 (2019-01-25)|La Gaceta 34854]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34854 (2019-01-25) - Declaración de Comerciante Individual +7|La Gaceta 34854]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos. 179-2018, 189-2018, 190-2018, 194-2018, 196-2018, 230-2018, 02-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190125-34854/download"
@@ -21,7 +21,7 @@ huella: "1a94f917de42420d"
 | Tipo de acto | Acuerdo |
 | Número | 189-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34854 (2019-01-25)\|La Gaceta 34854]] del 2019-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34854 (2019-01-25) - Declaración de Comerciante Individual +7\|La Gaceta 34854]] del 2019-01-25 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 179-2018, 189-2018, 190-2018, 194-2018, 196-2018, 230-2018, 02-2019 |
 

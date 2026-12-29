@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 120-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35866
 gaceta_fecha: "2022-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35866 (2022-03-07)|La Gaceta 35866]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35866 (2022-03-07) - Firma de Acuerdos de cancelación +2|La Gaceta 35866]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Nos. 120-2022, 38-2022, 46-2022,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220307-35866/download"
@@ -21,7 +21,7 @@ huella: "1e3dbff425c992cc"
 | Tipo de acto | Acuerdo |
 | Número | 120-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35866 (2022-03-07)\|La Gaceta 35866]] del 2022-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35866 (2022-03-07) - Firma de Acuerdos de cancelación +2\|La Gaceta 35866]] del 2022-03-07 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 120-2022, 38-2022, 46-2022, |
 

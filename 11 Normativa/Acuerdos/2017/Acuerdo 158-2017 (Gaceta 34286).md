@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 158-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34286
 gaceta_fecha: "2017-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34286 (2017-03-10)|La Gaceta 34286]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34286 (2017-03-10) - Reforma Acuerdo Ejecutivo 138-2017 +2|La Gaceta 34286]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ejecutivo No. 158-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170310-34286/download"
@@ -21,7 +21,7 @@ huella: "91a04eff4841a2ad"
 | Tipo de acto | Acuerdo |
 | Número | 158-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34286 (2017-03-10)\|La Gaceta 34286]] del 2017-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34286 (2017-03-10) - Reforma Acuerdo Ejecutivo 138-2017 +2\|La Gaceta 34286]] del 2017-03-10 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 158-2017 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-132-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35790
 gaceta_fecha: "2021-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35790 (2021-12-06)|La Gaceta 35790]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35790 (2021-12-06) - Reforma Regl. Ley del Sistema Penitenciario +2|La Gaceta 35790]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto Ejecutivo número PCM-132-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211206-35790/download"
@@ -21,7 +21,7 @@ huella: "96cfac04a2c9426f"
 | Tipo de acto | Decreto |
 | Número | PCM-132-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35790 (2021-12-06)\|La Gaceta 35790]] del 2021-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35790 (2021-12-06) - Reforma Regl. Ley del Sistema Penitenciario +2\|La Gaceta 35790]] del 2021-12-06 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-132-2021 |
 

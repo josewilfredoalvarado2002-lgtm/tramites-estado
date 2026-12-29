@@ -6,7 +6,7 @@ titulo: "DECRETO No. 10-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36234
 gaceta_fecha: "2023-05-22"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36234 (2023-05-22)|La Gaceta 36234]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36234 (2023-05-22) - Condecoración del Congreso Nacional|La Gaceta 36234]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 10-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230522-36234/download"
@@ -21,7 +21,7 @@ huella: "94cad27ae9f49704"
 | Tipo de acto | Decreto |
 | Número | 10-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36234 (2023-05-22)\|La Gaceta 36234]] del 2023-05-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36234 (2023-05-22) - Condecoración del Congreso Nacional\|La Gaceta 36234]] del 2023-05-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 10-2023 |
 

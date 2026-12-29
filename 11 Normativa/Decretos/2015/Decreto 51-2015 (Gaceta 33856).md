@@ -6,7 +6,7 @@ titulo: "DECRETO No. 51-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33856
 gaceta_fecha: "2015-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33856 (2015-10-13)|La Gaceta 33856]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33856 (2015-10-13) - Contrato 115-2014 de energía|La Gaceta 33856]]"
 paginas: "A. 1 - 72"
 sumario: "Decreto No. 51-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151013-33856/download"
@@ -21,7 +21,7 @@ huella: "eb9d2f31fe8422a7"
 | Tipo de acto | Decreto |
 | Número | 51-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33856 (2015-10-13)\|La Gaceta 33856]] del 2015-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33856 (2015-10-13) - Contrato 115-2014 de energía\|La Gaceta 33856]] del 2015-10-13 |
 | Páginas | A. 1 - 72 |
 | Según el sumario de La Gaceta | Decreto No. 51-2015. |
 

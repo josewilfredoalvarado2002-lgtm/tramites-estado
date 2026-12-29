@@ -6,7 +6,7 @@ titulo: "DECRETO No. 156-2020"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35443
 gaceta_fecha: "2020-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35443 (2020-11-28)|La Gaceta 35443]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35443 (2020-11-28) - Presupuesto del CNE, Proceso Electoral 2021|La Gaceta 35443]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 156-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201128-35443/download"
@@ -21,7 +21,7 @@ huella: "15f4fbdf8e764a25"
 | Tipo de acto | Decreto |
 | Número | 156-2020 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35443 (2020-11-28)\|La Gaceta 35443]] del 2020-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35443 (2020-11-28) - Presupuesto del CNE, Proceso Electoral 2021\|La Gaceta 35443]] del 2020-11-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 156-2020 |
 

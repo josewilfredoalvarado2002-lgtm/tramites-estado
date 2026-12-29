@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1629-SE-2025"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36853
 gaceta_fecha: "2025-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36853 (2025-06-02)|La Gaceta 36853]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36853 (2025-06-02) - Títulos educativos en forma digital +1|La Gaceta 36853]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. 1629-SE-2025, 1696-SE-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250602-36853/download"
@@ -21,7 +21,7 @@ huella: "32d5e50471e90005"
 | Tipo de acto | Acuerdo |
 | Número | 1629-SE-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36853 (2025-06-02)\|La Gaceta 36853]] del 2025-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36853 (2025-06-02) - Títulos educativos en forma digital +1\|La Gaceta 36853]] del 2025-06-02 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1629-SE-2025, 1696-SE-2025 |
 

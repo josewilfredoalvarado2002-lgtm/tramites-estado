@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 06-2024"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36464
 gaceta_fecha: "2024-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36464 (2024-02-19)|La Gaceta 36464]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36464 (2024-02-19) - Prórroga de restricción de derechos|La Gaceta 36464]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto Ejecutivo Número PCM 06-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240219-36464/download"
@@ -21,7 +21,7 @@ huella: "4755a1c13653e23b"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36464 (2024-02-19)\|La Gaceta 36464]] del 2024-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36464 (2024-02-19) - Prórroga de restricción de derechos\|La Gaceta 36464]] del 2024-02-19 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 06-2024 |
 

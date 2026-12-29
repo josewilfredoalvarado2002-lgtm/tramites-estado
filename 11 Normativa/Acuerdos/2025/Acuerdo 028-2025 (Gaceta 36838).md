@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 028-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36838
 gaceta_fecha: "2025-05-15"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36838 (2025-05-15)|La Gaceta 36838]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36838 (2025-05-15) - Zonas de Protección Forestal, El Paraíso (2)|La Gaceta 36838]]"
 paginas: "A. 1 - 11"
 sumario: "Acuerdos Nos. 028-2025, 029-2025,033-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250515-36838/download"
@@ -21,7 +21,7 @@ huella: "82fe602114b19df9"
 | Tipo de acto | Acuerdo |
 | Número | 028-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36838 (2025-05-15)\|La Gaceta 36838]] del 2025-05-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36838 (2025-05-15) - Zonas de Protección Forestal, El Paraíso (2)\|La Gaceta 36838]] del 2025-05-15 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 028-2025, 029-2025,033-2025 |
 

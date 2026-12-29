@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-222-2019"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 35008
 gaceta_fecha: "2019-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35008 (2019-07-29)|La Gaceta 35008]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35008 (2019-07-29) - Estructura Organizacional del SAR|La Gaceta 35008]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo número SAR-222-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190729-35008/download"
@@ -21,7 +21,7 @@ huella: "3d2f1dafc1781d3a"
 | Tipo de acto | Acuerdo |
 | Número | SAR-222-2019 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35008 (2019-07-29)\|La Gaceta 35008]] del 2019-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35008 (2019-07-29) - Estructura Organizacional del SAR\|La Gaceta 35008]] del 2019-07-29 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo número SAR-222-2019 |
 

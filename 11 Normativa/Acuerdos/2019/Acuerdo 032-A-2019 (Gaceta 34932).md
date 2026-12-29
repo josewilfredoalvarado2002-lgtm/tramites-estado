@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 032-A-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 34932
 gaceta_fecha: "2019-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34932 (2019-04-30)|La Gaceta 34932]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34932 (2019-04-30) - Prórroga para préstamos de BANADESA +7|La Gaceta 34932]]"
 paginas: "A. 6 - 11"
 sumario: "Acuerdo No. 032-2019, 032-A-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190430-34932/download"
@@ -21,7 +21,7 @@ huella: "0ec1a29e2cc696cd"
 | Tipo de acto | Acuerdo |
 | Número | 032-A-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34932 (2019-04-30)\|La Gaceta 34932]] del 2019-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34932 (2019-04-30) - Prórroga para préstamos de BANADESA +7\|La Gaceta 34932]] del 2019-04-30 |
 | Páginas | A. 6 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 032-2019, 032-A-2019 |
 

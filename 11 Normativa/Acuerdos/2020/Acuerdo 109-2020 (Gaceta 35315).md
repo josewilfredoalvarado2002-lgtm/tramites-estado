@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL 109-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35315
 gaceta_fecha: "2020-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16)|La Gaceta 35315]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16) - Reforma Ley de Auxilio al Sector Productivo +6|La Gaceta 35315]]"
 paginas: "A. 33 - 35"
 sumario: "Acuerdo Ministerial No. 109-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200716-35315/download"
@@ -21,7 +21,7 @@ huella: "40a88b04d70f1e4f"
 | Tipo de acto | Acuerdo |
 | Número | 109-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16)\|La Gaceta 35315]] del 2020-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16) - Reforma Ley de Auxilio al Sector Productivo +6\|La Gaceta 35315]] del 2020-07-16 |
 | Páginas | A. 33 - 35 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 109-2020 |
 

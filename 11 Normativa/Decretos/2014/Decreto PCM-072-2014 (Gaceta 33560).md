@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-072-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33560
 gaceta_fecha: "2014-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33560 (2014-10-20)|La Gaceta 33560]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33560 (2014-10-20) - Emergencia en diez departamentos +1|La Gaceta 33560]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141020-33560/download"
@@ -21,7 +21,7 @@ huella: "856e1099c5d6853e"
 | Tipo de acto | Decreto |
 | Número | PCM-072-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33560 (2014-10-20)\|La Gaceta 33560]] del 2014-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33560 (2014-10-20) - Emergencia en diez departamentos +1\|La Gaceta 33560]] del 2014-10-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

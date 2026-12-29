@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34891
 gaceta_fecha: "2019-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34891 (2019-03-09)|La Gaceta 34891]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34891 (2019-03-09) - Sitio libre de plagas Santa Cruz +35|La Gaceta 34891]]"
 paginas: "A. 14 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190309-34891/download"
@@ -21,7 +21,7 @@ huella: "6fb0a4482324c769"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34891 (2019-03-09)\|La Gaceta 34891]] del 2019-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34891 (2019-03-09) - Sitio libre de plagas Santa Cruz +35\|La Gaceta 34891]] del 2019-03-09 |
 | Páginas | A. 14 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

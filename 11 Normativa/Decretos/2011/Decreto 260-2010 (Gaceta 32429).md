@@ -6,7 +6,7 @@ titulo: "DECRETO No. 260-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32429
 gaceta_fecha: "2011-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32429 (2011-01-29)|La Gaceta 32429]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32429 (2011-01-29) - Reforma Manual de Ascensos Policiales +1|La Gaceta 32429]]"
 paginas: "A. 1"
 sumario: "PODER LEGISLATIVO260-2010 Decreta: Créase la modalidad de la Carrerade BACHILLERATO EN PROMOCIÓN SOCIAL A DISTANCIA."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110129-32429/download"
@@ -21,7 +21,7 @@ huella: "c9f601580e092b53"
 | Tipo de acto | Decreto |
 | Número | 260-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32429 (2011-01-29)\|La Gaceta 32429]] del 2011-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32429 (2011-01-29) - Reforma Manual de Ascensos Policiales +1\|La Gaceta 32429]] del 2011-01-29 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO260-2010 Decreta: Créase la modalidad de la Carrerade BACHILLERATO EN PROMOCIÓN SOCIAL A DISTANCIA. |
 

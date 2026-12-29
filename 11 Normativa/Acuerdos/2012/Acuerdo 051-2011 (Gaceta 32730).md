@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 051-2011"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS YVIDA SILVESTRE (ICF)"
 gaceta_numero: 32730
 gaceta_fecha: "2012-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32730 (2012-01-25)|La Gaceta 32730]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32730 (2012-01-25) - Reglamento Ley de Seguridad Poblacional +2|La Gaceta 32730]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo Número 051-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210125-32729/download"
@@ -21,7 +21,7 @@ huella: "04080a75bccf02f8"
 | Tipo de acto | Acuerdo |
 | Número | 051-2011 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS YVIDA SILVESTRE (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32730 (2012-01-25)\|La Gaceta 32730]] del 2012-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32730 (2012-01-25) - Reglamento Ley de Seguridad Poblacional +2\|La Gaceta 32730]] del 2012-01-25 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo Número 051-2011. |
 

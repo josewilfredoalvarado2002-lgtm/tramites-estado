@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 396-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34506
 gaceta_fecha: "2017-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34506 (2017-12-01)|La Gaceta 34506]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34506 (2017-12-01) - Restricción de garantías por diez días +3|La Gaceta 34506]]"
 paginas: "A. 11 - 15"
 sumario: "Acuerdos Nos. 394-2017, 395-2017, 396-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-084-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171201-34506/download"
@@ -21,7 +21,7 @@ huella: "1a7fee6f0fe38217"
 | Tipo de acto | Acuerdo |
 | Número | 396-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34506 (2017-12-01)\|La Gaceta 34506]] del 2017-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34506 (2017-12-01) - Restricción de garantías por diez días +3\|La Gaceta 34506]] del 2017-12-01 |
 | Páginas | A. 11 - 15 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 394-2017, 395-2017, 396-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-084-2017 |
 

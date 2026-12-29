@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 103-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34753
 gaceta_fecha: "2018-09-25"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34753 (2018-09-25)|La Gaceta 34753]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34753 (2018-09-25) - Delegaciones (4)|La Gaceta 34753]]"
 paginas: "A. 4"
 sumario: "Acuerdos Ministeriales Nos. 101-2018, 102-2018, 103-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180925-34753/download"
@@ -21,7 +21,7 @@ huella: "9b3cf987960a6019"
 | Tipo de acto | Acuerdo |
 | Número | 103-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34753 (2018-09-25)\|La Gaceta 34753]] del 2018-09-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34753 (2018-09-25) - Delegaciones (4)\|La Gaceta 34753]] del 2018-09-25 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 101-2018, 102-2018, 103-2018 |
 

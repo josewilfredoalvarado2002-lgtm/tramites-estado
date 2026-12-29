@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 159-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34985
 gaceta_fecha: "2019-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34985 (2019-07-02)|La Gaceta 34985]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34985 (2019-07-02) - Reglamento Comité de Cooperación Externa +1|La Gaceta 34985]]"
 paginas: "A. 1 - 9"
 sumario: "Acuerdo Ejecutivo No. 159-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190702-34985/download"
@@ -21,7 +21,7 @@ huella: "ef65ccfdd2879610"
 | Tipo de acto | Acuerdo |
 | Número | 159-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34985 (2019-07-02)\|La Gaceta 34985]] del 2019-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34985 (2019-07-02) - Reglamento Comité de Cooperación Externa +1\|La Gaceta 34985]] del 2019-07-02 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 159-2019 |
 

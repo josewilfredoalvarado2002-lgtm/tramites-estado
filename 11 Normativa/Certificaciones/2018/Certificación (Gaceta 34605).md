@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Derechos Humanos, Justicia Gobernación y Descentralización"
 gaceta_numero: 34605
 gaceta_fecha: "2018-04-02"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34605 (2018-04-02)|La Gaceta 34605]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34605 (2018-04-02) - Convenio de compra de maíz, sorgo y soya +1|La Gaceta 34605]]"
 paginas: "A. 3 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180402-34605/download"
@@ -21,7 +21,7 @@ huella: "18a8295a9b304a6a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Derechos Humanos, Justicia Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34605 (2018-04-02)\|La Gaceta 34605]] del 2018-04-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34605 (2018-04-02) - Convenio de compra de maíz, sorgo y soya +1\|La Gaceta 34605]] del 2018-04-02 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

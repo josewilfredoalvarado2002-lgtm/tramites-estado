@@ -6,7 +6,7 @@ titulo: "DECRETO No. 122-2019"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35104
 gaceta_fecha: "2019-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35104 (2019-11-21)|La Gaceta 35104]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35104 (2019-11-21) - Reforma Ley del INPREMA|La Gaceta 35104]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto número 122-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191121-35104/download"
@@ -21,7 +21,7 @@ huella: "38420783c71cb6e7"
 | Tipo de acto | Decreto |
 | Número | 122-2019 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35104 (2019-11-21)\|La Gaceta 35104]] del 2019-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35104 (2019-11-21) - Reforma Ley del INPREMA\|La Gaceta 35104]] del 2019-11-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto número 122-2019 |
 

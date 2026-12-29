@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 32757
 gaceta_fecha: "2012-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32757 (2012-02-25)|La Gaceta 32757]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32757 (2012-02-25) - Contrato de auditoría de préstamo BID +4|La Gaceta 32757]]"
 paginas: "A. 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120225-32758/download"
@@ -21,7 +21,7 @@ huella: "c563f803d98b2df1"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32757 (2012-02-25)\|La Gaceta 32757]] del 2012-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32757 (2012-02-25) - Contrato de auditoría de préstamo BID +4\|La Gaceta 32757]] del 2012-02-25 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

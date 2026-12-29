@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 028-SP-2017"
 emisor: "Presidencia"
 gaceta_numero: 34384
 gaceta_fecha: "2017-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07)|La Gaceta 34384]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07) - Prórroga proyecto Hospital Regional del Sur +5|La Gaceta 34384]]"
 paginas: "A. 21 - 22"
 sumario: "Decreto Ejecutivo número pcm-039-2017; PODER LEGISLATIVO: Decreto No. 179-2016, 180-2016Acuerdo No. 001-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo número 028- SP-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170707-34384/download"
@@ -21,7 +21,7 @@ huella: "7ef8fb4ee8717863"
 | Tipo de acto | Acuerdo |
 | Número | 028-SP-2017 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07)\|La Gaceta 34384]] del 2017-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07) - Prórroga proyecto Hospital Regional del Sur +5\|La Gaceta 34384]] del 2017-07-07 |
 | Páginas | A. 21 - 22 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número pcm-039-2017; PODER LEGISLATIVO: Decreto No. 179-2016, 180-2016Acuerdo No. 001-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo número 028- SP-2017 |
 

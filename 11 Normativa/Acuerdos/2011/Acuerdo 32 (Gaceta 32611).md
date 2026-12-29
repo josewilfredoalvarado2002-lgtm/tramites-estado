@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 32"
 emisor: "Secretaría de Estado en"
 gaceta_numero: 32611
 gaceta_fecha: "2011-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32611 (2011-09-03)|La Gaceta 32611]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32611 (2011-09-03) - Renovación de contrato, Agricultura +6|La Gaceta 32611]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 13-2010, 29, 30, 31, 32 y 33."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110903-32611/download"
@@ -21,7 +21,7 @@ huella: "a81510940d65c07c"
 | Tipo de acto | Acuerdo |
 | Número | 32 |
 | Emisor | Secretaría de Estado en |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32611 (2011-09-03)\|La Gaceta 32611]] del 2011-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32611 (2011-09-03) - Renovación de contrato, Agricultura +6\|La Gaceta 32611]] del 2011-09-03 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 13-2010, 29, 30, 31, 32 y 33. |
 

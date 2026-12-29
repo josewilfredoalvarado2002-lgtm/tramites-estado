@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo No. 0001 DGAJT-C"
 emisor: "SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL"
 gaceta_numero: 34347
 gaceta_fecha: "2017-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34347 (2017-05-25)|La Gaceta 34347]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34347 (2017-05-25) - Convenio con Colombia, Bienes Culturales|La Gaceta 34347]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Ejecutivo No. 0001 DGAJT-C"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170525-34347/download"
@@ -21,7 +21,7 @@ huella: "812f3c121994ca8e"
 | Tipo de acto | Acuerdo |
 | Número | 0001 |
 | Emisor | SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34347 (2017-05-25)\|La Gaceta 34347]] del 2017-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34347 (2017-05-25) - Convenio con Colombia, Bienes Culturales\|La Gaceta 34347]] del 2017-05-25 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0001 DGAJT-C |
 

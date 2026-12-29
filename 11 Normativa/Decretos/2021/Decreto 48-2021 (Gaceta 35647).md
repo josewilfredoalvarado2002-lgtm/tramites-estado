@@ -6,7 +6,7 @@ titulo: "DECRETO No. 48-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35647
 gaceta_fecha: "2021-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05)|La Gaceta 35647]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05) - Ley Rutas Aéreas de Bajo Costo +12|La Gaceta 35647]]"
 paginas: "A. 21 - 25"
 sumario: "Decreto No. 48-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210705-35647/download"
@@ -21,7 +21,7 @@ huella: "aef1c170512fbfff"
 | Tipo de acto | Decreto |
 | Número | 48-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05)\|La Gaceta 35647]] del 2021-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05) - Ley Rutas Aéreas de Bajo Costo +12\|La Gaceta 35647]] del 2021-07-05 |
 | Páginas | A. 21 - 25 |
 | Según el sumario de La Gaceta | Decreto No. 48-2021 |
 

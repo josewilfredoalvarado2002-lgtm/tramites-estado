@@ -6,7 +6,7 @@ titulo: "DECRETO No. 71-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36650
 gaceta_fecha: "2024-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36650 (2024-09-26)|La Gaceta 36650]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36650 (2024-09-26) - Reforma Reglamento del Presupuesto +7|La Gaceta 36650]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 71-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240926-36650/download"
@@ -21,7 +21,7 @@ huella: "13c1e9f225ec14a5"
 | Tipo de acto | Decreto |
 | Número | 71-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36650 (2024-09-26)\|La Gaceta 36650]] del 2024-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36650 (2024-09-26) - Reforma Reglamento del Presupuesto +7\|La Gaceta 36650]] del 2024-09-26 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 71-2024 |
 

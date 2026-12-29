@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33116
 gaceta_fecha: "2013-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33116 (2013-05-06)|La Gaceta 33116]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33116 (2013-05-06) - Opinión legal, Acuerdo de Compra de bonos +2|La Gaceta 33116]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130506-33116/download"
@@ -21,7 +21,7 @@ huella: "3ecc76fa92ab73eb"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33116 (2013-05-06)\|La Gaceta 33116]] del 2013-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33116 (2013-05-06) - Opinión legal, Acuerdo de Compra de bonos +2\|La Gaceta 33116]] del 2013-05-06 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 141-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33228
 gaceta_fecha: "2013-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33228 (2013-09-13)|La Gaceta 33228]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33228 (2013-09-13) - Contrato supervisión bacheo CA11, Copán|La Gaceta 33228]]"
 paginas: "A. 1 - 8"
 sumario: "PODER LEGISLATIVO141-2013 Decreta: Aprobar en todas y cada una de sus partes de la MODIFICACIÓN No. 1, CONTRATO DE CONSULTORÍA PARA LA SUPERVISIÓN DE LAS OBRAS DE MANTENIMIENTO RUTINARIO."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130913-33228/download"
@@ -21,7 +21,7 @@ huella: "fa93c678460ed7ff"
 | Tipo de acto | Decreto |
 | Número | 141-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33228 (2013-09-13)\|La Gaceta 33228]] del 2013-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33228 (2013-09-13) - Contrato supervisión bacheo CA11, Copán\|La Gaceta 33228]] del 2013-09-13 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO141-2013 Decreta: Aprobar en todas y cada una de sus partes de la MODIFICACIÓN No. 1, CONTRATO DE CONSULTORÍA PARA LA SUPERVISIÓN DE LAS OBRAS DE MANTENIMIENTO RUTINARIO. |
 

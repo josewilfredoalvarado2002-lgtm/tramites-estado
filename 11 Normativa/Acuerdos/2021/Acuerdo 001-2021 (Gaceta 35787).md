@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 001-2021"
 emisor: "Secretaría de Salud"
 gaceta_numero: 35787
 gaceta_fecha: "2021-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35787 (2021-12-02)|La Gaceta 35787]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35787 (2021-12-02) - Reglamento Ley Especial sobre VIH-SIDA|La Gaceta 35787]]"
 paginas: "A. 1 - 36"
 sumario: "Acuerdo Ejecutivo número 001-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211202-35787/download"
@@ -21,7 +21,7 @@ huella: "18035194c7c38ad3"
 | Tipo de acto | Acuerdo |
 | Número | 001-2021 |
 | Emisor | Secretaría de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35787 (2021-12-02)\|La Gaceta 35787]] del 2021-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35787 (2021-12-02) - Reglamento Ley Especial sobre VIH-SIDA\|La Gaceta 35787]] del 2021-12-02 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 001-2021 |
 

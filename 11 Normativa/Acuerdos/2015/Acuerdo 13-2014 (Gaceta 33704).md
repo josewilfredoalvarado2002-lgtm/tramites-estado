@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 13-2014"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 33704
 gaceta_fecha: "2015-04-13"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33704 (2015-04-13)|La Gaceta 33704]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33704 (2015-04-13) - Rectificación de nombre, Escritura Pública|La Gaceta 33704]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 13-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150413-33704/download"
@@ -21,7 +21,7 @@ huella: "095659f39b58930b"
 | Tipo de acto | Acuerdo |
 | Número | 13-2014 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33704 (2015-04-13)\|La Gaceta 33704]] del 2015-04-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33704 (2015-04-13) - Rectificación de nombre, Escritura Pública\|La Gaceta 33704]] del 2015-04-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 13-2014. |
 

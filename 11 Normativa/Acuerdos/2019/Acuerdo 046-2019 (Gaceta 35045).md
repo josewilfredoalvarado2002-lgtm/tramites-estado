@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 046-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 35045
 gaceta_fecha: "2019-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35045 (2019-09-10)|La Gaceta 35045]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35045 (2019-09-10) - Terminación de contratos de servicios +65|La Gaceta 35045]]"
 paginas: "A. 38 - 39"
 sumario: "Acuerdo Ejecutivo No. 046-2019Decreto Ejecutivo número 010-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190910-35045/download"
@@ -21,7 +21,7 @@ huella: "a45f7adec1cf3c91"
 | Tipo de acto | Acuerdo |
 | Número | 046-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35045 (2019-09-10)\|La Gaceta 35045]] del 2019-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35045 (2019-09-10) - Terminación de contratos de servicios +65\|La Gaceta 35045]] del 2019-09-10 |
 | Páginas | A. 38 - 39 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 046-2019Decreto Ejecutivo número 010-2019 |
 

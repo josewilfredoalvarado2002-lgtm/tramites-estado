@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 313-2018"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34661
 gaceta_fecha: "2018-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34661 (2018-06-08)|La Gaceta 34661]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34661 (2018-06-08) - Transferencia de recursos en Tesorería|La Gaceta 34661]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 313-2018, 568"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180608-34661/download"
@@ -21,7 +21,7 @@ huella: "0a1d182b543e8479"
 | Tipo de acto | Acuerdo |
 | Número | 313-2018 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34661 (2018-06-08)\|La Gaceta 34661]] del 2018-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34661 (2018-06-08) - Transferencia de recursos en Tesorería\|La Gaceta 34661]] del 2018-06-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 313-2018, 568 |
 

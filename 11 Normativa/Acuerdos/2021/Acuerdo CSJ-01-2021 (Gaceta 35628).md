@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CSJ-01-2021"
 emisor: "Corte Suprema de Justicia"
 gaceta_numero: 35628
 gaceta_fecha: "2021-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35628 (2021-06-15)|La Gaceta 35628]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35628 (2021-06-15) - Interpretación Ley del Impuesto sobre Ventas +1|La Gaceta 35628]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. CSJ-01-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210615-35628/download"
@@ -21,7 +21,7 @@ huella: "8d206142f01cb168"
 | Tipo de acto | Acuerdo |
 | Número | CSJ-01-2021 |
 | Emisor | Corte Suprema de Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35628 (2021-06-15)\|La Gaceta 35628]] del 2021-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35628 (2021-06-15) - Interpretación Ley del Impuesto sobre Ventas +1\|La Gaceta 35628]] del 2021-06-15 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. CSJ-01-2021 |
 

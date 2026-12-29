@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33125
 gaceta_fecha: "2013-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33125 (2013-05-16)|La Gaceta 33125]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33125 (2013-05-16) - Disposiciones Consejo Consultivo DIGEDEPDI +8|La Gaceta 33125]]"
 paginas: "A. 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130516-33125/download"
@@ -21,7 +21,7 @@ huella: "0086d39dd8a81854"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33125 (2013-05-16)\|La Gaceta 33125]] del 2013-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33125 (2013-05-16) - Disposiciones Consejo Consultivo DIGEDEPDI +8\|La Gaceta 33125]] del 2013-05-16 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

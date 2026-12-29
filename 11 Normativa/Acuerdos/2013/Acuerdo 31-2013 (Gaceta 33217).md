@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 31-2013"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 33217
 gaceta_fecha: "2013-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33217 (2013-08-20)|La Gaceta 33217]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33217 (2013-08-20) - Reglamento de Centros PROHECO +4|La Gaceta 33217]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Nos.: 29-2013, 30-2013,31-2013 y 35-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130820-33217/download"
@@ -21,7 +21,7 @@ huella: "88a7247a7e1a49cf"
 | Tipo de acto | Acuerdo |
 | Número | 31-2013 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33217 (2013-08-20)\|La Gaceta 33217]] del 2013-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33217 (2013-08-20) - Reglamento de Centros PROHECO +4\|La Gaceta 33217]] del 2013-08-20 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 29-2013, 30-2013,31-2013 y 35-2013. |
 

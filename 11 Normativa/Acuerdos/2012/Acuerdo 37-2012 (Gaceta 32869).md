@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 37-2012"
 emisor: "SECRETARÍA DE INDUSTRIA Y COMERCIO"
 gaceta_numero: 32869
 gaceta_fecha: "2012-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32869 (2012-07-11)|La Gaceta 32869]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32869 (2012-07-11) - Precios de los combustibles (2)|La Gaceta 32869]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos.: 37-2012 y 40-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120711-32869/download"
@@ -21,7 +21,7 @@ huella: "91eafc5ab549ff5e"
 | Tipo de acto | Acuerdo |
 | Número | 37-2012 |
 | Emisor | SECRETARÍA DE INDUSTRIA Y COMERCIO |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32869 (2012-07-11)\|La Gaceta 32869]] del 2012-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32869 (2012-07-11) - Precios de los combustibles (2)\|La Gaceta 32869]] del 2012-07-11 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 37-2012 y 40-2012. |
 

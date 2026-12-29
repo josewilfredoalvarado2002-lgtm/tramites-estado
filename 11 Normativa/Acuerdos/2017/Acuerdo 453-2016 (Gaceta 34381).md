@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 453-2016"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34381
 gaceta_fecha: "2017-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34381 (2017-07-04)|La Gaceta 34381]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34381 (2017-07-04) - Convenio de compra de maíz blanco +2|La Gaceta 34381]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo número 453-2016; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdos Nos. 104-2017, 153-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170704-34381/download"
@@ -21,7 +21,7 @@ huella: "5bfbe42935131828"
 | Tipo de acto | Acuerdo |
 | Número | 453-2016 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34381 (2017-07-04)\|La Gaceta 34381]] del 2017-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34381 (2017-07-04) - Convenio de compra de maíz blanco +2\|La Gaceta 34381]] del 2017-07-04 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número 453-2016; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdos Nos. 104-2017, 153-2017 |
 

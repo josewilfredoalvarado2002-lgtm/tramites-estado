@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 291-2017"
 emisor: "Secretaría de Salud"
 gaceta_numero: 34343
 gaceta_fecha: "2017-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34343 (2017-05-20)|La Gaceta 34343]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34343 (2017-05-20) - Comisión de Evaluación de licitación +5|La Gaceta 34343]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 291-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170520-34343/download"
@@ -21,7 +21,7 @@ huella: "9c7bb214d2e85744"
 | Tipo de acto | Acuerdo |
 | Número | 291-2017 |
 | Emisor | Secretaría de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34343 (2017-05-20)\|La Gaceta 34343]] del 2017-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34343 (2017-05-20) - Comisión de Evaluación de licitación +5\|La Gaceta 34343]] del 2017-05-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 291-2017 |
 

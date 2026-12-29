@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 331-2013"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33131
 gaceta_fecha: "2013-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23)|La Gaceta 33131]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23) - Reforma Decreto 229-2011 +10|La Gaceta 33131]]"
 paginas: "A. 15 - 20"
 sumario: "Acuerdo No. 331-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130523-33131/download"
@@ -21,7 +21,7 @@ huella: "340cc634a41488ab"
 | Tipo de acto | Acuerdo |
 | Número | 331-2013 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23)\|La Gaceta 33131]] del 2013-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23) - Reforma Decreto 229-2011 +10\|La Gaceta 33131]] del 2013-05-23 |
 | Páginas | A. 15 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 331-2013. |
 

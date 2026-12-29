@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 100-C-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34715
 gaceta_fecha: "2018-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34715 (2018-08-10)|La Gaceta 34715]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34715 (2018-08-10) - Cancelaciones en el Cuerpo de Bomberos +2|La Gaceta 34715]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos. 97-2018 y 100-C-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180810-34715/download"
@@ -21,7 +21,7 @@ huella: "ee6883cdb4131f89"
 | Tipo de acto | Acuerdo |
 | Número | 100-C-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34715 (2018-08-10)\|La Gaceta 34715]] del 2018-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34715 (2018-08-10) - Cancelaciones en el Cuerpo de Bomberos +2\|La Gaceta 34715]] del 2018-08-10 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 97-2018 y 100-C-2018. |
 

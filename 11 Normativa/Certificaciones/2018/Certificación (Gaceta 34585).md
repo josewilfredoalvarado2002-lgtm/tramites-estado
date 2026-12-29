@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34585
 gaceta_fecha: "2018-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34585 (2018-03-06)|La Gaceta 34585]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34585 (2018-03-06) - Revalidación del Pasaporte Corriente +3|La Gaceta 34585]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180306-34585/download"
@@ -21,7 +21,7 @@ huella: "2e3d3bb00013a297"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34585 (2018-03-06)\|La Gaceta 34585]] del 2018-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34585 (2018-03-06) - Revalidación del Pasaporte Corriente +3\|La Gaceta 34585]] del 2018-03-06 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

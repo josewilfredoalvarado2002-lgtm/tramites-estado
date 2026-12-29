@@ -6,7 +6,7 @@ titulo: "DECRETO No. 105-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36728
 gaceta_fecha: "2024-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36728 (2024-12-31)|La Gaceta 36728]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36728 (2024-12-31) - Reforma Decreto 42-2022, Amnistía Migratoria +1|La Gaceta 36728]]"
 paginas: "A. 1 - 16"
 sumario: "Decretos Nos. 105-2024, 106-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241231-36728/download"
@@ -21,7 +21,7 @@ huella: "0d487afd9b7e2971"
 | Tipo de acto | Decreto |
 | Número | 105-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36728 (2024-12-31)\|La Gaceta 36728]] del 2024-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36728 (2024-12-31) - Reforma Decreto 42-2022, Amnistía Migratoria +1\|La Gaceta 36728]] del 2024-12-31 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decretos Nos. 105-2024, 106-2024 |
 

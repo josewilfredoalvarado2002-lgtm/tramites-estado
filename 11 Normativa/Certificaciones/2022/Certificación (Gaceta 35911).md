@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35911
 gaceta_fecha: "2022-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35911 (2022-04-30)|La Gaceta 35911]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35911 (2022-04-30) - Reforma Protocolo de Pepino de Mar +5|La Gaceta 35911]]"
 paginas: "A. 34 - 40"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220430-35911/download"
@@ -21,7 +21,7 @@ huella: "9e65e94022373bc0"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35911 (2022-04-30)\|La Gaceta 35911]] del 2022-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35911 (2022-04-30) - Reforma Protocolo de Pepino de Mar +5\|La Gaceta 35911]] del 2022-04-30 |
 | Páginas | A. 34 - 40 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

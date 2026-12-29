@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 4195-SE-2023"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36555
 gaceta_fecha: "2024-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36555 (2024-06-08)|La Gaceta 36555]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36555 (2024-06-08) - Plan de Manejo, Reserva Guanaja No. 3 +2|La Gaceta 36555]]"
 paginas: "A. 14 - 20"
 sumario: "Acuerdo No. 4195-SE-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240608-36555/download"
@@ -21,7 +21,7 @@ huella: "61aa7cdecba81306"
 | Tipo de acto | Acuerdo |
 | Número | 4195-SE-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36555 (2024-06-08)\|La Gaceta 36555]] del 2024-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36555 (2024-06-08) - Plan de Manejo, Reserva Guanaja No. 3 +2\|La Gaceta 36555]] del 2024-06-08 |
 | Páginas | A. 14 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 4195-SE-2023 |
 

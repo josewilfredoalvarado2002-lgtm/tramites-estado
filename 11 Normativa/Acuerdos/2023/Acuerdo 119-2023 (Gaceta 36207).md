@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 119-2023"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36207
 gaceta_fecha: "2023-04-19"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36207 (2023-04-19)|La Gaceta 36207]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36207 (2023-04-19) - Préstamo BID +3|La Gaceta 36207]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdos Números 014-2023, 119-2023 Acuerdos Ejecutivos Números 523-2022, 524-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230419-36207/download"
@@ -21,7 +21,7 @@ huella: "41b3c98763c505cc"
 | Tipo de acto | Acuerdo |
 | Número | 119-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36207 (2023-04-19)\|La Gaceta 36207]] del 2023-04-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36207 (2023-04-19) - Préstamo BID +3\|La Gaceta 36207]] del 2023-04-19 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Números 014-2023, 119-2023 Acuerdos Ejecutivos Números 523-2022, 524-2022 |
 

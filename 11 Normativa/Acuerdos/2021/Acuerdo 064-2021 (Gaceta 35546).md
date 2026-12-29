@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 064-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35546
 gaceta_fecha: "2021-03-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35546 (2021-03-17)|La Gaceta 35546]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35546 (2021-03-17) - Interpretación Ley General del Ambiente +2|La Gaceta 35546]]"
 paginas: "A. 3"
 sumario: "Acuerdo Ministerial No. 064-2021, 065-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210317-35546/download"
@@ -21,7 +21,7 @@ huella: "2b86b074c27101fb"
 | Tipo de acto | Acuerdo |
 | Número | 064-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35546 (2021-03-17)\|La Gaceta 35546]] del 2021-03-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35546 (2021-03-17) - Interpretación Ley General del Ambiente +2\|La Gaceta 35546]] del 2021-03-17 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 064-2021, 065-2021 |
 

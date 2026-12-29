@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-009-2011"
 emisor: "No consta en la fuente"
 gaceta_numero: 32613
 gaceta_fecha: "2011-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32613 (2011-09-06)|La Gaceta 32613]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32613 (2011-09-06) - Manual asignación de áreas forestales +1|La Gaceta 32613]]"
 paginas: "A. 2 - 20"
 sumario: "Acuerdo Número 009-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110906-32613/download"
@@ -21,7 +21,7 @@ huella: "45b336055cf08801"
 | Tipo de acto | Acuerdo |
 | Número | 009-2011 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32613 (2011-09-06)\|La Gaceta 32613]] del 2011-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32613 (2011-09-06) - Manual asignación de áreas forestales +1\|La Gaceta 32613]] del 2011-09-06 |
 | Páginas | A. 2 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Número 009-2011. |
 

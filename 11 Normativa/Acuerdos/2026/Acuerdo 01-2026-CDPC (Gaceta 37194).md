@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-2026-CDPC"
 emisor: "Comisión para la Defensa y Promoción de la Competencia CDPC"
 gaceta_numero: 37194
 gaceta_fecha: "2026-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37194 (2026-07-15)|La Gaceta 37194]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37194 (2026-07-15) - Reglamento de Posgrados y Diplomados +3|La Gaceta 37194]]"
 paginas: "A. 26 - 36"
 sumario: "Acuerdo No. 01-2026-CDPC"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260715-37194/download"
@@ -21,7 +21,7 @@ huella: "dc7df27842aa1053"
 | Tipo de acto | Acuerdo |
 | Número | 01-2026-CDPC |
 | Emisor | Comisión para la Defensa y Promoción de la Competencia CDPC |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37194 (2026-07-15)\|La Gaceta 37194]] del 2026-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37194 (2026-07-15) - Reglamento de Posgrados y Diplomados +3\|La Gaceta 37194]] del 2026-07-15 |
 | Páginas | A. 26 - 36 |
 | Según el sumario de La Gaceta | Acuerdo No. 01-2026-CDPC |
 

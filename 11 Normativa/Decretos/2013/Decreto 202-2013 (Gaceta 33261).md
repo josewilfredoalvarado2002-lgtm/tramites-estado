@@ -6,7 +6,7 @@ titulo: "DECRETO No. 202-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33261
 gaceta_fecha: "2013-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33261 (2013-10-25)|La Gaceta 33261]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33261 (2013-10-25) - Reglamento Decreto 78-2012 +2|La Gaceta 33261]]"
 paginas: "A. 13 - 36"
 sumario: "PODER LEGISLATIVO201-2013 Decreta: Aprobar en todas y cada una de las partes el Convenio Financiero No. 5294-HN, suscrito el 26 de agosto de2013, entre el Banco Mundial (BM) en su condición de Prestamista y el Gobierno de la República de Honduras.202-2013 Decreta: Aprobar en todas y cada una de las partes el Contrato de Préstamo No. 2937/BL-HO, suscrito el 22 de agosto de 2013, entre el Banco Interamericano de Desarrollo (BID) en su condición de Prestamista y el Gobierno de la República de Honduras.SECRETARÍA DE FINANZAS: Acuerdos Nos.: 448-2013.TRIBUNAL SUPREMO ELECTORAL: Acuerda: Aprobar el REGLAMENTO DEL SISTEMA INTEGRADO DE ESCRUTINIO Y DIVULGACIÓN ELECTORAL (SIEDE) PARA LAS ELECCIONES GENERALES 2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131025-33261/download"
@@ -21,7 +21,7 @@ huella: "6cce50243b53aecc"
 | Tipo de acto | Decreto |
 | Número | 202-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33261 (2013-10-25)\|La Gaceta 33261]] del 2013-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33261 (2013-10-25) - Reglamento Decreto 78-2012 +2\|La Gaceta 33261]] del 2013-10-25 |
 | Páginas | A. 13 - 36 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO201-2013 Decreta: Aprobar en todas y cada una de las partes el Convenio Financiero No. 5294-HN, suscrito el 26 de agosto de2013, entre el Banco Mundial (BM) en su condición de Prestamista y el Gobierno de la República de Honduras.202-2013 Decreta: Aprobar en todas y cada una de las partes el Contrato de Préstamo No. 2937/BL-HO, suscrito el 22 de agosto de 2013, entre el Banco Interamericano de Desarrollo (BID) en su condición de Prestamista y el Gobierno de la República de Honduras.SECRETARÍA DE FINANZAS: Acuerdos Nos.: 448-2013.TRIBUNAL SUPREMO ELECTORAL: Acuerda: Aprobar el REGLAMENTO DEL SISTEMA INTEGRADO DE ESCRUTINIO Y DIVULGACIÓN ELECTORAL (SIEDE) PARA LAS ELECCIONES GENERALES 2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DEI-SG-069-2014"
 emisor: "Dirección Ejecutiva de Ingresos"
 gaceta_numero: 33421
 gaceta_fecha: "2014-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33421 (2014-05-08)|La Gaceta 33421]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33421 (2014-05-08) - Nombramiento de Secretaria General +1|La Gaceta 33421]]"
 paginas: "A. 2 - 4"
 sumario: "DIRECCIÓN EJECUTIVA DE INGRESOSDEI-SG-069-2014 Acuerda: Habilitar días y horas inhábiles, durante el período comprendido del 2 de abril de 2014 hasta el 31 de diciembre del mismo año."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140508-33421/download"
@@ -21,7 +21,7 @@ huella: "12875909d0d3e247"
 | Tipo de acto | Acuerdo |
 | Número | DEI-SG-069-2014 |
 | Emisor | Dirección Ejecutiva de Ingresos |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33421 (2014-05-08)\|La Gaceta 33421]] del 2014-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33421 (2014-05-08) - Nombramiento de Secretaria General +1\|La Gaceta 33421]] del 2014-05-08 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | DIRECCIÓN EJECUTIVA DE INGRESOSDEI-SG-069-2014 Acuerda: Habilitar días y horas inhábiles, durante el período comprendido del 2 de abril de 2014 hasta el 31 de diciembre del mismo año. |
 

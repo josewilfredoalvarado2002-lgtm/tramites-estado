@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34751
 gaceta_fecha: "2018-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34751 (2018-09-22)|La Gaceta 34751]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34751 (2018-09-22) - Personalidad agua San Bartolo|La Gaceta 34751]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180922-34751/download"
@@ -21,7 +21,7 @@ huella: "aec398b976d8b0c2"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34751 (2018-09-22)\|La Gaceta 34751]] del 2018-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34751 (2018-09-22) - Personalidad agua San Bartolo\|La Gaceta 34751]] del 2018-09-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

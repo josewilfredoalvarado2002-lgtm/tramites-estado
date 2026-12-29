@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2350-SE-2015"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33923
 gaceta_fecha: "2016-01-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33923 (2016-01-02)|La Gaceta 33923]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33923 (2016-01-02) - Plazos de ejecución presupuestaria 2015 +2|La Gaceta 33923]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160102-33923/download"
@@ -21,7 +21,7 @@ huella: "09f43ad17e6c18f4"
 | Tipo de acto | Acuerdo |
 | Número | 2350-SE-2015 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33923 (2016-01-02)\|La Gaceta 33923]] del 2016-01-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33923 (2016-01-02) - Plazos de ejecución presupuestaria 2015 +2\|La Gaceta 33923]] del 2016-01-02 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

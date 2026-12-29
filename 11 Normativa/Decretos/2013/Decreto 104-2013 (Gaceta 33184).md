@@ -6,7 +6,7 @@ titulo: "DECRETO No. 104-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33184
 gaceta_fecha: "2013-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33184 (2013-07-24)|La Gaceta 33184]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33184 (2013-07-24) - Contrato comercial Salud-VAMED 21-2012 +3|La Gaceta 33184]]"
 paginas: "A. 18 - 39"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130724-33184/download"
@@ -21,7 +21,7 @@ huella: "21caaa6282a996c5"
 | Tipo de acto | Decreto |
 | Número | 104-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33184 (2013-07-24)\|La Gaceta 33184]] del 2013-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33184 (2013-07-24) - Contrato comercial Salud-VAMED 21-2012 +3\|La Gaceta 33184]] del 2013-07-24 |
 | Páginas | A. 18 - 39 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

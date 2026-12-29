@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 122-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 37029
 gaceta_fecha: "2025-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37029 (2025-12-27)|La Gaceta 37029]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37029 (2025-12-27) - Pesquería del caracol rosado 2026 +4|La Gaceta 37029]]"
 paginas: "A. 18 - 20"
 sumario: "Acuerdos Ministeriales Nos. 117-2025, 121-2025, 122-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251227-37029/download"
@@ -21,7 +21,7 @@ huella: "e11c1d11a7e0868c"
 | Tipo de acto | Acuerdo |
 | Número | 122-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37029 (2025-12-27)\|La Gaceta 37029]] del 2025-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37029 (2025-12-27) - Pesquería del caracol rosado 2026 +4\|La Gaceta 37029]] del 2025-12-27 |
 | Páginas | A. 18 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 117-2025, 121-2025, 122-2025 |
 

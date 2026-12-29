@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 284"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32717
 gaceta_fecha: "2012-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32717 (2012-01-10)|La Gaceta 32717]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32717 (2012-01-10) - Dispensas de edictos matrimoniales (9)|La Gaceta 32717]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 277, 278, 279, 280, 281, 282, 283, 284 y 285."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210110-32716/download"
@@ -21,7 +21,7 @@ huella: "b14138b6362ff6ff"
 | Tipo de acto | Acuerdo |
 | Número | 284 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32717 (2012-01-10)\|La Gaceta 32717]] del 2012-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32717 (2012-01-10) - Dispensas de edictos matrimoniales (9)\|La Gaceta 32717]] del 2012-01-10 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 277, 278, 279, 280, 281, 282, 283, 284 y 285. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS-646-2022"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 36104
 gaceta_fecha: "2022-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36104 (2022-12-16)|La Gaceta 36104]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36104 (2022-12-16) - Supervisión de Direcciones de Trabajo +44|La Gaceta 36104]]"
 paginas: "A. 30"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221216-36104/download"
@@ -21,7 +21,7 @@ huella: "4f0ac4c3a5fceb12"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-646-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36104 (2022-12-16)\|La Gaceta 36104]] del 2022-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36104 (2022-12-16) - Supervisión de Direcciones de Trabajo +44\|La Gaceta 36104]] del 2022-12-16 |
 | Páginas | A. 30 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

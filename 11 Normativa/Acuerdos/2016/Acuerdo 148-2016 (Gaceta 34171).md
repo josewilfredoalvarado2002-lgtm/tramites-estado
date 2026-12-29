@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 148-2016"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34171
 gaceta_fecha: "2016-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34171 (2016-10-27)|La Gaceta 34171]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34171 (2016-10-27) - Reglamento de Visitas Penitenciarias +2|La Gaceta 34171]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Números 148-2016, 149-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161027-34171/download"
@@ -21,7 +21,7 @@ huella: "600774ef7dad6d04"
 | Tipo de acto | Acuerdo |
 | Número | 148-2016 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34171 (2016-10-27)\|La Gaceta 34171]] del 2016-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34171 (2016-10-27) - Reglamento de Visitas Penitenciarias +2\|La Gaceta 34171]] del 2016-10-27 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Números 148-2016, 149-2016 |
 

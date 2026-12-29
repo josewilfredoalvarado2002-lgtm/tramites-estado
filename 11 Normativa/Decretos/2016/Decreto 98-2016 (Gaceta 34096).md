@@ -6,7 +6,7 @@ titulo: "DECRETO No. 98-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34096
 gaceta_fecha: "2016-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34096 (2016-07-27)|La Gaceta 34096]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34096 (2016-07-27) - Reforma Ley Alianza Público-Privada +4|La Gaceta 34096]]"
 paginas: "A. 5 - 6"
 sumario: "Decreto No. 98-2016, 70-2016, 13-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160727-34096/download"
@@ -21,7 +21,7 @@ huella: "65b347307aa3e054"
 | Tipo de acto | Decreto |
 | Número | 98-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34096 (2016-07-27)\|La Gaceta 34096]] del 2016-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34096 (2016-07-27) - Reforma Ley Alianza Público-Privada +4\|La Gaceta 34096]] del 2016-07-27 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 98-2016, 70-2016, 13-2016 |
 

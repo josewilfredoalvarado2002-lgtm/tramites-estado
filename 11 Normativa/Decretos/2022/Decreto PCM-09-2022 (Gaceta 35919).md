@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-09-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35919
 gaceta_fecha: "2022-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35919 (2022-05-10)|La Gaceta 35919]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35919 (2022-05-10) - Reglamento Especial Elecciones Municipales +13|La Gaceta 35919]]"
 paginas: "A. 21 - 40"
 sumario: "Decreto Ejecutivo número PCM-09-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220510-35919/download"
@@ -21,7 +21,7 @@ huella: "7a099dc0f40064aa"
 | Tipo de acto | Decreto |
 | Número | PCM-09-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35919 (2022-05-10)\|La Gaceta 35919]] del 2022-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35919 (2022-05-10) - Reglamento Especial Elecciones Municipales +13\|La Gaceta 35919]] del 2022-05-10 |
 | Páginas | A. 21 - 40 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-09-2022 |
 

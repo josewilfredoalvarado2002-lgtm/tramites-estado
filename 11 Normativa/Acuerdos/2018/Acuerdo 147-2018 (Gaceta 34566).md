@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 147-2018"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34566
 gaceta_fecha: "2018-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34566 (2018-02-12)|La Gaceta 34566]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34566 (2018-02-12) - Traspaso de inmueble El Zarzal|La Gaceta 34566]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo número 147-2018Acuerdo número: 703"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180212-34566/download"
@@ -21,7 +21,7 @@ huella: "3203ef469754e37c"
 | Tipo de acto | Acuerdo |
 | Número | 147-2018 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34566 (2018-02-12)\|La Gaceta 34566]] del 2018-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34566 (2018-02-12) - Traspaso de inmueble El Zarzal\|La Gaceta 34566]] del 2018-02-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 147-2018Acuerdo número: 703 |
 

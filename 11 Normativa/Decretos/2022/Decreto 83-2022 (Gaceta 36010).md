@@ -6,7 +6,7 @@ titulo: "DECRETO No. 83-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36010
 gaceta_fecha: "2022-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36010 (2022-08-24)|La Gaceta 36010]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36010 (2022-08-24) - Convenio de Crédito BCH-Finanzas|La Gaceta 36010]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 83-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220824-36010/download"
@@ -21,7 +21,7 @@ huella: "d4b07c7767bc086d"
 | Tipo de acto | Decreto |
 | Número | 83-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36010 (2022-08-24)\|La Gaceta 36010]] del 2022-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36010 (2022-08-24) - Convenio de Crédito BCH-Finanzas\|La Gaceta 36010]] del 2022-08-24 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 83-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 104-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35112
 gaceta_fecha: "2019-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30)|La Gaceta 35112]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30) - Reforma Reglamento de Bonos RBCP-2016 +7|La Gaceta 35112]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial número 104-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191130-35112/download"
@@ -21,7 +21,7 @@ huella: "960e27e3566d4c95"
 | Tipo de acto | Acuerdo |
 | Número | 104-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30)\|La Gaceta 35112]] del 2019-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35112 (2019-11-30) - Reforma Reglamento de Bonos RBCP-2016 +7\|La Gaceta 35112]] del 2019-11-30 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 104-2019 |
 

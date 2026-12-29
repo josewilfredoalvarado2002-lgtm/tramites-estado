@@ -6,7 +6,7 @@ titulo: "ACUERDO SAG. No. 072-2022"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 35911
 gaceta_fecha: "2022-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35911 (2022-04-30)|La Gaceta 35911]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35911 (2022-04-30) - Reforma Protocolo de Pepino de Mar +5|La Gaceta 35911]]"
 paginas: "A. 6 - 9"
 sumario: "Acuerdo No. 071-2022 Acuerdos Nos. SAG-072-2022, 102-2022, 106-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220430-35911/download"
@@ -21,7 +21,7 @@ huella: "4cb051d4ee245d52"
 | Tipo de acto | Acuerdo |
 | Número | 072-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35911 (2022-04-30)\|La Gaceta 35911]] del 2022-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35911 (2022-04-30) - Reforma Protocolo de Pepino de Mar +5\|La Gaceta 35911]] del 2022-04-30 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 071-2022 Acuerdos Nos. SAG-072-2022, 102-2022, 106-2022 |
 

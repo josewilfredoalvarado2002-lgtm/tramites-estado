@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 606-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35116
 gaceta_fecha: "2019-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05)|La Gaceta 35116]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05) - Reforma Ley del FONAC +49|La Gaceta 35116]]"
 paginas: "A. 28"
 sumario: "Acuerdo número: 606-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191205-35116/download"
@@ -21,7 +21,7 @@ huella: "d890747e279d1365"
 | Tipo de acto | Acuerdo |
 | Número | 606-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05)\|La Gaceta 35116]] del 2019-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05) - Reforma Ley del FONAC +49\|La Gaceta 35116]] del 2019-12-05 |
 | Páginas | A. 28 |
 | Según el sumario de La Gaceta | Acuerdo número: 606-2019 |
 

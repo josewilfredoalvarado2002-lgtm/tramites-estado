@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 01036"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34786
 gaceta_fecha: "2018-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34786 (2018-11-05)|La Gaceta 34786]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34786 (2018-11-05) - Bancos de materiales, San Nicolás-Atima|La Gaceta 34786]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 01036"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181105-34786/download"
@@ -21,7 +21,7 @@ huella: "aaec100dd5934c43"
 | Tipo de acto | Acuerdo |
 | Número | 01036 |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34786 (2018-11-05)\|La Gaceta 34786]] del 2018-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34786 (2018-11-05) - Bancos de materiales, San Nicolás-Atima\|La Gaceta 34786]] del 2018-11-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 01036 |
 

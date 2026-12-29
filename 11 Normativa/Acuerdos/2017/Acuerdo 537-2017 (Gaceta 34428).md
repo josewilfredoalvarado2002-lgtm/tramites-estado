@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 537-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34428
 gaceta_fecha: "2017-08-28"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34428 (2017-08-28)|La Gaceta 34428]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34428 (2017-08-28) - Normas para el Cierre Contable 2017 +1|La Gaceta 34428]]"
 paginas: "A. 3 - 12"
 sumario: "Acuerdo No. 242-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 537-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170828-34428/download"
@@ -21,7 +21,7 @@ huella: "1258d708f993cb5a"
 | Tipo de acto | Acuerdo |
 | Número | 537-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34428 (2017-08-28)\|La Gaceta 34428]] del 2017-08-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34428 (2017-08-28) - Normas para el Cierre Contable 2017 +1\|La Gaceta 34428]] del 2017-08-28 |
 | Páginas | A. 3 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 242-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 537-2017 |
 

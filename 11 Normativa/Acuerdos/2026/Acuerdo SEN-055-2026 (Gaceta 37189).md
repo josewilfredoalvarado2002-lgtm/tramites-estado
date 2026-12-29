@@ -6,7 +6,7 @@ titulo: "ACUERDO No SEN-055-2026"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 37189
 gaceta_fecha: "2026-07-09"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37189 (2026-07-09)|La Gaceta 37189]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37189 (2026-07-09) - Reforma Ley contra la Trata de Personas +18|La Gaceta 37189]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdos Nos. SEN-009-2026, SEN-010-2026, SEN-012-2026, SEN-014-2026, SEN-15-2026, SEN-30-2026, SEN-035-2026, SEN-036-2026, SEN-054-2026, SEN-055-2026, SEN-064-2026, SEN-065-2026, SEN-066-2026, SEN-068-2026."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260709-37189/download"
@@ -21,7 +21,7 @@ huella: "e24f1fb4f8da5a84"
 | Tipo de acto | Acuerdo |
 | Número | SEN-055-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37189 (2026-07-09)\|La Gaceta 37189]] del 2026-07-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37189 (2026-07-09) - Reforma Ley contra la Trata de Personas +18\|La Gaceta 37189]] del 2026-07-09 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SEN-009-2026, SEN-010-2026, SEN-012-2026, SEN-014-2026, SEN-15-2026, SEN-30-2026, SEN-035-2026, SEN-036-2026, SEN-054-2026, SEN-055-2026, SEN-064-2026, SEN-065-2026, SEN-066-2026, SEN-068-2026. |
 

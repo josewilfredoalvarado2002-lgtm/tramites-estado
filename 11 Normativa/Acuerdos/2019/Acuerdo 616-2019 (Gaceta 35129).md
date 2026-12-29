@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 616-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35129
 gaceta_fecha: "2019-12-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35129 (2019-12-20)|La Gaceta 35129]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35129 (2019-12-20) - Ley de la Palma Aceitera +6|La Gaceta 35129]]"
 paginas: "A. 23 - 24"
 sumario: "Acuerdo Ejecutivo número: 616-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191220-35129/download"
@@ -21,7 +21,7 @@ huella: "5ae8c6a23b340d3d"
 | Tipo de acto | Acuerdo |
 | Número | 616-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35129 (2019-12-20)\|La Gaceta 35129]] del 2019-12-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35129 (2019-12-20) - Ley de la Palma Aceitera +6\|La Gaceta 35129]] del 2019-12-20 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número: 616-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 077A-SRH-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33414
 gaceta_fecha: "2014-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33414 (2014-04-29)|La Gaceta 33414]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33414 (2014-04-29) - Estudio Económico 2014 de Relaciones|La Gaceta 33414]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140429-33414/download"
@@ -21,7 +21,7 @@ huella: "0b8bc2e7f6d430fb"
 | Tipo de acto | Acuerdo |
 | Número | 077A-SRH-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33414 (2014-04-29)\|La Gaceta 33414]] del 2014-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33414 (2014-04-29) - Estudio Económico 2014 de Relaciones\|La Gaceta 33414]] del 2014-04-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

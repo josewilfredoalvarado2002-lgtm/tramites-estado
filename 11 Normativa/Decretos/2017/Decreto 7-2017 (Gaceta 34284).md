@@ -6,7 +6,7 @@ titulo: "DECRETO No. 7-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34284
 gaceta_fecha: "2017-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08)|La Gaceta 34284]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08) - Reforma Ley del Impuesto sobre Ventas +18|La Gaceta 34284]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 7-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170308-34284/download"
@@ -21,7 +21,7 @@ huella: "0a61bfa73930c8dd"
 | Tipo de acto | Decreto |
 | Número | 7-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08)\|La Gaceta 34284]] del 2017-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34284 (2017-03-08) - Reforma Ley del Impuesto sobre Ventas +18\|La Gaceta 34284]] del 2017-03-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 7-2017 |
 

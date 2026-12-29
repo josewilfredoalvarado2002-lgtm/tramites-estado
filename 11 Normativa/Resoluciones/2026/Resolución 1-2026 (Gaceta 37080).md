@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 1-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37080
 gaceta_fecha: "2026-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37080 (2026-02-26)|La Gaceta 37080]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37080 (2026-02-26) - Código de Vestimenta del Congreso Nacional +1|La Gaceta 37080]]"
 paginas: "A. 4 - 8"
 sumario: "Resolución No. 1-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260226-37080/download"
@@ -21,7 +21,7 @@ huella: "bf70acca95a66eec"
 | Tipo de acto | Resolución |
 | Número | 1-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37080 (2026-02-26)\|La Gaceta 37080]] del 2026-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37080 (2026-02-26) - Código de Vestimenta del Congreso Nacional +1\|La Gaceta 37080]] del 2026-02-26 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 1-2026 |
 

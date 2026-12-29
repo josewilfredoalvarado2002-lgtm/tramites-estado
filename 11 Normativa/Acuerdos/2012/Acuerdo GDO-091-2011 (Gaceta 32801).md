@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-091-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32801
 gaceta_fecha: "2012-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32801 (2012-04-21)|La Gaceta 32801]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32801 (2012-04-21) - Dispensas de edictos matrimoniales +4|La Gaceta 32801]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: GDO-088-2011, GDO090-2011, GDO-091-2011 y GDO-092- 2011.Acuerdo Ministerial No. 593-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120421-32801/download"
@@ -21,7 +21,7 @@ huella: "519cf00922004a7a"
 | Tipo de acto | Acuerdo |
 | Número | GDO-091-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32801 (2012-04-21)\|La Gaceta 32801]] del 2012-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32801 (2012-04-21) - Dispensas de edictos matrimoniales +4\|La Gaceta 32801]] del 2012-04-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-088-2011, GDO090-2011, GDO-091-2011 y GDO-092- 2011.Acuerdo Ministerial No. 593-2012. |
 

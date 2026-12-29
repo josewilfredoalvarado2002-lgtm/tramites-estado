@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO NÚMERO 155-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37122
 gaceta_fecha: "2026-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37122 (2026-04-21)|La Gaceta 37122]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37122 (2026-04-21) - Impuesto de Producción y Consumo 4.98%|La Gaceta 37122]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Acuerdo Número 155-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260421-37122/download"
@@ -21,7 +21,7 @@ huella: "81eb0e01c6a11d7f"
 | Tipo de acto | Acuerdo |
 | Número | 155-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37122 (2026-04-21)\|La Gaceta 37122]] del 2026-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37122 (2026-04-21) - Impuesto de Producción y Consumo 4.98%\|La Gaceta 37122]] del 2026-04-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo Número 155-2026 |
 

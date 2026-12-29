@@ -6,7 +6,7 @@ titulo: "DECRETO No. 79-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35993
 gaceta_fecha: "2022-08-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35993 (2022-08-04)|La Gaceta 35993]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35993 (2022-08-04) - Reforma Amnistía Migratoria +1|La Gaceta 35993]]"
 paginas: "A. 16 - 20"
 sumario: "Decreto No. 79-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220804-35993/download"
@@ -21,7 +21,7 @@ huella: "2f332a4179629b3a"
 | Tipo de acto | Decreto |
 | Número | 79-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35993 (2022-08-04)\|La Gaceta 35993]] del 2022-08-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35993 (2022-08-04) - Reforma Amnistía Migratoria +1\|La Gaceta 35993]] del 2022-08-04 |
 | Páginas | A. 16 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 79-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS-649-2022"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRABAJO Y SEGURIDAD SOCIAL"
 gaceta_numero: 36364
 gaceta_fecha: "2023-10-23"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36364 (2023-10-23)|La Gaceta 36364]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36364 (2023-10-23) - Servicio Integral de Empleo|La Gaceta 36364]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. SETRASS-649-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231023-36364/download"
@@ -21,7 +21,7 @@ huella: "b7e5ea4d2faff4c9"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-649-2022 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRABAJO Y SEGURIDAD SOCIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36364 (2023-10-23)\|La Gaceta 36364]] del 2023-10-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36364 (2023-10-23) - Servicio Integral de Empleo\|La Gaceta 36364]] del 2023-10-23 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. SETRASS-649-2022 |
 

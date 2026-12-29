@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 318-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 34051
 gaceta_fecha: "2016-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34051 (2016-06-04)|La Gaceta 34051]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34051 (2016-06-04) - Nombramientos +2|La Gaceta 34051]]"
 paginas: "A. 2"
 sumario: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 317-2014, 318-2014 Resolución No. 578-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160604-34051/download"
@@ -21,7 +21,7 @@ huella: "2db5de6c2c45a255"
 | Tipo de acto | Acuerdo |
 | Número | 318-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34051 (2016-06-04)\|La Gaceta 34051]] del 2016-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34051 (2016-06-04) - Nombramientos +2\|La Gaceta 34051]] del 2016-06-04 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 317-2014, 318-2014 Resolución No. 578-2016 |
 

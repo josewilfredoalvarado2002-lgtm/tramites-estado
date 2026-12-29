@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 026-2018"
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 34862
 gaceta_fecha: "2019-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34862 (2019-02-04)|La Gaceta 34862]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34862 (2019-02-04) - Licitación privada de la Industria Militar +2|La Gaceta 34862]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo S.D.N. No. 026-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190204-34862/download"
@@ -21,7 +21,7 @@ huella: "8ecb324041b61ee8"
 | Tipo de acto | Acuerdo |
 | Número | 026-2018 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34862 (2019-02-04)\|La Gaceta 34862]] del 2019-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34862 (2019-02-04) - Licitación privada de la Industria Militar +2\|La Gaceta 34862]] del 2019-02-04 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 026-2018 |
 

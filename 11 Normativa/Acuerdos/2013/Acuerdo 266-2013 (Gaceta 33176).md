@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 266/2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33176
 gaceta_fecha: "2013-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33176 (2013-07-15)|La Gaceta 33176]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33176 (2013-07-15) - Contrato de administración de inmueble|La Gaceta 33176]]"
 paginas: "A. 1 - 4"
 sumario: "SECRETARÍA DE FINANZAS266/2013 Acuerda: Autorizar a la Abogada ETHEL SUYAPA DERAS ENAMORADO, Procuradora General de la República,para que en nombre y representación delGobierno de la República de Honduras,proceda a firmar un nuevo contrato deadministración en iguales o mejorescondiciones que los anteriores de uninmueble propiedad del Estado de Honduras conocido como PARQUE DE LASNACIONES UNIDAS DENOMINADO “EL PICACHO”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130715-33176/download"
@@ -21,7 +21,7 @@ huella: "fdc3d22398c19a11"
 | Tipo de acto | Acuerdo |
 | Número | 266/2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33176 (2013-07-15)\|La Gaceta 33176]] del 2013-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33176 (2013-07-15) - Contrato de administración de inmueble\|La Gaceta 33176]] del 2013-07-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE FINANZAS266/2013 Acuerda: Autorizar a la Abogada ETHEL SUYAPA DERAS ENAMORADO, Procuradora General de la República,para que en nombre y representación delGobierno de la República de Honduras,proceda a firmar un nuevo contrato deadministración en iguales o mejorescondiciones que los anteriores de uninmueble propiedad del Estado de Honduras conocido como PARQUE DE LASNACIONES UNIDAS DENOMINADO “EL PICACHO”. |
 

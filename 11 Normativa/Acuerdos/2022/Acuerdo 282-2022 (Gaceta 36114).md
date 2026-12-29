@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 282-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36114
 gaceta_fecha: "2022-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36114 (2022-12-28)|La Gaceta 36114]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36114 (2022-12-28) - Convenios de Rastreabilidad (3)|La Gaceta 36114]]"
 paginas: "A. 10 - 16"
 sumario: "Acuerdos Ejecutivos Números 281-2022, 282-2022, 284-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221228-36114/download"
@@ -21,7 +21,7 @@ huella: "cdde53ada81c7c62"
 | Tipo de acto | Acuerdo |
 | Número | 282-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36114 (2022-12-28)\|La Gaceta 36114]] del 2022-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36114 (2022-12-28) - Convenios de Rastreabilidad (3)\|La Gaceta 36114]] del 2022-12-28 |
 | Páginas | A. 10 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números 281-2022, 282-2022, 284-2022 |
 

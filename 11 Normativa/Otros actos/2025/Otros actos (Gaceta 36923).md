@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: INSTITUTO NACIONAL DE CONSERVACIÓN Y D
 emisor: "No consta en la fuente"
 gaceta_numero: 36923
 gaceta_fecha: "2025-08-22"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36923 (2025-08-22)|La Gaceta 36923]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36923 (2025-08-22) - Zona de Protección, Las Latas|La Gaceta 36923]]"
 paginas: "A. 1 - 12"
 sumario: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF); Acuerdos Nos. DE-DCHA-040-2025, DE-DCHA-042-2025, DE-DCHA-049-2025, DE- DCHA-051-2025, DE-DCHA-052-2025."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250822-36923/download"
@@ -21,7 +21,7 @@ huella: "e9f6aa9fdaa7c52f"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36923 (2025-08-22)\|La Gaceta 36923]] del 2025-08-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36923 (2025-08-22) - Zona de Protección, Las Latas\|La Gaceta 36923]] del 2025-08-22 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF); Acuerdos Nos. DE-DCHA-040-2025, DE-DCHA-042-2025, DE-DCHA-049-2025, DE- DCHA-051-2025, DE-DCHA-052-2025. |
 

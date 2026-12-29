@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: ECRETARÍA DE ENERGÍA, RECURSOS NATUR
 emisor: "No consta en la fuente"
 gaceta_numero: 34448
 gaceta_fecha: "2017-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34448 (2017-09-21)|La Gaceta 34448]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34448 (2017-09-21) - Reglamento de Cierre de Minas|La Gaceta 34448]]"
 paginas: "A. 1 - 24"
 sumario: "ECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo Ejecutivo Número 011-2017.; Acuerdo No. 15-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170921-34448/download"
@@ -21,7 +21,7 @@ huella: "3fa8d87c433463e1"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34448 (2017-09-21)\|La Gaceta 34448]] del 2017-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34448 (2017-09-21) - Reglamento de Cierre de Minas\|La Gaceta 34448]] del 2017-09-21 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | ECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo Ejecutivo Número 011-2017.; Acuerdo No. 15-2017. |
 

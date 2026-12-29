@@ -6,7 +6,7 @@ titulo: "DECRETO No. 30-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33081
 gaceta_fecha: "2013-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33081 (2013-03-21)|La Gaceta 33081]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33081 (2013-03-21) - Convenio de Crédito 232.583 UniCredit +3|La Gaceta 33081]]"
 paginas: "A. 1 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130321-33081/download"
@@ -21,7 +21,7 @@ huella: "57f7f0a92115d7e0"
 | Tipo de acto | Decreto |
 | Número | 30-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33081 (2013-03-21)\|La Gaceta 33081]] del 2013-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33081 (2013-03-21) - Convenio de Crédito 232.583 UniCredit +3\|La Gaceta 33081]] del 2013-03-21 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

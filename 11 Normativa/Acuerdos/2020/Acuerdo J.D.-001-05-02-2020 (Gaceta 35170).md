@@ -6,7 +6,7 @@ titulo: "ACUERDO No. J.D. 001-05-02-2020"
 emisor: "Consejo Nacional Supervisor de Cooperativas CONSUCOOP"
 gaceta_numero: 35170
 gaceta_fecha: "2020-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35170 (2020-02-08)|La Gaceta 35170]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35170 (2020-02-08) - Reforma Normas de Cartera de Cooperativas +1|La Gaceta 35170]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200208-35170/download"
@@ -21,7 +21,7 @@ huella: "eec2c44ca39c49cc"
 | Tipo de acto | Acuerdo |
 | Número | J.D.-001-05-02-2020 |
 | Emisor | Consejo Nacional Supervisor de Cooperativas CONSUCOOP |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35170 (2020-02-08)\|La Gaceta 35170]] del 2020-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35170 (2020-02-08) - Reforma Normas de Cartera de Cooperativas +1\|La Gaceta 35170]] del 2020-02-08 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

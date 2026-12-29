@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Resolución NR015 / 13.; AVANCE"
 emisor: "COMISIÓN NACIONAL DE TELECOMUNICACIONES"
 gaceta_numero: 33223
 gaceta_fecha: "2013-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33223 (2013-09-07)|La Gaceta 33223]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33223 (2013-09-07) - Tasa por permisos de radio comunitaria|La Gaceta 33223]]"
 paginas: "A. 1 - 4"
 sumario: "Resolución NR015 / 13.; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130907-33223/download"
@@ -21,7 +21,7 @@ huella: "1465604f9577bb1b"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMISIÓN NACIONAL DE TELECOMUNICACIONES |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33223 (2013-09-07)\|La Gaceta 33223]] del 2013-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33223 (2013-09-07) - Tasa por permisos de radio comunitaria\|La Gaceta 33223]] del 2013-09-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Resolución NR015 / 13.; AVANCE |
 

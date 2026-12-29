@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34000
 gaceta_fecha: "2016-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34000 (2016-04-05)|La Gaceta 34000]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34000 (2016-04-05) - Ley de Protección y Bienestar Animal +2|La Gaceta 34000]]"
 paginas: "A. 22"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160405-34000/download"
@@ -21,7 +21,7 @@ huella: "113fc8468f972012"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34000 (2016-04-05)\|La Gaceta 34000]] del 2016-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34000 (2016-04-05) - Ley de Protección y Bienestar Animal +2\|La Gaceta 34000]] del 2016-04-05 |
 | Páginas | A. 22 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

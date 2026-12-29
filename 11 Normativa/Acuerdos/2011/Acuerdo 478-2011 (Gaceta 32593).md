@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 478-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32593
 gaceta_fecha: "2011-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32593 (2011-08-13)|La Gaceta 32593]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32593 (2011-08-13) - Contrato supervisión CA-5 Norte, Comayagua +1|La Gaceta 32593]]"
 paginas: "A. 7 - 64"
 sumario: "Acuerdo Ministerial Número 478-2011.Tratado de Libre Comercio entre República Dominicana, Centroamérica y los Estados Unidos."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110813-32593/download"
@@ -21,7 +21,7 @@ huella: "28702e19d1cc4b37"
 | Tipo de acto | Acuerdo |
 | Número | 478-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32593 (2011-08-13)\|La Gaceta 32593]] del 2011-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32593 (2011-08-13) - Contrato supervisión CA-5 Norte, Comayagua +1\|La Gaceta 32593]] del 2011-08-13 |
 | Páginas | A. 7 - 64 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial Número 478-2011.Tratado de Libre Comercio entre República Dominicana, Centroamérica y los Estados Unidos. |
 

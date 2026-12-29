@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 054-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35534
 gaceta_fecha: "2021-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35534 (2021-03-04)|La Gaceta 35534]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35534 (2021-03-04) - Reglamento Interno de Desarrollo Económico|La Gaceta 35534]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo Ministerial No. 054-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210304-35534/download"
@@ -21,7 +21,7 @@ huella: "8673827620329eec"
 | Tipo de acto | Acuerdo |
 | Número | 054-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35534 (2021-03-04)\|La Gaceta 35534]] del 2021-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35534 (2021-03-04) - Reglamento Interno de Desarrollo Económico\|La Gaceta 35534]] del 2021-03-04 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 054-2021 |
 

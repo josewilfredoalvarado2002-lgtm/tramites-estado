@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-007-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34295
 gaceta_fecha: "2017-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34295 (2017-03-21)|La Gaceta 34295]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34295 (2017-03-21) - Reforma Decreto PCM-083-2016, aduanas|La Gaceta 34295]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-007-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170321-34295/download"
@@ -21,7 +21,7 @@ huella: "e985ddc881f8fb61"
 | Tipo de acto | Decreto |
 | Número | PCM-007-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34295 (2017-03-21)\|La Gaceta 34295]] del 2017-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34295 (2017-03-21) - Reforma Decreto PCM-083-2016, aduanas\|La Gaceta 34295]] del 2017-03-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-007-2017 |
 

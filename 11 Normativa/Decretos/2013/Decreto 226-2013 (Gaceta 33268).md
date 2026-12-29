@@ -6,7 +6,7 @@ titulo: "DECRETO No. 226-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33268
 gaceta_fecha: "2013-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33268 (2013-11-02)|La Gaceta 33268]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33268 (2013-11-02) - Contrato supervisión CA11, Copán|La Gaceta 33268]]"
 paginas: "A. 1 - 8"
 sumario: "PODER LEGISLATIVO226-2013 Decreta: Aprobar en todas y cada una de sus partesLA MODIFICACIÓN No. 4 DEL CONTRATO DE CONSULTORÍA PARA LA SUPERVISIÓN DE LAS OBRAS DE MEJORAMIENTO Y PAVIMENTACIÓN NUEVA EN EL CAMINO: CA11 – SAN ANTONIO – EL PARAÍSO, LONGITUD 21.04 KILÓMETROS, LOCALIZADO EN LOS MUNICIPIOS DE FLORIDA, SAN ANTONIO Y EL PARAÍSO, DEPARTAMENTO DE COPÁN."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131102-33268/download"
@@ -21,7 +21,7 @@ huella: "0f44de5cf89a996a"
 | Tipo de acto | Decreto |
 | Número | 226-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33268 (2013-11-02)\|La Gaceta 33268]] del 2013-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33268 (2013-11-02) - Contrato supervisión CA11, Copán\|La Gaceta 33268]] del 2013-11-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO226-2013 Decreta: Aprobar en todas y cada una de sus partesLA MODIFICACIÓN No. 4 DEL CONTRATO DE CONSULTORÍA PARA LA SUPERVISIÓN DE LAS OBRAS DE MEJORAMIENTO Y PAVIMENTACIÓN NUEVA EN EL CAMINO: CA11 – SAN ANTONIO – EL PARAÍSO, LONGITUD 21.04 KILÓMETROS, LOCALIZADO EN LOS MUNICIPIOS DE FLORIDA, SAN ANTONIO Y EL PARAÍSO, DEPARTAMENTO DE COPÁN. |
 

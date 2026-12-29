@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-019-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32490
 gaceta_fecha: "2011-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32490 (2011-04-11)|La Gaceta 32490]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32490 (2011-04-11) - Expropiación colonia Brisas del Rosario 2 +2|La Gaceta 32490]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Ejecutivos Números: PCM-018-2011 y PCM-019-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRABAJO YSEGURIDAD SOCIAL: Acuerdo No. STSS-223-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA: Acuerdo No. 243-2011 (B-15 y 16)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110411-32490/download"
@@ -21,7 +21,7 @@ huella: "9739ddbf5cf14b1b"
 | Tipo de acto | Decreto |
 | Número | PCM-019-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32490 (2011-04-11)\|La Gaceta 32490]] del 2011-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32490 (2011-04-11) - Expropiación colonia Brisas del Rosario 2 +2\|La Gaceta 32490]] del 2011-04-11 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números: PCM-018-2011 y PCM-019-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRABAJO YSEGURIDAD SOCIAL: Acuerdo No. STSS-223-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA: Acuerdo No. 243-2011 (B-15 y 16). |
 

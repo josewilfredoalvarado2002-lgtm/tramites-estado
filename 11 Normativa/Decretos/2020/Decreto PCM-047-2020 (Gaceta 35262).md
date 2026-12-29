@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-047-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35262
 gaceta_fecha: "2020-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35262 (2020-05-24)|La Gaceta 35262]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35262 (2020-05-24) - Procedimientos ante BCIE y BID +2|La Gaceta 35262]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200524-35262-2/download"
@@ -21,7 +21,7 @@ huella: "7f1aca8635be1a43"
 | Tipo de acto | Decreto |
 | Número | PCM-047-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35262 (2020-05-24)\|La Gaceta 35262]] del 2020-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35262 (2020-05-24) - Procedimientos ante BCIE y BID +2\|La Gaceta 35262]] del 2020-05-24 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 51-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 36021
 gaceta_fecha: "2022-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36021 (2022-09-06)|La Gaceta 36021]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36021 (2022-09-06) - Clave catastral +2|La Gaceta 36021]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 51-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220906-36021/download"
@@ -21,7 +21,7 @@ huella: "7ec8de47186dfa84"
 | Tipo de acto | Acuerdo |
 | Número | 51-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36021 (2022-09-06)\|La Gaceta 36021]] del 2022-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36021 (2022-09-06) - Clave catastral +2\|La Gaceta 36021]] del 2022-09-06 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 51-2022 |
 

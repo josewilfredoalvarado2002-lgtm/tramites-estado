@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-026-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35212
 gaceta_fecha: "2020-03-27"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35212 (2020-03-27)|La Gaceta 35212]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35212 (2020-03-27) - Operación Honduras Solidaria +4|La Gaceta 35212]]"
 paginas: "A. 9 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200327-35212/download"
@@ -21,7 +21,7 @@ huella: "31d303e14c5d917d"
 | Tipo de acto | Decreto |
 | Número | PCM-026-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35212 (2020-03-27)\|La Gaceta 35212]] del 2020-03-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35212 (2020-03-27) - Operación Honduras Solidaria +4\|La Gaceta 35212]] del 2020-03-27 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

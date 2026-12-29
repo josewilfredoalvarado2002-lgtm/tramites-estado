@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 71-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35355
 gaceta_fecha: "2020-08-27"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35355 (2020-08-27)|La Gaceta 35355]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35355 (2020-08-27) - Cancelación de Director de INVEST-H +5|La Gaceta 35355]]"
 paginas: "A. 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200828-35356/download"
@@ -21,7 +21,7 @@ huella: "2dc42e4fa2a47f85"
 | Tipo de acto | Acuerdo |
 | Número | 71-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35355 (2020-08-27)\|La Gaceta 35355]] del 2020-08-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35355 (2020-08-27) - Cancelación de Director de INVEST-H +5\|La Gaceta 35355]] del 2020-08-27 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

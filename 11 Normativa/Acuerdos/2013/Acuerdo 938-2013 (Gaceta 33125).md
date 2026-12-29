@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 938-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33125
 gaceta_fecha: "2013-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33125 (2013-05-16)|La Gaceta 33125]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33125 (2013-05-16) - Disposiciones Consejo Consultivo DIGEDEPDI +8|La Gaceta 33125]]"
 paginas: "A. 3 - 6"
 sumario: "Acuerdos Nos.: 13-2013, 25-2013, 26-2013, 27-2013, 28-2013 y 938-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130516-33125/download"
@@ -21,7 +21,7 @@ huella: "95532c3ee40f7d9d"
 | Tipo de acto | Acuerdo |
 | Número | 938-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33125 (2013-05-16)\|La Gaceta 33125]] del 2013-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33125 (2013-05-16) - Disposiciones Consejo Consultivo DIGEDEPDI +8\|La Gaceta 33125]] del 2013-05-16 |
 | Páginas | A. 3 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 13-2013, 25-2013, 26-2013, 27-2013, 28-2013 y 938-2013. |
 

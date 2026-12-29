@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 73-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN"
 gaceta_numero: 34206
 gaceta_fecha: "2016-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34206 (2016-12-07)|La Gaceta 34206]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34206 (2016-12-07) - Licencias de importación de cebolla +3|La Gaceta 34206]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. 73-2016, 74-2016; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Números 115-2016, 120-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161207-34206/download"
@@ -21,7 +21,7 @@ huella: "28f2ffc47079aab5"
 | Tipo de acto | Acuerdo |
 | Número | 73-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓNY DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34206 (2016-12-07)\|La Gaceta 34206]] del 2016-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34206 (2016-12-07) - Licencias de importación de cebolla +3\|La Gaceta 34206]] del 2016-12-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 73-2016, 74-2016; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Números 115-2016, 120-2016 |
 

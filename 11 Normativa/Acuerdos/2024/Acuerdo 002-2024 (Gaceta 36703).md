@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO N° 002-2024"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 36703
 gaceta_fecha: "2024-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36703 (2024-11-30)|La Gaceta 36703]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36703 (2024-11-30) - Reforma Norma Técnica de la Sangre +3|La Gaceta 36703]]"
 paginas: "A. 11 - 13"
 sumario: "Acuerdo Ejecutivo No. 002-2024,Acuerdo No. 6728-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241130-36703/download"
@@ -21,7 +21,7 @@ huella: "93d2f501a25618c2"
 | Tipo de acto | Acuerdo |
 | Número | 002-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36703 (2024-11-30)\|La Gaceta 36703]] del 2024-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36703 (2024-11-30) - Reforma Norma Técnica de la Sangre +3\|La Gaceta 36703]] del 2024-11-30 |
 | Páginas | A. 11 - 13 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 002-2024,Acuerdo No. 6728-2024 |
 

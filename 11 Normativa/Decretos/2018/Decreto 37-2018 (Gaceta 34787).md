@@ -6,7 +6,7 @@ titulo: "DECRETO No. 37-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34787
 gaceta_fecha: "2018-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34787 (2018-11-06)|La Gaceta 34787]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34787 (2018-11-06) - Fondos del Programa Bono Vida Mejor +5|La Gaceta 34787]]"
 paginas: "A. 8 - 124"
 sumario: "Decreto No. 37-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181106-34787/download"
@@ -21,7 +21,7 @@ huella: "c87278a977d5a1b2"
 | Tipo de acto | Decreto |
 | Número | 37-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34787 (2018-11-06)\|La Gaceta 34787]] del 2018-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34787 (2018-11-06) - Fondos del Programa Bono Vida Mejor +5\|La Gaceta 34787]] del 2018-11-06 |
 | Páginas | A. 8 - 124 |
 | Según el sumario de La Gaceta | Decreto No. 37-2018 |
 

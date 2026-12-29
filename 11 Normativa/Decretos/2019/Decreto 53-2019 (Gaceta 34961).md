@@ -6,7 +6,7 @@ titulo: "DECRETO No. 53-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34961
 gaceta_fecha: "2019-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34961 (2019-06-04)|La Gaceta 34961]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34961 (2019-06-04) - Reforma Decreto 35-2019, sesiones +2|La Gaceta 34961]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 53-2019, 41-2009"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190604-34961/download"
@@ -21,7 +21,7 @@ huella: "824fbd1984000039"
 | Tipo de acto | Decreto |
 | Número | 53-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34961 (2019-06-04)\|La Gaceta 34961]] del 2019-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34961 (2019-06-04) - Reforma Decreto 35-2019, sesiones +2\|La Gaceta 34961]] del 2019-06-04 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 53-2019, 41-2009 |
 

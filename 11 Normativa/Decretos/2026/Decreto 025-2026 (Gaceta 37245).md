@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 025-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37245
 gaceta_fecha: "2026-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37245 (2026-09-12)|La Gaceta 37245]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37245 (2026-09-12) - Rectificación Acuerdo SETRASS-503-2026 +3|La Gaceta 37245]]"
 paginas: "A. 8 - 13"
 sumario: "Decreto Ejecutivo Número 025-2026Acuerdo Ejecutivo Número 051-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260912-37245/download"
@@ -21,7 +21,7 @@ huella: "a08fccb6e44e8489"
 | Tipo de acto | Decreto |
 | Número | 025-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37245 (2026-09-12)\|La Gaceta 37245]] del 2026-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37245 (2026-09-12) - Rectificación Acuerdo SETRASS-503-2026 +3\|La Gaceta 37245]] del 2026-09-12 |
 | Páginas | A. 8 - 13 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 025-2026Acuerdo Ejecutivo Número 051-DP-2026 |
 

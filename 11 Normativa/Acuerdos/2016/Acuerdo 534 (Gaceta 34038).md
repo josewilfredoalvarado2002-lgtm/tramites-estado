@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 534"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 34038
 gaceta_fecha: "2016-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34038 (2016-05-20)|La Gaceta 34038]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34038 (2016-05-20) - Comisión de Evaluación de licitación +12|La Gaceta 34038]]"
 paginas: "A. 6"
 sumario: "Acuerdos Nos. 437, 048, 527, 532, 533, 534, 535, 583, 584, 625."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160520-34038/download"
@@ -21,7 +21,7 @@ huella: "03a2c10a2c752d83"
 | Tipo de acto | Acuerdo |
 | Número | 534 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34038 (2016-05-20)\|La Gaceta 34038]] del 2016-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34038 (2016-05-20) - Comisión de Evaluación de licitación +12\|La Gaceta 34038]] del 2016-05-20 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 437, 048, 527, 532, 533, 534, 535, 583, 584, 625. |
 

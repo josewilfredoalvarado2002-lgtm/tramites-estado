@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 031-2015"
 emisor: "Presidencia de la República"
 gaceta_numero: 33892
 gaceta_fecha: "2015-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33892 (2015-11-25)|La Gaceta 33892]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33892 (2015-11-25) - Crédito 233.367 con UniCredit Bank +4|La Gaceta 33892]]"
 paginas: "A. 25 - 28"
 sumario: "Acuerdo Ejecutivo Número 031-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151125-33892/download"
@@ -21,7 +21,7 @@ huella: "28da3845a684c3b8"
 | Tipo de acto | Acuerdo |
 | Número | 031-2015 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33892 (2015-11-25)\|La Gaceta 33892]] del 2015-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33892 (2015-11-25) - Crédito 233.367 con UniCredit Bank +4\|La Gaceta 33892]] del 2015-11-25 |
 | Páginas | A. 25 - 28 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 031-2015. |
 

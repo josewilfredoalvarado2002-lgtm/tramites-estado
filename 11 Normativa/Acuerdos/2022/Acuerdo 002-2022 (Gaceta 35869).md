@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 002-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35869
 gaceta_fecha: "2022-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35869 (2022-03-10)|La Gaceta 35869]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35869 (2022-03-10) - Nombramientos y cancelaciones (4)|La Gaceta 35869]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 001-2022, 002-2022, 005-2022, 109-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220310-35869/download"
@@ -21,7 +21,7 @@ huella: "a9d031a04ab3dda7"
 | Tipo de acto | Acuerdo |
 | Número | 002-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35869 (2022-03-10)\|La Gaceta 35869]] del 2022-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35869 (2022-03-10) - Nombramientos y cancelaciones (4)\|La Gaceta 35869]] del 2022-03-10 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 001-2022, 002-2022, 005-2022, 109-2022 |
 

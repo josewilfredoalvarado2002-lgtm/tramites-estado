@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 007-2017"
 emisor: "Presidencia"
 gaceta_numero: 34288
 gaceta_fecha: "2017-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34288 (2017-03-13)|La Gaceta 34288]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34288 (2017-03-13) - Gastos de representación 2017 +1|La Gaceta 34288]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número 007-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170313-34288/download"
@@ -21,7 +21,7 @@ huella: "ae97f4945d918df6"
 | Tipo de acto | Acuerdo |
 | Número | 007-2017 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34288 (2017-03-13)\|La Gaceta 34288]] del 2017-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34288 (2017-03-13) - Gastos de representación 2017 +1\|La Gaceta 34288]] del 2017-03-13 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 007-2017 |
 

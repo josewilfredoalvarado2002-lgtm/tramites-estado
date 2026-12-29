@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 707-2021"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 35603
 gaceta_fecha: "2021-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35603 (2021-05-19)|La Gaceta 35603]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35603 (2021-05-19) - Reglamento de Ejecución del Presupuesto +2|La Gaceta 35603]]"
 paginas: "A. 25 - 292"
 sumario: "Acuerdo No. 707-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210519-35603/download"
@@ -21,7 +21,7 @@ huella: "00d283df7780fdca"
 | Tipo de acto | Acuerdo |
 | Número | 707-2021 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35603 (2021-05-19)\|La Gaceta 35603]] del 2021-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35603 (2021-05-19) - Reglamento de Ejecución del Presupuesto +2\|La Gaceta 35603]] del 2021-05-19 |
 | Páginas | A. 25 - 292 |
 | Según el sumario de La Gaceta | Acuerdo No. 707-2021 |
 

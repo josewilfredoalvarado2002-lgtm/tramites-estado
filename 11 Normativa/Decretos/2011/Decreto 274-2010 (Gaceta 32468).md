@@ -6,7 +6,7 @@ titulo: "DECRETO No. 274-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32468
 gaceta_fecha: "2011-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32468 (2011-03-16)|La Gaceta 32468]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32468 (2011-03-16) - Creación Dirección de Bienes Nacionales|La Gaceta 32468]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO274-2010 Decreta: Créase la DIRECCIÓN GENERAL DE BIENES NACIONALES."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110316-32466/download"
@@ -21,7 +21,7 @@ huella: "58e895f30fccf098"
 | Tipo de acto | Decreto |
 | Número | 274-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32468 (2011-03-16)\|La Gaceta 32468]] del 2011-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32468 (2011-03-16) - Creación Dirección de Bienes Nacionales\|La Gaceta 32468]] del 2011-03-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO274-2010 Decreta: Créase la DIRECCIÓN GENERAL DE BIENES NACIONALES. |
 

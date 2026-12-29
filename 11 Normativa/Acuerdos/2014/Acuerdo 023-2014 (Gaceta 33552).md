@@ -6,7 +6,7 @@ titulo: "ACUERDO 023-2014"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33552
 gaceta_fecha: "2014-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33552 (2014-10-10)|La Gaceta 33552]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33552 (2014-10-10) - Reglamento de Instalaciones Radiactivas +2|La Gaceta 33552]]"
 paginas: "A. 28 - 32"
 sumario: "Acuerdo 023-2014. A.28-29"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141010-33552/download"
@@ -21,7 +21,7 @@ huella: "f178760750000185"
 | Tipo de acto | Acuerdo |
 | Número | 023-2014 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33552 (2014-10-10)\|La Gaceta 33552]] del 2014-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33552 (2014-10-10) - Reglamento de Instalaciones Radiactivas +2\|La Gaceta 33552]] del 2014-10-10 |
 | Páginas | A. 28 - 32 |
 | Según el sumario de La Gaceta | Acuerdo 023-2014. A.28-29 |
 

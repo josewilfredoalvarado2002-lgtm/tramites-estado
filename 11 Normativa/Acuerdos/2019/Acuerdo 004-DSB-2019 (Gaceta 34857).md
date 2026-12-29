@@ -6,7 +6,7 @@ titulo: "ACUERDO FGAR - 004-DSB-2019"
 emisor: "Ministerio Público"
 gaceta_numero: 34857
 gaceta_fecha: "2019-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34857 (2019-01-29)|La Gaceta 34857]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34857 (2019-01-29) - Reforma Reglamento de Medicina Forense +7|La Gaceta 34857]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo FGAR-004-DSB-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190129-34857/download"
@@ -21,7 +21,7 @@ huella: "090d7230f126e8ab"
 | Tipo de acto | Acuerdo |
 | Número | 004-DSB-2019 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34857 (2019-01-29)\|La Gaceta 34857]] del 2019-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34857 (2019-01-29) - Reforma Reglamento de Medicina Forense +7\|La Gaceta 34857]] del 2019-01-29 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo FGAR-004-DSB-2019 |
 

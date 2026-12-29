@@ -6,7 +6,7 @@ titulo: "DECRETO No. 54-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32584
 gaceta_fecha: "2011-08-03"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32584 (2011-08-03)|La Gaceta 32584]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32584 (2011-08-03) - Convenio Maderas Tropicales 2006|La Gaceta 32584]]"
 paginas: "A. 1 - 16"
 sumario: "PODER LEGISLATIVO 54-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110803-32584/download"
@@ -21,7 +21,7 @@ huella: "769e0e9d99269a9d"
 | Tipo de acto | Decreto |
 | Número | 54-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32584 (2011-08-03)\|La Gaceta 32584]] del 2011-08-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32584 (2011-08-03) - Convenio Maderas Tropicales 2006\|La Gaceta 32584]] del 2011-08-03 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO 54-2011 |
 

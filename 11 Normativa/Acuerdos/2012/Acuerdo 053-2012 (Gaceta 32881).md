@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 053-2012"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 32881
 gaceta_fecha: "2012-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32881 (2012-07-25)|La Gaceta 32881]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32881 (2012-07-25) - Reglamento Desechos en Puertos +1|La Gaceta 32881]]"
 paginas: "A. 1 - 11"
 sumario: "Acuerdo No. 053-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120725-32881/download"
@@ -21,7 +21,7 @@ huella: "d60c9435281d1070"
 | Tipo de acto | Acuerdo |
 | Número | 053-2012 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32881 (2012-07-25)\|La Gaceta 32881]] del 2012-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32881 (2012-07-25) - Reglamento Desechos en Puertos +1\|La Gaceta 32881]] del 2012-07-25 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 053-2012. |
 

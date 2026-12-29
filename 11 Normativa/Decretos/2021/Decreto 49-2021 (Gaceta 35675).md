@@ -6,7 +6,7 @@ titulo: "DECRETO No. 49-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35675
 gaceta_fecha: "2021-08-02"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35675 (2021-08-02)|La Gaceta 35675]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35675 (2021-08-02) - Reforma Ley del Sistema 911 +1|La Gaceta 35675]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Nos. 49-2021, 173-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210802-35675/download"
@@ -21,7 +21,7 @@ huella: "a6e7b9801e41cbc9"
 | Tipo de acto | Decreto |
 | Número | 49-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35675 (2021-08-02)\|La Gaceta 35675]] del 2021-08-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35675 (2021-08-02) - Reforma Ley del Sistema 911 +1\|La Gaceta 35675]] del 2021-08-02 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 49-2021, 173-2020 |
 

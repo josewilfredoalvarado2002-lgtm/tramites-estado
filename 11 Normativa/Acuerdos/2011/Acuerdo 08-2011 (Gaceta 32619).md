@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 08-2011"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32619
 gaceta_fecha: "2011-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32619 (2011-09-13)|La Gaceta 32619]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32619 (2011-09-13) - Dispensas de edictos matrimoniales (5)|La Gaceta 32619]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 07-2011, 08-2011, 09-2011, 10-2011 y 011-2011. (S-B-36 Acdo. No. 12-2011 y 13-2011)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110913-32619/download"
@@ -21,7 +21,7 @@ huella: "08af452809ed567b"
 | Tipo de acto | Acuerdo |
 | Número | 08-2011 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32619 (2011-09-13)\|La Gaceta 32619]] del 2011-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32619 (2011-09-13) - Dispensas de edictos matrimoniales (5)\|La Gaceta 32619]] del 2011-09-13 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 07-2011, 08-2011, 09-2011, 10-2011 y 011-2011. (S-B-36 Acdo. No. 12-2011 y 13-2011). |
 

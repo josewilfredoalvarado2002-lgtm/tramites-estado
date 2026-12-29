@@ -6,7 +6,7 @@ titulo: "DECRETO No. 82-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32913
 gaceta_fecha: "2012-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32913 (2012-08-31)|La Gaceta 32913]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32913 (2012-08-31) - Medidas sobre Centros de Internamiento +7|La Gaceta 32913]]"
 paginas: "A. 27 - 50"
 sumario: "PODER LEGISLATIVODECRETO LEGISLATIVO NÚMERO:82-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120831-32913/download"
@@ -21,7 +21,7 @@ huella: "b119f0885877d935"
 | Tipo de acto | Decreto |
 | Número | 82-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32913 (2012-08-31)\|La Gaceta 32913]] del 2012-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32913 (2012-08-31) - Medidas sobre Centros de Internamiento +7\|La Gaceta 32913]] del 2012-08-31 |
 | Páginas | A. 27 - 50 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVODECRETO LEGISLATIVO NÚMERO:82-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 242-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34856
 gaceta_fecha: "2019-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34856 (2019-01-28)|La Gaceta 34856]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34856 (2019-01-28) - Reforma de la Constitución +6|La Gaceta 34856]]"
 paginas: "A. 9"
 sumario: "Acuerdos Nos. 241-2018, 242-2018, 243-2018, 244-2018, 245-2018, 246-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190128-34856/download"
@@ -21,7 +21,7 @@ huella: "d011fb3b6e75c162"
 | Tipo de acto | Acuerdo |
 | Número | 242-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34856 (2019-01-28)\|La Gaceta 34856]] del 2019-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34856 (2019-01-28) - Reforma de la Constitución +6\|La Gaceta 34856]] del 2019-01-28 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 241-2018, 242-2018, 243-2018, 244-2018, 245-2018, 246-2018 |
 

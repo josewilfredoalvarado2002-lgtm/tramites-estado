@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NUMERO 436"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33508
 gaceta_fecha: "2014-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33508 (2014-08-18)|La Gaceta 33508]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33508 (2014-08-18) - Convenio Financiero con el Banco Mundial|La Gaceta 33508]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 436.Acuerdos Nos.: 507 y 573-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140818-33508/download"
@@ -21,7 +21,7 @@ huella: "20cbeb6b8e467927"
 | Tipo de acto | Acuerdo |
 | Número | 436 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33508 (2014-08-18)\|La Gaceta 33508]] del 2014-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33508 (2014-08-18) - Convenio Financiero con el Banco Mundial\|La Gaceta 33508]] del 2014-08-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 436.Acuerdos Nos.: 507 y 573-2014 |
 

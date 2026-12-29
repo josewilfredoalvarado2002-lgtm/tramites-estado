@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 34-2012"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32821
 gaceta_fecha: "2012-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32821 (2012-05-16)|La Gaceta 32821]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32821 (2012-05-16) - Sustituciones temporales de funcionarios +6|La Gaceta 32821]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 34-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120516-32821/download"
@@ -21,7 +21,7 @@ huella: "62c05edbbaa796f6"
 | Tipo de acto | Acuerdo |
 | Número | 34-2012 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32821 (2012-05-16)\|La Gaceta 32821]] del 2012-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32821 (2012-05-16) - Sustituciones temporales de funcionarios +6\|La Gaceta 32821]] del 2012-05-16 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 34-2012. |
 

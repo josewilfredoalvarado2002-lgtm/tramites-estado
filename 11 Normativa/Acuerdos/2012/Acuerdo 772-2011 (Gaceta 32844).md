@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 772-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32844
 gaceta_fecha: "2012-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32844 (2012-06-12)|La Gaceta 32844]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32844 (2012-06-12) - Dispensas de edictos matrimoniales (2)|La Gaceta 32844]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 772-2011 y 3776-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120612-32844/download"
@@ -21,7 +21,7 @@ huella: "2d630f20a235f621"
 | Tipo de acto | Acuerdo |
 | Número | 772-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32844 (2012-06-12)\|La Gaceta 32844]] del 2012-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32844 (2012-06-12) - Dispensas de edictos matrimoniales (2)\|La Gaceta 32844]] del 2012-06-12 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 772-2011 y 3776-2011. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1505-2021"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36417
 gaceta_fecha: "2023-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36417 (2023-12-23)|La Gaceta 36417]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36417 (2023-12-23) - Personalidad jurídica agua La Jagüita|La Gaceta 36417]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1505-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231223-36417/download"
@@ -21,7 +21,7 @@ huella: "6f9720616c81fa9a"
 | Tipo de acto | Resolución |
 | Número | 1505-2021 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36417 (2023-12-23)\|La Gaceta 36417]] del 2023-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36417 (2023-12-23) - Personalidad jurídica agua La Jagüita\|La Gaceta 36417]] del 2023-12-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1505-2021 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 384-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33428
 gaceta_fecha: "2014-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33428 (2014-05-16)|La Gaceta 33428]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33428 (2014-05-16) - Reglamento Especial de la ATIC +11|La Gaceta 33428]]"
 paginas: "A. 64 - 67"
 sumario: "Decretos Nos.: 300-2013, 336-2013, 342-2013, 384-2013, 377-2013, 386-2013, 381-2013, 382-2013, 337-2013 y 338-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140516-33428/download"
@@ -21,7 +21,7 @@ huella: "f5041cc35b5c2d0c"
 | Tipo de acto | Decreto |
 | Número | 384-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33428 (2014-05-16)\|La Gaceta 33428]] del 2014-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33428 (2014-05-16) - Reglamento Especial de la ATIC +11\|La Gaceta 33428]] del 2014-05-16 |
 | Páginas | A. 64 - 67 |
 | Según el sumario de La Gaceta | Decretos Nos.: 300-2013, 336-2013, 342-2013, 384-2013, 377-2013, 386-2013, 381-2013, 382-2013, 337-2013 y 338-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 515-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36985
 gaceta_fecha: "2025-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05)|La Gaceta 36985]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05) - Normativa para la Educación Cooperativa +6|La Gaceta 36985]]"
 paginas: "A. 26 - 28"
 sumario: "Acuerdos Nos. 110-2025, 515-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251105-36985/download"
@@ -21,7 +21,7 @@ huella: "64482900ec623cd8"
 | Tipo de acto | Acuerdo |
 | Número | 515-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05)\|La Gaceta 36985]] del 2025-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36985 (2025-11-05) - Normativa para la Educación Cooperativa +6\|La Gaceta 36985]] del 2025-11-05 |
 | Páginas | A. 26 - 28 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 110-2025, 515-2025 |
 

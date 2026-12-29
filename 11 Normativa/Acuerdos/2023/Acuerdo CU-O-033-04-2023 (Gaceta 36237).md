@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. CU-O-033-04-2023"
 emisor: "UNIVERSIDAD NACIONAL AUTONOMA DE HONDURAS"
 gaceta_numero: 36237
 gaceta_fecha: "2023-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36237 (2023-05-25)|La Gaceta 36237]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36237 (2023-05-25) - Reforma Reglamento de Sobresueldos +1|La Gaceta 36237]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. CU-O-033-04-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230525-36237/download"
@@ -21,7 +21,7 @@ huella: "700fdc041902c6c0"
 | Tipo de acto | Acuerdo |
 | Número | CU-O-033-04-2023 |
 | Emisor | UNIVERSIDAD NACIONAL AUTONOMA DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36237 (2023-05-25)\|La Gaceta 36237]] del 2023-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36237 (2023-05-25) - Reforma Reglamento de Sobresueldos +1\|La Gaceta 36237]] del 2023-05-25 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. CU-O-033-04-2023 |
 

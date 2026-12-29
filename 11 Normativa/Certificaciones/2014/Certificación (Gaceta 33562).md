@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33562
 gaceta_fecha: "2014-10-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23)|La Gaceta 33562]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23) - Reforma Código Penal, artículos 116 y otros +4|La Gaceta 33562]]"
 paginas: "A. 32 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141023-33562/download"
@@ -21,7 +21,7 @@ huella: "3ab4f245eda51c5f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23)\|La Gaceta 33562]] del 2014-10-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23) - Reforma Código Penal, artículos 116 y otros +4\|La Gaceta 33562]] del 2014-10-23 |
 | Páginas | A. 32 - 36 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

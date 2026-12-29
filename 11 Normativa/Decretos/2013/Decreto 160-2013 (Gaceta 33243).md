@@ -6,7 +6,7 @@ titulo: "DECRETO No. 160-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33243
 gaceta_fecha: "2013-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33243 (2013-10-01)|La Gaceta 33243]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33243 (2013-10-01) - Prórroga de arrendamiento, cultivo camarón|La Gaceta 33243]]"
 paginas: "A. 1 - 8"
 sumario: "PODER LEGISLATIVO160-2013 Decreta: Aprobar en todas y cada una desus partes la prórroga del CONTRATODE ARRENDAMIENTO DE UN TERRENO DE NATURALEZA JURÍDICA NACIONAL APTO PARA EL CULTIVO DE CAMARÓN EN LA ZONA SUR DEL PAÍS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131001-33243/download"
@@ -21,7 +21,7 @@ huella: "5cdb0cc0d22fc698"
 | Tipo de acto | Decreto |
 | Número | 160-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33243 (2013-10-01)\|La Gaceta 33243]] del 2013-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33243 (2013-10-01) - Prórroga de arrendamiento, cultivo camarón\|La Gaceta 33243]] del 2013-10-01 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO160-2013 Decreta: Aprobar en todas y cada una desus partes la prórroga del CONTRATODE ARRENDAMIENTO DE UN TERRENO DE NATURALEZA JURÍDICA NACIONAL APTO PARA EL CULTIVO DE CAMARÓN EN LA ZONA SUR DEL PAÍS. |
 

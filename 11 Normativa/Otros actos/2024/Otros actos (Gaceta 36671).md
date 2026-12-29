@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 36671
 gaceta_fecha: "2024-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36671 (2024-10-24)|La Gaceta 36671]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36671 (2024-10-24) - Zona de Protección, Río Jutiapa +1|La Gaceta 36671]]"
 paginas: "A. 1 - 40"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241024-36671/download"
@@ -21,7 +21,7 @@ huella: "363798266d08a5eb"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36671 (2024-10-24)\|La Gaceta 36671]] del 2024-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36671 (2024-10-24) - Zona de Protección, Río Jutiapa +1\|La Gaceta 36671]] del 2024-10-24 |
 | Páginas | A. 1 - 40 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

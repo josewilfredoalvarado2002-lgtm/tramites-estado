@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Nos.: G.D.F.M. -20-2010,G.D.F.
 emisor: "SECRETARÍA DE ESTADO EN LOSDESPACHOS DE GOBERNACIÓN Y JUSTICIA"
 gaceta_numero: 32502
 gaceta_fecha: "2011-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32502 (2011-04-29)|La Gaceta 32502]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32502 (2011-04-29) - Dispensas de edictos matrimoniales|La Gaceta 32502]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos.: G.D.F.M. -20-2010,G.D.F.M. -32-2010, G.D.F.M. -33-2010,G.D.F.M. -34-2010 G.D.F.M. -35-2010 y 255-2011 (B-35/36)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110429-32502/download"
@@ -21,7 +21,7 @@ huella: "ac38f067003f2b9b"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOSDESPACHOS DE GOBERNACIÓN Y JUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32502 (2011-04-29)\|La Gaceta 32502]] del 2011-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32502 (2011-04-29) - Dispensas de edictos matrimoniales\|La Gaceta 32502]] del 2011-04-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: G.D.F.M. -20-2010,G.D.F.M. -32-2010, G.D.F.M. -33-2010,G.D.F.M. -34-2010 G.D.F.M. -35-2010 y 255-2011 (B-35/36) |
 

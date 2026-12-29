@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 481-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33901
 gaceta_fecha: "2015-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33901 (2015-12-05)|La Gaceta 33901]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33901 (2015-12-05) - Organización de la Coordinación General +4|La Gaceta 33901]]"
 paginas: "A. 7 - 9"
 sumario: "Acuerdos Números: 530-2015, 525, 481-2014, 243/2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151205-33901/download"
@@ -21,7 +21,7 @@ huella: "80b03c190f91d6f7"
 | Tipo de acto | Acuerdo |
 | Número | 481-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33901 (2015-12-05)\|La Gaceta 33901]] del 2015-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33901 (2015-12-05) - Organización de la Coordinación General +4\|La Gaceta 33901]] del 2015-12-05 |
 | Páginas | A. 7 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Números: 530-2015, 525, 481-2014, 243/2014 |
 

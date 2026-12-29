@@ -6,7 +6,7 @@ titulo: "DECRETO No. 89-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33627
 gaceta_fecha: "2015-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33627 (2015-01-09)|La Gaceta 33627]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33627 (2015-01-09) - Proyecto hidroeléctrico Concepción y Picacho +1|La Gaceta 33627]]"
 paginas: "A. 1 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150109-33627/download"
@@ -21,7 +21,7 @@ huella: "fb87dad1d76ed050"
 | Tipo de acto | Decreto |
 | Número | 89-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33627 (2015-01-09)\|La Gaceta 33627]] del 2015-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33627 (2015-01-09) - Proyecto hidroeléctrico Concepción y Picacho +1\|La Gaceta 33627]] del 2015-01-09 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

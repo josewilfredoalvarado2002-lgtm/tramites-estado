@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1028-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37012
 gaceta_fecha: "2025-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37012 (2025-12-06)|La Gaceta 37012]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37012 (2025-12-06) - Personalidad jurídica agua Hasbun Valladares|La Gaceta 37012]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1028-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251206-37012/download"
@@ -21,7 +21,7 @@ huella: "0b058bfa705b901f"
 | Tipo de acto | Resolución |
 | Número | 1028-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37012 (2025-12-06)\|La Gaceta 37012]] del 2025-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37012 (2025-12-06) - Personalidad jurídica agua Hasbun Valladares\|La Gaceta 37012]] del 2025-12-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1028-2024 |
 

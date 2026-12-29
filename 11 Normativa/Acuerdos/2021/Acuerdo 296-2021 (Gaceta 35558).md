@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 296-2021"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 35558
 gaceta_fecha: "2021-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35558 (2021-03-29)|La Gaceta 35558]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35558 (2021-03-29) - Zonas de riesgo por plaga forestal +1|La Gaceta 35558]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 296-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210329-35558/download"
@@ -21,7 +21,7 @@ huella: "54a5da77b3da4c0a"
 | Tipo de acto | Acuerdo |
 | Número | 296-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35558 (2021-03-29)\|La Gaceta 35558]] del 2021-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35558 (2021-03-29) - Zonas de riesgo por plaga forestal +1\|La Gaceta 35558]] del 2021-03-29 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 296-2021 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 208-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37256
 gaceta_fecha: "2026-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37256 (2026-09-26)|La Gaceta 37256]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37256 (2026-09-26) - Ley contra Terrorismo, Maras y Pandillas +8|La Gaceta 37256]]"
 paginas: "A. 28 - 40"
 sumario: "Decreto No. 208-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260926-37256/download"
@@ -21,7 +21,7 @@ huella: "359364ccfb392c94"
 | Tipo de acto | Decreto |
 | Número | 208-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37256 (2026-09-26)\|La Gaceta 37256]] del 2026-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37256 (2026-09-26) - Ley contra Terrorismo, Maras y Pandillas +8\|La Gaceta 37256]] del 2026-09-26 |
 | Páginas | A. 28 - 40 |
 | Según el sumario de La Gaceta | Decreto No. 208-2026 |
 

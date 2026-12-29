@@ -6,7 +6,7 @@ titulo: "DECRETO No. 68-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33615
 gaceta_fecha: "2014-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33615 (2014-12-24)|La Gaceta 33615]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33615 (2014-12-24) - Instituto La Independencia, patrimonio +1|La Gaceta 33615]]"
 paginas: "A. 1"
 sumario: "Decreto No. 68-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141224-33615/download"
@@ -21,7 +21,7 @@ huella: "87671ceb1f9b422d"
 | Tipo de acto | Decreto |
 | Número | 68-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33615 (2014-12-24)\|La Gaceta 33615]] del 2014-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33615 (2014-12-24) - Instituto La Independencia, patrimonio +1\|La Gaceta 33615]] del 2014-12-24 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Decreto No. 68-2014 |
 

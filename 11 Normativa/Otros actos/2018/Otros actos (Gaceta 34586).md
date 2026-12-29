@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34586
 gaceta_fecha: "2018-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34586 (2018-03-07)|La Gaceta 34586]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34586 (2018-03-07) - Delegación de firmas +5|La Gaceta 34586]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180307-34586/download"
@@ -21,7 +21,7 @@ huella: "9e16efd287caca17"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34586 (2018-03-07)\|La Gaceta 34586]] del 2018-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34586 (2018-03-07) - Delegación de firmas +5\|La Gaceta 34586]] del 2018-03-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

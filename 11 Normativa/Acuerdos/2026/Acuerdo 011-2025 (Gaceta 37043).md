@@ -6,7 +6,7 @@ titulo: "ACUERDO C.G. No. 011-2025"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 37043
 gaceta_fecha: "2026-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37043 (2026-01-14)|La Gaceta 37043]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37043 (2026-01-14) - Ascensos en las Fuerzas Armadas (3)|La Gaceta 37043]]"
 paginas: "A. 1 - 9"
 sumario: "Acuerdos C.G. Nos. 011-2025, 013-2025, 016-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260114-37043/download"
@@ -21,7 +21,7 @@ huella: "4681bd4cef69923e"
 | Tipo de acto | Acuerdo |
 | Número | 011-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37043 (2026-01-14)\|La Gaceta 37043]] del 2026-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37043 (2026-01-14) - Ascensos en las Fuerzas Armadas (3)\|La Gaceta 37043]] del 2026-01-14 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Acuerdos C.G. Nos. 011-2025, 013-2025, 016-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 530-2016"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34063
 gaceta_fecha: "2016-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34063 (2016-06-18)|La Gaceta 34063]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34063 (2016-06-18) - Rescisión de contrato de arrendamiento|La Gaceta 34063]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 530-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160618-34063/download"
@@ -21,7 +21,7 @@ huella: "cc57fd1ad663d207"
 | Tipo de acto | Acuerdo |
 | Número | 530-2016 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34063 (2016-06-18)\|La Gaceta 34063]] del 2016-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34063 (2016-06-18) - Rescisión de contrato de arrendamiento\|La Gaceta 34063]] del 2016-06-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 530-2016 |
 

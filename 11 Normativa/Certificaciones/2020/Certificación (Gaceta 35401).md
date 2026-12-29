@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 35401
 gaceta_fecha: "2020-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35401 (2020-10-16)|La Gaceta 35401]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35401 (2020-10-16) - Personalidad agua El Sastre, Colón|La Gaceta 35401]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201016-35401/download"
@@ -21,7 +21,7 @@ huella: "acd5ea14f41008b3"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35401 (2020-10-16)\|La Gaceta 35401]] del 2020-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35401 (2020-10-16) - Personalidad agua El Sastre, Colón\|La Gaceta 35401]] del 2020-10-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

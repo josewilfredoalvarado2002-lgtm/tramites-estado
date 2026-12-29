@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 143-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34948
 gaceta_fecha: "2019-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34948 (2019-05-20)|La Gaceta 34948]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34948 (2019-05-20) - Derogación de nombramiento en Finanzas +17|La Gaceta 34948]]"
 paginas: "A. 5"
 sumario: "Acuerdos Nos. 05-2018, 13-2018, 14-2018, 15-2018, 17-2018, 18-2018, 142-2018, 143-2018, 144-2018, 163-2018, 167-A-2018, 10-2018, 11-2018, 12-2018, 157-2018, 161-2018, 162-2018, 163-A-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190520-34948/download"
@@ -21,7 +21,7 @@ huella: "07ad9b51ae24846a"
 | Tipo de acto | Acuerdo |
 | Número | 143-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34948 (2019-05-20)\|La Gaceta 34948]] del 2019-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34948 (2019-05-20) - Derogación de nombramiento en Finanzas +17\|La Gaceta 34948]] del 2019-05-20 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 05-2018, 13-2018, 14-2018, 15-2018, 17-2018, 18-2018, 142-2018, 143-2018, 144-2018, 163-2018, 167-A-2018, 10-2018, 11-2018, 12-2018, 157-2018, 161-2018, 162-2018, 163-A-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 220-2022"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35908
 gaceta_fecha: "2022-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35908 (2022-04-27)|La Gaceta 35908]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35908 (2022-04-27) - Sesiones del Congreso Nacional, mayo 2022 +1|La Gaceta 35908]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 220-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220427-35908/download"
@@ -21,7 +21,7 @@ huella: "87bd3d54647cd804"
 | Tipo de acto | Acuerdo |
 | Número | 220-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35908 (2022-04-27)\|La Gaceta 35908]] del 2022-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35908 (2022-04-27) - Sesiones del Congreso Nacional, mayo 2022 +1\|La Gaceta 35908]] del 2022-04-27 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 220-2022 |
 

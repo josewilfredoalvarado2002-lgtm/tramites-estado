@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO C.G. No. 034-2020"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 35528
 gaceta_fecha: "2021-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35528 (2021-02-26)|La Gaceta 35528]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35528 (2021-02-26) - Reforma Reglamento Ley de Aeronáutica Civil +1|La Gaceta 35528]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo C.G. No. 034-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210226-35528/download"
@@ -21,7 +21,7 @@ huella: "f5eaf93c0687392a"
 | Tipo de acto | Acuerdo |
 | Número | 034-2020 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35528 (2021-02-26)\|La Gaceta 35528]] del 2021-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35528 (2021-02-26) - Reforma Reglamento Ley de Aeronáutica Civil +1\|La Gaceta 35528]] del 2021-02-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo C.G. No. 034-2020 |
 

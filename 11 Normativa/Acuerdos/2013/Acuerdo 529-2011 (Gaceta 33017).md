@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 529-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33017
 gaceta_fecha: "2013-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33017 (2013-01-05)|La Gaceta 33017]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33017 (2013-01-05) - Dispensas de edictos matrimoniales (2)|La Gaceta 33017]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 529-2011 y 528-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130105-33017/download"
@@ -21,7 +21,7 @@ huella: "761ce1fcb1d03938"
 | Tipo de acto | Acuerdo |
 | Número | 529-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33017 (2013-01-05)\|La Gaceta 33017]] del 2013-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33017 (2013-01-05) - Dispensas de edictos matrimoniales (2)\|La Gaceta 33017]] del 2013-01-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 529-2011 y 528-2011. |
 

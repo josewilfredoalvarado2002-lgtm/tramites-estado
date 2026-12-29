@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-450-2016"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34348
 gaceta_fecha: "2017-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26)|La Gaceta 34348]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26) - Préstamo de Finanzas con el INP +3|La Gaceta 34348]]"
 paginas: "A. 3"
 sumario: "Acuerdo No. STSS-450-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170526-34348-2/download"
@@ -21,7 +21,7 @@ huella: "b9b968a391283047"
 | Tipo de acto | Acuerdo |
 | Número | STSS-450-2016 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26)\|La Gaceta 34348]] del 2017-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26) - Préstamo de Finanzas con el INP +3\|La Gaceta 34348]] del 2017-05-26 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-450-2016 |
 

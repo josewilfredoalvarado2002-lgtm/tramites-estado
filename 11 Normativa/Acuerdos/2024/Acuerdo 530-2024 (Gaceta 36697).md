@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 530-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36697
 gaceta_fecha: "2024-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36697 (2024-11-23)|La Gaceta 36697]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36697 (2024-11-23) - Ley de Formación para el Emprendimiento +3|La Gaceta 36697]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdos Nos. 495-2024, 530-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241123-36697/download"
@@ -21,7 +21,7 @@ huella: "3002527679f58cfb"
 | Tipo de acto | Acuerdo |
 | Número | 530-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36697 (2024-11-23)\|La Gaceta 36697]] del 2024-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36697 (2024-11-23) - Ley de Formación para el Emprendimiento +3\|La Gaceta 36697]] del 2024-11-23 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 495-2024, 530-2024 |
 

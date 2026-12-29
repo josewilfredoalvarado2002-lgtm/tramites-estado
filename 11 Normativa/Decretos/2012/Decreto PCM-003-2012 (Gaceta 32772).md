@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-003-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32772
 gaceta_fecha: "2012-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32772 (2012-03-14)|La Gaceta 32772]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32772 (2012-03-14) - Comisión sobre la Pesca por Buceo|La Gaceta 32772]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-003-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120314-32772/download"
@@ -21,7 +21,7 @@ huella: "d518a75d86e4897c"
 | Tipo de acto | Decreto |
 | Número | PCM-003-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32772 (2012-03-14)\|La Gaceta 32772]] del 2012-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32772 (2012-03-14) - Comisión sobre la Pesca por Buceo\|La Gaceta 32772]] del 2012-03-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-003-2012. |
 

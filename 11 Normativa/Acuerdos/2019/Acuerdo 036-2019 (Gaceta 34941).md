@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 036-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34941
 gaceta_fecha: "2019-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11)|La Gaceta 34941]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11) - Reglamento de Viviendas Fiscales +4|La Gaceta 34941]]"
 paginas: "A. 27 - 29"
 sumario: "Acuerdo número 036-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190511-34941/download"
@@ -21,7 +21,7 @@ huella: "d8eafd0cc65dcbd0"
 | Tipo de acto | Acuerdo |
 | Número | 036-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11)\|La Gaceta 34941]] del 2019-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11) - Reglamento de Viviendas Fiscales +4\|La Gaceta 34941]] del 2019-05-11 |
 | Páginas | A. 27 - 29 |
 | Según el sumario de La Gaceta | Acuerdo número 036-2019 |
 

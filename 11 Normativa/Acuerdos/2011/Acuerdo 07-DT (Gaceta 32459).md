@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 07-DT"
 emisor: "Secretaría de Relaciones Exteriores"
 gaceta_numero: 32459
 gaceta_fecha: "2011-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32459 (2011-03-05)|La Gaceta 32459]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32459 (2011-03-05) - Acuerdo trabajo familiares de diplomáticos +11|La Gaceta 32459]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo No.07-DT."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110305-32459-2/download"
@@ -21,7 +21,7 @@ huella: "57fc9a7e915ca837"
 | Tipo de acto | Acuerdo |
 | Número | 07-DT |
 | Emisor | Secretaría de Relaciones Exteriores |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32459 (2011-03-05)\|La Gaceta 32459]] del 2011-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32459 (2011-03-05) - Acuerdo trabajo familiares de diplomáticos +11\|La Gaceta 32459]] del 2011-03-05 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No.07-DT. |
 

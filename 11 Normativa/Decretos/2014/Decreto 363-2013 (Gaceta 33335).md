@@ -6,7 +6,7 @@ titulo: "DECRETO No. 363-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33335
 gaceta_fecha: "2014-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33335 (2014-01-22)|La Gaceta 33335]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33335 (2014-01-22) - Ley Orgánica del Poder Legislativo +2|La Gaceta 33335]]"
 paginas: "A. 2 - 13"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140122-33335/download"
@@ -21,7 +21,7 @@ huella: "0c7272ec1ff60f2e"
 | Tipo de acto | Decreto |
 | Número | 363-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33335 (2014-01-22)\|La Gaceta 33335]] del 2014-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33335 (2014-01-22) - Ley Orgánica del Poder Legislativo +2\|La Gaceta 33335]] del 2014-01-22 |
 | Páginas | A. 2 - 13 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

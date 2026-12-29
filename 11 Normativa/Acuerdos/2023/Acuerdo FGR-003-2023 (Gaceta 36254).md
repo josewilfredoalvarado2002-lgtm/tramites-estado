@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-003-2023"
 emisor: "Ministerio Público"
 gaceta_numero: 36254
 gaceta_fecha: "2023-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36254 (2023-06-14)|La Gaceta 36254]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36254 (2023-06-14) - Reglamento Ley de Vehículos Decomisados|La Gaceta 36254]]"
 paginas: "A. 1 - 28"
 sumario: "Acuerdo No. FGR-003-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230614-36254/download"
@@ -21,7 +21,7 @@ huella: "ca6ef9743594be06"
 | Tipo de acto | Acuerdo |
 | Número | FGR-003-2023 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36254 (2023-06-14)\|La Gaceta 36254]] del 2023-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36254 (2023-06-14) - Reglamento Ley de Vehículos Decomisados\|La Gaceta 36254]] del 2023-06-14 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-003-2023 |
 

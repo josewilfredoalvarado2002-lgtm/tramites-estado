@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-125-2022"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 35926
 gaceta_fecha: "2022-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35926 (2022-05-18)|La Gaceta 35926]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35926 (2022-05-18) - Convenio de compra y venta de grano|La Gaceta 35926]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. SAG-125-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220518-35926/download"
@@ -21,7 +21,7 @@ huella: "88f9fb248f8bcc58"
 | Tipo de acto | Acuerdo |
 | Número | SAG-125-2022 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35926 (2022-05-18)\|La Gaceta 35926]] del 2022-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35926 (2022-05-18) - Convenio de compra y venta de grano\|La Gaceta 35926]] del 2022-05-18 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-125-2022 |
 

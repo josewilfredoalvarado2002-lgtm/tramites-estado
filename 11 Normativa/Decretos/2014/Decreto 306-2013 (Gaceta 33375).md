@@ -6,7 +6,7 @@ titulo: "DECRETO No. 306-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33375
 gaceta_fecha: "2014-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33375 (2014-03-10)|La Gaceta 33375]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33375 (2014-03-10) - Contratos de fideicomiso de COALIANZA +11|La Gaceta 33375]]"
 paginas: "A. 1 - 15"
 sumario: "Decretos Nos. 306-2013 y 373-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140310-33375/download"
@@ -21,7 +21,7 @@ huella: "d35615978e56c384"
 | Tipo de acto | Decreto |
 | Número | 306-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33375 (2014-03-10)\|La Gaceta 33375]] del 2014-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33375 (2014-03-10) - Contratos de fideicomiso de COALIANZA +11\|La Gaceta 33375]] del 2014-03-10 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | Decretos Nos. 306-2013 y 373-2013. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto Hondureño de Seguridad Social"
 gaceta_numero: 34197
 gaceta_fecha: "2016-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34197 (2016-11-26)|La Gaceta 34197]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34197 (2016-11-26) - Reglamento de Amnistía del IHSS +7|La Gaceta 34197]]"
 paginas: "A. 12 - 17"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161126-34197/download"
@@ -21,7 +21,7 @@ huella: "3662c0f45f93363f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto Hondureño de Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34197 (2016-11-26)\|La Gaceta 34197]] del 2016-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34197 (2016-11-26) - Reglamento de Amnistía del IHSS +7\|La Gaceta 34197]] del 2016-11-26 |
 | Páginas | A. 12 - 17 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

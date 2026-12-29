@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM-064-2017.
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34465
 gaceta_fecha: "2017-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34465 (2017-10-13)|La Gaceta 34465]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34465 (2017-10-13) - Reforma Decreto PCM-033-2017, deportes|La Gaceta 34465]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM-064-2017.; Acuerdo Número: 540"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171013-34465/download"
@@ -21,7 +21,7 @@ huella: "b3a02e769ee1e366"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34465 (2017-10-13)\|La Gaceta 34465]] del 2017-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34465 (2017-10-13) - Reforma Decreto PCM-033-2017, deportes\|La Gaceta 34465]] del 2017-10-13 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-064-2017.; Acuerdo Número: 540 |
 

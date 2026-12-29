@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 02-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36160
 gaceta_fecha: "2023-02-20"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36160 (2023-02-20)|La Gaceta 36160]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36160 (2023-02-20) - Prórroga de restricción de derechos +1|La Gaceta 36160]]"
 paginas: "A. 11 - 12"
 sumario: "Decreto Ejecutivo Número PCM 10-2023Decreto Ejecutivo Número 02-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230220-36160/download"
@@ -21,7 +21,7 @@ huella: "14b9cdd5b583f9b2"
 | Tipo de acto | Decreto |
 | Número | 02-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36160 (2023-02-20)\|La Gaceta 36160]] del 2023-02-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36160 (2023-02-20) - Prórroga de restricción de derechos +1\|La Gaceta 36160]] del 2023-02-20 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 10-2023Decreto Ejecutivo Número 02-2023 |
 

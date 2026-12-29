@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33865
 gaceta_fecha: "2015-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33865 (2015-10-24)|La Gaceta 33865]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33865 (2015-10-24) - Avisos judiciales +4|La Gaceta 33865]]"
 paginas: "A. 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151024-33865/download"
@@ -21,7 +21,7 @@ huella: "4e686fd06896deba"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33865 (2015-10-24)\|La Gaceta 33865]] del 2015-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33865 (2015-10-24) - Avisos judiciales +4\|La Gaceta 33865]] del 2015-10-24 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

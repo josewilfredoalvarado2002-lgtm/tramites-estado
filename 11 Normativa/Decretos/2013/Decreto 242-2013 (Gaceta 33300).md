@@ -6,7 +6,7 @@ titulo: "DECRETO No. 242-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33300
 gaceta_fecha: "2013-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33300 (2013-12-10)|La Gaceta 33300]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33300 (2013-12-10) - Reforma Decreto 183-2012, Bonos Soberanos|La Gaceta 33300]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO242-2013 Decreta: Reformar el Artículo 1 del Decreto Legislativo No. 183-2012 del 28 de noviembre de 2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131210-33300/download"
@@ -21,7 +21,7 @@ huella: "e2bc481a4795f706"
 | Tipo de acto | Decreto |
 | Número | 242-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33300 (2013-12-10)\|La Gaceta 33300]] del 2013-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33300 (2013-12-10) - Reforma Decreto 183-2012, Bonos Soberanos\|La Gaceta 33300]] del 2013-12-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO242-2013 Decreta: Reformar el Artículo 1 del Decreto Legislativo No. 183-2012 del 28 de noviembre de 2012. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 8-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 33962
 gaceta_fecha: "2016-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17)|La Gaceta 33962]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17) - Reglamento Ley de Centros de Llamadas +3|La Gaceta 33962]]"
 paginas: "A. 12 - 13"
 sumario: "Acuerdo Ejecutivo No. 008-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160217-33962/download"
@@ -21,7 +21,7 @@ huella: "9db838c7b1f9f568"
 | Tipo de acto | Decreto |
 | Número | 8-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17)\|La Gaceta 33962]] del 2016-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17) - Reglamento Ley de Centros de Llamadas +3\|La Gaceta 33962]] del 2016-02-17 |
 | Páginas | A. 12 - 13 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 008-2016 |
 

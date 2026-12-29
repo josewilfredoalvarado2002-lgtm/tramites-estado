@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ministerial 243-2017."
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34464
 gaceta_fecha: "2017-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34464 (2017-10-11)|La Gaceta 34464]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34464 (2017-10-11) - Reglamento para la Baja Honrosa|La Gaceta 34464]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial 243-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171011-34464/download"
@@ -21,7 +21,7 @@ huella: "98a06415b5e5bb86"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34464 (2017-10-11)\|La Gaceta 34464]] del 2017-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34464 (2017-10-11) - Reglamento para la Baja Honrosa\|La Gaceta 34464]] del 2017-10-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial 243-2017. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 020-B-SEDESOL-2023"
 emisor: "Secretaría de Estado en los Despachos de Desarrollo Social"
 gaceta_numero: 36275
 gaceta_fecha: "2023-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36275 (2023-07-07)|La Gaceta 36275]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36275 (2023-07-07) - Reglamento Mi Beca para Escalar +2|La Gaceta 36275]]"
 paginas: "A. 11 - 20"
 sumario: "Acuerdo No. 003-PROASOL-2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DESARROLLO SOCIAL: Acuerdo Ministerial No. 020-B-SEDESOL -2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. SAG-098-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230707-36275/download"
@@ -21,7 +21,7 @@ huella: "f8d84c4b6558bb4e"
 | Tipo de acto | Acuerdo |
 | Número | 020-B-SEDESOL-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36275 (2023-07-07)\|La Gaceta 36275]] del 2023-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36275 (2023-07-07) - Reglamento Mi Beca para Escalar +2\|La Gaceta 36275]] del 2023-07-07 |
 | Páginas | A. 11 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 003-PROASOL-2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DESARROLLO SOCIAL: Acuerdo Ministerial No. 020-B-SEDESOL -2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. SAG-098-2023 |
 

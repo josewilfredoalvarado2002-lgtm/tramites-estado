@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 98-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35075
 gaceta_fecha: "2019-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35075 (2019-10-17)|La Gaceta 35075]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35075 (2019-10-17) - Contratación directa de INVEST-Honduras +3|La Gaceta 35075]]"
 paginas: "A. 43"
 sumario: "Acuerdos Nos. 98-2019, 99-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191017-35075/download"
@@ -21,7 +21,7 @@ huella: "1bc44e0071d58752"
 | Tipo de acto | Acuerdo |
 | Número | 98-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35075 (2019-10-17)\|La Gaceta 35075]] del 2019-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35075 (2019-10-17) - Contratación directa de INVEST-Honduras +3\|La Gaceta 35075]] del 2019-10-17 |
 | Páginas | A. 43 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 98-2019, 99-2019 |
 

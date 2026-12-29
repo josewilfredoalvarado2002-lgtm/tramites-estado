@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO NÚMERO 001-A-2024"
 emisor: "Instituto de Crédito Educativo EDUCREDITO"
 gaceta_numero: 36624
 gaceta_fecha: "2024-08-28"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36624 (2024-08-28)|La Gaceta 36624]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36624 (2024-08-28) - Delegaciones (2)|La Gaceta 36624]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Número 001-A-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240828-36624/download"
@@ -21,7 +21,7 @@ huella: "443b842cd36f2b2d"
 | Tipo de acto | Acuerdo |
 | Número | 001-A-2024 |
 | Emisor | Instituto de Crédito Educativo EDUCREDITO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36624 (2024-08-28)\|La Gaceta 36624]] del 2024-08-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36624 (2024-08-28) - Delegaciones (2)\|La Gaceta 36624]] del 2024-08-28 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 001-A-2024 |
 

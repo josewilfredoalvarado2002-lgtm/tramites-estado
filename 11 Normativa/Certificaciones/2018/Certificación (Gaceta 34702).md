@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34702
 gaceta_fecha: "2018-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34702 (2018-07-26)|La Gaceta 34702]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34702 (2018-07-26) - Mesa Nacional de Monitoreo Biológico +1|La Gaceta 34702]]"
 paginas: "A. 3 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180726-34702/download"
@@ -21,7 +21,7 @@ huella: "e7f2e7034574a53f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34702 (2018-07-26)\|La Gaceta 34702]] del 2018-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34702 (2018-07-26) - Mesa Nacional de Monitoreo Biológico +1\|La Gaceta 34702]] del 2018-07-26 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

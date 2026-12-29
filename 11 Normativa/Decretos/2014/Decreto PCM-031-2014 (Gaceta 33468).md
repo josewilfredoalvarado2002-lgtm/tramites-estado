@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO PCM-031-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33468
 gaceta_fecha: "2014-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33468 (2014-07-02)|La Gaceta 33468]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33468 (2014-07-02) - Intervención de la Dirección de Transporte +1|La Gaceta 33468]]"
 paginas: "A. 4 - 8"
 sumario: "Decretos Ejecutivos Nos.: 002-2014 y PCM-031-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140702-33468/download"
@@ -21,7 +21,7 @@ huella: "722cf4eb496a4344"
 | Tipo de acto | Decreto |
 | Número | PCM-031-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33468 (2014-07-02)\|La Gaceta 33468]] del 2014-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33468 (2014-07-02) - Intervención de la Dirección de Transporte +1\|La Gaceta 33468]] del 2014-07-02 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: 002-2014 y PCM-031-2014 |
 

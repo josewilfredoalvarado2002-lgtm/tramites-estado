@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 60-2011"
 emisor: "Instituto Nacional Agrario"
 gaceta_numero: 32464
 gaceta_fecha: "2011-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32464 (2011-03-11)|La Gaceta 32464]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32464 (2011-03-11) - Reglamento de Compras Locales +4|La Gaceta 32464]]"
 paginas: "A. 8"
 sumario: "Acuerdo No. 60-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110311-32464/download"
@@ -21,7 +21,7 @@ huella: "b7c5d5417edb2ed9"
 | Tipo de acto | Acuerdo |
 | Número | 60-2011 |
 | Emisor | Instituto Nacional Agrario |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32464 (2011-03-11)\|La Gaceta 32464]] del 2011-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32464 (2011-03-11) - Reglamento de Compras Locales +4\|La Gaceta 32464]] del 2011-03-11 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 60-2011. |
 

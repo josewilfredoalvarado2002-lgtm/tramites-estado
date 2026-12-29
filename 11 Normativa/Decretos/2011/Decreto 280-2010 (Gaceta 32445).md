@@ -6,7 +6,7 @@ titulo: "DECRETO No. 280-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32445
 gaceta_fecha: "2011-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32445 (2011-02-17)|La Gaceta 32445]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32445 (2011-02-17) - Prórroga de veda de permisos de explotación +2|La Gaceta 32445]]"
 paginas: "A. 25"
 sumario: "Decreto No.: 229-2010 y 280-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110217-32445/download"
@@ -21,7 +21,7 @@ huella: "b49bbe9968ed23e9"
 | Tipo de acto | Decreto |
 | Número | 280-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32445 (2011-02-17)\|La Gaceta 32445]] del 2011-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32445 (2011-02-17) - Prórroga de veda de permisos de explotación +2\|La Gaceta 32445]] del 2011-02-17 |
 | Páginas | A. 25 |
 | Según el sumario de La Gaceta | Decreto No.: 229-2010 y 280-2010. |
 

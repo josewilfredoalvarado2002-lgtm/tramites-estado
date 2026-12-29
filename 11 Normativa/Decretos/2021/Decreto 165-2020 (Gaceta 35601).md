@@ -6,7 +6,7 @@ titulo: "DECRETO No. 165-2020"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35601
 gaceta_fecha: "2021-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35601 (2021-05-17)|La Gaceta 35601]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35601 (2021-05-17) - Compra de excavadora, Nueva Arcadia|La Gaceta 35601]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 165-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210517-35601/download"
@@ -21,7 +21,7 @@ huella: "7a079fe693342f54"
 | Tipo de acto | Decreto |
 | Número | 165-2020 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35601 (2021-05-17)\|La Gaceta 35601]] del 2021-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35601 (2021-05-17) - Compra de excavadora, Nueva Arcadia\|La Gaceta 35601]] del 2021-05-17 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 165-2020 |
 

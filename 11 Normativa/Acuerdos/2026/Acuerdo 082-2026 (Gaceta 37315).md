@@ -6,7 +6,7 @@ titulo: "ACUERDO OPCE No. 082-2026"
 emisor: "OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR"
 gaceta_numero: 37315
 gaceta_fecha: "2026-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37315 (2026-12-08)|La Gaceta 37315]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37315 (2026-12-08) - Reforma Ley contra Lavado de Activos +2|La Gaceta 37315]]"
 paginas: "A. 61 - 64"
 sumario: "Acuerdos OPCE Nos. 070-2026, 082-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261208-37315/download"
@@ -21,7 +21,7 @@ huella: "292f0bd1c6cf1ecd"
 | Tipo de acto | Acuerdo |
 | Número | 082-2026 |
 | Emisor | OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37315 (2026-12-08)\|La Gaceta 37315]] del 2026-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37315 (2026-12-08) - Reforma Ley contra Lavado de Activos +2\|La Gaceta 37315]] del 2026-12-08 |
 | Páginas | A. 61 - 64 |
 | Según el sumario de La Gaceta | Acuerdos OPCE Nos. 070-2026, 082-2026 |
 

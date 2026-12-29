@@ -6,7 +6,7 @@ titulo: "DECRETO No. 12-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32774
 gaceta_fecha: "2012-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16)|La Gaceta 32774]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16) - Bono compensatorio al transporte +15|La Gaceta 32774]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 12-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120316-32774/download"
@@ -21,7 +21,7 @@ huella: "62b5d0d06fdc9fd5"
 | Tipo de acto | Decreto |
 | Número | 12-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16)\|La Gaceta 32774]] del 2012-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16) - Bono compensatorio al transporte +15\|La Gaceta 32774]] del 2012-03-16 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 12-2012 |
 

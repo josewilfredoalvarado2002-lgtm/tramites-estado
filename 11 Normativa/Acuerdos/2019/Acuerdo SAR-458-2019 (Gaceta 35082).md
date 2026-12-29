@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-458-2019"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 35082
 gaceta_fecha: "2019-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35082 (2019-10-26)|La Gaceta 35082]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35082 (2019-10-26) - Reforma Manual de Puestos Docentes +5|La Gaceta 35082]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo número SAR-458-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191026-35082/download"
@@ -21,7 +21,7 @@ huella: "1f0770aacd8a1892"
 | Tipo de acto | Acuerdo |
 | Número | SAR-458-2019 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35082 (2019-10-26)\|La Gaceta 35082]] del 2019-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35082 (2019-10-26) - Reforma Manual de Puestos Docentes +5\|La Gaceta 35082]] del 2019-10-26 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo número SAR-458-2019 |
 

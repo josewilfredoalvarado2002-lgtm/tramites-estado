@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 6-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36783
 gaceta_fecha: "2025-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36783 (2025-03-06)|La Gaceta 36783]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36783 (2025-03-06) - Nombramientos y cancelaciones (5)|La Gaceta 36783]]"
 paginas: "A. 4"
 sumario: "Acuerdos Ejecutivos Nos. 3-2025, 6-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250306-36783/download"
@@ -21,7 +21,7 @@ huella: "a9d9aa5af423a72e"
 | Tipo de acto | Acuerdo |
 | Número | 6-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36783 (2025-03-06)\|La Gaceta 36783]] del 2025-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36783 (2025-03-06) - Nombramientos y cancelaciones (5)\|La Gaceta 36783]] del 2025-03-06 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 3-2025, 6-2025 |
 

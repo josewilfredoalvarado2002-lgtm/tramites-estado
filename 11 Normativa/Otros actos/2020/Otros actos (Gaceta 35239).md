@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Cree-053; MARCO MACRO FISCAL DE
 emisor: "COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA - CREE"
 gaceta_numero: 35239
 gaceta_fecha: "2020-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35239 (2020-04-30)|La Gaceta 35239]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35239 (2020-04-30) - Tarifas de la ENEE, mayo 2020|La Gaceta 35239]]"
 paginas: "A. 1 - 104"
 sumario: "Acuerdo Cree-053; MARCO MACRO FISCAL DE MEDIANO PLAZO (MMFMP) 2021-2024Anexo al Decreto Ejecutivo númeroPCM-032-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200430-35239/download"
@@ -21,7 +21,7 @@ huella: "3a513bfe58ed9720"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA - CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35239 (2020-04-30)\|La Gaceta 35239]] del 2020-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35239 (2020-04-30) - Tarifas de la ENEE, mayo 2020\|La Gaceta 35239]] del 2020-04-30 |
 | Páginas | A. 1 - 104 |
 | Según el sumario de La Gaceta | Acuerdo Cree-053; MARCO MACRO FISCAL DE MEDIANO PLAZO (MMFMP) 2021-2024Anexo al Decreto Ejecutivo númeroPCM-032-2020 |
 

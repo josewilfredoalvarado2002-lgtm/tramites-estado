@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34845
 gaceta_fecha: "2019-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34845 (2019-01-15)|La Gaceta 34845]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34845 (2019-01-15) - Interpretación de la Amnistía Vehicular +5|La Gaceta 34845]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190115-34845/download"
@@ -21,7 +21,7 @@ huella: "019991fa9420b6d8"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34845 (2019-01-15)\|La Gaceta 34845]] del 2019-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34845 (2019-01-15) - Interpretación de la Amnistía Vehicular +5\|La Gaceta 34845]] del 2019-01-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

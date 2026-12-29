@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1560-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37060
 gaceta_fecha: "2026-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37060 (2026-02-03)|La Gaceta 37060]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37060 (2026-02-03) - Personalidad jurídica agua Aguas del Padre|La Gaceta 37060]]"
 paginas: "A. 1 - 12"
 sumario: "Certificación, Resolución No. 1560-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260203-37060/download"
@@ -21,7 +21,7 @@ huella: "84a2d1d7db81b95e"
 | Tipo de acto | Resolución |
 | Número | 1560-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37060 (2026-02-03)\|La Gaceta 37060]] del 2026-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37060 (2026-02-03) - Personalidad jurídica agua Aguas del Padre\|La Gaceta 37060]] del 2026-02-03 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1560-2024 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACION"
 emisor: "No consta en la fuente"
 gaceta_numero: 33164
 gaceta_fecha: "2013-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33164 (2013-07-01)|La Gaceta 33164]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33164 (2013-07-01) - Diputada Emérita +3|La Gaceta 33164]]"
 paginas: "A. 84 - 88"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130701-33164/download"
@@ -21,7 +21,7 @@ huella: "ecd1bfa204008e11"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33164 (2013-07-01)\|La Gaceta 33164]] del 2013-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33164 (2013-07-01) - Diputada Emérita +3\|La Gaceta 33164]] del 2013-07-01 |
 | Páginas | A. 84 - 88 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

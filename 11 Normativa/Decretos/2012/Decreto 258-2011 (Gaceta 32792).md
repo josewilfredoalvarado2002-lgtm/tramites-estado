@@ -6,7 +6,7 @@ titulo: "DECRETO No. 258-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32792
 gaceta_fecha: "2012-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32792 (2012-04-10)|La Gaceta 32792]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32792 (2012-04-10) - Reforma Ley de Privación de Dominio +4|La Gaceta 32792]]"
 paginas: "A. 5 - 6"
 sumario: "Decretos Nos.: 182-2011, 184-2011, 185-2011 y 258-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120410-32792/download"
@@ -21,7 +21,7 @@ huella: "5f03583edc3289f6"
 | Tipo de acto | Decreto |
 | Número | 258-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32792 (2012-04-10)\|La Gaceta 32792]] del 2012-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32792 (2012-04-10) - Reforma Ley de Privación de Dominio +4\|La Gaceta 32792]] del 2012-04-10 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Decretos Nos.: 182-2011, 184-2011, 185-2011 y 258-2011. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 02-2017"
 emisor: "Instituto Nacional Penitenciario"
 gaceta_numero: 34499
 gaceta_fecha: "2017-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34499 (2017-11-23)|La Gaceta 34499]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34499 (2017-11-23) - Plan de Manejo Reserva El Pital +4|La Gaceta 34499]]"
 paginas: "A. 9 - 16"
 sumario: "Acuerdos números 030-2016, 032-2016, 033-2016, 035-2016.INSTITUTO NACIONAL PENITENCIARIO: Acuerdo No. 02-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 18-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171023-34499/download"
@@ -21,7 +21,7 @@ huella: "8ba7cf0c7a952ffb"
 | Tipo de acto | Acuerdo |
 | Número | 02-2017 |
 | Emisor | Instituto Nacional Penitenciario |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34499 (2017-11-23)\|La Gaceta 34499]] del 2017-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34499 (2017-11-23) - Plan de Manejo Reserva El Pital +4\|La Gaceta 34499]] del 2017-11-23 |
 | Páginas | A. 9 - 16 |
 | Según el sumario de La Gaceta | Acuerdos números 030-2016, 032-2016, 033-2016, 035-2016.INSTITUTO NACIONAL PENITENCIARIO: Acuerdo No. 02-2017; TRIBUNAL SUPREMO ELECTORAL: Acuerdo No. 18-2017. |
 

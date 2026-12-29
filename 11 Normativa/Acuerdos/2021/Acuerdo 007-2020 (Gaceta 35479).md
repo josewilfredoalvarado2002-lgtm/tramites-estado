@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 007-2020"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 35479
 gaceta_fecha: "2021-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35479 (2021-01-06)|La Gaceta 35479]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35479 (2021-01-06) - Megaproyectos de interés nacional +3|La Gaceta 35479]]"
 paginas: "A. 12 - 16"
 sumario: "Acuerdos Ejecutivos 005-2020, No. 006-2020, 007-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210106-35479/download"
@@ -21,7 +21,7 @@ huella: "0b4042d18b915cfb"
 | Tipo de acto | Acuerdo |
 | Número | 007-2020 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35479 (2021-01-06)\|La Gaceta 35479]] del 2021-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35479 (2021-01-06) - Megaproyectos de interés nacional +3\|La Gaceta 35479]] del 2021-01-06 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos 005-2020, No. 006-2020, 007-2020 |
 

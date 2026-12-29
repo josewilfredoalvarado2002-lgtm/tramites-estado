@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 0720"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32579
 gaceta_fecha: "2011-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32579 (2011-07-28)|La Gaceta 32579]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32579 (2011-07-28) - Consejera Propietaria de BANHPROVI +4|La Gaceta 32579]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Número 0720."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110728-32579/download"
@@ -21,7 +21,7 @@ huella: "8fd1395bab8972ac"
 | Tipo de acto | Acuerdo |
 | Número | 0720 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32579 (2011-07-28)\|La Gaceta 32579]] del 2011-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32579 (2011-07-28) - Consejera Propietaria de BANHPROVI +4\|La Gaceta 32579]] del 2011-07-28 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 0720. |
 

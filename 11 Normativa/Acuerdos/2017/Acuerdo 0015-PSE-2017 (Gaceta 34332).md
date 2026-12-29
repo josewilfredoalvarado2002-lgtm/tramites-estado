@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0015-PSE-2017"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34332
 gaceta_fecha: "2017-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34332 (2017-05-08)|La Gaceta 34332]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34332 (2017-05-08) - Derogación de acuerdos ejecutivos +1|La Gaceta 34332]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 0015-PSE-2017 y 0016-PSE-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170508-34332/download"
@@ -21,7 +21,7 @@ huella: "61be6a509507534b"
 | Tipo de acto | Acuerdo |
 | Número | 0015-PSE-2017 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34332 (2017-05-08)\|La Gaceta 34332]] del 2017-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34332 (2017-05-08) - Derogación de acuerdos ejecutivos +1\|La Gaceta 34332]] del 2017-05-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0015-PSE-2017 y 0016-PSE-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 13/2020. Sesión No. 3851 del 20 de agosto"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35349
 gaceta_fecha: "2020-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35349 (2020-08-21)|La Gaceta 35349]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35349 (2020-08-21) - Reforma Reglamento Fondo de Garantía Mipymes|La Gaceta 35349]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. 13/2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200821-35349/download"
@@ -21,7 +21,7 @@ huella: "408cf40fce776b3c"
 | Tipo de acto | Acuerdo |
 | Número | 13/2020 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35349 (2020-08-21)\|La Gaceta 35349]] del 2020-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35349 (2020-08-21) - Reforma Reglamento Fondo de Garantía Mipymes\|La Gaceta 35349]] del 2020-08-21 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 13/2020 |
 

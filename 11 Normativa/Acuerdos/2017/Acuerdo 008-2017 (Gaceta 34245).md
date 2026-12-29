@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 008-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34245
 gaceta_fecha: "2017-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34245 (2017-01-21)|La Gaceta 34245]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34245 (2017-01-21) - Reforma Reglamento Evaluación Ambiental +3|La Gaceta 34245]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo número 008-2017 A."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170121-34245/download"
@@ -21,7 +21,7 @@ huella: "1bbd15791a374f84"
 | Tipo de acto | Acuerdo |
 | Número | 008-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34245 (2017-01-21)\|La Gaceta 34245]] del 2017-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34245 (2017-01-21) - Reforma Reglamento Evaluación Ambiental +3\|La Gaceta 34245]] del 2017-01-21 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número 008-2017 A. |
 

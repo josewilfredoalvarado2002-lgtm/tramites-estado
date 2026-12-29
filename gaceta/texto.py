@@ -309,8 +309,9 @@ def ruta_mes(fecha):
 
 
 def ruta_edicion(ed, repetida=False):
-    """repetida: el portal enlaza el PDF de otra edición. Lleva otro nombre para no ocupar el de la edición verdadera."""
-    extra = " - Enlace repetido del portal" if repetida else ""
+    """repetida: el portal enlaza el PDF de otra edición. Lleva otro nombre para no ocupar el de la edición verdadera.
+    ed["nombre"]: el tema, que lo pone gaceta/nombres.py."""
+    extra = " - Enlace repetido del portal" if repetida else f" - {ed['nombre']}" if ed.get("nombre") else ""
     return f"{CARPETA}/La Gaceta/{ed['fecha'][:4]}/La Gaceta {ed['numero']} ({ed['fecha']}){extra}.md"
 
 

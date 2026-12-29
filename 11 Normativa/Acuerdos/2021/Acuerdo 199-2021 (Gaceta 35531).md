@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 199-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35531
 gaceta_fecha: "2021-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35531 (2021-03-01)|La Gaceta 35531]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35531 (2021-03-01) - Reglamento Liquidación Fondos a Partidos +2|La Gaceta 35531]]"
 paginas: "A. 5 - 9"
 sumario: "Acuerdos Nos. 199-2021, 200-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210301-35531/download"
@@ -21,7 +21,7 @@ huella: "513bf727eef490da"
 | Tipo de acto | Acuerdo |
 | Número | 199-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35531 (2021-03-01)\|La Gaceta 35531]] del 2021-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35531 (2021-03-01) - Reglamento Liquidación Fondos a Partidos +2\|La Gaceta 35531]] del 2021-03-01 |
 | Páginas | A. 5 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 199-2021, 200-2021 |
 

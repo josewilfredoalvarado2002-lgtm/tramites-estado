@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 01-2011"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32745
 gaceta_fecha: "2012-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32745 (2012-02-11)|La Gaceta 32745]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32745 (2012-02-11) - Amnistía para deudas con el Estado +7|La Gaceta 32745]]"
 paginas: "A. 5 - 8"
 sumario: "Resolución No. 01-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120211-32746/download"
@@ -21,7 +21,7 @@ huella: "d9f586625e5941b5"
 | Tipo de acto | Resolución |
 | Número | 01-2011 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32745 (2012-02-11)\|La Gaceta 32745]] del 2012-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32745 (2012-02-11) - Amnistía para deudas con el Estado +7\|La Gaceta 32745]] del 2012-02-11 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 01-2011. |
 

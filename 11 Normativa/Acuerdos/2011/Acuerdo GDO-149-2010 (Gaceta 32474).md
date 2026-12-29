@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-149-2010"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32474
 gaceta_fecha: "2011-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32474 (2011-03-23)|La Gaceta 32474]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32474 (2011-03-23) - Reforma Estatutos de la CONDEPAH +13|La Gaceta 32474]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos.: 040-2010, 041-2010, 042-2010, 043-2010, 044-2010, 045-2010, GDO146-2010, GDO-147-2010, GDO-148-2010,GDO-149-2010, GDO-150-2010, GDO-151-2010, GDO-152-2010, GDO-153-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110323-32474/download"
@@ -21,7 +21,7 @@ huella: "882f788ac4e090ba"
 | Tipo de acto | Acuerdo |
 | Número | GDO-149-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32474 (2011-03-23)\|La Gaceta 32474]] del 2011-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32474 (2011-03-23) - Reforma Estatutos de la CONDEPAH +13\|La Gaceta 32474]] del 2011-03-23 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 040-2010, 041-2010, 042-2010, 043-2010, 044-2010, 045-2010, GDO146-2010, GDO-147-2010, GDO-148-2010,GDO-149-2010, GDO-150-2010, GDO-151-2010, GDO-152-2010, GDO-153-2010. |
 

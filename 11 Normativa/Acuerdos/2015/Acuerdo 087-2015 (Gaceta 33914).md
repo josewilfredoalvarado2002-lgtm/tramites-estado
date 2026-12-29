@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 087-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33914
 gaceta_fecha: "2015-12-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33914 (2015-12-21)|La Gaceta 33914]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33914 (2015-12-21) - Financiamiento con Artigiancassa +5|La Gaceta 33914]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo No. 087-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151221-33914/download"
@@ -21,7 +21,7 @@ huella: "7ebceb1245b52d3e"
 | Tipo de acto | Acuerdo |
 | Número | 087-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33914 (2015-12-21)\|La Gaceta 33914]] del 2015-12-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33914 (2015-12-21) - Financiamiento con Artigiancassa +5\|La Gaceta 33914]] del 2015-12-21 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 087-2015. |
 

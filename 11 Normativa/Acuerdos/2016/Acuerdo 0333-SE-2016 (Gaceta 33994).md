@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0333-SE-2016"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33994
 gaceta_fecha: "2016-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33994 (2016-03-29)|La Gaceta 33994]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33994 (2016-03-29) - Planes de estudio Educación en Casa +1|La Gaceta 33994]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo No. 0333-SE-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160329-33994/download"
@@ -21,7 +21,7 @@ huella: "afbc18495f9f2fb4"
 | Tipo de acto | Acuerdo |
 | Número | 0333-SE-2016 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33994 (2016-03-29)\|La Gaceta 33994]] del 2016-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33994 (2016-03-29) - Planes de estudio Educación en Casa +1\|La Gaceta 33994]] del 2016-03-29 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 0333-SE-2016 |
 

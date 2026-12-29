@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Universidad Nacional de Ciencias Forestales UNACIFOR"
 gaceta_numero: 37281
 gaceta_fecha: "2026-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37281 (2026-10-29)|La Gaceta 37281]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37281 (2026-10-29) - Reforma régimen de quorum del CNE +2|La Gaceta 37281]]"
 paginas: "A. 8 - 48"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261029-37281/download"
@@ -21,7 +21,7 @@ huella: "9f6d2fcf02bdeb03"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Universidad Nacional de Ciencias Forestales UNACIFOR |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37281 (2026-10-29)\|La Gaceta 37281]] del 2026-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37281 (2026-10-29) - Reforma régimen de quorum del CNE +2\|La Gaceta 37281]] del 2026-10-29 |
 | Páginas | A. 8 - 48 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

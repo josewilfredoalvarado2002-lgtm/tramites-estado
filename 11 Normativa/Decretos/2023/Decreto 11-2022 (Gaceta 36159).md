@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 11-2022"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36159
 gaceta_fecha: "2023-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36159 (2023-02-18)|La Gaceta 36159]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36159 (2023-02-18) - Derogación de acuerdos de delegación +3|La Gaceta 36159]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número 11-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230218-36159/download"
@@ -21,7 +21,7 @@ huella: "0ef7cbea72c666d1"
 | Tipo de acto | Decreto |
 | Número | 11-2022 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36159 (2023-02-18)\|La Gaceta 36159]] del 2023-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36159 (2023-02-18) - Derogación de acuerdos de delegación +3\|La Gaceta 36159]] del 2023-02-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número 11-2022 |
 

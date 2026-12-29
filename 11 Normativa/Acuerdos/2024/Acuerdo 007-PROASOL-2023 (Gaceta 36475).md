@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 007-PROASOL-2023"
 emisor: "No consta en la fuente"
 gaceta_numero: 36475
 gaceta_fecha: "2024-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02)|La Gaceta 36475]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02) - Reglamento de Vehículos de PROASOL +4|La Gaceta 36475]]"
 paginas: "A. 3 - 12"
 sumario: "Acuerdo No. 007-PROASOL-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240302-36475/download"
@@ -21,7 +21,7 @@ huella: "8afa9658e32987e3"
 | Tipo de acto | Acuerdo |
 | Número | 007-PROASOL-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02)\|La Gaceta 36475]] del 2024-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02) - Reglamento de Vehículos de PROASOL +4\|La Gaceta 36475]] del 2024-03-02 |
 | Páginas | A. 3 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 007-PROASOL-2023 |
 

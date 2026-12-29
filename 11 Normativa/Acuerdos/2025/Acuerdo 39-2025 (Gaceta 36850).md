@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 39-2025"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 36850
 gaceta_fecha: "2025-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36850 (2025-05-29)|La Gaceta 36850]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36850 (2025-05-29) - Reforma Decreto 69-2024, préstamo municipal +5|La Gaceta 36850]]"
 paginas: "A. 171 - 184"
 sumario: "Certificación, Acuerdo No. 39-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250529-36850/download"
@@ -21,7 +21,7 @@ huella: "5a795e806498625b"
 | Tipo de acto | Acuerdo |
 | Número | 39-2025 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36850 (2025-05-29)\|La Gaceta 36850]] del 2025-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36850 (2025-05-29) - Reforma Decreto 69-2024, préstamo municipal +5\|La Gaceta 36850]] del 2025-05-29 |
 | Páginas | A. 171 - 184 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. 39-2025 |
 

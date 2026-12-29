@@ -6,7 +6,7 @@ titulo: "DECRETO No. 259-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33350
 gaceta_fecha: "2014-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33350 (2014-02-08)|La Gaceta 33350]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33350 (2014-02-08) - Reforma Reglamento Mercado de Divisas +2|La Gaceta 33350]]"
 paginas: "A. 1 - 15"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140208-33350/download"
@@ -21,7 +21,7 @@ huella: "928fc5cb5b6d43b1"
 | Tipo de acto | Decreto |
 | Número | 259-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33350 (2014-02-08)\|La Gaceta 33350]] del 2014-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33350 (2014-02-08) - Reforma Reglamento Mercado de Divisas +2\|La Gaceta 33350]] del 2014-02-08 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

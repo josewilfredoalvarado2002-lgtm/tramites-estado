@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 015-2017"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34382
 gaceta_fecha: "2017-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34382 (2017-07-05)|La Gaceta 34382]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34382 (2017-07-05) - Límites del Parque Azul Meámbar +3|La Gaceta 34382]]"
 paginas: "A. 4 - 10"
 sumario: "Acuerdos Nos. 26-2017 y 35-2017; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo No. 015-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170705-34382/download"
@@ -21,7 +21,7 @@ huella: "ce3b3faab322370b"
 | Tipo de acto | Acuerdo |
 | Número | 015-2017 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34382 (2017-07-05)\|La Gaceta 34382]] del 2017-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34382 (2017-07-05) - Límites del Parque Azul Meámbar +3\|La Gaceta 34382]] del 2017-07-05 |
 | Páginas | A. 4 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 26-2017 y 35-2017; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo No. 015-2017 |
 

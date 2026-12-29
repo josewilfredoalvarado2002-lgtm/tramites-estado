@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 19-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36212
 gaceta_fecha: "2023-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36212 (2023-04-25)|La Gaceta 36212]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36212 (2023-04-25) - Marco Macro Fiscal 2024-2027 +1|La Gaceta 36212]]"
 paginas: "A. 8 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230425-36212/download"
@@ -21,7 +21,7 @@ huella: "477b188ed54be4db"
 | Tipo de acto | Decreto |
 | Número | PCM-19-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36212 (2023-04-25)\|La Gaceta 36212]] del 2023-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36212 (2023-04-25) - Marco Macro Fiscal 2024-2027 +1\|La Gaceta 36212]] del 2023-04-25 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

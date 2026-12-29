@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 32828
 gaceta_fecha: "2012-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32828 (2012-05-24)|La Gaceta 32828]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32828 (2012-05-24) - Reforma Reglamento Ley de Cooperativas +13|La Gaceta 32828]]"
 paginas: "A. 132"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120524-32828/download"
@@ -21,7 +21,7 @@ huella: "701d9c56bb0f1c0a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32828 (2012-05-24)\|La Gaceta 32828]] del 2012-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32828 (2012-05-24) - Reforma Reglamento Ley de Cooperativas +13\|La Gaceta 32828]] del 2012-05-24 |
 | Páginas | A. 132 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

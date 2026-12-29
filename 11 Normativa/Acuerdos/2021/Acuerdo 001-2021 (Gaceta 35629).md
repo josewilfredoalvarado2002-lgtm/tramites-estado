@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D. SENASA 001-2021"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 35629
 gaceta_fecha: "2021-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35629 (2021-06-16)|La Gaceta 35629]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35629 (2021-06-16) - Reglamentos de semillas (2)|La Gaceta 35629]]"
 paginas: "A. 1 - 25"
 sumario: "Acuerdos C.D. SENASA 001-2021, 002-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210616-35629/download"
@@ -21,7 +21,7 @@ huella: "d3da1f4d340a6dbc"
 | Tipo de acto | Acuerdo |
 | Número | 001-2021 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35629 (2021-06-16)\|La Gaceta 35629]] del 2021-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35629 (2021-06-16) - Reglamentos de semillas (2)\|La Gaceta 35629]] del 2021-06-16 |
 | Páginas | A. 1 - 25 |
 | Según el sumario de La Gaceta | Acuerdos C.D. SENASA 001-2021, 002-2021 |
 

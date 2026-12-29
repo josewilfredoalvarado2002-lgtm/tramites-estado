@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 032-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35231
 gaceta_fecha: "2020-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21)|La Gaceta 35231]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21) - Crédito al Gobierno con fondos Stand-By +6|La Gaceta 35231]]"
 paginas: "A. 12 - 13"
 sumario: "Acuerdo Ministerial No. 029-2020Acuerdo Ministerial número 031-2020, 032-2020, 034-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200421-35231/download"
@@ -21,7 +21,7 @@ huella: "8df24d7499de4b6c"
 | Tipo de acto | Acuerdo |
 | Número | 032-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21)\|La Gaceta 35231]] del 2020-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35231 (2020-04-21) - Crédito al Gobierno con fondos Stand-By +6\|La Gaceta 35231]] del 2020-04-21 |
 | Páginas | A. 12 - 13 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 029-2020Acuerdo Ministerial número 031-2020, 032-2020, 034-2020 |
 

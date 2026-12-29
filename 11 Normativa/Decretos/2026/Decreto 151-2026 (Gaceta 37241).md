@@ -6,7 +6,7 @@ titulo: "DECRETO No. 151-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37241
 gaceta_fecha: "2026-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37241 (2026-09-08)|La Gaceta 37241]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37241 (2026-09-08) - Contratos de la AMDC|La Gaceta 37241]]"
 paginas: "A. 1 - 588"
 sumario: "Decreto No. 151-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260908-37241/download"
@@ -21,7 +21,7 @@ huella: "d0c9572cd91fc7b6"
 | Tipo de acto | Decreto |
 | Número | 151-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37241 (2026-09-08)\|La Gaceta 37241]] del 2026-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37241 (2026-09-08) - Contratos de la AMDC\|La Gaceta 37241]] del 2026-09-08 |
 | Páginas | A. 1 - 588 |
 | Según el sumario de La Gaceta | Decreto No. 151-2026 |
 

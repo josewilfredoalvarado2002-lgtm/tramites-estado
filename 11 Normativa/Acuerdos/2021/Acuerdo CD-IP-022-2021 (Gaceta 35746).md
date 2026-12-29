@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. CD-IP-022-2021"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 35746
 gaceta_fecha: "2021-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35746 (2021-10-14)|La Gaceta 35746]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35746 (2021-10-14) - Reglamento Sufragio Lugar de Permanencia +1|La Gaceta 35746]]"
 paginas: "A. 41 - 44"
 sumario: "Certificación, Acuerdo No. CD-IP-022-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211014-35746/download"
@@ -21,7 +21,7 @@ huella: "489669a2ccac0194"
 | Tipo de acto | Acuerdo |
 | Número | CD-IP-022-2021 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35746 (2021-10-14)\|La Gaceta 35746]] del 2021-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35746 (2021-10-14) - Reglamento Sufragio Lugar de Permanencia +1\|La Gaceta 35746]] del 2021-10-14 |
 | Páginas | A. 41 - 44 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. CD-IP-022-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. G.D.F.M. 31-2010"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32719
 gaceta_fecha: "2012-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32719 (2012-01-12)|La Gaceta 32719]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32719 (2012-01-12) - Dispensas de edictos matrimoniales (6)|La Gaceta 32719]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210112-32718/download"
@@ -21,7 +21,7 @@ huella: "3b0c585f55cd4101"
 | Tipo de acto | Acuerdo |
 | Número | G.D.F.M.-31-2010 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32719 (2012-01-12)\|La Gaceta 32719]] del 2012-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32719 (2012-01-12) - Dispensas de edictos matrimoniales (6)\|La Gaceta 32719]] del 2012-01-12 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

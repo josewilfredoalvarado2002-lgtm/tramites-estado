@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 02-2018"
 emisor: "Poder Judicial"
 gaceta_numero: 34783
 gaceta_fecha: "2018-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34783 (2018-11-01)|La Gaceta 34783]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34783 (2018-11-01) - Modificación de Derechos Arancelarios +1|La Gaceta 34783]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 02-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181101-34783/download"
@@ -21,7 +21,7 @@ huella: "f6c23435e61a21ba"
 | Tipo de acto | Acuerdo |
 | Número | 02-2018 |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34783 (2018-11-01)\|La Gaceta 34783]] del 2018-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34783 (2018-11-01) - Modificación de Derechos Arancelarios +1\|La Gaceta 34783]] del 2018-11-01 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 02-2018 |
 

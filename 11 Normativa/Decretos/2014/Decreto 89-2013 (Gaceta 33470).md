@@ -6,7 +6,7 @@ titulo: "DECRETO No. 89-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33470
 gaceta_fecha: "2014-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33470 (2014-07-04)|La Gaceta 33470]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33470 (2014-07-04) - Contrato de energía Generadora El Reto|La Gaceta 33470]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 89-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140704-33470/download"
@@ -21,7 +21,7 @@ huella: "85261bb4ad58b333"
 | Tipo de acto | Decreto |
 | Número | 89-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33470 (2014-07-04)\|La Gaceta 33470]] del 2014-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33470 (2014-07-04) - Contrato de energía Generadora El Reto\|La Gaceta 33470]] del 2014-07-04 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 89-2013 |
 

@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35295
 gaceta_fecha: "2020-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35295 (2020-06-26)|La Gaceta 35295]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35295 (2020-06-26) - Reglamento Estructura Orgánica UTEP-APP +2|La Gaceta 35295]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200626-35295/download"
@@ -21,7 +21,7 @@ huella: "342e7d13b446442b"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35295 (2020-06-26)\|La Gaceta 35295]] del 2020-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35295 (2020-06-26) - Reglamento Estructura Orgánica UTEP-APP +2\|La Gaceta 35295]] del 2020-06-26 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

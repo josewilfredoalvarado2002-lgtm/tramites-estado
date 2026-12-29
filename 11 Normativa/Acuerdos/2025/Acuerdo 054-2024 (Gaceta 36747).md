@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 054-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36747
 gaceta_fecha: "2025-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36747 (2025-01-23)|La Gaceta 36747]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36747 (2025-01-23) - Zonas de Protección Forestal (5)|La Gaceta 36747]]"
 paginas: "A. 19 - 26"
 sumario: "Acuerdos Nos. 051-2024, 052-2024, 053-2024, 054-2024, 055-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250123-36747/download"
@@ -21,7 +21,7 @@ huella: "e0d0ab337ce87102"
 | Tipo de acto | Acuerdo |
 | Número | 054-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36747 (2025-01-23)\|La Gaceta 36747]] del 2025-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36747 (2025-01-23) - Zonas de Protección Forestal (5)\|La Gaceta 36747]] del 2025-01-23 |
 | Páginas | A. 19 - 26 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 051-2024, 052-2024, 053-2024, 054-2024, 055-2024 |
 

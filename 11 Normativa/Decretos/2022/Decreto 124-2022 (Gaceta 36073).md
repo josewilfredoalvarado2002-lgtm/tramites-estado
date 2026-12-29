@@ -6,7 +6,7 @@ titulo: "DECRETO No. 124-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36073
 gaceta_fecha: "2022-11-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36073 (2022-11-10)|La Gaceta 36073]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36073 (2022-11-10) - Préstamo BCIE 2297 +1|La Gaceta 36073]]"
 paginas: "A. 51 - 128"
 sumario: "Decretos Nos. 123-2022, 124-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221110-36073/download"
@@ -21,7 +21,7 @@ huella: "d5490d26760c8537"
 | Tipo de acto | Decreto |
 | Número | 124-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36073 (2022-11-10)\|La Gaceta 36073]] del 2022-11-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36073 (2022-11-10) - Préstamo BCIE 2297 +1\|La Gaceta 36073]] del 2022-11-10 |
 | Páginas | A. 51 - 128 |
 | Según el sumario de La Gaceta | Decretos Nos. 123-2022, 124-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 058-2012"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 32892
 gaceta_fecha: "2012-08-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32892 (2012-08-07)|La Gaceta 32892]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32892 (2012-08-07) - Reforma Ley de Control de Armas de Fuego +1|La Gaceta 32892]]"
 paginas: "A. 3 - 16"
 sumario: "Acuerdo No. 058-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120807-32892/download"
@@ -21,7 +21,7 @@ huella: "fbd6b7f713b1f804"
 | Tipo de acto | Acuerdo |
 | Número | 058-2012 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32892 (2012-08-07)\|La Gaceta 32892]] del 2012-08-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32892 (2012-08-07) - Reforma Ley de Control de Armas de Fuego +1\|La Gaceta 32892]] del 2012-08-07 |
 | Páginas | A. 3 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 058-2012. |
 

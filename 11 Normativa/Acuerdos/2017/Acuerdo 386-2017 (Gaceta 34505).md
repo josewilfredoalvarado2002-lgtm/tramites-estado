@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 386-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34505
 gaceta_fecha: "2017-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34505 (2017-11-30)|La Gaceta 34505]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34505 (2017-11-30) - Ampliación de veda de portación de armas +4|La Gaceta 34505]]"
 paginas: "A. 2 - 6"
 sumario: "Decreto No. 26-2017; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdos Nos. 386-2017, 387-2017, 393-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-083-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171030-34505/download"
@@ -21,7 +21,7 @@ huella: "373a18da64118a8f"
 | Tipo de acto | Acuerdo |
 | Número | 386-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34505 (2017-11-30)\|La Gaceta 34505]] del 2017-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34505 (2017-11-30) - Ampliación de veda de portación de armas +4\|La Gaceta 34505]] del 2017-11-30 |
 | Páginas | A. 2 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 26-2017; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdos Nos. 386-2017, 387-2017, 393-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-083-2017 |
 

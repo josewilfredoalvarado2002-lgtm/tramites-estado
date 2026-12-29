@@ -6,7 +6,7 @@ titulo: "ACUERDO ESPECIAL No. 3"
 emisor: "Comisión Especial para el Proceso de Depuración y Transformación de la Policía Nacional"
 gaceta_numero: 34525
 gaceta_fecha: "2017-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34525 (2017-12-23)|La Gaceta 34525]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34525 (2017-12-23) - Cierre de la DIECP +1|La Gaceta 34525]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdos Especiales, Comisión Especial para el Proceso de Depuración y Transformación de la Policía NacionalAcuerdo Especial No. 3"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171223-34525/download"
@@ -21,7 +21,7 @@ huella: "eceb667da223bd2d"
 | Tipo de acto | Acuerdo |
 | Número | 3 |
 | Emisor | Comisión Especial para el Proceso de Depuración y Transformación de la Policía Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34525 (2017-12-23)\|La Gaceta 34525]] del 2017-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34525 (2017-12-23) - Cierre de la DIECP +1\|La Gaceta 34525]] del 2017-12-23 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Especiales, Comisión Especial para el Proceso de Depuración y Transformación de la Policía NacionalAcuerdo Especial No. 3 |
 

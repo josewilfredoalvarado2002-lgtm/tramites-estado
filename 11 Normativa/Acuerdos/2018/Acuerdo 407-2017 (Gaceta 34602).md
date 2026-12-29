@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 407-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34602
 gaceta_fecha: "2018-03-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34602 (2018-03-26)|La Gaceta 34602]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34602 (2018-03-26) - Contrato en estanques de cosecha de agua|La Gaceta 34602]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 407-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180326-34602/download"
@@ -21,7 +21,7 @@ huella: "c6d42290f02e7df4"
 | Tipo de acto | Acuerdo |
 | Número | 407-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34602 (2018-03-26)\|La Gaceta 34602]] del 2018-03-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34602 (2018-03-26) - Contrato en estanques de cosecha de agua\|La Gaceta 34602]] del 2018-03-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo 407-2017 |
 

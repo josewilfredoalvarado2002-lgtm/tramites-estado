@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 1778"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32430
 gaceta_fecha: "2011-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32430 (2011-01-31)|La Gaceta 32430]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32430 (2011-01-31) - Contrato graderías estadio de La Ceiba +2|La Gaceta 32430]]"
 paginas: "A. 18"
 sumario: "Acuerdo Ejecutivo No. 1778."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110131-32430/download"
@@ -21,7 +21,7 @@ huella: "5bb960819d8af96b"
 | Tipo de acto | Acuerdo |
 | Número | 1778 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32430 (2011-01-31)\|La Gaceta 32430]] del 2011-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32430 (2011-01-31) - Contrato graderías estadio de La Ceiba +2\|La Gaceta 32430]] del 2011-01-31 |
 | Páginas | A. 18 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 1778. |
 

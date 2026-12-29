@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 0488"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32841
 gaceta_fecha: "2012-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32841 (2012-06-08)|La Gaceta 32841]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32841 (2012-06-08) - Préstamo del BID +5|La Gaceta 32841]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 0391, 0511 y Acuerdo Ejecutivo No. 0488."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120608-32841/download"
@@ -21,7 +21,7 @@ huella: "09376bafa1248fbf"
 | Tipo de acto | Acuerdo |
 | Número | 0488 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32841 (2012-06-08)\|La Gaceta 32841]] del 2012-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32841 (2012-06-08) - Préstamo del BID +5\|La Gaceta 32841]] del 2012-06-08 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 0391, 0511 y Acuerdo Ejecutivo No. 0488. |
 

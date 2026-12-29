@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 006-2021"
 emisor: "Comisión Interventora del Sistema Penitenciario Nacional"
 gaceta_numero: 35790
 gaceta_fecha: "2021-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35790 (2021-12-06)|La Gaceta 35790]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35790 (2021-12-06) - Reforma Regl. Ley del Sistema Penitenciario +2|La Gaceta 35790]]"
 paginas: "A. 11 - 16"
 sumario: "Acuerdo número 006-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211206-35790/download"
@@ -21,7 +21,7 @@ huella: "0246e0ef668f9a65"
 | Tipo de acto | Acuerdo |
 | Número | 006-2021 |
 | Emisor | Comisión Interventora del Sistema Penitenciario Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35790 (2021-12-06)\|La Gaceta 35790]] del 2021-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35790 (2021-12-06) - Reforma Regl. Ley del Sistema Penitenciario +2\|La Gaceta 35790]] del 2021-12-06 |
 | Páginas | A. 11 - 16 |
 | Según el sumario de La Gaceta | Acuerdo número 006-2021 |
 

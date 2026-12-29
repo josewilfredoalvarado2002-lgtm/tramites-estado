@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 004-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33347
 gaceta_fecha: "2014-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33347 (2014-02-05)|La Gaceta 33347]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33347 (2014-02-05) - Reforma Ley Ordenamiento Finanzas Públicas +3|La Gaceta 33347]]"
 paginas: "A. 4"
 sumario: "PODER EJECUTIVOACUERDO EJECUTIVO NÚMERO 004-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140205-33347/download"
@@ -21,7 +21,7 @@ huella: "2f472f5afd4edb26"
 | Tipo de acto | Acuerdo |
 | Número | 004-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33347 (2014-02-05)\|La Gaceta 33347]] del 2014-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33347 (2014-02-05) - Reforma Ley Ordenamiento Finanzas Públicas +3\|La Gaceta 33347]] del 2014-02-05 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOACUERDO EJECUTIVO NÚMERO 004-2014. |
 

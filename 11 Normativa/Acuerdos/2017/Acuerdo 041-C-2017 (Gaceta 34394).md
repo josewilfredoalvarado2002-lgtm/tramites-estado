@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo Número 041-C-2017, 0
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 34394
 gaceta_fecha: "2017-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34394 (2017-07-19)|La Gaceta 34394]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34394 (2017-07-19) - Gastos de representación 2017|La Gaceta 34394]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 041-C-2017, 044-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170719-34394/download"
@@ -21,7 +21,7 @@ huella: "0b8a42d4fbff4499"
 | Tipo de acto | Acuerdo |
 | Número | 041-C-2017 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34394 (2017-07-19)\|La Gaceta 34394]] del 2017-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34394 (2017-07-19) - Gastos de representación 2017\|La Gaceta 34394]] del 2017-07-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 041-C-2017, 044-2017 |
 

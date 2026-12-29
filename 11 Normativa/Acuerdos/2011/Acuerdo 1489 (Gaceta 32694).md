@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 1489"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32694
 gaceta_fecha: "2011-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32694 (2011-12-14)|La Gaceta 32694]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32694 (2011-12-14) - Traspaso de terreno, La Planada del Picacho +1|La Gaceta 32694]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo Número 1489."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111214-32694/download"
@@ -21,7 +21,7 @@ huella: "295eb4db8b31ecf9"
 | Tipo de acto | Acuerdo |
 | Número | 1489 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32694 (2011-12-14)\|La Gaceta 32694]] del 2011-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32694 (2011-12-14) - Traspaso de terreno, La Planada del Picacho +1\|La Gaceta 32694]] del 2011-12-14 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 1489. |
 

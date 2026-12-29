@@ -6,7 +6,7 @@ titulo: "DECRETO No. 61-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36595
 gaceta_fecha: "2024-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36595 (2024-07-25)|La Gaceta 36595]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36595 (2024-07-25) - Ley de Acción Climática Comunitaria +1|La Gaceta 36595]]"
 paginas: "A. 4 - 8"
 sumario: "Decreto No. 59-2024, 61-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240725-36595/download"
@@ -21,7 +21,7 @@ huella: "b8f8bdbf5eab3269"
 | Tipo de acto | Decreto |
 | Número | 61-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36595 (2024-07-25)\|La Gaceta 36595]] del 2024-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36595 (2024-07-25) - Ley de Acción Climática Comunitaria +1\|La Gaceta 36595]] del 2024-07-25 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 59-2024, 61-2024 |
 

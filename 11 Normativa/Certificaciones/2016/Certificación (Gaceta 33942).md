@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33942
 gaceta_fecha: "2016-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25)|La Gaceta 33942]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25) - Reforma Código Penal, artículo 332 +1|La Gaceta 33942]]"
 paginas: "A. 5 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160125-33942/download"
@@ -21,7 +21,7 @@ huella: "7fd85016832d5c52"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25)\|La Gaceta 33942]] del 2016-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25) - Reforma Código Penal, artículo 332 +1\|La Gaceta 33942]] del 2016-01-25 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

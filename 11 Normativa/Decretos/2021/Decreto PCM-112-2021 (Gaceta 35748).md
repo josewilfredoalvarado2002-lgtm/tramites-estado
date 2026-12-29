@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-112-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35748
 gaceta_fecha: "2021-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35748 (2021-10-16)|La Gaceta 35748]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35748 (2021-10-16) - Estabilización de precios de combustibles|La Gaceta 35748]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-112-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211016-35748/download"
@@ -21,7 +21,7 @@ huella: "b852d5f3633a8aa0"
 | Tipo de acto | Decreto |
 | Número | PCM-112-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35748 (2021-10-16)\|La Gaceta 35748]] del 2021-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35748 (2021-10-16) - Estabilización de precios de combustibles\|La Gaceta 35748]] del 2021-10-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-112-2021 |
 

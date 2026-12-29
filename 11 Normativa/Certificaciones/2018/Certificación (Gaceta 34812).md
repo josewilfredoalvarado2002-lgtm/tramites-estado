@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34812
 gaceta_fecha: "2018-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34812 (2018-12-05)|La Gaceta 34812]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34812 (2018-12-05) - Transferencia de la COPRISAO +3|La Gaceta 34812]]"
 paginas: "A. 3 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181205-34812/download"
@@ -21,7 +21,7 @@ huella: "b3b9754d0d7398a8"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34812 (2018-12-05)\|La Gaceta 34812]] del 2018-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34812 (2018-12-05) - Transferencia de la COPRISAO +3\|La Gaceta 34812]] del 2018-12-05 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

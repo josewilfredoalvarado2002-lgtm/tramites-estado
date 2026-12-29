@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 866-2022"
 emisor: "SECRETARIA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36096
 gaceta_fecha: "2022-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36096 (2022-12-07)|La Gaceta 36096]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36096 (2022-12-07) - Autorización de viaje, Justicia +1|La Gaceta 36096]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 866-2022Cetificación, Resolución No. 1868-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221207-36096/download"
@@ -21,7 +21,7 @@ huella: "66eccf0060014cc0"
 | Tipo de acto | Acuerdo |
 | Número | 866-2022 |
 | Emisor | SECRETARIA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36096 (2022-12-07)\|La Gaceta 36096]] del 2022-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36096 (2022-12-07) - Autorización de viaje, Justicia +1\|La Gaceta 36096]] del 2022-12-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 866-2022Cetificación, Resolución No. 1868-2021 |
 

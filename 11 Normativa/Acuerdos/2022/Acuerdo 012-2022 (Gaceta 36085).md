@@ -6,7 +6,7 @@ titulo: "ACUERDO SETUR No. 012-2022"
 emisor: "Secretaría de Estado en el Despacho de Turismo"
 gaceta_numero: 36085
 gaceta_fecha: "2022-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36085 (2022-11-24)|La Gaceta 36085]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36085 (2022-11-24) - Nombramiento en Secretaría de Turismo|La Gaceta 36085]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo SETUR No. 012-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221124-36085/download"
@@ -21,7 +21,7 @@ huella: "8a7c6f85f7564bee"
 | Tipo de acto | Acuerdo |
 | Número | 012-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36085 (2022-11-24)\|La Gaceta 36085]] del 2022-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36085 (2022-11-24) - Nombramiento en Secretaría de Turismo\|La Gaceta 36085]] del 2022-11-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo SETUR No. 012-2022 |
 

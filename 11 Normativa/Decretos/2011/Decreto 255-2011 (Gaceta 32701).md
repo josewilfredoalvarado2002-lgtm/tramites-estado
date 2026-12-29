@@ -6,7 +6,7 @@ titulo: "DECRETO No. 255-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32701
 gaceta_fecha: "2011-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32701 (2011-12-22)|La Gaceta 32701]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32701 (2011-12-22) - Ley del INPREMA +28|La Gaceta 32701]]"
 paginas: "A. 1 - 74"
 sumario: "PODER LEGISLATIVO255-2011 Decreta: Apruébase como Estimación de Ingresos de la Administración Central para el Ejercicio Fiscal del 2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111222-32701/download"
@@ -21,7 +21,7 @@ huella: "86c3b980779310c2"
 | Tipo de acto | Decreto |
 | Número | 255-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32701 (2011-12-22)\|La Gaceta 32701]] del 2011-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32701 (2011-12-22) - Ley del INPREMA +28\|La Gaceta 32701]] del 2011-12-22 |
 | Páginas | A. 1 - 74 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO255-2011 Decreta: Apruébase como Estimación de Ingresos de la Administración Central para el Ejercicio Fiscal del 2012. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 013-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33254
 gaceta_fecha: "2013-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33254 (2013-10-16)|La Gaceta 33254]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33254 (2013-10-16) - Estrategia Nacional Propiedad Intelectual +8|La Gaceta 33254]]"
 paginas: "A. 2 - 11"
 sumario: "PODER EJECUTIVO013-2013 Decreta: Aprobar la presente ESTRATEGIA NACIONAL DE PROPIEDAD INTELECTUAL DE HONDURAS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131016-33254/download"
@@ -21,7 +21,7 @@ huella: "75e42c2475b89870"
 | Tipo de acto | Decreto |
 | Número | 013-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33254 (2013-10-16)\|La Gaceta 33254]] del 2013-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33254 (2013-10-16) - Estrategia Nacional Propiedad Intelectual +8\|La Gaceta 33254]] del 2013-10-16 |
 | Páginas | A. 2 - 11 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO013-2013 Decreta: Aprobar la presente ESTRATEGIA NACIONAL DE PROPIEDAD INTELECTUAL DE HONDURAS. |
 

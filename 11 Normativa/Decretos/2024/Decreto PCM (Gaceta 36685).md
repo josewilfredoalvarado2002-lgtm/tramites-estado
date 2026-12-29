@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 34-2024"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36685
 gaceta_fecha: "2024-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36685 (2024-11-09)|La Gaceta 36685]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36685 (2024-11-09) - Emergencia Fitosanitaria por Langosta|La Gaceta 36685]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 34-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241109-36685/download"
@@ -21,7 +21,7 @@ huella: "17d794eff2044fd0"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36685 (2024-11-09)\|La Gaceta 36685]] del 2024-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36685 (2024-11-09) - Emergencia Fitosanitaria por Langosta\|La Gaceta 36685]] del 2024-11-09 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 34-2024 |
 

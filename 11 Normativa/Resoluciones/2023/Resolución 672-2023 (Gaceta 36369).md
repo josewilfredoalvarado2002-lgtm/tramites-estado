@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 672-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36369
 gaceta_fecha: "2023-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36369 (2023-10-28)|La Gaceta 36369]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36369 (2023-10-28) - Personalidad jurídica agua Crucitas No. 2|La Gaceta 36369]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 672-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231028-36369/download"
@@ -21,7 +21,7 @@ huella: "54de659e62b00852"
 | Tipo de acto | Resolución |
 | Número | 672-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36369 (2023-10-28)\|La Gaceta 36369]] del 2023-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36369 (2023-10-28) - Personalidad jurídica agua Crucitas No. 2\|La Gaceta 36369]] del 2023-10-28 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 672-2023 |
 

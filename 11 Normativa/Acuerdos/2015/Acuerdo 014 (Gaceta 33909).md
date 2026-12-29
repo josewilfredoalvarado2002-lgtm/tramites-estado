@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 014"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 33909
 gaceta_fecha: "2015-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33909 (2015-12-15)|La Gaceta 33909]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33909 (2015-12-15) - Reforma Reglamento Alianza Público-Privada +5|La Gaceta 33909]]"
 paginas: "A. 14 - 16"
 sumario: "Acuerdo No. 014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151215-33909-2/download"
@@ -21,7 +21,7 @@ huella: "1cbe496299783636"
 | Tipo de acto | Acuerdo |
 | Número | 014 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33909 (2015-12-15)\|La Gaceta 33909]] del 2015-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33909 (2015-12-15) - Reforma Reglamento Alianza Público-Privada +5\|La Gaceta 33909]] del 2015-12-15 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 014. |
 

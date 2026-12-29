@@ -6,7 +6,7 @@ titulo: "DECRETO No. 393-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33369
 gaceta_fecha: "2014-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03)|La Gaceta 33369]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03) - Ley Soberanía del Espacio Aéreo +5|La Gaceta 33369]]"
 paginas: "A. 3 - 8"
 sumario: "Decreta: LEY DE PROTECCIÓN DE LA SOBERANÍA DEL ESPACIO AÉREO.Decreto No. 393-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140303-33369/download"
@@ -21,7 +21,7 @@ huella: "6e6f4a7bbed87fcb"
 | Tipo de acto | Decreto |
 | Número | 393-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03)\|La Gaceta 33369]] del 2014-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33369 (2014-03-03) - Ley Soberanía del Espacio Aéreo +5\|La Gaceta 33369]] del 2014-03-03 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Decreta: LEY DE PROTECCIÓN DE LA SOBERANÍA DEL ESPACIO AÉREO.Decreto No. 393-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL SAG-097-2023"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36266
 gaceta_fecha: "2023-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36266 (2023-06-27)|La Gaceta 36266]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36266 (2023-06-27) - Reglamento Interno Ejecución Presupuestaria +2|La Gaceta 36266]]"
 paginas: "A. 7 - 15"
 sumario: "Acuerdo Ministerial SAG-097-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230627-36266/download"
@@ -21,7 +21,7 @@ huella: "7cb941c8314de210"
 | Tipo de acto | Acuerdo |
 | Número | SAG-097-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36266 (2023-06-27)\|La Gaceta 36266]] del 2023-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36266 (2023-06-27) - Reglamento Interno Ejecución Presupuestaria +2\|La Gaceta 36266]] del 2023-06-27 |
 | Páginas | A. 7 - 15 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial SAG-097-2023 |
 

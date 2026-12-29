@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-025-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32496
 gaceta_fecha: "2011-04-19"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32496 (2011-04-19)|La Gaceta 32496]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32496 (2011-04-19) - Instrucción a CONATEL sobre contratos|La Gaceta 32496]]"
 paginas: "A. 1 - 4"
 sumario: "PODER EJECUTIVODECRETO EJECUTIVO NÚMERO PCM-025-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110419-32496/download"
@@ -21,7 +21,7 @@ huella: "bfaf6f8198079f3e"
 | Tipo de acto | Decreto |
 | Número | PCM-025-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32496 (2011-04-19)\|La Gaceta 32496]] del 2011-04-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32496 (2011-04-19) - Instrucción a CONATEL sobre contratos\|La Gaceta 32496]] del 2011-04-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER EJECUTIVODECRETO EJECUTIVO NÚMERO PCM-025-2011 |
 

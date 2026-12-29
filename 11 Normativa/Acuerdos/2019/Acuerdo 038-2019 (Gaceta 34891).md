@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 038-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34891
 gaceta_fecha: "2019-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34891 (2019-03-09)|La Gaceta 34891]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34891 (2019-03-09) - Sitio libre de plagas Santa Cruz +35|La Gaceta 34891]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 038-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190309-34891/download"
@@ -21,7 +21,7 @@ huella: "12a7d0138131b822"
 | Tipo de acto | Acuerdo |
 | Número | 038-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34891 (2019-03-09)\|La Gaceta 34891]] del 2019-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34891 (2019-03-09) - Sitio libre de plagas Santa Cruz +35\|La Gaceta 34891]] del 2019-03-09 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 038-2019 |
 

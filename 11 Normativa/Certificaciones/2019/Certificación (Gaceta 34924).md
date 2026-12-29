@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 34924
 gaceta_fecha: "2019-04-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34924 (2019-04-17)|La Gaceta 34924]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34924 (2019-04-17) - Traslados de personal en Gobernación +3|La Gaceta 34924]]"
 paginas: "A. 3 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190417-34924/download"
@@ -21,7 +21,7 @@ huella: "1a27859e240012d3"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34924 (2019-04-17)\|La Gaceta 34924]] del 2019-04-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34924 (2019-04-17) - Traslados de personal en Gobernación +3\|La Gaceta 34924]] del 2019-04-17 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

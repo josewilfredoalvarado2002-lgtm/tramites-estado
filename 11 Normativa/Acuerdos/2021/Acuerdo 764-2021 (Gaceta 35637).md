@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 764-2021"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 35637
 gaceta_fecha: "2021-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24)|La Gaceta 35637]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24) - Emergencia Climática +5|La Gaceta 35637]]"
 paginas: "A. 10 - 11"
 sumario: "Acuerdo No. 764-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210624-35637/download"
@@ -21,7 +21,7 @@ huella: "c18297c4ddd40fc7"
 | Tipo de acto | Acuerdo |
 | Número | 764-2021 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24)\|La Gaceta 35637]] del 2021-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35637 (2021-06-24) - Emergencia Climática +5\|La Gaceta 35637]] del 2021-06-24 |
 | Páginas | A. 10 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 764-2021 |
 

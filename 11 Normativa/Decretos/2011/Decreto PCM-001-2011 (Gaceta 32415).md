@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-001-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32415
 gaceta_fecha: "2011-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32415 (2011-01-13)|La Gaceta 32415]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32415 (2011-01-13) - Programa Bono 10 Mil para familias policiales +2|La Gaceta 32415]]"
 paginas: "A. 14 - 15"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110113-32415/download"
@@ -21,7 +21,7 @@ huella: "326c6589935941be"
 | Tipo de acto | Decreto |
 | Número | PCM-001-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32415 (2011-01-13)\|La Gaceta 32415]] del 2011-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32415 (2011-01-13) - Programa Bono 10 Mil para familias policiales +2\|La Gaceta 32415]] del 2011-01-13 |
 | Páginas | A. 14 - 15 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 46-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33463
 gaceta_fecha: "2014-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33463 (2014-06-26)|La Gaceta 33463]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33463 (2014-06-26) - Suspensión Ley del INJUPEMP +2|La Gaceta 33463]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 46-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140626-33463/download"
@@ -21,7 +21,7 @@ huella: "3f30002866de5685"
 | Tipo de acto | Decreto |
 | Número | 46-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33463 (2014-06-26)\|La Gaceta 33463]] del 2014-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33463 (2014-06-26) - Suspensión Ley del INJUPEMP +2\|La Gaceta 33463]] del 2014-06-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 46-2014 |
 

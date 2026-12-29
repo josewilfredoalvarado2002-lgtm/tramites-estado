@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Derechos Gobernación y Descentralización"
 gaceta_numero: 33772
 gaceta_fecha: "2015-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33772 (2015-07-03)|La Gaceta 33772]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33772 (2015-07-03) - Compraventa de inmueble para Defensa +2|La Gaceta 33772]]"
 paginas: "A. 7 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150703-33772/download"
@@ -21,7 +21,7 @@ huella: "7414930d38054779"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Derechos Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33772 (2015-07-03)\|La Gaceta 33772]] del 2015-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33772 (2015-07-03) - Compraventa de inmueble para Defensa +2\|La Gaceta 33772]] del 2015-07-03 |
 | Páginas | A. 7 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

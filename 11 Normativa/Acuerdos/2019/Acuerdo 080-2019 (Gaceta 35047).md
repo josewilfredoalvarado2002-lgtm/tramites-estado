@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 080-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35047
 gaceta_fecha: "2019-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35047 (2019-09-12)|La Gaceta 35047]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35047 (2019-09-12) - Proyecto de Presupuesto General 2020 +6|La Gaceta 35047]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdo número 079-2019, 080-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190912-35047/download"
@@ -21,7 +21,7 @@ huella: "edf2b410902ab314"
 | Tipo de acto | Acuerdo |
 | Número | 080-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35047 (2019-09-12)\|La Gaceta 35047]] del 2019-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35047 (2019-09-12) - Proyecto de Presupuesto General 2020 +6\|La Gaceta 35047]] del 2019-09-12 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdo número 079-2019, 080-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 15907-SE-2012"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33012
 gaceta_fecha: "2012-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33012 (2012-12-29)|La Gaceta 33012]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33012 (2012-12-29) - Evaluación censal del rendimiento académico +7|La Gaceta 33012]]"
 paginas: "A. 17 - 20"
 sumario: "Acuerdo No. 15907-SE-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121229-33012/download"
@@ -21,7 +21,7 @@ huella: "e5b3961b3b99a3f8"
 | Tipo de acto | Acuerdo |
 | Número | 15907-SE-2012 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33012 (2012-12-29)\|La Gaceta 33012]] del 2012-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33012 (2012-12-29) - Evaluación censal del rendimiento académico +7\|La Gaceta 33012]] del 2012-12-29 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 15907-SE-2012. |
 

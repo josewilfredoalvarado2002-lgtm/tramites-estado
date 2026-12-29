@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 19-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35871
 gaceta_fecha: "2022-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35871 (2022-03-12)|La Gaceta 35871]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35871 (2022-03-12) - Nombramientos y cancelaciones (4)|La Gaceta 35871]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Nos. 19-2022, 135-2022, 147-2022, 158-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220312-35871/download"
@@ -21,7 +21,7 @@ huella: "0f34b8167d2eedb5"
 | Tipo de acto | Acuerdo |
 | Número | 19-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35871 (2022-03-12)\|La Gaceta 35871]] del 2022-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35871 (2022-03-12) - Nombramientos y cancelaciones (4)\|La Gaceta 35871]] del 2022-03-12 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 19-2022, 135-2022, 147-2022, 158-2022 |
 

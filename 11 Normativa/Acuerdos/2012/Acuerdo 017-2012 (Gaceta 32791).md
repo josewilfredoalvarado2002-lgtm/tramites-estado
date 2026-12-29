@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-017-2012"
 emisor: "No consta en la fuente"
 gaceta_numero: 32791
 gaceta_fecha: "2012-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32791 (2012-04-09)|La Gaceta 32791]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32791 (2012-04-09) - Zona de regularización P.N. Nombre de Dios|La Gaceta 32791]]"
 paginas: "A. 1 - 4"
 sumario: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE “ICF”.Acuerdo Número-017-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120409-32791/download"
@@ -21,7 +21,7 @@ huella: "c27bf65af280aeb2"
 | Tipo de acto | Acuerdo |
 | Número | 017-2012 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32791 (2012-04-09)\|La Gaceta 32791]] del 2012-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32791 (2012-04-09) - Zona de regularización P.N. Nombre de Dios\|La Gaceta 32791]] del 2012-04-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE “ICF”.Acuerdo Número-017-2012. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 58-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36588
 gaceta_fecha: "2024-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36588 (2024-07-17)|La Gaceta 36588]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36588 (2024-07-17) - Derogación Decreto 334-2013, El Merendón +1|La Gaceta 36588]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto No. 58-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240717-36588-2/download"
@@ -21,7 +21,7 @@ huella: "e0e46b17f01b51a6"
 | Tipo de acto | Decreto |
 | Número | 58-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36588 (2024-07-17)\|La Gaceta 36588]] del 2024-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36588 (2024-07-17) - Derogación Decreto 334-2013, El Merendón +1\|La Gaceta 36588]] del 2024-07-17 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 58-2024 |
 

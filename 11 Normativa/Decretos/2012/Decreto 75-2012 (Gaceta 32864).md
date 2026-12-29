@@ -6,7 +6,7 @@ titulo: "DECRETO No. 75-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32864
 gaceta_fecha: "2012-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32864 (2012-07-05)|La Gaceta 32864]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32864 (2012-07-05) - Día del Proyecto Una Nación Un Día +1|La Gaceta 32864]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 75-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120705-32864/download"
@@ -21,7 +21,7 @@ huella: "44fdd484e35a956a"
 | Tipo de acto | Decreto |
 | Número | 75-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32864 (2012-07-05)\|La Gaceta 32864]] del 2012-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32864 (2012-07-05) - Día del Proyecto Una Nación Un Día +1\|La Gaceta 32864]] del 2012-07-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 75-2012. |
 

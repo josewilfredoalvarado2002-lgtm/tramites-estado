@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-452-2010"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 32733
 gaceta_fecha: "2012-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32733 (2012-01-28)|La Gaceta 32733]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32733 (2012-01-28) - Derogación de addendum, Acuerdo A-882-2009|La Gaceta 32733]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. A-452-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210128-32732/download"
@@ -21,7 +21,7 @@ huella: "5357d5bb44143d1b"
 | Tipo de acto | Acuerdo |
 | Número | A-452-2010 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32733 (2012-01-28)\|La Gaceta 32733]] del 2012-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32733 (2012-01-28) - Derogación de addendum, Acuerdo A-882-2009\|La Gaceta 32733]] del 2012-01-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. A-452-2010. |
 

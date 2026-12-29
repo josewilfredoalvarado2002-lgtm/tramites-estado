@@ -6,7 +6,7 @@ titulo: "DECRETO No. 117-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35848
 gaceta_fecha: "2022-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35848 (2022-02-14)|La Gaceta 35848]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35848 (2022-02-14) - Interpretación Código Tributario, art. 113 +2|La Gaceta 35848]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Nos. 105-2021, 117-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220214-35848/download"
@@ -21,7 +21,7 @@ huella: "2bcc9b9d47832644"
 | Tipo de acto | Decreto |
 | Número | 117-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35848 (2022-02-14)\|La Gaceta 35848]] del 2022-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35848 (2022-02-14) - Interpretación Código Tributario, art. 113 +2\|La Gaceta 35848]] del 2022-02-14 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 105-2021, 117-2021 |
 

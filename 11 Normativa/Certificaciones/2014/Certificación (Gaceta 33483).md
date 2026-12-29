@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33483
 gaceta_fecha: "2014-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33483 (2014-07-19)|La Gaceta 33483]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33483 (2014-07-19) - Monitoreo pesquero de pepino de mar +2|La Gaceta 33483]]"
 paginas: "A. 9 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140719-33483/download"
@@ -21,7 +21,7 @@ huella: "7590b8b52cbbf45c"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33483 (2014-07-19)\|La Gaceta 33483]] del 2014-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33483 (2014-07-19) - Monitoreo pesquero de pepino de mar +2\|La Gaceta 33483]] del 2014-07-19 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 134-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35396
 gaceta_fecha: "2020-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35396 (2020-10-10)|La Gaceta 35396]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35396 (2020-10-10) - Reglamento Ley Seguridad de Aviación Civil +1|La Gaceta 35396]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 134-2020; DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENTE: Acuerdo No. 06-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201010-35396/download"
@@ -21,7 +21,7 @@ huella: "92053911ab08822e"
 | Tipo de acto | Decreto |
 | Número | 134-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35396 (2020-10-10)\|La Gaceta 35396]] del 2020-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35396 (2020-10-10) - Reglamento Ley Seguridad de Aviación Civil +1\|La Gaceta 35396]] del 2020-10-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 134-2020; DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENTE: Acuerdo No. 06-2020 |
 

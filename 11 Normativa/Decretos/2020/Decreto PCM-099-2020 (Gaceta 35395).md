@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-099-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35395
 gaceta_fecha: "2020-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35395 (2020-10-09)|La Gaceta 35395]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35395 (2020-10-09) - Reapertura de Fronteras Terrestres +3|La Gaceta 35395]]"
 paginas: "A. 13 - 16"
 sumario: "Decreto Ejecutivo Número PCM-097-2020,PCM-098-2020, PCM-099-2020; PODER LEGISLATIVO: Decreto No. 125-2020; MINISTERIO PÚBLICO ACUERDO NO. FGAR-009-DSB-2020; SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍA"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201009-35395/download"
@@ -21,7 +21,7 @@ huella: "22bb3f24345d0b98"
 | Tipo de acto | Decreto |
 | Número | PCM-099-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35395 (2020-10-09)\|La Gaceta 35395]] del 2020-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35395 (2020-10-09) - Reapertura de Fronteras Terrestres +3\|La Gaceta 35395]] del 2020-10-09 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-097-2020,PCM-098-2020, PCM-099-2020; PODER LEGISLATIVO: Decreto No. 125-2020; MINISTERIO PÚBLICO ACUERDO NO. FGAR-009-DSB-2020; SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍA |
 

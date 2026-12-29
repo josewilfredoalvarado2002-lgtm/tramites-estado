@@ -6,7 +6,7 @@ titulo: "DECRETO No. 136-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34323
 gaceta_fecha: "2017-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34323 (2017-04-26)|La Gaceta 34323]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34323 (2017-04-26) - Préstamo BCIE 2098 +2|La Gaceta 34323]]"
 paginas: "A. 3 - 34"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170426-34323/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Decreto |
 | Número | 136-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34323 (2017-04-26)\|La Gaceta 34323]] del 2017-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34323 (2017-04-26) - Préstamo BCIE 2098 +2\|La Gaceta 34323]] del 2017-04-26 |
 | Páginas | A. 3 - 34 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

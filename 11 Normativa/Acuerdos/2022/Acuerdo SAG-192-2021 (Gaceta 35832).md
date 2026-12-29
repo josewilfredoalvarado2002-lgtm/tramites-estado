@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-192-2021"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35832
 gaceta_fecha: "2022-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35832 (2022-01-26)|La Gaceta 35832]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35832 (2022-01-26) - Reintegro de la embarcación Rey Kim|La Gaceta 35832]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. SAG-192-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220126-35832/download"
@@ -21,7 +21,7 @@ huella: "6f7e59140dc9f074"
 | Tipo de acto | Acuerdo |
 | Número | SAG-192-2021 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35832 (2022-01-26)\|La Gaceta 35832]] del 2022-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35832 (2022-01-26) - Reintegro de la embarcación Rey Kim\|La Gaceta 35832]] del 2022-01-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-192-2021 |
 

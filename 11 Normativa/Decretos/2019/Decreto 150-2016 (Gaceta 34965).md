@@ -6,7 +6,7 @@ titulo: "DECRETO No. 150-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34965
 gaceta_fecha: "2019-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34965 (2019-06-08)|La Gaceta 34965]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34965 (2019-06-08) - Supervisión carretera Teupasenti +1|La Gaceta 34965]]"
 paginas: "A. 1 - 14"
 sumario: "Decreto No. 150-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190608-34965/download"
@@ -21,7 +21,7 @@ huella: "62175737b384411a"
 | Tipo de acto | Decreto |
 | Número | 150-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34965 (2019-06-08)\|La Gaceta 34965]] del 2019-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34965 (2019-06-08) - Supervisión carretera Teupasenti +1\|La Gaceta 34965]] del 2019-06-08 |
 | Páginas | A. 1 - 14 |
 | Según el sumario de La Gaceta | Decreto No. 150-2016 |
 

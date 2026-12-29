@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DGRP-DG-IP-015-2024"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 36707
 gaceta_fecha: "2024-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36707 (2024-12-05)|La Gaceta 36707]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36707 (2024-12-05) - Reglamento de las Redes Educativas +1|La Gaceta 36707]]"
 paginas: "A. 14 - 16"
 sumario: "Acuerdo No. DGRP-DG-IP-015-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241205-36707/download"
@@ -21,7 +21,7 @@ huella: "6a9162d60baefee4"
 | Tipo de acto | Acuerdo |
 | Número | DGRP-DG-IP-015-2024 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36707 (2024-12-05)\|La Gaceta 36707]] del 2024-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36707 (2024-12-05) - Reglamento de las Redes Educativas +1\|La Gaceta 36707]] del 2024-12-05 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. DGRP-DG-IP-015-2024 |
 

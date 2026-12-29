@@ -6,7 +6,7 @@ titulo: "DECRETO NO. 162-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34813
 gaceta_fecha: "2018-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34813 (2018-12-06)|La Gaceta 34813]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34813 (2018-12-06) - Reglamento de Subsidio Transitorio +4|La Gaceta 34813]]"
 paginas: "A. 30 - 32"
 sumario: "Acuerdo Ejecutivo No. 089-SEDIS-2018; SECRETARÍA DE ENERGÍA: Acuerdo Ejecutivo No. 08-SEN-2018; COPRISAO: Acuerdo COPRISAO No. 29-2018.PODER LEGISLATIVO: Decretos Nos. 161-2018 y 162-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181206-34813/download"
@@ -21,7 +21,7 @@ huella: "764bb06a97aef712"
 | Tipo de acto | Decreto |
 | Número | 162-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34813 (2018-12-06)\|La Gaceta 34813]] del 2018-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34813 (2018-12-06) - Reglamento de Subsidio Transitorio +4\|La Gaceta 34813]] del 2018-12-06 |
 | Páginas | A. 30 - 32 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 089-SEDIS-2018; SECRETARÍA DE ENERGÍA: Acuerdo Ejecutivo No. 08-SEN-2018; COPRISAO: Acuerdo COPRISAO No. 29-2018.PODER LEGISLATIVO: Decretos Nos. 161-2018 y 162-2018 |
 

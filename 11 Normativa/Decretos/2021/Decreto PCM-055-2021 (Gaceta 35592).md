@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-055-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35592
 gaceta_fecha: "2021-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35592 (2021-05-07)|La Gaceta 35592]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35592 (2021-05-07) - Ampliación Reglamento Estudios en Convenio +2|La Gaceta 35592]]"
 paginas: "A. 5 - 12"
 sumario: "Decreto Ejecutivo número PCM-055-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210507-35592/download"
@@ -21,7 +21,7 @@ huella: "ae88470dc2dbd4fa"
 | Tipo de acto | Decreto |
 | Número | PCM-055-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35592 (2021-05-07)\|La Gaceta 35592]] del 2021-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35592 (2021-05-07) - Ampliación Reglamento Estudios en Convenio +2\|La Gaceta 35592]] del 2021-05-07 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-055-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 015-2021"
 emisor: "Presidencia de la República"
 gaceta_numero: 35613
 gaceta_fecha: "2021-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35613 (2021-05-29)|La Gaceta 35613]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35613 (2021-05-29) - Consejo Nacional de Educación, delegación (2)|La Gaceta 35613]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 015-2021, 017-A-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210529-35613/download"
@@ -21,7 +21,7 @@ huella: "cd3c5361a5dd8c2c"
 | Tipo de acto | Acuerdo |
 | Número | 015-2021 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35613 (2021-05-29)\|La Gaceta 35613]] del 2021-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35613 (2021-05-29) - Consejo Nacional de Educación, delegación (2)\|La Gaceta 35613]] del 2021-05-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 015-2021, 017-A-2021 |
 

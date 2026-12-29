@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 333-2017."
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34461
 gaceta_fecha: "2017-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34461 (2017-10-07)|La Gaceta 34461]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34461 (2017-10-07) - Arrendamiento de playón, SAG 38-2017|La Gaceta 34461]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 333-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171007-34461/download"
@@ -21,7 +21,7 @@ huella: "0f24a81f8806a135"
 | Tipo de acto | Acuerdo |
 | Número | 333-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34461 (2017-10-07)\|La Gaceta 34461]] del 2017-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34461 (2017-10-07) - Arrendamiento de playón, SAG 38-2017\|La Gaceta 34461]] del 2017-10-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 333-2017. |
 

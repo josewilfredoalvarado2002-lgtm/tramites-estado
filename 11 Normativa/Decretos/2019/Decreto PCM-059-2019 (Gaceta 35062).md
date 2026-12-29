@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-059-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35062
 gaceta_fecha: "2019-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35062 (2019-09-30)|La Gaceta 35062]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35062 (2019-09-30) - Supresión de Rentas Aduaneras +1|La Gaceta 35062]]"
 paginas: "A. 3 - 8"
 sumario: "Decreto Ejecutivo número PCM-059-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190930-35062/download"
@@ -21,7 +21,7 @@ huella: "355ebaecb0a68e37"
 | Tipo de acto | Decreto |
 | Número | PCM-059-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35062 (2019-09-30)\|La Gaceta 35062]] del 2019-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35062 (2019-09-30) - Supresión de Rentas Aduaneras +1\|La Gaceta 35062]] del 2019-09-30 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-059-2019 |
 

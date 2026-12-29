@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 075-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36944
 gaceta_fecha: "2025-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36944 (2025-09-17)|La Gaceta 36944]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36944 (2025-09-17) - Zona de Protección, 16 microcuencas|La Gaceta 36944]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdos Nos. 075-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250917-36944/download"
@@ -21,7 +21,7 @@ huella: "24906a1169e21d19"
 | Tipo de acto | Acuerdo |
 | Número | 075-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36944 (2025-09-17)\|La Gaceta 36944]] del 2025-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36944 (2025-09-17) - Zona de Protección, 16 microcuencas\|La Gaceta 36944]] del 2025-09-17 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 075-2025 |
 

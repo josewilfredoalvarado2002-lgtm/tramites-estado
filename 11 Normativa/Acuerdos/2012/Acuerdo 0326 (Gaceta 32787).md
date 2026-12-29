@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0326"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32787
 gaceta_fecha: "2012-03-31"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32787 (2012-03-31)|La Gaceta 32787]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32787 (2012-03-31) - Derogación Acuerdo 1788-2011 de Finanzas +2|La Gaceta 32787]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos.: 1343-2011, 0326 y 0286."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120331-32787/download"
@@ -21,7 +21,7 @@ huella: "5782f88cb45c669f"
 | Tipo de acto | Acuerdo |
 | Número | 0326 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32787 (2012-03-31)\|La Gaceta 32787]] del 2012-03-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32787 (2012-03-31) - Derogación Acuerdo 1788-2011 de Finanzas +2\|La Gaceta 32787]] del 2012-03-31 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1343-2011, 0326 y 0286. |
 

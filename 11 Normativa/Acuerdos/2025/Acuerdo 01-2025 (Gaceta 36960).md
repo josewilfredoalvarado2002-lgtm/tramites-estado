@@ -6,7 +6,7 @@ titulo: "ACUERDO No.01/2025.- Sesión No.4165 del 25 de"
 emisor: "No consta en la fuente"
 gaceta_numero: 36960
 gaceta_fecha: "2025-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36960 (2025-10-07)|La Gaceta 36960]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36960 (2025-10-07) - Reglamento de Cobro del Canon de Pesca +2|La Gaceta 36960]]"
 paginas: "A. 18 - 32"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251007-36960/download"
@@ -21,7 +21,7 @@ huella: "8ddada51e45dd0df"
 | Tipo de acto | Acuerdo |
 | Número | 01/2025 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36960 (2025-10-07)\|La Gaceta 36960]] del 2025-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36960 (2025-10-07) - Reglamento de Cobro del Canon de Pesca +2\|La Gaceta 36960]] del 2025-10-07 |
 | Páginas | A. 18 - 32 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

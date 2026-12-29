@@ -6,7 +6,7 @@ titulo: "DECRETO No. 41-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32913
 gaceta_fecha: "2012-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32913 (2012-08-31)|La Gaceta 32913]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32913 (2012-08-31) - Medidas sobre Centros de Internamiento +7|La Gaceta 32913]]"
 paginas: "A. 71 - 91"
 sumario: "Nos.: 41-2012 y 119-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120831-32913/download"
@@ -21,7 +21,7 @@ huella: "738d3aeb6aa9afe5"
 | Tipo de acto | Decreto |
 | Número | 41-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32913 (2012-08-31)\|La Gaceta 32913]] del 2012-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32913 (2012-08-31) - Medidas sobre Centros de Internamiento +7\|La Gaceta 32913]] del 2012-08-31 |
 | Páginas | A. 71 - 91 |
 | Según el sumario de La Gaceta | Nos.: 41-2012 y 119-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 360-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37159
 gaceta_fecha: "2026-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37159 (2026-06-04)|La Gaceta 37159]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37159 (2026-06-04) - Reglamento Disposiciones del Presupuesto +3|La Gaceta 37159]]"
 paginas: "A. 9 - 44"
 sumario: "Acuerdo No. 360-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260604-37159/download"
@@ -21,7 +21,7 @@ huella: "21f66c6e29be22ff"
 | Tipo de acto | Acuerdo |
 | Número | 360-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37159 (2026-06-04)\|La Gaceta 37159]] del 2026-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37159 (2026-06-04) - Reglamento Disposiciones del Presupuesto +3\|La Gaceta 37159]] del 2026-06-04 |
 | Páginas | A. 9 - 44 |
 | Según el sumario de La Gaceta | Acuerdo No. 360-2026 |
 

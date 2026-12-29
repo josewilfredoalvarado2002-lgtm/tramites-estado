@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 474-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33586
 gaceta_fecha: "2014-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33586 (2014-11-20)|La Gaceta 33586]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33586 (2014-11-20) - Transferencia de recursos en Tesorería +2|La Gaceta 33586]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo Número 470-2014, 474-2014 y639-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141120-33586/download"
@@ -21,7 +21,7 @@ huella: "3de48b0483992395"
 | Tipo de acto | Acuerdo |
 | Número | 474-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33586 (2014-11-20)\|La Gaceta 33586]] del 2014-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33586 (2014-11-20) - Transferencia de recursos en Tesorería +2\|La Gaceta 33586]] del 2014-11-20 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Número 470-2014, 474-2014 y639-2014. |
 

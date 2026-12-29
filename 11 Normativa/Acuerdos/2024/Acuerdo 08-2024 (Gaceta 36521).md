@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 08/2024"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 36521
 gaceta_fecha: "2024-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36521 (2024-04-29)|La Gaceta 36521]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36521 (2024-04-29) - Ley de Casas Refugio para Mujeres +1|La Gaceta 36521]]"
 paginas: "A. 23 - 24"
 sumario: "No. 08/2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240429-36521/download"
@@ -21,7 +21,7 @@ huella: "9fb6aa3b51815dc7"
 | Tipo de acto | Acuerdo |
 | Número | 08/2024 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36521 (2024-04-29)\|La Gaceta 36521]] del 2024-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36521 (2024-04-29) - Ley de Casas Refugio para Mujeres +1\|La Gaceta 36521]] del 2024-04-29 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | No. 08/2024 |
 

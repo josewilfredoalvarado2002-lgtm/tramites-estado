@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 431-A-2018"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34639
 gaceta_fecha: "2018-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34639 (2018-05-14)|La Gaceta 34639]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34639 (2018-05-14) - Reglamento Inversiones de Aseguradoras +2|La Gaceta 34639]]"
 paginas: "A. 12 - 13"
 sumario: "Acuerdos números 431-A-2018, 444"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180514-34639/download"
@@ -21,7 +21,7 @@ huella: "8fe4606f35ba2fbb"
 | Tipo de acto | Acuerdo |
 | Número | 431-A-2018 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34639 (2018-05-14)\|La Gaceta 34639]] del 2018-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34639 (2018-05-14) - Reglamento Inversiones de Aseguradoras +2\|La Gaceta 34639]] del 2018-05-14 |
 | Páginas | A. 12 - 13 |
 | Según el sumario de La Gaceta | Acuerdos números 431-A-2018, 444 |
 

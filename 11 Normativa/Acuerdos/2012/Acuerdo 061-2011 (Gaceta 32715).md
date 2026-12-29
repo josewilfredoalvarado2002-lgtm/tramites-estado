@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 061-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32715
 gaceta_fecha: "2012-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32715 (2012-01-07)|La Gaceta 32715]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32715 (2012-01-07) - Dispensas de edictos matrimoniales (7)|La Gaceta 32715]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos. 263, 264, 265, 266, 267, 54 y 061-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210107-32714/download"
@@ -21,7 +21,7 @@ huella: "eec2c9cc61006a7a"
 | Tipo de acto | Acuerdo |
 | Número | 061-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32715 (2012-01-07)\|La Gaceta 32715]] del 2012-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32715 (2012-01-07) - Dispensas de edictos matrimoniales (7)\|La Gaceta 32715]] del 2012-01-07 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 263, 264, 265, 266, 267, 54 y 061-2011. |
 

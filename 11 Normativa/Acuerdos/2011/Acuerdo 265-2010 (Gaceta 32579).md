@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 265-2010"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32579
 gaceta_fecha: "2011-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32579 (2011-07-28)|La Gaceta 32579]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32579 (2011-07-28) - Consejera Propietaria de BANHPROVI +4|La Gaceta 32579]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos.: 265-2010, 266-A-2010,249 (B-14), 256, 255, 258, 259, GDO036-2011, DO-037-2011 (B-27-28)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110728-32579/download"
@@ -21,7 +21,7 @@ huella: "a59f5f238bdeda97"
 | Tipo de acto | Acuerdo |
 | Número | 265-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32579 (2011-07-28)\|La Gaceta 32579]] del 2011-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32579 (2011-07-28) - Consejera Propietaria de BANHPROVI +4\|La Gaceta 32579]] del 2011-07-28 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 265-2010, 266-A-2010,249 (B-14), 256, 255, 258, 259, GDO036-2011, DO-037-2011 (B-27-28). |
 

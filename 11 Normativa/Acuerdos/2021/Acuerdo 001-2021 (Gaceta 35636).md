@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 001-2021"
 emisor: "SECRETARIA DE ESTADO EN LOS DESPACHOS DE TRABAJO Y SEGURIDAD SOCIAL"
 gaceta_numero: 35636
 gaceta_fecha: "2021-06-23"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35636 (2021-06-23)|La Gaceta 35636]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35636 (2021-06-23) - Ajuste al Salario Mínimo 2021 +2|La Gaceta 35636]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 001-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210623-35636/download"
@@ -21,7 +21,7 @@ huella: "196eadddfd4d234d"
 | Tipo de acto | Acuerdo |
 | Número | 001-2021 |
 | Emisor | SECRETARIA DE ESTADO EN LOS DESPACHOS DE TRABAJO Y SEGURIDAD SOCIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35636 (2021-06-23)\|La Gaceta 35636]] del 2021-06-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35636 (2021-06-23) - Ajuste al Salario Mínimo 2021 +2\|La Gaceta 35636]] del 2021-06-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 001-2021 |
 

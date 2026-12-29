@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34943
 gaceta_fecha: "2019-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34943 (2019-05-14)|La Gaceta 34943]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34943 (2019-05-14) - Reglamento Juntas Locales del CONAPREV +1|La Gaceta 34943]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190514-34943/download"
@@ -21,7 +21,7 @@ huella: "df5b329d21d9776d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34943 (2019-05-14)\|La Gaceta 34943]] del 2019-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34943 (2019-05-14) - Reglamento Juntas Locales del CONAPREV +1\|La Gaceta 34943]] del 2019-05-14 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

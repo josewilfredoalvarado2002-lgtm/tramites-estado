@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D. SENASA 001-2023"
 emisor: "SERVICIO NACIONAL DE SANIDAD E INOCUIDADAGROALIMENTARIA SENASA"
 gaceta_numero: 36291
 gaceta_fecha: "2023-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36291 (2023-07-25)|La Gaceta 36291]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36291 (2023-07-25) - Reglamento de Cuarentena Agropecuaria|La Gaceta 36291]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdos C.D. SENASA 001-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230725-36291/download"
@@ -21,7 +21,7 @@ huella: "d3bce9a332c89e71"
 | Tipo de acto | Acuerdo |
 | Número | 001-2023 |
 | Emisor | SERVICIO NACIONAL DE SANIDAD E INOCUIDADAGROALIMENTARIA SENASA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36291 (2023-07-25)\|La Gaceta 36291]] del 2023-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36291 (2023-07-25) - Reglamento de Cuarentena Agropecuaria\|La Gaceta 36291]] del 2023-07-25 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdos C.D. SENASA 001-2023 |
 

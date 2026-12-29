@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 12-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37116
 gaceta_fecha: "2026-04-13"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37116 (2026-04-13)|La Gaceta 37116]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37116 (2026-04-13) - Ascensos en el Cuerpo de Bomberos +8|La Gaceta 37116]]"
 paginas: "A. 7 - 9"
 sumario: "Acuerdos Ejecutivos Nos. 8-2026, 9-2026, 10-2026, 11-2026, 12-2026, 13-2026, 14-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260413-37116/download"
@@ -21,7 +21,7 @@ huella: "fb3021483e5ae24d"
 | Tipo de acto | Acuerdo |
 | Número | 12-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37116 (2026-04-13)\|La Gaceta 37116]] del 2026-04-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37116 (2026-04-13) - Ascensos en el Cuerpo de Bomberos +8\|La Gaceta 37116]] del 2026-04-13 |
 | Páginas | A. 7 - 9 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 8-2026, 9-2026, 10-2026, 11-2026, 12-2026, 13-2026, 14-2026 |
 

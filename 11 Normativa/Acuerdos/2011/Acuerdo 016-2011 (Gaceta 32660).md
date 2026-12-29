@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 016-2011"
 emisor: "No consta en la fuente"
 gaceta_numero: 32660
 gaceta_fecha: "2011-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32660 (2011-11-04)|La Gaceta 32660]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32660 (2011-11-04) - Dispensas de edictos matrimoniales (6)|La Gaceta 32660]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111104-32660/download"
@@ -21,7 +21,7 @@ huella: "6b861528792ad13d"
 | Tipo de acto | Acuerdo |
 | Número | 016-2011 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32660 (2011-11-04)\|La Gaceta 32660]] del 2011-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32660 (2011-11-04) - Dispensas de edictos matrimoniales (6)\|La Gaceta 32660]] del 2011-11-04 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

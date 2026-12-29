@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación, Acuerdo, Reglamento deV
 emisor: "UNIVERSIDAD NACIONAL DE CIENCIAS FORESTALES UNACIFOR"
 gaceta_numero: 36551
 gaceta_fecha: "2024-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36551 (2024-06-04)|La Gaceta 36551]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36551 (2024-06-04) - Reglamento Valoración de Puestos, UNACIFOR|La Gaceta 36551]]"
 paginas: "A. 1 - 52"
 sumario: "Certificación, Acuerdo, Reglamento deValoración de Puestos, Escala Salarialy Política de Administración Salarialdel Personal Administrativo, Técnicoy de Servicios y de la Carrera Docentede la Universidad Nacional de CienciasForestales (UNACIFOR)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240604-36551/download"
@@ -21,7 +21,7 @@ huella: "a1170ba03552d2a7"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | UNIVERSIDAD NACIONAL DE CIENCIAS FORESTALES UNACIFOR |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36551 (2024-06-04)\|La Gaceta 36551]] del 2024-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36551 (2024-06-04) - Reglamento Valoración de Puestos, UNACIFOR\|La Gaceta 36551]] del 2024-06-04 |
 | Páginas | A. 1 - 52 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo, Reglamento deValoración de Puestos, Escala Salarialy Política de Administración Salarialdel Personal Administrativo, Técnicoy de Servicios y de la Carrera Docentede la Universidad Nacional de CienciasForestales (UNACIFOR) |
 

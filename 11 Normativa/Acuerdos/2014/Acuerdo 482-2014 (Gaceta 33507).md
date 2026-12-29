@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 482-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33507
 gaceta_fecha: "2014-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16)|La Gaceta 33507]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16) - Reforma Presupuesto General 2014 +4|La Gaceta 33507]]"
 paginas: "A. 16"
 sumario: "Acuerdos Ejecutivos Nos.: 267-2014,461-2014 y 482-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140816-33507/download"
@@ -21,7 +21,7 @@ huella: "76991725818a8210"
 | Tipo de acto | Acuerdo |
 | Número | 482-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16)\|La Gaceta 33507]] del 2014-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33507 (2014-08-16) - Reforma Presupuesto General 2014 +4\|La Gaceta 33507]] del 2014-08-16 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 267-2014,461-2014 y 482-2014. |
 

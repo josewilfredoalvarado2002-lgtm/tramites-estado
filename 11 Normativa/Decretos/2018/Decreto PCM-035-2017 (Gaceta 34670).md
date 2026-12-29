@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-035-2017"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34670
 gaceta_fecha: "2018-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34670 (2018-06-19)|La Gaceta 34670]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34670 (2018-06-19) - Consejo Presidencial del Cambio Climático +1|La Gaceta 34670]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto Ejecutivo Número PCM-035-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180619-34670/download"
@@ -21,7 +21,7 @@ huella: "a532e75cd7069eb7"
 | Tipo de acto | Decreto |
 | Número | PCM-035-2017 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34670 (2018-06-19)\|La Gaceta 34670]] del 2018-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34670 (2018-06-19) - Consejo Presidencial del Cambio Climático +1\|La Gaceta 34670]] del 2018-06-19 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-035-2017 |
 

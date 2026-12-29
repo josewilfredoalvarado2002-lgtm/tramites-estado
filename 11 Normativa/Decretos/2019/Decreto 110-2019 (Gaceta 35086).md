@@ -6,7 +6,7 @@ titulo: "DECRETO No. 110-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35086
 gaceta_fecha: "2019-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35086 (2019-10-31)|La Gaceta 35086]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35086 (2019-10-31) - Presupuesto 2020 de INSEP +2|La Gaceta 35086]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 110-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191031-35086/download"
@@ -21,7 +21,7 @@ huella: "0b274e0c4dfe932b"
 | Tipo de acto | Decreto |
 | Número | 110-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35086 (2019-10-31)\|La Gaceta 35086]] del 2019-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35086 (2019-10-31) - Presupuesto 2020 de INSEP +2\|La Gaceta 35086]] del 2019-10-31 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 110-2019 |
 

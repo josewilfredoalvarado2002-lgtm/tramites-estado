@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-001-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32461
 gaceta_fecha: "2011-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32461 (2011-03-08)|La Gaceta 32461]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32461 (2011-03-08) - Ascenso en el Cuerpo de Bomberos +15|La Gaceta 32461]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdos Nos.: 05-2011, 06-2011, 07-2011, 08-2011, 09-2011, 10-2011, 11-2011, 13-2011, 14-2011, 15-2011, 297-2010, 474-2011, GDO-001-2011, GDO002-2011, GDO-197-2010, GDO-196- 2010, y GDO-199-2010,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110308-32461/download"
@@ -21,7 +21,7 @@ huella: "5ccdfe6f9d244a8c"
 | Tipo de acto | Acuerdo |
 | Número | GDO-001-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32461 (2011-03-08)\|La Gaceta 32461]] del 2011-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32461 (2011-03-08) - Ascenso en el Cuerpo de Bomberos +15\|La Gaceta 32461]] del 2011-03-08 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 05-2011, 06-2011, 07-2011, 08-2011, 09-2011, 10-2011, 11-2011, 13-2011, 14-2011, 15-2011, 297-2010, 474-2011, GDO-001-2011, GDO002-2011, GDO-197-2010, GDO-196- 2010, y GDO-199-2010, |
 

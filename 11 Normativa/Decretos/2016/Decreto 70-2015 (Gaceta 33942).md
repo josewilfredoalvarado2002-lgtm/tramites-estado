@@ -6,7 +6,7 @@ titulo: "DECRETO No. 70-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33942
 gaceta_fecha: "2016-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25)|La Gaceta 33942]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25) - Reforma Código Penal, artículo 332 +1|La Gaceta 33942]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto No. 70-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160125-33942/download"
@@ -21,7 +21,7 @@ huella: "73738a7fa0d94263"
 | Tipo de acto | Decreto |
 | Número | 70-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25)\|La Gaceta 33942]] del 2016-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33942 (2016-01-25) - Reforma Código Penal, artículo 332 +1\|La Gaceta 33942]] del 2016-01-25 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 70-2015. |
 

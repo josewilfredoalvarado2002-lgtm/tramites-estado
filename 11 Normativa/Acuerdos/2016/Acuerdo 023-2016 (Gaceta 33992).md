@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 023-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33992
 gaceta_fecha: "2016-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33992 (2016-03-23)|La Gaceta 33992]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33992 (2016-03-23) - Contratación directa del Servicio Civil +20|La Gaceta 33992]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 023-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160323-33992/download"
@@ -21,7 +21,7 @@ huella: "5e175d7943ac44a7"
 | Tipo de acto | Acuerdo |
 | Número | 023-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33992 (2016-03-23)\|La Gaceta 33992]] del 2016-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33992 (2016-03-23) - Contratación directa del Servicio Civil +20\|La Gaceta 33992]] del 2016-03-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 023-2016 |
 

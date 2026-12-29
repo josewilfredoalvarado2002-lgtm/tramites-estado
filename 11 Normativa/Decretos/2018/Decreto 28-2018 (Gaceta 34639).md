@@ -6,7 +6,7 @@ titulo: "DECRETO No. 28-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34639
 gaceta_fecha: "2018-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34639 (2018-05-14)|La Gaceta 34639]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34639 (2018-05-14) - Reglamento Inversiones de Aseguradoras +2|La Gaceta 34639]]"
 paginas: "A. 14 - 16"
 sumario: "Decreto No. 28-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180514-34639/download"
@@ -21,7 +21,7 @@ huella: "c0aca91df99bd2ad"
 | Tipo de acto | Decreto |
 | Número | 28-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34639 (2018-05-14)\|La Gaceta 34639]] del 2018-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34639 (2018-05-14) - Reglamento Inversiones de Aseguradoras +2\|La Gaceta 34639]] del 2018-05-14 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 28-2018 |
 

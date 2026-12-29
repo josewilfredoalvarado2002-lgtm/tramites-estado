@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 16-A-2016"
 emisor: "No consta en la fuente"
 gaceta_numero: 34060
 gaceta_fecha: "2016-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34060 (2016-06-15)|La Gaceta 34060]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34060 (2016-06-15) - Contrato de Concesión de Palmerola +3|La Gaceta 34060]]"
 paginas: "A. 479"
 sumario: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No.16-A-2016, 16-B-2016 A. 478"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160615-34060/download"
@@ -21,7 +21,7 @@ huella: "ba72f258ef6fae69"
 | Tipo de acto | Acuerdo |
 | Número | 16-A-2016 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34060 (2016-06-15)\|La Gaceta 34060]] del 2016-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34060 (2016-06-15) - Contrato de Concesión de Palmerola +3\|La Gaceta 34060]] del 2016-06-15 |
 | Páginas | A. 479 |
 | Según el sumario de La Gaceta | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No.16-A-2016, 16-B-2016 A. 478 |
 

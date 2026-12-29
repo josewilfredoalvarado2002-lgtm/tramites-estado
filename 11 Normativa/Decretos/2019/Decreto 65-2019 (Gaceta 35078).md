@@ -6,7 +6,7 @@ titulo: "DECRETO No. 65-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35078
 gaceta_fecha: "2019-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22)|La Gaceta 35078]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22) - Reglamento de Especies Monetarias +4|La Gaceta 35078]]"
 paginas: "A. 6"
 sumario: "Decretos Nos. 142-2018, 65-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191022-35078/download"
@@ -21,7 +21,7 @@ huella: "5bc01ce051858279"
 | Tipo de acto | Decreto |
 | Número | 65-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22)\|La Gaceta 35078]] del 2019-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22) - Reglamento de Especies Monetarias +4\|La Gaceta 35078]] del 2019-10-22 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Decretos Nos. 142-2018, 65-2019 |
 

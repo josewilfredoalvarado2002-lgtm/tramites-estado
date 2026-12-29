@@ -6,7 +6,7 @@ titulo: "DECRETO No. 127-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33772
 gaceta_fecha: "2015-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33772 (2015-07-03)|La Gaceta 33772]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33772 (2015-07-03) - Compraventa de inmueble para Defensa +2|La Gaceta 33772]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 127-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150703-33772/download"
@@ -21,7 +21,7 @@ huella: "6be74722fed6abb1"
 | Tipo de acto | Decreto |
 | Número | 127-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33772 (2015-07-03)\|La Gaceta 33772]] del 2015-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33772 (2015-07-03) - Compraventa de inmueble para Defensa +2\|La Gaceta 33772]] del 2015-07-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 127-2014 |
 

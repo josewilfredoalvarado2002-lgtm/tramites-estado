@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Municipalidad de Puerto Cortés"
 gaceta_numero: 37068
 gaceta_fecha: "2026-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12)|La Gaceta 37068]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12) - Ley Especial de Emergencia Vial +12|La Gaceta 37068]]"
 paginas: "A. 34 - 35"
 sumario: "Certificación, Aviso de Precalificación de Empresas: Diseñadoras, Supervisoras y Consultoras 2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260212-37068/download"
@@ -21,7 +21,7 @@ huella: "d2bef415010dcbb9"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Municipalidad de Puerto Cortés |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12)\|La Gaceta 37068]] del 2026-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37068 (2026-02-12) - Ley Especial de Emergencia Vial +12\|La Gaceta 37068]] del 2026-02-12 |
 | Páginas | A. 34 - 35 |
 | Según el sumario de La Gaceta | Certificación, Aviso de Precalificación de Empresas: Diseñadoras, Supervisoras y Consultoras 2026 |
 

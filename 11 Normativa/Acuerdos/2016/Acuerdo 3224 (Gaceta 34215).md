@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 3224"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD"
 gaceta_numero: 34215
 gaceta_fecha: "2016-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34215 (2016-12-17)|La Gaceta 34215]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34215 (2016-12-17) - Reforma Ley de la Marina Mercante +5|La Gaceta 34215]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdos Nos. 3224, 4525 y 4826; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 00421 yAcuerdo Ejecutivo No. 0431; PODER LEGISLATIVO: Decretos Número 120-2016 y 166-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161217-34215/download"
@@ -21,7 +21,7 @@ huella: "06ab5ac834e20356"
 | Tipo de acto | Acuerdo |
 | Número | 3224 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34215 (2016-12-17)\|La Gaceta 34215]] del 2016-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34215 (2016-12-17) - Reforma Ley de la Marina Mercante +5\|La Gaceta 34215]] del 2016-12-17 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 3224, 4525 y 4826; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 00421 yAcuerdo Ejecutivo No. 0431; PODER LEGISLATIVO: Decretos Número 120-2016 y 166-2016. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-005-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35171
 gaceta_fecha: "2020-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35171 (2020-02-10)|La Gaceta 35171]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35171 (2020-02-10) - Emergencia Sanitaria Nacional +8|La Gaceta 35171]]"
 paginas: "A. 12 - 16"
 sumario: "Decreto Ejecutivo número PCM-005-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200210-35171/download"
@@ -21,7 +21,7 @@ huella: "e18b31a27f78bcd7"
 | Tipo de acto | Decreto |
 | Número | PCM-005-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35171 (2020-02-10)\|La Gaceta 35171]] del 2020-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35171 (2020-02-10) - Emergencia Sanitaria Nacional +8\|La Gaceta 35171]] del 2020-02-10 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-005-2020 |
 

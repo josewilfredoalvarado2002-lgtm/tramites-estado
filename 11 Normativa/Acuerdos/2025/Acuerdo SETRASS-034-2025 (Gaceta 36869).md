@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS-034-2025"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 36869
 gaceta_fecha: "2025-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36869 (2025-06-20)|La Gaceta 36869]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36869 (2025-06-20) - Emergencia en todo el territorio nacional +2|La Gaceta 36869]]"
 paginas: "A. 6"
 sumario: "Acuerdos Nos. SETRASS-034-2025, SETRASS-044-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250620-36869/download"
@@ -21,7 +21,7 @@ huella: "d5ddf36164ceaaad"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-034-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36869 (2025-06-20)\|La Gaceta 36869]] del 2025-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36869 (2025-06-20) - Emergencia en todo el territorio nacional +2\|La Gaceta 36869]] del 2025-06-20 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SETRASS-034-2025, SETRASS-044-2025 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35990
 gaceta_fecha: "2022-08-01"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35990 (2022-08-01)|La Gaceta 35990]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35990 (2022-08-01) - Nombramiento de Secretaria de Estado +6|La Gaceta 35990]]"
 paginas: "A. 5 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220801-35990/download"
@@ -21,7 +21,7 @@ huella: "3a1c2c11882a72ad"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35990 (2022-08-01)\|La Gaceta 35990]] del 2022-08-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35990 (2022-08-01) - Nombramiento de Secretaria de Estado +6\|La Gaceta 35990]] del 2022-08-01 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

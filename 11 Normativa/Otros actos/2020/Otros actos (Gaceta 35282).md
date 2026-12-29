@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35282
 gaceta_fecha: "2020-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35282 (2020-06-13)|La Gaceta 35282]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35282 (2020-06-13) - Licencias de importación de cebolla +2|La Gaceta 35282]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200613-35282/download"
@@ -21,7 +21,7 @@ huella: "23df14424768e37e"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35282 (2020-06-13)\|La Gaceta 35282]] del 2020-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35282 (2020-06-13) - Licencias de importación de cebolla +2\|La Gaceta 35282]] del 2020-06-13 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

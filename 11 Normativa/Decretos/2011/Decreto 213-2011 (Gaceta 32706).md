@@ -6,7 +6,7 @@ titulo: "DECRETO No. 213-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32706
 gaceta_fecha: "2011-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28)|La Gaceta 32706]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28) - Ley del Consejo de la Judicatura +5|La Gaceta 32706]]"
 paginas: "A. 14 - 15"
 sumario: "213-2011 Decreta: La Dirección Departamental de Educación efectuará el nombramiento de docentes del servicio oficial de acuerdo a la selección hecha de conformidad al Estatuto del Docente."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111228-32706/download"
@@ -21,7 +21,7 @@ huella: "27d0460fd4eca235"
 | Tipo de acto | Decreto |
 | Número | 213-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28)\|La Gaceta 32706]] del 2011-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28) - Ley del Consejo de la Judicatura +5\|La Gaceta 32706]] del 2011-12-28 |
 | Páginas | A. 14 - 15 |
 | Según el sumario de La Gaceta | 213-2011 Decreta: La Dirección Departamental de Educación efectuará el nombramiento de docentes del servicio oficial de acuerdo a la selección hecha de conformidad al Estatuto del Docente. |
 

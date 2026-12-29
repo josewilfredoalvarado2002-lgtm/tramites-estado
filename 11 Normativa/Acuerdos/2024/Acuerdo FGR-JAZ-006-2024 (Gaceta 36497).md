@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-JAZ-006-2024"
 emisor: "Ministerio Público"
 gaceta_numero: 36497
 gaceta_fecha: "2024-04-01"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36497 (2024-04-01)|La Gaceta 36497]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36497 (2024-04-01) - Derogación Acuerdo FGR-009-2022 +4|La Gaceta 36497]]"
 paginas: "A. 53 - 55"
 sumario: "Acuerdos Nos. FGR-JAZ-003-2024, FGR-JAZ-004-2024, FGR-JAZ-006-2024, FGR-JAZ-007-2024, FGR-JAZ-008-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240401-36497/download"
@@ -21,7 +21,7 @@ huella: "3dc1c069bba57129"
 | Tipo de acto | Acuerdo |
 | Número | FGR-JAZ-006-2024 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36497 (2024-04-01)\|La Gaceta 36497]] del 2024-04-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36497 (2024-04-01) - Derogación Acuerdo FGR-009-2022 +4\|La Gaceta 36497]] del 2024-04-01 |
 | Páginas | A. 53 - 55 |
 | Según el sumario de La Gaceta | Acuerdos Nos. FGR-JAZ-003-2024, FGR-JAZ-004-2024, FGR-JAZ-006-2024, FGR-JAZ-007-2024, FGR-JAZ-008-2024 |
 

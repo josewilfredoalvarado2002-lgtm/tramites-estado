@@ -6,7 +6,7 @@ titulo: "DECRETO No. 137-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32663
 gaceta_fecha: "2011-11-08"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32663 (2011-11-08)|La Gaceta 32663]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32663 (2011-11-08) - Reforma Ley Desarrollo Rural Sostenible|La Gaceta 32663]]"
 paginas: "A. 1 - 4"
 sumario: "PODER LEGISLATIVO137-2011 Decreta: Reformar los artículos 1, 2, 3, numerales 1), 3) y 4) del Artículo 6; 7, 9, 10, 12, 14, 15, 16, 17, 19 y 20 y las siguientes denominaciones: El Capítulo I del Título I; Capítulo I y Capítulo II del Título II; y reubicar este último Capítulo II después del Artículo 19; contenidas en el Decreto No.12-2000 de fecha 7 de marzo de 2000, que contienela LEY PARA EL DESARROLLO RURAL SOSTENIBLE; así como adicionar al mismo Decreto el numeral 6) del Artículo 6; los Artículos 19 A, 19 B, 19 C, 20 A, y 20 B."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111108-32663/download"
@@ -21,7 +21,7 @@ huella: "1587dff261b2b0c1"
 | Tipo de acto | Decreto |
 | Número | 137-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32663 (2011-11-08)\|La Gaceta 32663]] del 2011-11-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32663 (2011-11-08) - Reforma Ley Desarrollo Rural Sostenible\|La Gaceta 32663]] del 2011-11-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO137-2011 Decreta: Reformar los artículos 1, 2, 3, numerales 1), 3) y 4) del Artículo 6; 7, 9, 10, 12, 14, 15, 16, 17, 19 y 20 y las siguientes denominaciones: El Capítulo I del Título I; Capítulo I y Capítulo II del Título II; y reubicar este último Capítulo II después del Artículo 19; contenidas en el Decreto No.12-2000 de fecha 7 de marzo de 2000, que contienela LEY PARA EL DESARROLLO RURAL SOSTENIBLE; así como adicionar al mismo Decreto el numeral 6) del Artículo 6; los Artículos 19 A, 19 B, 19 C, 20 A, y 20 B. |
 

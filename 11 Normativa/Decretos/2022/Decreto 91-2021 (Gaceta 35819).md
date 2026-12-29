@@ -6,7 +6,7 @@ titulo: "DECRETO No. 91-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35819
 gaceta_fecha: "2022-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11)|La Gaceta 35819]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11) - Reglamento Comisión Escalafón Diplomático +3|La Gaceta 35819]]"
 paginas: "A. 31 - 32"
 sumario: "Decreto No. 91-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220111-35819/download"
@@ -21,7 +21,7 @@ huella: "158f5d6721c49a73"
 | Tipo de acto | Decreto |
 | Número | 91-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11)\|La Gaceta 35819]] del 2022-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35819 (2022-01-11) - Reglamento Comisión Escalafón Diplomático +3\|La Gaceta 35819]] del 2022-01-11 |
 | Páginas | A. 31 - 32 |
 | Según el sumario de La Gaceta | Decreto No. 91-2021 |
 

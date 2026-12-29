@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 601-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33588
 gaceta_fecha: "2014-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33588 (2014-11-22)|La Gaceta 33588]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33588 (2014-11-22) - Ampliación Servicios Financieros 2014 +45|La Gaceta 33588]]"
 paginas: "A. 1 - 40"
 sumario: "Acuerdo Ejecutivo Número 601-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141122-33588/download"
@@ -21,7 +21,7 @@ huella: "382cae1354095db5"
 | Tipo de acto | Acuerdo |
 | Número | 601-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33588 (2014-11-22)\|La Gaceta 33588]] del 2014-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33588 (2014-11-22) - Ampliación Servicios Financieros 2014 +45\|La Gaceta 33588]] del 2014-11-22 |
 | Páginas | A. 1 - 40 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 601-2014. |
 

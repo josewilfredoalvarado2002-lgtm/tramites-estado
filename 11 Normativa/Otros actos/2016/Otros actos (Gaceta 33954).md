@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 001-2016.; Acuerdo No. DEI-
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 33954
 gaceta_fecha: "2016-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33954 (2016-02-08)|La Gaceta 33954]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33954 (2016-02-08) - Delegación en Dirección de Finanzas|La Gaceta 33954]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 001-2016.; Acuerdo No. DEI-SG-285-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160208-33954/download"
@@ -21,7 +21,7 @@ huella: "8ed56ba4b1b366b0"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33954 (2016-02-08)\|La Gaceta 33954]] del 2016-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33954 (2016-02-08) - Delegación en Dirección de Finanzas\|La Gaceta 33954]] del 2016-02-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2016.; Acuerdo No. DEI-SG-285-2015 |
 

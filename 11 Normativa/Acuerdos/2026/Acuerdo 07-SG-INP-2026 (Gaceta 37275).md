@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. 07-SG-INP-2026"
 emisor: "Instituto Nacional Penitenciario (INP)"
 gaceta_numero: 37275
 gaceta_fecha: "2026-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37275 (2026-10-22)|La Gaceta 37275]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37275 (2026-10-22) - Reforma Ley Congreso Nacional Infantil +8|La Gaceta 37275]]"
 paginas: "A. 30 - 32"
 sumario: "Acuerdos de Delegación Nos. 06-DN-INP-2026, 08-DN-INP-2026, 09-DN-INP-2026, 07-SG-INP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261022-37275/download"
@@ -21,7 +21,7 @@ huella: "7c44327299c3ff04"
 | Tipo de acto | Acuerdo |
 | Número | 07-SG-INP-2026 |
 | Emisor | Instituto Nacional Penitenciario (INP) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37275 (2026-10-22)\|La Gaceta 37275]] del 2026-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37275 (2026-10-22) - Reforma Ley Congreso Nacional Infantil +8\|La Gaceta 37275]] del 2026-10-22 |
 | Páginas | A. 30 - 32 |
 | Según el sumario de La Gaceta | Acuerdos de Delegación Nos. 06-DN-INP-2026, 08-DN-INP-2026, 09-DN-INP-2026, 07-SG-INP-2026 |
 

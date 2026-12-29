@@ -6,7 +6,7 @@ titulo: "CERTIFICACION"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 33642
 gaceta_fecha: "2015-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33642 (2015-01-27)|La Gaceta 33642]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33642 (2015-01-27) - Directivas del Partido Nacional +3|La Gaceta 33642]]"
 paginas: "A. 4 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150127-33642/download"
@@ -21,7 +21,7 @@ huella: "ae4a1810ddf662c8"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33642 (2015-01-27)\|La Gaceta 33642]] del 2015-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33642 (2015-01-27) - Directivas del Partido Nacional +3\|La Gaceta 33642]] del 2015-01-27 |
 | Páginas | A. 4 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

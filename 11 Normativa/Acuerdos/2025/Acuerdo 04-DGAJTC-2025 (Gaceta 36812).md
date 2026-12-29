@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 04-DGAJTC-2025"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36812
 gaceta_fecha: "2025-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36812 (2025-04-09)|La Gaceta 36812]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36812 (2025-04-09) - Memorándum de Entendimiento con Austria +1|La Gaceta 36812]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 04-DGAJTC-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250409-36812/download"
@@ -21,7 +21,7 @@ huella: "663fe604a88d26b5"
 | Tipo de acto | Acuerdo |
 | Número | 04-DGAJTC-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36812 (2025-04-09)\|La Gaceta 36812]] del 2025-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36812 (2025-04-09) - Memorándum de Entendimiento con Austria +1\|La Gaceta 36812]] del 2025-04-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 04-DGAJTC-2025 |
 

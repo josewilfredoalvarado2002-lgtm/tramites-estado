@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 214-5/2015.- Sesión No. 3570 del 14"
 emisor: "No consta en la fuente"
 gaceta_numero: 33739
 gaceta_fecha: "2015-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33739 (2015-05-26)|La Gaceta 33739]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33739 (2015-05-26) - Reforma Decreto PCM-067-2014, vivienda +3|La Gaceta 33739]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150526-33739/download"
@@ -21,7 +21,7 @@ huella: "6c490cf315514f90"
 | Tipo de acto | Resolución |
 | Número | 214-5/2015 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33739 (2015-05-26)\|La Gaceta 33739]] del 2015-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33739 (2015-05-26) - Reforma Decreto PCM-067-2014, vivienda +3\|La Gaceta 33739]] del 2015-05-26 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

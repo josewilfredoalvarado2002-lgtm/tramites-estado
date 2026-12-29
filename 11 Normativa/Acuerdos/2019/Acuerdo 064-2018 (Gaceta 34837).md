@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 064-2018"
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 34837
 gaceta_fecha: "2019-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34837 (2019-01-05)|La Gaceta 34837]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34837 (2019-01-05) - Contratos de emergencia (3)|La Gaceta 34837]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdos Nos. 064-2018, 064-A-2018, 064-B-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190105-34837/download"
@@ -21,7 +21,7 @@ huella: "527680c97d7f5a42"
 | Tipo de acto | Acuerdo |
 | Número | 064-2018 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34837 (2019-01-05)\|La Gaceta 34837]] del 2019-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34837 (2019-01-05) - Contratos de emergencia (3)\|La Gaceta 34837]] del 2019-01-05 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 064-2018, 064-A-2018, 064-B-2018 |
 

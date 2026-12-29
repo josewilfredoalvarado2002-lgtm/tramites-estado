@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 019-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35603
 gaceta_fecha: "2021-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35603 (2021-05-19)|La Gaceta 35603]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35603 (2021-05-19) - Reglamento de Ejecución del Presupuesto +2|La Gaceta 35603]]"
 paginas: "A. 1 - 21"
 sumario: "Acuerdo Ejecutivo número 019-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210519-35603/download"
@@ -21,7 +21,7 @@ huella: "956da658eaca925a"
 | Tipo de acto | Acuerdo |
 | Número | 019-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35603 (2021-05-19)\|La Gaceta 35603]] del 2021-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35603 (2021-05-19) - Reglamento de Ejecución del Presupuesto +2\|La Gaceta 35603]] del 2021-05-19 |
 | Páginas | A. 1 - 21 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 019-2021 |
 

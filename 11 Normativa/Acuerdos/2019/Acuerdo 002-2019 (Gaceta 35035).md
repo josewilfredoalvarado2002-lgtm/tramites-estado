@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 002-2019"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 35035
 gaceta_fecha: "2019-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35035 (2019-08-29)|La Gaceta 35035]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35035 (2019-08-29) - Contratación directa de Seguridad|La Gaceta 35035]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 002-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190829-35035/download"
@@ -21,7 +21,7 @@ huella: "5cece154b677d130"
 | Tipo de acto | Acuerdo |
 | Número | 002-2019 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35035 (2019-08-29)\|La Gaceta 35035]] del 2019-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35035 (2019-08-29) - Contratación directa de Seguridad\|La Gaceta 35035]] del 2019-08-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 002-2019 |
 

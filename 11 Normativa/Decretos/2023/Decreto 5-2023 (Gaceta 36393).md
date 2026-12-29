@@ -6,7 +6,7 @@ titulo: "DECRETO No. 5-2023"
 emisor: "Poder Legislativo"
 gaceta_numero: 36393
 gaceta_fecha: "2023-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36393 (2023-11-25)|La Gaceta 36393]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36393 (2023-11-25) - Convenio de Vivienda Social en Intibucá|La Gaceta 36393]]"
 paginas: "A. 1 - 396"
 sumario: "Decreto No. 5-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231125-36393/download"
@@ -21,7 +21,7 @@ huella: "47ca6c000ba91f66"
 | Tipo de acto | Decreto |
 | Número | 5-2023 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36393 (2023-11-25)\|La Gaceta 36393]] del 2023-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36393 (2023-11-25) - Convenio de Vivienda Social en Intibucá\|La Gaceta 36393]] del 2023-11-25 |
 | Páginas | A. 1 - 396 |
 | Según el sumario de La Gaceta | Decreto No. 5-2023 |
 

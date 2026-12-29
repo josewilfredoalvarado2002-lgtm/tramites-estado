@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-12"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32856
 gaceta_fecha: "2012-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32856 (2012-06-26)|La Gaceta 32856]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32856 (2012-06-26) - Instrucción a Finanzas, Préstamo BID 2155 +3|La Gaceta 32856]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo No. 002-12"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120626-32856/download"
@@ -21,7 +21,7 @@ huella: "c0f719a0254eb9fd"
 | Tipo de acto | Acuerdo |
 | Número | 002-12 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32856 (2012-06-26)\|La Gaceta 32856]] del 2012-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32856 (2012-06-26) - Instrucción a Finanzas, Préstamo BID 2155 +3\|La Gaceta 32856]] del 2012-06-26 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 002-12 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 275"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32716
 gaceta_fecha: "2012-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32716 (2012-01-09)|La Gaceta 32716]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32716 (2012-01-09) - Dispensas de edictos matrimoniales (9)|La Gaceta 32716]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 268, 269, 270, 271, 272, 273, 274, 275 y 276. (302, 303, 304, 305, 306, 307, 308 y 309 B-11-12)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210109-32715/download"
@@ -21,7 +21,7 @@ huella: "cf4f51be1b0428f4"
 | Tipo de acto | Acuerdo |
 | Número | 275 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32716 (2012-01-09)\|La Gaceta 32716]] del 2012-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32716 (2012-01-09) - Dispensas de edictos matrimoniales (9)\|La Gaceta 32716]] del 2012-01-09 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 268, 269, 270, 271, 272, 273, 274, 275 y 276. (302, 303, 304, 305, 306, 307, 308 y 309 B-11-12). |
 

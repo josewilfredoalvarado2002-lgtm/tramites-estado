@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1227-12"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32950
 gaceta_fecha: "2012-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17)|La Gaceta 32950]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17) - Renovación de contrato de arrendamiento +4|La Gaceta 32950]]"
 paginas: "A. 3"
 sumario: "Acuerdo No.1227-12."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121017-32950/download"
@@ -21,7 +21,7 @@ huella: "5bcb6efb93accbf6"
 | Tipo de acto | Acuerdo |
 | Número | 1227-12 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17)\|La Gaceta 32950]] del 2012-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17) - Renovación de contrato de arrendamiento +4\|La Gaceta 32950]] del 2012-10-17 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo No.1227-12. |
 

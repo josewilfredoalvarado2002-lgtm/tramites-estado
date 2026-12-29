@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 022-SEDIS-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 34625
 gaceta_fecha: "2018-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34625 (2018-04-26)|La Gaceta 34625]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34625 (2018-04-26) - Reforma Código Procesal Penal, artículo 184 +1|La Gaceta 34625]]"
 paginas: "A. 3 - 4"
 sumario: "Decreto No. 20-2017; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo número 022-SEDIS-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180426-34625/download"
@@ -21,7 +21,7 @@ huella: "db6e654602a7030d"
 | Tipo de acto | Acuerdo |
 | Número | 022-SEDIS-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34625 (2018-04-26)\|La Gaceta 34625]] del 2018-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34625 (2018-04-26) - Reforma Código Procesal Penal, artículo 184 +1\|La Gaceta 34625]] del 2018-04-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 20-2017; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo número 022-SEDIS-2018 |
 

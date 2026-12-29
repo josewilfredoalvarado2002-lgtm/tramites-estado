@@ -6,7 +6,7 @@ titulo: "DECRETO No. 21-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33452
 gaceta_fecha: "2014-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33452 (2014-06-13)|La Gaceta 33452]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33452 (2014-06-13) - Ley de Recompensa +3|La Gaceta 33452]]"
 paginas: "A. 19 - 21"
 sumario: "Decretos Nos.: 305-2013, 21-2014 y 22-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140613-33452/download"
@@ -21,7 +21,7 @@ huella: "7c81e6de81ca5621"
 | Tipo de acto | Decreto |
 | Número | 21-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33452 (2014-06-13)\|La Gaceta 33452]] del 2014-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33452 (2014-06-13) - Ley de Recompensa +3\|La Gaceta 33452]] del 2014-06-13 |
 | Páginas | A. 19 - 21 |
 | Según el sumario de La Gaceta | Decretos Nos.: 305-2013, 21-2014 y 22-2014. |
 

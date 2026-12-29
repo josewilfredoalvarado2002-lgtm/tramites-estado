@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 34118
 gaceta_fecha: "2016-08-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34118 (2016-08-22)|La Gaceta 34118]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34118 (2016-08-22) - Personalidad agua Nueva Esperanza, Danlí|La Gaceta 34118]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160822-34118/download"
@@ -21,7 +21,7 @@ huella: "fdab722a56985bdf"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34118 (2016-08-22)\|La Gaceta 34118]] del 2016-08-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34118 (2016-08-22) - Personalidad agua Nueva Esperanza, Danlí\|La Gaceta 34118]] del 2016-08-22 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

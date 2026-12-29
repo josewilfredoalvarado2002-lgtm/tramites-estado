@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 209-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36680
 gaceta_fecha: "2024-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36680 (2024-11-04)|La Gaceta 36680]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36680 (2024-11-04) - Nombramientos y cancelaciones (9)|La Gaceta 36680]]"
 paginas: "A. 7"
 sumario: "Acuerdos Ejecutivos Nos. 209-2024,212-2024, 214-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241104-36680/download"
@@ -21,7 +21,7 @@ huella: "35ddcc1be007ffde"
 | Tipo de acto | Acuerdo |
 | Número | 209-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36680 (2024-11-04)\|La Gaceta 36680]] del 2024-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36680 (2024-11-04) - Nombramientos y cancelaciones (9)\|La Gaceta 36680]] del 2024-11-04 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 209-2024,212-2024, 214-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 1748"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32743
 gaceta_fecha: "2012-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32743 (2012-02-09)|La Gaceta 32743]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32743 (2012-02-09) - Acuerdo Marco de la Cadena Apícola +4|La Gaceta 32743]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 1331, 1472. Acuerdos Ejecutivos Nos.: 1690-2011 y 1748."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120209-32743/download"
@@ -21,7 +21,7 @@ huella: "3e0e357242e8db65"
 | Tipo de acto | Acuerdo |
 | Número | 1748 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32743 (2012-02-09)\|La Gaceta 32743]] del 2012-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32743 (2012-02-09) - Acuerdo Marco de la Cadena Apícola +4\|La Gaceta 32743]] del 2012-02-09 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1331, 1472. Acuerdos Ejecutivos Nos.: 1690-2011 y 1748. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 172-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37251
 gaceta_fecha: "2026-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21)|La Gaceta 37251]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21) - Pinalejo, Cuna del Cardamomo +7|La Gaceta 37251]]"
 paginas: "A. 26 - 33"
 sumario: "Decreto No. 165-2026, 169-2026, 170-2026, 171-2026, 172-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260921-37251/download"
@@ -21,7 +21,7 @@ huella: "0a205e98bd4d4e20"
 | Tipo de acto | Decreto |
 | Número | 172-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21)\|La Gaceta 37251]] del 2026-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37251 (2026-09-21) - Pinalejo, Cuna del Cardamomo +7\|La Gaceta 37251]] del 2026-09-21 |
 | Páginas | A. 26 - 33 |
 | Según el sumario de La Gaceta | Decreto No. 165-2026, 169-2026, 170-2026, 171-2026, 172-2026 |
 

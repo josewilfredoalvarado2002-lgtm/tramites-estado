@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 518-2023"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36340
 gaceta_fecha: "2023-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36340 (2023-09-22)|La Gaceta 36340]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36340 (2023-09-22) - Protocolo de Pepino de Mar +4|La Gaceta 36340]]"
 paginas: "A. 28"
 sumario: "Acuerdo No. 518-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230922-36340/download"
@@ -21,7 +21,7 @@ huella: "680160f830b75cc5"
 | Tipo de acto | Acuerdo |
 | Número | 518-2023 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36340 (2023-09-22)\|La Gaceta 36340]] del 2023-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36340 (2023-09-22) - Protocolo de Pepino de Mar +4\|La Gaceta 36340]] del 2023-09-22 |
 | Páginas | A. 28 |
 | Según el sumario de La Gaceta | Acuerdo No. 518-2023 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 57-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32837
 gaceta_fecha: "2012-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32837 (2012-06-04)|La Gaceta 32837]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32837 (2012-06-04) - Premio a la Selección Nacional Sub-23 +2|La Gaceta 32837]]"
 paginas: "A. 2"
 sumario: "Decretos Nos.: 53-2012 y 57-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120604-32837/download"
@@ -21,7 +21,7 @@ huella: "141d8f67774a26c8"
 | Tipo de acto | Decreto |
 | Número | 57-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32837 (2012-06-04)\|La Gaceta 32837]] del 2012-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32837 (2012-06-04) - Premio a la Selección Nacional Sub-23 +2\|La Gaceta 32837]] del 2012-06-04 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 53-2012 y 57-2012. |
 

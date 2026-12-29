@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 058-SEDIS-2018"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 34728
 gaceta_fecha: "2018-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34728 (2018-08-25)|La Gaceta 34728]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34728 (2018-08-25) - Manual Operativo, Personas con Discapacidad +1|La Gaceta 34728]]"
 paginas: "A. 11 - 20"
 sumario: "Acuerdos Ministeriales Números 057-SEDIS-2018 y 058-SEDIS-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180825-34728/download"
@@ -21,7 +21,7 @@ huella: "f20f44923581e25c"
 | Tipo de acto | Acuerdo |
 | Número | 058-SEDIS-2018 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34728 (2018-08-25)\|La Gaceta 34728]] del 2018-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34728 (2018-08-25) - Manual Operativo, Personas con Discapacidad +1\|La Gaceta 34728]] del 2018-08-25 |
 | Páginas | A. 11 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Números 057-SEDIS-2018 y 058-SEDIS-2018. |
 

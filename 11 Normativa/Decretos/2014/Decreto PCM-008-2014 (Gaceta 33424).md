@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-008-2014"
 emisor: "Presidencia de la República"
 gaceta_numero: 33424
 gaceta_fecha: "2014-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33424 (2014-05-12)|La Gaceta 33424]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33424 (2014-05-12) - Compra de frijol por el IHMA +1|La Gaceta 33424]]"
 paginas: "A. 14 - 16"
 sumario: "PODER EJECUTIVOPCM-008-2014 Decreta: Autorizar al Instituto Hondureño de Mercadeo Agrícola (IHMA), para que por la vía directa compre nacional y/ o internacionalmente frijol a precio de mercado."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140512-33424/download"
@@ -21,7 +21,7 @@ huella: "df00002fd791f78d"
 | Tipo de acto | Decreto |
 | Número | PCM-008-2014 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33424 (2014-05-12)\|La Gaceta 33424]] del 2014-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33424 (2014-05-12) - Compra de frijol por el IHMA +1\|La Gaceta 33424]] del 2014-05-12 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-008-2014 Decreta: Autorizar al Instituto Hondureño de Mercadeo Agrícola (IHMA), para que por la vía directa compre nacional y/ o internacionalmente frijol a precio de mercado. |
 

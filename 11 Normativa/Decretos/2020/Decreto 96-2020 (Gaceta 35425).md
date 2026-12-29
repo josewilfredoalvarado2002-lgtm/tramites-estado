@@ -6,7 +6,7 @@ titulo: "DECRETO No. 96-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35425
 gaceta_fecha: "2020-11-10"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35425 (2020-11-10)|La Gaceta 35425]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35425 (2020-11-10) - Reforma Ley Fortalecimiento Ingresos|La Gaceta 35425]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 96-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201110-35425/download"
@@ -21,7 +21,7 @@ huella: "686c1d40f09736bb"
 | Tipo de acto | Decreto |
 | Número | 96-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35425 (2020-11-10)\|La Gaceta 35425]] del 2020-11-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35425 (2020-11-10) - Reforma Ley Fortalecimiento Ingresos\|La Gaceta 35425]] del 2020-11-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 96-2020 |
 

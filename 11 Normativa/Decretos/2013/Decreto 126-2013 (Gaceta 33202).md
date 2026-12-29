@@ -6,7 +6,7 @@ titulo: "DECRETO No. 126-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33202
 gaceta_fecha: "2013-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33202 (2013-08-14)|La Gaceta 33202]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33202 (2013-08-14) - Préstamo BCIE 2116 +3|La Gaceta 33202]]"
 paginas: "A. 32 - 49"
 sumario: "Nos.: 125-2013 y 126-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130814-33202/download"
@@ -21,7 +21,7 @@ huella: "36f3f87774596469"
 | Tipo de acto | Decreto |
 | Número | 126-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33202 (2013-08-14)\|La Gaceta 33202]] del 2013-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33202 (2013-08-14) - Préstamo BCIE 2116 +3\|La Gaceta 33202]] del 2013-08-14 |
 | Páginas | A. 32 - 49 |
 | Según el sumario de La Gaceta | Nos.: 125-2013 y 126-2013. |
 

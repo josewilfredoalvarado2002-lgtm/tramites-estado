@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33374
 gaceta_fecha: "2014-03-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33374 (2014-03-08)|La Gaceta 33374]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33374 (2014-03-08) - Personalidad jurídica agua La Danta|La Gaceta 33374]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140308-33374/download"
@@ -21,7 +21,7 @@ huella: "c757f4483bd4f8e1"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33374 (2014-03-08)\|La Gaceta 33374]] del 2014-03-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33374 (2014-03-08) - Personalidad jurídica agua La Danta\|La Gaceta 33374]] del 2014-03-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación |
 

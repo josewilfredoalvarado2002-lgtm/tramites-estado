@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 151-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35322
 gaceta_fecha: "2020-07-23"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35322 (2020-07-23)|La Gaceta 35322]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35322 (2020-07-23) - Reforma Ley de Auxilio al Sector Productivo +5|La Gaceta 35322]]"
 paginas: "A. 13 - 16"
 sumario: "Acuerdos Ministeriales Nos. 111-2020, 149-2020, 151-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200723-35322/download"
@@ -21,7 +21,7 @@ huella: "a7ef10ea0d30d2f8"
 | Tipo de acto | Acuerdo |
 | Número | 151-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35322 (2020-07-23)\|La Gaceta 35322]] del 2020-07-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35322 (2020-07-23) - Reforma Ley de Auxilio al Sector Productivo +5\|La Gaceta 35322]] del 2020-07-23 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 111-2020, 149-2020, 151-2020 |
 

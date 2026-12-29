@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo Número 054-2017."
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 34444
 gaceta_fecha: "2017-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34444 (2017-09-16)|La Gaceta 34444]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34444 (2017-09-16) - Traspaso de inmueble al Congreso Nacional|La Gaceta 34444]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 054-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170916-34444/download"
@@ -21,7 +21,7 @@ huella: "1bb290442d116ef1"
 | Tipo de acto | Acuerdo |
 | Número | 054-2017 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34444 (2017-09-16)\|La Gaceta 34444]] del 2017-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34444 (2017-09-16) - Traspaso de inmueble al Congreso Nacional\|La Gaceta 34444]] del 2017-09-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 054-2017. |
 

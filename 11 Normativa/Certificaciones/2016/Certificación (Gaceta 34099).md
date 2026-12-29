@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34099
 gaceta_fecha: "2016-07-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34099 (2016-07-30)|La Gaceta 34099]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34099 (2016-07-30) - Personalidad agua Los Amates, Azacualpa|La Gaceta 34099]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160730-34099/download"
@@ -21,7 +21,7 @@ huella: "abe920086d389bae"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34099 (2016-07-30)\|La Gaceta 34099]] del 2016-07-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34099 (2016-07-30) - Personalidad agua Los Amates, Azacualpa\|La Gaceta 34099]] del 2016-07-30 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

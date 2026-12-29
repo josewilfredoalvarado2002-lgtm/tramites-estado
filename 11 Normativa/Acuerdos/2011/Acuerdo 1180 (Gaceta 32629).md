@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 1180"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32629
 gaceta_fecha: "2011-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32629 (2011-09-26)|La Gaceta 32629]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32629 (2011-09-26) - Comisión de Títulos de Deuda Pública +5|La Gaceta 32629]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 1180. Acuerdos Nos.: 0837-2011, 1188, 1223, 1210 y 1209."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110926-32629/download"
@@ -21,7 +21,7 @@ huella: "de0d2e3c0380fd0f"
 | Tipo de acto | Acuerdo |
 | Número | 1180 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32629 (2011-09-26)\|La Gaceta 32629]] del 2011-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32629 (2011-09-26) - Comisión de Títulos de Deuda Pública +5\|La Gaceta 32629]] del 2011-09-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 1180. Acuerdos Nos.: 0837-2011, 1188, 1223, 1210 y 1209. |
 

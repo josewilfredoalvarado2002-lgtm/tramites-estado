@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 169-2025"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 36886
 gaceta_fecha: "2025-07-10"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36886 (2025-07-10)|La Gaceta 36886]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36886 (2025-07-10) - Reforma Acuerdo 001-2025, Sarampión +2|La Gaceta 36886]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdo Ejecutivo Número 169-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250710-36886/download"
@@ -21,7 +21,7 @@ huella: "87f6d97916051e70"
 | Tipo de acto | Acuerdo |
 | Número | 169-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36886 (2025-07-10)\|La Gaceta 36886]] del 2025-07-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36886 (2025-07-10) - Reforma Acuerdo 001-2025, Sarampión +2\|La Gaceta 36886]] del 2025-07-10 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 169-2025 |
 

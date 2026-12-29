@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 619-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33289
 gaceta_fecha: "2013-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33289 (2013-11-27)|La Gaceta 33289]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33289 (2013-11-27) - Modificación de nombramiento, Subsecretaria +1|La Gaceta 33289]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 619-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131127-33289/download"
@@ -21,7 +21,7 @@ huella: "0206ae2b7f5aad8f"
 | Tipo de acto | Acuerdo |
 | Número | 619-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33289 (2013-11-27)\|La Gaceta 33289]] del 2013-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33289 (2013-11-27) - Modificación de nombramiento, Subsecretaria +1\|La Gaceta 33289]] del 2013-11-27 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 619-2013. |
 

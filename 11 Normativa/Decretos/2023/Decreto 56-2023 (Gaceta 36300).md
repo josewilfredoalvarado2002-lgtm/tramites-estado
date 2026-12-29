@@ -6,7 +6,7 @@ titulo: "DECRETO No. 56-2023"
 emisor: "Poder Legislativo"
 gaceta_numero: 36300
 gaceta_fecha: "2023-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36300 (2023-08-05)|La Gaceta 36300]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36300 (2023-08-05) - Derogación Decreto 116-2019, Ley Especial +1|La Gaceta 36300]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 56-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230805-36300/download"
@@ -21,7 +21,7 @@ huella: "a72f3a1ca6c4dee9"
 | Tipo de acto | Decreto |
 | Número | 56-2023 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36300 (2023-08-05)\|La Gaceta 36300]] del 2023-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36300 (2023-08-05) - Derogación Decreto 116-2019, Ley Especial +1\|La Gaceta 36300]] del 2023-08-05 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 56-2023 |
 

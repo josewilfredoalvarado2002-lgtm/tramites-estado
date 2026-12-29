@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 6881-SE-2026"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 37318
 gaceta_fecha: "2026-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11)|La Gaceta 37318]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11) - Reforma Reglamento Valores de la ENEE +7|La Gaceta 37318]]"
 paginas: "A. 12 - 13"
 sumario: "Decretos Nos. 307-2026, 320-2026 SECRETARÍA DE ESTADO EN EL DESPACHO DE EDUCACIÓN: Acuerdo No. 6881-SE-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261211-37318/download"
@@ -21,7 +21,7 @@ huella: "852e2ad46779fe15"
 | Tipo de acto | Acuerdo |
 | Número | 6881-SE-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11)\|La Gaceta 37318]] del 2026-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11) - Reforma Reglamento Valores de la ENEE +7\|La Gaceta 37318]] del 2026-12-11 |
 | Páginas | A. 12 - 13 |
 | Según el sumario de La Gaceta | Decretos Nos. 307-2026, 320-2026 SECRETARÍA DE ESTADO EN EL DESPACHO DE EDUCACIÓN: Acuerdo No. 6881-SE-2026 |
 

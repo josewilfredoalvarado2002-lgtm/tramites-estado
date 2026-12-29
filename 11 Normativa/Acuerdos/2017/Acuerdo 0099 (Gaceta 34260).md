@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0099"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34260
 gaceta_fecha: "2017-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34260 (2017-02-08)|La Gaceta 34260]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34260 (2017-02-08) - Reglamento de Certificación Militar +1|La Gaceta 34260]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo Ejecutivo No. 0099"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170207-34260/download"
@@ -21,7 +21,7 @@ huella: "f89476535cc1118a"
 | Tipo de acto | Acuerdo |
 | Número | 0099 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34260 (2017-02-08)\|La Gaceta 34260]] del 2017-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34260 (2017-02-08) - Reglamento de Certificación Militar +1\|La Gaceta 34260]] del 2017-02-08 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0099 |
 

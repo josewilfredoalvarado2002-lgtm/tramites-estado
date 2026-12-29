@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-128-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35482
 gaceta_fecha: "2021-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35482 (2021-01-09)|La Gaceta 35482]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35482 (2021-01-09) - Reforma Decreto PCM-111-2020, Transparencia +3|La Gaceta 35482]]"
 paginas: "A. 1 - 7"
 sumario: "Decretos Ejecutivos números PCM- 128-2020, 141-2020, 002-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210109-35482/download"
@@ -21,7 +21,7 @@ huella: "dc7cbe4673b5f519"
 | Tipo de acto | Decreto |
 | Número | PCM-128-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35482 (2021-01-09)\|La Gaceta 35482]] del 2021-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35482 (2021-01-09) - Reforma Decreto PCM-111-2020, Transparencia +3\|La Gaceta 35482]] del 2021-01-09 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM- 128-2020, 141-2020, 002-2021 |
 

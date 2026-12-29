@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 009-2015"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 33796
 gaceta_fecha: "2015-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33796 (2015-07-31)|La Gaceta 33796]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33796 (2015-07-31) - Ascensos en la Policía Nacional +2|La Gaceta 33796]]"
 paginas: "A. 3 - 7"
 sumario: "Acuerdo Ejecutivo 009-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150731-33796/download"
@@ -21,7 +21,7 @@ huella: "c443755846bf57f1"
 | Tipo de acto | Acuerdo |
 | Número | 009-2015 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33796 (2015-07-31)\|La Gaceta 33796]] del 2015-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33796 (2015-07-31) - Ascensos en la Policía Nacional +2\|La Gaceta 33796]] del 2015-07-31 |
 | Páginas | A. 3 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 009-2015 |
 

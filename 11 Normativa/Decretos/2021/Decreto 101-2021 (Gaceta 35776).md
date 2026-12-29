@@ -6,7 +6,7 @@ titulo: "DECRETO No. 101-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35776
 gaceta_fecha: "2021-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35776 (2021-11-19)|La Gaceta 35776]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35776 (2021-11-19) - Vigencia de la Tarjeta de Identidad +2|La Gaceta 35776]]"
 paginas: "A. 26 - 28"
 sumario: "Decreto No. 101-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211119-35776/download"
@@ -21,7 +21,7 @@ huella: "983a5fd81e3b083c"
 | Tipo de acto | Decreto |
 | Número | 101-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35776 (2021-11-19)\|La Gaceta 35776]] del 2021-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35776 (2021-11-19) - Vigencia de la Tarjeta de Identidad +2\|La Gaceta 35776]] del 2021-11-19 |
 | Páginas | A. 26 - 28 |
 | Según el sumario de La Gaceta | Decreto No. 101-2021 |
 

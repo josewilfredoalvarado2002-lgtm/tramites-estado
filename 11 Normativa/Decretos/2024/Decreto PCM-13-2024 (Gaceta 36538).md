@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 13-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36538
 gaceta_fecha: "2024-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36538 (2024-05-20)|La Gaceta 36538]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36538 (2024-05-20) - Prórroga de restricción de derechos +5|La Gaceta 36538]]"
 paginas: "A. 1 - 15"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240520-36538/download"
@@ -21,7 +21,7 @@ huella: "40eeb194e7a85f51"
 | Tipo de acto | Decreto |
 | Número | PCM-13-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36538 (2024-05-20)\|La Gaceta 36538]] del 2024-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36538 (2024-05-20) - Prórroga de restricción de derechos +5\|La Gaceta 36538]] del 2024-05-20 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

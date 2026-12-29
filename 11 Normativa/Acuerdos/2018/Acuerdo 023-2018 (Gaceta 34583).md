@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 023-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34583
 gaceta_fecha: "2018-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34583 (2018-03-03)|La Gaceta 34583]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34583 (2018-03-03) - Inversiones en recursos del FEC +1|La Gaceta 34583]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo No. 023-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180303-34583/download"
@@ -21,7 +21,7 @@ huella: "c507df0f23293aa3"
 | Tipo de acto | Acuerdo |
 | Número | 023-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34583 (2018-03-03)\|La Gaceta 34583]] del 2018-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34583 (2018-03-03) - Inversiones en recursos del FEC +1\|La Gaceta 34583]] del 2018-03-03 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 023-2018 |
 

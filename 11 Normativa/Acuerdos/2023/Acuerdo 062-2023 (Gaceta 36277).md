@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 062-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36277
 gaceta_fecha: "2023-07-10"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36277 (2023-07-10)|La Gaceta 36277]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36277 (2023-07-10) - Licencias de importación de cebolla +3|La Gaceta 36277]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdos Ejecutivos Nos. 149-2023, 151-2023, 435-2022; SECRETARÍA DE ESTADO EN EL DESPACHO DEDESARROLLO ECONÓMICO Acuerdo Ministerial Número 062-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230710-36277/download"
@@ -21,7 +21,7 @@ huella: "8cdbe43a3900c800"
 | Tipo de acto | Acuerdo |
 | Número | 062-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36277 (2023-07-10)\|La Gaceta 36277]] del 2023-07-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36277 (2023-07-10) - Licencias de importación de cebolla +3\|La Gaceta 36277]] del 2023-07-10 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 149-2023, 151-2023, 435-2022; SECRETARÍA DE ESTADO EN EL DESPACHO DEDESARROLLO ECONÓMICO Acuerdo Ministerial Número 062-2023 |
 

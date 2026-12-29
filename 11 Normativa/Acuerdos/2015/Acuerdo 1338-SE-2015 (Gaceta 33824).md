@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 1338-SE-2015"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33824
 gaceta_fecha: "2015-09-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33824 (2015-09-02)|La Gaceta 33824]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33824 (2015-09-02) - Suspensión de concursos docentes +1|La Gaceta 33824]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerda: Suspender por el presente año la realización de concurso en todas las funciones docentes conforme al Reglamento de la Carrera Docente contenido en Acuerdo Ejecutivo 1360-SE-2014. Ministerial No. 1338-SE-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150902-33824/download"
@@ -21,7 +21,7 @@ huella: "0c9a5d2719f21257"
 | Tipo de acto | Acuerdo |
 | Número | 1338-SE-2015 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33824 (2015-09-02)\|La Gaceta 33824]] del 2015-09-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33824 (2015-09-02) - Suspensión de concursos docentes +1\|La Gaceta 33824]] del 2015-09-02 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerda: Suspender por el presente año la realización de concurso en todas las funciones docentes conforme al Reglamento de la Carrera Docente contenido en Acuerdo Ejecutivo 1360-SE-2014. Ministerial No. 1338-SE-2015 |
 

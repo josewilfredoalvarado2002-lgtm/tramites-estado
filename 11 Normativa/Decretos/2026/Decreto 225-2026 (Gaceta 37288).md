@@ -6,7 +6,7 @@ titulo: "DECRETO No. 225-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37288
 gaceta_fecha: "2026-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37288 (2026-11-06)|La Gaceta 37288]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37288 (2026-11-06) - Ley de la Bandera Pro-Vida +3|La Gaceta 37288]]"
 paginas: "A. 20 - 54"
 sumario: "Decretos Nos. 224-2026, 225-2026, 261-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261106-37288/download"
@@ -21,7 +21,7 @@ huella: "9141a49411fc3a7f"
 | Tipo de acto | Decreto |
 | Número | 225-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37288 (2026-11-06)\|La Gaceta 37288]] del 2026-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37288 (2026-11-06) - Ley de la Bandera Pro-Vida +3\|La Gaceta 37288]] del 2026-11-06 |
 | Páginas | A. 20 - 54 |
 | Según el sumario de La Gaceta | Decretos Nos. 224-2026, 225-2026, 261-2026 |
 

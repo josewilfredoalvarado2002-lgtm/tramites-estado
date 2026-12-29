@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 005-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33350
 gaceta_fecha: "2014-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33350 (2014-02-08)|La Gaceta 33350]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33350 (2014-02-08) - Reforma Reglamento Mercado de Divisas +2|La Gaceta 33350]]"
 paginas: "A. 16 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140208-33350/download"
@@ -21,7 +21,7 @@ huella: "44ed0e998e68fccc"
 | Tipo de acto | Acuerdo |
 | Número | 005-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33350 (2014-02-08)\|La Gaceta 33350]] del 2014-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33350 (2014-02-08) - Reforma Reglamento Mercado de Divisas +2\|La Gaceta 33350]] del 2014-02-08 |
 | Páginas | A. 16 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

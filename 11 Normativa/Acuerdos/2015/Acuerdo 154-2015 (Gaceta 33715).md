@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 154-2015"
 emisor: "Secretaría de Derechos Gobernación y Descentralización"
 gaceta_numero: 33715
 gaceta_fecha: "2015-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33715 (2015-04-27)|La Gaceta 33715]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33715 (2015-04-27) - Casco Histórico de La Paz +14|La Gaceta 33715]]"
 paginas: "A. 17 - 18"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150427-33715/download"
@@ -21,7 +21,7 @@ huella: "255d2e06ed44e12c"
 | Tipo de acto | Acuerdo |
 | Número | 154-2015 |
 | Emisor | Secretaría de Derechos Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33715 (2015-04-27)\|La Gaceta 33715]] del 2015-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33715 (2015-04-27) - Casco Histórico de La Paz +14\|La Gaceta 33715]] del 2015-04-27 |
 | Páginas | A. 17 - 18 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

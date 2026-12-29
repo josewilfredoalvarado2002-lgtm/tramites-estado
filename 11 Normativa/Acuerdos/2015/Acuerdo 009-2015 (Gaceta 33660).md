@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 009-2015"
 emisor: "Secretaría de Desarrollo"
 gaceta_numero: 33660
 gaceta_fecha: "2015-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33660 (2015-02-17)|La Gaceta 33660]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33660 (2015-02-17) - Ley Reconocimiento de Cotizaciones +1|La Gaceta 33660]]"
 paginas: "A. 12 - 16"
 sumario: "Acuerdo Ministerial No. 009-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150217-33660/download"
@@ -21,7 +21,7 @@ huella: "d2a4b4d4dfeb80d5"
 | Tipo de acto | Acuerdo |
 | Número | 009-2015 |
 | Emisor | Secretaría de Desarrollo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33660 (2015-02-17)\|La Gaceta 33660]] del 2015-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33660 (2015-02-17) - Ley Reconocimiento de Cotizaciones +1\|La Gaceta 33660]] del 2015-02-17 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 009-2015. |
 

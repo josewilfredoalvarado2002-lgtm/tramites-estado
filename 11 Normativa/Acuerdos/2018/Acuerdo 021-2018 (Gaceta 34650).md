@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 021-2018"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 34650
 gaceta_fecha: "2018-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34650 (2018-05-26)|La Gaceta 34650]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34650 (2018-05-26) - Gastos de representación 2018 +1|La Gaceta 34650]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 021-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180526-34650/download"
@@ -21,7 +21,7 @@ huella: "0e3446dc2e0ec826"
 | Tipo de acto | Acuerdo |
 | Número | 021-2018 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34650 (2018-05-26)\|La Gaceta 34650]] del 2018-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34650 (2018-05-26) - Gastos de representación 2018 +1\|La Gaceta 34650]] del 2018-05-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 021-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 439-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37050
 gaceta_fecha: "2026-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37050 (2026-01-22)|La Gaceta 37050]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37050 (2026-01-22) - Ley de Prevención al Embarazo Adolescente +9|La Gaceta 37050]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo No. 439-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260122-37050/download"
@@ -21,7 +21,7 @@ huella: "261788b157874330"
 | Tipo de acto | Acuerdo |
 | Número | 439-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37050 (2026-01-22)\|La Gaceta 37050]] del 2026-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37050 (2026-01-22) - Ley de Prevención al Embarazo Adolescente +9\|La Gaceta 37050]] del 2026-01-22 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 439-2024 |
 

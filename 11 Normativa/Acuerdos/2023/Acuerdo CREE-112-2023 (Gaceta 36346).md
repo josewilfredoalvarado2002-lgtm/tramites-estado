@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-112-2023"
 emisor: "Comisión Reguladora de Energía CREE"
 gaceta_numero: 36346
 gaceta_fecha: "2023-09-29"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36346 (2023-09-29)|La Gaceta 36346]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36346 (2023-09-29) - Ajuste tarifario de la ENEE|La Gaceta 36346]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CREE-112-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230929-36346/download"
@@ -21,7 +21,7 @@ huella: "0d0ad5ef03a7e584"
 | Tipo de acto | Acuerdo |
 | Número | CREE-112-2023 |
 | Emisor | Comisión Reguladora de Energía CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36346 (2023-09-29)\|La Gaceta 36346]] del 2023-09-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36346 (2023-09-29) - Ajuste tarifario de la ENEE\|La Gaceta 36346]] del 2023-09-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CREE-112-2023 |
 

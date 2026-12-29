@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 345-14"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33441
 gaceta_fecha: "2014-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33441 (2014-05-31)|La Gaceta 33441]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33441 (2014-05-31) - Prohibición de fluoroquinolonas en aves|La Gaceta 33441]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140531-33441/download"
@@ -21,7 +21,7 @@ huella: "4f54a6f021a86cb5"
 | Tipo de acto | Acuerdo |
 | Número | 345-14 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33441 (2014-05-31)\|La Gaceta 33441]] del 2014-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33441 (2014-05-31) - Prohibición de fluoroquinolonas en aves\|La Gaceta 33441]] del 2014-05-31 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

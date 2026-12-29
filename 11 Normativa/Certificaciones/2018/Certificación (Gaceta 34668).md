@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34668
 gaceta_fecha: "2018-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34668 (2018-06-16)|La Gaceta 34668]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34668 (2018-06-16) - Personalidad agua San Antonio de Capapán|La Gaceta 34668]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación No. 52-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180616-34668/download"
@@ -21,7 +21,7 @@ huella: "8d7796bb5d71cddf"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34668 (2018-06-16)\|La Gaceta 34668]] del 2018-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34668 (2018-06-16) - Personalidad agua San Antonio de Capapán\|La Gaceta 34668]] del 2018-06-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación No. 52-2017 |
 

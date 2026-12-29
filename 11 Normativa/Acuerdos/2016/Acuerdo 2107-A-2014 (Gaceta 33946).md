@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2107-A-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33946
 gaceta_fecha: "2016-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33946 (2016-01-29)|La Gaceta 33946]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33946 (2016-01-29) - Reintegros y licencias de personal +5|La Gaceta 33946]]"
 paginas: "A. 3 - 5"
 sumario: "Acuerdos Nos. 1032-2014, 1412-2014, 1733- A-2014, 1884-A-2014, 2107-A-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160129-33946/download"
@@ -21,7 +21,7 @@ huella: "5691a38a7314b260"
 | Tipo de acto | Acuerdo |
 | Número | 2107-A-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33946 (2016-01-29)\|La Gaceta 33946]] del 2016-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33946 (2016-01-29) - Reintegros y licencias de personal +5\|La Gaceta 33946]] del 2016-01-29 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1032-2014, 1412-2014, 1733- A-2014, 1884-A-2014, 2107-A-2014 |
 

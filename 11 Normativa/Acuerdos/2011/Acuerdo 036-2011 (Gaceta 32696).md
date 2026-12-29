@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 036-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32696
 gaceta_fecha: "2011-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32696 (2011-12-16)|La Gaceta 32696]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32696 (2011-12-16) - Bono Presidencial Ciudadano de Oro +2|La Gaceta 32696]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo Número 036-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111216-32696/download"
@@ -21,7 +21,7 @@ huella: "7e3e6033fac0e86b"
 | Tipo de acto | Acuerdo |
 | Número | 036-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32696 (2011-12-16)\|La Gaceta 32696]] del 2011-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32696 (2011-12-16) - Bono Presidencial Ciudadano de Oro +2\|La Gaceta 32696]] del 2011-12-16 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 036-2011. |
 

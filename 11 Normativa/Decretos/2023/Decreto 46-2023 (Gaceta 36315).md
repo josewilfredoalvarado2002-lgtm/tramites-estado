@@ -6,7 +6,7 @@ titulo: "DECRETO No. 46-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36315
 gaceta_fecha: "2023-08-23"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36315 (2023-08-23)|La Gaceta 36315]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36315 (2023-08-23) - Préstamo BID 5694-BL-HO|La Gaceta 36315]]"
 paginas: "A. 1 - 172"
 sumario: "Decreto No. 46-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230823-36315/download"
@@ -21,7 +21,7 @@ huella: "3323762198bc172e"
 | Tipo de acto | Decreto |
 | Número | 46-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36315 (2023-08-23)\|La Gaceta 36315]] del 2023-08-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36315 (2023-08-23) - Préstamo BID 5694-BL-HO\|La Gaceta 36315]] del 2023-08-23 |
 | Páginas | A. 1 - 172 |
 | Según el sumario de La Gaceta | Decreto No. 46-2023 |
 

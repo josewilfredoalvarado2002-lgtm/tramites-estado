@@ -6,7 +6,7 @@ titulo: "DECRETO No. 315-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33430
 gaceta_fecha: "2014-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33430 (2014-05-19)|La Gaceta 33430]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33430 (2014-05-19) - Contrato de energía 062-2011 +3|La Gaceta 33430]]"
 paginas: "A. 1 - 46"
 sumario: "Decretos Nos.: 315-2013, 296-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140519-33430/download"
@@ -21,7 +21,7 @@ huella: "90e0e8775f7a27fc"
 | Tipo de acto | Decreto |
 | Número | 315-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33430 (2014-05-19)\|La Gaceta 33430]] del 2014-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33430 (2014-05-19) - Contrato de energía 062-2011 +3\|La Gaceta 33430]] del 2014-05-19 |
 | Páginas | A. 1 - 46 |
 | Según el sumario de La Gaceta | Decretos Nos.: 315-2013, 296-2013 |
 

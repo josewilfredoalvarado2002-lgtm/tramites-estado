@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 049-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37238
 gaceta_fecha: "2026-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37238 (2026-09-04)|La Gaceta 37238]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37238 (2026-09-04) - Reglamento Crédito Solidario|La Gaceta 37238]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ejecutivo Número 049-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260904-37238/download"
@@ -21,7 +21,7 @@ huella: "45e0f9df192704f0"
 | Tipo de acto | Acuerdo |
 | Número | 049-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37238 (2026-09-04)\|La Gaceta 37238]] del 2026-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37238 (2026-09-04) - Reglamento Crédito Solidario\|La Gaceta 37238]] del 2026-09-04 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 049-DP-2026 |
 

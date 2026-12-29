@@ -6,7 +6,7 @@ titulo: "DECRETO No. 107-2019"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35124
 gaceta_fecha: "2019-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35124 (2019-12-14)|La Gaceta 35124]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35124 (2019-12-14) - Convenio de Circulación por Carreteras|La Gaceta 35124]]"
 paginas: "A. 1 - 80"
 sumario: "Decreto No. 107-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191214-35124/download"
@@ -21,7 +21,7 @@ huella: "58bf7f5c447b7799"
 | Tipo de acto | Decreto |
 | Número | 107-2019 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35124 (2019-12-14)\|La Gaceta 35124]] del 2019-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35124 (2019-12-14) - Convenio de Circulación por Carreteras\|La Gaceta 35124]] del 2019-12-14 |
 | Páginas | A. 1 - 80 |
 | Según el sumario de La Gaceta | Decreto No. 107-2019 |
 

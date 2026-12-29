@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "ZOLITUR ZONA LIBRE TURÍSTICA ISLAS DE LA BAHÍA"
 gaceta_numero: 35720
 gaceta_fecha: "2021-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35720 (2021-09-17)|La Gaceta 35720]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35720 (2021-09-17) - Reforma Decreto Ejecutivo 016-2017 +3|La Gaceta 35720]]"
 paginas: "A. 3"
 sumario: "Certificación (ACUERDO No. 003-2021)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210917-35720/download"
@@ -21,7 +21,7 @@ huella: "26f36414141594c5"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | ZOLITUR ZONA LIBRE TURÍSTICA ISLAS DE LA BAHÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35720 (2021-09-17)\|La Gaceta 35720]] del 2021-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35720 (2021-09-17) - Reforma Decreto Ejecutivo 016-2017 +3\|La Gaceta 35720]] del 2021-09-17 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Certificación (ACUERDO No. 003-2021) |
 

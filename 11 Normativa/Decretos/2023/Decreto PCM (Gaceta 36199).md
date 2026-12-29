@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 15-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36199
 gaceta_fecha: "2023-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36199 (2023-04-06)|La Gaceta 36199]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36199 (2023-04-06) - Prórroga de restricción de derechos|La Gaceta 36199]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto Ejecutivo Número PCM 15-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230406-36199/download"
@@ -21,7 +21,7 @@ huella: "724cd779d0de7d44"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36199 (2023-04-06)\|La Gaceta 36199]] del 2023-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36199 (2023-04-06) - Prórroga de restricción de derechos\|La Gaceta 36199]] del 2023-04-06 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 15-2023 |
 

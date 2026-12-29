@@ -6,7 +6,7 @@ titulo: "ACUERDO No 004-2026"
 emisor: "OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR (OPCE)"
 gaceta_numero: 37188
 gaceta_fecha: "2026-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37188 (2026-07-08)|La Gaceta 37188]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37188 (2026-07-08) - Reglamento de Viáticos del Poder Judicial +3|La Gaceta 37188]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdos Nos. 004-2026, 005-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260708-37188/download"
@@ -21,7 +21,7 @@ huella: "100a6570e9617f41"
 | Tipo de acto | Acuerdo |
 | Número | 004-2026 |
 | Emisor | OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR (OPCE) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37188 (2026-07-08)\|La Gaceta 37188]] del 2026-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37188 (2026-07-08) - Reglamento de Viáticos del Poder Judicial +3\|La Gaceta 37188]] del 2026-07-08 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 004-2026, 005-2026 |
 

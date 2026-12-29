@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 329-2013"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33167
 gaceta_fecha: "2013-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33167 (2013-07-04)|La Gaceta 33167]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33167 (2013-07-04) - Reforma Comité de Medidas Sanitarias +1|La Gaceta 33167]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos.: 329-2013 y 331-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130704-33167/download"
@@ -21,7 +21,7 @@ huella: "3fd9f0c0793938f4"
 | Tipo de acto | Acuerdo |
 | Número | 329-2013 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33167 (2013-07-04)\|La Gaceta 33167]] del 2013-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33167 (2013-07-04) - Reforma Comité de Medidas Sanitarias +1\|La Gaceta 33167]] del 2013-07-04 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 329-2013 y 331-2013. |
 

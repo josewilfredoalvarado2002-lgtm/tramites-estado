@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 012-2017"
 emisor: "Presidencia de la República"
 gaceta_numero: 34274
 gaceta_fecha: "2017-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34274 (2017-02-24)|La Gaceta 34274]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34274 (2017-02-24) - Reglamento Bienes Incautados, OABI +4|La Gaceta 34274]]"
 paginas: "A. 5 - 24"
 sumario: "Acuerdos Ejecutivos 012-2017, 012-A-2017, 012-B-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170224-34274/download"
@@ -21,7 +21,7 @@ huella: "956335ed86ceefab"
 | Tipo de acto | Acuerdo |
 | Número | 012-2017 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34274 (2017-02-24)\|La Gaceta 34274]] del 2017-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34274 (2017-02-24) - Reglamento Bienes Incautados, OABI +4\|La Gaceta 34274]] del 2017-02-24 |
 | Páginas | A. 5 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos 012-2017, 012-A-2017, 012-B-2017 |
 

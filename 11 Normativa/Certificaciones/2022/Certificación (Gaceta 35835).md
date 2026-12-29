@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35835
 gaceta_fecha: "2022-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35835 (2022-01-29)|La Gaceta 35835]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35835 (2022-01-29) - Personalidad jurídica agua Monte Fresco|La Gaceta 35835]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220129-35835/download"
@@ -21,7 +21,7 @@ huella: "a1d8cd85f2317a07"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35835 (2022-01-29)\|La Gaceta 35835]] del 2022-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35835 (2022-01-29) - Personalidad jurídica agua Monte Fresco\|La Gaceta 35835]] del 2022-01-29 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

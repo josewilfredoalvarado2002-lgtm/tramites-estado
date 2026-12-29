@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 001-SRECI-DSM-2026"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 37093
 gaceta_fecha: "2026-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37093 (2026-03-13)|La Gaceta 37093]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37093 (2026-03-13) - Anulación de Resoluciones SRECI-ED-2025 +2|La Gaceta 37093]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdos Ejecutivos Nos. 001-SRECI-DSM-2026,002-SRECI-DSM-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260313-37093/download"
@@ -21,7 +21,7 @@ huella: "071e7e16ebee57da"
 | Tipo de acto | Acuerdo |
 | Número | 001-SRECI-DSM-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37093 (2026-03-13)\|La Gaceta 37093]] del 2026-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37093 (2026-03-13) - Anulación de Resoluciones SRECI-ED-2025 +2\|La Gaceta 37093]] del 2026-03-13 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 001-SRECI-DSM-2026,002-SRECI-DSM-2026 |
 

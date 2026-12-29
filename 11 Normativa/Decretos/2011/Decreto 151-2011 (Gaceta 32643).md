@@ -6,7 +6,7 @@ titulo: "DECRETO No. 151-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32643
 gaceta_fecha: "2011-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32643 (2011-10-14)|La Gaceta 32643]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32643 (2011-10-14) - Contrato supervisión vial Sector 19 +4|La Gaceta 32643]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto No. 151-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111014-32643/download"
@@ -21,7 +21,7 @@ huella: "3ee8e1e228ce13b0"
 | Tipo de acto | Decreto |
 | Número | 151-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32643 (2011-10-14)\|La Gaceta 32643]] del 2011-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32643 (2011-10-14) - Contrato supervisión vial Sector 19 +4\|La Gaceta 32643]] del 2011-10-14 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 151-2011. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 46-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35272
 gaceta_fecha: "2020-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35272 (2020-06-03)|La Gaceta 35272]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35272 (2020-06-03) - Interpretación Ley del Impuesto sobre Ventas +1|La Gaceta 35272]]"
 paginas: "A. 23 - 24"
 sumario: "Decreto No. 46-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200603-35272/download"
@@ -21,7 +21,7 @@ huella: "f76741e658ceda32"
 | Tipo de acto | Decreto |
 | Número | 46-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35272 (2020-06-03)\|La Gaceta 35272]] del 2020-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35272 (2020-06-03) - Interpretación Ley del Impuesto sobre Ventas +1\|La Gaceta 35272]] del 2020-06-03 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | Decreto No. 46-2019 |
 

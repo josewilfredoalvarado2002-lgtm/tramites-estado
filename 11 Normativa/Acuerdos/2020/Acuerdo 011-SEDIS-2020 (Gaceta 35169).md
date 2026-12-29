@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 011-SEDIS-2020"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 35169
 gaceta_fecha: "2020-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35169 (2020-02-07)|La Gaceta 35169]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35169 (2020-02-07) - Reglamento Fondo Interno de Emergencia +1|La Gaceta 35169]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos No. 011-SEDIS-2020, 012 SEDIS-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200207-35169/download"
@@ -21,7 +21,7 @@ huella: "d79ef1dbb9b14eb7"
 | Tipo de acto | Acuerdo |
 | Número | 011-SEDIS-2020 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35169 (2020-02-07)\|La Gaceta 35169]] del 2020-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35169 (2020-02-07) - Reglamento Fondo Interno de Emergencia +1\|La Gaceta 35169]] del 2020-02-07 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos No. 011-SEDIS-2020, 012 SEDIS-2020 |
 

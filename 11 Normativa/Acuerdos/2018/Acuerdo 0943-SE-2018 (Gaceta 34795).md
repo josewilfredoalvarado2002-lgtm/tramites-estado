@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0943-SE-2018"
 emisor: "SECRETARÍA DE EDUCACIÓN"
 gaceta_numero: 34795
 gaceta_fecha: "2018-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34795 (2018-11-15)|La Gaceta 34795]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34795 (2018-11-15) - SACE, fuente oficial de estadística +1|La Gaceta 34795]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 0943-SE-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181115-34795/download"
@@ -21,7 +21,7 @@ huella: "2816d2deba937821"
 | Tipo de acto | Acuerdo |
 | Número | 0943-SE-2018 |
 | Emisor | SECRETARÍA DE EDUCACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34795 (2018-11-15)\|La Gaceta 34795]] del 2018-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34795 (2018-11-15) - SACE, fuente oficial de estadística +1\|La Gaceta 34795]] del 2018-11-15 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 0943-SE-2018 |
 

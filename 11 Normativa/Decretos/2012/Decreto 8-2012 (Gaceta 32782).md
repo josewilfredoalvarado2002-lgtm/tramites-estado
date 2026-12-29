@@ -6,7 +6,7 @@ titulo: "DECRETO No. 8-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32782
 gaceta_fecha: "2012-03-26"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32782 (2012-03-26)|La Gaceta 32782]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32782 (2012-03-26) - Dispensas de edictos matrimoniales +1|La Gaceta 32782]]"
 paginas: "A. 3 - 4"
 sumario: "Decreto No. 8-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120326-32782/download"
@@ -21,7 +21,7 @@ huella: "cbabf1fb11f6a46c"
 | Tipo de acto | Decreto |
 | Número | 8-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32782 (2012-03-26)\|La Gaceta 32782]] del 2012-03-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32782 (2012-03-26) - Dispensas de edictos matrimoniales +1\|La Gaceta 32782]] del 2012-03-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 8-2012 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 43-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36526
 gaceta_fecha: "2024-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36526 (2024-05-06)|La Gaceta 36526]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36526 (2024-05-06) - Reforma Presupuesto General 2024 +3|La Gaceta 36526]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos. 43-2024, 18-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240506-36526/download"
@@ -21,7 +21,7 @@ huella: "7f96e4f23923547b"
 | Tipo de acto | Decreto |
 | Número | 43-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36526 (2024-05-06)\|La Gaceta 36526]] del 2024-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36526 (2024-05-06) - Reforma Presupuesto General 2024 +3\|La Gaceta 36526]] del 2024-05-06 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 43-2024, 18-2024 |
 

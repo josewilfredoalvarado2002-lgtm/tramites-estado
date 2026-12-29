@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 82-SJDDHH-2011"
 emisor: "Secretaría de Estado en los Despachos de Justicia y Derechos Humanos"
 gaceta_numero: 32808
 gaceta_fecha: "2012-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30)|La Gaceta 32808]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30) - Indultos +4|La Gaceta 32808]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Números82-SJDDHH-2011, 085-SJDDHH-2011,088-SJDDHH-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120430-32808/download"
@@ -21,7 +21,7 @@ huella: "85a4e28ad9f4dd34"
 | Tipo de acto | Acuerdo |
 | Número | 82-SJDDHH-2011 |
 | Emisor | Secretaría de Estado en los Despachos de Justicia y Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30)\|La Gaceta 32808]] del 2012-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32808 (2012-04-30) - Indultos +4\|La Gaceta 32808]] del 2012-04-30 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números82-SJDDHH-2011, 085-SJDDHH-2011,088-SJDDHH-2011. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-021-2024"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36496
 gaceta_fecha: "2024-03-27"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36496 (2024-03-27)|La Gaceta 36496]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36496 (2024-03-27) - Traslado de costo de energía, Chumbagua|La Gaceta 36496]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CREE-021-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240327-36496/download"
@@ -21,7 +21,7 @@ huella: "239829f626a4874c"
 | Tipo de acto | Acuerdo |
 | Número | CREE-021-2024 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36496 (2024-03-27)\|La Gaceta 36496]] del 2024-03-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36496 (2024-03-27) - Traslado de costo de energía, Chumbagua\|La Gaceta 36496]] del 2024-03-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CREE-021-2024 |
 

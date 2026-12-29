@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 080-SEDESOL-2024"
 emisor: "Secretaría de Estado en los Despachos de Desarrollo e Inclusión Social"
 gaceta_numero: 36645
 gaceta_fecha: "2024-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36645 (2024-09-20)|La Gaceta 36645]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36645 (2024-09-20) - Reglamento de Beca, Sentencia Corte IDH|La Gaceta 36645]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial No. 080-SEDESOL-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240920-36645/download"
@@ -21,7 +21,7 @@ huella: "37ead35ed43dc32b"
 | Tipo de acto | Acuerdo |
 | Número | 080-SEDESOL-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36645 (2024-09-20)\|La Gaceta 36645]] del 2024-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36645 (2024-09-20) - Reglamento de Beca, Sentencia Corte IDH\|La Gaceta 36645]] del 2024-09-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 080-SEDESOL-2024 |
 

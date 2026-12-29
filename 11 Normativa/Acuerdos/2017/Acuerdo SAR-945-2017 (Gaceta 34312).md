@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-945-2017"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 34312
 gaceta_fecha: "2017-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34312 (2017-04-10)|La Gaceta 34312]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34312 (2017-04-10) - Habilitación de días y horas inhábiles +2|La Gaceta 34312]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo número SAR-945-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170409-34312/download"
@@ -21,7 +21,7 @@ huella: "d747cebeb1f71f9c"
 | Tipo de acto | Acuerdo |
 | Número | SAR-945-2017 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34312 (2017-04-10)\|La Gaceta 34312]] del 2017-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34312 (2017-04-10) - Habilitación de días y horas inhábiles +2\|La Gaceta 34312]] del 2017-04-10 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo número SAR-945-2017 |
 

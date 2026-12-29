@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1104-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36411
 gaceta_fecha: "2023-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36411 (2023-12-16)|La Gaceta 36411]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36411 (2023-12-16) - Personalidad jurídica agua Consolación|La Gaceta 36411]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1104-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231216-36411/download"
@@ -21,7 +21,7 @@ huella: "caeb217e2b30ddc2"
 | Tipo de acto | Resolución |
 | Número | 1104-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36411 (2023-12-16)\|La Gaceta 36411]] del 2023-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36411 (2023-12-16) - Personalidad jurídica agua Consolación\|La Gaceta 36411]] del 2023-12-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1104-2023 |
 

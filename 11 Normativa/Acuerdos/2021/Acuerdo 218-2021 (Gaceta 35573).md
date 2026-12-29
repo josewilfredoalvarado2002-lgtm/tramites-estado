@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 218-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35573
 gaceta_fecha: "2021-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16)|La Gaceta 35573]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16) - Norma Técnica de Fideicomisos Públicos +2|La Gaceta 35573]]"
 paginas: "A. 10 - 11"
 sumario: "Acuerdos números: 203-2021, 218-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210416-35573/download"
@@ -21,7 +21,7 @@ huella: "ff43096fbbd43e8c"
 | Tipo de acto | Acuerdo |
 | Número | 218-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16)\|La Gaceta 35573]] del 2021-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16) - Norma Técnica de Fideicomisos Públicos +2\|La Gaceta 35573]] del 2021-04-16 |
 | Páginas | A. 10 - 11 |
 | Según el sumario de La Gaceta | Acuerdos números: 203-2021, 218-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 032-2011"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 32592
 gaceta_fecha: "2011-08-12"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32592 (2011-08-12)|La Gaceta 32592]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32592 (2011-08-12) - Reglamento Especial Sistema Penitenciario +6|La Gaceta 32592]]"
 paginas: "A. 31 - 32"
 sumario: "Decreto Ejecutivo No. 0584-2011 Resolución Número A. L. 135-2011.SECRETARÍA TÉCNICA DE PLANIFICACIÓN Y COOPERACIÓN EXTERNA: Acuerdo Ejecutivo No. 00044-2011.SECRETARÍA DE ESTADO EN EL DESPACHO DE SEGURIDAD: Acuerdo Número 027-2011. (Reglamento Especial para el Funcionamiento del Sistema Penitenciario Nacional).SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD: Acuerdo Ejecutivo Número 08-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: GDO-020-2011, GDO-0232010, GDO-024-2010, GDO-160-2010.(GDO-111-2010, GDO-112-2010, 013-2010,B-28).DIRECCIÓN GENERAL DE LA MARINA MERCANTE: Acuerdo No. 032-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110812-32592/download"
@@ -21,7 +21,7 @@ huella: "d594ebe7f3fc0d7a"
 | Tipo de acto | Acuerdo |
 | Número | 032-2011 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32592 (2011-08-12)\|La Gaceta 32592]] del 2011-08-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32592 (2011-08-12) - Reglamento Especial Sistema Penitenciario +6\|La Gaceta 32592]] del 2011-08-12 |
 | Páginas | A. 31 - 32 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. 0584-2011 Resolución Número A. L. 135-2011.SECRETARÍA TÉCNICA DE PLANIFICACIÓN Y COOPERACIÓN EXTERNA: Acuerdo Ejecutivo No. 00044-2011.SECRETARÍA DE ESTADO EN EL DESPACHO DE SEGURIDAD: Acuerdo Número 027-2011. (Reglamento Especial para el Funcionamiento del Sistema Penitenciario Nacional).SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD: Acuerdo Ejecutivo Número 08-2011.SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: GDO-020-2011, GDO-0232010, GDO-024-2010, GDO-160-2010.(GDO-111-2010, GDO-112-2010, 013-2010,B-28).DIRECCIÓN GENERAL DE LA MARINA MERCANTE: Acuerdo No. 032-2011. |
 

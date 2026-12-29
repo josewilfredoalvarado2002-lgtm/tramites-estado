@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33323
 gaceta_fecha: "2014-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08)|La Gaceta 33323]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08) - Convenios de Comanejo en Áreas Protegidas +5|La Gaceta 33323]]"
 paginas: "A. 59 - 64"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140108-33323/download"
@@ -21,7 +21,7 @@ huella: "e178b7e9ad46b5af"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08)\|La Gaceta 33323]] del 2014-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08) - Convenios de Comanejo en Áreas Protegidas +5\|La Gaceta 33323]] del 2014-01-08 |
 | Páginas | A. 59 - 64 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

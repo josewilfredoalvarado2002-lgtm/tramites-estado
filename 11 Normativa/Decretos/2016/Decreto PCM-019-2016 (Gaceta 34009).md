@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-019-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34009
 gaceta_fecha: "2016-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34009 (2016-04-16)|La Gaceta 34009]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34009 (2016-04-16) - Emergencia en Aduana de Puerto Cortés +2|La Gaceta 34009]]"
 paginas: "A. 21 - 23"
 sumario: "Decreto Ejecutivo Número PCM-019-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160416-34009-2/download"
@@ -21,7 +21,7 @@ huella: "0a3d25c2032cc5fe"
 | Tipo de acto | Decreto |
 | Número | PCM-019-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34009 (2016-04-16)\|La Gaceta 34009]] del 2016-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34009 (2016-04-16) - Emergencia en Aduana de Puerto Cortés +2\|La Gaceta 34009]] del 2016-04-16 |
 | Páginas | A. 21 - 23 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-019-2016 |
 

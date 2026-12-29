@@ -6,7 +6,7 @@ titulo: "DECRETO No. 95-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32876
 gaceta_fecha: "2012-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32876 (2012-07-19)|La Gaceta 32876]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32876 (2012-07-19) - Convenio Marco de Cooperación|La Gaceta 32876]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 95-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120719-32876/download"
@@ -21,7 +21,7 @@ huella: "2acc9262692e818b"
 | Tipo de acto | Decreto |
 | Número | 95-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32876 (2012-07-19)\|La Gaceta 32876]] del 2012-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32876 (2012-07-19) - Convenio Marco de Cooperación\|La Gaceta 32876]] del 2012-07-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 95-2012. |
 

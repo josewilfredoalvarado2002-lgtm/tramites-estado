@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 425-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33319
 gaceta_fecha: "2014-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33319 (2014-01-03)|La Gaceta 33319]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33319 (2014-01-03) - Sistema Nacional de Semillas|La Gaceta 33319]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 425-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140103-33319/download"
@@ -21,7 +21,7 @@ huella: "c34ece7b47f26b21"
 | Tipo de acto | Acuerdo |
 | Número | 425-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33319 (2014-01-03)\|La Gaceta 33319]] del 2014-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33319 (2014-01-03) - Sistema Nacional de Semillas\|La Gaceta 33319]] del 2014-01-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 425-13. |
 

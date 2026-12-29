@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO SE-001-2026"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 37157
 gaceta_fecha: "2026-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37157 (2026-06-02)|La Gaceta 37157]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37157 (2026-06-02) - Información reservada por 10 años +5|La Gaceta 37157]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo Ejecutivo Número SE-001-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260602-37157/download"
@@ -21,7 +21,7 @@ huella: "7d82c5ee53478f48"
 | Tipo de acto | Acuerdo |
 | Número | SE-001-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37157 (2026-06-02)\|La Gaceta 37157]] del 2026-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37157 (2026-06-02) - Información reservada por 10 años +5\|La Gaceta 37157]] del 2026-06-02 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número SE-001-2026 |
 

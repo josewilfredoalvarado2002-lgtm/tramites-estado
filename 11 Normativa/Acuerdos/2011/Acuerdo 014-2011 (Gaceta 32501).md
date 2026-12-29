@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 014-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32501
 gaceta_fecha: "2011-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32501 (2011-04-28)|La Gaceta 32501]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32501 (2011-04-28) - Reforma Acuerdo Ejecutivo 1021-2009 +1|La Gaceta 32501]]"
 paginas: "A. 1 - 2"
 sumario: "PODER EJECUTIVO014-2011 Acuerda: Reformar el párrafo segundo del Artículo 5 del Acuerdo Ejecutivo Número 1021-2009, de fecha dos (2) de octubrede dos mil nueve (2009)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110428-32501/download"
@@ -21,7 +21,7 @@ huella: "525b78fd501a70e0"
 | Tipo de acto | Acuerdo |
 | Número | 014-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32501 (2011-04-28)\|La Gaceta 32501]] del 2011-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32501 (2011-04-28) - Reforma Acuerdo Ejecutivo 1021-2009 +1\|La Gaceta 32501]] del 2011-04-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO014-2011 Acuerda: Reformar el párrafo segundo del Artículo 5 del Acuerdo Ejecutivo Número 1021-2009, de fecha dos (2) de octubrede dos mil nueve (2009). |
 

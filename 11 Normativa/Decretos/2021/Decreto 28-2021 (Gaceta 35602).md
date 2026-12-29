@@ -6,7 +6,7 @@ titulo: "DECRETO No. 28-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35602
 gaceta_fecha: "2021-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35602 (2021-05-18)|La Gaceta 35602]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35602 (2021-05-18) - Ampliación de plazo, informe financiero +3|La Gaceta 35602]]"
 paginas: "A. 8 - 12"
 sumario: "Decretos Nos. 11-2021, 15-2021, 19-2021, 28-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210518-35602/download"
@@ -21,7 +21,7 @@ huella: "0b916c1d566aca08"
 | Tipo de acto | Decreto |
 | Número | 28-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35602 (2021-05-18)\|La Gaceta 35602]] del 2021-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35602 (2021-05-18) - Ampliación de plazo, informe financiero +3\|La Gaceta 35602]] del 2021-05-18 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos. 11-2021, 15-2021, 19-2021, 28-2021 |
 

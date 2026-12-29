@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 057-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35281
 gaceta_fecha: "2020-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35281 (2020-06-12)|La Gaceta 35281]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35281 (2020-06-12) - Reforma Ley del Ministerio Público +2|La Gaceta 35281]]"
 paginas: "A. 3 - 6"
 sumario: "Acuerdos Ministeriales Nos. 057-2020, 59-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200612-35281/download"
@@ -21,7 +21,7 @@ huella: "a12695935f65bc5f"
 | Tipo de acto | Acuerdo |
 | Número | 057-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35281 (2020-06-12)\|La Gaceta 35281]] del 2020-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35281 (2020-06-12) - Reforma Ley del Ministerio Público +2\|La Gaceta 35281]] del 2020-06-12 |
 | Páginas | A. 3 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 057-2020, 59-2020 |
 

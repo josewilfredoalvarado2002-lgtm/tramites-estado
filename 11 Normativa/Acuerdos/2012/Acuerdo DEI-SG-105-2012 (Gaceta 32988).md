@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DEI-SG-105-2012"
 emisor: "Dirección Ejecutiva de Ingresos"
 gaceta_numero: 32988
 gaceta_fecha: "2012-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32988 (2012-11-30)|La Gaceta 32988]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32988 (2012-11-30) - Convenio Salud-JICA de voluntarios +1|La Gaceta 32988]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo DEI-SG-105-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121130-32988/download"
@@ -21,7 +21,7 @@ huella: "2d3a76db4bb5e64d"
 | Tipo de acto | Acuerdo |
 | Número | DEI-SG-105-2012 |
 | Emisor | Dirección Ejecutiva de Ingresos |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32988 (2012-11-30)\|La Gaceta 32988]] del 2012-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32988 (2012-11-30) - Convenio Salud-JICA de voluntarios +1\|La Gaceta 32988]] del 2012-11-30 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo DEI-SG-105-2012. |
 

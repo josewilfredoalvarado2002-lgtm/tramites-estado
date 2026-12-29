@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerda: Aprobar el nuevo sistema denom
 emisor: "DIRECCIÓN EJECUTIVA DE INGRESOS"
 gaceta_numero: 33327
 gaceta_fecha: "2014-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33327 (2014-01-13)|La Gaceta 33327]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33327 (2014-01-13) - Sistema DET Live para declaraciones|La Gaceta 33327]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerda: Aprobar el nuevo sistema denominado DET Live, que es un software para la elaboración de declaración electrónica de tributos que responde a las necesidades actuales de tecnología, de fácil descarga desde la página Web de la Institución, brindando interactividad y facilidad en la elaboración de declaraciones, utilizando una conexión a internet pudiéndose descargar actualizaciones automáticas."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140113-33327/download"
@@ -21,7 +21,7 @@ huella: "991bc2d186a659f5"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | DIRECCIÓN EJECUTIVA DE INGRESOS |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33327 (2014-01-13)\|La Gaceta 33327]] del 2014-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33327 (2014-01-13) - Sistema DET Live para declaraciones\|La Gaceta 33327]] del 2014-01-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerda: Aprobar el nuevo sistema denominado DET Live, que es un software para la elaboración de declaración electrónica de tributos que responde a las necesidades actuales de tecnología, de fácil descarga desde la página Web de la Institución, brindando interactividad y facilidad en la elaboración de declaraciones, utilizando una conexión a internet pudiéndose descargar actualizaciones automáticas. |
 

@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 01-JD/CN-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32765
 gaceta_fecha: "2012-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32765 (2012-03-06)|La Gaceta 32765]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32765 (2012-03-06) - Reglamento Fondo Desarrollo Departamental +1|La Gaceta 32765]]"
 paginas: "A. 1 - 4"
 sumario: "Resolución No.01-JD/CN-2012,Resolución No. 02-JD/CN-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120306-32765/download"
@@ -21,7 +21,7 @@ huella: "cc0b55f03b9b8cb2"
 | Tipo de acto | Resolución |
 | Número | 01-JD/CN-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32765 (2012-03-06)\|La Gaceta 32765]] del 2012-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32765 (2012-03-06) - Reglamento Fondo Desarrollo Departamental +1\|La Gaceta 32765]] del 2012-03-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Resolución No.01-JD/CN-2012,Resolución No. 02-JD/CN-2012 |
 

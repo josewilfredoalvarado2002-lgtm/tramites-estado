@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D. SENASA 001-2020"
 emisor: "SAG-SENASA SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA"
 gaceta_numero: 35202
 gaceta_fecha: "2020-03-17"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35202 (2020-03-17)|La Gaceta 35202]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35202 (2020-03-17) - Reforma Reglamento de Tasas del SENASA|La Gaceta 35202]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo C.D SENASA 001-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200317-35202/download"
@@ -21,7 +21,7 @@ huella: "dfd09554d74013f4"
 | Tipo de acto | Acuerdo |
 | Número | 001-2020 |
 | Emisor | SAG-SENASA SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35202 (2020-03-17)\|La Gaceta 35202]] del 2020-03-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35202 (2020-03-17) - Reforma Reglamento de Tasas del SENASA\|La Gaceta 35202]] del 2020-03-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo C.D SENASA 001-2020 |
 

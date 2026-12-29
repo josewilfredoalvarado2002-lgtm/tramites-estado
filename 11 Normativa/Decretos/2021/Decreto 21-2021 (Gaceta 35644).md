@@ -6,7 +6,7 @@ titulo: "DECRETO No. 21-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35644
 gaceta_fecha: "2021-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35644 (2021-07-01)|La Gaceta 35644]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35644 (2021-07-01) - Ratificación Decreto PCM-137-2020|La Gaceta 35644]]"
 paginas: "A. 1 - 40"
 sumario: "Decreto No. 21-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210701-35644/download"
@@ -21,7 +21,7 @@ huella: "b9a7ad3b8c9e76d8"
 | Tipo de acto | Decreto |
 | Número | 21-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35644 (2021-07-01)\|La Gaceta 35644]] del 2021-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35644 (2021-07-01) - Ratificación Decreto PCM-137-2020\|La Gaceta 35644]] del 2021-07-01 |
 | Páginas | A. 1 - 40 |
 | Según el sumario de La Gaceta | Decreto No. 21-2021 |
 

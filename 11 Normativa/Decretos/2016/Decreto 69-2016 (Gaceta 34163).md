@@ -6,7 +6,7 @@ titulo: "DECRETO No. 69-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34163
 gaceta_fecha: "2016-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34163 (2016-10-17)|La Gaceta 34163]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34163 (2016-10-17) - Traspaso de bienes inmuebles +4|La Gaceta 34163]]"
 paginas: "A. 4 - 5"
 sumario: "Decretos Nos. 61-2016, 63-2016,65-2016, 69-2016 y 82-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161017-34163/download"
@@ -21,7 +21,7 @@ huella: "1edbfbdb63c3eccf"
 | Tipo de acto | Decreto |
 | Número | 69-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34163 (2016-10-17)\|La Gaceta 34163]] del 2016-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34163 (2016-10-17) - Traspaso de bienes inmuebles +4\|La Gaceta 34163]] del 2016-10-17 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 61-2016, 63-2016,65-2016, 69-2016 y 82-2016. |
 

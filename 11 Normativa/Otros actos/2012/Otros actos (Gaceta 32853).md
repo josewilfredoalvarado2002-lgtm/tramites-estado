@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 32853
 gaceta_fecha: "2012-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32853 (2012-06-22)|La Gaceta 32853]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32853 (2012-06-22) - Bancos de materiales, Tegucigalpa +3|La Gaceta 32853]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120622-32853/download"
@@ -21,7 +21,7 @@ huella: "8e8760418272cea2"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32853 (2012-06-22)\|La Gaceta 32853]] del 2012-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32853 (2012-06-22) - Bancos de materiales, Tegucigalpa +3\|La Gaceta 32853]] del 2012-06-22 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

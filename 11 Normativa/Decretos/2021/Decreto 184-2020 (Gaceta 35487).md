@@ -6,7 +6,7 @@ titulo: "DECRETO No. 184-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35487
 gaceta_fecha: "2021-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35487 (2021-01-14)|La Gaceta 35487]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35487 (2021-01-14) - Reforma Ley de Ingresos Complementarios +2|La Gaceta 35487]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 184-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210114-35487/download"
@@ -21,7 +21,7 @@ huella: "69f1828e42eb1eaa"
 | Tipo de acto | Decreto |
 | Número | 184-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35487 (2021-01-14)\|La Gaceta 35487]] del 2021-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35487 (2021-01-14) - Reforma Ley de Ingresos Complementarios +2\|La Gaceta 35487]] del 2021-01-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 184-2020 |
 

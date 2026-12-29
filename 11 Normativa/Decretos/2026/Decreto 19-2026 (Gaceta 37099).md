@@ -6,7 +6,7 @@ titulo: "DECRETO No. 19-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37099
 gaceta_fecha: "2026-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37099 (2026-03-20)|La Gaceta 37099]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37099 (2026-03-20) - Derogación Decreto 55-2025, traslado aéreo +1|La Gaceta 37099]]"
 paginas: "A. 4 - 8"
 sumario: "Decretos Nos. 14-2026, 19-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260320-37099/download"
@@ -21,7 +21,7 @@ huella: "546b50bcc370504b"
 | Tipo de acto | Decreto |
 | Número | 19-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37099 (2026-03-20)\|La Gaceta 37099]] del 2026-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37099 (2026-03-20) - Derogación Decreto 55-2025, traslado aéreo +1\|La Gaceta 37099]] del 2026-03-20 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 14-2026, 19-2026 |
 

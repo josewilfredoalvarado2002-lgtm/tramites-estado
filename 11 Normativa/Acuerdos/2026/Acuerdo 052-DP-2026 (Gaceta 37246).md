@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 052-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37246
 gaceta_fecha: "2026-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37246 (2026-09-14)|La Gaceta 37246]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37246 (2026-09-14) - Reforma Ley del Retorno de Migrantes +2|La Gaceta 37246]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo Número 052-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260914-37246/download"
@@ -21,7 +21,7 @@ huella: "dc8c247e75d5af4b"
 | Tipo de acto | Acuerdo |
 | Número | 052-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37246 (2026-09-14)\|La Gaceta 37246]] del 2026-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37246 (2026-09-14) - Reforma Ley del Retorno de Migrantes +2\|La Gaceta 37246]] del 2026-09-14 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 052-DP-2026 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 239-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33301
 gaceta_fecha: "2013-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11)|La Gaceta 33301]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11) - Ley Orgánica Profesionales Aeronáuticos +12|La Gaceta 33301]]"
 paginas: "A. 26 - 27"
 sumario: "Decretos Nos.: 238-2013, 239-2013, 240-2013, 241-2013 y 243-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131211-33301/download"
@@ -21,7 +21,7 @@ huella: "cf467843b9524e68"
 | Tipo de acto | Decreto |
 | Número | 239-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11)\|La Gaceta 33301]] del 2013-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33301 (2013-12-11) - Ley Orgánica Profesionales Aeronáuticos +12\|La Gaceta 33301]] del 2013-12-11 |
 | Páginas | A. 26 - 27 |
 | Según el sumario de La Gaceta | Decretos Nos.: 238-2013, 239-2013, 240-2013, 241-2013 y 243-2013. |
 

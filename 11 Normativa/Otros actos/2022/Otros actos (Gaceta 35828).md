@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35828
 gaceta_fecha: "2022-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21)|La Gaceta 35828]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21) - Certificación de la Sala Constitucional +3|La Gaceta 35828]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220121-35828/download"
@@ -21,7 +21,7 @@ huella: "fab574cc44ea1f4e"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21)\|La Gaceta 35828]] del 2022-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35828 (2022-01-21) - Certificación de la Sala Constitucional +3\|La Gaceta 35828]] del 2022-01-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

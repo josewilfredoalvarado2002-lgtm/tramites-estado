@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 620-2013"
 emisor: "Secretaría de Gobernación y"
 gaceta_numero: 34167
 gaceta_fecha: "2016-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34167 (2016-10-22)|La Gaceta 34167]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34167 (2016-10-22) - Supervisión Teupasenti-Las Crucitas +3|La Gaceta 34167]]"
 paginas: "A. 28 - 32"
 sumario: "Resolución No. 620-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161022-34167/download"
@@ -21,7 +21,7 @@ huella: "5c36cfe218c0390f"
 | Tipo de acto | Resolución |
 | Número | 620-2013 |
 | Emisor | Secretaría de Gobernación y |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34167 (2016-10-22)\|La Gaceta 34167]] del 2016-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34167 (2016-10-22) - Supervisión Teupasenti-Las Crucitas +3\|La Gaceta 34167]] del 2016-10-22 |
 | Páginas | A. 28 - 32 |
 | Según el sumario de La Gaceta | Resolución No. 620-2013. |
 

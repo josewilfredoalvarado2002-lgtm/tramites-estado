@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 046-2014"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 33509
 gaceta_fecha: "2014-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33509 (2014-08-19)|La Gaceta 33509]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33509 (2014-08-19) - Nombramientos y cancelaciones (2)|La Gaceta 33509]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 046-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140819-33509/download"
@@ -21,7 +21,7 @@ huella: "4b4a4115db5bdf88"
 | Tipo de acto | Acuerdo |
 | Número | 046-2014 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33509 (2014-08-19)\|La Gaceta 33509]] del 2014-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33509 (2014-08-19) - Nombramientos y cancelaciones (2)\|La Gaceta 33509]] del 2014-08-19 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 046-2014. |
 

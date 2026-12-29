@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo CREE-058"
 emisor: "COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE"
 gaceta_numero: 35277
 gaceta_fecha: "2020-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35277 (2020-06-08)|La Gaceta 35277]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35277 (2020-06-08) - Términos de referencia de estudio de la ENEE|La Gaceta 35277]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo CREE-058"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200608-35277/download"
@@ -21,7 +21,7 @@ huella: "9d5989cf5aad08fd"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35277 (2020-06-08)\|La Gaceta 35277]] del 2020-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35277 (2020-06-08) - Términos de referencia de estudio de la ENEE\|La Gaceta 35277]] del 2020-06-08 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo CREE-058 |
 

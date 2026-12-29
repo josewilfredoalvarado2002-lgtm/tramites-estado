@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 158"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32462
 gaceta_fecha: "2011-03-09"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32462 (2011-03-09)|La Gaceta 32462]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32462 (2011-03-09) - Reglamento de emisión de bonos +1|La Gaceta 32462]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 158 y Acuerdo Número 0294."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110309-32462-2/download"
@@ -21,7 +21,7 @@ huella: "4d40c8f08fb046c3"
 | Tipo de acto | Acuerdo |
 | Número | 158 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32462 (2011-03-09)\|La Gaceta 32462]] del 2011-03-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32462 (2011-03-09) - Reglamento de emisión de bonos +1\|La Gaceta 32462]] del 2011-03-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 158 y Acuerdo Número 0294. |
 

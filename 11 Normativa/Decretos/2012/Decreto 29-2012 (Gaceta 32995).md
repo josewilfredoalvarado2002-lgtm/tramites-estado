@@ -6,7 +6,7 @@ titulo: "DECRETO No. 29-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32995
 gaceta_fecha: "2012-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32995 (2012-12-08)|La Gaceta 32995]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32995 (2012-12-08) - Contrata de aguas hidroeléctrica Churune|La Gaceta 32995]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 29-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121208-32995/download"
@@ -21,7 +21,7 @@ huella: "ee11ce5125a0be23"
 | Tipo de acto | Decreto |
 | Número | 29-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32995 (2012-12-08)\|La Gaceta 32995]] del 2012-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32995 (2012-12-08) - Contrata de aguas hidroeléctrica Churune\|La Gaceta 32995]] del 2012-12-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 29-2012 |
 

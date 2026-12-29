@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 47-2022"
 emisor: "Presidencia de la República"
 gaceta_numero: 35846
 gaceta_fecha: "2022-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35846 (2022-02-11)|La Gaceta 35846]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35846 (2022-02-11) - Reforma Ley Industria Eléctrica +3|La Gaceta 35846]]"
 paginas: "A. 8"
 sumario: "Acuerdo Ejecutivo No. 47-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220211-35846/download"
@@ -21,7 +21,7 @@ huella: "f22575914a619733"
 | Tipo de acto | Acuerdo |
 | Número | 47-2022 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35846 (2022-02-11)\|La Gaceta 35846]] del 2022-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35846 (2022-02-11) - Reforma Ley Industria Eléctrica +3\|La Gaceta 35846]] del 2022-02-11 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 47-2022 |
 

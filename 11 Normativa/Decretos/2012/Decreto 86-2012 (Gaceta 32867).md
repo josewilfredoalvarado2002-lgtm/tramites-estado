@@ -6,7 +6,7 @@ titulo: "DECRETO No. 86-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32867
 gaceta_fecha: "2012-07-09"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32867 (2012-07-09)|La Gaceta 32867]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32867 (2012-07-09) - Contrato vial CA11-San Antonio, Copán +3|La Gaceta 32867]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto No. 86-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120709-32867/download"
@@ -21,7 +21,7 @@ huella: "7e745da20773335f"
 | Tipo de acto | Decreto |
 | Número | 86-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32867 (2012-07-09)\|La Gaceta 32867]] del 2012-07-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32867 (2012-07-09) - Contrato vial CA11-San Antonio, Copán +3\|La Gaceta 32867]] del 2012-07-09 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 86-2012. |
 

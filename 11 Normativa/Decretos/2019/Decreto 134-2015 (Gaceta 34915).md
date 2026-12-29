@@ -6,7 +6,7 @@ titulo: "DECRETO No. 134-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34915
 gaceta_fecha: "2019-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34915 (2019-04-06)|La Gaceta 34915]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34915 (2019-04-06) - Reforma Reglamento de Becas, Fuerzas Armadas +2|La Gaceta 34915]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos. 134-2015, 143-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190406-34915/download"
@@ -21,7 +21,7 @@ huella: "05829633a9bb7ab2"
 | Tipo de acto | Decreto |
 | Número | 134-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34915 (2019-04-06)\|La Gaceta 34915]] del 2019-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34915 (2019-04-06) - Reforma Reglamento de Becas, Fuerzas Armadas +2\|La Gaceta 34915]] del 2019-04-06 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos. 134-2015, 143-2015 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 293-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35925
 gaceta_fecha: "2022-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35925 (2022-05-17)|La Gaceta 35925]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35925 (2022-05-17) - Exoneración del café, Impuesto sobre Ventas +5|La Gaceta 35925]]"
 paginas: "A. 3"
 sumario: "Acuerdos Ejecutivos Nos. 291-2022, 292-2022, 293-2022, 294-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220517-35925/download"
@@ -21,7 +21,7 @@ huella: "e0aded4ffba2df41"
 | Tipo de acto | Acuerdo |
 | Número | 293-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35925 (2022-05-17)\|La Gaceta 35925]] del 2022-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35925 (2022-05-17) - Exoneración del café, Impuesto sobre Ventas +5\|La Gaceta 35925]] del 2022-05-17 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 291-2022, 292-2022, 293-2022, 294-2022 |
 

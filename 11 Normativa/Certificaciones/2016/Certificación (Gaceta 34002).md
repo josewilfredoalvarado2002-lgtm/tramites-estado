@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34002
 gaceta_fecha: "2016-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34002 (2016-04-07)|La Gaceta 34002]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34002 (2016-04-07) - Traslado de plazos por supresión de la DEI +4|La Gaceta 34002]]"
 paginas: "A. 10"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160407-34002/download"
@@ -21,7 +21,7 @@ huella: "b57da323df69623b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34002 (2016-04-07)\|La Gaceta 34002]] del 2016-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34002 (2016-04-07) - Traslado de plazos por supresión de la DEI +4\|La Gaceta 34002]] del 2016-04-07 |
 | Páginas | A. 10 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 94-2020"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35583
 gaceta_fecha: "2021-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35583 (2021-04-26)|La Gaceta 35583]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35583 (2021-04-26) - Reglamento Ajustes del Hospital Militar|La Gaceta 35583]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 94-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210426-35583/download"
@@ -21,7 +21,7 @@ huella: "2e9034a4bfccbde1"
 | Tipo de acto | Decreto |
 | Número | 94-2020 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35583 (2021-04-26)\|La Gaceta 35583]] del 2021-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35583 (2021-04-26) - Reglamento Ajustes del Hospital Militar\|La Gaceta 35583]] del 2021-04-26 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 94-2020 |
 

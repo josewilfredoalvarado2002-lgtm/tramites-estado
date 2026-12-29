@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2018"
 emisor: "UNIÓN DE NOTARIOS DE HONDURAS (UNH)"
 gaceta_numero: 34671
 gaceta_fecha: "2018-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34671 (2018-06-20)|La Gaceta 34671]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34671 (2018-06-20) - Arancel de los Notarios|La Gaceta 34671]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 001-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180620-34671/download"
@@ -21,7 +21,7 @@ huella: "569f435470bfeba4"
 | Tipo de acto | Acuerdo |
 | Número | 001-2018 |
 | Emisor | UNIÓN DE NOTARIOS DE HONDURAS (UNH) |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34671 (2018-06-20)\|La Gaceta 34671]] del 2018-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34671 (2018-06-20) - Arancel de los Notarios\|La Gaceta 34671]] del 2018-06-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2018 |
 

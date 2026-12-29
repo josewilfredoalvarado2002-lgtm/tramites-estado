@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 015-2023"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF)"
 gaceta_numero: 36376
 gaceta_fecha: "2023-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36376 (2023-11-06)|La Gaceta 36376]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36376 (2023-11-06) - Transporte y traslado de madera en rollo +2|La Gaceta 36376]]"
 paginas: "A. 1 - 15"
 sumario: "Acuerdo No. 015-2023, AcuerdoNúmero-019-2023, DE-DCHA-013-2023, DE-DCHA-014-2023, DE-DCHA-015-2023,DE-DCHA-016-2023, DE-DCHA-017-2023,DE-DCHA-018-2023, DE-DCHA-020-2023,DE-DCHA-021-2023, DE-DCHA-023-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231106-36376/download"
@@ -21,7 +21,7 @@ huella: "0d6eeae68fec9e36"
 | Tipo de acto | Acuerdo |
 | Número | 015-2023 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36376 (2023-11-06)\|La Gaceta 36376]] del 2023-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36376 (2023-11-06) - Transporte y traslado de madera en rollo +2\|La Gaceta 36376]] del 2023-11-06 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | Acuerdo No. 015-2023, AcuerdoNúmero-019-2023, DE-DCHA-013-2023, DE-DCHA-014-2023, DE-DCHA-015-2023,DE-DCHA-016-2023, DE-DCHA-017-2023,DE-DCHA-018-2023, DE-DCHA-020-2023,DE-DCHA-021-2023, DE-DCHA-023-2023 |
 

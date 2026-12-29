@@ -6,7 +6,7 @@ titulo: "DECRETO No. 358-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33431
 gaceta_fecha: "2014-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33431 (2014-05-20)|La Gaceta 33431]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33431 (2014-05-20) - Ley Industria Eléctrica +3|La Gaceta 33431]]"
 paginas: "A. 128 - 140"
 sumario: "PODER LEGISLATIVO404-2013 Decreta: LEY GENERAL DE LA INDUSTRIA ELÉCTRICA.Decretos Nos.: 302-2013, 303-2013 y 358-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140520-33431/download"
@@ -21,7 +21,7 @@ huella: "67935bccbca4f04e"
 | Tipo de acto | Decreto |
 | Número | 358-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33431 (2014-05-20)\|La Gaceta 33431]] del 2014-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33431 (2014-05-20) - Ley Industria Eléctrica +3\|La Gaceta 33431]] del 2014-05-20 |
 | Páginas | A. 128 - 140 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO404-2013 Decreta: LEY GENERAL DE LA INDUSTRIA ELÉCTRICA.Decretos Nos.: 302-2013, 303-2013 y 358-2014 |
 

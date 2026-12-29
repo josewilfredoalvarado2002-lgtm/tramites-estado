@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 016-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37159
 gaceta_fecha: "2026-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37159 (2026-06-04)|La Gaceta 37159]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37159 (2026-06-04) - Reglamento Disposiciones del Presupuesto +3|La Gaceta 37159]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número 016-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260604-37159/download"
@@ -21,7 +21,7 @@ huella: "bd2318adaa96763b"
 | Tipo de acto | Decreto |
 | Número | 016-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37159 (2026-06-04)\|La Gaceta 37159]] del 2026-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37159 (2026-06-04) - Reglamento Disposiciones del Presupuesto +3\|La Gaceta 37159]] del 2026-06-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 016-2026 |
 

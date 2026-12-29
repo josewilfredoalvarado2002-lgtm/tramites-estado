@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2020"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 35176
 gaceta_fecha: "2020-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35176 (2020-02-15)|La Gaceta 35176]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35176 (2020-02-15) - Financiamientos del Banco Mundial (3)|La Gaceta 35176]]"
 paginas: "A. 3 - 4"
 sumario: "SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIAACUERDO NO. 001-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200215-35176/download"
@@ -21,7 +21,7 @@ huella: "3f3cc410cd462ca6"
 | Tipo de acto | Acuerdo |
 | Número | 001-2020 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35176 (2020-02-15)\|La Gaceta 35176]] del 2020-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35176 (2020-02-15) - Financiamientos del Banco Mundial (3)\|La Gaceta 35176]] del 2020-02-15 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIAACUERDO NO. 001-2020 |
 

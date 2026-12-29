@@ -6,7 +6,7 @@ titulo: "DECRETO No. 354-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33393
 gaceta_fecha: "2014-03-31"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33393 (2014-03-31)|La Gaceta 33393]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33393 (2014-03-31) - Ley de Empleo por Hora|La Gaceta 33393]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140331-33393/download"
@@ -21,7 +21,7 @@ huella: "01072f90a03b030a"
 | Tipo de acto | Decreto |
 | Número | 354-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33393 (2014-03-31)\|La Gaceta 33393]] del 2014-03-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33393 (2014-03-31) - Ley de Empleo por Hora\|La Gaceta 33393]] del 2014-03-31 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

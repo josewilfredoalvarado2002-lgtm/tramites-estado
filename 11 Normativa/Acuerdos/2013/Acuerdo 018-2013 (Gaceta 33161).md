@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 018-2013"
 emisor: "INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33161
 gaceta_fecha: "2013-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33161 (2013-06-27)|La Gaceta 33161]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33161 (2013-06-27) - Estrategia Interinstitucional de Seguridad +1|La Gaceta 33161]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Número-018-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130627-33161/download"
@@ -21,7 +21,7 @@ huella: "245bfc5682b751f2"
 | Tipo de acto | Acuerdo |
 | Número | 018-2013 |
 | Emisor | INSTITUTO NACIONAL DECONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33161 (2013-06-27)\|La Gaceta 33161]] del 2013-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33161 (2013-06-27) - Estrategia Interinstitucional de Seguridad +1\|La Gaceta 33161]] del 2013-06-27 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número-018-2013. |
 

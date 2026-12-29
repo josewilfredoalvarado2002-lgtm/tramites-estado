@@ -6,7 +6,7 @@ titulo: "DECRETO NÚMERO 78-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35301
 gaceta_fecha: "2020-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35301 (2020-07-02)|La Gaceta 35301]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35301 (2020-07-02) - Partida para Relaciones Exteriores|La Gaceta 35301]]"
 paginas: "A. 1 - 44"
 sumario: "Decreto Número 78-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200702-35301/download"
@@ -21,7 +21,7 @@ huella: "15f3fbc4fad6b4f1"
 | Tipo de acto | Decreto |
 | Número | 78-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35301 (2020-07-02)\|La Gaceta 35301]] del 2020-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35301 (2020-07-02) - Partida para Relaciones Exteriores\|La Gaceta 35301]] del 2020-07-02 |
 | Páginas | A. 1 - 44 |
 | Según el sumario de La Gaceta | Decreto Número 78-2020 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 128-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34036
 gaceta_fecha: "2016-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34036 (2016-05-18)|La Gaceta 34036]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34036 (2016-05-18) - Escuela Esteban Guardiola, patrimonio +2|La Gaceta 34036]]"
 paginas: "A. 6 - 7"
 sumario: "Decretos Nos. 84-2015, 128-2015, 32-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160518-34036/download"
@@ -21,7 +21,7 @@ huella: "eef6454238b72375"
 | Tipo de acto | Decreto |
 | Número | 128-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34036 (2016-05-18)\|La Gaceta 34036]] del 2016-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34036 (2016-05-18) - Escuela Esteban Guardiola, patrimonio +2\|La Gaceta 34036]] del 2016-05-18 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Decretos Nos. 84-2015, 128-2015, 32-2016 |
 

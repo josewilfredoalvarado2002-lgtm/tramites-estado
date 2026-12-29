@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo No. 0600-SE-2017"
 emisor: "SECRETARÍA DE EDUCACIÓN"
 gaceta_numero: 34359
 gaceta_fecha: "2017-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34359 (2017-06-08)|La Gaceta 34359]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34359 (2017-06-08) - Reglamento Asociaciones Padres de Familia|La Gaceta 34359]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo No. 0600-SE-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170608-34359/download"
@@ -21,7 +21,7 @@ huella: "0ff460837870637a"
 | Tipo de acto | Acuerdo |
 | Número | 0600-SE-2017 |
 | Emisor | SECRETARÍA DE EDUCACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34359 (2017-06-08)\|La Gaceta 34359]] del 2017-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34359 (2017-06-08) - Reglamento Asociaciones Padres de Familia\|La Gaceta 34359]] del 2017-06-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0600-SE-2017 |
 

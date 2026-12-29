@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34702
 gaceta_fecha: "2018-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34702 (2018-07-26)|La Gaceta 34702]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34702 (2018-07-26) - Mesa Nacional de Monitoreo Biológico +1|La Gaceta 34702]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180726-34702/download"
@@ -21,7 +21,7 @@ huella: "4819200a218169e3"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34702 (2018-07-26)\|La Gaceta 34702]] del 2018-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34702 (2018-07-26) - Mesa Nacional de Monitoreo Biológico +1\|La Gaceta 34702]] del 2018-07-26 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

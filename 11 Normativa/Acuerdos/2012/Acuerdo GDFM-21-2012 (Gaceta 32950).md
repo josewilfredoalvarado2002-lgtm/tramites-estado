@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDFM 21-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32950
 gaceta_fecha: "2012-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17)|La Gaceta 32950]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17) - Renovación de contrato de arrendamiento +4|La Gaceta 32950]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121017-32950/download"
@@ -21,7 +21,7 @@ huella: "a6f7d25776aab75f"
 | Tipo de acto | Acuerdo |
 | Número | GDFM-21-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17)\|La Gaceta 32950]] del 2012-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32950 (2012-10-17) - Renovación de contrato de arrendamiento +4\|La Gaceta 32950]] del 2012-10-17 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

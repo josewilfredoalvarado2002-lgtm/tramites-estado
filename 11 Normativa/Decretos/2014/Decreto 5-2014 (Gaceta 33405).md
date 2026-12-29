@@ -6,7 +6,7 @@ titulo: "DECRETO No. 5-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33405
 gaceta_fecha: "2014-04-15"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33405 (2014-04-15)|La Gaceta 33405]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33405 (2014-04-15) - Reglamento VIH en las Fuerzas Armadas +1|La Gaceta 33405]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140415-33405/download"
@@ -21,7 +21,7 @@ huella: "688c53ddad22f2fd"
 | Tipo de acto | Decreto |
 | Número | 5-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33405 (2014-04-15)\|La Gaceta 33405]] del 2014-04-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33405 (2014-04-15) - Reglamento VIH en las Fuerzas Armadas +1\|La Gaceta 33405]] del 2014-04-15 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

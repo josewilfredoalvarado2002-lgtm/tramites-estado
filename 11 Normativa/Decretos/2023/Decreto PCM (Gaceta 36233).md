@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 24-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36233
 gaceta_fecha: "2023-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36233 (2023-05-20)|La Gaceta 36233]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36233 (2023-05-20) - Prórroga de restricción de derechos|La Gaceta 36233]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto Ejecutivo Número PCM 24-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230520-36233/download"
@@ -21,7 +21,7 @@ huella: "9b0648927d0b4de2"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36233 (2023-05-20)\|La Gaceta 36233]] del 2023-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36233 (2023-05-20) - Prórroga de restricción de derechos\|La Gaceta 36233]] del 2023-05-20 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 24-2023 |
 

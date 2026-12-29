@@ -6,7 +6,7 @@ titulo: "DECRETO No. 28-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36521
 gaceta_fecha: "2024-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36521 (2024-04-29)|La Gaceta 36521]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36521 (2024-04-29) - Ley de Casas Refugio para Mujeres +1|La Gaceta 36521]]"
 paginas: "A. 1 - 23"
 sumario: "Decreto No. 28-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240429-36521/download"
@@ -21,7 +21,7 @@ huella: "c585c3218c11d283"
 | Tipo de acto | Decreto |
 | Número | 28-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36521 (2024-04-29)\|La Gaceta 36521]] del 2024-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36521 (2024-04-29) - Ley de Casas Refugio para Mujeres +1\|La Gaceta 36521]] del 2024-04-29 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | Decreto No. 28-2024 |
 

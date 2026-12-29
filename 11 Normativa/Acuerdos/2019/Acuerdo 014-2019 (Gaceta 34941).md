@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 014-2019"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34941
 gaceta_fecha: "2019-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11)|La Gaceta 34941]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11) - Reglamento de Viviendas Fiscales +4|La Gaceta 34941]]"
 paginas: "A. 32 - 36"
 sumario: "Acuerdo S.D.N. No. 014-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190511-34941/download"
@@ -21,7 +21,7 @@ huella: "1621c8b132bf6fd4"
 | Tipo de acto | Acuerdo |
 | Número | 014-2019 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11)\|La Gaceta 34941]] del 2019-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34941 (2019-05-11) - Reglamento de Viviendas Fiscales +4\|La Gaceta 34941]] del 2019-05-11 |
 | Páginas | A. 32 - 36 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 014-2019 |
 

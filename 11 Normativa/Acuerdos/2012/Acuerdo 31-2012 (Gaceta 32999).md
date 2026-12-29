@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 31-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32999
 gaceta_fecha: "2012-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32999 (2012-12-13)|La Gaceta 32999]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32999 (2012-12-13) - Dispensas de edictos matrimoniales (5)|La Gaceta 32999]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 26-2012, 27-2012, 282012, 29-2012 , 31-2012 (18-2012, 19-2012, 20-2012, 36-20 12 y 37-2012 S-B).."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121213-32999/download"
@@ -21,7 +21,7 @@ huella: "42871e21af229e3a"
 | Tipo de acto | Acuerdo |
 | Número | 31-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32999 (2012-12-13)\|La Gaceta 32999]] del 2012-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32999 (2012-12-13) - Dispensas de edictos matrimoniales (5)\|La Gaceta 32999]] del 2012-12-13 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 26-2012, 27-2012, 282012, 29-2012 , 31-2012 (18-2012, 19-2012, 20-2012, 36-20 12 y 37-2012 S-B).. |
 

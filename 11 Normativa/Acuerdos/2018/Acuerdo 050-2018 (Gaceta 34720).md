@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 050-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 34720
 gaceta_fecha: "2018-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34720 (2018-08-16)|La Gaceta 34720]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34720 (2018-08-16) - Ampliación presupuestaria de la Presidencia +6|La Gaceta 34720]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdos Nos. 1, 2, 3 y 4.PODER LEGISLATIVO: Decreto No. 131-2017.SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Número 032-SP-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo No. 050-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180816-34720/download"
@@ -21,7 +21,7 @@ huella: "46a41ee62631d997"
 | Tipo de acto | Acuerdo |
 | Número | 050-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34720 (2018-08-16)\|La Gaceta 34720]] del 2018-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34720 (2018-08-16) - Ampliación presupuestaria de la Presidencia +6\|La Gaceta 34720]] del 2018-08-16 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1, 2, 3 y 4.PODER LEGISLATIVO: Decreto No. 131-2017.SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Número 032-SP-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo No. 050-2018 |
 

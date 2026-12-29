@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN No. 1431-2015."
 emisor: "SECRETARÍA DE ESTADO DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33924
 gaceta_fecha: "2016-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33924 (2016-01-04)|La Gaceta 33924]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33924 (2016-01-04) - Personalidad agua El Suntul, Lempira|La Gaceta 33924]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación No. 1431-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160104-33924/download"
@@ -21,7 +21,7 @@ huella: "ec7258e888db7c3c"
 | Tipo de acto | Certificación |
 | Número | 1431-2015 |
 | Emisor | SECRETARÍA DE ESTADO DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33924 (2016-01-04)\|La Gaceta 33924]] del 2016-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33924 (2016-01-04) - Personalidad agua El Suntul, Lempira\|La Gaceta 33924]] del 2016-01-04 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación No. 1431-2015. |
 

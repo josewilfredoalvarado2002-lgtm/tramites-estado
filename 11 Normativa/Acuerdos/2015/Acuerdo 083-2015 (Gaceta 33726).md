@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 083-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33726
 gaceta_fecha: "2015-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33726 (2015-05-11)|La Gaceta 33726]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33726 (2015-05-11) - Delegación en Subsecretario de Finanzas|La Gaceta 33726]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdos Números: 083-2015, 087, 169, 170, 188-2015 y 189."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150511-33726/download"
@@ -21,7 +21,7 @@ huella: "a373c196f71efc62"
 | Tipo de acto | Acuerdo |
 | Número | 083-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33726 (2015-05-11)\|La Gaceta 33726]] del 2015-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33726 (2015-05-11) - Delegación en Subsecretario de Finanzas\|La Gaceta 33726]] del 2015-05-11 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Números: 083-2015, 087, 169, 170, 188-2015 y 189. |
 

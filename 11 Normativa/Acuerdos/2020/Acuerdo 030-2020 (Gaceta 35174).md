@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 030-2020"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35174
 gaceta_fecha: "2020-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35174 (2020-02-13)|La Gaceta 35174]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35174 (2020-02-13) - Ampliación de contrato de seguridad, DINAF +2|La Gaceta 35174]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos. 110-2020, 112-2020, 030-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200213-35174/download"
@@ -21,7 +21,7 @@ huella: "2cd042660f56ab5b"
 | Tipo de acto | Acuerdo |
 | Número | 030-2020 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35174 (2020-02-13)\|La Gaceta 35174]] del 2020-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35174 (2020-02-13) - Ampliación de contrato de seguridad, DINAF +2\|La Gaceta 35174]] del 2020-02-13 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 110-2020, 112-2020, 030-2020 |
 

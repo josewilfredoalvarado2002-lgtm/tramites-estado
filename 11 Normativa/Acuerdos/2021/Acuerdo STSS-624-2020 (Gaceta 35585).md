@@ -6,7 +6,7 @@ titulo: "ACUERDO N°. STSS-624-2020"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35585
 gaceta_fecha: "2021-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28)|La Gaceta 35585]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28) - Nuevos servicios del SENAEH +9|La Gaceta 35585]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Nos. STSS-618-2020, STSS619-2020, STSS-620-2020, STSS-6212020, STSS-622-2020, STSS-623-2020, STSS-624-2020, STSS-627-2020, STSS 124-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210428-35585/download"
@@ -21,7 +21,7 @@ huella: "cd5cce2616fa2ff2"
 | Tipo de acto | Acuerdo |
 | Número | STSS-624-2020 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28)\|La Gaceta 35585]] del 2021-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35585 (2021-04-28) - Nuevos servicios del SENAEH +9\|La Gaceta 35585]] del 2021-04-28 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. STSS-618-2020, STSS619-2020, STSS-620-2020, STSS-6212020, STSS-622-2020, STSS-623-2020, STSS-624-2020, STSS-627-2020, STSS 124-2021 |
 

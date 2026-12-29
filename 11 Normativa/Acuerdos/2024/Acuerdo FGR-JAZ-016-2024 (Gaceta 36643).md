@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-JAZ-016-2024"
 emisor: "Ministerio Público"
 gaceta_numero: 36643
 gaceta_fecha: "2024-09-18"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36643 (2024-09-18)|La Gaceta 36643]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36643 (2024-09-18) - Fiscalía Local de Choloma +1|La Gaceta 36643]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. FGR-JAZ-016-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240918-36643/download"
@@ -21,7 +21,7 @@ huella: "fe87fb5da1583aa0"
 | Tipo de acto | Acuerdo |
 | Número | FGR-JAZ-016-2024 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36643 (2024-09-18)\|La Gaceta 36643]] del 2024-09-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36643 (2024-09-18) - Fiscalía Local de Choloma +1\|La Gaceta 36643]] del 2024-09-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-JAZ-016-2024 |
 

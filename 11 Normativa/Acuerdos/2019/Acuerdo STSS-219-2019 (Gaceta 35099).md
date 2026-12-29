@@ -6,7 +6,7 @@ titulo: "ACUERDO N. STSS-219-2019"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35099
 gaceta_fecha: "2019-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15)|La Gaceta 35099]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15) - Emisión de Bonos Soberanos +17|La Gaceta 35099]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos. STSS-219-2019, 220-2019, 221-2019, 222-2019, 223-2019, 224-2019, 225-2019, 226-2019, 230-2019, 346-2019, 347-2019, 354-2019, 355-2019, 356-2019."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191115-35099/download"
@@ -21,7 +21,7 @@ huella: "93531b89c48fa73c"
 | Tipo de acto | Acuerdo |
 | Número | STSS-219-2019 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15)\|La Gaceta 35099]] del 2019-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35099 (2019-11-15) - Emisión de Bonos Soberanos +17\|La Gaceta 35099]] del 2019-11-15 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. STSS-219-2019, 220-2019, 221-2019, 222-2019, 223-2019, 224-2019, 225-2019, 226-2019, 230-2019, 346-2019, 347-2019, 354-2019, 355-2019, 356-2019. |
 

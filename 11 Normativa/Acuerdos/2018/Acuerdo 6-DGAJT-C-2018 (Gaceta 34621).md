@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 6-DGAJT-C-2018"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 34621
 gaceta_fecha: "2018-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34621 (2018-04-21)|La Gaceta 34621]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34621 (2018-04-21) - Acuerdo con El Salvador, familiares +1|La Gaceta 34621]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Nos. 5-DGAJT-C-2018, 6-DGAJT-C-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180421-34621/download"
@@ -21,7 +21,7 @@ huella: "142e9eebaa4feb26"
 | Tipo de acto | Acuerdo |
 | Número | 6-DGAJT-C-2018 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34621 (2018-04-21)\|La Gaceta 34621]] del 2018-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34621 (2018-04-21) - Acuerdo con El Salvador, familiares +1\|La Gaceta 34621]] del 2018-04-21 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 5-DGAJT-C-2018, 6-DGAJT-C-2018 |
 

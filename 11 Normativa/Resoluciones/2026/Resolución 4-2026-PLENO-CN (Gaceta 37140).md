@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 4-2026-PLENO/CN"
 emisor: "Poder Legislativo"
 gaceta_numero: 37140
 gaceta_fecha: "2026-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37140 (2026-05-13)|La Gaceta 37140]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37140 (2026-05-13) - Prórroga de elección de Consejeros del CNE +1|La Gaceta 37140]]"
 paginas: "A. 1 - 3"
 sumario: "Resolución No. 4-2026-PLENO/CNPODER JUDICIAL: Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260513-37140/download"
@@ -21,7 +21,7 @@ huella: "40177ad326658494"
 | Tipo de acto | Resolución |
 | Número | 4-2026-PLENO/CN |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37140 (2026-05-13)\|La Gaceta 37140]] del 2026-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37140 (2026-05-13) - Prórroga de elección de Consejeros del CNE +1\|La Gaceta 37140]] del 2026-05-13 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Resolución No. 4-2026-PLENO/CNPODER JUDICIAL: Certificación |
 

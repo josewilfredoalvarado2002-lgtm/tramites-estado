@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 28-2017"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIAGOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34312
 gaceta_fecha: "2017-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34312 (2017-04-10)|La Gaceta 34312]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34312 (2017-04-10) - Habilitación de días y horas inhábiles +2|La Gaceta 34312]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Nos. 27-2017 y 28-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170409-34312/download"
@@ -21,7 +21,7 @@ huella: "cf2839a08fa89394"
 | Tipo de acto | Acuerdo |
 | Número | 28-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIAGOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34312 (2017-04-10)\|La Gaceta 34312]] del 2017-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34312 (2017-04-10) - Habilitación de días y horas inhábiles +2\|La Gaceta 34312]] del 2017-04-10 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 27-2017 y 28-2017 |
 

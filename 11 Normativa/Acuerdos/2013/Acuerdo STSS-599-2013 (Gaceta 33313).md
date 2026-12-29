@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-599-2013"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 33313
 gaceta_fecha: "2013-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33313 (2013-12-26)|La Gaceta 33313]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33313 (2013-12-26) - Política de Cajas de Ahorro y Crédito +4|La Gaceta 33313]]"
 paginas: "A. 21 - 24"
 sumario: "Acuerdo No. STSS-599-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131226-33313/download"
@@ -21,7 +21,7 @@ huella: "0f5e5a984be39d19"
 | Tipo de acto | Acuerdo |
 | Número | STSS-599-2013 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33313 (2013-12-26)\|La Gaceta 33313]] del 2013-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33313 (2013-12-26) - Política de Cajas de Ahorro y Crédito +4\|La Gaceta 33313]] del 2013-12-26 |
 | Páginas | A. 21 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-599-2013. |
 

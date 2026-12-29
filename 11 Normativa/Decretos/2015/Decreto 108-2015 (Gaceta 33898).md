@@ -6,7 +6,7 @@ titulo: "DECRETO No. 108-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33898
 gaceta_fecha: "2015-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33898 (2015-12-03)|La Gaceta 33898]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33898 (2015-12-03) - Contrato de energía solar Nacaome II|La Gaceta 33898]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto No.: 108-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151203-33898/download"
@@ -21,7 +21,7 @@ huella: "e5e354fd094703b4"
 | Tipo de acto | Decreto |
 | Número | 108-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33898 (2015-12-03)\|La Gaceta 33898]] del 2015-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33898 (2015-12-03) - Contrato de energía solar Nacaome II\|La Gaceta 33898]] del 2015-12-03 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto No.: 108-2015 |
 

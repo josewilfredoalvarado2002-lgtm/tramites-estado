@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número 015-2017.; Ac
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 34457
 gaceta_fecha: "2017-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34457 (2017-10-02)|La Gaceta 34457]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34457 (2017-10-02) - Comisión de Transición, Sec. Energía|La Gaceta 34457]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número 015-2017.; Acuerdo No. 609-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171002-34457/download"
@@ -21,7 +21,7 @@ huella: "3e45b49f2d8be119"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34457 (2017-10-02)\|La Gaceta 34457]] del 2017-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34457 (2017-10-02) - Comisión de Transición, Sec. Energía\|La Gaceta 34457]] del 2017-10-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 015-2017.; Acuerdo No. 609-2017 |
 

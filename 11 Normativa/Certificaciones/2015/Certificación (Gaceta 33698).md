@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33698
 gaceta_fecha: "2015-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33698 (2015-04-06)|La Gaceta 33698]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33698 (2015-04-06) - Personalidad Ministerio Vino y Avivamiento|La Gaceta 33698]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150406-33698/download"
@@ -21,7 +21,7 @@ huella: "5f22af33a68840a7"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33698 (2015-04-06)\|La Gaceta 33698]] del 2015-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33698 (2015-04-06) - Personalidad Ministerio Vino y Avivamiento\|La Gaceta 33698]] del 2015-04-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

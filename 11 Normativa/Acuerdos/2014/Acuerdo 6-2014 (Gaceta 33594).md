@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 6-2014"
 emisor: "Consejo de la Judicatura y la Carrera Judicial"
 gaceta_numero: 33594
 gaceta_fecha: "2014-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33594 (2014-11-29)|La Gaceta 33594]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33594 (2014-11-29) - Reglamento de la Contraloría del Notariado +2|La Gaceta 33594]]"
 paginas: "A. 7 - 16"
 sumario: "Acuerdo No. 6-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141129-33594/download"
@@ -21,7 +21,7 @@ huella: "e1766b59119458e0"
 | Tipo de acto | Acuerdo |
 | Número | 6-2014 |
 | Emisor | Consejo de la Judicatura y la Carrera Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33594 (2014-11-29)\|La Gaceta 33594]] del 2014-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33594 (2014-11-29) - Reglamento de la Contraloría del Notariado +2\|La Gaceta 33594]] del 2014-11-29 |
 | Páginas | A. 7 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 6-2014. |
 

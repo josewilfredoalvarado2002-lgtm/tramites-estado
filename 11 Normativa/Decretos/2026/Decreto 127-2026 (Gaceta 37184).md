@@ -6,7 +6,7 @@ titulo: "DECRETO No. 127-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37184
 gaceta_fecha: "2026-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37184 (2026-07-03)|La Gaceta 37184]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37184 (2026-07-03) - Ley de Registro de Beneficiario Final|La Gaceta 37184]]"
 paginas: "A. 1 - 72"
 sumario: "Decreto No. 127-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260703-37184/download"
@@ -21,7 +21,7 @@ huella: "6367adf63ba87359"
 | Tipo de acto | Decreto |
 | Número | 127-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37184 (2026-07-03)\|La Gaceta 37184]] del 2026-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37184 (2026-07-03) - Ley de Registro de Beneficiario Final\|La Gaceta 37184]] del 2026-07-03 |
 | Páginas | A. 1 - 72 |
 | Según el sumario de La Gaceta | Decreto No. 127-2026 |
 

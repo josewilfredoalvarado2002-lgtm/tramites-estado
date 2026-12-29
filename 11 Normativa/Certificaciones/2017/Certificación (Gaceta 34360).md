@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 34360
 gaceta_fecha: "2017-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09)|La Gaceta 34360]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09) - Modificación presupuestaria de la SAG +6|La Gaceta 34360]]"
 paginas: "A. 26 - 28"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170609-34360/download"
@@ -21,7 +21,7 @@ huella: "8c82cee7d72a4c32"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09)\|La Gaceta 34360]] del 2017-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34360 (2017-06-09) - Modificación presupuestaria de la SAG +6\|La Gaceta 34360]] del 2017-06-09 |
 | Páginas | A. 26 - 28 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

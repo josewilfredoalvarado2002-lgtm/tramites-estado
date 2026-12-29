@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 001-SEDESOL-2022"
 emisor: "Secretaría de Desarrollo Social"
 gaceta_numero: 35924
 gaceta_fecha: "2022-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35924 (2022-05-16)|La Gaceta 35924]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35924 (2022-05-16) - Ley Especial Energía Eléctrica +3|La Gaceta 35924]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 001-SEDESOL-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220516-35924/download"
@@ -21,7 +21,7 @@ huella: "4eee637c5ba9b11e"
 | Tipo de acto | Acuerdo |
 | Número | 001-SEDESOL-2022 |
 | Emisor | Secretaría de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35924 (2022-05-16)\|La Gaceta 35924]] del 2022-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35924 (2022-05-16) - Ley Especial Energía Eléctrica +3\|La Gaceta 35924]] del 2022-05-16 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 001-SEDESOL-2022 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 20-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36457
 gaceta_fecha: "2024-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36457 (2024-02-10)|La Gaceta 36457]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36457 (2024-02-10) - Día Nacional de los Juegos Tradicionales|La Gaceta 36457]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 20-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240210-36457/download"
@@ -21,7 +21,7 @@ huella: "3d444ae4e4fb505e"
 | Tipo de acto | Decreto |
 | Número | 20-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36457 (2024-02-10)\|La Gaceta 36457]] del 2024-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36457 (2024-02-10) - Día Nacional de los Juegos Tradicionales\|La Gaceta 36457]] del 2024-02-10 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 20-2023 |
 

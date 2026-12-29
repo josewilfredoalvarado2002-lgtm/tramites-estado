@@ -6,7 +6,7 @@ titulo: "DECRETO No. 53-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32597
 gaceta_fecha: "2011-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32597 (2011-08-18)|La Gaceta 32597]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32597 (2011-08-18) - Contrato CA-5 Norte, Pimienta-Villanueva|La Gaceta 32597]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 53-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110818-32597/download"
@@ -21,7 +21,7 @@ huella: "a2b4d02f65d5908a"
 | Tipo de acto | Decreto |
 | Número | 53-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32597 (2011-08-18)\|La Gaceta 32597]] del 2011-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32597 (2011-08-18) - Contrato CA-5 Norte, Pimienta-Villanueva\|La Gaceta 32597]] del 2011-08-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 53-2011. |
 

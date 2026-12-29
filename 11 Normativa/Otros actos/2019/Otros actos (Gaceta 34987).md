@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: SECRETARÍA DE FINANZASACUERDO NÚMERO:
 emisor: "No consta en la fuente"
 gaceta_numero: 34987
 gaceta_fecha: "2019-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34987 (2019-07-04)|La Gaceta 34987]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34987 (2019-07-04) - Delegación temporal en Finanzas|La Gaceta 34987]]"
 paginas: "A. 1 - 4"
 sumario: "SECRETARÍA DE FINANZASACUERDO NÚMERO: 333-2019; Acuerdo 0176"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190704-34987/download"
@@ -21,7 +21,7 @@ huella: "ecd69175db6cc269"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34987 (2019-07-04)\|La Gaceta 34987]] del 2019-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34987 (2019-07-04) - Delegación temporal en Finanzas\|La Gaceta 34987]] del 2019-07-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE FINANZASACUERDO NÚMERO: 333-2019; Acuerdo 0176 |
 

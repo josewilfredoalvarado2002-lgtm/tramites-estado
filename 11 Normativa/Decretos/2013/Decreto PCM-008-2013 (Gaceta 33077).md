@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-008-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33077
 gaceta_fecha: "2013-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33077 (2013-03-16)|La Gaceta 33077]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33077 (2013-03-16) - Derogación Decreto PCM-039-2012 +1|La Gaceta 33077]]"
 paginas: "A. 4 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130316-33077/download"
@@ -21,7 +21,7 @@ huella: "afaf7c283e39bf96"
 | Tipo de acto | Decreto |
 | Número | PCM-008-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33077 (2013-03-16)\|La Gaceta 33077]] del 2013-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33077 (2013-03-16) - Derogación Decreto PCM-039-2012 +1\|La Gaceta 33077]] del 2013-03-16 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

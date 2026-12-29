@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 406"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 33495
 gaceta_fecha: "2014-08-02"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33495 (2014-08-02)|La Gaceta 33495]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33495 (2014-08-02) - Reglamento Interno Secretaría de Salud|La Gaceta 33495]]"
 paginas: "A. 1 - 56"
 sumario: "Acuerdo No. 406"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140802-33495/download"
@@ -21,7 +21,7 @@ huella: "f693365c821ad29d"
 | Tipo de acto | Acuerdo |
 | Número | 406 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33495 (2014-08-02)\|La Gaceta 33495]] del 2014-08-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33495 (2014-08-02) - Reglamento Interno Secretaría de Salud\|La Gaceta 33495]] del 2014-08-02 |
 | Páginas | A. 1 - 56 |
 | Según el sumario de La Gaceta | Acuerdo No. 406 |
 

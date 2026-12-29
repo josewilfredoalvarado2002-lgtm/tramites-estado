@@ -6,7 +6,7 @@ titulo: "DECRETO No. 129-2019"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35579
 gaceta_fecha: "2021-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35579 (2021-04-22)|La Gaceta 35579]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35579 (2021-04-22) - Arrendamiento, Ferrocarril y Terminal|La Gaceta 35579]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 129-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210422-35579/download"
@@ -21,7 +21,7 @@ huella: "c3bb74dda9ca1e2d"
 | Tipo de acto | Decreto |
 | Número | 129-2019 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35579 (2021-04-22)\|La Gaceta 35579]] del 2021-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35579 (2021-04-22) - Arrendamiento, Ferrocarril y Terminal\|La Gaceta 35579]] del 2021-04-22 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 129-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0408"
 emisor: "SECRETARÍA DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA"
 gaceta_numero: 32780
 gaceta_fecha: "2012-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32780 (2012-03-23)|La Gaceta 32780]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32780 (2012-03-23) - Bancos de materiales, El Porvenir y Marale|La Gaceta 32780]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0408."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120323-32780/download"
@@ -21,7 +21,7 @@ huella: "aa58ee8c0ca82892"
 | Tipo de acto | Acuerdo |
 | Número | 0408 |
 | Emisor | SECRETARÍA DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32780 (2012-03-23)\|La Gaceta 32780]] del 2012-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32780 (2012-03-23) - Bancos de materiales, El Porvenir y Marale\|La Gaceta 32780]] del 2012-03-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0408. |
 

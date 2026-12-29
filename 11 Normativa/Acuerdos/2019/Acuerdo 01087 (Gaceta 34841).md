@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 01087"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34841
 gaceta_fecha: "2019-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34841 (2019-01-10)|La Gaceta 34841]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34841 (2019-01-10) - Ley Especial de Adopciones +4|La Gaceta 34841]]"
 paginas: "A. 39 - 44"
 sumario: "Acuerdo Ejecutivo No. 01087"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190110-34841/download"
@@ -21,7 +21,7 @@ huella: "84e664dd3ed1d9d4"
 | Tipo de acto | Acuerdo |
 | Número | 01087 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34841 (2019-01-10)\|La Gaceta 34841]] del 2019-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34841 (2019-01-10) - Ley Especial de Adopciones +4\|La Gaceta 34841]] del 2019-01-10 |
 | Páginas | A. 39 - 44 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 01087 |
 

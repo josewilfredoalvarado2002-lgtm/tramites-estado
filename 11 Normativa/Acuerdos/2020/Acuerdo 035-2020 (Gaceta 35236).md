@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 035-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35236
 gaceta_fecha: "2020-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35236 (2020-04-27)|La Gaceta 35236]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35236 (2020-04-27) - Derogación Acuerdo 107-2017, delegación +1|La Gaceta 35236]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ministeriales Nos. 035-2020,036-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200427-35236/download"
@@ -21,7 +21,7 @@ huella: "37ce092320e7343d"
 | Tipo de acto | Acuerdo |
 | Número | 035-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35236 (2020-04-27)\|La Gaceta 35236]] del 2020-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35236 (2020-04-27) - Derogación Acuerdo 107-2017, delegación +1\|La Gaceta 35236]] del 2020-04-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 035-2020,036-2020 |
 

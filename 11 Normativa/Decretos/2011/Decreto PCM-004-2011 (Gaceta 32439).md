@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-004-2011"
 emisor: "Presidencia de la República"
 gaceta_numero: 32439
 gaceta_fecha: "2011-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32439 (2011-02-10)|La Gaceta 32439]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32439 (2011-02-10) - Programa Pro-Vivienda +1|La Gaceta 32439]]"
 paginas: "A. 176 - 180"
 sumario: "Decreto Ejecutivo Número PCM-004-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110210-32439/download"
@@ -21,7 +21,7 @@ huella: "b06ad964eee0aae4"
 | Tipo de acto | Decreto |
 | Número | PCM-004-2011 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32439 (2011-02-10)\|La Gaceta 32439]] del 2011-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32439 (2011-02-10) - Programa Pro-Vivienda +1\|La Gaceta 32439]] del 2011-02-10 |
 | Páginas | A. 176 - 180 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-004-2011. |
 

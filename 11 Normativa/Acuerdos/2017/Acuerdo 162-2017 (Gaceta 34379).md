@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 162-2017"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34379
 gaceta_fecha: "2017-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34379 (2017-07-01)|La Gaceta 34379]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34379 (2017-07-01) - Contratos de embalses de agua (4)|La Gaceta 34379]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdos Nos. 162-2017, 163-2017, 179-2017, 180-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170701-34379/download"
@@ -21,7 +21,7 @@ huella: "d8714e3fca79fa1e"
 | Tipo de acto | Acuerdo |
 | Número | 162-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34379 (2017-07-01)\|La Gaceta 34379]] del 2017-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34379 (2017-07-01) - Contratos de embalses de agua (4)\|La Gaceta 34379]] del 2017-07-01 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 162-2017, 163-2017, 179-2017, 180-2017 |
 

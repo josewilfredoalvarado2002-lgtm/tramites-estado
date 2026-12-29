@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-045-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34685
 gaceta_fecha: "2018-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34685 (2018-07-06)|La Gaceta 34685]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34685 (2018-07-06) - Reglamento de Caja Chica de la DINAF +4|La Gaceta 34685]]"
 paginas: "A. 23 - 28"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180706-34685/download"
@@ -21,7 +21,7 @@ huella: "4e00221089be6e15"
 | Tipo de acto | Decreto |
 | Número | PCM-045-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34685 (2018-07-06)\|La Gaceta 34685]] del 2018-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34685 (2018-07-06) - Reglamento de Caja Chica de la DINAF +4\|La Gaceta 34685]] del 2018-07-06 |
 | Páginas | A. 23 - 28 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

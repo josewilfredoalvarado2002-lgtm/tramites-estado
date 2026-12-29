@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 03/2010"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 32406
 gaceta_fecha: "2011-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32406 (2011-01-03)|La Gaceta 32406]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32406 (2011-01-03) - Reglamento de permuta de bonos +20|La Gaceta 32406]]"
 paginas: "A. 18 - 20"
 sumario: "Acuerdo No. 03/2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110103-32406/download"
@@ -21,7 +21,7 @@ huella: "e2e354056eb4cc1f"
 | Tipo de acto | Acuerdo |
 | Número | 03/2010 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32406 (2011-01-03)\|La Gaceta 32406]] del 2011-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32406 (2011-01-03) - Reglamento de permuta de bonos +20\|La Gaceta 32406]] del 2011-01-03 |
 | Páginas | A. 18 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 03/2010. |
 

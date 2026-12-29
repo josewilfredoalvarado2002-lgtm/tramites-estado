@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 110-2020"
 emisor: "SECRETARÍA DE DESARROLLOECONÓMICO"
 gaceta_numero: 35316
 gaceta_fecha: "2020-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35316 (2020-07-17)|La Gaceta 35316]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35316 (2020-07-17) - Derechos arancelarios temporales|La Gaceta 35316]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 110 - 2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200717-35316/download"
@@ -21,7 +21,7 @@ huella: "79bfabdcc160956e"
 | Tipo de acto | Acuerdo |
 | Número | 110-2020 |
 | Emisor | SECRETARÍA DE DESARROLLOECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35316 (2020-07-17)\|La Gaceta 35316]] del 2020-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35316 (2020-07-17) - Derechos arancelarios temporales\|La Gaceta 35316]] del 2020-07-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 110 - 2020 |
 

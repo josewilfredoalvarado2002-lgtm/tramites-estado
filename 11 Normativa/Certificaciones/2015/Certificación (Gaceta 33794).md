@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33794
 gaceta_fecha: "2015-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33794 (2015-07-29)|La Gaceta 33794]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33794 (2015-07-29) - Premio al Mejor Deportista Hondureño +1|La Gaceta 33794]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150729-33794/download"
@@ -21,7 +21,7 @@ huella: "5166a9be44314b6d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33794 (2015-07-29)\|La Gaceta 33794]] del 2015-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33794 (2015-07-29) - Premio al Mejor Deportista Hondureño +1\|La Gaceta 33794]] del 2015-07-29 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

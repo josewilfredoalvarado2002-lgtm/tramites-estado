@@ -6,7 +6,7 @@ titulo: "DECRETO No. 151-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32981
 gaceta_fecha: "2012-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32981 (2012-11-22)|La Gaceta 32981]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32981 (2012-11-22) - Contrato supervisión San Francisco-Gualaco +4|La Gaceta 32981]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto No. 151-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121122-32981/download"
@@ -21,7 +21,7 @@ huella: "b9d2eba1e505045d"
 | Tipo de acto | Decreto |
 | Número | 151-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32981 (2012-11-22)\|La Gaceta 32981]] del 2012-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32981 (2012-11-22) - Contrato supervisión San Francisco-Gualaco +4\|La Gaceta 32981]] del 2012-11-22 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto No. 151-2012. |
 

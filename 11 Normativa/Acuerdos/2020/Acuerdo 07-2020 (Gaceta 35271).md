@@ -6,7 +6,7 @@ titulo: "ACUERDO No.07/2020.- Sesión No.3838 del 28 de mayo de"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35271
 gaceta_fecha: "2020-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35271 (2020-06-02)|La Gaceta 35271]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35271 (2020-06-02) - Reforma Reglamento Fondo de Garantía Mipymes|La Gaceta 35271]]"
 paginas: "A. 1 - 17"
 sumario: "Acuerdo número 07/2020Reglamento del Fondo de Garantía para laReactivación de las MIPYMES afectadas porla Pandemia provocada por el COVID-19"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200602-35271/download"
@@ -21,7 +21,7 @@ huella: "a1fa49717c1f8a54"
 | Tipo de acto | Acuerdo |
 | Número | 07/2020 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35271 (2020-06-02)\|La Gaceta 35271]] del 2020-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35271 (2020-06-02) - Reforma Reglamento Fondo de Garantía Mipymes\|La Gaceta 35271]] del 2020-06-02 |
 | Páginas | A. 1 - 17 |
 | Según el sumario de La Gaceta | Acuerdo número 07/2020Reglamento del Fondo de Garantía para laReactivación de las MIPYMES afectadas porla Pandemia provocada por el COVID-19 |
 

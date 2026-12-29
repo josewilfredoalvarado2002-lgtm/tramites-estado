@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-056-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35604
 gaceta_fecha: "2021-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35604 (2021-05-20)|La Gaceta 35604]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35604 (2021-05-20) - Nombramiento interino de Directora|La Gaceta 35604]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-056-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210520-35604/download"
@@ -21,7 +21,7 @@ huella: "b1d33d72beb799c0"
 | Tipo de acto | Decreto |
 | Número | PCM-056-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35604 (2021-05-20)\|La Gaceta 35604]] del 2021-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35604 (2021-05-20) - Nombramiento interino de Directora\|La Gaceta 35604]] del 2021-05-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-056-2021 |
 

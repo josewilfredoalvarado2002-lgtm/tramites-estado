@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 211-SRH-2012"
 emisor: "Secretaría de Relaciones Exteriores"
 gaceta_numero: 33063
 gaceta_fecha: "2013-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33063 (2013-02-28)|La Gaceta 33063]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33063 (2013-02-28) - Reglamento Impuesto a Telecomunicaciones +7|La Gaceta 33063]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo No. 211-SRH-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130228-33063/download"
@@ -21,7 +21,7 @@ huella: "e1e2de86e8b0827f"
 | Tipo de acto | Acuerdo |
 | Número | 211-SRH-2012 |
 | Emisor | Secretaría de Relaciones Exteriores |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33063 (2013-02-28)\|La Gaceta 33063]] del 2013-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33063 (2013-02-28) - Reglamento Impuesto a Telecomunicaciones +7\|La Gaceta 33063]] del 2013-02-28 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 211-SRH-2012. |
 

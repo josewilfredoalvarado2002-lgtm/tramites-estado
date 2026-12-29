@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 027-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36564
 gaceta_fecha: "2024-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36564 (2024-06-19)|La Gaceta 36564]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36564 (2024-06-19) - Policlínico en Copán Ruinas +1|La Gaceta 36564]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 027-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240619-36564/download"
@@ -21,7 +21,7 @@ huella: "d45b453f19757cf5"
 | Tipo de acto | Acuerdo |
 | Número | 027-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36564 (2024-06-19)\|La Gaceta 36564]] del 2024-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36564 (2024-06-19) - Policlínico en Copán Ruinas +1\|La Gaceta 36564]] del 2024-06-19 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 027-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1018-I-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33948
 gaceta_fecha: "2016-02-01"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33948 (2016-02-01)|La Gaceta 33948]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33948 (2016-02-01) - Licencias en Cuerpo de Bomberos +12|La Gaceta 33948]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos. 1018-H-2014, 1018-I-2014,1358-2014, 1385-2014, 1386-2014, 1392-2014, 1745-2014, 1746-2014, 1747-2014,1748-2014, 1749-2014, 40-A-2015, 42-A-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160201-33948/download"
@@ -21,7 +21,7 @@ huella: "34ff39b3756a9cc1"
 | Tipo de acto | Acuerdo |
 | Número | 1018-I-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33948 (2016-02-01)\|La Gaceta 33948]] del 2016-02-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33948 (2016-02-01) - Licencias en Cuerpo de Bomberos +12\|La Gaceta 33948]] del 2016-02-01 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1018-H-2014, 1018-I-2014,1358-2014, 1385-2014, 1386-2014, 1392-2014, 1745-2014, 1746-2014, 1747-2014,1748-2014, 1749-2014, 40-A-2015, 42-A-2015 |
 

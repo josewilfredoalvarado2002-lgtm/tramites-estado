@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 13-DGAJTC-2025"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36873
 gaceta_fecha: "2025-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36873 (2025-06-25)|La Gaceta 36873]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36873 (2025-06-25) - Acuerdo de Protección con Estados Unidos|La Gaceta 36873]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ejecutivo No. 13-DGAJTC-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250625-36873/download"
@@ -21,7 +21,7 @@ huella: "ec26803c8778e4dc"
 | Tipo de acto | Acuerdo |
 | Número | 13-DGAJTC-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36873 (2025-06-25)\|La Gaceta 36873]] del 2025-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36873 (2025-06-25) - Acuerdo de Protección con Estados Unidos\|La Gaceta 36873]] del 2025-06-25 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 13-DGAJTC-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 131-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35821
 gaceta_fecha: "2022-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35821 (2022-01-13)|La Gaceta 35821]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35821 (2022-01-13) - Reforma Ley de Mercado de Valores +2|La Gaceta 35821]]"
 paginas: "A. 9 - 10"
 sumario: "Decretos Nos. 136-2021, 131-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220113-35821/download"
@@ -21,7 +21,7 @@ huella: "ec1c2aa5e30906a3"
 | Tipo de acto | Decreto |
 | Número | 131-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35821 (2022-01-13)\|La Gaceta 35821]] del 2022-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35821 (2022-01-13) - Reforma Ley de Mercado de Valores +2\|La Gaceta 35821]] del 2022-01-13 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Decretos Nos. 136-2021, 131-2021 |
 

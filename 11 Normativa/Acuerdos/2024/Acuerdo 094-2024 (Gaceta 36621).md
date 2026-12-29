@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 094-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36621
 gaceta_fecha: "2024-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36621 (2024-08-24)|La Gaceta 36621]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36621 (2024-08-24) - Vigencia Cosecha Temprana con China|La Gaceta 36621]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ministerial No. 094-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240824-36621/download"
@@ -21,7 +21,7 @@ huella: "621d41c4c3e729a0"
 | Tipo de acto | Acuerdo |
 | Número | 094-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36621 (2024-08-24)\|La Gaceta 36621]] del 2024-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36621 (2024-08-24) - Vigencia Cosecha Temprana con China\|La Gaceta 36621]] del 2024-08-24 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 094-2024 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-010-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34262
 gaceta_fecha: "2017-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34262 (2017-02-10)|La Gaceta 34262]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34262 (2017-02-10) - Reforma Decreto PCM-04-2015 +2|La Gaceta 34262]]"
 paginas: "A. 3 - 5"
 sumario: "Decreto Ejecutivo número PCM-010-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170210-34262/download"
@@ -21,7 +21,7 @@ huella: "501d813343c3cc0f"
 | Tipo de acto | Decreto |
 | Número | PCM-010-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34262 (2017-02-10)\|La Gaceta 34262]] del 2017-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34262 (2017-02-10) - Reforma Decreto PCM-04-2015 +2\|La Gaceta 34262]] del 2017-02-10 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-010-2017 |
 

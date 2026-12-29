@@ -6,7 +6,7 @@ titulo: "ACUERDO SEDS NÚMERO 710-2026"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 37244
 gaceta_fecha: "2026-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37244 (2026-09-11)|La Gaceta 37244]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37244 (2026-09-11) - Reforma Ley del RNP +3|La Gaceta 37244]]"
 paginas: "A. 11 - 20"
 sumario: "Acuerdo SEDS NÚMERO 710-2026,Acuerdo SEDS-NÚMERO 763-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260911-37244/download"
@@ -21,7 +21,7 @@ huella: "785f20cac1c92139"
 | Tipo de acto | Acuerdo |
 | Número | 710-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37244 (2026-09-11)\|La Gaceta 37244]] del 2026-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37244 (2026-09-11) - Reforma Ley del RNP +3\|La Gaceta 37244]] del 2026-09-11 |
 | Páginas | A. 11 - 20 |
 | Según el sumario de La Gaceta | Acuerdo SEDS NÚMERO 710-2026,Acuerdo SEDS-NÚMERO 763-2026 |
 

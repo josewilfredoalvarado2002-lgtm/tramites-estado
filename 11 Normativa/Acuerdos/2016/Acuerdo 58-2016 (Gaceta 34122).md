@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 58-2016"
 emisor: "No consta en la fuente"
 gaceta_numero: 34122
 gaceta_fecha: "2016-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34122 (2016-08-26)|La Gaceta 34122]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34122 (2016-08-26) - Reglamento de Tasas del SENASA +1|La Gaceta 34122]]"
 paginas: "A. 32"
 sumario: "Acuerdo No. 58-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160826-34122/download"
@@ -21,7 +21,7 @@ huella: "74923ea72e4a354d"
 | Tipo de acto | Acuerdo |
 | Número | 58-2016 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34122 (2016-08-26)\|La Gaceta 34122]] del 2016-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34122 (2016-08-26) - Reglamento de Tasas del SENASA +1\|La Gaceta 34122]] del 2016-08-26 |
 | Páginas | A. 32 |
 | Según el sumario de La Gaceta | Acuerdo No. 58-2016 |
 

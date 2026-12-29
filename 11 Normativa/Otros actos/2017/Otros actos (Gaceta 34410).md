@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34410
 gaceta_fecha: "2017-08-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34410 (2017-08-07)|La Gaceta 34410]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34410 (2017-08-07) - Préstamo BID 3878-BL-HO +18|La Gaceta 34410]]"
 paginas: "A. 1 - 17"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170807-34410/download"
@@ -21,7 +21,7 @@ huella: "25001c9e20cfa267"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34410 (2017-08-07)\|La Gaceta 34410]] del 2017-08-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34410 (2017-08-07) - Préstamo BID 3878-BL-HO +18\|La Gaceta 34410]] del 2017-08-07 |
 | Páginas | A. 1 - 17 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 51-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34162
 gaceta_fecha: "2016-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34162 (2016-10-15)|La Gaceta 34162]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34162 (2016-10-15) - Reforma Código de Familia, artículo 120 +7|La Gaceta 34162]]"
 paginas: "A. 18 - 22"
 sumario: "Decretos Nos.: 151-2015, 4-2016,7-2016, 15-2016, 35-2016, 47-201651-2016 y 114-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161015-34162/download"
@@ -21,7 +21,7 @@ huella: "9b5fa8c710f1740e"
 | Tipo de acto | Decreto |
 | Número | 51-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34162 (2016-10-15)\|La Gaceta 34162]] del 2016-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34162 (2016-10-15) - Reforma Código de Familia, artículo 120 +7\|La Gaceta 34162]] del 2016-10-15 |
 | Páginas | A. 18 - 22 |
 | Según el sumario de La Gaceta | Decretos Nos.: 151-2015, 4-2016,7-2016, 15-2016, 35-2016, 47-201651-2016 y 114-2016. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 045-2026"
 emisor: "Dirección General de la Marina Mercante (DGMM)"
 gaceta_numero: 37285
 gaceta_fecha: "2026-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37285 (2026-11-03)|La Gaceta 37285]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37285 (2026-11-03) - Títulos y certificados, Convenio STCW|La Gaceta 37285]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo DGMM No. 045-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261103-37285/download"
@@ -21,7 +21,7 @@ huella: "73cd39bb92dc230d"
 | Tipo de acto | Acuerdo |
 | Número | 045-2026 |
 | Emisor | Dirección General de la Marina Mercante (DGMM) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37285 (2026-11-03)\|La Gaceta 37285]] del 2026-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37285 (2026-11-03) - Títulos y certificados, Convenio STCW\|La Gaceta 37285]] del 2026-11-03 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 045-2026 |
 

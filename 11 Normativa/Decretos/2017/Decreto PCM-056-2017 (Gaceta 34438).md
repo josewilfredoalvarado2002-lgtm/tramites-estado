@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-056-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34438
 gaceta_fecha: "2017-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34438 (2017-09-08)|La Gaceta 34438]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34438 (2017-09-08) - Modelo Nacional de Salud +4|La Gaceta 34438]]"
 paginas: "A. 67 - 68"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170908-34438/download"
@@ -21,7 +21,7 @@ huella: "fef3b32198b2dff8"
 | Tipo de acto | Decreto |
 | Número | PCM-056-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34438 (2017-09-08)\|La Gaceta 34438]] del 2017-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34438 (2017-09-08) - Modelo Nacional de Salud +4\|La Gaceta 34438]] del 2017-09-08 |
 | Páginas | A. 67 - 68 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 339-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36617
 gaceta_fecha: "2024-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36617 (2024-08-20)|La Gaceta 36617]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36617 (2024-08-20) - Personalidad jurídica agua Valle Bonito|La Gaceta 36617]]"
 paginas: "A. 1 - 12"
 sumario: "Resolución No. 339-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240820-36617/download"
@@ -21,7 +21,7 @@ huella: "46773ffe7829459b"
 | Tipo de acto | Resolución |
 | Número | 339-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36617 (2024-08-20)\|La Gaceta 36617]] del 2024-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36617 (2024-08-20) - Personalidad jurídica agua Valle Bonito\|La Gaceta 36617]] del 2024-08-20 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Resolución No. 339-2024 |
 

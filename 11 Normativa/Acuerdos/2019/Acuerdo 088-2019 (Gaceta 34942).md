@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 088-2019"
 emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 34942
 gaceta_fecha: "2019-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34942 (2019-05-13)|La Gaceta 34942]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34942 (2019-05-13) - Licencias y nombramientos en Trabajo +8|La Gaceta 34942]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. 088-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190513-34942/download"
@@ -21,7 +21,7 @@ huella: "f2a5f4baffa58adb"
 | Tipo de acto | Acuerdo |
 | Número | 088-2019 |
 | Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34942 (2019-05-13)\|La Gaceta 34942]] del 2019-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34942 (2019-05-13) - Licencias y nombramientos en Trabajo +8\|La Gaceta 34942]] del 2019-05-13 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 088-2019 |
 

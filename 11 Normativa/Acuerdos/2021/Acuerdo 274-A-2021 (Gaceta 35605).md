@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 274-A-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35605
 gaceta_fecha: "2021-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35605 (2021-05-21)|La Gaceta 35605]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35605 (2021-05-21) - Reglamento de Plus o Sobresueldos +4|La Gaceta 35605]]"
 paginas: "A. 12 - 16"
 sumario: "Acuero número 274-A-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210521-35605/download"
@@ -21,7 +21,7 @@ huella: "4135ed2400698cf7"
 | Tipo de acto | Acuerdo |
 | Número | 274-A-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35605 (2021-05-21)\|La Gaceta 35605]] del 2021-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35605 (2021-05-21) - Reglamento de Plus o Sobresueldos +4\|La Gaceta 35605]] del 2021-05-21 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Acuero número 274-A-2021 |
 

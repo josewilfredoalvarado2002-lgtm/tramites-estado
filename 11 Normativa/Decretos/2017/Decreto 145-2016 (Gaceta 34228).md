@@ -6,7 +6,7 @@ titulo: "DECRETO No. 145-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34228
 gaceta_fecha: "2017-01-02"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34228 (2017-01-02)|La Gaceta 34228]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34228 (2017-01-02) - Reforma Constitución, artículos 52 a 54 +3|La Gaceta 34228]]"
 paginas: "A. 6 - 8"
 sumario: "Decretos números 135-2015, 144-2016 y 145-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170102-34228/download"
@@ -21,7 +21,7 @@ huella: "e725ee93530312c3"
 | Tipo de acto | Decreto |
 | Número | 145-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34228 (2017-01-02)\|La Gaceta 34228]] del 2017-01-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34228 (2017-01-02) - Reforma Constitución, artículos 52 a 54 +3\|La Gaceta 34228]] del 2017-01-02 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Decretos números 135-2015, 144-2016 y 145-2016. |
 

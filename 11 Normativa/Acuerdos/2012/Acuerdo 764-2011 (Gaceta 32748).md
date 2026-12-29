@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-764-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32748
 gaceta_fecha: "2012-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32748 (2012-02-15)|La Gaceta 32748]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32748 (2012-02-15) - Contratación directa de la DEI +2|La Gaceta 32748]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 758-A-2011 y 764-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120215-32749/download"
@@ -21,7 +21,7 @@ huella: "3bd4d69ce9e8fbce"
 | Tipo de acto | Acuerdo |
 | Número | 764-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32748 (2012-02-15)\|La Gaceta 32748]] del 2012-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32748 (2012-02-15) - Contratación directa de la DEI +2\|La Gaceta 32748]] del 2012-02-15 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 758-A-2011 y 764-2011. |
 

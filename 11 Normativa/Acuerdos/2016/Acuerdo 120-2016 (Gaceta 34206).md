@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 120-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34206
 gaceta_fecha: "2016-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34206 (2016-12-07)|La Gaceta 34206]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34206 (2016-12-07) - Licencias de importación de cebolla +3|La Gaceta 34206]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Nos. 73-2016, 74-2016; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Números 115-2016, 120-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161207-34206/download"
@@ -21,7 +21,7 @@ huella: "258972ce248cbe22"
 | Tipo de acto | Acuerdo |
 | Número | 120-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34206 (2016-12-07)\|La Gaceta 34206]] del 2016-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34206 (2016-12-07) - Licencias de importación de cebolla +3\|La Gaceta 34206]] del 2016-12-07 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 73-2016, 74-2016; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Números 115-2016, 120-2016 |
 

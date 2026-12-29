@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 005-2024"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO"
 gaceta_numero: 36438
 gaceta_fecha: "2024-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36438 (2024-01-19)|La Gaceta 36438]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36438 (2024-01-19) - Gastos de Representación en el exterior +2|La Gaceta 36438]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 005-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240119-36438/download"
@@ -21,7 +21,7 @@ huella: "189409a0830b868d"
 | Tipo de acto | Acuerdo |
 | Número | 005-2024 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36438 (2024-01-19)\|La Gaceta 36438]] del 2024-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36438 (2024-01-19) - Gastos de Representación en el exterior +2\|La Gaceta 36438]] del 2024-01-19 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 005-2024 |
 

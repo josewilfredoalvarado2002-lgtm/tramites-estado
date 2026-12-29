@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 715-2026"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 37069
 gaceta_fecha: "2026-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37069 (2026-02-13)|La Gaceta 37069]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37069 (2026-02-13) - Amnistía Tributaria Municipal +6|La Gaceta 37069]]"
 paginas: "A. 21 - 24"
 sumario: "Acuerdo No. 715-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260213-37069/download"
@@ -21,7 +21,7 @@ huella: "0a510d1c06142247"
 | Tipo de acto | Acuerdo |
 | Número | 715-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37069 (2026-02-13)\|La Gaceta 37069]] del 2026-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37069 (2026-02-13) - Amnistía Tributaria Municipal +6\|La Gaceta 37069]] del 2026-02-13 |
 | Páginas | A. 21 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 715-2026 |
 

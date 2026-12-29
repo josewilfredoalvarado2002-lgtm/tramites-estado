@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 428-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 36037
 gaceta_fecha: "2022-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36037 (2022-09-26)|La Gaceta 36037]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36037 (2022-09-26) - Permiso para Cónsul Honorario +1|La Gaceta 36037]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 428-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220926-36037/download"
@@ -21,7 +21,7 @@ huella: "821caa59731fcb16"
 | Tipo de acto | Acuerdo |
 | Número | 428-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36037 (2022-09-26)\|La Gaceta 36037]] del 2022-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36037 (2022-09-26) - Permiso para Cónsul Honorario +1\|La Gaceta 36037]] del 2022-09-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 428-2022 |
 

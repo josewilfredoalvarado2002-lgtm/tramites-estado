@@ -6,7 +6,7 @@ titulo: "DECRETO No. 182-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37252
 gaceta_fecha: "2026-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37252 (2026-09-22)|La Gaceta 37252]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37252 (2026-09-22) - Ley Sala de Cirugía, Hospital San Marcos +3|La Gaceta 37252]]"
 paginas: "A. 7 - 12"
 sumario: "Decretos Nos. 177-2026, 179-2026, 180-2026, 182-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260922-37252/download"
@@ -21,7 +21,7 @@ huella: "baee4a1118fa9be1"
 | Tipo de acto | Decreto |
 | Número | 182-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37252 (2026-09-22)\|La Gaceta 37252]] del 2026-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37252 (2026-09-22) - Ley Sala de Cirugía, Hospital San Marcos +3\|La Gaceta 37252]] del 2026-09-22 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos. 177-2026, 179-2026, 180-2026, 182-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. G.D.F.M-40-2009"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32618
 gaceta_fecha: "2011-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32618 (2011-09-12)|La Gaceta 32618]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32618 (2011-09-12) - Dispensas de edictos matrimoniales|La Gaceta 32618]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos.: G.D.F.M -40-2009, G.D.F.M -08-2010, G.D.F.M -09-2010, G.D.F.M -10-2010 y G.D.F.M -12-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110912-32618/download"
@@ -21,7 +21,7 @@ huella: "38325a18c756424c"
 | Tipo de acto | Acuerdo |
 | Número | G.D.F.M-40-2009 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32618 (2011-09-12)\|La Gaceta 32618]] del 2011-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32618 (2011-09-12) - Dispensas de edictos matrimoniales\|La Gaceta 32618]] del 2011-09-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: G.D.F.M -40-2009, G.D.F.M -08-2010, G.D.F.M -09-2010, G.D.F.M -10-2010 y G.D.F.M -12-2010. |
 

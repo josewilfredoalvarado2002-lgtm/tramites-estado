@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 139-2018"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34823
 gaceta_fecha: "2018-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34823 (2018-12-18)|La Gaceta 34823]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34823 (2018-12-18) - Resolución de la Unión Aduanera 45-2018 +1|La Gaceta 34823]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo Ministerial No. 139-2018; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo 0289-A"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181218-34823/download"
@@ -21,7 +21,7 @@ huella: "ee9a49bd4cb56069"
 | Tipo de acto | Acuerdo |
 | Número | 139-2018 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34823 (2018-12-18)\|La Gaceta 34823]] del 2018-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34823 (2018-12-18) - Resolución de la Unión Aduanera 45-2018 +1\|La Gaceta 34823]] del 2018-12-18 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 139-2018; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo 0289-A |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MUNICIPAL No. 002-2019"
 emisor: "Alcaldía de Roatán Islas de la Bahía"
 gaceta_numero: 35083
 gaceta_fecha: "2019-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35083 (2019-10-28)|La Gaceta 35083]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35083 (2019-10-28) - Financiamiento Banco Mundial 6401-HN +3|La Gaceta 35083]]"
 paginas: "A. 7"
 sumario: "Acuerdo Municipal No. 002-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191028-35083/download"
@@ -21,7 +21,7 @@ huella: "7d09bed852710d19"
 | Tipo de acto | Acuerdo |
 | Número | 002-2019 |
 | Emisor | Alcaldía de Roatán Islas de la Bahía |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35083 (2019-10-28)\|La Gaceta 35083]] del 2019-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35083 (2019-10-28) - Financiamiento Banco Mundial 6401-HN +3\|La Gaceta 35083]] del 2019-10-28 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdo Municipal No. 002-2019 |
 

@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 1-2022"
 emisor: "Congreso Nacional"
 gaceta_numero: 36037
 gaceta_fecha: "2022-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36037 (2022-09-26)|La Gaceta 36037]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36037 (2022-09-26) - Permiso para Cónsul Honorario +1|La Gaceta 36037]]"
 paginas: "A. 2 - 4"
 sumario: "Resolución No.1-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220926-36037/download"
@@ -21,7 +21,7 @@ huella: "65cc35cb6340051f"
 | Tipo de acto | Resolución |
 | Número | 1-2022 |
 | Emisor | Congreso Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36037 (2022-09-26)\|La Gaceta 36037]] del 2022-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36037 (2022-09-26) - Permiso para Cónsul Honorario +1\|La Gaceta 36037]] del 2022-09-26 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Resolución No.1-2022 |
 

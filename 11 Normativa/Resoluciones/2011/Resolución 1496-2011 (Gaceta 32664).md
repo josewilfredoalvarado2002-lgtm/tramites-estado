@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Resolución No. 1496-2011."
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN YJUSTICIA"
 gaceta_numero: 32664
 gaceta_fecha: "2011-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32664 (2011-11-09)|La Gaceta 32664]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32664 (2011-11-09) - Personalidad jurídica AHDESUR|La Gaceta 32664]]"
 paginas: "A. 1 - 8"
 sumario: "Resolución No. 1496-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111109-32664/download"
@@ -21,7 +21,7 @@ huella: "26bc630ae7e95fcb"
 | Tipo de acto | Resolución |
 | Número | 1496-2011 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN YJUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32664 (2011-11-09)\|La Gaceta 32664]] del 2011-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32664 (2011-11-09) - Personalidad jurídica AHDESUR\|La Gaceta 32664]] del 2011-11-09 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 1496-2011. |
 

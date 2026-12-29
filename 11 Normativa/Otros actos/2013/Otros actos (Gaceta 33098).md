@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33098
 gaceta_fecha: "2013-04-13"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33098 (2013-04-13)|La Gaceta 33098]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33098 (2013-04-13) - Ascensos en la Policía Nacional +2|La Gaceta 33098]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130413-33098/download"
@@ -21,7 +21,7 @@ huella: "03ae67774fb0c9fa"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33098 (2013-04-13)\|La Gaceta 33098]] del 2013-04-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33098 (2013-04-13) - Ascensos en la Policía Nacional +2\|La Gaceta 33098]] del 2013-04-13 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

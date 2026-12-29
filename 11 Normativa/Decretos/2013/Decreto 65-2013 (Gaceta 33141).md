@@ -6,7 +6,7 @@ titulo: "DECRETO No. 65-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33141
 gaceta_fecha: "2013-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33141 (2013-06-04)|La Gaceta 33141]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33141 (2013-06-04) - Ley Rescate Sector Comunicaciones +13|La Gaceta 33141]]"
 paginas: "A. 2 - 3"
 sumario: "Decretos Nos.: 63-2013, 65-2013, 86-2013 y 91-2013.PODER EJECUTIVO.Acuerdo Ejecutivo Número 010-2013.Decreto Ejecutivo Número PCM-022-2013.SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR Y POBLACIÓN.Acuerdo Ejecutivo No. 65-2013 y Acuerdos Nos.: 39-2013, 42-2013, 43-2013, 52-2013, 54-2013, 55-2013 y 60-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130604-33141/download"
@@ -21,7 +21,7 @@ huella: "86b1dceff5258d28"
 | Tipo de acto | Decreto |
 | Número | 65-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33141 (2013-06-04)\|La Gaceta 33141]] del 2013-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33141 (2013-06-04) - Ley Rescate Sector Comunicaciones +13\|La Gaceta 33141]] del 2013-06-04 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos.: 63-2013, 65-2013, 86-2013 y 91-2013.PODER EJECUTIVO.Acuerdo Ejecutivo Número 010-2013.Decreto Ejecutivo Número PCM-022-2013.SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR Y POBLACIÓN.Acuerdo Ejecutivo No. 65-2013 y Acuerdos Nos.: 39-2013, 42-2013, 43-2013, 52-2013, 54-2013, 55-2013 y 60-2013. |
 

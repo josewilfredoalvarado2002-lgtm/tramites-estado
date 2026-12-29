@@ -6,7 +6,7 @@ titulo: "DECRETO No. 116-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33182
 gaceta_fecha: "2013-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33182 (2013-07-22)|La Gaceta 33182]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33182 (2013-07-22) - Reforma Disposiciones del Presupuesto 2013 +1|La Gaceta 33182]]"
 paginas: "A. 1 - 3"
 sumario: "PODER LEGISLATIVO116-2013 Decreta: Autorizar al Poder Ejecutivo, por medio de la Secretaría de Estado en elDespacho de Defensa Nacional, la creación de Un Mil (1000) Plazas para efectivos delas Fuerzas Armadas de Honduras, los que deben ser asignados a las Fuerza Aérea,Fuerza Naval y Fuerza Ejército."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130722-33182/download"
@@ -21,7 +21,7 @@ huella: "f3900200a04987a2"
 | Tipo de acto | Decreto |
 | Número | 116-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33182 (2013-07-22)\|La Gaceta 33182]] del 2013-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33182 (2013-07-22) - Reforma Disposiciones del Presupuesto 2013 +1\|La Gaceta 33182]] del 2013-07-22 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO116-2013 Decreta: Autorizar al Poder Ejecutivo, por medio de la Secretaría de Estado en elDespacho de Defensa Nacional, la creación de Un Mil (1000) Plazas para efectivos delas Fuerzas Armadas de Honduras, los que deben ser asignados a las Fuerza Aérea,Fuerza Naval y Fuerza Ejército. |
 

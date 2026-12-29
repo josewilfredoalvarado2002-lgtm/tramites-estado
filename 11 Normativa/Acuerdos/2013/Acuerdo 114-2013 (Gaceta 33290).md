@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 114-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33290
 gaceta_fecha: "2013-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33290 (2013-11-28)|La Gaceta 33290]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33290 (2013-11-28) - Oficialización de un himno +2|La Gaceta 33290]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131128-33290/download"
@@ -21,7 +21,7 @@ huella: "ab2da30cec7e3996"
 | Tipo de acto | Acuerdo |
 | Número | 114-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33290 (2013-11-28)\|La Gaceta 33290]] del 2013-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33290 (2013-11-28) - Oficialización de un himno +2\|La Gaceta 33290]] del 2013-11-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 165-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35086
 gaceta_fecha: "2019-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35086 (2019-10-31)|La Gaceta 35086]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35086 (2019-10-31) - Presupuesto 2020 de INSEP +2|La Gaceta 35086]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 165-2018, 220-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191031-35086/download"
@@ -21,7 +21,7 @@ huella: "9f45589868f702d8"
 | Tipo de acto | Acuerdo |
 | Número | 165-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35086 (2019-10-31)\|La Gaceta 35086]] del 2019-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35086 (2019-10-31) - Presupuesto 2020 de INSEP +2\|La Gaceta 35086]] del 2019-10-31 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 165-2018, 220-2018 |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: COLEGIO DE PROFECIONALES DE ENFERMERIA 
 emisor: "No consta en la fuente"
 gaceta_numero: 36835
 gaceta_fecha: "2025-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36835 (2025-05-12)|La Gaceta 36835]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36835 (2025-05-12) - Arancel del Profesional de Enfermería|La Gaceta 36835]]"
 paginas: "A. 1 - 8"
 sumario: "COLEGIO DE PROFECIONALES DE ENFERMERIA DE HONDURASCERTIFICACIÓN DE PUNTO DE ACTA ASAMBLEA GENERAL ORDINARIA DELCOLEGIO DE PROFESIONALES DE ENFERMERÍA DE HONDURAS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250512-36835/download"
@@ -21,7 +21,7 @@ huella: "7ec689d95fb8e403"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36835 (2025-05-12)\|La Gaceta 36835]] del 2025-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36835 (2025-05-12) - Arancel del Profesional de Enfermería\|La Gaceta 36835]] del 2025-05-12 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | COLEGIO DE PROFECIONALES DE ENFERMERIA DE HONDURASCERTIFICACIÓN DE PUNTO DE ACTA ASAMBLEA GENERAL ORDINARIA DELCOLEGIO DE PROFESIONALES DE ENFERMERÍA DE HONDURAS. |
 

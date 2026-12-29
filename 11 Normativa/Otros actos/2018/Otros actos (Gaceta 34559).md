@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34559
 gaceta_fecha: "2018-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34559 (2018-02-03)|La Gaceta 34559]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34559 (2018-02-03) - Beneficios a jubilados y pensionados +1|La Gaceta 34559]]"
 paginas: "A. 1 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180203-34559/download"
@@ -21,7 +21,7 @@ huella: "3fc823199c7f8111"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34559 (2018-02-03)\|La Gaceta 34559]] del 2018-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34559 (2018-02-03) - Beneficios a jubilados y pensionados +1\|La Gaceta 34559]] del 2018-02-03 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 011-2012"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 32919
 gaceta_fecha: "2012-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32919 (2012-09-07)|La Gaceta 32919]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32919 (2012-09-07) - Reglamento de Transmisión de Resultados TREP +5|La Gaceta 32919]]"
 paginas: "A. 39 - 44"
 sumario: "Acuerdo No. 011-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120907-32919/download"
@@ -21,7 +21,7 @@ huella: "e4f4f44359d502e0"
 | Tipo de acto | Acuerdo |
 | Número | 011-2012 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32919 (2012-09-07)\|La Gaceta 32919]] del 2012-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32919 (2012-09-07) - Reglamento de Transmisión de Resultados TREP +5\|La Gaceta 32919]] del 2012-09-07 |
 | Páginas | A. 39 - 44 |
 | Según el sumario de La Gaceta | Acuerdo No. 011-2012. |
 

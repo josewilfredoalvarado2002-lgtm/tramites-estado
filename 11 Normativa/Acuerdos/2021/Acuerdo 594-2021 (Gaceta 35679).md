@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 594-2021"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 35679
 gaceta_fecha: "2021-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35679 (2021-08-06)|La Gaceta 35679]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35679 (2021-08-06) - Financiamiento del Banco Mundial +6|La Gaceta 35679]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo No. 594-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210806-35679/download"
@@ -21,7 +21,7 @@ huella: "1f2f88bc3d3076dd"
 | Tipo de acto | Acuerdo |
 | Número | 594-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35679 (2021-08-06)\|La Gaceta 35679]] del 2021-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35679 (2021-08-06) - Financiamiento del Banco Mundial +6\|La Gaceta 35679]] del 2021-08-06 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 594-2021 |
 

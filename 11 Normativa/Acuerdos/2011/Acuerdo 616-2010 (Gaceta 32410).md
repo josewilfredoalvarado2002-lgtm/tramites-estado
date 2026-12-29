@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 616-2010"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32410
 gaceta_fecha: "2011-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32410 (2011-01-07)|La Gaceta 32410]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32410 (2011-01-07) - Préstamo del BID +9|La Gaceta 32410]]"
 paginas: "A. 7"
 sumario: "Acuerdos Nos.: 232-2010, 235-2010 y 616-2010, 618-2010 y 620-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110107-32410/download"
@@ -21,7 +21,7 @@ huella: "36c2558ca49d23db"
 | Tipo de acto | Acuerdo |
 | Número | 616-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32410 (2011-01-07)\|La Gaceta 32410]] del 2011-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32410 (2011-01-07) - Préstamo del BID +9\|La Gaceta 32410]] del 2011-01-07 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 232-2010, 235-2010 y 616-2010, 618-2010 y 620-2010. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36072
 gaceta_fecha: "2022-11-09"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36072 (2022-11-09)|La Gaceta 36072]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36072 (2022-11-09) - Personalidad jurídica agua La Crucita|La Gaceta 36072]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221109-36072/download"
@@ -21,7 +21,7 @@ huella: "0f8673a877bf5d4b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36072 (2022-11-09)\|La Gaceta 36072]] del 2022-11-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36072 (2022-11-09) - Personalidad jurídica agua La Crucita\|La Gaceta 36072]] del 2022-11-09 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

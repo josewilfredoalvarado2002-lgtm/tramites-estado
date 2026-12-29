@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 510-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32578
 gaceta_fecha: "2011-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32578 (2011-07-27)|La Gaceta 32578]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32578 (2011-07-27) - Sustitución temporal de Secretario de Estado +4|La Gaceta 32578]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 504-2011, 510-2011 y 517-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110727-32578/download"
@@ -21,7 +21,7 @@ huella: "702878172f7d71c9"
 | Tipo de acto | Acuerdo |
 | Número | 510-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32578 (2011-07-27)\|La Gaceta 32578]] del 2011-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32578 (2011-07-27) - Sustitución temporal de Secretario de Estado +4\|La Gaceta 32578]] del 2011-07-27 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 504-2011, 510-2011 y 517-2011. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 673-2021"
 emisor: "Dirección de Niñez Adolescencia y Familia DINAF"
 gaceta_numero: 35769
 gaceta_fecha: "2021-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35769 (2021-11-11)|La Gaceta 35769]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35769 (2021-11-11) - Autorización a Gobernación, Presupuesto 2021 +4|La Gaceta 35769]]"
 paginas: "A. 6"
 sumario: "Acuerdos Nos. 673-2021, 674-2021, 675-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211111-35769/download"
@@ -21,7 +21,7 @@ huella: "dcae6f4a96143ba0"
 | Tipo de acto | Acuerdo |
 | Número | 673-2021 |
 | Emisor | Dirección de Niñez Adolescencia y Familia DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35769 (2021-11-11)\|La Gaceta 35769]] del 2021-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35769 (2021-11-11) - Autorización a Gobernación, Presupuesto 2021 +4\|La Gaceta 35769]] del 2021-11-11 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 673-2021, 674-2021, 675-2021 |
 

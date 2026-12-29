@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 029-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO"
 gaceta_numero: 36215
 gaceta_fecha: "2023-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36215 (2023-04-28)|La Gaceta 36215]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36215 (2023-04-28) - Delegaciones (4)|La Gaceta 36215]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Ministeriales Nos. 029-2023, 030-2023, 031-2023, 032-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230428-36215/download"
@@ -21,7 +21,7 @@ huella: "b4c36059934132ae"
 | Tipo de acto | Acuerdo |
 | Número | 029-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36215 (2023-04-28)\|La Gaceta 36215]] del 2023-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36215 (2023-04-28) - Delegaciones (4)\|La Gaceta 36215]] del 2023-04-28 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 029-2023, 030-2023, 031-2023, 032-2023 |
 

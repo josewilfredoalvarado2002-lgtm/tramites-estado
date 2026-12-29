@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-071-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35323
 gaceta_fecha: "2020-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35323 (2020-07-24)|La Gaceta 35323]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35323 (2020-07-24) - Intervención de INVEST-Honduras|La Gaceta 35323]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200724-35323-2/download"
@@ -21,7 +21,7 @@ huella: "e7a2298cfadae7c0"
 | Tipo de acto | Decreto |
 | Número | PCM-071-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35323 (2020-07-24)\|La Gaceta 35323]] del 2020-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35323 (2020-07-24) - Intervención de INVEST-Honduras\|La Gaceta 35323]] del 2020-07-24 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

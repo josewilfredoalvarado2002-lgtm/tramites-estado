@@ -6,7 +6,7 @@ titulo: "DECRETO No. 26-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34040
 gaceta_fecha: "2016-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34040 (2016-05-23)|La Gaceta 34040]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34040 (2016-05-23) - Reforma Decreto 107-2011, aguas marinas +1|La Gaceta 34040]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 26-2016 A. 1-3"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160523-34040/download"
@@ -21,7 +21,7 @@ huella: "a74cb9f2ceabebea"
 | Tipo de acto | Decreto |
 | Número | 26-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34040 (2016-05-23)\|La Gaceta 34040]] del 2016-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34040 (2016-05-23) - Reforma Decreto 107-2011, aguas marinas +1\|La Gaceta 34040]] del 2016-05-23 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 26-2016 A. 1-3 |
 

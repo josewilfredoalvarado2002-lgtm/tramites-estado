@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 219-2023"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36285
 gaceta_fecha: "2023-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36285 (2023-07-19)|La Gaceta 36285]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36285 (2023-07-19) - Política Presupuestaria 2024|La Gaceta 36285]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo No. 219-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230719-36285/download"
@@ -21,7 +21,7 @@ huella: "3c9490f772da6b94"
 | Tipo de acto | Acuerdo |
 | Número | 219-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36285 (2023-07-19)\|La Gaceta 36285]] del 2023-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36285 (2023-07-19) - Política Presupuestaria 2024\|La Gaceta 36285]] del 2023-07-19 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 219-2023 |
 

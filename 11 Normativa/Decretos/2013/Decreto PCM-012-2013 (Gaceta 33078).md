@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-012-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33078
 gaceta_fecha: "2013-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33078 (2013-03-18)|La Gaceta 33078]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33078 (2013-03-18) - Política de Prevención de la Violencia +1|La Gaceta 33078]]"
 paginas: "A. 4 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130318-33078/download"
@@ -21,7 +21,7 @@ huella: "ab6459b0444c5a56"
 | Tipo de acto | Decreto |
 | Número | PCM-012-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33078 (2013-03-18)\|La Gaceta 33078]] del 2013-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33078 (2013-03-18) - Política de Prevención de la Violencia +1\|La Gaceta 33078]] del 2013-03-18 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

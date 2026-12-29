@@ -6,7 +6,7 @@ titulo: "DECRETO No. 132-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32621
 gaceta_fecha: "2011-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32621 (2011-09-16)|La Gaceta 32621]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32621 (2011-09-16) - Ampliación presupuestaria de CONAPID +1|La Gaceta 32621]]"
 paginas: "A. 1 - 3"
 sumario: "PODER LEGISLATIVO132-2011 Decreta: Aprobar la ampliación del Presupuesto de Recursos y Gastos de la COMISIÓN NACIONAL PROINSTALACIONES DEPORTIVAS Y MEJORAMIENTO DEL DEPORTE(CONAPID), para el Ejercicio Fiscal 2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110916-32621/download"
@@ -21,7 +21,7 @@ huella: "27168a90f1eb11cf"
 | Tipo de acto | Decreto |
 | Número | 132-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32621 (2011-09-16)\|La Gaceta 32621]] del 2011-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32621 (2011-09-16) - Ampliación presupuestaria de CONAPID +1\|La Gaceta 32621]] del 2011-09-16 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO132-2011 Decreta: Aprobar la ampliación del Presupuesto de Recursos y Gastos de la COMISIÓN NACIONAL PROINSTALACIONES DEPORTIVAS Y MEJORAMIENTO DEL DEPORTE(CONAPID), para el Ejercicio Fiscal 2011. |
 

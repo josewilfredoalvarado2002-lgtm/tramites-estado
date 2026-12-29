@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 419-2025"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36990
 gaceta_fecha: "2025-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36990 (2025-11-11)|La Gaceta 36990]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36990 (2025-11-11) - Modificación de delegación, Exoneraciones +2|La Gaceta 36990]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos Números 378-2025, 419-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251111-36990/download"
@@ -21,7 +21,7 @@ huella: "371ff1faa379ff11"
 | Tipo de acto | Acuerdo |
 | Número | 419-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36990 (2025-11-11)\|La Gaceta 36990]] del 2025-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36990 (2025-11-11) - Modificación de delegación, Exoneraciones +2\|La Gaceta 36990]] del 2025-11-11 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Números 378-2025, 419-2025 |
 

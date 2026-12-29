@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35833
 gaceta_fecha: "2022-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35833 (2022-01-27)|La Gaceta 35833]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35833 (2022-01-27) - Reforma Presupuesto General 2022 +1|La Gaceta 35833]]"
 paginas: "A. 3 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220127-35833/download"
@@ -21,7 +21,7 @@ huella: "ec7eb8c9acb67c55"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35833 (2022-01-27)\|La Gaceta 35833]] del 2022-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35833 (2022-01-27) - Reforma Presupuesto General 2022 +1\|La Gaceta 35833]] del 2022-01-27 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

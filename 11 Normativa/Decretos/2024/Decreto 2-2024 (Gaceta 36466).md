@@ -6,7 +6,7 @@ titulo: "DECRETO No. 2-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36466
 gaceta_fecha: "2024-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36466 (2024-02-21)|La Gaceta 36466]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36466 (2024-02-21) - Préstamo BID 5790-BL-HO|La Gaceta 36466]]"
 paginas: "A. 1 - 76"
 sumario: "Decreto No. 2-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240221-36466/download"
@@ -21,7 +21,7 @@ huella: "9f6dfcd812519db0"
 | Tipo de acto | Decreto |
 | Número | 2-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36466 (2024-02-21)\|La Gaceta 36466]] del 2024-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36466 (2024-02-21) - Préstamo BID 5790-BL-HO\|La Gaceta 36466]] del 2024-02-21 |
 | Páginas | A. 1 - 76 |
 | Según el sumario de La Gaceta | Decreto No. 2-2024 |
 

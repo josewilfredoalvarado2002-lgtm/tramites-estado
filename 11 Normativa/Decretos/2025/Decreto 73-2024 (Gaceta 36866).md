@@ -6,7 +6,7 @@ titulo: "DECRETO No. 73-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36866
 gaceta_fecha: "2025-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36866 (2025-06-17)|La Gaceta 36866]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36866 (2025-06-17) - Ascensos en las Fuerzas Armadas +2|La Gaceta 36866]]"
 paginas: "A. 13 - 16"
 sumario: "Decreto No. 73-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250617-36866/download"
@@ -21,7 +21,7 @@ huella: "b3c1bbefd39bc5b7"
 | Tipo de acto | Decreto |
 | Número | 73-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36866 (2025-06-17)\|La Gaceta 36866]] del 2025-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36866 (2025-06-17) - Ascensos en las Fuerzas Armadas +2\|La Gaceta 36866]] del 2025-06-17 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 73-2024 |
 

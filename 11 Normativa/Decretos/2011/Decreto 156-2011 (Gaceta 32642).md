@@ -6,7 +6,7 @@ titulo: "DECRETO No. 156-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32642
 gaceta_fecha: "2011-10-13"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32642 (2011-10-13)|La Gaceta 32642]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32642 (2011-10-13) - Contrato de Préstamo 1849-B del BCIE|La Gaceta 32642]]"
 paginas: "A. 1 - 28"
 sumario: "PODER LEGISLATIVO156-2011 Decreta: Aprobar en todas y cada una de sus partes el Contrato de Préstamo No.1849-B,suscrito el 19 de agosto de 2011, entre el BANCO CENTROAMERICANO DE INTEGRACIÓN ECONÓMICA (BCIE), en su condición de Prestamista y el GOBIERNO DE LA REPÚBLICA DE HONDURAS, en su condición de Prestatario del Financiamiento hasta por un monto de Veinticinco Millones Cuatrocientos Treinta y Ocho Mil Trescientos Sesenta y Cuatro Dólaresde los Estados Unidos de América (US$. 25,438,364.00)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111013-32642/download"
@@ -21,7 +21,7 @@ huella: "4d9e47ff13635730"
 | Tipo de acto | Decreto |
 | Número | 156-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32642 (2011-10-13)\|La Gaceta 32642]] del 2011-10-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32642 (2011-10-13) - Contrato de Préstamo 1849-B del BCIE\|La Gaceta 32642]] del 2011-10-13 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO156-2011 Decreta: Aprobar en todas y cada una de sus partes el Contrato de Préstamo No.1849-B,suscrito el 19 de agosto de 2011, entre el BANCO CENTROAMERICANO DE INTEGRACIÓN ECONÓMICA (BCIE), en su condición de Prestamista y el GOBIERNO DE LA REPÚBLICA DE HONDURAS, en su condición de Prestatario del Financiamiento hasta por un monto de Veinticinco Millones Cuatrocientos Treinta y Ocho Mil Trescientos Sesenta y Cuatro Dólaresde los Estados Unidos de América (US$. 25,438,364.00). |
 

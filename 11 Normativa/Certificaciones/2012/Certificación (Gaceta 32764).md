@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría del Interior y Población"
 gaceta_numero: 32764
 gaceta_fecha: "2012-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32764 (2012-03-05)|La Gaceta 32764]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32764 (2012-03-05) - Personalidad jurídica agua Laguna Seca|La Gaceta 32764]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120305-32764/download"
@@ -21,7 +21,7 @@ huella: "1ab83fe73fa8596b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32764 (2012-03-05)\|La Gaceta 32764]] del 2012-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32764 (2012-03-05) - Personalidad jurídica agua Laguna Seca\|La Gaceta 32764]] del 2012-03-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

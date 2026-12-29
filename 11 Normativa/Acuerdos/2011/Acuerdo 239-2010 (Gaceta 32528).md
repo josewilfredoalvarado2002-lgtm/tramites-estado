@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 239-2010"
 emisor: "Secretaría de Estado en los Despachos de Cultura, Artes y Deportes"
 gaceta_numero: 32528
 gaceta_fecha: "2011-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32528 (2011-05-30)|La Gaceta 32528]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32528 (2011-05-30) - Centro Histórico de Catacamas, monumento +2|La Gaceta 32528]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo Número 239-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110530-32528/download"
@@ -21,7 +21,7 @@ huella: "c7515308722749e6"
 | Tipo de acto | Acuerdo |
 | Número | 239-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Cultura, Artes y Deportes |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32528 (2011-05-30)\|La Gaceta 32528]] del 2011-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32528 (2011-05-30) - Centro Histórico de Catacamas, monumento +2\|La Gaceta 32528]] del 2011-05-30 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 239-2010. |
 

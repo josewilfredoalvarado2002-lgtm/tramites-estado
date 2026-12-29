@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 628-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33579
 gaceta_fecha: "2014-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33579 (2014-11-12)|La Gaceta 33579]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33579 (2014-11-12) - Delegaciones +2|La Gaceta 33579]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo Ejecutivo Número: 627-2014 y 628-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141112-33579/download"
@@ -21,7 +21,7 @@ huella: "f142b99cc9b6e530"
 | Tipo de acto | Acuerdo |
 | Número | 628-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33579 (2014-11-12)\|La Gaceta 33579]] del 2014-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33579 (2014-11-12) - Delegaciones +2\|La Gaceta 33579]] del 2014-11-12 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número: 627-2014 y 628-2014. |
 

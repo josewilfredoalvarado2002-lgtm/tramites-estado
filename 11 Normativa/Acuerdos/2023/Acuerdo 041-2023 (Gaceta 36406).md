@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 041-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36406
 gaceta_fecha: "2023-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36406 (2023-12-11)|La Gaceta 36406]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36406 (2023-12-11) - Ascensos en el Cuerpo de Bomberos +3|La Gaceta 36406]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos. 041-2023, 195-2023, 241-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231211-36406/download"
@@ -21,7 +21,7 @@ huella: "69c1baf84165ceec"
 | Tipo de acto | Acuerdo |
 | Número | 041-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36406 (2023-12-11)\|La Gaceta 36406]] del 2023-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36406 (2023-12-11) - Ascensos en el Cuerpo de Bomberos +3\|La Gaceta 36406]] del 2023-12-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 041-2023, 195-2023, 241-2023 |
 

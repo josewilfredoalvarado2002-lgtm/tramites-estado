@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 003-2023"
 emisor: "No consta en la fuente"
 gaceta_numero: 36221
 gaceta_fecha: "2023-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36221 (2023-05-06)|La Gaceta 36221]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36221 (2023-05-06) - Ascenso a Subinspectores Auxiliares|La Gaceta 36221]]"
 paginas: "A. 1 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230506-36221/download"
@@ -21,7 +21,7 @@ huella: "16ccaa586ce11bec"
 | Tipo de acto | Acuerdo |
 | Número | 003-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36221 (2023-05-06)\|La Gaceta 36221]] del 2023-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36221 (2023-05-06) - Ascenso a Subinspectores Auxiliares\|La Gaceta 36221]] del 2023-05-06 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-020-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35201
 gaceta_fecha: "2020-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35201 (2020-03-16)|La Gaceta 35201]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35201 (2020-03-16) - Protocolo de Higiene y Seguridad COVID-19 +3|La Gaceta 35201]]"
 paginas: "A. 5 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200316-35201/download"
@@ -21,7 +21,7 @@ huella: "3f767eb7fd5df004"
 | Tipo de acto | Decreto |
 | Número | PCM-020-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35201 (2020-03-16)\|La Gaceta 35201]] del 2020-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35201 (2020-03-16) - Protocolo de Higiene y Seguridad COVID-19 +3\|La Gaceta 35201]] del 2020-03-16 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

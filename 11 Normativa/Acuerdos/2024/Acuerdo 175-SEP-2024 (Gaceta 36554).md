@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 175-SEP-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36554
 gaceta_fecha: "2024-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36554 (2024-06-07)|La Gaceta 36554]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36554 (2024-06-07) - Reforma Acuerdo 557-2023, ARSA +2|La Gaceta 36554]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Número 175-SEP-2024,Acuerdo Ejecutivo No. 36-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240607-36554/download"
@@ -21,7 +21,7 @@ huella: "6cb143b261239ffd"
 | Tipo de acto | Acuerdo |
 | Número | 175-SEP-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36554 (2024-06-07)\|La Gaceta 36554]] del 2024-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36554 (2024-06-07) - Reforma Acuerdo 557-2023, ARSA +2\|La Gaceta 36554]] del 2024-06-07 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Número 175-SEP-2024,Acuerdo Ejecutivo No. 36-2022 |
 

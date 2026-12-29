@@ -6,7 +6,7 @@ titulo: "DECRETO No. 185-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34567
 gaceta_fecha: "2018-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34567 (2018-02-13)|La Gaceta 34567]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34567 (2018-02-13) - Ascensos en la Policía Nacional +5|La Gaceta 34567]]"
 paginas: "A. 4 - 14"
 sumario: "Decretos Nos. 177-2016, 185-2016, 135-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180213-34567/download"
@@ -21,7 +21,7 @@ huella: "01276291703645ab"
 | Tipo de acto | Decreto |
 | Número | 185-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34567 (2018-02-13)\|La Gaceta 34567]] del 2018-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34567 (2018-02-13) - Ascensos en la Policía Nacional +5\|La Gaceta 34567]] del 2018-02-13 |
 | Páginas | A. 4 - 14 |
 | Según el sumario de La Gaceta | Decretos Nos. 177-2016, 185-2016, 135-2017. |
 

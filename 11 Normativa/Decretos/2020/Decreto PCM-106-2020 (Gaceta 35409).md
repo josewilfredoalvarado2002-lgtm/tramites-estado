@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-106-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35409
 gaceta_fecha: "2020-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35409 (2020-10-25)|La Gaceta 35409]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35409 (2020-10-25) - Prórroga de restricción de derechos|La Gaceta 35409]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-106-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201025-35409/download"
@@ -21,7 +21,7 @@ huella: "b37463c7ffb8c2e2"
 | Tipo de acto | Decreto |
 | Número | PCM-106-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35409 (2020-10-25)\|La Gaceta 35409]] del 2020-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35409 (2020-10-25) - Prórroga de restricción de derechos\|La Gaceta 35409]] del 2020-10-25 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-106-2020 |
 

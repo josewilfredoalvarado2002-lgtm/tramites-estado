@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-039-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34384
 gaceta_fecha: "2017-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07)|La Gaceta 34384]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07) - Prórroga proyecto Hospital Regional del Sur +5|La Gaceta 34384]]"
 paginas: "A. 1 - 18"
 sumario: "Decreto Ejecutivo número pcm-039-2017; PODER LEGISLATIVO: Decreto No. 179-2016, 180-2016Acuerdo No. 001-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo número 028- SP-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170707-34384/download"
@@ -21,7 +21,7 @@ huella: "8968df8a8e1425bb"
 | Tipo de acto | Decreto |
 | Número | PCM-039-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07)\|La Gaceta 34384]] del 2017-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07) - Prórroga proyecto Hospital Regional del Sur +5\|La Gaceta 34384]] del 2017-07-07 |
 | Páginas | A. 1 - 18 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número pcm-039-2017; PODER LEGISLATIVO: Decreto No. 179-2016, 180-2016Acuerdo No. 001-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo número 028- SP-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 562-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35078
 gaceta_fecha: "2019-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22)|La Gaceta 35078]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22) - Reglamento de Especies Monetarias +4|La Gaceta 35078]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdos Ejecutivos Nos. 561-2019, 562-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191022-35078/download"
@@ -21,7 +21,7 @@ huella: "88d2b5a81b324c4a"
 | Tipo de acto | Acuerdo |
 | Número | 562-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22)\|La Gaceta 35078]] del 2019-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22) - Reglamento de Especies Monetarias +4\|La Gaceta 35078]] del 2019-10-22 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 561-2019, 562-2019 |
 

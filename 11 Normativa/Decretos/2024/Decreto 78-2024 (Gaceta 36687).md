@@ -6,7 +6,7 @@ titulo: "DECRETO No. 78-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36687
 gaceta_fecha: "2024-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36687 (2024-11-12)|La Gaceta 36687]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36687 (2024-11-12) - Benemérito de la Patria Pablo Zelaya Sierra +1|La Gaceta 36687]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 78-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241112-36687/download"
@@ -21,7 +21,7 @@ huella: "290073eb9a072c5a"
 | Tipo de acto | Decreto |
 | Número | 78-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36687 (2024-11-12)\|La Gaceta 36687]] del 2024-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36687 (2024-11-12) - Benemérito de la Patria Pablo Zelaya Sierra +1\|La Gaceta 36687]] del 2024-11-12 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 78-2024 |
 

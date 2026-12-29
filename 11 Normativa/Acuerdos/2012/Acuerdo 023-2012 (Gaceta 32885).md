@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 023-2012"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 32885
 gaceta_fecha: "2012-07-30"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32885 (2012-07-30)|La Gaceta 32885]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32885 (2012-07-30) - Límites del Parque Nacional Nombre de Dios|La Gaceta 32885]]"
 paginas: "A. 1 - 12"
 sumario: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL,ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo No. 023-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120730-32885/download"
@@ -21,7 +21,7 @@ huella: "50c867fc60609f70"
 | Tipo de acto | Acuerdo |
 | Número | 023-2012 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32885 (2012-07-30)\|La Gaceta 32885]] del 2012-07-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32885 (2012-07-30) - Límites del Parque Nacional Nombre de Dios\|La Gaceta 32885]] del 2012-07-30 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL,ÁREAS PROTEGIDAS Y VIDA SILVESTRE: Acuerdo No. 023-2012. |
 

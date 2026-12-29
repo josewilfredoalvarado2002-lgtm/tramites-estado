@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-024-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33138
 gaceta_fecha: "2013-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31)|La Gaceta 33138]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31) - Reforma Decreto 175-2008, fondos BANHPROVI +10|La Gaceta 33138]]"
 paginas: "A. 7 - 30"
 sumario: "DECRETO EJECUTIVO NÚMEROPCM-024-2013 ."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130531-33138/download"
@@ -21,7 +21,7 @@ huella: "dda662cbca7d84ee"
 | Tipo de acto | Decreto |
 | Número | PCM-024-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31)\|La Gaceta 33138]] del 2013-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33138 (2013-05-31) - Reforma Decreto 175-2008, fondos BANHPROVI +10\|La Gaceta 33138]] del 2013-05-31 |
 | Páginas | A. 7 - 30 |
 | Según el sumario de La Gaceta | DECRETO EJECUTIVO NÚMEROPCM-024-2013 . |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 159-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34409
 gaceta_fecha: "2017-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34409 (2017-08-05)|La Gaceta 34409]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34409 (2017-08-05) - Ley General de Pesca y Acuicultura +4|La Gaceta 34409]]"
 paginas: "A. 72"
 sumario: "Decretos Nos. 106-2015, 159-2016, 19-2017,PODER EJECUTIVO: Decreto Ejecutivo número PCM-042-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo número 012-A-2014, Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170805-34409/download"
@@ -21,7 +21,7 @@ huella: "e1a7008d769e2fbc"
 | Tipo de acto | Decreto |
 | Número | 159-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34409 (2017-08-05)\|La Gaceta 34409]] del 2017-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34409 (2017-08-05) - Ley General de Pesca y Acuicultura +4\|La Gaceta 34409]] del 2017-08-05 |
 | Páginas | A. 72 |
 | Según el sumario de La Gaceta | Decretos Nos. 106-2015, 159-2016, 19-2017,PODER EJECUTIVO: Decreto Ejecutivo número PCM-042-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo número 012-A-2014, Certificación |
 

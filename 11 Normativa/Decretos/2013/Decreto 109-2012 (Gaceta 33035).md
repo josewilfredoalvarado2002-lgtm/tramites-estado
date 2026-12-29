@@ -6,7 +6,7 @@ titulo: "DECRETO No. 109-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33035
 gaceta_fecha: "2013-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26)|La Gaceta 33035]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26) - Acuerdos de Apoyo a proyectos de energía +4|La Gaceta 33035]]"
 paginas: "A. 1 - 102"
 sumario: "Decreta: Aprobar de conformidad, en todas 109-2012 y cada una de sus partes, los Acuerdos de Apoyo."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130126-33035/download"
@@ -21,7 +21,7 @@ huella: "072551f16af505d6"
 | Tipo de acto | Decreto |
 | Número | 109-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26)\|La Gaceta 33035]] del 2013-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33035 (2013-01-26) - Acuerdos de Apoyo a proyectos de energía +4\|La Gaceta 33035]] del 2013-01-26 |
 | Páginas | A. 1 - 102 |
 | Según el sumario de La Gaceta | Decreta: Aprobar de conformidad, en todas 109-2012 y cada una de sus partes, los Acuerdos de Apoyo. |
 

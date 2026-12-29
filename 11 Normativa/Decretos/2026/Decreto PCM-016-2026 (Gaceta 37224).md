@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-016-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37224
 gaceta_fecha: "2026-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37224 (2026-08-19)|La Gaceta 37224]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37224 (2026-08-19) - Emergencia por sequía en 75 municipios +1|La Gaceta 37224]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM-016-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260819-37224/download"
@@ -21,7 +21,7 @@ huella: "a3234939b7188220"
 | Tipo de acto | Decreto |
 | Número | PCM-016-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37224 (2026-08-19)\|La Gaceta 37224]] del 2026-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37224 (2026-08-19) - Emergencia por sequía en 75 municipios +1\|La Gaceta 37224]] del 2026-08-19 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-016-2026 |
 

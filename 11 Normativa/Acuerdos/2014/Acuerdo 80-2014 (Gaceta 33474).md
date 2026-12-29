@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 80-2014"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33474
 gaceta_fecha: "2014-07-09"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33474 (2014-07-09)|La Gaceta 33474]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33474 (2014-07-09) - Nombramientos y cancelaciones (2)|La Gaceta 33474]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 80-2014 y 61-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140709-33474/download"
@@ -21,7 +21,7 @@ huella: "2d83fb4fc436fd25"
 | Tipo de acto | Acuerdo |
 | Número | 80-2014 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33474 (2014-07-09)\|La Gaceta 33474]] del 2014-07-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33474 (2014-07-09) - Nombramientos y cancelaciones (2)\|La Gaceta 33474]] del 2014-07-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 80-2014 y 61-2014. |
 

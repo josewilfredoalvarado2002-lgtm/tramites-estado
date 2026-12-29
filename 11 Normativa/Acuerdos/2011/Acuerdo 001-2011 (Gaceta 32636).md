@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2011"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 32636
 gaceta_fecha: "2011-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32636 (2011-10-05)|La Gaceta 32636]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32636 (2011-10-05) - Reglamento Inscripción Partidos Políticos +2|La Gaceta 32636]]"
 paginas: "A. 6 - 12"
 sumario: "Acuerdo No. 001-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111005-32636/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 001-2011 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32636 (2011-10-05)\|La Gaceta 32636]] del 2011-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32636 (2011-10-05) - Reglamento Inscripción Partidos Políticos +2\|La Gaceta 32636]] del 2011-10-05 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2011. |
 

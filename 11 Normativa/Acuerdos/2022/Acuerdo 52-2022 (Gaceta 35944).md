@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 52-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35944
 gaceta_fecha: "2022-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35944 (2022-06-08)|La Gaceta 35944]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35944 (2022-06-08) - Derogación Decreto 100-2021 +5|La Gaceta 35944]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Nos. 52-2022,95-2022, 103-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220608-35944/download"
@@ -21,7 +21,7 @@ huella: "84aa114c4377cab2"
 | Tipo de acto | Acuerdo |
 | Número | 52-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35944 (2022-06-08)\|La Gaceta 35944]] del 2022-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35944 (2022-06-08) - Derogación Decreto 100-2021 +5\|La Gaceta 35944]] del 2022-06-08 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 52-2022,95-2022, 103-2022 |
 

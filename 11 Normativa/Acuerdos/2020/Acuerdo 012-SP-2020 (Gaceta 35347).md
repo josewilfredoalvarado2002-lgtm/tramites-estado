@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 012-SP-2020"
 emisor: "CASA PRESIDENCIAL"
 gaceta_numero: 35347
 gaceta_fecha: "2020-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35347 (2020-08-19)|La Gaceta 35347]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35347 (2020-08-19) - Reforma Reglamento de Contaminación Marina +1|La Gaceta 35347]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo número 012-SP-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200819-35347/download"
@@ -21,7 +21,7 @@ huella: "72ea196b2bc30cf6"
 | Tipo de acto | Acuerdo |
 | Número | 012-SP-2020 |
 | Emisor | CASA PRESIDENCIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35347 (2020-08-19)\|La Gaceta 35347]] del 2020-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35347 (2020-08-19) - Reforma Reglamento de Contaminación Marina +1\|La Gaceta 35347]] del 2020-08-19 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 012-SP-2020 |
 

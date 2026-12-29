@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 119-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35032
 gaceta_fecha: "2019-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35032 (2019-08-26)|La Gaceta 35032]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35032 (2019-08-26) - Presupuesto 2019 de MiAmbiente +10|La Gaceta 35032]]"
 paginas: "A. 10 - 11"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190826-35032/download"
@@ -21,7 +21,7 @@ huella: "d3f49679d0bdbde9"
 | Tipo de acto | Acuerdo |
 | Número | 119-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35032 (2019-08-26)\|La Gaceta 35032]] del 2019-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35032 (2019-08-26) - Presupuesto 2019 de MiAmbiente +10\|La Gaceta 35032]] del 2019-08-26 |
 | Páginas | A. 10 - 11 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

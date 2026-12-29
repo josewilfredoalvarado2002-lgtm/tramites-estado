@@ -6,7 +6,7 @@ titulo: "ACUERDO SETRASS No. 626-2023"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 36438
 gaceta_fecha: "2024-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36438 (2024-01-19)|La Gaceta 36438]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36438 (2024-01-19) - Gastos de Representación en el exterior +2|La Gaceta 36438]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos SETRASS Nos. 625-2023, 626-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240119-36438/download"
@@ -21,7 +21,7 @@ huella: "d60c507a76c782cd"
 | Tipo de acto | Acuerdo |
 | Número | 626-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36438 (2024-01-19)\|La Gaceta 36438]] del 2024-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36438 (2024-01-19) - Gastos de Representación en el exterior +2\|La Gaceta 36438]] del 2024-01-19 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos SETRASS Nos. 625-2023, 626-2023 |
 

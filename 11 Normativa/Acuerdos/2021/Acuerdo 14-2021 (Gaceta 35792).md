@@ -6,7 +6,7 @@ titulo: "ACUERDO No.14/2021.- Sesión No.3940 del 25 de noviembre"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35792
 gaceta_fecha: "2021-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35792 (2021-12-08)|La Gaceta 35792]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35792 (2021-12-08) - Reforma Reglamentos de Fondos de Garantía (3)|La Gaceta 35792]]"
 paginas: "A. 3 - 25"
 sumario: "Acuerdo No 14/2021, 15/2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211208-35792/download"
@@ -21,7 +21,7 @@ huella: "ffb3363e090cefcb"
 | Tipo de acto | Acuerdo |
 | Número | 14/2021 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35792 (2021-12-08)\|La Gaceta 35792]] del 2021-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35792 (2021-12-08) - Reforma Reglamentos de Fondos de Garantía (3)\|La Gaceta 35792]] del 2021-12-08 |
 | Páginas | A. 3 - 25 |
 | Según el sumario de La Gaceta | Acuerdo No 14/2021, 15/2021 |
 

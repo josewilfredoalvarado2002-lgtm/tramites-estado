@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. FGR-013-2017; Crear la “U
 emisor: "MINISTERIO PÚBLICO"
 gaceta_numero: 34477
 gaceta_fecha: "2017-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34477 (2017-10-28)|La Gaceta 34477]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34477 (2017-10-28) - Unidad contra la Trata de Personas|La Gaceta 34477]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. FGR-013-2017; Crear la “Unidad Contra la Trata de Personas, Explotación Sexual Comercial y Tráﬁco Ilícito de Personas”.; SECRETARÍA DE DEFENSA NACIONAL; Acuerdo Ejecutivo No. C.G.035; SECRETARÍA DE ESTADO COORDI-NADOR GENERAL DE GOBIERNO; Acuerdo Ejecutivo No. 008-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171028-34477/download"
@@ -21,7 +21,7 @@ huella: "e7d5b7f622359eab"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | MINISTERIO PÚBLICO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34477 (2017-10-28)\|La Gaceta 34477]] del 2017-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34477 (2017-10-28) - Unidad contra la Trata de Personas\|La Gaceta 34477]] del 2017-10-28 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-013-2017; Crear la “Unidad Contra la Trata de Personas, Explotación Sexual Comercial y Tráﬁco Ilícito de Personas”.; SECRETARÍA DE DEFENSA NACIONAL; Acuerdo Ejecutivo No. C.G.035; SECRETARÍA DE ESTADO COORDI-NADOR GENERAL DE GOBIERNO; Acuerdo Ejecutivo No. 008-2017 |
 

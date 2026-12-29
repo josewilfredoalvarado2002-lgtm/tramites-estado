@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 009-SG-2016"
 emisor: "SECRETARÍA DE DERECHOSHUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34119
 gaceta_fecha: "2016-08-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34119 (2016-08-23)|La Gaceta 34119]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34119 (2016-08-23) - Categoría de visado de Rusia|La Gaceta 34119]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 009-SG-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160823-34119/download"
@@ -21,7 +21,7 @@ huella: "dee4686226660c25"
 | Tipo de acto | Acuerdo |
 | Número | 009-SG-2016 |
 | Emisor | SECRETARÍA DE DERECHOSHUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34119 (2016-08-23)\|La Gaceta 34119]] del 2016-08-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34119 (2016-08-23) - Categoría de visado de Rusia\|La Gaceta 34119]] del 2016-08-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 009-SG-2016 |
 

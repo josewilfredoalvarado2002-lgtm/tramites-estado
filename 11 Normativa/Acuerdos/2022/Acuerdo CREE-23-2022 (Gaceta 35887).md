@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-23-2022"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 35887
 gaceta_fecha: "2022-03-31"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35887 (2022-03-31)|La Gaceta 35887]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35887 (2022-03-31) - Ajuste tarifario de la ENEE, abril 2022|La Gaceta 35887]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CREE-23-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220331-35887/download"
@@ -21,7 +21,7 @@ huella: "e084cb7c5ead7703"
 | Tipo de acto | Acuerdo |
 | Número | CREE-23-2022 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35887 (2022-03-31)\|La Gaceta 35887]] del 2022-03-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35887 (2022-03-31) - Ajuste tarifario de la ENEE, abril 2022\|La Gaceta 35887]] del 2022-03-31 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CREE-23-2022 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 218-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33246
 gaceta_fecha: "2013-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33246 (2013-10-05)|La Gaceta 33246]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33246 (2013-10-05) - Ley del Instituto del Diabético +4|La Gaceta 33246]]"
 paginas: "A. 8"
 sumario: "Decretos Nos.: 181-2013, 184-2013, 144-2013 y 218-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131005-33246/download"
@@ -21,7 +21,7 @@ huella: "e8aa77dec09528eb"
 | Tipo de acto | Decreto |
 | Número | 218-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33246 (2013-10-05)\|La Gaceta 33246]] del 2013-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33246 (2013-10-05) - Ley del Instituto del Diabético +4\|La Gaceta 33246]] del 2013-10-05 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Decretos Nos.: 181-2013, 184-2013, 144-2013 y 218-2013. |
 

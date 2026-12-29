@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. SAG 160-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 36325
 gaceta_fecha: "2023-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36325 (2023-09-04)|La Gaceta 36325]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36325 (2023-09-04) - Prórroga Comisión Interventora INPREMA +2|La Gaceta 36325]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdos Nos. SAG-159, SAG-160-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230904-36325/download"
@@ -21,7 +21,7 @@ huella: "e4b04087b91cff69"
 | Tipo de acto | Acuerdo |
 | Número | SAG-160-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36325 (2023-09-04)\|La Gaceta 36325]] del 2023-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36325 (2023-09-04) - Prórroga Comisión Interventora INPREMA +2\|La Gaceta 36325]] del 2023-09-04 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-159, SAG-160-2023 |
 

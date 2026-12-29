@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 53-2022"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36455
 gaceta_fecha: "2024-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36455 (2024-02-08)|La Gaceta 36455]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36455 (2024-02-08) - Obra vial Trinidad-Naranjito +2|La Gaceta 36455]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Nos. 53-2022, 312-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240208-36455/download"
@@ -21,7 +21,7 @@ huella: "d2b2daf4e4aba59f"
 | Tipo de acto | Acuerdo |
 | Número | 53-2022 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36455 (2024-02-08)\|La Gaceta 36455]] del 2024-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36455 (2024-02-08) - Obra vial Trinidad-Naranjito +2\|La Gaceta 36455]] del 2024-02-08 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 53-2022, 312-2022 |
 

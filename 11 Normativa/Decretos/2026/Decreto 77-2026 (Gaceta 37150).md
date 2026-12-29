@@ -6,7 +6,7 @@ titulo: "DECRETO No. 77-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37150
 gaceta_fecha: "2026-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37150 (2026-05-25)|La Gaceta 37150]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37150 (2026-05-25) - Prórroga Préstamo BCIE 2239 +4|La Gaceta 37150]]"
 paginas: "A. 53 - 56"
 sumario: "Decretos Nos. 75-2026, 76-2026, 77-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260525-37150/download"
@@ -21,7 +21,7 @@ huella: "786a52d2c86d7c0e"
 | Tipo de acto | Decreto |
 | Número | 77-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37150 (2026-05-25)\|La Gaceta 37150]] del 2026-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37150 (2026-05-25) - Prórroga Préstamo BCIE 2239 +4\|La Gaceta 37150]] del 2026-05-25 |
 | Páginas | A. 53 - 56 |
 | Según el sumario de La Gaceta | Decretos Nos. 75-2026, 76-2026, 77-2026 |
 

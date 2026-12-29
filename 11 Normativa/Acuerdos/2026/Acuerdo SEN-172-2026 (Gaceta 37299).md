@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-172-2026"
 emisor: "Secretaría de Estado en el Despacho de Energía (SEN)"
 gaceta_numero: 37299
 gaceta_fecha: "2026-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37299 (2026-11-19)|La Gaceta 37299]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37299 (2026-11-19) - Reforma Acuerdo SEN-165-2026 +1|La Gaceta 37299]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. SEN-172-2026, SEN-181-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261119-37299/download"
@@ -21,7 +21,7 @@ huella: "5af33df1ad4abc98"
 | Tipo de acto | Acuerdo |
 | Número | SEN-172-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Energía (SEN) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37299 (2026-11-19)\|La Gaceta 37299]] del 2026-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37299 (2026-11-19) - Reforma Acuerdo SEN-165-2026 +1\|La Gaceta 37299]] del 2026-11-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SEN-172-2026, SEN-181-2026 |
 

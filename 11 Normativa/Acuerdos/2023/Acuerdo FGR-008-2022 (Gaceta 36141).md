@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-008-2022"
 emisor: "MINISTERIO PÚBLICO FISCALÍA GENERAL DE LA REPÚBLICA"
 gaceta_numero: 36141
 gaceta_fecha: "2023-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36141 (2023-01-28)|La Gaceta 36141]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36141 (2023-01-28) - Manual de Investigación Criminal|La Gaceta 36141]]"
 paginas: "A. 1 - 228"
 sumario: "Acuerdo No. FGR-008-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230128-36141/download"
@@ -21,7 +21,7 @@ huella: "817a75178697a706"
 | Tipo de acto | Acuerdo |
 | Número | FGR-008-2022 |
 | Emisor | MINISTERIO PÚBLICO FISCALÍA GENERAL DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36141 (2023-01-28)\|La Gaceta 36141]] del 2023-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36141 (2023-01-28) - Manual de Investigación Criminal\|La Gaceta 36141]] del 2023-01-28 |
 | Páginas | A. 1 - 228 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-008-2022 |
 

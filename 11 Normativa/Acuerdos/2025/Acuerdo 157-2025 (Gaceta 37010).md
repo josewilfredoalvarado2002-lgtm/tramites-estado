@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 157-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37010
 gaceta_fecha: "2025-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37010 (2025-12-04)|La Gaceta 37010]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37010 (2025-12-04) - Reglamento de Reclamos Electorales +3|La Gaceta 37010]]"
 paginas: "A. 2"
 sumario: "Acuerdo Ejecutivo No. 156-2025,157-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251204-37010/download"
@@ -21,7 +21,7 @@ huella: "46eb5e73b3c00457"
 | Tipo de acto | Acuerdo |
 | Número | 157-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37010 (2025-12-04)\|La Gaceta 37010]] del 2025-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37010 (2025-12-04) - Reglamento de Reclamos Electorales +3\|La Gaceta 37010]] del 2025-12-04 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 156-2025,157-2025 |
 

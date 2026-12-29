@@ -6,7 +6,7 @@ titulo: "DECRETO No. 142-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36109
 gaceta_fecha: "2022-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36109 (2022-12-22)|La Gaceta 36109]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36109 (2022-12-22) - Ascensos a General de Brigada +2|La Gaceta 36109]]"
 paginas: "A. 3 - 8"
 sumario: "Decreto No. 142-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221222-36109/download"
@@ -21,7 +21,7 @@ huella: "8515c0407ea7b1dc"
 | Tipo de acto | Decreto |
 | Número | 142-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36109 (2022-12-22)\|La Gaceta 36109]] del 2022-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36109 (2022-12-22) - Ascensos a General de Brigada +2\|La Gaceta 36109]] del 2022-12-22 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 142-2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 42-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33487
 gaceta_fecha: "2014-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33487 (2014-07-24)|La Gaceta 33487]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33487 (2014-07-24) - Reforma Ley Forestal, artículo 106 +13|La Gaceta 33487]]"
 paginas: "A. 21"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140724-33487/download"
@@ -21,7 +21,7 @@ huella: "7c74969942854469"
 | Tipo de acto | Acuerdo |
 | Número | 42-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33487 (2014-07-24)\|La Gaceta 33487]] del 2014-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33487 (2014-07-24) - Reforma Ley Forestal, artículo 106 +13\|La Gaceta 33487]] del 2014-07-24 |
 | Páginas | A. 21 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

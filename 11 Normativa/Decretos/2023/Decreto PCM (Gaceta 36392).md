@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 50-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36392
 gaceta_fecha: "2023-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36392 (2023-11-24)|La Gaceta 36392]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36392 (2023-11-24) - Emergencia por fenómenos atmosféricos|La Gaceta 36392]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto Ejecutivo Número PCM 50-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231124-36392/download"
@@ -21,7 +21,7 @@ huella: "14939805c147aa8d"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36392 (2023-11-24)\|La Gaceta 36392]] del 2023-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36392 (2023-11-24) - Emergencia por fenómenos atmosféricos\|La Gaceta 36392]] del 2023-11-24 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 50-2023 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-130-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35784
 gaceta_fecha: "2021-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35784 (2021-11-29)|La Gaceta 35784]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35784 (2021-11-29) - Reglamento Interno, Sistema de Emergencias +1|La Gaceta 35784]]"
 paginas: "A. 37 - 44"
 sumario: "Decreto Ejecutivo número PCM-130-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211129-35784/download"
@@ -21,7 +21,7 @@ huella: "c9321caabca25666"
 | Tipo de acto | Decreto |
 | Número | PCM-130-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35784 (2021-11-29)\|La Gaceta 35784]] del 2021-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35784 (2021-11-29) - Reglamento Interno, Sistema de Emergencias +1\|La Gaceta 35784]] del 2021-11-29 |
 | Páginas | A. 37 - 44 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-130-2021 |
 

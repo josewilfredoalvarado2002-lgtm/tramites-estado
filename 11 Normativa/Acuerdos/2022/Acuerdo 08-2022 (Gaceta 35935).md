@@ -6,7 +6,7 @@ titulo: "ACUERDO No.08/2022.- Sesión No.3969 del 19 de mayo"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35935
 gaceta_fecha: "2022-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35935 (2022-05-28)|La Gaceta 35935]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35935 (2022-05-28) - Reforma, Operaciones de Mercado Abierto +3|La Gaceta 35935]]"
 paginas: "A. 7 - 36"
 sumario: "Acuerdo No. 08/2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220528-35935/download"
@@ -21,7 +21,7 @@ huella: "a4f2679200033162"
 | Tipo de acto | Acuerdo |
 | Número | 08/2022 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35935 (2022-05-28)\|La Gaceta 35935]] del 2022-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35935 (2022-05-28) - Reforma, Operaciones de Mercado Abierto +3\|La Gaceta 35935]] del 2022-05-28 |
 | Páginas | A. 7 - 36 |
 | Según el sumario de La Gaceta | Acuerdo No. 08/2022 |
 

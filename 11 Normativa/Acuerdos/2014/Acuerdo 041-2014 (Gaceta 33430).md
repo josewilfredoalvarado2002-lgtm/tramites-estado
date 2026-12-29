@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 041-2014"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO Y COORDINADOR DEL GABINETE SECTORIAL DE DESARROLLO ECONÓMICO"
 gaceta_numero: 33430
 gaceta_fecha: "2014-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33430 (2014-05-19)|La Gaceta 33430]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33430 (2014-05-19) - Contrato de energía 062-2011 +3|La Gaceta 33430]]"
 paginas: "A. 92 - 94"
 sumario: "Acuerdo No. 041-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140519-33430/download"
@@ -21,7 +21,7 @@ huella: "5112e0a74b968701"
 | Tipo de acto | Acuerdo |
 | Número | 041-2014 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO Y COORDINADOR DEL GABINETE SECTORIAL DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33430 (2014-05-19)\|La Gaceta 33430]] del 2014-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33430 (2014-05-19) - Contrato de energía 062-2011 +3\|La Gaceta 33430]] del 2014-05-19 |
 | Páginas | A. 92 - 94 |
 | Según el sumario de La Gaceta | Acuerdo No. 041-2014. |
 

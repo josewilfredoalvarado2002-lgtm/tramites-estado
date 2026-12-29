@@ -6,7 +6,7 @@ titulo: "DECRETO No. 156-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37248
 gaceta_fecha: "2026-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37248 (2026-09-17)|La Gaceta 37248]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37248 (2026-09-17) - Contratos de Obras Hidráulicas de la AMDC|La Gaceta 37248]]"
 paginas: "A. 1 - 584"
 sumario: "Decreto No. 156-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260917-37248/download"
@@ -21,7 +21,7 @@ huella: "c79bcbf380a0f375"
 | Tipo de acto | Decreto |
 | Número | 156-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37248 (2026-09-17)\|La Gaceta 37248]] del 2026-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37248 (2026-09-17) - Contratos de Obras Hidráulicas de la AMDC\|La Gaceta 37248]] del 2026-09-17 |
 | Páginas | A. 1 - 584 |
 | Según el sumario de La Gaceta | Decreto No. 156-2026 |
 

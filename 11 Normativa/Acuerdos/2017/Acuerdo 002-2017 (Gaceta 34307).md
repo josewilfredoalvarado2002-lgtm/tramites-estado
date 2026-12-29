@@ -6,7 +6,7 @@ titulo: "ACUERDO 002-2017"
 emisor: "Servicio Autónomo Nacional de Acueductos y Alcantarillados (SANAA)"
 gaceta_numero: 34307
 gaceta_fecha: "2017-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34307 (2017-04-04)|La Gaceta 34307]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34307 (2017-04-04) - Reglamento Fondos de Laboratorios del SANAA|La Gaceta 34307]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 002-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170404-34307/download"
@@ -21,7 +21,7 @@ huella: "32c4d477c5c2c2c5"
 | Tipo de acto | Acuerdo |
 | Número | 002-2017 |
 | Emisor | Servicio Autónomo Nacional de Acueductos y Alcantarillados (SANAA) |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34307 (2017-04-04)\|La Gaceta 34307]] del 2017-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34307 (2017-04-04) - Reglamento Fondos de Laboratorios del SANAA\|La Gaceta 34307]] del 2017-04-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo 002-2017 |
 

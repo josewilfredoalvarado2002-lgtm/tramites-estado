@@ -6,7 +6,7 @@ titulo: "DECRETO No. 118-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32615
 gaceta_fecha: "2011-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32615 (2011-09-08)|La Gaceta 32615]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32615 (2011-09-08) - Contrato supervisión Cololaca-Valladolid|La Gaceta 32615]]"
 paginas: "A. 1 - 8"
 sumario: "PODER LEGISLATIVO118-2011 Decreta: Aprobar en todas y cada una de sus partes la MODIFICACIÓN No.2, CONTRATO DE SUPERVISIÓN DEL PROYECTO: CONSTRUCCIÓN Y PAVIMENTACIÓN DE LA CARRETERA COLOLACA – VALLADOLID."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110908-32615/download"
@@ -21,7 +21,7 @@ huella: "86ca2a53edbdb148"
 | Tipo de acto | Decreto |
 | Número | 118-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32615 (2011-09-08)\|La Gaceta 32615]] del 2011-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32615 (2011-09-08) - Contrato supervisión Cololaca-Valladolid\|La Gaceta 32615]] del 2011-09-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO118-2011 Decreta: Aprobar en todas y cada una de sus partes la MODIFICACIÓN No.2, CONTRATO DE SUPERVISIÓN DEL PROYECTO: CONSTRUCCIÓN Y PAVIMENTACIÓN DE LA CARRETERA COLOLACA – VALLADOLID. |
 

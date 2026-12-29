@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 055-2012"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE CULTURA, ARTES Y DEPORTES"
 gaceta_numero: 32850
 gaceta_fecha: "2012-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32850 (2012-06-19)|La Gaceta 32850]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32850 (2012-06-19) - Declaratoria de Zona Arqueológica +1|La Gaceta 32850]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 055-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120619-32850/download"
@@ -21,7 +21,7 @@ huella: "7ac68ceab6e22961"
 | Tipo de acto | Acuerdo |
 | Número | 055-2012 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE CULTURA, ARTES Y DEPORTES |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32850 (2012-06-19)\|La Gaceta 32850]] del 2012-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32850 (2012-06-19) - Declaratoria de Zona Arqueológica +1\|La Gaceta 32850]] del 2012-06-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 055-2012 |
 

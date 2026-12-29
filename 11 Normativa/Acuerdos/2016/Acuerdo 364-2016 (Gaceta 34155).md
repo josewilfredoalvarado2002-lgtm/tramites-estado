@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 364-2016"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34155
 gaceta_fecha: "2016-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34155 (2016-10-06)|La Gaceta 34155]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34155 (2016-10-06) - Normas para el Cierre Contable 2016|La Gaceta 34155]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 364-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161006-34155/download"
@@ -21,7 +21,7 @@ huella: "823e2766e8c73eff"
 | Tipo de acto | Acuerdo |
 | Número | 364-2016 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34155 (2016-10-06)\|La Gaceta 34155]] del 2016-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34155 (2016-10-06) - Normas para el Cierre Contable 2016\|La Gaceta 34155]] del 2016-10-06 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 364-2016. |
 

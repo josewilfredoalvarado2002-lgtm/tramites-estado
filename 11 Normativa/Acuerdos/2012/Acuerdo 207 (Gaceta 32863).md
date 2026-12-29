@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 207"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 32863
 gaceta_fecha: "2012-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32863 (2012-07-04)|La Gaceta 32863]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32863 (2012-07-04) - Estrategia de abordaje ITS, VIH y Sida +3|La Gaceta 32863]]"
 paginas: "A. 1 - 18"
 sumario: "Acuerdo No. 207"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120704-32863/download"
@@ -21,7 +21,7 @@ huella: "6130c3d5135336a3"
 | Tipo de acto | Acuerdo |
 | Número | 207 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32863 (2012-07-04)\|La Gaceta 32863]] del 2012-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32863 (2012-07-04) - Estrategia de abordaje ITS, VIH y Sida +3\|La Gaceta 32863]] del 2012-07-04 |
 | Páginas | A. 1 - 18 |
 | Según el sumario de La Gaceta | Acuerdo No. 207 |
 

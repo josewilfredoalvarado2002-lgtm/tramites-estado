@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 467-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36731
 gaceta_fecha: "2025-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36731 (2025-01-04)|La Gaceta 36731]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36731 (2025-01-04) - Personalidad jurídica agua San José|La Gaceta 36731]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 467-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250104-36731/download"
@@ -21,7 +21,7 @@ huella: "870b3bb52f73938c"
 | Tipo de acto | Resolución |
 | Número | 467-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36731 (2025-01-04)\|La Gaceta 36731]] del 2025-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36731 (2025-01-04) - Personalidad jurídica agua San José\|La Gaceta 36731]] del 2025-01-04 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 467-2024 |
 

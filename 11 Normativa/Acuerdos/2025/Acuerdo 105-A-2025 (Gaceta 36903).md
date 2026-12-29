@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 105-A-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36903
 gaceta_fecha: "2025-07-30"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36903 (2025-07-30)|La Gaceta 36903]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36903 (2025-07-30) - Nombramientos y cancelaciones (6)|La Gaceta 36903]]"
 paginas: "A. 4"
 sumario: "Acuerdos Ejecutivos Nos. 104-2025,105-2025, 105-A-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250730-36903/download"
@@ -21,7 +21,7 @@ huella: "fb3da3bb0aa1be6b"
 | Tipo de acto | Acuerdo |
 | Número | 105-A-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36903 (2025-07-30)\|La Gaceta 36903]] del 2025-07-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36903 (2025-07-30) - Nombramientos y cancelaciones (6)\|La Gaceta 36903]] del 2025-07-30 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 104-2025,105-2025, 105-A-2025 |
 

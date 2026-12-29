@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 025-2022"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 35891
 gaceta_fecha: "2022-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35891 (2022-04-05)|La Gaceta 35891]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35891 (2022-04-05) - Gastos de representación +1|La Gaceta 35891]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ministeriales Nos. 022-2022, 025-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220405-35891/download"
@@ -21,7 +21,7 @@ huella: "2adb425aec437003"
 | Tipo de acto | Acuerdo |
 | Número | 025-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35891 (2022-04-05)\|La Gaceta 35891]] del 2022-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35891 (2022-04-05) - Gastos de representación +1\|La Gaceta 35891]] del 2022-04-05 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 022-2022, 025-2022 |
 

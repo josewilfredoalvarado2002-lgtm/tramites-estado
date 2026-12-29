@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 216-SRH-2025"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 37008
 gaceta_fecha: "2025-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37008 (2025-12-02)|La Gaceta 37008]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37008 (2025-12-02) - Reforma Acuerdo 177-GA-2025, India +3|La Gaceta 37008]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 216-SRH-2025,Acuerdo No. 404-GA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251202-37008/download"
@@ -21,7 +21,7 @@ huella: "d917cbd915061a93"
 | Tipo de acto | Acuerdo |
 | Número | 216-SRH-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37008 (2025-12-02)\|La Gaceta 37008]] del 2025-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37008 (2025-12-02) - Reforma Acuerdo 177-GA-2025, India +3\|La Gaceta 37008]] del 2025-12-02 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 216-SRH-2025,Acuerdo No. 404-GA-2025 |
 

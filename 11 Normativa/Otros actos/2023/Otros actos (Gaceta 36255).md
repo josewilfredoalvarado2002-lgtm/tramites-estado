@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Reglamento de la Junta Proponente para 
 emisor: "JUNTA PROPONENTE MINISTERIO PÚBLICO"
 gaceta_numero: 36255
 gaceta_fecha: "2023-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36255 (2023-06-15)|La Gaceta 36255]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36255 (2023-06-15) - Reglamento de la Junta Proponente|La Gaceta 36255]]"
 paginas: "A. 1 - 20"
 sumario: "Reglamento de la Junta Proponente para la Nominación de Candidaturas a la Fiscalía General de la República y Fiscalía General Adjunta"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230615-36255/download"
@@ -21,7 +21,7 @@ huella: "3d6bf751ca53297b"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | JUNTA PROPONENTE MINISTERIO PÚBLICO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36255 (2023-06-15)\|La Gaceta 36255]] del 2023-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36255 (2023-06-15) - Reglamento de la Junta Proponente\|La Gaceta 36255]] del 2023-06-15 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Reglamento de la Junta Proponente para la Nominación de Candidaturas a la Fiscalía General de la República y Fiscalía General Adjunta |
 

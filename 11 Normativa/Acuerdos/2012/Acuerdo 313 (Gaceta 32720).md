@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 313"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32720
 gaceta_fecha: "2012-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32720 (2012-01-13)|La Gaceta 32720]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32720 (2012-01-13) - Dispensas de edictos matrimoniales (7)|La Gaceta 32720]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos. 313, 314, 315, 316, 317, 318 y 319."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210113-32719/download"
@@ -21,7 +21,7 @@ huella: "b7e8d1a5a5de3a08"
 | Tipo de acto | Acuerdo |
 | Número | 313 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32720 (2012-01-13)\|La Gaceta 32720]] del 2012-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32720 (2012-01-13) - Dispensas de edictos matrimoniales (7)\|La Gaceta 32720]] del 2012-01-13 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 313, 314, 315, 316, 317, 318 y 319. |
 

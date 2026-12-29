@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-002-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35482
 gaceta_fecha: "2021-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35482 (2021-01-09)|La Gaceta 35482]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35482 (2021-01-09) - Reforma Decreto PCM-111-2020, Transparencia +3|La Gaceta 35482]]"
 paginas: "A. 15 - 18"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210109-35482/download"
@@ -21,7 +21,7 @@ huella: "48b7a2d10dce3bd7"
 | Tipo de acto | Decreto |
 | Número | PCM-002-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35482 (2021-01-09)\|La Gaceta 35482]] del 2021-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35482 (2021-01-09) - Reforma Decreto PCM-111-2020, Transparencia +3\|La Gaceta 35482]] del 2021-01-09 |
 | Páginas | A. 15 - 18 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

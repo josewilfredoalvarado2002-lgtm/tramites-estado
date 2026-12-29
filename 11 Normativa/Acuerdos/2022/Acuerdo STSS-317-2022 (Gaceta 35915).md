@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-317-2022"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 35915
 gaceta_fecha: "2022-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35915 (2022-05-05)|La Gaceta 35915]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35915 (2022-05-05) - Renovación de contrato de servicios +3|La Gaceta 35915]]"
 paginas: "A. 2 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220505-35915/download"
@@ -21,7 +21,7 @@ huella: "0adbb095b5636c7a"
 | Tipo de acto | Acuerdo |
 | Número | STSS-317-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35915 (2022-05-05)\|La Gaceta 35915]] del 2022-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35915 (2022-05-05) - Renovación de contrato de servicios +3\|La Gaceta 35915]] del 2022-05-05 |
 | Páginas | A. 2 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34773
 gaceta_fecha: "2018-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34773 (2018-10-20)|La Gaceta 34773]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34773 (2018-10-20) - Derogación Acuerdo 0699-SE-13 +1|La Gaceta 34773]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181020-34773/download"
@@ -21,7 +21,7 @@ huella: "d040a64833bce884"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34773 (2018-10-20)\|La Gaceta 34773]] del 2018-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34773 (2018-10-20) - Derogación Acuerdo 0699-SE-13 +1\|La Gaceta 34773]] del 2018-10-20 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

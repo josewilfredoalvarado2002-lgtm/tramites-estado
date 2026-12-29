@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-037-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34052
 gaceta_fecha: "2016-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34052 (2016-06-06)|La Gaceta 34052]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34052 (2016-06-06) - Unidad de Respaldo a la MACCIH +3|La Gaceta 34052]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo Número PCM-037-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160606-34052/download"
@@ -21,7 +21,7 @@ huella: "5ea07b57889d1d1a"
 | Tipo de acto | Decreto |
 | Número | PCM-037-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34052 (2016-06-06)\|La Gaceta 34052]] del 2016-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34052 (2016-06-06) - Unidad de Respaldo a la MACCIH +3\|La Gaceta 34052]] del 2016-06-06 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-037-2016. |
 

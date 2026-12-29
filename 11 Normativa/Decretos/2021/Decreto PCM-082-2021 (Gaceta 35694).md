@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-082-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35694
 gaceta_fecha: "2021-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35694 (2021-08-21)|La Gaceta 35694]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35694 (2021-08-21) - Comité EXPO 2020 Dubái +2|La Gaceta 35694]]"
 paginas: "A. 1 - 6"
 sumario: "Decretos Ejecutivos números PCM-082-2021, 090-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210821-35694/download"
@@ -21,7 +21,7 @@ huella: "b437588c2926861d"
 | Tipo de acto | Decreto |
 | Número | PCM-082-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35694 (2021-08-21)\|La Gaceta 35694]] del 2021-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35694 (2021-08-21) - Comité EXPO 2020 Dubái +2\|La Gaceta 35694]] del 2021-08-21 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-082-2021, 090-2021 |
 

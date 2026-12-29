@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 32695
 gaceta_fecha: "2011-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32695 (2011-12-15)|La Gaceta 32695]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32695 (2011-12-15) - Refugio Colibrí Esmeralda Hondureño +2|La Gaceta 32695]]"
 paginas: "A. 80 - 84"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111215-32695/download"
@@ -21,7 +21,7 @@ huella: "05739d13d55c347a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32695 (2011-12-15)\|La Gaceta 32695]] del 2011-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32695 (2011-12-15) - Refugio Colibrí Esmeralda Hondureño +2\|La Gaceta 32695]] del 2011-12-15 |
 | Páginas | A. 80 - 84 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

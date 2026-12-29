@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría del Interior y Población"
 gaceta_numero: 33388
 gaceta_fecha: "2014-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33388 (2014-03-25)|La Gaceta 33388]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33388 (2014-03-25) - Personalidad jurídica CREER|La Gaceta 33388]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140325-33388/download"
@@ -21,7 +21,7 @@ huella: "35386ad638efb5a0"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33388 (2014-03-25)\|La Gaceta 33388]] del 2014-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33388 (2014-03-25) - Personalidad jurídica CREER\|La Gaceta 33388]] del 2014-03-25 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

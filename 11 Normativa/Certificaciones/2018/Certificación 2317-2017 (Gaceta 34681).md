@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación No. 2317-2017"
 emisor: "SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 34681
 gaceta_fecha: "2018-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34681 (2018-07-02)|La Gaceta 34681]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34681 (2018-07-02) - Personalidad agua Cañada, Lempira|La Gaceta 34681]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación No. 2317-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180702-34681/download"
@@ -21,7 +21,7 @@ huella: "685a5c404fc9f535"
 | Tipo de acto | Certificación |
 | Número | 2317-2017 |
 | Emisor | SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34681 (2018-07-02)\|La Gaceta 34681]] del 2018-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34681 (2018-07-02) - Personalidad agua Cañada, Lempira\|La Gaceta 34681]] del 2018-07-02 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación No. 2317-2017 |
 

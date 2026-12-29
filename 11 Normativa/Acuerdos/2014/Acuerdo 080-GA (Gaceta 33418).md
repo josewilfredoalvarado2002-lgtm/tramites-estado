@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 080-GA"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 33418
 gaceta_fecha: "2014-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33418 (2014-05-05)|La Gaceta 33418]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33418 (2014-05-05) - Reglamento Asamblea Oficiales Superiores +1|La Gaceta 33418]]"
 paginas: "A. 7 - 12"
 sumario: "SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL080-GA Acuerda: REGLAMENTO DE GASTOS DE FUNCIONAMIENTO Y REPRESENTACIÓN DEL SERVICIO EXTERIOR DE HONDURAS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140505-33418/download"
@@ -21,7 +21,7 @@ huella: "e936229a4671d6b1"
 | Tipo de acto | Acuerdo |
 | Número | 080-GA |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33418 (2014-05-05)\|La Gaceta 33418]] del 2014-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33418 (2014-05-05) - Reglamento Asamblea Oficiales Superiores +1\|La Gaceta 33418]] del 2014-05-05 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL080-GA Acuerda: REGLAMENTO DE GASTOS DE FUNCIONAMIENTO Y REPRESENTACIÓN DEL SERVICIO EXTERIOR DE HONDURAS. |
 

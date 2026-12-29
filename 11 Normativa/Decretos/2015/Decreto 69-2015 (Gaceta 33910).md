@@ -6,7 +6,7 @@ titulo: "DECRETO No. 69-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33910
 gaceta_fecha: "2015-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33910 (2015-12-15)|La Gaceta 33910]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33910 (2015-12-15) - Ampliación contrato Cololaca-Valladolid +2|La Gaceta 33910]]"
 paginas: "A. 1 - 18"
 sumario: "Decreto No. 69-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151215-33910/download"
@@ -21,7 +21,7 @@ huella: "d36758c8c66feebb"
 | Tipo de acto | Decreto |
 | Número | 69-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33910 (2015-12-15)\|La Gaceta 33910]] del 2015-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33910 (2015-12-15) - Ampliación contrato Cololaca-Valladolid +2\|La Gaceta 33910]] del 2015-12-15 |
 | Páginas | A. 1 - 18 |
 | Según el sumario de La Gaceta | Decreto No. 69-2015. |
 

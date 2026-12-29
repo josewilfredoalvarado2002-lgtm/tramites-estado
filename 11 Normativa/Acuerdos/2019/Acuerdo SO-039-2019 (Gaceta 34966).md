@@ -6,7 +6,7 @@ titulo: "ACUERDO SO-039-2019"
 emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 34966
 gaceta_fecha: "2019-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34966 (2019-06-10)|La Gaceta 34966]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34966 (2019-06-10) - Reglamento de Control Interno del IAIP|La Gaceta 34966]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo SO-039-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190610-34966/download"
@@ -21,7 +21,7 @@ huella: "bf82513ca7609b1f"
 | Tipo de acto | Acuerdo |
 | Número | SO-039-2019 |
 | Emisor | Instituto de Acceso a la Información Pública |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34966 (2019-06-10)\|La Gaceta 34966]] del 2019-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34966 (2019-06-10) - Reglamento de Control Interno del IAIP\|La Gaceta 34966]] del 2019-06-10 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo SO-039-2019 |
 

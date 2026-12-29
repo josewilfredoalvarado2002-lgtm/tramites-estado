@@ -6,7 +6,7 @@ titulo: "ACUERDO SDN No. 161-A-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL"
 gaceta_numero: 36389
 gaceta_fecha: "2023-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36389 (2023-11-21)|La Gaceta 36389]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36389 (2023-11-21) - Contratación por la Policía Militar|La Gaceta 36389]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo SDN No. 161-A-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231121-36389/download"
@@ -21,7 +21,7 @@ huella: "66ea38e0af7354e1"
 | Tipo de acto | Acuerdo |
 | Número | 161-A-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36389 (2023-11-21)\|La Gaceta 36389]] del 2023-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36389 (2023-11-21) - Contratación por la Policía Militar\|La Gaceta 36389]] del 2023-11-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo SDN No. 161-A-2023 |
 

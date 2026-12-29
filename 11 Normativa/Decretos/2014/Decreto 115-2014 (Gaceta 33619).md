@@ -6,7 +6,7 @@ titulo: "DECRETO No. 115-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33619
 gaceta_fecha: "2014-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33619 (2014-12-30)|La Gaceta 33619]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33619 (2014-12-30) - Reforma Ley Alianza Público-Privada +4|La Gaceta 33619]]"
 paginas: "A. 7 - 10"
 sumario: "Decreto No. 115-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141230-33619/download"
@@ -21,7 +21,7 @@ huella: "0d3181d79f7f9436"
 | Tipo de acto | Decreto |
 | Número | 115-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33619 (2014-12-30)\|La Gaceta 33619]] del 2014-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33619 (2014-12-30) - Reforma Ley Alianza Público-Privada +4\|La Gaceta 33619]] del 2014-12-30 |
 | Páginas | A. 7 - 10 |
 | Según el sumario de La Gaceta | Decreto No. 115-2014 |
 

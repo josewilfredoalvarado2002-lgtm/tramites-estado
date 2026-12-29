@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 01-C-2017"
 emisor: "Presidencia"
 gaceta_numero: 34257
 gaceta_fecha: "2017-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34257 (2017-02-04)|La Gaceta 34257]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34257 (2017-02-04) - Programa de Becas Honduras 20-20 +3|La Gaceta 34257]]"
 paginas: "A. 12"
 sumario: "Acuerdo Ejecutivo número 01-C-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170204-34257/download"
@@ -21,7 +21,7 @@ huella: "5fb972dbc1b6e109"
 | Tipo de acto | Acuerdo |
 | Número | 01-C-2017 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34257 (2017-02-04)\|La Gaceta 34257]] del 2017-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34257 (2017-02-04) - Programa de Becas Honduras 20-20 +3\|La Gaceta 34257]] del 2017-02-04 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 01-C-2017 |
 

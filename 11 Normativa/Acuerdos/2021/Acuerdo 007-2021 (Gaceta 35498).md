@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 007-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35498
 gaceta_fecha: "2021-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35498 (2021-01-26)|La Gaceta 35498]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35498 (2021-01-26) - Acción de personal de la Presidencia +3|La Gaceta 35498]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo Ejecutivo número 007-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210126-35498/download"
@@ -21,7 +21,7 @@ huella: "f05d64a480431ddf"
 | Tipo de acto | Acuerdo |
 | Número | 007-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35498 (2021-01-26)\|La Gaceta 35498]] del 2021-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35498 (2021-01-26) - Acción de personal de la Presidencia +3\|La Gaceta 35498]] del 2021-01-26 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 007-2021 |
 

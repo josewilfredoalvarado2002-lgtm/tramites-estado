@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 405-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37305
 gaceta_fecha: "2026-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37305 (2026-11-26)|La Gaceta 37305]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37305 (2026-11-26) - Nombramiento Presidente Ejecutivo, FOSEDE|La Gaceta 37305]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ejecutivo No. 405-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261126-37305/download"
@@ -21,7 +21,7 @@ huella: "b45c53a8916df052"
 | Tipo de acto | Acuerdo |
 | Número | 405-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37305 (2026-11-26)\|La Gaceta 37305]] del 2026-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37305 (2026-11-26) - Nombramiento Presidente Ejecutivo, FOSEDE\|La Gaceta 37305]] del 2026-11-26 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 405-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 689-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33668
 gaceta_fecha: "2015-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33668 (2015-02-26)|La Gaceta 33668]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33668 (2015-02-26) - Delegaciones de Finanzas +3|La Gaceta 33668]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 063-2015, 066 y 689-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150226-33668/download"
@@ -21,7 +21,7 @@ huella: "80081ed9ba82d987"
 | Tipo de acto | Acuerdo |
 | Número | 689-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33668 (2015-02-26)\|La Gaceta 33668]] del 2015-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33668 (2015-02-26) - Delegaciones de Finanzas +3\|La Gaceta 33668]] del 2015-02-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 063-2015, 066 y 689-2014. |
 

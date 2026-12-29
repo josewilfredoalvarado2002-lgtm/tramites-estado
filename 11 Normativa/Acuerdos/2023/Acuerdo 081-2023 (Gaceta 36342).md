@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 081-2023"
 emisor: "SECRETARIA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO"
 gaceta_numero: 36342
 gaceta_fecha: "2023-09-25"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36342 (2023-09-25)|La Gaceta 36342]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36342 (2023-09-25) - Ascenso a Subinspectores Auxiliares +1|La Gaceta 36342]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 081-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230925-36342/download"
@@ -21,7 +21,7 @@ huella: "0d344a817a3296ef"
 | Tipo de acto | Acuerdo |
 | Número | 081-2023 |
 | Emisor | SECRETARIA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36342 (2023-09-25)\|La Gaceta 36342]] del 2023-09-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36342 (2023-09-25) - Ascenso a Subinspectores Auxiliares +1\|La Gaceta 36342]] del 2023-09-25 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 081-2023 |
 

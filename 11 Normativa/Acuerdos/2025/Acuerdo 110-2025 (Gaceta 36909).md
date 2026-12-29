@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 110-2025"
 emisor: "Secretaría de Estado Descentralización"
 gaceta_numero: 36909
 gaceta_fecha: "2025-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36909 (2025-08-06)|La Gaceta 36909]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36909 (2025-08-06) - Declaratoria de Monumento Nacional +6|La Gaceta 36909]]"
 paginas: "A. 15"
 sumario: "Acuerdos Ejecutivos Nos. 103-A-2025, 110-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250806-36909/download"
@@ -21,7 +21,7 @@ huella: "e67739635862b473"
 | Tipo de acto | Acuerdo |
 | Número | 110-2025 |
 | Emisor | Secretaría de Estado Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36909 (2025-08-06)\|La Gaceta 36909]] del 2025-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36909 (2025-08-06) - Declaratoria de Monumento Nacional +6\|La Gaceta 36909]] del 2025-08-06 |
 | Páginas | A. 15 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 103-A-2025, 110-2025 |
 

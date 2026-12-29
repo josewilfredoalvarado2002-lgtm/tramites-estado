@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 001-2023"
 emisor: "Secretaría de Estado en el Despacho de Infraestructura y Transporte"
 gaceta_numero: 36208
 gaceta_fecha: "2023-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36208 (2023-04-20)|La Gaceta 36208]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36208 (2023-04-20) - Reglamento Programa Caminos Productivos|La Gaceta 36208]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial No. 001-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230420-36208/download"
@@ -21,7 +21,7 @@ huella: "5de40000e77db880"
 | Tipo de acto | Acuerdo |
 | Número | 001-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Infraestructura y Transporte |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36208 (2023-04-20)\|La Gaceta 36208]] del 2023-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36208 (2023-04-20) - Reglamento Programa Caminos Productivos\|La Gaceta 36208]] del 2023-04-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 001-2023 |
 

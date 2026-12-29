@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 004-DGC-2024"
 emisor: "Dirección General de Cinematografía"
 gaceta_numero: 36469
 gaceta_fecha: "2024-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36469 (2024-02-24)|La Gaceta 36469]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36469 (2024-02-24) - Manual Básico de Solicitudes Administrativas +5|La Gaceta 36469]]"
 paginas: "A. 106 - 111"
 sumario: "Acuerdo Nos. 002-DGC-2024, 003-DGC2024, 004-DGC-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240224-36469/download"
@@ -21,7 +21,7 @@ huella: "2b63b5380b1ac175"
 | Tipo de acto | Acuerdo |
 | Número | 004-DGC-2024 |
 | Emisor | Dirección General de Cinematografía |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36469 (2024-02-24)\|La Gaceta 36469]] del 2024-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36469 (2024-02-24) - Manual Básico de Solicitudes Administrativas +5\|La Gaceta 36469]] del 2024-02-24 |
 | Páginas | A. 106 - 111 |
 | Según el sumario de La Gaceta | Acuerdo Nos. 002-DGC-2024, 003-DGC2024, 004-DGC-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO SETRASS No. 013-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRABAJO Y SEGURIDAD SOCIAL"
 gaceta_numero: 36161
 gaceta_fecha: "2023-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36161 (2023-02-21)|La Gaceta 36161]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36161 (2023-02-21) - Comisión de Revisión del Salario Mínimo|La Gaceta 36161]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo SETRASS No. 013-2023Acuerdo No. SETRASS 014-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230221-36161/download"
@@ -21,7 +21,7 @@ huella: "a1f956b2cb821cd0"
 | Tipo de acto | Acuerdo |
 | Número | 013-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRABAJO Y SEGURIDAD SOCIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36161 (2023-02-21)\|La Gaceta 36161]] del 2023-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36161 (2023-02-21) - Comisión de Revisión del Salario Mínimo\|La Gaceta 36161]] del 2023-02-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo SETRASS No. 013-2023Acuerdo No. SETRASS 014-2023 |
 

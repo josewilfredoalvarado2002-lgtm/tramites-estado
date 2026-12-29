@@ -6,7 +6,7 @@ titulo: "DECRETO No. 33-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 37051
 gaceta_fecha: "2026-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37051 (2026-01-23)|La Gaceta 37051]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37051 (2026-01-23) - Ley de Centros de Cuidados Infantiles +9|La Gaceta 37051]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 33-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260123-37051/download"
@@ -21,7 +21,7 @@ huella: "0e7671cea3cba03a"
 | Tipo de acto | Decreto |
 | Número | 33-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37051 (2026-01-23)\|La Gaceta 37051]] del 2026-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37051 (2026-01-23) - Ley de Centros de Cuidados Infantiles +9\|La Gaceta 37051]] del 2026-01-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 33-2025 |
 

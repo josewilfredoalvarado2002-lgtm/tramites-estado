@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 375-C-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36684
 gaceta_fecha: "2024-11-08"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36684 (2024-11-08)|La Gaceta 36684]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36684 (2024-11-08) - Nombramiento Secretario General de Salud +1|La Gaceta 36684]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 375-C-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241108-36684/download"
@@ -21,7 +21,7 @@ huella: "e549b58c87d986aa"
 | Tipo de acto | Acuerdo |
 | Número | 375-C-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36684 (2024-11-08)\|La Gaceta 36684]] del 2024-11-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36684 (2024-11-08) - Nombramiento Secretario General de Salud +1\|La Gaceta 36684]] del 2024-11-08 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 375-C-2022 |
 

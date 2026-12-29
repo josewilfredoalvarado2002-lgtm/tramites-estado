@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SG-SEDESPA-023-2025"
 emisor: "Secretaría de Estado para el Desarrollo y Seguimiento de Proyectos y Acuerdos"
 gaceta_numero: 36916
 gaceta_fecha: "2025-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36916 (2025-08-14)|La Gaceta 36916]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36916 (2025-08-14) - Ley Especial Elecciones Generales 2025 +6|La Gaceta 36916]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Nos. SG-SEDESPA-023-2025, SG-SEDESPA-062-2025, SG-SEDESPA-073-2025, SG-SEDESPA-087-2025, SG-SEDESPA-106-2025."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250814-36916/download"
@@ -21,7 +21,7 @@ huella: "d69aae6b84d097a1"
 | Tipo de acto | Acuerdo |
 | Número | SG-SEDESPA-023-2025 |
 | Emisor | Secretaría de Estado para el Desarrollo y Seguimiento de Proyectos y Acuerdos |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36916 (2025-08-14)\|La Gaceta 36916]] del 2025-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36916 (2025-08-14) - Ley Especial Elecciones Generales 2025 +6\|La Gaceta 36916]] del 2025-08-14 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SG-SEDESPA-023-2025, SG-SEDESPA-062-2025, SG-SEDESPA-073-2025, SG-SEDESPA-087-2025, SG-SEDESPA-106-2025. |
 

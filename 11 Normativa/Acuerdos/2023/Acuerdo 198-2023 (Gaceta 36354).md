@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 198-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36354
 gaceta_fecha: "2023-10-09"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36354 (2023-10-09)|La Gaceta 36354]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36354 (2023-10-09) - Nombramientos y cancelaciones (4)|La Gaceta 36354]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Nos. 198-2023,199-2023, 201-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231009-36354/download"
@@ -21,7 +21,7 @@ huella: "f15f49f98b3cfc34"
 | Tipo de acto | Acuerdo |
 | Número | 198-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36354 (2023-10-09)\|La Gaceta 36354]] del 2023-10-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36354 (2023-10-09) - Nombramientos y cancelaciones (4)\|La Gaceta 36354]] del 2023-10-09 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 198-2023,199-2023, 201-2023 |
 

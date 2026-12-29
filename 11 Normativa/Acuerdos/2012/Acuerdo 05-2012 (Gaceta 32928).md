@@ -6,7 +6,7 @@ titulo: "ACUERDO No.05/2012.- Sesión No.3429 del 30 de"
 emisor: "BANCO CENTRAL DE HONDURAS"
 gaceta_numero: 32928
 gaceta_fecha: "2012-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32928 (2012-09-19)|La Gaceta 32928]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32928 (2012-09-19) - Reglamento Inversiones de Aseguradoras +5|La Gaceta 32928]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo No. 05/2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120919-32928/download"
@@ -21,7 +21,7 @@ huella: "4c95a38f913a0283"
 | Tipo de acto | Acuerdo |
 | Número | 05/2012 |
 | Emisor | BANCO CENTRAL DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32928 (2012-09-19)\|La Gaceta 32928]] del 2012-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32928 (2012-09-19) - Reglamento Inversiones de Aseguradoras +5\|La Gaceta 32928]] del 2012-09-19 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 05/2012. |
 

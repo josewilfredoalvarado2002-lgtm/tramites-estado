@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 022-GA-2022"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 35864
 gaceta_fecha: "2022-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35864 (2022-03-04)|La Gaceta 35864]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35864 (2022-03-04) - Derogación Reglamento fondos China-Taiwán|La Gaceta 35864]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 022-GA-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220304-35864/download"
@@ -21,7 +21,7 @@ huella: "e80c9f0e54fb7e53"
 | Tipo de acto | Acuerdo |
 | Número | 022-GA-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35864 (2022-03-04)\|La Gaceta 35864]] del 2022-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35864 (2022-03-04) - Derogación Reglamento fondos China-Taiwán\|La Gaceta 35864]] del 2022-03-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 022-GA-2022 |
 

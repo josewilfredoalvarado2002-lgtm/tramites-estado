@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 134-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36486
 gaceta_fecha: "2024-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36486 (2024-03-15)|La Gaceta 36486]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36486 (2024-03-15) - Nombramiento de Gerente Administrativo +3|La Gaceta 36486]]"
 paginas: "A. 3"
 sumario: "Acuerdo No. 134-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240315-36486/download"
@@ -21,7 +21,7 @@ huella: "971a4e3f5b288c31"
 | Tipo de acto | Acuerdo |
 | Número | 134-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36486 (2024-03-15)\|La Gaceta 36486]] del 2024-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36486 (2024-03-15) - Nombramiento de Gerente Administrativo +3\|La Gaceta 36486]] del 2024-03-15 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 134-2024 |
 

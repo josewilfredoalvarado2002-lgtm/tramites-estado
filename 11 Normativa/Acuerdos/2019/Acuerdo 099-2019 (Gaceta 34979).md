@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 099-2019"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 34979
 gaceta_fecha: "2019-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34979 (2019-06-25)|La Gaceta 34979]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34979 (2019-06-25) - Derogación Acuerdo 251-A-2018 +2|La Gaceta 34979]]"
 paginas: "A. 5 - 7"
 sumario: "Acuerdos Ejecutivos Nos. 099-2019, 103-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190625-34979/download"
@@ -21,7 +21,7 @@ huella: "94cb1348b47015e9"
 | Tipo de acto | Acuerdo |
 | Número | 099-2019 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34979 (2019-06-25)\|La Gaceta 34979]] del 2019-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34979 (2019-06-25) - Derogación Acuerdo 251-A-2018 +2\|La Gaceta 34979]] del 2019-06-25 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 099-2019, 103-2019 |
 

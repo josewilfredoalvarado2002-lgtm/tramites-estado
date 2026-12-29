@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34861
 gaceta_fecha: "2019-02-02"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34861 (2019-02-02)|La Gaceta 34861]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34861 (2019-02-02) - Normativa de Recolección de Datos, SAPP +1|La Gaceta 34861]]"
 paginas: "A. 1 - 23"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190202-34861/download"
@@ -21,7 +21,7 @@ huella: "931587acc8ad072a"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34861 (2019-02-02)\|La Gaceta 34861]] del 2019-02-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34861 (2019-02-02) - Normativa de Recolección de Datos, SAPP +1\|La Gaceta 34861]] del 2019-02-02 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

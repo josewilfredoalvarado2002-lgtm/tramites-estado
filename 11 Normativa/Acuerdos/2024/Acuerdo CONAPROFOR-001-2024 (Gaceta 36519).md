@@ -6,7 +6,7 @@ titulo: "ACUERDO CONAPROFOR-001-2024"
 emisor: "COMITE NACIONAL DE PROTECCIÓN FORESTAL DE ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 36519
 gaceta_fecha: "2024-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36519 (2024-04-26)|La Gaceta 36519]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36519 (2024-04-26) - Zonas de riesgo a incendios forestales|La Gaceta 36519]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CONAPROFOR-001-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240426-36519/download"
@@ -21,7 +21,7 @@ huella: "2979eec42a9119b2"
 | Tipo de acto | Acuerdo |
 | Número | CONAPROFOR-001-2024 |
 | Emisor | COMITE NACIONAL DE PROTECCIÓN FORESTAL DE ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36519 (2024-04-26)\|La Gaceta 36519]] del 2024-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36519 (2024-04-26) - Zonas de riesgo a incendios forestales\|La Gaceta 36519]] del 2024-04-26 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CONAPROFOR-001-2024 |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Resolución No. 1950-2018"
 emisor: "SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 34892
 gaceta_fecha: "2019-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34892 (2019-03-11)|La Gaceta 34892]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34892 (2019-03-11) - Personalidad agua Las Mercedes|La Gaceta 34892]]"
 paginas: "A. 1 - 4"
 sumario: "Resolución No. 1950-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190311-34892/download"
@@ -21,7 +21,7 @@ huella: "88560583d415974d"
 | Tipo de acto | Resolución |
 | Número | 1950-2018 |
 | Emisor | SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34892 (2019-03-11)\|La Gaceta 34892]] del 2019-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34892 (2019-03-11) - Personalidad agua Las Mercedes\|La Gaceta 34892]] del 2019-03-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Resolución No. 1950-2018 |
 

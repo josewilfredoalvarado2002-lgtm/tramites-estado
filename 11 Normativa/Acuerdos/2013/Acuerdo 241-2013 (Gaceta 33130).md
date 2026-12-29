@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 241-2013"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33130
 gaceta_fecha: "2013-05-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33130 (2013-05-22)|La Gaceta 33130]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33130 (2013-05-22) - Estructura presupuestaria 2013 +2|La Gaceta 33130]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 330-2013 y 241-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130522-33130/download"
@@ -21,7 +21,7 @@ huella: "d5fddd84c5525be8"
 | Tipo de acto | Acuerdo |
 | Número | 241-2013 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33130 (2013-05-22)\|La Gaceta 33130]] del 2013-05-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33130 (2013-05-22) - Estructura presupuestaria 2013 +2\|La Gaceta 33130]] del 2013-05-22 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 330-2013 y 241-2013. |
 

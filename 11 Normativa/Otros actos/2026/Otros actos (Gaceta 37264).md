@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Reglamento del Plan de Arbitrios de la 
 emisor: "UNIVERSIDAD DE DEFENSA"
 gaceta_numero: 37264
 gaceta_fecha: "2026-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37264 (2026-10-07)|La Gaceta 37264]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37264 (2026-10-07) - Plan de Arbitrios Universidad de Defensa|La Gaceta 37264]]"
 paginas: "A. 1 - 24"
 sumario: "Reglamento del Plan de Arbitrios de la Universidad de Defensa de Honduras"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261007-37264/download"
@@ -21,7 +21,7 @@ huella: "d6e4eaea89944921"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | UNIVERSIDAD DE DEFENSA |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37264 (2026-10-07)\|La Gaceta 37264]] del 2026-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37264 (2026-10-07) - Plan de Arbitrios Universidad de Defensa\|La Gaceta 37264]] del 2026-10-07 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Reglamento del Plan de Arbitrios de la Universidad de Defensa de Honduras |
 

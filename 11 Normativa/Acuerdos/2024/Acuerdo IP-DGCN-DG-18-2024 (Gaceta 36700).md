@@ -6,7 +6,7 @@ titulo: "ACUERDO No. IP-DGCN-DG-18-2024"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 36700
 gaceta_fecha: "2024-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36700 (2024-11-27)|La Gaceta 36700]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36700 (2024-11-27) - Validación de Levantamiento Catastral +4|La Gaceta 36700]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdo No. IP-DGCN-DG-18-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241127-36700/download"
@@ -21,7 +21,7 @@ huella: "75871a0f78075826"
 | Tipo de acto | Acuerdo |
 | Número | IP-DGCN-DG-18-2024 |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36700 (2024-11-27)\|La Gaceta 36700]] del 2024-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36700 (2024-11-27) - Validación de Levantamiento Catastral +4\|La Gaceta 36700]] del 2024-11-27 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. IP-DGCN-DG-18-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1-2018"
 emisor: "Instituto Nacional Penitenciario"
 gaceta_numero: 34647
 gaceta_fecha: "2018-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34647 (2018-05-23)|La Gaceta 34647]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34647 (2018-05-23) - Reglamento de Retribución por Riesgo +2|La Gaceta 34647]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdos Nos. 1-2018, 2-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180523-34647/download"
@@ -21,7 +21,7 @@ huella: "99f781b8fff949a1"
 | Tipo de acto | Acuerdo |
 | Número | 1-2018 |
 | Emisor | Instituto Nacional Penitenciario |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34647 (2018-05-23)\|La Gaceta 34647]] del 2018-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34647 (2018-05-23) - Reglamento de Retribución por Riesgo +2\|La Gaceta 34647]] del 2018-05-23 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1-2018, 2-2018 |
 

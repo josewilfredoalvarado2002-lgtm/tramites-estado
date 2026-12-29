@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 424-2018"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34611
 gaceta_fecha: "2018-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34611 (2018-04-09)|La Gaceta 34611]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34611 (2018-04-09) - Reglamento Tribunal Partido Liberal +1|La Gaceta 34611]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 424-2018; CONSEJO CENTRAL EJECUTIVO DEL PARTIDO LIBERAL DE HONDURAS: Acuerdo No. 03-2018; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 0351"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180409-34611/download"
@@ -21,7 +21,7 @@ huella: "e3de0dd6edc05185"
 | Tipo de acto | Acuerdo |
 | Número | 424-2018 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34611 (2018-04-09)\|La Gaceta 34611]] del 2018-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34611 (2018-04-09) - Reglamento Tribunal Partido Liberal +1\|La Gaceta 34611]] del 2018-04-09 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 424-2018; CONSEJO CENTRAL EJECUTIVO DEL PARTIDO LIBERAL DE HONDURAS: Acuerdo No. 03-2018; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo No. 0351 |
 

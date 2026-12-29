@@ -6,7 +6,7 @@ titulo: "DECRETO No. 37-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34166
 gaceta_fecha: "2016-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34166 (2016-10-20)|La Gaceta 34166]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34166 (2016-10-20) - Reforma Ley de Actividad Caficultora|La Gaceta 34166]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 37-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161020-34166/download"
@@ -21,7 +21,7 @@ huella: "eb32811b969e9a60"
 | Tipo de acto | Decreto |
 | Número | 37-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34166 (2016-10-20)\|La Gaceta 34166]] del 2016-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34166 (2016-10-20) - Reforma Ley de Actividad Caficultora\|La Gaceta 34166]] del 2016-10-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 37-2016 |
 

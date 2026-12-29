@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-191-2019"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35045
 gaceta_fecha: "2019-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35045 (2019-09-10)|La Gaceta 35045]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35045 (2019-09-10) - Terminación de contratos de servicios +65|La Gaceta 35045]]"
 paginas: "A. 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190910-35045/download"
@@ -21,7 +21,7 @@ huella: "cc8efd6c35987e58"
 | Tipo de acto | Acuerdo |
 | Número | STSS-191-2019 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35045 (2019-09-10)\|La Gaceta 35045]] del 2019-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35045 (2019-09-10) - Terminación de contratos de servicios +65\|La Gaceta 35045]] del 2019-09-10 |
 | Páginas | A. 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

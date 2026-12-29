@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 021-2013"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL"
 gaceta_numero: 33136
 gaceta_fecha: "2013-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33136 (2013-05-29)|La Gaceta 33136]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33136 (2013-05-29) - Tratado Delimitación Marítima con Cuba +2|La Gaceta 33136]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Número 021-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130529-33136/download"
@@ -21,7 +21,7 @@ huella: "e60b1740b0d734ea"
 | Tipo de acto | Acuerdo |
 | Número | 021-2013 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33136 (2013-05-29)\|La Gaceta 33136]] del 2013-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33136 (2013-05-29) - Tratado Delimitación Marítima con Cuba +2\|La Gaceta 33136]] del 2013-05-29 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número 021-2013. |
 

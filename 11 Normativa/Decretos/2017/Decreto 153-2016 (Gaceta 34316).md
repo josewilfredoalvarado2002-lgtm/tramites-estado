@@ -6,7 +6,7 @@ titulo: "DECRETO No. 153-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34316
 gaceta_fecha: "2017-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34316 (2017-04-18)|La Gaceta 34316]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34316 (2017-04-18) - Pesca artesanal en Laguna de los Micos +2|La Gaceta 34316]]"
 paginas: "A. 7 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170418-34316/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Decreto |
 | Número | 153-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34316 (2017-04-18)\|La Gaceta 34316]] del 2017-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34316 (2017-04-18) - Pesca artesanal en Laguna de los Micos +2\|La Gaceta 34316]] del 2017-04-18 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

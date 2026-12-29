@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-018-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34931
 gaceta_fecha: "2019-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29)|La Gaceta 34931]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29) - Reglamento Especial de Minería Artesanal +6|La Gaceta 34931]]"
 paginas: "A. 104 - 107"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190429-34931/download"
@@ -21,7 +21,7 @@ huella: "56a48f50e143044f"
 | Tipo de acto | Decreto |
 | Número | PCM-018-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29)\|La Gaceta 34931]] del 2019-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34931 (2019-04-29) - Reglamento Especial de Minería Artesanal +6\|La Gaceta 34931]] del 2019-04-29 |
 | Páginas | A. 104 - 107 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

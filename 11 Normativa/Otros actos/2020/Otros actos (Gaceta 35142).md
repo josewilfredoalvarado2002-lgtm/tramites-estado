@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos CREE-023, 024, 025; Acuerdo n�
 emisor: "COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA - CREE"
 gaceta_numero: 35142
 gaceta_fecha: "2020-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35142 (2020-01-07)|La Gaceta 35142]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35142 (2020-01-07) - Norma Técnica de la Tasa de Regulación|La Gaceta 35142]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdos CREE-023, 024, 025; Acuerdo número: 625-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200107-35142/download"
@@ -21,7 +21,7 @@ huella: "c49743f42b72d274"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA - CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35142 (2020-01-07)\|La Gaceta 35142]] del 2020-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35142 (2020-01-07) - Norma Técnica de la Tasa de Regulación\|La Gaceta 35142]] del 2020-01-07 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdos CREE-023, 024, 025; Acuerdo número: 625-2019 |
 

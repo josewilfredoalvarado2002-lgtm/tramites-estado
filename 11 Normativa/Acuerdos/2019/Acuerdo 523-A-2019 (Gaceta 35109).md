@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 523-A-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35109
 gaceta_fecha: "2019-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35109 (2019-11-27)|La Gaceta 35109]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35109 (2019-11-27) - Reglamento Régimen Penitenciario Especial +5|La Gaceta 35109]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo número 523-A-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191127-35109/download"
@@ -21,7 +21,7 @@ huella: "6c4a023d95443e38"
 | Tipo de acto | Acuerdo |
 | Número | 523-A-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35109 (2019-11-27)\|La Gaceta 35109]] del 2019-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35109 (2019-11-27) - Reglamento Régimen Penitenciario Especial +5\|La Gaceta 35109]] del 2019-11-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo número 523-A-2019 |
 

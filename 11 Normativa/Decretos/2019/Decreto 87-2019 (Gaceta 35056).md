@@ -6,7 +6,7 @@ titulo: "DECRETO No. 87-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35056
 gaceta_fecha: "2019-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35056 (2019-09-23)|La Gaceta 35056]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35056 (2019-09-23) - Elección de Magistrados +7|La Gaceta 35056]]"
 paginas: "A. 4"
 sumario: "Decretos Nos. 84-2019, 87-2019, 88-2019, 89-2019, 90-2019, 91-2019, 92-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190923-35056/download"
@@ -21,7 +21,7 @@ huella: "5a4cdfdf3ea290fe"
 | Tipo de acto | Decreto |
 | Número | 87-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35056 (2019-09-23)\|La Gaceta 35056]] del 2019-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35056 (2019-09-23) - Elección de Magistrados +7\|La Gaceta 35056]] del 2019-09-23 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 84-2019, 87-2019, 88-2019, 89-2019, 90-2019, 91-2019, 92-2019 |
 

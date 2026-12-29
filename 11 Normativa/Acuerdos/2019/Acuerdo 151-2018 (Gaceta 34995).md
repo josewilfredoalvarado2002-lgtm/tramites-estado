@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 151-2018"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34995
 gaceta_fecha: "2019-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34995 (2019-07-13)|La Gaceta 34995]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34995 (2019-07-13) - Renovación Acuerdo 001-2015, proyectos +12|La Gaceta 34995]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos. 146-2018, 151-2018, 1622018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190713-34995/download"
@@ -21,7 +21,7 @@ huella: "29b386c2cab4e8e1"
 | Tipo de acto | Acuerdo |
 | Número | 151-2018 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34995 (2019-07-13)\|La Gaceta 34995]] del 2019-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34995 (2019-07-13) - Renovación Acuerdo 001-2015, proyectos +12\|La Gaceta 34995]] del 2019-07-13 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 146-2018, 151-2018, 1622018 |
 

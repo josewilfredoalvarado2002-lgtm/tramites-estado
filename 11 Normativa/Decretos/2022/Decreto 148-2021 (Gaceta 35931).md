@@ -6,7 +6,7 @@ titulo: "DECRETO No. 148-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35931
 gaceta_fecha: "2022-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35931 (2022-05-24)|La Gaceta 35931]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35931 (2022-05-24) - Contrato de libretas para pasaportes +1|La Gaceta 35931]]"
 paginas: "A. 4 - 84"
 sumario: "Decreto No. 148-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220524-35931/download"
@@ -21,7 +21,7 @@ huella: "00035b8a5d204297"
 | Tipo de acto | Decreto |
 | Número | 148-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35931 (2022-05-24)\|La Gaceta 35931]] del 2022-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35931 (2022-05-24) - Contrato de libretas para pasaportes +1\|La Gaceta 35931]] del 2022-05-24 |
 | Páginas | A. 4 - 84 |
 | Según el sumario de La Gaceta | Decreto No. 148-2021 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 104-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36751
 gaceta_fecha: "2025-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36751 (2025-01-28)|La Gaceta 36751]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36751 (2025-01-28) - Emergencia en el Sitio Maya de Copán +1|La Gaceta 36751]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto No. 104-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250128-36751/download"
@@ -21,7 +21,7 @@ huella: "efda9432922a1f0e"
 | Tipo de acto | Decreto |
 | Número | 104-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36751 (2025-01-28)\|La Gaceta 36751]] del 2025-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36751 (2025-01-28) - Emergencia en el Sitio Maya de Copán +1\|La Gaceta 36751]] del 2025-01-28 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 104-2024 |
 

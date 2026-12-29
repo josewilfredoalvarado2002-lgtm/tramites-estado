@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 056-2019"
 emisor: "Instituto Nacional Agrario"
 gaceta_numero: 35033
 gaceta_fecha: "2019-08-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35033 (2019-08-27)|La Gaceta 35033]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35033 (2019-08-27) - Reglamento de la Subcomisión Mosquitia +2|La Gaceta 35033]]"
 paginas: "A. 3 - 7"
 sumario: "Decreto No. 29-2019; INSTITUTO NACIONAL AGRARIO: Acuerdo Ejecutivo No. 056-2019; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo Ejecutivo No. 0350"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190827-35033/download"
@@ -21,7 +21,7 @@ huella: "00bafe5b34a1446c"
 | Tipo de acto | Acuerdo |
 | Número | 056-2019 |
 | Emisor | Instituto Nacional Agrario |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35033 (2019-08-27)\|La Gaceta 35033]] del 2019-08-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35033 (2019-08-27) - Reglamento de la Subcomisión Mosquitia +2\|La Gaceta 35033]] del 2019-08-27 |
 | Páginas | A. 3 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 29-2019; INSTITUTO NACIONAL AGRARIO: Acuerdo Ejecutivo No. 056-2019; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo Ejecutivo No. 0350 |
 

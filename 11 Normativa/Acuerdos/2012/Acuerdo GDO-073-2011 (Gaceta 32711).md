@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-073-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32711
 gaceta_fecha: "2012-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32711 (2012-01-03)|La Gaceta 32711]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32711 (2012-01-03) - Dispensas de edictos matrimoniales (7)|La Gaceta 32711]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos. GDO-073-2011, GDO-072-2011, GDO-071-2011, GDO-070-2011,GDO-064-2011, GDO-068-2011 y GDO-069-2011. (53-2011 B-12)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210103-32711/download"
@@ -21,7 +21,7 @@ huella: "1dcba4d3c5dada3e"
 | Tipo de acto | Acuerdo |
 | Número | GDO-073-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32711 (2012-01-03)\|La Gaceta 32711]] del 2012-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32711 (2012-01-03) - Dispensas de edictos matrimoniales (7)\|La Gaceta 32711]] del 2012-01-03 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos. GDO-073-2011, GDO-072-2011, GDO-071-2011, GDO-070-2011,GDO-064-2011, GDO-068-2011 y GDO-069-2011. (53-2011 B-12). |
 

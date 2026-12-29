@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 197-2021"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35824
 gaceta_fecha: "2022-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35824 (2022-01-17)|La Gaceta 35824]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35824 (2022-01-17) - Ley de Promoción de la Industria Eléctrica +3|La Gaceta 35824]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo No. 197-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220117-35824/download"
@@ -21,7 +21,7 @@ huella: "ca1cc234e75a4b9c"
 | Tipo de acto | Acuerdo |
 | Número | 197-2021 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35824 (2022-01-17)\|La Gaceta 35824]] del 2022-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35824 (2022-01-17) - Ley de Promoción de la Industria Eléctrica +3\|La Gaceta 35824]] del 2022-01-17 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 197-2021 |
 

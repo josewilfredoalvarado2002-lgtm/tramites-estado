@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDFM 18-2012"
 emisor: "Secretaría de Estado en"
 gaceta_numero: 32911
 gaceta_fecha: "2012-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29)|La Gaceta 32911]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29) - Pagos a la Comisión de Reforma a la Seguridad +3|La Gaceta 32911]]"
 paginas: "A. 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120829-32911/download"
@@ -21,7 +21,7 @@ huella: "2d4f266c349e72b6"
 | Tipo de acto | Acuerdo |
 | Número | GDFM-18-2012 |
 | Emisor | Secretaría de Estado en |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29)\|La Gaceta 32911]] del 2012-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32911 (2012-08-29) - Pagos a la Comisión de Reforma a la Seguridad +3\|La Gaceta 32911]] del 2012-08-29 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

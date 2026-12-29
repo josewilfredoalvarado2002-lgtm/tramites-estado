@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 32723
 gaceta_fecha: "2012-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32723 (2012-01-17)|La Gaceta 32723]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32723 (2012-01-17) - Salario mínimo 2012 +2|La Gaceta 32723]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210117-32722/download"
@@ -21,7 +21,7 @@ huella: "04c59b8bf8e4fc28"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32723 (2012-01-17)\|La Gaceta 32723]] del 2012-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32723 (2012-01-17) - Salario mínimo 2012 +2\|La Gaceta 32723]] del 2012-01-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

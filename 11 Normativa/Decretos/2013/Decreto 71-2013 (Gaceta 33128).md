@@ -6,7 +6,7 @@ titulo: "DECRETO No. 71-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33128
 gaceta_fecha: "2013-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33128 (2013-05-20)|La Gaceta 33128]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33128 (2013-05-20) - Amnistía de recargos municipales +9|La Gaceta 33128]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130520-33128/download"
@@ -21,7 +21,7 @@ huella: "cf22c3a9c76af3ad"
 | Tipo de acto | Decreto |
 | Número | 71-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33128 (2013-05-20)\|La Gaceta 33128]] del 2013-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33128 (2013-05-20) - Amnistía de recargos municipales +9\|La Gaceta 33128]] del 2013-05-20 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

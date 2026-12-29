@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-233-2022"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36056
 gaceta_fecha: "2022-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36056 (2022-10-20)|La Gaceta 36056]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36056 (2022-10-20) - Marco Estratégico Institucional del SAR +1|La Gaceta 36056]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo número SAR-233-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221020-36056/download"
@@ -21,7 +21,7 @@ huella: "055df1175e4ceb55"
 | Tipo de acto | Acuerdo |
 | Número | SAR-233-2022 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36056 (2022-10-20)\|La Gaceta 36056]] del 2022-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36056 (2022-10-20) - Marco Estratégico Institucional del SAR +1\|La Gaceta 36056]] del 2022-10-20 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número SAR-233-2022 |
 

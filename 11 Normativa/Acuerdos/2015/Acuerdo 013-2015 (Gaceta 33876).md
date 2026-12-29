@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 013-2015"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 33876
 gaceta_fecha: "2015-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06)|La Gaceta 33876]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06) - Clausura de la Comisión Nacional de Energía +6|La Gaceta 33876]]"
 paginas: "A. 24 - 25"
 sumario: "Acuerdo Ejecutivo No. 013-2015. A.24-25"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151106-33876/download"
@@ -21,7 +21,7 @@ huella: "ff792370fff82af3"
 | Tipo de acto | Acuerdo |
 | Número | 013-2015 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06)\|La Gaceta 33876]] del 2015-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06) - Clausura de la Comisión Nacional de Energía +6\|La Gaceta 33876]] del 2015-11-06 |
 | Páginas | A. 24 - 25 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 013-2015. A.24-25 |
 

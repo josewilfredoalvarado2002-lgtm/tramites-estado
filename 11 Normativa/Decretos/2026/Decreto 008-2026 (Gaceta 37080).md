@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 008-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37080
 gaceta_fecha: "2026-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37080 (2026-02-26)|La Gaceta 37080]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37080 (2026-02-26) - Código de Vestimenta del Congreso Nacional +1|La Gaceta 37080]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo Número PCM-008-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260226-37080/download"
@@ -21,7 +21,7 @@ huella: "0815a9361ba64098"
 | Tipo de acto | Decreto |
 | Número | 008-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37080 (2026-02-26)\|La Gaceta 37080]] del 2026-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37080 (2026-02-26) - Código de Vestimenta del Congreso Nacional +1\|La Gaceta 37080]] del 2026-02-26 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-008-2026 |
 

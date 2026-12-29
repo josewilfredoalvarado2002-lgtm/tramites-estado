@@ -6,7 +6,7 @@ titulo: "DECRETO No. 60-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33829
 gaceta_fecha: "2015-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33829 (2015-09-08)|La Gaceta 33829]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33829 (2015-09-08) - Prórroga de registro de armas +1|La Gaceta 33829]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150908-33829/download"
@@ -21,7 +21,7 @@ huella: "9382863c351ef07c"
 | Tipo de acto | Decreto |
 | Número | 60-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33829 (2015-09-08)\|La Gaceta 33829]] del 2015-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33829 (2015-09-08) - Prórroga de registro de armas +1\|La Gaceta 33829]] del 2015-09-08 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

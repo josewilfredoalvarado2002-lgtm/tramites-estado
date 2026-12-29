@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-419-2016"
 emisor: "Secretaría de Trabajo y Seguridad"
 gaceta_numero: 34279
 gaceta_fecha: "2017-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34279 (2017-03-02)|La Gaceta 34279]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34279 (2017-03-02) - Transferencia a la Procuraduría +1|La Gaceta 34279]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. STSS-419-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170302-34279/download"
@@ -21,7 +21,7 @@ huella: "b4bb577ab3f0bb40"
 | Tipo de acto | Acuerdo |
 | Número | STSS-419-2016 |
 | Emisor | Secretaría de Trabajo y Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34279 (2017-03-02)\|La Gaceta 34279]] del 2017-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34279 (2017-03-02) - Transferencia a la Procuraduría +1\|La Gaceta 34279]] del 2017-03-02 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-419-2016 |
 

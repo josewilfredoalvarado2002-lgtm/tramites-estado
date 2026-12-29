@@ -6,7 +6,7 @@ titulo: "DECRETO No. 176-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37262
 gaceta_fecha: "2026-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37262 (2026-10-05)|La Gaceta 37262]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37262 (2026-10-05) - Ley pago a gestores de Vida Mejor +3|La Gaceta 37262]]"
 paginas: "A. 1 - 6"
 sumario: "Decretos Nos. 176-2026, 178-2026,185-2026, 188-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261005-37262/download"
@@ -21,7 +21,7 @@ huella: "60eef8c21342e36b"
 | Tipo de acto | Decreto |
 | Número | 176-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37262 (2026-10-05)\|La Gaceta 37262]] del 2026-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37262 (2026-10-05) - Ley pago a gestores de Vida Mejor +3\|La Gaceta 37262]] del 2026-10-05 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decretos Nos. 176-2026, 178-2026,185-2026, 188-2026 |
 

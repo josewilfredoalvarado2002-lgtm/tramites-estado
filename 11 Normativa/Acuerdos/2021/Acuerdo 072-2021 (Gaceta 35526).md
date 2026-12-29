@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 072-2021"
 emisor: "SECRETARÍA DE SALUD"
 gaceta_numero: 35526
 gaceta_fecha: "2021-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35526 (2021-02-24)|La Gaceta 35526]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35526 (2021-02-24) - Reglamento Observación Primarias 2021 +1|La Gaceta 35526]]"
 paginas: "A. 1 - 11"
 sumario: "Acuerdo No. 072-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210224-35526/download"
@@ -21,7 +21,7 @@ huella: "b4b67c84117b00d8"
 | Tipo de acto | Acuerdo |
 | Número | 072-2021 |
 | Emisor | SECRETARÍA DE SALUD |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35526 (2021-02-24)\|La Gaceta 35526]] del 2021-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35526 (2021-02-24) - Reglamento Observación Primarias 2021 +1\|La Gaceta 35526]] del 2021-02-24 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Acuerdo No. 072-2021 |
 

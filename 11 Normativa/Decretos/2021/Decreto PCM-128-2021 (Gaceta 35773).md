@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-128-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35773
 gaceta_fecha: "2021-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35773 (2021-11-16)|La Gaceta 35773]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35773 (2021-11-16) - Bono de Solidaridad +2|La Gaceta 35773]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-128-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211116-35773/download"
@@ -21,7 +21,7 @@ huella: "4d53e915f91a8aae"
 | Tipo de acto | Decreto |
 | Número | PCM-128-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35773 (2021-11-16)\|La Gaceta 35773]] del 2021-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35773 (2021-11-16) - Bono de Solidaridad +2\|La Gaceta 35773]] del 2021-11-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-128-2021 |
 

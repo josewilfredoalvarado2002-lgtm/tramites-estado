@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE GOBERNACIÓN Y JUSTICIA"
 gaceta_numero: 33940
 gaceta_fecha: "2016-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33940 (2016-01-22)|La Gaceta 33940]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33940 (2016-01-22) - Modificación Acuerdo A-1549-15, embarcación +1|La Gaceta 33940]]"
 paginas: "A. 3 - 11"
 sumario: "Certificación No. 725-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160122-33940/download"
@@ -21,7 +21,7 @@ huella: "6d35e208a4ea6597"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE GOBERNACIÓN Y JUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33940 (2016-01-22)\|La Gaceta 33940]] del 2016-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33940 (2016-01-22) - Modificación Acuerdo A-1549-15, embarcación +1\|La Gaceta 33940]] del 2016-01-22 |
 | Páginas | A. 3 - 11 |
 | Según el sumario de La Gaceta | Certificación No. 725-2014. |
 

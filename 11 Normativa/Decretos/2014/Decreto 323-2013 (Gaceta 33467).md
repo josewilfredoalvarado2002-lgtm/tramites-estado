@@ -6,7 +6,7 @@ titulo: "DECRETO No. 323-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33467
 gaceta_fecha: "2014-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33467 (2014-07-01)|La Gaceta 33467]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33467 (2014-07-01) - Ley Protección Especial de Funcionarios +1|La Gaceta 33467]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos.: 323-2013 y 419-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140701-33467/download"
@@ -21,7 +21,7 @@ huella: "1eeab0957e9d41ef"
 | Tipo de acto | Decreto |
 | Número | 323-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33467 (2014-07-01)\|La Gaceta 33467]] del 2014-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33467 (2014-07-01) - Ley Protección Especial de Funcionarios +1\|La Gaceta 33467]] del 2014-07-01 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos.: 323-2013 y 419-2013. |
 

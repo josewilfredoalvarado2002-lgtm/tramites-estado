@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2113-SE-2014"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33608
 gaceta_fecha: "2014-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33608 (2014-12-16)|La Gaceta 33608]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33608 (2014-12-16) - Reforma Programa de Seguridad de Aviación +2|La Gaceta 33608]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdo No. 2113-SE-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141216-33608/download"
@@ -21,7 +21,7 @@ huella: "dc2294530ca6601f"
 | Tipo de acto | Acuerdo |
 | Número | 2113-SE-2014 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33608 (2014-12-16)\|La Gaceta 33608]] del 2014-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33608 (2014-12-16) - Reforma Programa de Seguridad de Aviación +2\|La Gaceta 33608]] del 2014-12-16 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 2113-SE-2014. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 026A-2013"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre “ICF”"
 gaceta_numero: 33267
 gaceta_fecha: "2013-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33267 (2013-11-01)|La Gaceta 33267]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33267 (2013-11-01) - Ley Nacional Renal +4|La Gaceta 33267]]"
 paginas: "A. 7 - 8"
 sumario: "INSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL Y DESARROLLO FORESTAL , ÁREASPROTEGIDAS Y VIDA SILVESTRE “ICF”Acuerdo Número 026A-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131101-33267/download"
@@ -21,7 +21,7 @@ huella: "1bc29dd908017399"
 | Tipo de acto | Acuerdo |
 | Número | 026A-2013 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre “ICF” |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33267 (2013-11-01)\|La Gaceta 33267]] del 2013-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33267 (2013-11-01) - Ley Nacional Renal +4\|La Gaceta 33267]] del 2013-11-01 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | INSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL Y DESARROLLO FORESTAL , ÁREASPROTEGIDAS Y VIDA SILVESTRE “ICF”Acuerdo Número 026A-2013. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NO. PCM-062-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35118
 gaceta_fecha: "2019-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07)|La Gaceta 35118]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07) - Funciones de la Secretaría de Turismo +5|La Gaceta 35118]]"
 paginas: "A. 1 - 5"
 sumario: "PODER EJECUTIVODECRETO EJECUTIVO NÚMERO PCM-062-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191207-35118/download"
@@ -21,7 +21,7 @@ huella: "72fedb0ba03183e6"
 | Tipo de acto | Decreto |
 | Número | PCM-062-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07)\|La Gaceta 35118]] del 2019-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07) - Funciones de la Secretaría de Turismo +5\|La Gaceta 35118]] del 2019-12-07 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | PODER EJECUTIVODECRETO EJECUTIVO NÚMERO PCM-062-2019 |
 

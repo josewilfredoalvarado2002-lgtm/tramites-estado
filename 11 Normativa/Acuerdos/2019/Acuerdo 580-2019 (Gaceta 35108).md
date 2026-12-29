@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 580-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35108
 gaceta_fecha: "2019-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35108 (2019-11-26)|La Gaceta 35108]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35108 (2019-11-26) - Derogación Acuerdo CID-IP-009-2019 +5|La Gaceta 35108]]"
 paginas: "A. 8"
 sumario: "Acuerdos Números: 574-2019, 579-2019, 580-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191126-35108/download"
@@ -21,7 +21,7 @@ huella: "c3bf364d15212783"
 | Tipo de acto | Acuerdo |
 | Número | 580-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35108 (2019-11-26)\|La Gaceta 35108]] del 2019-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35108 (2019-11-26) - Derogación Acuerdo CID-IP-009-2019 +5\|La Gaceta 35108]] del 2019-11-26 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdos Números: 574-2019, 579-2019, 580-2019 |
 

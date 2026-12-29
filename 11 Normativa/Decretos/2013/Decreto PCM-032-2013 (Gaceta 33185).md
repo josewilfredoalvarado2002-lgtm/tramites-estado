@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-032-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33185
 gaceta_fecha: "2013-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33185 (2013-07-25)|La Gaceta 33185]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33185 (2013-07-25) - Política de Educación Alternativa No Formal +2|La Gaceta 33185]]"
 paginas: "A. 60 - 64"
 sumario: "Decreto Ejecutivo Número PCM-031-2013.Decreto Ejecutivo Número PCM-032-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130725-33185/download"
@@ -21,7 +21,7 @@ huella: "3bcf5d05b2fa6be4"
 | Tipo de acto | Decreto |
 | Número | PCM-032-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33185 (2013-07-25)\|La Gaceta 33185]] del 2013-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33185 (2013-07-25) - Política de Educación Alternativa No Formal +2\|La Gaceta 33185]] del 2013-07-25 |
 | Páginas | A. 60 - 64 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-031-2013.Decreto Ejecutivo Número PCM-032-2013. |
 

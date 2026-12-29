@@ -6,7 +6,7 @@ titulo: "DECRETO No. 103-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35781
 gaceta_fecha: "2021-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35781 (2021-11-25)|La Gaceta 35781]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35781 (2021-11-25) - Reforma Acuerdo 181-2021, salvaguardia +1|La Gaceta 35781]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto No. 103-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211125-35781/download"
@@ -21,7 +21,7 @@ huella: "ee4ffd2c0f3ef53c"
 | Tipo de acto | Decreto |
 | Número | 103-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35781 (2021-11-25)\|La Gaceta 35781]] del 2021-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35781 (2021-11-25) - Reforma Acuerdo 181-2021, salvaguardia +1\|La Gaceta 35781]] del 2021-11-25 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 103-2021 |
 

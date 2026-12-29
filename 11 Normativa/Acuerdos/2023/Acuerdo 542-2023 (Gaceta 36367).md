@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 542-2023"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36367
 gaceta_fecha: "2023-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36367 (2023-10-26)|La Gaceta 36367]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36367 (2023-10-26) - Resolución de integración centroamericana +3|La Gaceta 36367]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo No. 542-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231026-36367/download"
@@ -21,7 +21,7 @@ huella: "79c0d129c7670191"
 | Tipo de acto | Acuerdo |
 | Número | 542-2023 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36367 (2023-10-26)\|La Gaceta 36367]] del 2023-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36367 (2023-10-26) - Resolución de integración centroamericana +3\|La Gaceta 36367]] del 2023-10-26 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 542-2023 |
 

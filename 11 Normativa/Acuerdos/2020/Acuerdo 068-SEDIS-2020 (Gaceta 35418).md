@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 068-SEDIS-2020"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 35418
 gaceta_fecha: "2020-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35418 (2020-11-03)|La Gaceta 35418]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35418 (2020-11-03) - Suspensión del Feriado Morazánico +7|La Gaceta 35418]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo Ministerial No. 068-SEDIS-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201103-35418/download"
@@ -21,7 +21,7 @@ huella: "0839933124e1dd1e"
 | Tipo de acto | Acuerdo |
 | Número | 068-SEDIS-2020 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35418 (2020-11-03)\|La Gaceta 35418]] del 2020-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35418 (2020-11-03) - Suspensión del Feriado Morazánico +7\|La Gaceta 35418]] del 2020-11-03 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 068-SEDIS-2020 |
 

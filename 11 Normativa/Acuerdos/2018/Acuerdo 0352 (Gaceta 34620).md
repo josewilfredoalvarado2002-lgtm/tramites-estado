@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0352"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34620
 gaceta_fecha: "2018-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34620 (2018-04-20)|La Gaceta 34620]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34620 (2018-04-20) - Reforma Ley del Impuesto sobre la Renta +3|La Gaceta 34620]]"
 paginas: "A. 36 - 39"
 sumario: "Decreto No. 31-2018; PODER EJECUTIVO: Decreto Ejecutivo número PCM-007-2018; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo 0352; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo No. 023-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180420-34620/download"
@@ -21,7 +21,7 @@ huella: "5c2ace69bf67772a"
 | Tipo de acto | Acuerdo |
 | Número | 0352 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34620 (2018-04-20)\|La Gaceta 34620]] del 2018-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34620 (2018-04-20) - Reforma Ley del Impuesto sobre la Renta +3\|La Gaceta 34620]] del 2018-04-20 |
 | Páginas | A. 36 - 39 |
 | Según el sumario de La Gaceta | Decreto No. 31-2018; PODER EJECUTIVO: Decreto Ejecutivo número PCM-007-2018; SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdo 0352; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo No. 023-2018 |
 

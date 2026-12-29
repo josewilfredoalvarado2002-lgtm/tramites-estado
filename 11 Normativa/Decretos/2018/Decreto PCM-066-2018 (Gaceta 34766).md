@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM- 066-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34766
 gaceta_fecha: "2018-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34766 (2018-10-11)|La Gaceta 34766]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34766 (2018-10-11) - Emergencia en siete departamentos +2|La Gaceta 34766]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-066-2018; PODER LEGISLATIVO: Decreto No. 97-2018; SECRETARÍA DESARROLLO ECONÓMICO: Acuerdo Número No. 111-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181011-34766/download"
@@ -21,7 +21,7 @@ huella: "efe7d7645b11c6b8"
 | Tipo de acto | Decreto |
 | Número | PCM-066-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34766 (2018-10-11)\|La Gaceta 34766]] del 2018-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34766 (2018-10-11) - Emergencia en siete departamentos +2\|La Gaceta 34766]] del 2018-10-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-066-2018; PODER LEGISLATIVO: Decreto No. 97-2018; SECRETARÍA DESARROLLO ECONÓMICO: Acuerdo Número No. 111-2018 |
 

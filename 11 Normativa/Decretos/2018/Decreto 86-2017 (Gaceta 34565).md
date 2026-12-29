@@ -6,7 +6,7 @@ titulo: "DECRETO No. 86-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34565
 gaceta_fecha: "2018-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34565 (2018-02-10)|La Gaceta 34565]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34565 (2018-02-10) - Festival Cultural Sihkru Tara +1|La Gaceta 34565]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 86-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180210-34565/download"
@@ -21,7 +21,7 @@ huella: "0713773f4c41083f"
 | Tipo de acto | Decreto |
 | Número | 86-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34565 (2018-02-10)\|La Gaceta 34565]] del 2018-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34565 (2018-02-10) - Festival Cultural Sihkru Tara +1\|La Gaceta 34565]] del 2018-02-10 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 86-2017 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 129-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34629
 gaceta_fecha: "2018-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34629 (2018-05-02)|La Gaceta 34629]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34629 (2018-05-02) - Amnistía Tributaria y Aduanera +3|La Gaceta 34629]]"
 paginas: "A. 4 - 15"
 sumario: "Decreto No. 5-2018, 129-2017, 114-2017, 139-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180502-34629-2/download"
@@ -21,7 +21,7 @@ huella: "ee2041caacfce525"
 | Tipo de acto | Decreto |
 | Número | 129-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34629 (2018-05-02)\|La Gaceta 34629]] del 2018-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34629 (2018-05-02) - Amnistía Tributaria y Aduanera +3\|La Gaceta 34629]] del 2018-05-02 |
 | Páginas | A. 4 - 15 |
 | Según el sumario de La Gaceta | Decreto No. 5-2018, 129-2017, 114-2017, 139-2017 |
 

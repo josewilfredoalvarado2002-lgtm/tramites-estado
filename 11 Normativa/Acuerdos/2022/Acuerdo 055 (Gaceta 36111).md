@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 055"
 emisor: "ALCALDIA MUNICIPAL DEL DISTRITO CENTRAL"
 gaceta_numero: 36111
 gaceta_fecha: "2022-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36111 (2022-12-24)|La Gaceta 36111]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36111 (2022-12-24) - Ocupación de vías públicas, AMDC +1|La Gaceta 36111]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación, Acuerdo No. 055"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221224-36111/download"
@@ -21,7 +21,7 @@ huella: "ffd398f2d55ea939"
 | Tipo de acto | Acuerdo |
 | Número | 055 |
 | Emisor | ALCALDIA MUNICIPAL DEL DISTRITO CENTRAL |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36111 (2022-12-24)\|La Gaceta 36111]] del 2022-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36111 (2022-12-24) - Ocupación de vías públicas, AMDC +1\|La Gaceta 36111]] del 2022-12-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. 055 |
 

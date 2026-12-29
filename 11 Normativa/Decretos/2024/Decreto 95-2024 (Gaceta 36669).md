@@ -6,7 +6,7 @@ titulo: "DECRETO No. 95-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36669
 gaceta_fecha: "2024-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36669 (2024-10-22)|La Gaceta 36669]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36669 (2024-10-22) - Interpretación Ley Especial Energía Eléctrica +1|La Gaceta 36669]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Nos. 95-2024, 99-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241022-36669/download"
@@ -21,7 +21,7 @@ huella: "b20a6a8348580875"
 | Tipo de acto | Decreto |
 | Número | 95-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36669 (2024-10-22)\|La Gaceta 36669]] del 2024-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36669 (2024-10-22) - Interpretación Ley Especial Energía Eléctrica +1\|La Gaceta 36669]] del 2024-10-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 95-2024, 99-2024 |
 

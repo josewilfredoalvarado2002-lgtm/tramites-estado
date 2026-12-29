@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Resoluciones Nos.: DE-PMCH-010-2015, DE
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF)"
 gaceta_numero: 33925
 gaceta_fecha: "2016-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33925 (2016-01-05)|La Gaceta 33925]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33925 (2016-01-05) - Plan de Manejo Microcuenca Río Tulián|La Gaceta 33925]]"
 paginas: "A. 1 - 8"
 sumario: "Resoluciones Nos.: DE-PMCH-010-2015, DE-PMCH-011-2015 y DE-PMCH-012-2015.; OTROS; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160105-33925/download"
@@ -21,7 +21,7 @@ huella: "cb8ab8c80fbe2c4d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33925 (2016-01-05)\|La Gaceta 33925]] del 2016-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33925 (2016-01-05) - Plan de Manejo Microcuenca Río Tulián\|La Gaceta 33925]] del 2016-01-05 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Resoluciones Nos.: DE-PMCH-010-2015, DE-PMCH-011-2015 y DE-PMCH-012-2015.; OTROS; AVANCE |
 

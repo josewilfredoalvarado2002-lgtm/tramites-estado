@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0885"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33124
 gaceta_fecha: "2013-05-15"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33124 (2013-05-15)|La Gaceta 33124]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33124 (2013-05-15) - Normas para archivos financieros +1|La Gaceta 33124]]"
 paginas: "A. 2 - 8"
 sumario: "Acuerda: Delegar en el Licenciado CARLOSHUMBERTO RAMOS FLORES,Subdirector de la Dirección General de Control de Franquicias Aduaneras de estaSecretaría de Estado, la atribución de resolver las solicitudes específicamente lasAutorizaciones de Ventas de Vehículos y las solicitudes relacionadas con ZOLITUR, en elperíodo comprendido del 12 de octubre de 2012 al 28 de Diciembre de 2012. Acuerdo Número: 0885."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130515-33124/download"
@@ -21,7 +21,7 @@ huella: "809b5b5f8c026b15"
 | Tipo de acto | Acuerdo |
 | Número | 0885 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33124 (2013-05-15)\|La Gaceta 33124]] del 2013-05-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33124 (2013-05-15) - Normas para archivos financieros +1\|La Gaceta 33124]] del 2013-05-15 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | Acuerda: Delegar en el Licenciado CARLOSHUMBERTO RAMOS FLORES,Subdirector de la Dirección General de Control de Franquicias Aduaneras de estaSecretaría de Estado, la atribución de resolver las solicitudes específicamente lasAutorizaciones de Ventas de Vehículos y las solicitudes relacionadas con ZOLITUR, en elperíodo comprendido del 12 de octubre de 2012 al 28 de Diciembre de 2012. Acuerdo Número: 0885. |
 

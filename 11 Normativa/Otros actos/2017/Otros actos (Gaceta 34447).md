@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 0012-DGAJT-C-2017; Acuerdo 
 emisor: "SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL"
 gaceta_numero: 34447
 gaceta_fecha: "2017-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34447 (2017-09-20)|La Gaceta 34447]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34447 (2017-09-20) - Supresión de visa con República Dominicana|La Gaceta 34447]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 0012-DGAJT-C-2017; Acuerdo No. 298-2017.; Decreto Ejecutivo Número PCM-058-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170920-34447/download"
@@ -21,7 +21,7 @@ huella: "de85cc1e76ae36f7"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34447 (2017-09-20)\|La Gaceta 34447]] del 2017-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34447 (2017-09-20) - Supresión de visa con República Dominicana\|La Gaceta 34447]] del 2017-09-20 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 0012-DGAJT-C-2017; Acuerdo No. 298-2017.; Decreto Ejecutivo Número PCM-058-2017. |
 

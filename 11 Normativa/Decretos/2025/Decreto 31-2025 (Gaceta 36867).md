@@ -6,7 +6,7 @@ titulo: "DECRETO No. 31-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36867
 gaceta_fecha: "2025-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36867 (2025-06-18)|La Gaceta 36867]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36867 (2025-06-18) - Reforma Ley Cultura Física y Deporte, Rugby +2|La Gaceta 36867]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos. 31-2025, 46-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250618-36867/download"
@@ -21,7 +21,7 @@ huella: "59b34d15f13bdbbf"
 | Tipo de acto | Decreto |
 | Número | 31-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36867 (2025-06-18)\|La Gaceta 36867]] del 2025-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36867 (2025-06-18) - Reforma Ley Cultura Física y Deporte, Rugby +2\|La Gaceta 36867]] del 2025-06-18 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 31-2025, 46-2025 |
 

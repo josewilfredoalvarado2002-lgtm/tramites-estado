@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-051-2010"
 emisor: "Presidencia de la República"
 gaceta_numero: 32442
 gaceta_fecha: "2011-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32442 (2011-02-14)|La Gaceta 32442]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32442 (2011-02-14) - Reglamento Ley de Proyectos de Energía +3|La Gaceta 32442]]"
 paginas: "A. 1 - 40"
 sumario: "PRESIDENCIA DE LA REPÚBLICAPCM-051-2010Decreta: Aprobar como Política de Gobierno, en todas y cada una de sus partes, la “Política Nacional de la Juventud”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110214-32442/download"
@@ -21,7 +21,7 @@ huella: "5d86ec571da1f71c"
 | Tipo de acto | Decreto |
 | Número | PCM-051-2010 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32442 (2011-02-14)\|La Gaceta 32442]] del 2011-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32442 (2011-02-14) - Reglamento Ley de Proyectos de Energía +3\|La Gaceta 32442]] del 2011-02-14 |
 | Páginas | A. 1 - 40 |
 | Según el sumario de La Gaceta | PRESIDENCIA DE LA REPÚBLICAPCM-051-2010Decreta: Aprobar como Política de Gobierno, en todas y cada una de sus partes, la “Política Nacional de la Juventud”. |
 

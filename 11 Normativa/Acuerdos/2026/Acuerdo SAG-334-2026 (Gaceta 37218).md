@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-334-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG)"
 gaceta_numero: 37218
 gaceta_fecha: "2026-08-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37218 (2026-08-12)|La Gaceta 37218]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37218 (2026-08-12) - Contingente de leche en polvo|La Gaceta 37218]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. SAG-334-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260812-37218/download"
@@ -21,7 +21,7 @@ huella: "f3e144a28192da49"
 | Tipo de acto | Acuerdo |
 | Número | SAG-334-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37218 (2026-08-12)\|La Gaceta 37218]] del 2026-08-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37218 (2026-08-12) - Contingente de leche en polvo\|La Gaceta 37218]] del 2026-08-12 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-334-2026 |
 

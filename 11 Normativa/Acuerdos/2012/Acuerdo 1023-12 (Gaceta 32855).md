@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1023-12"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32855
 gaceta_fecha: "2012-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32855 (2012-06-25)|La Gaceta 32855]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32855 (2012-06-25) - Reforma Manual Fitocuarentenario +2|La Gaceta 32855]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 1023-12"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120625-32855/download"
@@ -21,7 +21,7 @@ huella: "d5fa5029c14058f6"
 | Tipo de acto | Acuerdo |
 | Número | 1023-12 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32855 (2012-06-25)\|La Gaceta 32855]] del 2012-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32855 (2012-06-25) - Reforma Manual Fitocuarentenario +2\|La Gaceta 32855]] del 2012-06-25 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 1023-12 |
 

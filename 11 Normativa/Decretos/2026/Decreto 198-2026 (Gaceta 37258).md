@@ -6,7 +6,7 @@ titulo: "DECRETO 198-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37258
 gaceta_fecha: "2026-09-29"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37258 (2026-09-29)|La Gaceta 37258]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37258 (2026-09-29) - Ley de Justicia Energética|La Gaceta 37258]]"
 paginas: "A. 1 - 88"
 sumario: "Decreto 198-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260929-37258/download"
@@ -21,7 +21,7 @@ huella: "5199abd732d639a3"
 | Tipo de acto | Decreto |
 | Número | 198-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37258 (2026-09-29)\|La Gaceta 37258]] del 2026-09-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37258 (2026-09-29) - Ley de Justicia Energética\|La Gaceta 37258]] del 2026-09-29 |
 | Páginas | A. 1 - 88 |
 | Según el sumario de La Gaceta | Decreto 198-2026 |
 

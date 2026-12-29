@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 045-2022"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF"
 gaceta_numero: 36280
 gaceta_fecha: "2023-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36280 (2023-07-13)|La Gaceta 36280]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36280 (2023-07-13) - Delegaciones (2)|La Gaceta 36280]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 043-2022, 045-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230713-36280/download"
@@ -21,7 +21,7 @@ huella: "904bbd5133a49b61"
 | Tipo de acto | Acuerdo |
 | Número | 045-2022 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36280 (2023-07-13)\|La Gaceta 36280]] del 2023-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36280 (2023-07-13) - Delegaciones (2)\|La Gaceta 36280]] del 2023-07-13 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 043-2022, 045-2022 |
 

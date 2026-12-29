@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 036-2026"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 37134
 gaceta_fecha: "2026-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37134 (2026-05-06)|La Gaceta 37134]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37134 (2026-05-06) - Reglamento Técnico de Cemento Hidráulico +7|La Gaceta 37134]]"
 paginas: "A. 16 - 17"
 sumario: "Acuerdos Ministeriales Nos. 027-2026, 036-2026, 037-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260506-37134/download"
@@ -21,7 +21,7 @@ huella: "05503d4c23fdbb0a"
 | Tipo de acto | Acuerdo |
 | Número | 036-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37134 (2026-05-06)\|La Gaceta 37134]] del 2026-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37134 (2026-05-06) - Reglamento Técnico de Cemento Hidráulico +7\|La Gaceta 37134]] del 2026-05-06 |
 | Páginas | A. 16 - 17 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 027-2026, 036-2026, 037-2026 |
 

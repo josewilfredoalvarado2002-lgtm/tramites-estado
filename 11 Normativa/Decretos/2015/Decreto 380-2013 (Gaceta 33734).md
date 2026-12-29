@@ -6,7 +6,7 @@ titulo: "DECRETO No. 380-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33734
 gaceta_fecha: "2015-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33734 (2015-05-20)|La Gaceta 33734]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33734 (2015-05-20) - Contrata de aguas Río Santiago +2|La Gaceta 33734]]"
 paginas: "A. 4 - 11"
 sumario: "Decretos Nos.: 344-2013 y 380-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150520-33734/download"
@@ -21,7 +21,7 @@ huella: "cd1a03a696b13479"
 | Tipo de acto | Decreto |
 | Número | 380-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33734 (2015-05-20)\|La Gaceta 33734]] del 2015-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33734 (2015-05-20) - Contrata de aguas Río Santiago +2\|La Gaceta 33734]] del 2015-05-20 |
 | Páginas | A. 4 - 11 |
 | Según el sumario de La Gaceta | Decretos Nos.: 344-2013 y 380-2013 |
 

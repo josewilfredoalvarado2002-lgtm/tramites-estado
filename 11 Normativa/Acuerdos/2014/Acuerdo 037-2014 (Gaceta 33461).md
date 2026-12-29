@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 037-2014"
 emisor: "Instituto Hondureño de Turismo"
 gaceta_numero: 33461
 gaceta_fecha: "2014-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33461 (2014-06-24)|La Gaceta 33461]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33461 (2014-06-24) - Delegaciones (3)|La Gaceta 33461]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos.: 036-2014, 037-2014 y 38-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140624-33461/download"
@@ -21,7 +21,7 @@ huella: "f7b3a4da12dc1b20"
 | Tipo de acto | Acuerdo |
 | Número | 037-2014 |
 | Emisor | Instituto Hondureño de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33461 (2014-06-24)\|La Gaceta 33461]] del 2014-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33461 (2014-06-24) - Delegaciones (3)\|La Gaceta 33461]] del 2014-06-24 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 036-2014, 037-2014 y 38-2014. |
 

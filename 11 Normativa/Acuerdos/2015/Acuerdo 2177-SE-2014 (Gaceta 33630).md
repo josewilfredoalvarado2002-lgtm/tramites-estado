@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2177-SE-2014"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33630
 gaceta_fecha: "2015-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33630 (2015-01-13)|La Gaceta 33630]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33630 (2015-01-13) - Reforma Ley Protección Especial Funcionarios +4|La Gaceta 33630]]"
 paginas: "A. 3"
 sumario: "Acuerdo No. 2177-SE-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150113-33630/download"
@@ -21,7 +21,7 @@ huella: "7ff115d9d05a6d31"
 | Tipo de acto | Acuerdo |
 | Número | 2177-SE-2014 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33630 (2015-01-13)\|La Gaceta 33630]] del 2015-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33630 (2015-01-13) - Reforma Ley Protección Especial Funcionarios +4\|La Gaceta 33630]] del 2015-01-13 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 2177-SE-2014. |
 

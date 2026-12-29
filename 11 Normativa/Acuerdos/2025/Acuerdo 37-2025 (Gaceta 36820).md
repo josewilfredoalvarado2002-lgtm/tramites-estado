@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 37-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36820
 gaceta_fecha: "2025-04-23"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36820 (2025-04-23)|La Gaceta 36820]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36820 (2025-04-23) - Protocolo sobre Gases Asfixiantes +4|La Gaceta 36820]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Nos. 37-2025, 39-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250423-36820/download"
@@ -21,7 +21,7 @@ huella: "1aae77bcb5560a53"
 | Tipo de acto | Acuerdo |
 | Número | 37-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36820 (2025-04-23)\|La Gaceta 36820]] del 2025-04-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36820 (2025-04-23) - Protocolo sobre Gases Asfixiantes +4\|La Gaceta 36820]] del 2025-04-23 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 37-2025, 39-2025 |
 

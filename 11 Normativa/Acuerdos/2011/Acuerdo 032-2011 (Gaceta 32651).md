@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 032-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32651
 gaceta_fecha: "2011-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32651 (2011-10-25)|La Gaceta 32651]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32651 (2011-10-25) - Aprobación Acuerdo Ministerial 1634 Finanzas +5|La Gaceta 32651]]"
 paginas: "A. 1 - 13"
 sumario: "PODER EJECUTIVO032-2011 Acuerda: Aprobar, para todos los efectos legales correspondientes, el Acuerdo Ejecutivo Ministerial Número 1634 de fecha veintiuno (21) de octubre de dos mil once (2011), emitido por la Secretaría de Estado en el Despacho de Finanzas."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111025-32651/download"
@@ -21,7 +21,7 @@ huella: "4161f8ed625faa50"
 | Tipo de acto | Acuerdo |
 | Número | 032-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32651 (2011-10-25)\|La Gaceta 32651]] del 2011-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32651 (2011-10-25) - Aprobación Acuerdo Ministerial 1634 Finanzas +5\|La Gaceta 32651]] del 2011-10-25 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO032-2011 Acuerda: Aprobar, para todos los efectos legales correspondientes, el Acuerdo Ejecutivo Ministerial Número 1634 de fecha veintiuno (21) de octubre de dos mil once (2011), emitido por la Secretaría de Estado en el Despacho de Finanzas. |
 

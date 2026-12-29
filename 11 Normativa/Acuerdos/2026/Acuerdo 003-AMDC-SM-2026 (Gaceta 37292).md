@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 003-AMDC-SM-2026"
 emisor: "Alcaldía Municipal del Distrito Central (AMDC)"
 gaceta_numero: 37292
 gaceta_fecha: "2026-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37292 (2026-11-11)|La Gaceta 37292]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37292 (2026-11-11) - Encargos funcionales (15)|La Gaceta 37292]]"
 paginas: "A. 16 - 17"
 sumario: "Acuerdos Nos. 001-AMDC-DM-2026, 002-AMDC-DM-2026, 003-AMDC-DM-2026, 004-AMDC-DM-2026, 005-AMDC-DM-2026, 006-AMDC-DM-2026, 012-AMDC-DM-2026, 013-AMDC-DM-2026, 001-AMDC-SM-2026, 002-AMDC-SM-2026, 003-AMDC-SM-2026, 001-AMDC-UGA-2026, 001-AMDC-GMU-2026Certificaciones de los Acuerdos Nos. 035-2026, 057-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261111-37292/download"
@@ -21,7 +21,7 @@ huella: "4e17385befd20842"
 | Tipo de acto | Acuerdo |
 | Número | 003-AMDC-SM-2026 |
 | Emisor | Alcaldía Municipal del Distrito Central (AMDC) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37292 (2026-11-11)\|La Gaceta 37292]] del 2026-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37292 (2026-11-11) - Encargos funcionales (15)\|La Gaceta 37292]] del 2026-11-11 |
 | Páginas | A. 16 - 17 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 001-AMDC-DM-2026, 002-AMDC-DM-2026, 003-AMDC-DM-2026, 004-AMDC-DM-2026, 005-AMDC-DM-2026, 006-AMDC-DM-2026, 012-AMDC-DM-2026, 013-AMDC-DM-2026, 001-AMDC-SM-2026, 002-AMDC-SM-2026, 003-AMDC-SM-2026, 001-AMDC-UGA-2026, 001-AMDC-GMU-2026Certificaciones de los Acuerdos Nos. 035-2026, 057-2026 |
 

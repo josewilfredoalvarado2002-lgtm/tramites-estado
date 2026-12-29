@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 21-2017"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34410
 gaceta_fecha: "2017-08-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34410 (2017-08-07)|La Gaceta 34410]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34410 (2017-08-07) - Préstamo BID 3878-BL-HO +18|La Gaceta 34410]]"
 paginas: "A. 82 - 83"
 sumario: "Decretos Ejecutivos números PCM-028-2017,047-2017, 048-2017, 049-2017; PODER LEGISLATIVO: Decretos Nos. 137-2015, 49-2017, 50-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos. 116-2014, 116-A-2014, 118-2014, 119-2014, 120-2014, 121-2014, 122-2014, 123-2014, 12-2016, 13-2016, 14-2016, 24-2016, 25-2016, 09-A-2017, 21-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo número 015-A-SP-2015Acuerdo número 92-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170807-34410/download"
@@ -21,7 +21,7 @@ huella: "cc231d9a8aba49a5"
 | Tipo de acto | Acuerdo |
 | Número | 21-2017 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34410 (2017-08-07)\|La Gaceta 34410]] del 2017-08-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34410 (2017-08-07) - Préstamo BID 3878-BL-HO +18\|La Gaceta 34410]] del 2017-08-07 |
 | Páginas | A. 82 - 83 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-028-2017,047-2017, 048-2017, 049-2017; PODER LEGISLATIVO: Decretos Nos. 137-2015, 49-2017, 50-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos. 116-2014, 116-A-2014, 118-2014, 119-2014, 120-2014, 121-2014, 122-2014, 123-2014, 12-2016, 13-2016, 14-2016, 24-2016, 25-2016, 09-A-2017, 21-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo número 015-A-SP-2015Acuerdo número 92-2016 |
 

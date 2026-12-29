@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 03-2016"
 emisor: "Poder Judicial"
 gaceta_numero: 34127
 gaceta_fecha: "2016-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34127 (2016-09-01)|La Gaceta 34127]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34127 (2016-09-01) - Declaración Mensual de Compras +2|La Gaceta 34127]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo - CPAT-SG-073-2016; PODER JUDICIAL: Acuerdo No. 03-2016,Acuerdo No. 003; SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160901-34127/download"
@@ -21,7 +21,7 @@ huella: "a46763208060a1d3"
 | Tipo de acto | Acuerdo |
 | Número | 03-2016 |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34127 (2016-09-01)\|La Gaceta 34127]] del 2016-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34127 (2016-09-01) - Declaración Mensual de Compras +2\|La Gaceta 34127]] del 2016-09-01 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo - CPAT-SG-073-2016; PODER JUDICIAL: Acuerdo No. 03-2016,Acuerdo No. 003; SECRETARÍA DE ESTADO EN EL DESPACHO DE SALUD |
 

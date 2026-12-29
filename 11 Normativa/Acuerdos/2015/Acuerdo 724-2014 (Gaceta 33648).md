@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 724-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33648
 gaceta_fecha: "2015-02-03"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33648 (2015-02-03)|La Gaceta 33648]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33648 (2015-02-03) - Reforma Acuerdo Ejecutivo 005-2014 +2|La Gaceta 33648]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos.: 720-2014, 724-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150203-33648/download"
@@ -21,7 +21,7 @@ huella: "6e65b0e96acf4ab9"
 | Tipo de acto | Acuerdo |
 | Número | 724-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33648 (2015-02-03)\|La Gaceta 33648]] del 2015-02-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33648 (2015-02-03) - Reforma Acuerdo Ejecutivo 005-2014 +2\|La Gaceta 33648]] del 2015-02-03 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 720-2014, 724-2014. |
 

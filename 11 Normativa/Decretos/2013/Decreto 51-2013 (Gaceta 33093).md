@@ -6,7 +6,7 @@ titulo: "DECRETO No. 51-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33093
 gaceta_fecha: "2013-04-08"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33093 (2013-04-08)|La Gaceta 33093]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33093 (2013-04-08) - Ley Especial de Juicio Político +2|La Gaceta 33093]]"
 paginas: "A. 4 - 8"
 sumario: "51-2013 Decreta: LEY ESPECIAL DE JUICIO POLÍTICO."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130408-33093/download"
@@ -21,7 +21,7 @@ huella: "d560687993289911"
 | Tipo de acto | Decreto |
 | Número | 51-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33093 (2013-04-08)\|La Gaceta 33093]] del 2013-04-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33093 (2013-04-08) - Ley Especial de Juicio Político +2\|La Gaceta 33093]] del 2013-04-08 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | 51-2013 Decreta: LEY ESPECIAL DE JUICIO POLÍTICO. |
 

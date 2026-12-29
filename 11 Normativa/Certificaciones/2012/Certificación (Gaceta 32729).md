@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 32729
 gaceta_fecha: "2012-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32729 (2012-01-24)|La Gaceta 32729]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32729 (2012-01-24) - Reforma de la Constitución, artículo 102 +1|La Gaceta 32729]]"
 paginas: "A. 4 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210124-32728/download"
@@ -21,7 +21,7 @@ huella: "156cb0d368cd354b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32729 (2012-01-24)\|La Gaceta 32729]] del 2012-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32729 (2012-01-24) - Reforma de la Constitución, artículo 102 +1\|La Gaceta 32729]] del 2012-01-24 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 387-2014"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33619
 gaceta_fecha: "2014-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33619 (2014-12-30)|La Gaceta 33619]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33619 (2014-12-30) - Reforma Ley Alianza Público-Privada +4|La Gaceta 33619]]"
 paginas: "A. 11"
 sumario: "Acuerdo No.387-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141230-33619/download"
@@ -21,7 +21,7 @@ huella: "0c22bb3e5f2e2f6b"
 | Tipo de acto | Acuerdo |
 | Número | 387-2014 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33619 (2014-12-30)\|La Gaceta 33619]] del 2014-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33619 (2014-12-30) - Reforma Ley Alianza Público-Privada +4\|La Gaceta 33619]] del 2014-12-30 |
 | Páginas | A. 11 |
 | Según el sumario de La Gaceta | Acuerdo No.387-2014 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 002-2021"
 emisor: "SECRETARÍA DE RECURSOS NATURALES Y AMBIENTE"
 gaceta_numero: 35739
 gaceta_fecha: "2021-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35739 (2021-10-06)|La Gaceta 35739]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35739 (2021-10-06) - Reglamento Ley General de Aguas|La Gaceta 35739]]"
 paginas: "A. 1 - 56"
 sumario: "Acuerdo Ejecutivo No. 002-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211006-35739/download"
@@ -21,7 +21,7 @@ huella: "41e6b19c5ff8fa72"
 | Tipo de acto | Acuerdo |
 | Número | 002-2021 |
 | Emisor | SECRETARÍA DE RECURSOS NATURALES Y AMBIENTE |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35739 (2021-10-06)\|La Gaceta 35739]] del 2021-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35739 (2021-10-06) - Reglamento Ley General de Aguas\|La Gaceta 35739]] del 2021-10-06 |
 | Páginas | A. 1 - 56 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 002-2021 |
 

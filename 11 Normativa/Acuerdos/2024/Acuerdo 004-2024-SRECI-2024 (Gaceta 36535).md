@@ -6,7 +6,7 @@ titulo: "ACUERDO SG 004-2024/SRECI-2024"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36535
 gaceta_fecha: "2024-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36535 (2024-05-16)|La Gaceta 36535]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36535 (2024-05-16) - Reforma Reglamento Servicios Consulares|La Gaceta 36535]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo SG 004-2024/SRECI-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240516-36535/download"
@@ -21,7 +21,7 @@ huella: "9d0546efac2b0b4f"
 | Tipo de acto | Acuerdo |
 | Número | 004-2024/SRECI-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36535 (2024-05-16)\|La Gaceta 36535]] del 2024-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36535 (2024-05-16) - Reforma Reglamento Servicios Consulares\|La Gaceta 36535]] del 2024-05-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo SG 004-2024/SRECI-2024 |
 

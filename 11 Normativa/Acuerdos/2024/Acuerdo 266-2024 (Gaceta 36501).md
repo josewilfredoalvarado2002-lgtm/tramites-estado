@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 266-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36501
 gaceta_fecha: "2024-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36501 (2024-04-05)|La Gaceta 36501]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36501 (2024-04-05) - Reglamento Disposiciones del Presupuesto|La Gaceta 36501]]"
 paginas: "A. 1 - 28"
 sumario: "Acuerdo Ejecutivo No. 266-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240405-36501/download"
@@ -21,7 +21,7 @@ huella: "8ea12c078ea0ea05"
 | Tipo de acto | Acuerdo |
 | Número | 266-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36501 (2024-04-05)\|La Gaceta 36501]] del 2024-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36501 (2024-04-05) - Reglamento Disposiciones del Presupuesto\|La Gaceta 36501]] del 2024-04-05 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 266-2024 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN No. 1513-2015"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33922
 gaceta_fecha: "2015-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33922 (2015-12-31)|La Gaceta 33922]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33922 (2015-12-31) - Personalidad agua Las Flores, Cortés|La Gaceta 33922]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación No. 1513-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151231-33922/download"
@@ -21,7 +21,7 @@ huella: "9a6f3707dcdd67b1"
 | Tipo de acto | Certificación |
 | Número | 1513-2015 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33922 (2015-12-31)\|La Gaceta 33922]] del 2015-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33922 (2015-12-31) - Personalidad agua Las Flores, Cortés\|La Gaceta 33922]] del 2015-12-31 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación No. 1513-2015 |
 

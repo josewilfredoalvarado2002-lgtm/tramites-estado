@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0241-ARSA-2025"
 emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 37082
 gaceta_fecha: "2026-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37082 (2026-02-28)|La Gaceta 37082]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37082 (2026-02-28) - Cuotas por Buenas Prácticas de Manufactura|La Gaceta 37082]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. 0241-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260228-37082/download"
@@ -21,7 +21,7 @@ huella: "17398e862b39f19b"
 | Tipo de acto | Acuerdo |
 | Número | 0241-ARSA-2025 |
 | Emisor | Agencia de Regulación Sanitaria (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37082 (2026-02-28)\|La Gaceta 37082]] del 2026-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37082 (2026-02-28) - Cuotas por Buenas Prácticas de Manufactura\|La Gaceta 37082]] del 2026-02-28 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 0241-ARSA-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. IHTT-00012-2025"
 emisor: "Instituto Hondureño del Transporte Terrestre"
 gaceta_numero: 36772
 gaceta_fecha: "2025-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36772 (2025-02-21)|La Gaceta 36772]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36772 (2025-02-21) - Bachillerato Virtual en Ciencias +3|La Gaceta 36772]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdos de Delegación Nos.IHTT-00012-2025, IHTT-00013-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250221-36772/download"
@@ -21,7 +21,7 @@ huella: "63829250dfe20887"
 | Tipo de acto | Acuerdo |
 | Número | IHTT-00012-2025 |
 | Emisor | Instituto Hondureño del Transporte Terrestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36772 (2025-02-21)\|La Gaceta 36772]] del 2025-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36772 (2025-02-21) - Bachillerato Virtual en Ciencias +3\|La Gaceta 36772]] del 2025-02-21 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdos de Delegación Nos.IHTT-00012-2025, IHTT-00013-2025 |
 

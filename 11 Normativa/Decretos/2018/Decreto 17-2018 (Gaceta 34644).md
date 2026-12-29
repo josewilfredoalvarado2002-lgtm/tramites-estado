@@ -6,7 +6,7 @@ titulo: "DECRETO No. 17-2018"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34644
 gaceta_fecha: "2018-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34644 (2018-05-19)|La Gaceta 34644]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34644 (2018-05-19) - Convenio contra Tráfico Ilícito Marítimo +2|La Gaceta 34644]]"
 paginas: "A. 1 - 15"
 sumario: "Decreto No. 17-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180519-34644/download"
@@ -21,7 +21,7 @@ huella: "ef793411ae11c2a6"
 | Tipo de acto | Decreto |
 | Número | 17-2018 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34644 (2018-05-19)\|La Gaceta 34644]] del 2018-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34644 (2018-05-19) - Convenio contra Tráfico Ilícito Marítimo +2\|La Gaceta 34644]] del 2018-05-19 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | Decreto No. 17-2018 |
 

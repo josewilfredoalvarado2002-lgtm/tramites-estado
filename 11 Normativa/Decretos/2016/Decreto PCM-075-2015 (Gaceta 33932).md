@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-075-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33932
 gaceta_fecha: "2016-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33932 (2016-01-13)|La Gaceta 33932]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33932 (2016-01-13) - Reforma Decreto PCM-067-2014, vivienda +5|La Gaceta 33932]]"
 paginas: "A. 22 - 27"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160113-33932/download"
@@ -21,7 +21,7 @@ huella: "fab47297fec9b38e"
 | Tipo de acto | Decreto |
 | Número | PCM-075-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33932 (2016-01-13)\|La Gaceta 33932]] del 2016-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33932 (2016-01-13) - Reforma Decreto PCM-067-2014, vivienda +5\|La Gaceta 33932]] del 2016-01-13 |
 | Páginas | A. 22 - 27 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

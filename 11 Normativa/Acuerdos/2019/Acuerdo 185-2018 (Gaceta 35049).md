@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 185-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35049
 gaceta_fecha: "2019-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35049 (2019-09-14)|La Gaceta 35049]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35049 (2019-09-14) - Contingentes de importación no utilizados +3|La Gaceta 35049]]"
 paginas: "A. 7"
 sumario: "Acuerdos Nos. 185-2018, 186-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190914-35049/download"
@@ -21,7 +21,7 @@ huella: "ec8c471c34c57bda"
 | Tipo de acto | Acuerdo |
 | Número | 185-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35049 (2019-09-14)\|La Gaceta 35049]] del 2019-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35049 (2019-09-14) - Contingentes de importación no utilizados +3\|La Gaceta 35049]] del 2019-09-14 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 185-2018, 186-2018 |
 

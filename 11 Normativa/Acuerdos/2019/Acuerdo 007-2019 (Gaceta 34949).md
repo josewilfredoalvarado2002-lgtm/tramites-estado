@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D. SENASA 007-2019"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 34949
 gaceta_fecha: "2019-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34949 (2019-05-21)|La Gaceta 34949]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34949 (2019-05-21) - Reforma Reglamento del Programa Avícola +3|La Gaceta 34949]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo C.D. SENASA 007-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190521-34949/download"
@@ -21,7 +21,7 @@ huella: "a863a429735f43ef"
 | Tipo de acto | Acuerdo |
 | Número | 007-2019 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34949 (2019-05-21)\|La Gaceta 34949]] del 2019-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34949 (2019-05-21) - Reforma Reglamento del Programa Avícola +3\|La Gaceta 34949]] del 2019-05-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo C.D. SENASA 007-2019 |
 

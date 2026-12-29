@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 286-2014"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33531
 gaceta_fecha: "2014-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33531 (2014-09-13)|La Gaceta 33531]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33531 (2014-09-13) - Proyecto de Presupuesto General 2015 +2|La Gaceta 33531]]"
 paginas: "A. 4"
 sumario: "Decreto Ejecutivo Número PCM-060-2014. A. 1-2; SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL: Acuerdo Ministerial No. 071-2014.SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 286-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140913-33531/download"
@@ -21,7 +21,7 @@ huella: "bd7d547286caf4e2"
 | Tipo de acto | Acuerdo |
 | Número | 286-2014 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33531 (2014-09-13)\|La Gaceta 33531]] del 2014-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33531 (2014-09-13) - Proyecto de Presupuesto General 2015 +2\|La Gaceta 33531]] del 2014-09-13 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-060-2014. A. 1-2; SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL: Acuerdo Ministerial No. 071-2014.SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 286-2014. |
 

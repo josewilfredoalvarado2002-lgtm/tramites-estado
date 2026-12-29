@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2024-CDU"
 emisor: "Universidad Nacional de Ciencias Forestales UNACIFOR"
 gaceta_numero: 36792
 gaceta_fecha: "2025-03-17"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36792 (2025-03-17)|La Gaceta 36792]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36792 (2025-03-17) - Reserva de información, Tratado con China +1|La Gaceta 36792]]"
 paginas: "A. 3 - 20"
 sumario: "Acuerdo No. 001-2024-CDU"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250317-36792/download"
@@ -21,7 +21,7 @@ huella: "be57d750040bc78e"
 | Tipo de acto | Acuerdo |
 | Número | 001-2024-CDU |
 | Emisor | Universidad Nacional de Ciencias Forestales UNACIFOR |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36792 (2025-03-17)\|La Gaceta 36792]] del 2025-03-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36792 (2025-03-17) - Reserva de información, Tratado con China +1\|La Gaceta 36792]] del 2025-03-17 |
 | Páginas | A. 3 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2024-CDU |
 

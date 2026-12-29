@@ -6,7 +6,7 @@ titulo: "DECRETO No. 145-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33669
 gaceta_fecha: "2015-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33669 (2015-02-27)|La Gaceta 33669]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33669 (2015-02-27) - Condecoraciones a médicos +1|La Gaceta 33669]]"
 paginas: "A. 2 - 4"
 sumario: "Decretos Nos.: 102-2014 y 145-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150227-33669/download"
@@ -21,7 +21,7 @@ huella: "0bf35c40a5f8e5f0"
 | Tipo de acto | Decreto |
 | Número | 145-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33669 (2015-02-27)\|La Gaceta 33669]] del 2015-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33669 (2015-02-27) - Condecoraciones a médicos +1\|La Gaceta 33669]] del 2015-02-27 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 102-2014 y 145-2014. |
 

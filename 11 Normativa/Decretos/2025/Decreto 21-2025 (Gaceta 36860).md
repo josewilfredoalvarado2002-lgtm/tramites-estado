@@ -6,7 +6,7 @@ titulo: "DECRETO No. 21-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36860
 gaceta_fecha: "2025-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36860 (2025-06-10)|La Gaceta 36860]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36860 (2025-06-10) - Préstamo BID 5954-SX-HO y 5955-BL-HO +1|La Gaceta 36860]]"
 paginas: "A. 137 - 156"
 sumario: "Decretos Nos. 19-2025, 21-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250610-36860/download"
@@ -21,7 +21,7 @@ huella: "08b7273a9d7beaf4"
 | Tipo de acto | Decreto |
 | Número | 21-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36860 (2025-06-10)\|La Gaceta 36860]] del 2025-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36860 (2025-06-10) - Préstamo BID 5954-SX-HO y 5955-BL-HO +1\|La Gaceta 36860]] del 2025-06-10 |
 | Páginas | A. 137 - 156 |
 | Según el sumario de La Gaceta | Decretos Nos. 19-2025, 21-2025 |
 

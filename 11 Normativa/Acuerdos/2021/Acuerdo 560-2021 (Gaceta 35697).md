@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 560-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35697
 gaceta_fecha: "2021-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35697 (2021-08-24)|La Gaceta 35697]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35697 (2021-08-24) - Compra de vehículos del CONSUCOOP +3|La Gaceta 35697]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdo Ejecutivo número 560-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210824-35697/download"
@@ -21,7 +21,7 @@ huella: "5a214bcd503f0fdb"
 | Tipo de acto | Acuerdo |
 | Número | 560-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35697 (2021-08-24)\|La Gaceta 35697]] del 2021-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35697 (2021-08-24) - Compra de vehículos del CONSUCOOP +3\|La Gaceta 35697]] del 2021-08-24 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 560-2021 |
 

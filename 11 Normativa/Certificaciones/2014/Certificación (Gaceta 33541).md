@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33541
 gaceta_fecha: "2014-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33541 (2014-09-26)|La Gaceta 33541]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33541 (2014-09-26) - Abastecimiento de medicamentos +2|La Gaceta 33541]]"
 paginas: "A. 5 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140926-33541/download"
@@ -21,7 +21,7 @@ huella: "79b230450748e00c"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33541 (2014-09-26)\|La Gaceta 33541]] del 2014-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33541 (2014-09-26) - Abastecimiento de medicamentos +2\|La Gaceta 33541]] del 2014-09-26 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

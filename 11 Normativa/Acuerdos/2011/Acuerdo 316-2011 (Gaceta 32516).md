@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 316-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32516
 gaceta_fecha: "2011-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32516 (2011-05-16)|La Gaceta 32516]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32516 (2011-05-16) - Precios de los combustibles +11|La Gaceta 32516]]"
 paginas: "A. 6"
 sumario: "Acuerdos Nos.: 016-2011, 020-2011, 021-2011, 022-2011, 024-2011, 025-2011, 026-2011, 298-2011. 315-2011, 316-2011 y 321-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110516-32516/download"
@@ -21,7 +21,7 @@ huella: "4a5a4e9cb9e871b2"
 | Tipo de acto | Acuerdo |
 | Número | 316-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32516 (2011-05-16)\|La Gaceta 32516]] del 2011-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32516 (2011-05-16) - Precios de los combustibles +11\|La Gaceta 32516]] del 2011-05-16 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 016-2011, 020-2011, 021-2011, 022-2011, 024-2011, 025-2011, 026-2011, 298-2011. 315-2011, 316-2011 y 321-2011. |
 

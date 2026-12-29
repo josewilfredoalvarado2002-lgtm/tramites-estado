@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2019"
 emisor: "FUERZA DE SEGURIDAD INTERINSTITUCIONAL NACIONAL (FUSINA)"
 gaceta_numero: 35134
 gaceta_fecha: "2019-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27)|La Gaceta 35134]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27) - Gastos de representación 2019 +4|La Gaceta 35134]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo número 001-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191227-35134/download"
@@ -21,7 +21,7 @@ huella: "c4f3c33d176d3595"
 | Tipo de acto | Acuerdo |
 | Número | 001-2019 |
 | Emisor | FUERZA DE SEGURIDAD INTERINSTITUCIONAL NACIONAL (FUSINA) |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27)\|La Gaceta 35134]] del 2019-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35134 (2019-12-27) - Gastos de representación 2019 +4\|La Gaceta 35134]] del 2019-12-27 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo número 001-2019 |
 

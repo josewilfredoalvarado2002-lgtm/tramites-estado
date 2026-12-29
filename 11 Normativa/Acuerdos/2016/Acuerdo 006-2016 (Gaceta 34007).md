@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.M. NO. 006-2016"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34007
 gaceta_fecha: "2016-04-13"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34007 (2016-04-13)|La Gaceta 34007]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34007 (2016-04-13) - Reglamento Fondo de Inversión Militares|La Gaceta 34007]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo S.D.M. No. 006-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160413-34007-2/download"
@@ -21,7 +21,7 @@ huella: "3c349c270e603466"
 | Tipo de acto | Acuerdo |
 | Número | 006-2016 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34007 (2016-04-13)\|La Gaceta 34007]] del 2016-04-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34007 (2016-04-13) - Reglamento Fondo de Inversión Militares\|La Gaceta 34007]] del 2016-04-13 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo S.D.M. No. 006-2016 |
 

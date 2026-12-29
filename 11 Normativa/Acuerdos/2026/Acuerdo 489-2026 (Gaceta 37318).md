@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL SAG No. 489-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 37318
 gaceta_fecha: "2026-12-11"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11)|La Gaceta 37318]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11) - Reforma Reglamento Valores de la ENEE +7|La Gaceta 37318]]"
 paginas: "A. 18 - 39"
 sumario: "Acuerdo Ministerial SAG No. 489-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261211-37318/download"
@@ -21,7 +21,7 @@ huella: "e8f0a351b8c58934"
 | Tipo de acto | Acuerdo |
 | Número | 489-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11)\|La Gaceta 37318]] del 2026-12-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37318 (2026-12-11) - Reforma Reglamento Valores de la ENEE +7\|La Gaceta 37318]] del 2026-12-11 |
 | Páginas | A. 18 - 39 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial SAG No. 489-2026 |
 

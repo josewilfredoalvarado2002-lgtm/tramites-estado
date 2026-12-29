@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos números 150-2017, 151-2017, 1
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34420
 gaceta_fecha: "2017-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34420 (2017-08-18)|La Gaceta 34420]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34420 (2017-08-18) - Rescisión de arrendamiento, SAG 105-2017|La Gaceta 34420]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdos números 150-2017, 151-2017, 160-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 75-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170818-34420/download"
@@ -21,7 +21,7 @@ huella: "3d759336812f51ed"
 | Tipo de acto | Acuerdo |
 | Número | 75-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34420 (2017-08-18)\|La Gaceta 34420]] del 2017-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34420 (2017-08-18) - Rescisión de arrendamiento, SAG 105-2017\|La Gaceta 34420]] del 2017-08-18 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdos números 150-2017, 151-2017, 160-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdo No. 75-2017 |
 

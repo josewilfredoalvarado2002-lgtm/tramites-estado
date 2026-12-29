@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL SEN-001-2020"
 emisor: "Secretaría de Energía"
 gaceta_numero: 35161
 gaceta_fecha: "2020-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35161 (2020-01-29)|La Gaceta 35161]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35161 (2020-01-29) - Préstamo a Municipalidad de Goascorán +1|La Gaceta 35161]]"
 paginas: "A. 1 - 31"
 sumario: "Acuerdo Ministerial SEN-001-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200129-35161/download"
@@ -21,7 +21,7 @@ huella: "80e3d0a52f76ceaf"
 | Tipo de acto | Acuerdo |
 | Número | SEN-001-2020 |
 | Emisor | Secretaría de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35161 (2020-01-29)\|La Gaceta 35161]] del 2020-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35161 (2020-01-29) - Préstamo a Municipalidad de Goascorán +1\|La Gaceta 35161]] del 2020-01-29 |
 | Páginas | A. 1 - 31 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial SEN-001-2020 |
 

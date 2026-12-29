@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 02"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32853
 gaceta_fecha: "2012-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32853 (2012-06-22)|La Gaceta 32853]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32853 (2012-06-22) - Bancos de materiales, Tegucigalpa +3|La Gaceta 32853]]"
 paginas: "A. 7"
 sumario: "Acuerdos Nos.: 02, 03 y 04"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120622-32853/download"
@@ -21,7 +21,7 @@ huella: "cb84a0d6800a4c9e"
 | Tipo de acto | Acuerdo |
 | Número | 02 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32853 (2012-06-22)\|La Gaceta 32853]] del 2012-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32853 (2012-06-22) - Bancos de materiales, Tegucigalpa +3\|La Gaceta 32853]] del 2012-06-22 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 02, 03 y 04 |
 

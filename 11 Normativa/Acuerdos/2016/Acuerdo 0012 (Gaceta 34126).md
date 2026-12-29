@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 0012 - DGAJT - C - 201"
 emisor: "SECRETARÍA DE RELACIONESEXTERIORES Y COOPERACIÓN INTERNACIONAL"
 gaceta_numero: 34126
 gaceta_fecha: "2016-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34126 (2016-08-31)|La Gaceta 34126]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34126 (2016-08-31) - Comisión Binacional con Guatemala|La Gaceta 34126]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 0012 - DGAJT - C - 201"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160831-34126/download"
@@ -21,7 +21,7 @@ huella: "d1d949806f349fd9"
 | Tipo de acto | Acuerdo |
 | Número | 0012 |
 | Emisor | SECRETARÍA DE RELACIONESEXTERIORES Y COOPERACIÓN INTERNACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34126 (2016-08-31)\|La Gaceta 34126]] del 2016-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34126 (2016-08-31) - Comisión Binacional con Guatemala\|La Gaceta 34126]] del 2016-08-31 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0012 - DGAJT - C - 201 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEDGRCNC-001-2020"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GESTION DE RIESGOS Y CONTINGENCIAS NACIONALES COPECO"
 gaceta_numero: 35155
 gaceta_fecha: "2020-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35155 (2020-01-22)|La Gaceta 35155]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35155 (2020-01-22) - Delegación en Subcomisionado de COPECO +1|La Gaceta 35155]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo número SEDGRCNC-001-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200122-35155/download"
@@ -21,7 +21,7 @@ huella: "17c908e52e4e6e5d"
 | Tipo de acto | Acuerdo |
 | Número | SEDGRCNC-001-2020 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GESTION DE RIESGOS Y CONTINGENCIAS NACIONALES COPECO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35155 (2020-01-22)\|La Gaceta 35155]] del 2020-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35155 (2020-01-22) - Delegación en Subcomisionado de COPECO +1\|La Gaceta 35155]] del 2020-01-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo número SEDGRCNC-001-2020 |
 

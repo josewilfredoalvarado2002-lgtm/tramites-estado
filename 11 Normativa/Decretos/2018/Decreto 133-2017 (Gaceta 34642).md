@@ -6,7 +6,7 @@ titulo: "DECRETO No. 133-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34642
 gaceta_fecha: "2018-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34642 (2018-05-17)|La Gaceta 34642]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34642 (2018-05-17) - Contrato de servicios portuarios|La Gaceta 34642]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 133-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180517-34642-2/download"
@@ -21,7 +21,7 @@ huella: "b565ae59d46565f9"
 | Tipo de acto | Decreto |
 | Número | 133-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34642 (2018-05-17)\|La Gaceta 34642]] del 2018-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34642 (2018-05-17) - Contrato de servicios portuarios\|La Gaceta 34642]] del 2018-05-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 133-2017 |
 

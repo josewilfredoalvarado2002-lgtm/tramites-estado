@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 55-2020"
 emisor: "SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 35436
 gaceta_fecha: "2020-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35436 (2020-11-21)|La Gaceta 35436]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35436 (2020-11-21) - Aumento de capital de Banco de Honduras +3|La Gaceta 35436]]"
 paginas: "A. 1 - 7"
 sumario: "Resolución No. 55-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201121-35436/download"
@@ -21,7 +21,7 @@ huella: "99aa84208a57919d"
 | Tipo de acto | Resolución |
 | Número | 55-2020 |
 | Emisor | SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35436 (2020-11-21)\|La Gaceta 35436]] del 2020-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35436 (2020-11-21) - Aumento de capital de Banco de Honduras +3\|La Gaceta 35436]] del 2020-11-21 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Resolución No. 55-2020 |
 

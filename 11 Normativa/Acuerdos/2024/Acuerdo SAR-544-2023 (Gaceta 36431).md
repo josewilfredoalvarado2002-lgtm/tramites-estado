@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-544-2023"
 emisor: "SERVICIO DE ADMINISTRACIÓN DE RENTAS"
 gaceta_numero: 36431
 gaceta_fecha: "2024-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36431 (2024-01-11)|La Gaceta 36431]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36431 (2024-01-11) - Plan Estratégico Institucional del SAR|La Gaceta 36431]]"
 paginas: "A. 1 - 96"
 sumario: "Acuerdo Número SAR-544-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240111-36431/download"
@@ -21,7 +21,7 @@ huella: "ae3be1a97de35814"
 | Tipo de acto | Acuerdo |
 | Número | SAR-544-2023 |
 | Emisor | SERVICIO DE ADMINISTRACIÓN DE RENTAS |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36431 (2024-01-11)\|La Gaceta 36431]] del 2024-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36431 (2024-01-11) - Plan Estratégico Institucional del SAR\|La Gaceta 36431]] del 2024-01-11 |
 | Páginas | A. 1 - 96 |
 | Según el sumario de La Gaceta | Acuerdo Número SAR-544-2023 |
 

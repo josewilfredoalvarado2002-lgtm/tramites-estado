@@ -6,7 +6,7 @@ titulo: "ACUERDO SAG-046-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 36179
 gaceta_fecha: "2023-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36179 (2023-03-14)|La Gaceta 36179]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36179 (2023-03-14) - Periodo de pesca industrial|La Gaceta 36179]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo SAG-046-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230314-36179/download"
@@ -21,7 +21,7 @@ huella: "a28b0236d9c84625"
 | Tipo de acto | Acuerdo |
 | Número | SAG-046-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36179 (2023-03-14)\|La Gaceta 36179]] del 2023-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36179 (2023-03-14) - Periodo de pesca industrial\|La Gaceta 36179]] del 2023-03-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo SAG-046-2023 |
 

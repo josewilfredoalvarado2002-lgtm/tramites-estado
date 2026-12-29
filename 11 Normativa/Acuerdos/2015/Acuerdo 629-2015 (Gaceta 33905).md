@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 629-2015"
 emisor: "SEDIS - DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 33905
 gaceta_fecha: "2015-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33905 (2015-12-10)|La Gaceta 33905]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33905 (2015-12-10) - Contrato de energía Río Negro +1|La Gaceta 33905]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo Ejecutivo No. 629-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151210-33905/download"
@@ -21,7 +21,7 @@ huella: "5f70a0a0ccd6f973"
 | Tipo de acto | Acuerdo |
 | Número | 629-2015 |
 | Emisor | SEDIS - DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33905 (2015-12-10)\|La Gaceta 33905]] del 2015-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33905 (2015-12-10) - Contrato de energía Río Negro +1\|La Gaceta 33905]] del 2015-12-10 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 629-2015. |
 

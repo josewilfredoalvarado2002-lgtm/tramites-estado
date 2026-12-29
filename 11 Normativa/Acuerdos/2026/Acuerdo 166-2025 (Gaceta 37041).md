@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 166-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37041
 gaceta_fecha: "2026-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37041 (2026-01-12)|La Gaceta 37041]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37041 (2026-01-12) - Nombramientos y cancelaciones (3)|La Gaceta 37041]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 165-2025, 166-2025, 167-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260112-37041/download"
@@ -21,7 +21,7 @@ huella: "f493c25d1ccfcfed"
 | Tipo de acto | Acuerdo |
 | Número | 166-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37041 (2026-01-12)\|La Gaceta 37041]] del 2026-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37041 (2026-01-12) - Nombramientos y cancelaciones (3)\|La Gaceta 37041]] del 2026-01-12 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 165-2025, 166-2025, 167-2025 |
 

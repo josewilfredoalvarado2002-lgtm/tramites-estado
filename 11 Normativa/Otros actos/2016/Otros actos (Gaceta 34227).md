@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34227
 gaceta_fecha: "2016-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34227 (2016-12-31)|La Gaceta 34227]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34227 (2016-12-31) - Reforma Normas Presupuestarias de la UNAH +1|La Gaceta 34227]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161231-34227/download"
@@ -21,7 +21,7 @@ huella: "813770d90a28ed5c"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34227 (2016-12-31)\|La Gaceta 34227]] del 2016-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34227 (2016-12-31) - Reforma Normas Presupuestarias de la UNAH +1\|La Gaceta 34227]] del 2016-12-31 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

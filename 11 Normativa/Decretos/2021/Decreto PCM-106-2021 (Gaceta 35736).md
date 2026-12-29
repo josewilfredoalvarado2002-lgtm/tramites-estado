@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-106-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35736
 gaceta_fecha: "2021-10-03"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35736 (2021-10-03)|La Gaceta 35736]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35736 (2021-10-03) - Reforma Decreto PCM-104-2021|La Gaceta 35736]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-106-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211003-35736/download"
@@ -21,7 +21,7 @@ huella: "a1667f1665cc3197"
 | Tipo de acto | Decreto |
 | Número | PCM-106-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35736 (2021-10-03)\|La Gaceta 35736]] del 2021-10-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35736 (2021-10-03) - Reforma Decreto PCM-104-2021\|La Gaceta 35736]] del 2021-10-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-106-2021 |
 

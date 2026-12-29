@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 040-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36487
 gaceta_fecha: "2024-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36487 (2024-03-16)|La Gaceta 36487]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36487 (2024-03-16) - Resolución de integración centroamericana +7|La Gaceta 36487]]"
 paginas: "A. 3 - 5"
 sumario: "Acuerdos Ministeriales Nos. 039-2024, 040-2024, 041-2024, 042-2024, 043-2024, 044-2024, 045-2024, 046-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240316-36487/download"
@@ -21,7 +21,7 @@ huella: "b912701eb3e63e0b"
 | Tipo de acto | Acuerdo |
 | Número | 040-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36487 (2024-03-16)\|La Gaceta 36487]] del 2024-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36487 (2024-03-16) - Resolución de integración centroamericana +7\|La Gaceta 36487]] del 2024-03-16 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 039-2024, 040-2024, 041-2024, 042-2024, 043-2024, 044-2024, 045-2024, 046-2024 |
 

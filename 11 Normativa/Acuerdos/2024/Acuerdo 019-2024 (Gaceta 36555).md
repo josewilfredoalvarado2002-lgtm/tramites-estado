@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 019-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36555
 gaceta_fecha: "2024-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36555 (2024-06-08)|La Gaceta 36555]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36555 (2024-06-08) - Plan de Manejo, Reserva Guanaja No. 3 +2|La Gaceta 36555]]"
 paginas: "A. 6 - 13"
 sumario: "Acuerdos Nos. 017-2024, 019-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240608-36555/download"
@@ -21,7 +21,7 @@ huella: "796bdc9dd5ee1194"
 | Tipo de acto | Acuerdo |
 | Número | 019-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36555 (2024-06-08)\|La Gaceta 36555]] del 2024-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36555 (2024-06-08) - Plan de Manejo, Reserva Guanaja No. 3 +2\|La Gaceta 36555]] del 2024-06-08 |
 | Páginas | A. 6 - 13 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 017-2024, 019-2024 |
 

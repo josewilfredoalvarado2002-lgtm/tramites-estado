@@ -6,7 +6,7 @@ titulo: "DECRETO No. 166-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37246
 gaceta_fecha: "2026-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37246 (2026-09-14)|La Gaceta 37246]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37246 (2026-09-14) - Reforma Ley del Retorno de Migrantes +2|La Gaceta 37246]]"
 paginas: "A. 3 - 6"
 sumario: "Decretos Nos. 166-2026, 167-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260914-37246/download"
@@ -21,7 +21,7 @@ huella: "574e981c318aa4b8"
 | Tipo de acto | Decreto |
 | Número | 166-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37246 (2026-09-14)\|La Gaceta 37246]] del 2026-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37246 (2026-09-14) - Reforma Ley del Retorno de Migrantes +2\|La Gaceta 37246]] del 2026-09-14 |
 | Páginas | A. 3 - 6 |
 | Según el sumario de La Gaceta | Decretos Nos. 166-2026, 167-2026 |
 

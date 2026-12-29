@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 108-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36903
 gaceta_fecha: "2025-07-30"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36903 (2025-07-30)|La Gaceta 36903]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36903 (2025-07-30) - Nombramientos y cancelaciones (6)|La Gaceta 36903]]"
 paginas: "A. 3"
 sumario: "Acuerdos Ejecutivos Nos. 106-2025,107-2025, 108-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250730-36903/download"
@@ -21,7 +21,7 @@ huella: "c4993e8b8c6f1208"
 | Tipo de acto | Acuerdo |
 | Número | 108-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36903 (2025-07-30)\|La Gaceta 36903]] del 2025-07-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36903 (2025-07-30) - Nombramientos y cancelaciones (6)\|La Gaceta 36903]] del 2025-07-30 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 106-2025,107-2025, 108-2025 |
 

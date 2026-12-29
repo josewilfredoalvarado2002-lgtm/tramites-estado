@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 699-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36725
 gaceta_fecha: "2024-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36725 (2024-12-27)|La Gaceta 36725]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36725 (2024-12-27) - Préstamo CAF +3|La Gaceta 36725]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Ejecutivos Números 699-2024, 700-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241227-36725/download"
@@ -21,7 +21,7 @@ huella: "403b098c76242871"
 | Tipo de acto | Acuerdo |
 | Número | 699-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36725 (2024-12-27)\|La Gaceta 36725]] del 2024-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36725 (2024-12-27) - Préstamo CAF +3\|La Gaceta 36725]] del 2024-12-27 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números 699-2024, 700-2024 |
 

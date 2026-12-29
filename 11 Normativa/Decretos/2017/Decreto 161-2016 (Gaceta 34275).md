@@ -6,7 +6,7 @@ titulo: "DECRETO No. 161-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34275
 gaceta_fecha: "2017-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34275 (2017-02-25)|La Gaceta 34275]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34275 (2017-02-25) - Préstamo BCIE 2177|La Gaceta 34275]]"
 paginas: "A. 1 - 32"
 sumario: "Decreto No. 161-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170225-34275/download"
@@ -21,7 +21,7 @@ huella: "7211597bdb6ea724"
 | Tipo de acto | Decreto |
 | Número | 161-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34275 (2017-02-25)\|La Gaceta 34275]] del 2017-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34275 (2017-02-25) - Préstamo BCIE 2177\|La Gaceta 34275]] del 2017-02-25 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Decreto No. 161-2016 |
 

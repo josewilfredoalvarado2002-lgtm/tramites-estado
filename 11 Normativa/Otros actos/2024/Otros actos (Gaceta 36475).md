@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 36475
 gaceta_fecha: "2024-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02)|La Gaceta 36475]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02) - Reglamento de Vehículos de PROASOL +4|La Gaceta 36475]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240302-36475/download"
@@ -21,7 +21,7 @@ huella: "40a9763433b6392a"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02)\|La Gaceta 36475]] del 2024-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36475 (2024-03-02) - Reglamento de Vehículos de PROASOL +4\|La Gaceta 36475]] del 2024-03-02 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

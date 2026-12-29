@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35135
 gaceta_fecha: "2019-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35135 (2019-12-28)|La Gaceta 35135]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35135 (2019-12-28) - Prórroga Interventora del Hospital Escuela +1|La Gaceta 35135]]"
 paginas: "A. 5 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191228-35135/download"
@@ -21,7 +21,7 @@ huella: "d33f1ccd715c693f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35135 (2019-12-28)\|La Gaceta 35135]] del 2019-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35135 (2019-12-28) - Prórroga Interventora del Hospital Escuela +1\|La Gaceta 35135]] del 2019-12-28 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 39-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35951
 gaceta_fecha: "2022-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35951 (2022-06-16)|La Gaceta 35951]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35951 (2022-06-16) - Reforma Ley de Protección Movimiento Scout +4|La Gaceta 35951]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 39-2022, 51-52, 52-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220616-35951/download"
@@ -21,7 +21,7 @@ huella: "e5611a52c8245d12"
 | Tipo de acto | Decreto |
 | Número | 39-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35951 (2022-06-16)\|La Gaceta 35951]] del 2022-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35951 (2022-06-16) - Reforma Ley de Protección Movimiento Scout +4\|La Gaceta 35951]] del 2022-06-16 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 39-2022, 51-52, 52-2022 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 149-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33042
 gaceta_fecha: "2013-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33042 (2013-02-04)|La Gaceta 33042]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33042 (2013-02-04) - Contrato de energía El Molo|La Gaceta 33042]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130204-33042/download"
@@ -21,7 +21,7 @@ huella: "bd2e5bd72b181076"
 | Tipo de acto | Decreto |
 | Número | 149-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33042 (2013-02-04)\|La Gaceta 33042]] del 2013-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33042 (2013-02-04) - Contrato de energía El Molo\|La Gaceta 33042]] del 2013-02-04 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

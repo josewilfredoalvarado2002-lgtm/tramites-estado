@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1156-2018"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36352
 gaceta_fecha: "2023-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36352 (2023-10-06)|La Gaceta 36352]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36352 (2023-10-06) - Personalidad jurídica agua Guistaco|La Gaceta 36352]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1156-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231006-36352/download"
@@ -21,7 +21,7 @@ huella: "dd4580d28aa1979a"
 | Tipo de acto | Resolución |
 | Número | 1156-2018 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36352 (2023-10-06)\|La Gaceta 36352]] del 2023-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36352 (2023-10-06) - Personalidad jurídica agua Guistaco\|La Gaceta 36352]] del 2023-10-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1156-2018 |
 

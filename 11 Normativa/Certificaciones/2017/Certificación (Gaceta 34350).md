@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34350
 gaceta_fecha: "2017-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34350 (2017-05-29)|La Gaceta 34350]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34350 (2017-05-29) - Sesiones del Congreso Nacional +1|La Gaceta 34350]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170529-34350-2/download"
@@ -21,7 +21,7 @@ huella: "8ddc48faa7083c62"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34350 (2017-05-29)\|La Gaceta 34350]] del 2017-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34350 (2017-05-29) - Sesiones del Congreso Nacional +1\|La Gaceta 34350]] del 2017-05-29 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-037-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33767
 gaceta_fecha: "2015-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33767 (2015-06-27)|La Gaceta 33767]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33767 (2015-06-27) - Reglamento Operaciones de Crédito Bancario +2|La Gaceta 33767]]"
 paginas: "A. 4 - 6"
 sumario: "Decretos Ejecutivos Números:PCM-036-2015 y PCM-037-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150627-33767/download"
@@ -21,7 +21,7 @@ huella: "e0c2e0af88696c64"
 | Tipo de acto | Decreto |
 | Número | PCM-037-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33767 (2015-06-27)\|La Gaceta 33767]] del 2015-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33767 (2015-06-27) - Reglamento Operaciones de Crédito Bancario +2\|La Gaceta 33767]] del 2015-06-27 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números:PCM-036-2015 y PCM-037-2015. |
 

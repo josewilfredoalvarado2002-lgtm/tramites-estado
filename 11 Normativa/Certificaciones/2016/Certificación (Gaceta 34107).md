@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34107
 gaceta_fecha: "2016-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34107 (2016-08-09)|La Gaceta 34107]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34107 (2016-08-09) - Reglamento Ley Carrera Adm. Municipal +1|La Gaceta 34107]]"
 paginas: "A. 41 - 44"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160809-34107/download"
@@ -21,7 +21,7 @@ huella: "40872da42f024c4e"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34107 (2016-08-09)\|La Gaceta 34107]] del 2016-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34107 (2016-08-09) - Reglamento Ley Carrera Adm. Municipal +1\|La Gaceta 34107]] del 2016-08-09 |
 | Páginas | A. 41 - 44 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

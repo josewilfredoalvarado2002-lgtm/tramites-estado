@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 084-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35051
 gaceta_fecha: "2019-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35051 (2019-09-17)|La Gaceta 35051]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35051 (2019-09-17) - Transferencia a Agricultura y Ganadería +5|La Gaceta 35051]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo número 084-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190917-35051/download"
@@ -21,7 +21,7 @@ huella: "27c0da61538265c2"
 | Tipo de acto | Acuerdo |
 | Número | 084-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35051 (2019-09-17)\|La Gaceta 35051]] del 2019-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35051 (2019-09-17) - Transferencia a Agricultura y Ganadería +5\|La Gaceta 35051]] del 2019-09-17 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número 084-2019 |
 

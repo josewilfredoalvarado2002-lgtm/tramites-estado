@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 041-2012"
 emisor: "TRIBUNAL SUPREMO ELECTORAL"
 gaceta_numero: 32881
 gaceta_fecha: "2012-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32881 (2012-07-25)|La Gaceta 32881]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32881 (2012-07-25) - Reglamento Desechos en Puertos +1|La Gaceta 32881]]"
 paginas: "A. 11 - 12"
 sumario: "Resolución No. 041-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120725-32881/download"
@@ -21,7 +21,7 @@ huella: "3c58bd7566d129ee"
 | Tipo de acto | Resolución |
 | Número | 041-2012 |
 | Emisor | TRIBUNAL SUPREMO ELECTORAL |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32881 (2012-07-25)\|La Gaceta 32881]] del 2012-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32881 (2012-07-25) - Reglamento Desechos en Puertos +1\|La Gaceta 32881]] del 2012-07-25 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Resolución No. 041-2012. |
 

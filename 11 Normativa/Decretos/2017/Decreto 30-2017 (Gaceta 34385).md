@@ -6,7 +6,7 @@ titulo: "DECRETO No. 30-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34385
 gaceta_fecha: "2017-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34385 (2017-07-08)|La Gaceta 34385]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34385 (2017-07-08) - Canal Universitario UTV, Canal Estatal +1|La Gaceta 34385]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 30-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA Acuerdos Ejecutivos números 028-A-SP2017, 033-2017; SECRETARÍA DE FINANZAS: Acuerdo número: 326, 341"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170708-34385/download"
@@ -21,7 +21,7 @@ huella: "728f86b06dc4ef79"
 | Tipo de acto | Decreto |
 | Número | 30-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34385 (2017-07-08)\|La Gaceta 34385]] del 2017-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34385 (2017-07-08) - Canal Universitario UTV, Canal Estatal +1\|La Gaceta 34385]] del 2017-07-08 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 30-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA Acuerdos Ejecutivos números 028-A-SP2017, 033-2017; SECRETARÍA DE FINANZAS: Acuerdo número: 326, 341 |
 

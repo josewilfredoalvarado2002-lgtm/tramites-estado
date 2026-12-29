@@ -6,7 +6,7 @@ titulo: "DECRETO No. 154-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35118
 gaceta_fecha: "2019-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07)|La Gaceta 35118]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07) - Funciones de la Secretaría de Turismo +5|La Gaceta 35118]]"
 paginas: "A. 10 - 50"
 sumario: "PODER LEGISLATIVODECRETOS NUMEROS 151-2019, 154-2019, 159-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191207-35118/download"
@@ -21,7 +21,7 @@ huella: "8af1b0c0540e7564"
 | Tipo de acto | Decreto |
 | Número | 154-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07)\|La Gaceta 35118]] del 2019-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35118 (2019-12-07) - Funciones de la Secretaría de Turismo +5\|La Gaceta 35118]] del 2019-12-07 |
 | Páginas | A. 10 - 50 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVODECRETOS NUMEROS 151-2019, 154-2019, 159-2019 |
 

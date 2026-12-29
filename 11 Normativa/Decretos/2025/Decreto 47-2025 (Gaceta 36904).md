@@ -6,7 +6,7 @@ titulo: "DECRETO No. 47-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36904
 gaceta_fecha: "2025-07-31"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36904 (2025-07-31)|La Gaceta 36904]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36904 (2025-07-31) - Informes financieros a la UFTF|La Gaceta 36904]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 47-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250731-36904/download"
@@ -21,7 +21,7 @@ huella: "2c2d18f211099b6e"
 | Tipo de acto | Decreto |
 | Número | 47-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36904 (2025-07-31)\|La Gaceta 36904]] del 2025-07-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36904 (2025-07-31) - Informes financieros a la UFTF\|La Gaceta 36904]] del 2025-07-31 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 47-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 50-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36770
 gaceta_fecha: "2025-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36770 (2025-02-19)|La Gaceta 36770]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36770 (2025-02-19) - Educación vial en nivel medio +2|La Gaceta 36770]]"
 paginas: "A. 15 - 16"
 sumario: "Decreto No. 50-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250219-36770/download"
@@ -21,7 +21,7 @@ huella: "7741759055bceffd"
 | Tipo de acto | Decreto |
 | Número | 50-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36770 (2025-02-19)\|La Gaceta 36770]] del 2025-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36770 (2025-02-19) - Educación vial en nivel medio +2\|La Gaceta 36770]] del 2025-02-19 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 50-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 306-2021"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35619
 gaceta_fecha: "2021-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35619 (2021-06-05)|La Gaceta 35619]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35619 (2021-06-05) - Gobernadores ante organismos financieros +4|La Gaceta 35619]]"
 paginas: "A. 4 - 5"
 sumario: "Acuerdos números 305-2021, 306-2021, 307-2021, 308-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210605-35619/download"
@@ -21,7 +21,7 @@ huella: "f39a76109565ae57"
 | Tipo de acto | Acuerdo |
 | Número | 306-2021 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35619 (2021-06-05)\|La Gaceta 35619]] del 2021-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35619 (2021-06-05) - Gobernadores ante organismos financieros +4\|La Gaceta 35619]] del 2021-06-05 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Acuerdos números 305-2021, 306-2021, 307-2021, 308-2021 |
 

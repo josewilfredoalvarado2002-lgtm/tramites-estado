@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33817
 gaceta_fecha: "2015-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33817 (2015-08-25)|La Gaceta 33817]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33817 (2015-08-25) - Reglamento de Juntas de Selección Docente +3|La Gaceta 33817]]"
 paginas: "A. 28 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150825-33817/download"
@@ -21,7 +21,7 @@ huella: "251c34df59410743"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33817 (2015-08-25)\|La Gaceta 33817]] del 2015-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33817 (2015-08-25) - Reglamento de Juntas de Selección Docente +3\|La Gaceta 33817]] del 2015-08-25 |
 | Páginas | A. 28 - 36 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

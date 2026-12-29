@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 006-SG-2024"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36597
 gaceta_fecha: "2024-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36597 (2024-07-27)|La Gaceta 36597]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36597 (2024-07-27) - Reforma Acuerdo 005-2024, Garantías +1|La Gaceta 36597]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 006-SG-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240727-36597/download"
@@ -21,7 +21,7 @@ huella: "b4ace279403f3070"
 | Tipo de acto | Acuerdo |
 | Número | 006-SG-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36597 (2024-07-27)\|La Gaceta 36597]] del 2024-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36597 (2024-07-27) - Reforma Acuerdo 005-2024, Garantías +1\|La Gaceta 36597]] del 2024-07-27 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 006-SG-2024 |
 

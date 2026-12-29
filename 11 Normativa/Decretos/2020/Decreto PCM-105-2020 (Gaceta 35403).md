@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-105-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35403
 gaceta_fecha: "2020-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35403 (2020-10-18)|La Gaceta 35403]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35403 (2020-10-18) - Prórroga de restricción de derechos|La Gaceta 35403]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-105-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201018-35403/download"
@@ -21,7 +21,7 @@ huella: "59d249f5c22c4918"
 | Tipo de acto | Decreto |
 | Número | PCM-105-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35403 (2020-10-18)\|La Gaceta 35403]] del 2020-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35403 (2020-10-18) - Prórroga de restricción de derechos\|La Gaceta 35403]] del 2020-10-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-105-2020 |
 

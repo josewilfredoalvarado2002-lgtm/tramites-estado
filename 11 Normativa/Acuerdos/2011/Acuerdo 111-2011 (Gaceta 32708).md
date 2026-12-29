@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 111-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32708
 gaceta_fecha: "2011-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32708 (2011-12-30)|La Gaceta 32708]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32708 (2011-12-30) - Precios de los combustibles +9|La Gaceta 32708]]"
 paginas: "A. 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111230-32708/download"
@@ -21,7 +21,7 @@ huella: "4bb90a3444f56bed"
 | Tipo de acto | Acuerdo |
 | Número | 111-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32708 (2011-12-30)\|La Gaceta 32708]] del 2011-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32708 (2011-12-30) - Precios de los combustibles +9\|La Gaceta 32708]] del 2011-12-30 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 754-2010"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33444
 gaceta_fecha: "2014-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33444 (2014-06-04)|La Gaceta 33444]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33444 (2014-06-04) - Reforma de Estatutos APROCACAHO|La Gaceta 33444]]"
 paginas: "A. 1 - 8"
 sumario: "Resolución No. 754-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140604-33444/download"
@@ -21,7 +21,7 @@ huella: "cca233177900264a"
 | Tipo de acto | Resolución |
 | Número | 754-2010 |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33444 (2014-06-04)\|La Gaceta 33444]] del 2014-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33444 (2014-06-04) - Reforma de Estatutos APROCACAHO\|La Gaceta 33444]] del 2014-06-04 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Resolución No. 754-2010. |
 

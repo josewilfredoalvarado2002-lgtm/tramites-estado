@@ -6,7 +6,7 @@ titulo: "DECRETO No. 67-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37145
 gaceta_fecha: "2026-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37145 (2026-05-19)|La Gaceta 37145]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37145 (2026-05-19) - Centro de Hemodiálisis en Santa Rosa +2|La Gaceta 37145]]"
 paginas: "A. 7 - 8"
 sumario: "Decretos Nos. 64-2026, 66-2026, 67-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260519-37145/download"
@@ -21,7 +21,7 @@ huella: "888cc6b9301fe7ee"
 | Tipo de acto | Decreto |
 | Número | 67-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37145 (2026-05-19)\|La Gaceta 37145]] del 2026-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37145 (2026-05-19) - Centro de Hemodiálisis en Santa Rosa +2\|La Gaceta 37145]] del 2026-05-19 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 64-2026, 66-2026, 67-2026 |
 

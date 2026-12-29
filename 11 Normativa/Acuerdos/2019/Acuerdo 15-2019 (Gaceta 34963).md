@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 15-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34963
 gaceta_fecha: "2019-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34963 (2019-06-06)|La Gaceta 34963]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34963 (2019-06-06) - Contratación directa de INVEST-Honduras +1|La Gaceta 34963]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 15-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190606-34963/download"
@@ -21,7 +21,7 @@ huella: "0697faaf509c2a5c"
 | Tipo de acto | Acuerdo |
 | Número | 15-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34963 (2019-06-06)\|La Gaceta 34963]] del 2019-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34963 (2019-06-06) - Contratación directa de INVEST-Honduras +1\|La Gaceta 34963]] del 2019-06-06 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 15-2019 |
 

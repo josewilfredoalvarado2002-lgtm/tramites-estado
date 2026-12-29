@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 160-E-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35116
 gaceta_fecha: "2019-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05)|La Gaceta 35116]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05) - Reforma Ley del FONAC +49|La Gaceta 35116]]"
 paginas: "A. 15"
 sumario: "Acuerdos Nos. 302-2018, 55-2019, 60-K2019, 87-B-2019, 97-B- 2019, 103-H-2019, 106-2019, 111-2019, 127-B-2019, 132-A-2019, 133-A-2019, 143-2019, 150-D-2019, 154-2019,154-A-2019, 155-2019, 160-2019, 160-A-2019,160-B-2019, 160-C-2019, 160-E-2019, 160-F2019, 160-G-2019, 160-H-2019, 160-I-2019, 160-J-2019, 160-K-2019, 160-L-2019, 160-M-2019, 160-N-2019, 161-2019, 161-A-2019, 161-B-2019, 166-2019, 167-2019, 168-2019, 190-2019, 191-2019, 204-2019, 207-2019, 211-2019, 233-2019, 233-B-2019, 236-2019, 237-2019, 238-2019,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191205-35116/download"
@@ -21,7 +21,7 @@ huella: "438813130407ec2d"
 | Tipo de acto | Acuerdo |
 | Número | 160-E-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05)\|La Gaceta 35116]] del 2019-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35116 (2019-12-05) - Reforma Ley del FONAC +49\|La Gaceta 35116]] del 2019-12-05 |
 | Páginas | A. 15 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 302-2018, 55-2019, 60-K2019, 87-B-2019, 97-B- 2019, 103-H-2019, 106-2019, 111-2019, 127-B-2019, 132-A-2019, 133-A-2019, 143-2019, 150-D-2019, 154-2019,154-A-2019, 155-2019, 160-2019, 160-A-2019,160-B-2019, 160-C-2019, 160-E-2019, 160-F2019, 160-G-2019, 160-H-2019, 160-I-2019, 160-J-2019, 160-K-2019, 160-L-2019, 160-M-2019, 160-N-2019, 161-2019, 161-A-2019, 161-B-2019, 166-2019, 167-2019, 168-2019, 190-2019, 191-2019, 204-2019, 207-2019, 211-2019, 233-2019, 233-B-2019, 236-2019, 237-2019, 238-2019, |
 

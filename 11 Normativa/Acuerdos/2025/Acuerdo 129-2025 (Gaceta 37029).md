@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 129-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 37029
 gaceta_fecha: "2025-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37029 (2025-12-27)|La Gaceta 37029]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37029 (2025-12-27) - Pesquería del caracol rosado 2026 +4|La Gaceta 37029]]"
 paginas: "A. 21 - 36"
 sumario: "Acuerdo No. 129-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251227-37029/download"
@@ -21,7 +21,7 @@ huella: "3404278e78b2e297"
 | Tipo de acto | Acuerdo |
 | Número | 129-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37029 (2025-12-27)\|La Gaceta 37029]] del 2025-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37029 (2025-12-27) - Pesquería del caracol rosado 2026 +4\|La Gaceta 37029]] del 2025-12-27 |
 | Páginas | A. 21 - 36 |
 | Según el sumario de La Gaceta | Acuerdo No. 129-2025 |
 

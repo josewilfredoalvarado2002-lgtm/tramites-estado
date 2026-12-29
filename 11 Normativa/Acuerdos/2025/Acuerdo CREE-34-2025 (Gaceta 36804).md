@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-34-2025"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36804
 gaceta_fecha: "2025-03-31"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36804 (2025-03-31)|La Gaceta 36804]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36804 (2025-03-31) - Traslado de ajustes del CND|La Gaceta 36804]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo CREE-34-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250331-36804/download"
@@ -21,7 +21,7 @@ huella: "b550fd371e0df4e1"
 | Tipo de acto | Acuerdo |
 | Número | CREE-34-2025 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36804 (2025-03-31)\|La Gaceta 36804]] del 2025-03-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36804 (2025-03-31) - Traslado de ajustes del CND\|La Gaceta 36804]] del 2025-03-31 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo CREE-34-2025 |
 

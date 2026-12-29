@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo No. PCM 24-2024"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36616
 gaceta_fecha: "2024-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36616 (2024-08-19)|La Gaceta 36616]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36616 (2024-08-19) - Prórroga de restricción de derechos|La Gaceta 36616]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto Ejecutivo No. PCM 24-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240819-36616/download"
@@ -21,7 +21,7 @@ huella: "8ffd7635a01625ce"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36616 (2024-08-19)\|La Gaceta 36616]] del 2024-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36616 (2024-08-19) - Prórroga de restricción de derechos\|La Gaceta 36616]] del 2024-08-19 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo No. PCM 24-2024 |
 

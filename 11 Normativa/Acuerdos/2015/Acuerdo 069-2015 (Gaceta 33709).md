@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 069-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33709
 gaceta_fecha: "2015-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20)|La Gaceta 33709]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20) - Reforma Ley de Mercado de Valores +5|La Gaceta 33709]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo Ejecutivo No. 069-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150420-33709/download"
@@ -21,7 +21,7 @@ huella: "71b44a89497f8144"
 | Tipo de acto | Acuerdo |
 | Número | 069-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20)\|La Gaceta 33709]] del 2015-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20) - Reforma Ley de Mercado de Valores +5\|La Gaceta 33709]] del 2015-04-20 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 069-2015. |
 

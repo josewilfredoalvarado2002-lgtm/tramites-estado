@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 037-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36746
 gaceta_fecha: "2025-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36746 (2025-01-22)|La Gaceta 36746]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36746 (2025-01-22) - Estrategia de Vida Silvestre, ENCOAVIS|La Gaceta 36746]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 037-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250122-36746/download"
@@ -21,7 +21,7 @@ huella: "84d0fe8c1eaa75e9"
 | Tipo de acto | Acuerdo |
 | Número | 037-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36746 (2025-01-22)\|La Gaceta 36746]] del 2025-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36746 (2025-01-22) - Estrategia de Vida Silvestre, ENCOAVIS\|La Gaceta 36746]] del 2025-01-22 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 037-2024 |
 

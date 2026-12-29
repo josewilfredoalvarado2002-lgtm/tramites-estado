@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-016-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34958
 gaceta_fecha: "2019-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34958 (2019-05-31)|La Gaceta 34958]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34958 (2019-05-31) - Reforma Reglamento del Poder Ejecutivo +2|La Gaceta 34958]]"
 paginas: "A. 13 - 16"
 sumario: "Decreto Ejecutivo número PCM-016-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190531-34958/download"
@@ -21,7 +21,7 @@ huella: "02b1cca1ac619fed"
 | Tipo de acto | Decreto |
 | Número | PCM-016-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34958 (2019-05-31)\|La Gaceta 34958]] del 2019-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34958 (2019-05-31) - Reforma Reglamento del Poder Ejecutivo +2\|La Gaceta 34958]] del 2019-05-31 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-016-2019 |
 

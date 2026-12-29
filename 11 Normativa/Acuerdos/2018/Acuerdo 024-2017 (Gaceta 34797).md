@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 024-2017"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34797
 gaceta_fecha: "2018-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34797 (2018-11-17)|La Gaceta 34797]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34797 (2018-11-17) - Plan Estratégico y planes de manejo +5|La Gaceta 34797]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdos Nos. 007-2016, 002-2018, 004-2018,024-2017, 034-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181117-34797/download"
@@ -21,7 +21,7 @@ huella: "7b875cf90d794f44"
 | Tipo de acto | Acuerdo |
 | Número | 024-2017 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34797 (2018-11-17)\|La Gaceta 34797]] del 2018-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34797 (2018-11-17) - Plan Estratégico y planes de manejo +5\|La Gaceta 34797]] del 2018-11-17 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 007-2016, 002-2018, 004-2018,024-2017, 034-2016 |
 

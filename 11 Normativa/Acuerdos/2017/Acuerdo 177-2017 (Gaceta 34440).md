@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 177-2017"
 emisor: "SAG-SENASA, SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA"
 gaceta_numero: 34440
 gaceta_fecha: "2017-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11)|La Gaceta 34440]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11) - Reforma Reglamento de Bonos ENEE 2013 +5|La Gaceta 34440]]"
 paginas: "A. 1 - 32"
 sumario: "Acuerdo No. 177-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170911-34440/download"
@@ -21,7 +21,7 @@ huella: "d2601966c1d0e6e0"
 | Tipo de acto | Acuerdo |
 | Número | 177-2017 |
 | Emisor | SAG-SENASA, SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11)\|La Gaceta 34440]] del 2017-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11) - Reforma Reglamento de Bonos ENEE 2013 +5\|La Gaceta 34440]] del 2017-09-11 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. 177-2017 |
 

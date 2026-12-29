@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 383-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34504
 gaceta_fecha: "2017-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34504 (2017-11-29)|La Gaceta 34504]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34504 (2017-11-29) - Contratos de riego en embalses (3)|La Gaceta 34504]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdos Nos. 383-2017, 384-2017, 385-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171029-34504/download"
@@ -21,7 +21,7 @@ huella: "76732a74426b9bb4"
 | Tipo de acto | Acuerdo |
 | Número | 383-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34504 (2017-11-29)\|La Gaceta 34504]] del 2017-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34504 (2017-11-29) - Contratos de riego en embalses (3)\|La Gaceta 34504]] del 2017-11-29 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 383-2017, 384-2017, 385-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 547-2015"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33890
 gaceta_fecha: "2015-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33890 (2015-11-22)|La Gaceta 33890]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33890 (2015-11-22) - Reglamento Unidad Contingencias Fiscales +12|La Gaceta 33890]]"
 paginas: "A. 11 - 20"
 sumario: "Acuerdo No. 547-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151122-33890/download"
@@ -21,7 +21,7 @@ huella: "cf67668289972b86"
 | Tipo de acto | Acuerdo |
 | Número | 547-2015 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33890 (2015-11-22)\|La Gaceta 33890]] del 2015-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33890 (2015-11-22) - Reglamento Unidad Contingencias Fiscales +12\|La Gaceta 33890]] del 2015-11-22 |
 | Páginas | A. 11 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 547-2015. |
 

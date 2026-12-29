@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 009-2013"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 33235
 gaceta_fecha: "2013-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33235 (2013-09-21)|La Gaceta 33235]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33235 (2013-09-21) - Reglamento de Propaganda Electoral +1|La Gaceta 33235]]"
 paginas: "A. 7 - 12"
 sumario: "009-2013 Acuerda: Aprobar el REGLAMENTO DE OBSERVACION NACIONAL E INTERNACIONAL Y ACOMPAÑAMIENTO INTERNACIONAL PARA EL PROCESO DE ELECCIONES GENERALES 2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130921-33235/download"
@@ -21,7 +21,7 @@ huella: "6d16e3d789f58415"
 | Tipo de acto | Acuerdo |
 | Número | 009-2013 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33235 (2013-09-21)\|La Gaceta 33235]] del 2013-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33235 (2013-09-21) - Reglamento de Propaganda Electoral +1\|La Gaceta 33235]] del 2013-09-21 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | 009-2013 Acuerda: Aprobar el REGLAMENTO DE OBSERVACION NACIONAL E INTERNACIONAL Y ACOMPAÑAMIENTO INTERNACIONAL PARA EL PROCESO DE ELECCIONES GENERALES 2013. |
 

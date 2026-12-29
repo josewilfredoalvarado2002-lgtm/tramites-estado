@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-064-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34756
 gaceta_fecha: "2018-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34756 (2018-09-28)|La Gaceta 34756]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34756 (2018-09-28) - Reforma Ley de Fondos de Garantía Recíproca +3|La Gaceta 34756]]"
 paginas: "A. 7 - 12"
 sumario: "Decreto Ejecutivo número PCM-064-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180928-34756/download"
@@ -21,7 +21,7 @@ huella: "a1dd679b27f94dcf"
 | Tipo de acto | Decreto |
 | Número | PCM-064-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34756 (2018-09-28)\|La Gaceta 34756]] del 2018-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34756 (2018-09-28) - Reforma Ley de Fondos de Garantía Recíproca +3\|La Gaceta 34756]] del 2018-09-28 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-064-2018 |
 

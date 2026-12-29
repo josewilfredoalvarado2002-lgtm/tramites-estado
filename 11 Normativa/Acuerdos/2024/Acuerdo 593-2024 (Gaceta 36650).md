@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 593-2024"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 36650
 gaceta_fecha: "2024-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36650 (2024-09-26)|La Gaceta 36650]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36650 (2024-09-26) - Reforma Reglamento del Presupuesto +7|La Gaceta 36650]]"
 paginas: "A. 52 - 56"
 sumario: "Acuerdo Ejecutivo No. 593-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240926-36650/download"
@@ -21,7 +21,7 @@ huella: "cc0ac90e46d312fb"
 | Tipo de acto | Acuerdo |
 | Número | 593-2024 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36650 (2024-09-26)\|La Gaceta 36650]] del 2024-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36650 (2024-09-26) - Reforma Reglamento del Presupuesto +7\|La Gaceta 36650]] del 2024-09-26 |
 | Páginas | A. 52 - 56 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 593-2024 |
 

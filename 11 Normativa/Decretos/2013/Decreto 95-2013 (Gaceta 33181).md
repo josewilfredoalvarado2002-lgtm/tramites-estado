@@ -6,7 +6,7 @@ titulo: "DECRETO No. 95-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33181
 gaceta_fecha: "2013-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33181 (2013-07-20)|La Gaceta 33181]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33181 (2013-07-20) - Ley de Alfabetización en Tecnologías +2|La Gaceta 33181]]"
 paginas: "A. 3"
 sumario: "95-2013 Decreta: Autorizar a la MUNICIPALIDAD DE CONCEPCIÓN DE MARÍA,DEPARTAMENTO DE CHOLUTECA, para que pueda suscribir un Contrato de Préstamo con el Banco de Occidente, S.A. hasta por un monto de CUATRO MILLONES DE LEMPIRAS (L.4,000.000.00).Decreto No. 137-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130720-33181/download"
@@ -21,7 +21,7 @@ huella: "901e24ba8432555e"
 | Tipo de acto | Decreto |
 | Número | 95-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33181 (2013-07-20)\|La Gaceta 33181]] del 2013-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33181 (2013-07-20) - Ley de Alfabetización en Tecnologías +2\|La Gaceta 33181]] del 2013-07-20 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | 95-2013 Decreta: Autorizar a la MUNICIPALIDAD DE CONCEPCIÓN DE MARÍA,DEPARTAMENTO DE CHOLUTECA, para que pueda suscribir un Contrato de Préstamo con el Banco de Occidente, S.A. hasta por un monto de CUATRO MILLONES DE LEMPIRAS (L.4,000.000.00).Decreto No. 137-2013 |
 

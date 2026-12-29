@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 061-2026"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 37200
 gaceta_fecha: "2026-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37200 (2026-07-22)|La Gaceta 37200]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37200 (2026-07-22) - Auxilio a hondureños retornados, INM +3|La Gaceta 37200]]"
 paginas: "A. 8 - 11"
 sumario: "Acuerdo S.D.N. No. 061-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260722-37200/download"
@@ -21,7 +21,7 @@ huella: "eb7256edb7601bdc"
 | Tipo de acto | Acuerdo |
 | Número | 061-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37200 (2026-07-22)\|La Gaceta 37200]] del 2026-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37200 (2026-07-22) - Auxilio a hondureños retornados, INM +3\|La Gaceta 37200]] del 2026-07-22 |
 | Páginas | A. 8 - 11 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 061-2026 |
 

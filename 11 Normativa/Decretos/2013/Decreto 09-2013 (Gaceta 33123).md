@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 09-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33123
 gaceta_fecha: "2013-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33123 (2013-05-14)|La Gaceta 33123]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33123 (2013-05-14) - Comisionados para revisar recurso humano +3|La Gaceta 33123]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo Número 09-2013 yPCM-020-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130514-33123/download"
@@ -21,7 +21,7 @@ huella: "0feac1152833e68f"
 | Tipo de acto | Decreto |
 | Número | 09-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33123 (2013-05-14)\|La Gaceta 33123]] del 2013-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33123 (2013-05-14) - Comisionados para revisar recurso humano +3\|La Gaceta 33123]] del 2013-05-14 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 09-2013 yPCM-020-2013. |
 

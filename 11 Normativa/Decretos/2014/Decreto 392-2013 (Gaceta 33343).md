@@ -6,7 +6,7 @@ titulo: "DECRETO No. 392-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33343
 gaceta_fecha: "2014-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31)|La Gaceta 33343]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31) - Ley Limitación de Telefonía +10|La Gaceta 33343]]"
 paginas: "A. 9"
 sumario: "Decretos Nos.: 280-2013, 282-2013, 287-2013,275-2013, 322-2013 y 392-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140131-33343/download"
@@ -21,7 +21,7 @@ huella: "55c7c569866c39a4"
 | Tipo de acto | Decreto |
 | Número | 392-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31)\|La Gaceta 33343]] del 2014-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31) - Ley Limitación de Telefonía +10\|La Gaceta 33343]] del 2014-01-31 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Decretos Nos.: 280-2013, 282-2013, 287-2013,275-2013, 322-2013 y 392-2013. |
 

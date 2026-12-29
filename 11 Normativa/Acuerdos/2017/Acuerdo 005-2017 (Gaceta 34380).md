@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO No. 005-2017"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34380
 gaceta_fecha: "2017-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34380 (2017-07-03)|La Gaceta 34380]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34380 (2017-07-03) - Ley de Alimentación Escolar +5|La Gaceta 34380]]"
 paginas: "A. 23 - 24"
 sumario: "Acuerdo No. 116-2017; PODER LEGISLATIVO: Decreto No. 125-2016; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-023-2017, 038-2017 y 044-2017; SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo Ejecutivo Número No. 005-2017; CONGRESO NACIONALFe de Errata"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170703-34380/download"
@@ -21,7 +21,7 @@ huella: "08f5596a786fd787"
 | Tipo de acto | Acuerdo |
 | Número | 005-2017 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34380 (2017-07-03)\|La Gaceta 34380]] del 2017-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34380 (2017-07-03) - Ley de Alimentación Escolar +5\|La Gaceta 34380]] del 2017-07-03 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 116-2017; PODER LEGISLATIVO: Decreto No. 125-2016; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-023-2017, 038-2017 y 044-2017; SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo Ejecutivo Número No. 005-2017; CONGRESO NACIONALFe de Errata |
 

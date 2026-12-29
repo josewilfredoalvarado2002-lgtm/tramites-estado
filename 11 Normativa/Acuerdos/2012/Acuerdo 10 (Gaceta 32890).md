@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 10"
 emisor: "Instituto de Previsión Social del Profesional del Derecho"
 gaceta_numero: 32890
 gaceta_fecha: "2012-08-04"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32890 (2012-08-04)|La Gaceta 32890]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32890 (2012-08-04) - Prestaciones Previsión Profesional Derecho +3|La Gaceta 32890]]"
 paginas: "A. 1 - 2"
 sumario: "COLEGIO DE ABOGADOS DE HONDURAS: Acuerdos Nos.: 09 y 10."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120804-32890/download"
@@ -21,7 +21,7 @@ huella: "54e3d3b5cf15e2c2"
 | Tipo de acto | Acuerdo |
 | Número | 10 |
 | Emisor | Instituto de Previsión Social del Profesional del Derecho |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32890 (2012-08-04)\|La Gaceta 32890]] del 2012-08-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32890 (2012-08-04) - Prestaciones Previsión Profesional Derecho +3\|La Gaceta 32890]] del 2012-08-04 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | COLEGIO DE ABOGADOS DE HONDURAS: Acuerdos Nos.: 09 y 10. |
 

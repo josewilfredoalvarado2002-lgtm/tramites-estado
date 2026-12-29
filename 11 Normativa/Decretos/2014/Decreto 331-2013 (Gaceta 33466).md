@@ -6,7 +6,7 @@ titulo: "DECRETO No. 331-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33466
 gaceta_fecha: "2014-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33466 (2014-06-30)|La Gaceta 33466]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33466 (2014-06-30) - Contrata de aguas Corral de Piedras +1|La Gaceta 33466]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 331-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140630-33466/download"
@@ -21,7 +21,7 @@ huella: "1ee3211899449708"
 | Tipo de acto | Decreto |
 | Número | 331-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33466 (2014-06-30)\|La Gaceta 33466]] del 2014-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33466 (2014-06-30) - Contrata de aguas Corral de Piedras +1\|La Gaceta 33466]] del 2014-06-30 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 331-2013 |
 

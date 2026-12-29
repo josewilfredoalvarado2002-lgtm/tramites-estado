@@ -6,7 +6,7 @@ titulo: "DECRETO No. 215-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32726
 gaceta_fecha: "2012-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32726 (2012-01-20)|La Gaceta 32726]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32726 (2012-01-20) - Reforma Decreto 176-2010, artículo 106 +4|La Gaceta 32726]]"
 paginas: "A. 1 - 2"
 sumario: "PODER LEGISLATIVO215-2011Decreta: Reformar el Artículo 106, numeral 3), y adicionar un párrafo final que estaráubicado inmediatamente después del numeral 4) del Decreto No.176-2010 de fechaveintinueve de septiembre de dos mil diez."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210120-32725/download"
@@ -21,7 +21,7 @@ huella: "a84b9f2c5412e102"
 | Tipo de acto | Decreto |
 | Número | 215-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32726 (2012-01-20)\|La Gaceta 32726]] del 2012-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32726 (2012-01-20) - Reforma Decreto 176-2010, artículo 106 +4\|La Gaceta 32726]] del 2012-01-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO215-2011Decreta: Reformar el Artículo 106, numeral 3), y adicionar un párrafo final que estaráubicado inmediatamente después del numeral 4) del Decreto No.176-2010 de fechaveintinueve de septiembre de dos mil diez. |
 

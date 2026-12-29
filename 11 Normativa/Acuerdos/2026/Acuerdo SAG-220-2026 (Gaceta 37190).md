@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-220-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG-DIGEPESCA)"
 gaceta_numero: 37190
 gaceta_fecha: "2026-07-10"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37190 (2026-07-10)|La Gaceta 37190]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37190 (2026-07-10) - Reglamento Certificación Normativa Laboral +3|La Gaceta 37190]]"
 paginas: "A. 42 - 54"
 sumario: "Acuerdos Nos. SAG-219-2026, SAG-220-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260710-37190/download"
@@ -21,7 +21,7 @@ huella: "81ad45f505609315"
 | Tipo de acto | Acuerdo |
 | Número | SAG-220-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG-DIGEPESCA) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37190 (2026-07-10)\|La Gaceta 37190]] del 2026-07-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37190 (2026-07-10) - Reglamento Certificación Normativa Laboral +3\|La Gaceta 37190]] del 2026-07-10 |
 | Páginas | A. 42 - 54 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-219-2026, SAG-220-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 091-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 34833
 gaceta_fecha: "2018-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34833 (2018-12-30)|La Gaceta 34833]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34833 (2018-12-30) - Reforma Decreto 97-2018, infraestructura vial +3|La Gaceta 34833]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo Ejecutivo No. 314-2018; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-088-2018; PODER LEGISLATIVO: Decreto No. 181-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo No. 091-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181230-34833/download"
@@ -21,7 +21,7 @@ huella: "16bf857422888b09"
 | Tipo de acto | Acuerdo |
 | Número | 091-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34833 (2018-12-30)\|La Gaceta 34833]] del 2018-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34833 (2018-12-30) - Reforma Decreto 97-2018, infraestructura vial +3\|La Gaceta 34833]] del 2018-12-30 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 314-2018; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-088-2018; PODER LEGISLATIVO: Decreto No. 181-2018; PRESIDENCIA DE LA REPÚBLICA: Acuerdo Ejecutivo No. 091-2018 |
 

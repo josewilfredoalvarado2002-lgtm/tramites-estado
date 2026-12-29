@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No.105-3/2016.- Sesión No.3615 del 17 de"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 33992
 gaceta_fecha: "2016-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33992 (2016-03-23)|La Gaceta 33992]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33992 (2016-03-23) - Contratación directa del Servicio Civil +20|La Gaceta 33992]]"
 paginas: "A. 14 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160323-33992/download"
@@ -21,7 +21,7 @@ huella: "03ac1613b0ea1f4b"
 | Tipo de acto | Resolución |
 | Número | 105-3/2016 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33992 (2016-03-23)\|La Gaceta 33992]] del 2016-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33992 (2016-03-23) - Contratación directa del Servicio Civil +20\|La Gaceta 33992]] del 2016-03-23 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

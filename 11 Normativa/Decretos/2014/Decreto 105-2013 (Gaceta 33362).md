@@ -6,7 +6,7 @@ titulo: "DECRETO No. 105-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33362
 gaceta_fecha: "2014-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33362 (2014-02-22)|La Gaceta 33362]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33362 (2014-02-22) - Contrato de energía 158-2012 +1|La Gaceta 33362]]"
 paginas: "A. 1 - 52"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140222-33362/download"
@@ -21,7 +21,7 @@ huella: "1061e83d3afeaf5c"
 | Tipo de acto | Decreto |
 | Número | 105-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33362 (2014-02-22)\|La Gaceta 33362]] del 2014-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33362 (2014-02-22) - Contrato de energía 158-2012 +1\|La Gaceta 33362]] del 2014-02-22 |
 | Páginas | A. 1 - 52 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

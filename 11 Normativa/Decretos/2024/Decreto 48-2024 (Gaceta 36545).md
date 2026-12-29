@@ -6,7 +6,7 @@ titulo: "DECRETO No. 48-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36545
 gaceta_fecha: "2024-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36545 (2024-05-28)|La Gaceta 36545]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36545 (2024-05-28) - Ley del Fondo de Reserva Laboral +2|La Gaceta 36545]]"
 paginas: "A. 9 - 19"
 sumario: "Decretos Nos. 47-2024, 48-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240528-36545/download"
@@ -21,7 +21,7 @@ huella: "a67a78d2642a7361"
 | Tipo de acto | Decreto |
 | Número | 48-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36545 (2024-05-28)\|La Gaceta 36545]] del 2024-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36545 (2024-05-28) - Ley del Fondo de Reserva Laboral +2\|La Gaceta 36545]] del 2024-05-28 |
 | Páginas | A. 9 - 19 |
 | Según el sumario de La Gaceta | Decretos Nos. 47-2024, 48-2024 |
 

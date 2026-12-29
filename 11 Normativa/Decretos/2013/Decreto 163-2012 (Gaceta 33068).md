@@ -6,7 +6,7 @@ titulo: "DECRETO No. 163-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33068
 gaceta_fecha: "2013-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33068 (2013-03-06)|La Gaceta 33068]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33068 (2013-03-06) - Contrato supervisión Limones-Juticalpa|La Gaceta 33068]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130306-33068/download"
@@ -21,7 +21,7 @@ huella: "2eb407a3f8ca17be"
 | Tipo de acto | Decreto |
 | Número | 163-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33068 (2013-03-06)\|La Gaceta 33068]] del 2013-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33068 (2013-03-06) - Contrato supervisión Limones-Juticalpa\|La Gaceta 33068]] del 2013-03-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 102-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33866
 gaceta_fecha: "2015-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33866 (2015-10-26)|La Gaceta 33866]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33866 (2015-10-26) - Suspensión de empleado +4|La Gaceta 33866]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 1022-A-2014,1791-D-2014, 1944-2014 y 1948-A-2014.SECRETARÍA DE DESARROLLOECONÓMICO: Acuerdo No. 102-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151026-33866/download"
@@ -21,7 +21,7 @@ huella: "367263e8fde823f1"
 | Tipo de acto | Acuerdo |
 | Número | 102-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33866 (2015-10-26)\|La Gaceta 33866]] del 2015-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33866 (2015-10-26) - Suspensión de empleado +4\|La Gaceta 33866]] del 2015-10-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1022-A-2014,1791-D-2014, 1944-2014 y 1948-A-2014.SECRETARÍA DE DESARROLLOECONÓMICO: Acuerdo No. 102-2015. |
 

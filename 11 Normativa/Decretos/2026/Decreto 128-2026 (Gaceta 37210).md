@@ -6,7 +6,7 @@ titulo: "DECRETO 128-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37210
 gaceta_fecha: "2026-08-03"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37210 (2026-08-03)|La Gaceta 37210]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37210 (2026-08-03) - Ley de Alivio Financiero al Agro|La Gaceta 37210]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto 128-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260803-37210/download"
@@ -21,7 +21,7 @@ huella: "d31a92b7d9a999d0"
 | Tipo de acto | Decreto |
 | Número | 128-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37210 (2026-08-03)\|La Gaceta 37210]] del 2026-08-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37210 (2026-08-03) - Ley de Alivio Financiero al Agro\|La Gaceta 37210]] del 2026-08-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto 128-2026 |
 

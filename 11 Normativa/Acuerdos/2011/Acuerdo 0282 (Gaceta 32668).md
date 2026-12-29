@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0282"
 emisor: "No consta en la fuente"
 gaceta_numero: 32668
 gaceta_fecha: "2011-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32668 (2011-11-14)|La Gaceta 32668]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32668 (2011-11-14) - Apoyo a contratos de energía renovable +1|La Gaceta 32668]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 0282."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111114-32668/download"
@@ -21,7 +21,7 @@ huella: "d7505b89c4851f4f"
 | Tipo de acto | Acuerdo |
 | Número | 0282 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32668 (2011-11-14)\|La Gaceta 32668]] del 2011-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32668 (2011-11-14) - Apoyo a contratos de energía renovable +1\|La Gaceta 32668]] del 2011-11-14 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 0282. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 34-2012"
 emisor: "Secretaría de Estado en"
 gaceta_numero: 32909
 gaceta_fecha: "2012-08-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32909 (2012-08-27)|La Gaceta 32909]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32909 (2012-08-27) - Fórmula de precio del gas LPG +4|La Gaceta 32909]]"
 paginas: "A. 3"
 sumario: "Acuerdo No. 34-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120827-32909/download"
@@ -21,7 +21,7 @@ huella: "a191b2d2d0dd958d"
 | Tipo de acto | Acuerdo |
 | Número | 34-2012 |
 | Emisor | Secretaría de Estado en |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32909 (2012-08-27)\|La Gaceta 32909]] del 2012-08-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32909 (2012-08-27) - Fórmula de precio del gas LPG +4\|La Gaceta 32909]] del 2012-08-27 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 34-2012. |
 

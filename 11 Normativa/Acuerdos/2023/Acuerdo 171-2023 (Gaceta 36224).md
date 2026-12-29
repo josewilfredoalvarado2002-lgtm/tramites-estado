@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 171-2023"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36224
 gaceta_fecha: "2023-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36224 (2023-05-10)|La Gaceta 36224]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36224 (2023-05-10) - Papel de seguridad del año 2022 +2|La Gaceta 36224]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230510-36224/download"
@@ -21,7 +21,7 @@ huella: "7bebb78a4e3fb51e"
 | Tipo de acto | Acuerdo |
 | Número | 171-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36224 (2023-05-10)\|La Gaceta 36224]] del 2023-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36224 (2023-05-10) - Papel de seguridad del año 2022 +2\|La Gaceta 36224]] del 2023-05-10 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

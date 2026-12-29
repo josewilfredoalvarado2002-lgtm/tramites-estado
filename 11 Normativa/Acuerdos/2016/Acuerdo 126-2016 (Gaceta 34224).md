@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 126-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34224
 gaceta_fecha: "2016-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34224 (2016-12-28)|La Gaceta 34224]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34224 (2016-12-28) - Código Tributario +1|La Gaceta 34224]]"
 paginas: "A. 137 - 144"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161228-34224/download"
@@ -21,7 +21,7 @@ huella: "9a196f1f7c4df59b"
 | Tipo de acto | Acuerdo |
 | Número | 126-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34224 (2016-12-28)\|La Gaceta 34224]] del 2016-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34224 (2016-12-28) - Código Tributario +1\|La Gaceta 34224]] del 2016-12-28 |
 | Páginas | A. 137 - 144 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

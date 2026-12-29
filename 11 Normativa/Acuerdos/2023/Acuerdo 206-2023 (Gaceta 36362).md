@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 206-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36362
 gaceta_fecha: "2023-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36362 (2023-10-19)|La Gaceta 36362]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36362 (2023-10-19) - Reglamento del Decreto PCM-34-2023 +8|La Gaceta 36362]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos. 206-2023, 210-2023, 233-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231019-36362/download"
@@ -21,7 +21,7 @@ huella: "b61f532c900de0ab"
 | Tipo de acto | Acuerdo |
 | Número | 206-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36362 (2023-10-19)\|La Gaceta 36362]] del 2023-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36362 (2023-10-19) - Reglamento del Decreto PCM-34-2023 +8\|La Gaceta 36362]] del 2023-10-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 206-2023, 210-2023, 233-2023 |
 

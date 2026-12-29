@@ -6,7 +6,7 @@ titulo: "DECRETO No. 88-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34799
 gaceta_fecha: "2018-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20)|La Gaceta 34799]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20) - Reforma Ley Orgánica de la UNAH +4|La Gaceta 34799]]"
 paginas: "A. 24 - 25"
 sumario: "Decreto No. 56-2016, 88-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181120-34799/download"
@@ -21,7 +21,7 @@ huella: "b1fa7b03d63acb07"
 | Tipo de acto | Decreto |
 | Número | 88-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20)\|La Gaceta 34799]] del 2018-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34799 (2018-11-20) - Reforma Ley Orgánica de la UNAH +4\|La Gaceta 34799]] del 2018-11-20 |
 | Páginas | A. 24 - 25 |
 | Según el sumario de La Gaceta | Decreto No. 56-2016, 88-2018 |
 

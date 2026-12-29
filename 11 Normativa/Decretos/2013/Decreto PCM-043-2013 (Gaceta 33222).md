@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-043-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33222
 gaceta_fecha: "2013-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06)|La Gaceta 33222]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06) - Ley Régimen de Aportaciones Privadas (RAP) +7|La Gaceta 33222]]"
 paginas: "A. 72 - 77"
 sumario: "PODER EJECUTIVOPCM-043-2013 Decreta: Autorizar la transferencia o traslado de los recursos económicos y de la cartera de préstamos vigentes y préstamos en mora del “Fondo Especial de Crédito de Emergencia para Locatarios y Vendedores Ambulantes de los Mercados del Distrito Central”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130906-33222/download"
@@ -21,7 +21,7 @@ huella: "79e8c1e46572fb96"
 | Tipo de acto | Decreto |
 | Número | PCM-043-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06)\|La Gaceta 33222]] del 2013-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06) - Ley Régimen de Aportaciones Privadas (RAP) +7\|La Gaceta 33222]] del 2013-09-06 |
 | Páginas | A. 72 - 77 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-043-2013 Decreta: Autorizar la transferencia o traslado de los recursos económicos y de la cartera de préstamos vigentes y préstamos en mora del “Fondo Especial de Crédito de Emergencia para Locatarios y Vendedores Ambulantes de los Mercados del Distrito Central”. |
 

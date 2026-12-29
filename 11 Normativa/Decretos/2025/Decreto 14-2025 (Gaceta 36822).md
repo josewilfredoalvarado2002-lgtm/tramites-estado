@@ -6,7 +6,7 @@ titulo: "DECRETO No. 14-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36822
 gaceta_fecha: "2025-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36822 (2025-04-25)|La Gaceta 36822]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36822 (2025-04-25) - Sesiones del Congreso Nacional, mayo 2025 +1|La Gaceta 36822]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 14-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250425-36822/download"
@@ -21,7 +21,7 @@ huella: "0f59fd7b72cd40b8"
 | Tipo de acto | Decreto |
 | Número | 14-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36822 (2025-04-25)\|La Gaceta 36822]] del 2025-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36822 (2025-04-25) - Sesiones del Congreso Nacional, mayo 2025 +1\|La Gaceta 36822]] del 2025-04-25 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 14-2025 |
 

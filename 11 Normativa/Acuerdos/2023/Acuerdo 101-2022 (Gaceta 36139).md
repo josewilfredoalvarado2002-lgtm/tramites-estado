@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 101-2022"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL"
 gaceta_numero: 36139
 gaceta_fecha: "2023-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36139 (2023-01-26)|La Gaceta 36139]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36139 (2023-01-26) - Reglamento Créditos del Hospital Militar|La Gaceta 36139]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo S.D.N. No. 101-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230126-36139/download"
@@ -21,7 +21,7 @@ huella: "7165233994be5977"
 | Tipo de acto | Acuerdo |
 | Número | 101-2022 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36139 (2023-01-26)\|La Gaceta 36139]] del 2023-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36139 (2023-01-26) - Reglamento Créditos del Hospital Militar\|La Gaceta 36139]] del 2023-01-26 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 101-2022 |
 

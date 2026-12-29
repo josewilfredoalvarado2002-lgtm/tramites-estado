@@ -6,7 +6,7 @@ titulo: "DECRETO No. 168-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35555
 gaceta_fecha: "2021-03-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35555 (2021-03-26)|La Gaceta 35555]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35555 (2021-03-26) - Ley de Vehículos Decomisados|La Gaceta 35555]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 168-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210326-35555/download"
@@ -21,7 +21,7 @@ huella: "7b6808cdf84e3666"
 | Tipo de acto | Decreto |
 | Número | 168-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35555 (2021-03-26)\|La Gaceta 35555]] del 2021-03-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35555 (2021-03-26) - Ley de Vehículos Decomisados\|La Gaceta 35555]] del 2021-03-26 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 168-2020 |
 

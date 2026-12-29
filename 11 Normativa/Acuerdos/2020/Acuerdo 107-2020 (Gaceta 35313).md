@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 107-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35313
 gaceta_fecha: "2020-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35313 (2020-07-14)|La Gaceta 35313]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35313 (2020-07-14) - Resoluciones del COMIECO|La Gaceta 35313]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 107-2020."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200714-35313/download"
@@ -21,7 +21,7 @@ huella: "8895c053b26b15c3"
 | Tipo de acto | Acuerdo |
 | Número | 107-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35313 (2020-07-14)\|La Gaceta 35313]] del 2020-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35313 (2020-07-14) - Resoluciones del COMIECO\|La Gaceta 35313]] del 2020-07-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 107-2020. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 273-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37312
 gaceta_fecha: "2026-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37312 (2026-12-04)|La Gaceta 37312]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37312 (2026-12-04) - Condecoración Cruz de Comendador +9|La Gaceta 37312]]"
 paginas: "A. 7 - 9"
 sumario: "Decretos Nos. 270-2026, 271-2026, 272-2026, 273-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261204-37312/download"
@@ -21,7 +21,7 @@ huella: "cf1561baab44fc3a"
 | Tipo de acto | Decreto |
 | Número | 273-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37312 (2026-12-04)\|La Gaceta 37312]] del 2026-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37312 (2026-12-04) - Condecoración Cruz de Comendador +9\|La Gaceta 37312]] del 2026-12-04 |
 | Páginas | A. 7 - 9 |
 | Según el sumario de La Gaceta | Decretos Nos. 270-2026, 271-2026, 272-2026, 273-2026 |
 

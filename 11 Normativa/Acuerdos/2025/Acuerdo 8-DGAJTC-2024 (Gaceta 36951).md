@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 8-DGAJTC-2024"
 emisor: "No consta en la fuente"
 gaceta_numero: 36951
 gaceta_fecha: "2025-09-25"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36951 (2025-09-25)|La Gaceta 36951]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36951 (2025-09-25) - Acuerdo sobre Biodiversidad Marina +9|La Gaceta 36951]]"
 paginas: "A. 20 - 80"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250925-36951/download"
@@ -21,7 +21,7 @@ huella: "ef1a1e2330852636"
 | Tipo de acto | Acuerdo |
 | Número | 8-DGAJTC-2024 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36951 (2025-09-25)\|La Gaceta 36951]] del 2025-09-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36951 (2025-09-25) - Acuerdo sobre Biodiversidad Marina +9\|La Gaceta 36951]] del 2025-09-25 |
 | Páginas | A. 20 - 80 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

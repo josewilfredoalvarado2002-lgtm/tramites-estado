@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 594-2016"
 emisor: "No consta en la fuente"
 gaceta_numero: 34341
 gaceta_fecha: "2017-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34341 (2017-05-18)|La Gaceta 34341]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34341 (2017-05-18) - Reintegros de personal +6|La Gaceta 34341]]"
 paginas: "A. 2 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170518-34341/download"
@@ -21,7 +21,7 @@ huella: "2cd8349d07d90b29"
 | Tipo de acto | Acuerdo |
 | Número | 594-2016 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34341 (2017-05-18)\|La Gaceta 34341]] del 2017-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34341 (2017-05-18) - Reintegros de personal +6\|La Gaceta 34341]] del 2017-05-18 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

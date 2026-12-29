@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-42-2025"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36833
 gaceta_fecha: "2025-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09)|La Gaceta 36833]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09) - Reforma Ley de Fomento para la Lectura +2|La Gaceta 36833]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo CREE-42-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250509-36833/download"
@@ -21,7 +21,7 @@ huella: "7354f7d70de21d65"
 | Tipo de acto | Acuerdo |
 | Número | CREE-42-2025 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09)\|La Gaceta 36833]] del 2025-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09) - Reforma Ley de Fomento para la Lectura +2\|La Gaceta 36833]] del 2025-05-09 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo CREE-42-2025 |
 

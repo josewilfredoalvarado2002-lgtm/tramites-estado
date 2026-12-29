@@ -6,7 +6,7 @@ titulo: "DECRETO No. 100-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33562
 gaceta_fecha: "2014-10-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23)|La Gaceta 33562]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23) - Reforma Código Penal, artículos 116 y otros +4|La Gaceta 33562]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141023-33562/download"
@@ -21,7 +21,7 @@ huella: "db92bb61b16e7096"
 | Tipo de acto | Decreto |
 | Número | 100-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23)\|La Gaceta 33562]] del 2014-10-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33562 (2014-10-23) - Reforma Código Penal, artículos 116 y otros +4\|La Gaceta 33562]] del 2014-10-23 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

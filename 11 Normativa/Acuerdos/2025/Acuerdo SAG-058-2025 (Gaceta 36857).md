@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-058-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36857
 gaceta_fecha: "2025-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36857 (2025-06-06)|La Gaceta 36857]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36857 (2025-06-06) - Delegaciones (4)|La Gaceta 36857]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos. SAG-058-2025, SAG-059-2025, SAG-060-2025, SAG-061-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250606-36857/download"
@@ -21,7 +21,7 @@ huella: "be96ce2be3c0dfe7"
 | Tipo de acto | Acuerdo |
 | Número | SAG-058-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36857 (2025-06-06)\|La Gaceta 36857]] del 2025-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36857 (2025-06-06) - Delegaciones (4)\|La Gaceta 36857]] del 2025-06-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-058-2025, SAG-059-2025, SAG-060-2025, SAG-061-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DSEGRCNC-01-2021"
 emisor: "Secretaría de Estado en los Despachos de Gestión de Riesgos y Contingencias Nacionales"
 gaceta_numero: 35725
 gaceta_fecha: "2021-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35725 (2021-09-22)|La Gaceta 35725]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35725 (2021-09-22) - Código de Conducta Ética de la DINAF +1|La Gaceta 35725]]"
 paginas: "A. 14 - 20"
 sumario: "Acuerdos Nos. DSEGRCNC-01-2021, 04-2021, 05-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210922-35725/download"
@@ -21,7 +21,7 @@ huella: "54c3d198ac75dafd"
 | Tipo de acto | Acuerdo |
 | Número | DSEGRCNC-01-2021 |
 | Emisor | Secretaría de Estado en los Despachos de Gestión de Riesgos y Contingencias Nacionales |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35725 (2021-09-22)\|La Gaceta 35725]] del 2021-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35725 (2021-09-22) - Código de Conducta Ética de la DINAF +1\|La Gaceta 35725]] del 2021-09-22 |
 | Páginas | A. 14 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos. DSEGRCNC-01-2021, 04-2021, 05-2021 |
 

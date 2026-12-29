@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM- 078-2018."
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34806
 gaceta_fecha: "2018-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34806 (2018-11-28)|La Gaceta 34806]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34806 (2018-11-28) - Ley Micro y Pequeña Empresa +4|La Gaceta 34806]]"
 paginas: "A. 57 - 64"
 sumario: "Decreto Ejecutivo número PCM-078-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181128-347806/download"
@@ -21,7 +21,7 @@ huella: "1d30b0d1435e7b0d"
 | Tipo de acto | Decreto |
 | Número | PCM-078-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34806 (2018-11-28)\|La Gaceta 34806]] del 2018-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34806 (2018-11-28) - Ley Micro y Pequeña Empresa +4\|La Gaceta 34806]] del 2018-11-28 |
 | Páginas | A. 57 - 64 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-078-2018 |
 

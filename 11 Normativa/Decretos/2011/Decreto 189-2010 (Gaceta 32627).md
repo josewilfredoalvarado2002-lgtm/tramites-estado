@@ -6,7 +6,7 @@ titulo: "DECRETO No. 189-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32627
 gaceta_fecha: "2011-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32627 (2011-09-23)|La Gaceta 32627]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32627 (2011-09-23) - Contratos de supervisión vial (2)|La Gaceta 32627]]"
 paginas: "A. 5 - 12"
 sumario: "Decretos Nos.: 130-2011 y 189-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110923-32627/download"
@@ -21,7 +21,7 @@ huella: "cdfac1b6b1c111a8"
 | Tipo de acto | Decreto |
 | Número | 189-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32627 (2011-09-23)\|La Gaceta 32627]] del 2011-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32627 (2011-09-23) - Contratos de supervisión vial (2)\|La Gaceta 32627]] del 2011-09-23 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos.: 130-2011 y 189-2010. |
 

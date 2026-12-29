@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 03-2014"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33603
 gaceta_fecha: "2014-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33603 (2014-12-10)|La Gaceta 33603]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33603 (2014-12-10) - Licencias no remuneradas +8|La Gaceta 33603]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 01-B-2014, 03-2014,413-2014, 416-2014, 418-2014,420-2014, 421-A-2014, 422-F-2014 y 422-G-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141210-33603/download"
@@ -21,7 +21,7 @@ huella: "815f303a36516b2a"
 | Tipo de acto | Acuerdo |
 | Número | 03-2014 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33603 (2014-12-10)\|La Gaceta 33603]] del 2014-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33603 (2014-12-10) - Licencias no remuneradas +8\|La Gaceta 33603]] del 2014-12-10 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 01-B-2014, 03-2014,413-2014, 416-2014, 418-2014,420-2014, 421-A-2014, 422-F-2014 y 422-G-2014. |
 

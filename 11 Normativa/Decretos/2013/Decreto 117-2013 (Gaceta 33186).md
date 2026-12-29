@@ -6,7 +6,7 @@ titulo: "DECRETO No. 117-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33186
 gaceta_fecha: "2013-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26)|La Gaceta 33186]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26) - Reconocimiento Honoris Mortum +11|La Gaceta 33186]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 117-2013, 134-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130726-33186/download"
@@ -21,7 +21,7 @@ huella: "9f2c4da1c1e48290"
 | Tipo de acto | Decreto |
 | Número | 117-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26)\|La Gaceta 33186]] del 2013-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33186 (2013-07-26) - Reconocimiento Honoris Mortum +11\|La Gaceta 33186]] del 2013-07-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 117-2013, 134-2013. |
 

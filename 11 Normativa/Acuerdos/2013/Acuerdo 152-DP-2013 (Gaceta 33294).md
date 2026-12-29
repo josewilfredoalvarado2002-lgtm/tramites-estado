@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 152-DP-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33294
 gaceta_fecha: "2013-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33294 (2013-12-03)|La Gaceta 33294]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33294 (2013-12-03) - Permiso especial y delegación +1|La Gaceta 33294]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Números: 043-2013 y 152-DP-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131203-33294/download"
@@ -21,7 +21,7 @@ huella: "8a5fe010475569e6"
 | Tipo de acto | Acuerdo |
 | Número | 152-DP-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33294 (2013-12-03)\|La Gaceta 33294]] del 2013-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33294 (2013-12-03) - Permiso especial y delegación +1\|La Gaceta 33294]] del 2013-12-03 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números: 043-2013 y 152-DP-2013. |
 

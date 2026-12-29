@@ -6,7 +6,7 @@ titulo: "DECRETO No. 101-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 34172
 gaceta_fecha: "2016-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34172 (2016-10-28)|La Gaceta 34172]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34172 (2016-10-28) - Préstamo de la Municipalidad de Taulabé|La Gaceta 34172]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 101-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161028-34172/download"
@@ -21,7 +21,7 @@ huella: "6a5d63d5decb063e"
 | Tipo de acto | Decreto |
 | Número | 101-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34172 (2016-10-28)\|La Gaceta 34172]] del 2016-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34172 (2016-10-28) - Préstamo de la Municipalidad de Taulabé\|La Gaceta 34172]] del 2016-10-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 101-2014 |
 

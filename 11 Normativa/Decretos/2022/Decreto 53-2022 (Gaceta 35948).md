@@ -6,7 +6,7 @@ titulo: "DECRETO No. 53-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35948
 gaceta_fecha: "2022-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35948 (2022-06-13)|La Gaceta 35948]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35948 (2022-06-13) - Representante en Contrato de Operación +2|La Gaceta 35948]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 53-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220613-35948/download"
@@ -21,7 +21,7 @@ huella: "c0bc235be7c7e716"
 | Tipo de acto | Decreto |
 | Número | 53-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35948 (2022-06-13)\|La Gaceta 35948]] del 2022-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35948 (2022-06-13) - Representante en Contrato de Operación +2\|La Gaceta 35948]] del 2022-06-13 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 53-2022 |
 

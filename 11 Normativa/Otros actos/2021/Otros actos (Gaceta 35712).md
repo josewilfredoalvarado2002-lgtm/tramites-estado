@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Aduanas-DE-021-2021"
 emisor: "ADMINISTRACIÓN ADUANERA DE HONDURAS"
 gaceta_numero: 35712
 gaceta_fecha: "2021-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35712 (2021-09-08)|La Gaceta 35712]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35712 (2021-09-08) - Código de Conducta y Ética de Aduanas|La Gaceta 35712]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Aduanas-DE-021-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210908-35712/download"
@@ -21,7 +21,7 @@ huella: "47742ac8a78c0f18"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | ADMINISTRACIÓN ADUANERA DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35712 (2021-09-08)\|La Gaceta 35712]] del 2021-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35712 (2021-09-08) - Código de Conducta y Ética de Aduanas\|La Gaceta 35712]] del 2021-09-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Aduanas-DE-021-2021 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 29-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35198
 gaceta_fecha: "2020-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35198 (2020-03-12)|La Gaceta 35198]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35198 (2020-03-12) - Emergencia Sistema Penitenciario +2|La Gaceta 35198]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ministerial No. 018-2020; PODER EJECUTIVO: Decreto Ejecutivo número PCM-008-2020; PODER LEGISLATIVO: Decreto No. 029-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200312-35198/download"
@@ -21,7 +21,7 @@ huella: "2435019b883e92cf"
 | Tipo de acto | Decreto |
 | Número | 29-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35198 (2020-03-12)\|La Gaceta 35198]] del 2020-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35198 (2020-03-12) - Emergencia Sistema Penitenciario +2\|La Gaceta 35198]] del 2020-03-12 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 018-2020; PODER EJECUTIVO: Decreto Ejecutivo número PCM-008-2020; PODER LEGISLATIVO: Decreto No. 029-2020 |
 

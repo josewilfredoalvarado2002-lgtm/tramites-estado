@@ -6,7 +6,7 @@ titulo: "DECRETO No. 164-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33238
 gaceta_fecha: "2013-09-25"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33238 (2013-09-25)|La Gaceta 33238]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33238 (2013-09-25) - Convenio Financiero Banco Mundial 5270-HN|La Gaceta 33238]]"
 paginas: "A. 1 - 12"
 sumario: "PODER LEGISLATIVO164-2013 Decreta: Aprobar en todas y cada una de sus partes el Convenio Financiero No. 5270- HN, suscrito el 12 de Julio del 2013 entre el Banco Mundial (BM) en su condición de Prestamista y el Gobierno de la República deHonduras en su condición de Prestatario del financiamiento de hasta un monto de Seis Millones Setecientos Mil Derechos Especiales de Giro (DEG 6,700,000.00), fondos destinados a financiar la ejecución del “Financiamiento Adicional al Proyecto de Modernización del Sector de Agua y Saneamiento de Honduras”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130925-33238/download"
@@ -21,7 +21,7 @@ huella: "5d1638aae900ff1d"
 | Tipo de acto | Decreto |
 | Número | 164-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33238 (2013-09-25)\|La Gaceta 33238]] del 2013-09-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33238 (2013-09-25) - Convenio Financiero Banco Mundial 5270-HN\|La Gaceta 33238]] del 2013-09-25 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO164-2013 Decreta: Aprobar en todas y cada una de sus partes el Convenio Financiero No. 5270- HN, suscrito el 12 de Julio del 2013 entre el Banco Mundial (BM) en su condición de Prestamista y el Gobierno de la República deHonduras en su condición de Prestatario del financiamiento de hasta un monto de Seis Millones Setecientos Mil Derechos Especiales de Giro (DEG 6,700,000.00), fondos destinados a financiar la ejecución del “Financiamiento Adicional al Proyecto de Modernización del Sector de Agua y Saneamiento de Honduras”. |
 

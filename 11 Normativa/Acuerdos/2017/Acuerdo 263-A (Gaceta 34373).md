@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 263-A"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34373
 gaceta_fecha: "2017-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34373 (2017-06-24)|La Gaceta 34373]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34373 (2017-06-24) - Delegación en Subsecretario de Finanzas +2|La Gaceta 34373]]"
 paginas: "A. 3"
 sumario: "Acuerdos números: 256, 263, 263-A, 312"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170624-34373/download"
@@ -21,7 +21,7 @@ huella: "56ff3abb1f155e6d"
 | Tipo de acto | Acuerdo |
 | Número | 263-A |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34373 (2017-06-24)\|La Gaceta 34373]] del 2017-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34373 (2017-06-24) - Delegación en Subsecretario de Finanzas +2\|La Gaceta 34373]] del 2017-06-24 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos números: 256, 263, 263-A, 312 |
 

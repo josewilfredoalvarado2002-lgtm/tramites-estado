@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-013-2018"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34596
 gaceta_fecha: "2018-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34596 (2018-03-19)|La Gaceta 34596]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34596 (2018-03-19) - Fideicomiso de vivienda con BANHPROVI +2|La Gaceta 34596]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo número PCM-013-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180319-34596/download"
@@ -21,7 +21,7 @@ huella: "0c100a0f905d7bf4"
 | Tipo de acto | Decreto |
 | Número | PCM-013-2018 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34596 (2018-03-19)\|La Gaceta 34596]] del 2018-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34596 (2018-03-19) - Fideicomiso de vivienda con BANHPROVI +2\|La Gaceta 34596]] del 2018-03-19 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-013-2018 |
 

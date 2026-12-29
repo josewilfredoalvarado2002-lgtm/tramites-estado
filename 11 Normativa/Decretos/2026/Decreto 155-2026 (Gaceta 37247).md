@@ -6,7 +6,7 @@ titulo: "DECRETO No. 155-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37247
 gaceta_fecha: "2026-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37247 (2026-09-16)|La Gaceta 37247]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37247 (2026-09-16) - Interpretación Ley Orgánica del TSC +1|La Gaceta 37247]]"
 paginas: "A. 1 - 285"
 sumario: "Decretos Nos. 155-2026, 193-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260916-37247/download"
@@ -21,7 +21,7 @@ huella: "0de9409e379ce72c"
 | Tipo de acto | Decreto |
 | Número | 155-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37247 (2026-09-16)\|La Gaceta 37247]] del 2026-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37247 (2026-09-16) - Interpretación Ley Orgánica del TSC +1\|La Gaceta 37247]] del 2026-09-16 |
 | Páginas | A. 1 - 285 |
 | Según el sumario de La Gaceta | Decretos Nos. 155-2026, 193-2026 |
 

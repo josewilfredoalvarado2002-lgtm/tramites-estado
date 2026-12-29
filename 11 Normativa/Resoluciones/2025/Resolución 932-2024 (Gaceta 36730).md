@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 932-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36730
 gaceta_fecha: "2025-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36730 (2025-01-03)|La Gaceta 36730]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36730 (2025-01-03) - Personalidad jurídica agua Masaguara Centro|La Gaceta 36730]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 932-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250103-36730/download"
@@ -21,7 +21,7 @@ huella: "1b7fcb72f948809d"
 | Tipo de acto | Resolución |
 | Número | 932-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36730 (2025-01-03)\|La Gaceta 36730]] del 2025-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36730 (2025-01-03) - Personalidad jurídica agua Masaguara Centro\|La Gaceta 36730]] del 2025-01-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 932-2024 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-120-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35785
 gaceta_fecha: "2021-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35785 (2021-11-30)|La Gaceta 35785]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35785 (2021-11-30) - Política de Acceso a la Electricidad +1|La Gaceta 35785]]"
 paginas: "A. 1 - 86"
 sumario: "Decreto Ejecutivo número PCM-120-2021Política de Acceso Universal a la Electricidad para Honduras"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211130-35785/download"
@@ -21,7 +21,7 @@ huella: "32461979b93cf882"
 | Tipo de acto | Decreto |
 | Número | PCM-120-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35785 (2021-11-30)\|La Gaceta 35785]] del 2021-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35785 (2021-11-30) - Política de Acceso a la Electricidad +1\|La Gaceta 35785]] del 2021-11-30 |
 | Páginas | A. 1 - 86 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-120-2021Política de Acceso Universal a la Electricidad para Honduras |
 

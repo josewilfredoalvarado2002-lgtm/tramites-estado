@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 129-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36687
 gaceta_fecha: "2024-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36687 (2024-11-12)|La Gaceta 36687]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36687 (2024-11-12) - Benemérito de la Patria Pablo Zelaya Sierra +1|La Gaceta 36687]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Ministerial No. 129-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241112-36687/download"
@@ -21,7 +21,7 @@ huella: "0d89ac326b1a35b3"
 | Tipo de acto | Acuerdo |
 | Número | 129-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36687 (2024-11-12)\|La Gaceta 36687]] del 2024-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36687 (2024-11-12) - Benemérito de la Patria Pablo Zelaya Sierra +1\|La Gaceta 36687]] del 2024-11-12 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 129-2024 |
 

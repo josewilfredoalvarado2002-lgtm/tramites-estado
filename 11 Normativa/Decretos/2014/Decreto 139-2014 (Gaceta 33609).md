@@ -6,7 +6,7 @@ titulo: "DECRETO No. 139-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33609
 gaceta_fecha: "2014-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33609 (2014-12-17)|La Gaceta 33609]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33609 (2014-12-17) - Préstamo BID 3386-BL-HO +3|La Gaceta 33609]]"
 paginas: "A. 17 - 24"
 sumario: "Decreta: Ascender a los Comisionados de Policía: RAMÓN ANTONIO SABILLÓN PINEDA, FÉLIX VILLANUEVA MEJÍA,JOSÉ ECLISERIO OLIVA ACOSTA,JOAQUIN AMADO MEJÍA ALVARENGA Y ELDER MADRID GUERRA, al Grado de COMISIONADO GENERAL DE POLICÍA. Decretos Nos.: 72-2014, 138-2014 y 139-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141217-33609/download"
@@ -21,7 +21,7 @@ huella: "e408b96f8239c7fc"
 | Tipo de acto | Decreto |
 | Número | 139-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33609 (2014-12-17)\|La Gaceta 33609]] del 2014-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33609 (2014-12-17) - Préstamo BID 3386-BL-HO +3\|La Gaceta 33609]] del 2014-12-17 |
 | Páginas | A. 17 - 24 |
 | Según el sumario de La Gaceta | Decreta: Ascender a los Comisionados de Policía: RAMÓN ANTONIO SABILLÓN PINEDA, FÉLIX VILLANUEVA MEJÍA,JOSÉ ECLISERIO OLIVA ACOSTA,JOAQUIN AMADO MEJÍA ALVARENGA Y ELDER MADRID GUERRA, al Grado de COMISIONADO GENERAL DE POLICÍA. Decretos Nos.: 72-2014, 138-2014 y 139-2014 |
 

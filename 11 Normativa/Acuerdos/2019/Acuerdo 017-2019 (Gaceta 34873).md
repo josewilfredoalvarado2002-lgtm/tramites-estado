@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 017-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34873
 gaceta_fecha: "2019-02-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34873 (2019-02-16)|La Gaceta 34873]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34873 (2019-02-16) - Derechos arancelarios del cemento gris +1|La Gaceta 34873]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos números 017-2019, Acuerdo Ministerial No. 20-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190216-34873/download"
@@ -21,7 +21,7 @@ huella: "f4baf8e109256a0e"
 | Tipo de acto | Acuerdo |
 | Número | 017-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34873 (2019-02-16)\|La Gaceta 34873]] del 2019-02-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34873 (2019-02-16) - Derechos arancelarios del cemento gris +1\|La Gaceta 34873]] del 2019-02-16 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos números 017-2019, Acuerdo Ministerial No. 20-2019 |
 

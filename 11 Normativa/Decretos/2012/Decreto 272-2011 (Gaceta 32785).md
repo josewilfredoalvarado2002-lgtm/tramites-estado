@@ -6,7 +6,7 @@ titulo: "DECRETO No. 272-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32785
 gaceta_fecha: "2012-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32785 (2012-03-29)|La Gaceta 32785]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32785 (2012-03-29) - Reglamento de emisión de bonos +3|La Gaceta 32785]]"
 paginas: "A. 5 - 60"
 sumario: "Decreto No. 272-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120329-32785/download"
@@ -21,7 +21,7 @@ huella: "cd8e80acf9074fdf"
 | Tipo de acto | Decreto |
 | Número | 272-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32785 (2012-03-29)\|La Gaceta 32785]] del 2012-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32785 (2012-03-29) - Reglamento de emisión de bonos +3\|La Gaceta 32785]] del 2012-03-29 |
 | Páginas | A. 5 - 60 |
 | Según el sumario de La Gaceta | Decreto No. 272-2011 |
 

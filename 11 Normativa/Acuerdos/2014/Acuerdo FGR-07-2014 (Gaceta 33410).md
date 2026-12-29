@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-07-2014"
 emisor: "Ministerio Público"
 gaceta_numero: 33410
 gaceta_fecha: "2014-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33410 (2014-04-24)|La Gaceta 33410]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33410 (2014-04-24) - Reforma Reglamento del Ministerio Público +1|La Gaceta 33410]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: FGR-07-2014 y FGR-08-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140424-33410/download"
@@ -21,7 +21,7 @@ huella: "bfb4fd84b296e2cb"
 | Tipo de acto | Acuerdo |
 | Número | FGR-07-2014 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33410 (2014-04-24)\|La Gaceta 33410]] del 2014-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33410 (2014-04-24) - Reforma Reglamento del Ministerio Público +1\|La Gaceta 33410]] del 2014-04-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: FGR-07-2014 y FGR-08-2014 |
 

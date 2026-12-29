@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 64-2025"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 36919
 gaceta_fecha: "2025-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36919 (2025-08-18)|La Gaceta 36919]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36919 (2025-08-18) - Zonas de Protección Forestal, Cerro de Anima (4)|La Gaceta 36919]]"
 paginas: "A. 16 - 24"
 sumario: "Acuerdos Nos. 61-2025, 063-2025, 64-2025, 067-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250818-36919/download"
@@ -21,7 +21,7 @@ huella: "748e37449428e241"
 | Tipo de acto | Acuerdo |
 | Número | 64-2025 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36919 (2025-08-18)\|La Gaceta 36919]] del 2025-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36919 (2025-08-18) - Zonas de Protección Forestal, Cerro de Anima (4)\|La Gaceta 36919]] del 2025-08-18 |
 | Páginas | A. 16 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 61-2025, 063-2025, 64-2025, 067-2025 |
 

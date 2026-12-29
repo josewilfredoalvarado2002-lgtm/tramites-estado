@@ -6,7 +6,7 @@ titulo: "DECRETO No. 121-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33621
 gaceta_fecha: "2015-01-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33621 (2015-01-02)|La Gaceta 33621]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33621 (2015-01-02) - Contrato supervisión bacheo Ruta 20 +2|La Gaceta 33621]]"
 paginas: "A. 7 - 10"
 sumario: "Decretos Nos.: 120-2014 y 121-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150102-33621/download"
@@ -21,7 +21,7 @@ huella: "abfa63ecd646f1b1"
 | Tipo de acto | Decreto |
 | Número | 121-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33621 (2015-01-02)\|La Gaceta 33621]] del 2015-01-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33621 (2015-01-02) - Contrato supervisión bacheo Ruta 20 +2\|La Gaceta 33621]] del 2015-01-02 |
 | Páginas | A. 7 - 10 |
 | Según el sumario de La Gaceta | Decretos Nos.: 120-2014 y 121-2014 |
 

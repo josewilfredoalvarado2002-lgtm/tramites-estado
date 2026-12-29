@@ -6,7 +6,7 @@ titulo: "DECRETO No. 5-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34024
 gaceta_fecha: "2016-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34024 (2016-05-04)|La Gaceta 34024]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34024 (2016-05-04) - Ley de Responsabilidad Fiscal +4|La Gaceta 34024]]"
 paginas: "A. 1 - 9"
 sumario: "Decretos No. 5-2016, 38-2016, 25-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160504-34024/download"
@@ -21,7 +21,7 @@ huella: "47deebd9e907f2e2"
 | Tipo de acto | Decreto |
 | Número | 5-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34024 (2016-05-04)\|La Gaceta 34024]] del 2016-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34024 (2016-05-04) - Ley de Responsabilidad Fiscal +4\|La Gaceta 34024]] del 2016-05-04 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decretos No. 5-2016, 38-2016, 25-2016 |
 

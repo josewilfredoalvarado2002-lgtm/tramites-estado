@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 148-2019"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 35048
 gaceta_fecha: "2019-09-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35048 (2019-09-13)|La Gaceta 35048]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35048 (2019-09-13) - Compra de maíz, sorgo y soya +5|La Gaceta 35048]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos. 148-2019, 149-2019, 152-2019, 153-2019, 154-2019, 155-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190913-35048/download"
@@ -21,7 +21,7 @@ huella: "04d644db6b586733"
 | Tipo de acto | Acuerdo |
 | Número | 148-2019 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35048 (2019-09-13)\|La Gaceta 35048]] del 2019-09-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35048 (2019-09-13) - Compra de maíz, sorgo y soya +5\|La Gaceta 35048]] del 2019-09-13 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 148-2019, 149-2019, 152-2019, 153-2019, 154-2019, 155-2019 |
 

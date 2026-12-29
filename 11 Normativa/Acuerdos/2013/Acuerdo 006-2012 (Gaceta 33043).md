@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 006-2012"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 33043
 gaceta_fecha: "2013-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33043 (2013-02-05)|La Gaceta 33043]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33043 (2013-02-05) - Reforma Reglamento Capa de Ozono +1|La Gaceta 33043]]"
 paginas: "A. 1 - 23"
 sumario: "Acuerdo Ejecutivo No. 006-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130205-33043/download"
@@ -21,7 +21,7 @@ huella: "2767db5d334eeaa9"
 | Tipo de acto | Acuerdo |
 | Número | 006-2012 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33043 (2013-02-05)\|La Gaceta 33043]] del 2013-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33043 (2013-02-05) - Reforma Reglamento Capa de Ozono +1\|La Gaceta 33043]] del 2013-02-05 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 006-2012. |
 

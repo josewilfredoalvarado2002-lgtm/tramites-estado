@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DEI-SG-47-2015"
 emisor: "Dirección Ejecutiva de Ingresos"
 gaceta_numero: 33719
 gaceta_fecha: "2015-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33719 (2015-05-02)|La Gaceta 33719]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33719 (2015-05-02) - Supresión de visado con Rusia +2|La Gaceta 33719]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. DEI-SG-47-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150502-33719/download"
@@ -21,7 +21,7 @@ huella: "e447b18988adfba6"
 | Tipo de acto | Acuerdo |
 | Número | DEI-SG-47-2015 |
 | Emisor | Dirección Ejecutiva de Ingresos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33719 (2015-05-02)\|La Gaceta 33719]] del 2015-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33719 (2015-05-02) - Supresión de visado con Rusia +2\|La Gaceta 33719]] del 2015-05-02 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. DEI-SG-47-2015. |
 

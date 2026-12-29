@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33458
 gaceta_fecha: "2014-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33458 (2014-06-20)|La Gaceta 33458]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33458 (2014-06-20) - Personalidad jurídica agua Buena Vista|La Gaceta 33458]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140620-33458/download"
@@ -21,7 +21,7 @@ huella: "92c3e3759ae63dd5"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33458 (2014-06-20)\|La Gaceta 33458]] del 2014-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33458 (2014-06-20) - Personalidad jurídica agua Buena Vista\|La Gaceta 33458]] del 2014-06-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 016A-2017"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34537
 gaceta_fecha: "2018-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34537 (2018-01-09)|La Gaceta 34537]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34537 (2018-01-09) - Reglamento Megaparque Campo de Parada +1|La Gaceta 34537]]"
 paginas: "A. 2 - 12"
 sumario: "Acuerdo S.D.N. No. 016A-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180109-34537/download"
@@ -21,7 +21,7 @@ huella: "7efe5f8b1a0090e3"
 | Tipo de acto | Acuerdo |
 | Número | 016A-2017 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34537 (2018-01-09)\|La Gaceta 34537]] del 2018-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34537 (2018-01-09) - Reglamento Megaparque Campo de Parada +1\|La Gaceta 34537]] del 2018-01-09 |
 | Páginas | A. 2 - 12 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 016A-2017 |
 

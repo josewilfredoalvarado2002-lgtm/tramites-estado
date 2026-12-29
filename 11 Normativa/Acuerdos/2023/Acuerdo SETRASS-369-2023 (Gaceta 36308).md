@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS-369-2023"
 emisor: "SECRETARÍA DE ESTADOS EN LOS DESPACHOS DE TRABAJO Y SEGURIDAD SOCIAL"
 gaceta_numero: 36308
 gaceta_fecha: "2023-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36308 (2023-08-15)|La Gaceta 36308]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36308 (2023-08-15) - Reglamento Certificación Normativa Laboral +1|La Gaceta 36308]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdo No. SETRASS-369-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230815-36308/download"
@@ -21,7 +21,7 @@ huella: "5d146fce40581870"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-369-2023 |
 | Emisor | SECRETARÍA DE ESTADOS EN LOS DESPACHOS DE TRABAJO Y SEGURIDAD SOCIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36308 (2023-08-15)\|La Gaceta 36308]] del 2023-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36308 (2023-08-15) - Reglamento Certificación Normativa Laboral +1\|La Gaceta 36308]] del 2023-08-15 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. SETRASS-369-2023 |
 

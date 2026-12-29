@@ -6,7 +6,7 @@ titulo: "ACUERDO-038-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 36999
 gaceta_fecha: "2025-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36999 (2025-11-21)|La Gaceta 36999]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36999 (2025-11-21) - Reglamento Liquidación, Partidos Políticos +3|La Gaceta 36999]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdos Nos. 038-2025, 080-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251121-36999/download"
@@ -21,7 +21,7 @@ huella: "e5b6030b93a6805a"
 | Tipo de acto | Acuerdo |
 | Número | 038-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36999 (2025-11-21)\|La Gaceta 36999]] del 2025-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36999 (2025-11-21) - Reglamento Liquidación, Partidos Políticos +3\|La Gaceta 36999]] del 2025-11-21 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 038-2025, 080-2025 |
 

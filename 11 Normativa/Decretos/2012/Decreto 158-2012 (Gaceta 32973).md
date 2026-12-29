@@ -6,7 +6,7 @@ titulo: "DECRETO No. 158-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32973
 gaceta_fecha: "2012-11-13"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32973 (2012-11-13)|La Gaceta 32973]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32973 (2012-11-13) - Préstamo BCIE 2087 +1|La Gaceta 32973]]"
 paginas: "A. 33 - 36"
 sumario: "Decretos Nos.: 168-2012 y 158-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121113-32973/download"
@@ -21,7 +21,7 @@ huella: "7f51e176fe090981"
 | Tipo de acto | Decreto |
 | Número | 158-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32973 (2012-11-13)\|La Gaceta 32973]] del 2012-11-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32973 (2012-11-13) - Préstamo BCIE 2087 +1\|La Gaceta 32973]] del 2012-11-13 |
 | Páginas | A. 33 - 36 |
 | Según el sumario de La Gaceta | Decretos Nos.: 168-2012 y 158-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0631-ARSA-2023"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36646
 gaceta_fecha: "2024-09-21"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36646 (2024-09-21)|La Gaceta 36646]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36646 (2024-09-21) - Reglamento Sanitario Dispositivos Médicos|La Gaceta 36646]]"
 paginas: "A. 1 - 76"
 sumario: "Acuerdo No. 0631-ARSA-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240921-36646/download"
@@ -21,7 +21,7 @@ huella: "e9097ab343a98441"
 | Tipo de acto | Acuerdo |
 | Número | 0631-ARSA-2023 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36646 (2024-09-21)\|La Gaceta 36646]] del 2024-09-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36646 (2024-09-21) - Reglamento Sanitario Dispositivos Médicos\|La Gaceta 36646]] del 2024-09-21 |
 | Páginas | A. 1 - 76 |
 | Según el sumario de La Gaceta | Acuerdo No. 0631-ARSA-2023 |
 

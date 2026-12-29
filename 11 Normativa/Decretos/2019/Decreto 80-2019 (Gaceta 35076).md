@@ -6,7 +6,7 @@ titulo: "DECRETO No. 80-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35076
 gaceta_fecha: "2019-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35076 (2019-10-18)|La Gaceta 35076]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35076 (2019-10-18) - Ley Especial de Fondos para Proyectos +12|La Gaceta 35076]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos. 80-2019, 116-2019, 115-2019, 117-2019, 10-2019, 18-2019, 36-2019, 68-2019, 77-2019, 78-2019, 81-2019, 82-2019,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191018-35076/download"
@@ -21,7 +21,7 @@ huella: "ce92fa8af7e5b415"
 | Tipo de acto | Decreto |
 | Número | 80-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35076 (2019-10-18)\|La Gaceta 35076]] del 2019-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35076 (2019-10-18) - Ley Especial de Fondos para Proyectos +12\|La Gaceta 35076]] del 2019-10-18 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos. 80-2019, 116-2019, 115-2019, 117-2019, 10-2019, 18-2019, 36-2019, 68-2019, 77-2019, 78-2019, 81-2019, 82-2019, |
 

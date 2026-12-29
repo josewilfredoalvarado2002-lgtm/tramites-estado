@@ -6,7 +6,7 @@ titulo: "DECRETO No. 34-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34195
 gaceta_fecha: "2016-11-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34195 (2016-11-24)|La Gaceta 34195]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34195 (2016-11-24) - Contrato 109-2014 de energía|La Gaceta 34195]]"
 paginas: "A. 1 - 64"
 sumario: "Decreto No. 34-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161124-34195/download"
@@ -21,7 +21,7 @@ huella: "e0cb73116bbd3d26"
 | Tipo de acto | Decreto |
 | Número | 34-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34195 (2016-11-24)\|La Gaceta 34195]] del 2016-11-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34195 (2016-11-24) - Contrato 109-2014 de energía\|La Gaceta 34195]] del 2016-11-24 |
 | Páginas | A. 1 - 64 |
 | Según el sumario de La Gaceta | Decreto No. 34-2016 |
 

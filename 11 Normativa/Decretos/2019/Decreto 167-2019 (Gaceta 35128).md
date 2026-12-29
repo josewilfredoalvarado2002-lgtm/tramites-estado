@@ -6,7 +6,7 @@ titulo: "DECRETO No. 167-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35128
 gaceta_fecha: "2019-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35128 (2019-12-19)|La Gaceta 35128]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35128 (2019-12-19) - Reforma Ley del IPM +1|La Gaceta 35128]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto No. 167-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191219-35128/download"
@@ -21,7 +21,7 @@ huella: "0e2a293772b54874"
 | Tipo de acto | Decreto |
 | Número | 167-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35128 (2019-12-19)\|La Gaceta 35128]] del 2019-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35128 (2019-12-19) - Reforma Ley del IPM +1\|La Gaceta 35128]] del 2019-12-19 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto No. 167-2019 |
 

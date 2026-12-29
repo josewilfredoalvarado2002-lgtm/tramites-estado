@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 100-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36546
 gaceta_fecha: "2024-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36546 (2024-05-29)|La Gaceta 36546]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36546 (2024-05-29) - Nombramiento de Gobernador Departamental +19|La Gaceta 36546]]"
 paginas: "A. 3"
 sumario: "Acuerdos Ejecutivos Nos. 96-2024, 97-2024, 100-2024, 104-2024, 105-2024, 108-2024, 111-2024, 113-2024, 118-2024, 121-2024, 133-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240529-36546/download"
@@ -21,7 +21,7 @@ huella: "b1cb3e3ed5b2a960"
 | Tipo de acto | Acuerdo |
 | Número | 100-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36546 (2024-05-29)\|La Gaceta 36546]] del 2024-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36546 (2024-05-29) - Nombramiento de Gobernador Departamental +19\|La Gaceta 36546]] del 2024-05-29 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 96-2024, 97-2024, 100-2024, 104-2024, 105-2024, 108-2024, 111-2024, 113-2024, 118-2024, 121-2024, 133-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 010-2017"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34530
 gaceta_fecha: "2017-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34530 (2017-12-30)|La Gaceta 34530]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34530 (2017-12-30) - Reglamento Bienes de la Industria Militar|La Gaceta 34530]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo S.D.N. No. 010-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171230-34530/download"
@@ -21,7 +21,7 @@ huella: "c1f1c3a6a5d5768b"
 | Tipo de acto | Acuerdo |
 | Número | 010-2017 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34530 (2017-12-30)\|La Gaceta 34530]] del 2017-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34530 (2017-12-30) - Reglamento Bienes de la Industria Militar\|La Gaceta 34530]] del 2017-12-30 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 010-2017 |
 

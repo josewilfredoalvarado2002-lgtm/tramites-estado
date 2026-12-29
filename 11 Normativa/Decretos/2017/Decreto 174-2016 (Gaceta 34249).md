@@ -6,7 +6,7 @@ titulo: "DECRETO No. 174-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34249
 gaceta_fecha: "2017-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34249 (2017-01-26)|La Gaceta 34249]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34249 (2017-01-26) - Interpretación Decreto 38-2016, mercados +8|La Gaceta 34249]]"
 paginas: "A. 13 - 38"
 sumario: "Decretos Nos. 174-2016, 182-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170126-34249/download"
@@ -21,7 +21,7 @@ huella: "0b035489a423009b"
 | Tipo de acto | Decreto |
 | Número | 174-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34249 (2017-01-26)\|La Gaceta 34249]] del 2017-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34249 (2017-01-26) - Interpretación Decreto 38-2016, mercados +8\|La Gaceta 34249]] del 2017-01-26 |
 | Páginas | A. 13 - 38 |
 | Según el sumario de La Gaceta | Decretos Nos. 174-2016, 182-2016 |
 

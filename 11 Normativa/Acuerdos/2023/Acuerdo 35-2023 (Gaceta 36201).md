@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 35-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36201
 gaceta_fecha: "2023-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36201 (2023-04-11)|La Gaceta 36201]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36201 (2023-04-11) - Nombramientos y cancelaciones (3)|La Gaceta 36201]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Ejecutivos Nos. 29-2023, 35-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230411-36201/download"
@@ -21,7 +21,7 @@ huella: "2a7cb72de6983277"
 | Tipo de acto | Acuerdo |
 | Número | 35-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36201 (2023-04-11)\|La Gaceta 36201]] del 2023-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36201 (2023-04-11) - Nombramientos y cancelaciones (3)\|La Gaceta 36201]] del 2023-04-11 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 29-2023, 35-2023 |
 

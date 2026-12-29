@@ -6,7 +6,7 @@ titulo: "DECRETO No. 321-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33433
 gaceta_fecha: "2014-05-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33433 (2014-05-22)|La Gaceta 33433]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33433 (2014-05-22) - Ley de la Lengua de Señas Hondureña|La Gaceta 33433]]"
 paginas: "A. 1 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140522-33433/download"
@@ -21,7 +21,7 @@ huella: "3248b6b75987bb8b"
 | Tipo de acto | Decreto |
 | Número | 321-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33433 (2014-05-22)\|La Gaceta 33433]] del 2014-05-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33433 (2014-05-22) - Ley de la Lengua de Señas Hondureña\|La Gaceta 33433]] del 2014-05-22 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

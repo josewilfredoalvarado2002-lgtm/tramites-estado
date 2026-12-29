@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación, Resolución No. 996-202
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 37065
 gaceta_fecha: "2026-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37065 (2026-02-09)|La Gaceta 37065]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37065 (2026-02-09) - Personalidad jurídica agua Palagua|La Gaceta 37065]]"
 paginas: "A. 1 - 12"
 sumario: "Certificación, Resolución No. 996-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260209-37065/download"
@@ -21,7 +21,7 @@ huella: "35caaa6f486c26ac"
 | Tipo de acto | Resolución |
 | Número | 996-2020 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37065 (2026-02-09)\|La Gaceta 37065]] del 2026-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37065 (2026-02-09) - Personalidad jurídica agua Palagua\|La Gaceta 37065]] del 2026-02-09 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 996-2020 |
 

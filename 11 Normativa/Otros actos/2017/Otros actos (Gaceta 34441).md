@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34441
 gaceta_fecha: "2017-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34441 (2017-09-12)|La Gaceta 34441]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34441 (2017-09-12) - Reglamento de Sanciones a Cooperativas +1|La Gaceta 34441]]"
 paginas: "A. 1 - 67"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170912-34441/download"
@@ -21,7 +21,7 @@ huella: "746fb428e5b522ba"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34441 (2017-09-12)\|La Gaceta 34441]] del 2017-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34441 (2017-09-12) - Reglamento de Sanciones a Cooperativas +1\|La Gaceta 34441]] del 2017-09-12 |
 | Páginas | A. 1 - 67 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-038-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35006
 gaceta_fecha: "2019-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35006 (2019-07-26)|La Gaceta 35006]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35006 (2019-07-26) - Sistema de Centros de Innovación Agrícola +2|La Gaceta 35006]]"
 paginas: "A. 10 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190726-35006/download"
@@ -21,7 +21,7 @@ huella: "51ba5898ad6aa23f"
 | Tipo de acto | Decreto |
 | Número | PCM-038-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35006 (2019-07-26)\|La Gaceta 35006]] del 2019-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35006 (2019-07-26) - Sistema de Centros de Innovación Agrícola +2\|La Gaceta 35006]] del 2019-07-26 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

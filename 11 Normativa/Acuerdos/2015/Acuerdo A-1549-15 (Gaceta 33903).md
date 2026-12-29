@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-1549-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33903
 gaceta_fecha: "2015-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33903 (2015-12-08)|La Gaceta 33903]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33903 (2015-12-08) - Cancelación de cupos de pesca|La Gaceta 33903]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. A-1549-15"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151208-33903/download"
@@ -21,7 +21,7 @@ huella: "b23680d48f617903"
 | Tipo de acto | Acuerdo |
 | Número | A-1549-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33903 (2015-12-08)\|La Gaceta 33903]] del 2015-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33903 (2015-12-08) - Cancelación de cupos de pesca\|La Gaceta 33903]] del 2015-12-08 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. A-1549-15 |
 

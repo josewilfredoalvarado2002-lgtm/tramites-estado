@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D. SENASA 003-2018"
 emisor: "SAG-SENASA SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA"
 gaceta_numero: 34552
 gaceta_fecha: "2018-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34552 (2018-01-26)|La Gaceta 34552]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34552 (2018-01-26) - Reglamento del Programa Avícola Nacional +1|La Gaceta 34552]]"
 paginas: "A. 1 - 13"
 sumario: "Acuerdos C.D. SENASA 003-2018, 004-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180126-34552/download"
@@ -21,7 +21,7 @@ huella: "817ea1ec1f12a931"
 | Tipo de acto | Acuerdo |
 | Número | 003-2018 |
 | Emisor | SAG-SENASA SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34552 (2018-01-26)\|La Gaceta 34552]] del 2018-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34552 (2018-01-26) - Reglamento del Programa Avícola Nacional +1\|La Gaceta 34552]] del 2018-01-26 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Acuerdos C.D. SENASA 003-2018, 004-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 024-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36871
 gaceta_fecha: "2025-06-23"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36871 (2025-06-23)|La Gaceta 36871]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36871 (2025-06-23) - Zona de Protección, Noreste de Olancho +4|La Gaceta 36871]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdos Nos. 024-2025, 045-2025, 046-2025, 047-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250623-36871/download"
@@ -21,7 +21,7 @@ huella: "a99b52cf57b7a1f0"
 | Tipo de acto | Acuerdo |
 | Número | 024-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36871 (2025-06-23)\|La Gaceta 36871]] del 2025-06-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36871 (2025-06-23) - Zona de Protección, Noreste de Olancho +4\|La Gaceta 36871]] del 2025-06-23 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 024-2025, 045-2025, 046-2025, 047-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 266-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37313
 gaceta_fecha: "2026-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37313 (2026-12-05)|La Gaceta 37313]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37313 (2026-12-05) - Reforma Contrato Tarjetas de Identidad +4|La Gaceta 37313]]"
 paginas: "A. 3 - 5"
 sumario: "Decretos Nos. 260-2026, 266-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261205-37313/download"
@@ -21,7 +21,7 @@ huella: "d28b18b315a28c4f"
 | Tipo de acto | Decreto |
 | Número | 266-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37313 (2026-12-05)\|La Gaceta 37313]] del 2026-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37313 (2026-12-05) - Reforma Contrato Tarjetas de Identidad +4\|La Gaceta 37313]] del 2026-12-05 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 260-2026, 266-2026 |
 

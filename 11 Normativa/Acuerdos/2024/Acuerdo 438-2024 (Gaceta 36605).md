@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 438-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36605
 gaceta_fecha: "2024-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36605 (2024-08-06)|La Gaceta 36605]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36605 (2024-08-06) - Consejo de Gobernanza Migratoria +4|La Gaceta 36605]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdo Ministerial No. 449-2024Acuerdo No. 438-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240806-36605/download"
@@ -21,7 +21,7 @@ huella: "84c3e251d6d5112e"
 | Tipo de acto | Acuerdo |
 | Número | 438-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36605 (2024-08-06)\|La Gaceta 36605]] del 2024-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36605 (2024-08-06) - Consejo de Gobernanza Migratoria +4\|La Gaceta 36605]] del 2024-08-06 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 449-2024Acuerdo No. 438-2024 |
 

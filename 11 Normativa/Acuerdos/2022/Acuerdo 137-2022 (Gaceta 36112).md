@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 137-2022"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36112
 gaceta_fecha: "2022-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36112 (2022-12-26)|La Gaceta 36112]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36112 (2022-12-26) - Reglamento Organismo de Acreditación|La Gaceta 36112]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo Ministerial No. 137-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221226-36112/download"
@@ -21,7 +21,7 @@ huella: "55af47b8f53c00f1"
 | Tipo de acto | Acuerdo |
 | Número | 137-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36112 (2022-12-26)\|La Gaceta 36112]] del 2022-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36112 (2022-12-26) - Reglamento Organismo de Acreditación\|La Gaceta 36112]] del 2022-12-26 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 137-2022 |
 

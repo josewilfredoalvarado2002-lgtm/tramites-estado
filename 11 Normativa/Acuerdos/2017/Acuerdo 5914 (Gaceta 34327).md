@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 5914"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 34327
 gaceta_fecha: "2017-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34327 (2017-05-02)|La Gaceta 34327]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34327 (2017-05-02) - Listado Nacional de Medicamentos|La Gaceta 34327]]"
 paginas: "A. 1 - 68"
 sumario: "Acuerdo No.5914"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170502-34327/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 5914 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34327 (2017-05-02)\|La Gaceta 34327]] del 2017-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34327 (2017-05-02) - Listado Nacional de Medicamentos\|La Gaceta 34327]] del 2017-05-02 |
 | Páginas | A. 1 - 68 |
 | Según el sumario de La Gaceta | Acuerdo No.5914 |
 

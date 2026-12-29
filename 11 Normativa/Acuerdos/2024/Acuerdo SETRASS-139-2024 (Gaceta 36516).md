@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SETRASS-139-2024"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 36516
 gaceta_fecha: "2024-04-23"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36516 (2024-04-23)|La Gaceta 36516]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36516 (2024-04-23) - Ajuste salarial 2024, Servicio Civil|La Gaceta 36516]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. SETRASS-139-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240423-36516/download"
@@ -21,7 +21,7 @@ huella: "036fe365f31a88e4"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-139-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36516 (2024-04-23)\|La Gaceta 36516]] del 2024-04-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36516 (2024-04-23) - Ajuste salarial 2024, Servicio Civil\|La Gaceta 36516]] del 2024-04-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. SETRASS-139-2024 |
 

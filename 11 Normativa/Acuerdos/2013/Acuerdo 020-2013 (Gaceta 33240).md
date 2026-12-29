@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTINO NÚMERO 020-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33240
 gaceta_fecha: "2013-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33240 (2013-09-27)|La Gaceta 33240]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33240 (2013-09-27) - Medalla de Oro por labor filantrópica +2|La Gaceta 33240]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo Ejecutivo Número 020-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130927-33240/download"
@@ -21,7 +21,7 @@ huella: "3f8cd5124652fc11"
 | Tipo de acto | Acuerdo |
 | Número | 020-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33240 (2013-09-27)\|La Gaceta 33240]] del 2013-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33240 (2013-09-27) - Medalla de Oro por labor filantrópica +2\|La Gaceta 33240]] del 2013-09-27 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 020-2013. |
 

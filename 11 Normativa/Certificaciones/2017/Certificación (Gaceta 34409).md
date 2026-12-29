@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Presidencia"
 gaceta_numero: 34409
 gaceta_fecha: "2017-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34409 (2017-08-05)|La Gaceta 34409]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34409 (2017-08-05) - Ley General de Pesca y Acuicultura +4|La Gaceta 34409]]"
 paginas: "A. 78 - 80"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170805-34409/download"
@@ -21,7 +21,7 @@ huella: "7002ffaf8d452a53"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34409 (2017-08-05)\|La Gaceta 34409]] del 2017-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34409 (2017-08-05) - Ley General de Pesca y Acuicultura +4\|La Gaceta 34409]] del 2017-08-05 |
 | Páginas | A. 78 - 80 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

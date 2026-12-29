@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM- 046-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34076
 gaceta_fecha: "2016-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34076 (2016-07-04)|La Gaceta 34076]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34076 (2016-07-04) - Reglamento Consejo de Seguridad Vial +6|La Gaceta 34076]]"
 paginas: "A. 12 - 15"
 sumario: "Decreto Ejecutivo Número PCM-046-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160704-34076/download"
@@ -21,7 +21,7 @@ huella: "c02d40d2d6cb7edc"
 | Tipo de acto | Decreto |
 | Número | PCM-046-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34076 (2016-07-04)\|La Gaceta 34076]] del 2016-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34076 (2016-07-04) - Reglamento Consejo de Seguridad Vial +6\|La Gaceta 34076]] del 2016-07-04 |
 | Páginas | A. 12 - 15 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-046-2016 |
 

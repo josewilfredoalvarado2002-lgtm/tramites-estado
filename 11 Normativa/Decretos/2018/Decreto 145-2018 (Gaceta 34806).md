@@ -6,7 +6,7 @@ titulo: "DECRETO No. 145-2018."
 emisor: "Poder Legislativo"
 gaceta_numero: 34806
 gaceta_fecha: "2018-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34806 (2018-11-28)|La Gaceta 34806]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34806 (2018-11-28) - Ley Micro y Pequeña Empresa +4|La Gaceta 34806]]"
 paginas: "A. 52 - 56"
 sumario: "Decretos Nos. 114-2018 y 145-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181128-347806/download"
@@ -21,7 +21,7 @@ huella: "1d4c6d2d1f2cba3a"
 | Tipo de acto | Decreto |
 | Número | 145-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34806 (2018-11-28)\|La Gaceta 34806]] del 2018-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34806 (2018-11-28) - Ley Micro y Pequeña Empresa +4\|La Gaceta 34806]] del 2018-11-28 |
 | Páginas | A. 52 - 56 |
 | Según el sumario de La Gaceta | Decretos Nos. 114-2018 y 145-2018. |
 

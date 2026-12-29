@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1066-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37070
 gaceta_fecha: "2026-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37070 (2026-02-14)|La Gaceta 37070]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37070 (2026-02-14) - Personalidad jurídica agua La Ciénega|La Gaceta 37070]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1066-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260214-37070/download"
@@ -21,7 +21,7 @@ huella: "2a942469562bb6ff"
 | Tipo de acto | Resolución |
 | Número | 1066-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37070 (2026-02-14)\|La Gaceta 37070]] del 2026-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37070 (2026-02-14) - Personalidad jurídica agua La Ciénega\|La Gaceta 37070]] del 2026-02-14 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1066-2025 |
 

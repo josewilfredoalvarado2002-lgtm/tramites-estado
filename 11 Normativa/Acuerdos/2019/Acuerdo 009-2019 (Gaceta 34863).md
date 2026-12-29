@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 009-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34863
 gaceta_fecha: "2019-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05)|La Gaceta 34863]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05) - Reforma Decreto PCM-077-2018 +4|La Gaceta 34863]]"
 paginas: "A. 14 - 16"
 sumario: "Acuerdo Ministerial No. 009-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190205-34863/download"
@@ -21,7 +21,7 @@ huella: "a615304ba05522a0"
 | Tipo de acto | Acuerdo |
 | Número | 009-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05)\|La Gaceta 34863]] del 2019-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34863 (2019-02-05) - Reforma Decreto PCM-077-2018 +4\|La Gaceta 34863]] del 2019-02-05 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 009-2019 |
 

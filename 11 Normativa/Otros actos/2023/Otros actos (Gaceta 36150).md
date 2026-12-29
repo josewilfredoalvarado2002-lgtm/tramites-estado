@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Número: 01-2022"
 emisor: "INSTITUTO HONDUREÑO PARA LA PREVENCIÓN DEL ALCOHOLISMO, DROGADICCIÓN Y FARMACODEPENDENCIA"
 gaceta_numero: 36150
 gaceta_fecha: "2023-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36150 (2023-02-08)|La Gaceta 36150]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36150 (2023-02-08) - Reglamento Registro y Certificación IHADFA|La Gaceta 36150]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Número: 01-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230208-36150/download"
@@ -21,7 +21,7 @@ huella: "03560b15546c9c3b"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO HONDUREÑO PARA LA PREVENCIÓN DEL ALCOHOLISMO, DROGADICCIÓN Y FARMACODEPENDENCIA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36150 (2023-02-08)\|La Gaceta 36150]] del 2023-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36150 (2023-02-08) - Reglamento Registro y Certificación IHADFA\|La Gaceta 36150]] del 2023-02-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número: 01-2022 |
 

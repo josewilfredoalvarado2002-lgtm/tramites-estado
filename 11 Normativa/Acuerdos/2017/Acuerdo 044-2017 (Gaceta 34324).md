@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 044-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34324
 gaceta_fecha: "2017-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34324 (2017-04-27)|La Gaceta 34324]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34324 (2017-04-27) - Gastos de representación de la AHAC +2|La Gaceta 34324]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 044-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170427-34324/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 044-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34324 (2017-04-27)\|La Gaceta 34324]] del 2017-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34324 (2017-04-27) - Gastos de representación de la AHAC +2\|La Gaceta 34324]] del 2017-04-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 044-2017 |
 

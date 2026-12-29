@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-026-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32522
 gaceta_fecha: "2011-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32522 (2011-05-23)|La Gaceta 32522]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32522 (2011-05-23) - Instrucciones a Secretarías de Estado +2|La Gaceta 32522]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-026-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110523-32522/download"
@@ -21,7 +21,7 @@ huella: "8e520a49280f49d5"
 | Tipo de acto | Decreto |
 | Número | PCM-026-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32522 (2011-05-23)\|La Gaceta 32522]] del 2011-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32522 (2011-05-23) - Instrucciones a Secretarías de Estado +2\|La Gaceta 32522]] del 2011-05-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-026-2011. |
 

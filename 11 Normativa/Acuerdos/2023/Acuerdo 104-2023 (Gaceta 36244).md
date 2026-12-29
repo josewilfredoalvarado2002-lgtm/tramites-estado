@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 104-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36244
 gaceta_fecha: "2023-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36244 (2023-06-02)|La Gaceta 36244]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36244 (2023-06-02) - Garantía de Derechos de la Niñez +2|La Gaceta 36244]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo Número 104-2023Acuerdo Ministerial No. 061-SEP-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230602-36244/download"
@@ -21,7 +21,7 @@ huella: "d21b703ee4eb9d30"
 | Tipo de acto | Acuerdo |
 | Número | 104-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36244 (2023-06-02)\|La Gaceta 36244]] del 2023-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36244 (2023-06-02) - Garantía de Derechos de la Niñez +2\|La Gaceta 36244]] del 2023-06-02 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 104-2023Acuerdo Ministerial No. 061-SEP-2023 |
 

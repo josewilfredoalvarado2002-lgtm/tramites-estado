@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 001-2025"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 36875
 gaceta_fecha: "2025-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36875 (2025-06-27)|La Gaceta 36875]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36875 (2025-06-27) - Reglamento de Viáticos de la UNAH +2|La Gaceta 36875]]"
 paginas: "A. 13 - 16"
 sumario: "Acuerdo Ejecutivo Número 001-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250627-36875/download"
@@ -21,7 +21,7 @@ huella: "8caf983b03c0e839"
 | Tipo de acto | Acuerdo |
 | Número | 001-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36875 (2025-06-27)\|La Gaceta 36875]] del 2025-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36875 (2025-06-27) - Reglamento de Viáticos de la UNAH +2\|La Gaceta 36875]] del 2025-06-27 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 001-2025 |
 

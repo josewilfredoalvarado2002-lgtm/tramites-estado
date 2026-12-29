@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SEDH-003-2024"
 emisor: "Secretaría de Estado en el Despacho de Derechos Humanos"
 gaceta_numero: 36723
 gaceta_fecha: "2024-12-24"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36723 (2024-12-24)|La Gaceta 36723]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36723 (2024-12-24) - Condecoración Gran Cruz Fuerzas Armadas +1|La Gaceta 36723]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo Ejecutivo No. SEDH-003-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241224-36723/download"
@@ -21,7 +21,7 @@ huella: "2f9ec926035368e1"
 | Tipo de acto | Acuerdo |
 | Número | SEDH-003-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36723 (2024-12-24)\|La Gaceta 36723]] del 2024-12-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36723 (2024-12-24) - Condecoración Gran Cruz Fuerzas Armadas +1\|La Gaceta 36723]] del 2024-12-24 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. SEDH-003-2024 |
 

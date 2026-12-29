@@ -6,7 +6,7 @@ titulo: "DECRETO No. 364-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33527
 gaceta_fecha: "2014-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33527 (2014-09-09)|La Gaceta 33527]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33527 (2014-09-09) - Reforma Ley Electoral, artículo 113 +4|La Gaceta 33527]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140909-33527/download"
@@ -21,7 +21,7 @@ huella: "eb1eaabc36d81a8c"
 | Tipo de acto | Decreto |
 | Número | 364-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33527 (2014-09-09)\|La Gaceta 33527]] del 2014-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33527 (2014-09-09) - Reforma Ley Electoral, artículo 113 +4\|La Gaceta 33527]] del 2014-09-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

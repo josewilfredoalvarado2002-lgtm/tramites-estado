@@ -6,7 +6,7 @@ titulo: "DECRETO No. 59-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34804
 gaceta_fecha: "2018-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34804 (2018-11-26)|La Gaceta 34804]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34804 (2018-11-26) - Contrato 141-2014 de energía +1|La Gaceta 34804]]"
 paginas: "A. 1 - 62"
 sumario: "Decreto No. 59-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181126-347804/download"
@@ -21,7 +21,7 @@ huella: "a3f2c220fc1bb8d9"
 | Tipo de acto | Decreto |
 | Número | 59-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34804 (2018-11-26)\|La Gaceta 34804]] del 2018-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34804 (2018-11-26) - Contrato 141-2014 de energía +1\|La Gaceta 34804]] del 2018-11-26 |
 | Páginas | A. 1 - 62 |
 | Según el sumario de La Gaceta | Decreto No. 59-2016 |
 

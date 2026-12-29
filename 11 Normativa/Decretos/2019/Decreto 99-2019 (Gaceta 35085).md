@@ -6,7 +6,7 @@ titulo: "DECRETO No. 99-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35085
 gaceta_fecha: "2019-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35085 (2019-10-30)|La Gaceta 35085]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35085 (2019-10-30) - Traslado presupuestario +2|La Gaceta 35085]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos. 99-2019, 108-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191030-35085/download"
@@ -21,7 +21,7 @@ huella: "7c8028fa648737fe"
 | Tipo de acto | Decreto |
 | Número | 99-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35085 (2019-10-30)\|La Gaceta 35085]] del 2019-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35085 (2019-10-30) - Traslado presupuestario +2\|La Gaceta 35085]] del 2019-10-30 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos. 99-2019, 108-2019 |
 

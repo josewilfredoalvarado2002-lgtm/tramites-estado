@@ -6,7 +6,7 @@ titulo: "DECRETO No. 58-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33828
 gaceta_fecha: "2015-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33828 (2015-09-07)|La Gaceta 33828]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33828 (2015-09-07) - Ley del Sistema 911 +1|La Gaceta 33828]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150907-33828/download"
@@ -21,7 +21,7 @@ huella: "36c13820dee05dd8"
 | Tipo de acto | Decreto |
 | Número | 58-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33828 (2015-09-07)\|La Gaceta 33828]] del 2015-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33828 (2015-09-07) - Ley del Sistema 911 +1\|La Gaceta 33828]] del 2015-09-07 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

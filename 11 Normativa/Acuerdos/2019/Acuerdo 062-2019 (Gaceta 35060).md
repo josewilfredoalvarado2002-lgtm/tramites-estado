@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 062-2019"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 35060
 gaceta_fecha: "2019-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35060 (2019-09-27)|La Gaceta 35060]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35060 (2019-09-27) - Reglamento Escuela de Mandos Navales|La Gaceta 35060]]"
 paginas: "A. 1 - 36"
 sumario: "Acuerdo S.D.N. No. 062-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190927-35060/download"
@@ -21,7 +21,7 @@ huella: "fd1ca08f96ff5567"
 | Tipo de acto | Acuerdo |
 | Número | 062-2019 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35060 (2019-09-27)\|La Gaceta 35060]] del 2019-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35060 (2019-09-27) - Reglamento Escuela de Mandos Navales\|La Gaceta 35060]] del 2019-09-27 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 062-2019 |
 

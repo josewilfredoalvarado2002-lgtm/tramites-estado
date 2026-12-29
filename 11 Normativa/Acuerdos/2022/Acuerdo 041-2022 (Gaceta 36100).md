@@ -6,7 +6,7 @@ titulo: "ACUERDO 041-2022"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36100
 gaceta_fecha: "2022-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36100 (2022-12-12)|La Gaceta 36100]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36100 (2022-12-12) - Suspensión de planes de manejo +1|La Gaceta 36100]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo 041-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221212-36100/download"
@@ -21,7 +21,7 @@ huella: "a853c6a63b152b0c"
 | Tipo de acto | Acuerdo |
 | Número | 041-2022 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36100 (2022-12-12)\|La Gaceta 36100]] del 2022-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36100 (2022-12-12) - Suspensión de planes de manejo +1\|La Gaceta 36100]] del 2022-12-12 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo 041-2022 |
 

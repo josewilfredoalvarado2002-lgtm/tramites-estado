@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 080-2021"
 emisor: "Secretaría de Agricultur y Ganadería"
 gaceta_numero: 35649
 gaceta_fecha: "2021-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35649 (2021-07-07)|La Gaceta 35649]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35649 (2021-07-07) - Comité Técnico Legal de Aduanas +4|La Gaceta 35649]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. 080-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210707-35649/download"
@@ -21,7 +21,7 @@ huella: "1b4b2c7d30f7a20f"
 | Tipo de acto | Acuerdo |
 | Número | 080-2021 |
 | Emisor | Secretaría de Agricultur y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35649 (2021-07-07)\|La Gaceta 35649]] del 2021-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35649 (2021-07-07) - Comité Técnico Legal de Aduanas +4\|La Gaceta 35649]] del 2021-07-07 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 080-2021 |
 

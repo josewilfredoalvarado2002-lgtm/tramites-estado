@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35995
 gaceta_fecha: "2022-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35995 (2022-08-06)|La Gaceta 35995]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35995 (2022-08-06) - Crédito, Municipalidad de Cucuyagua +2|La Gaceta 35995]]"
 paginas: "A. 6 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220806-35995/download"
@@ -21,7 +21,7 @@ huella: "0a178c3f0ff5cf0f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35995 (2022-08-06)\|La Gaceta 35995]] del 2022-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35995 (2022-08-06) - Crédito, Municipalidad de Cucuyagua +2\|La Gaceta 35995]] del 2022-08-06 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

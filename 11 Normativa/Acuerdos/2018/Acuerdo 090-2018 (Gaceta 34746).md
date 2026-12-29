@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 090-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34746
 gaceta_fecha: "2018-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34746 (2018-09-17)|La Gaceta 34746]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34746 (2018-09-17) - Delegaciones (5)|La Gaceta 34746]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ministeriales Nos. 090-2018, 091-2018, 092-2018 y 093-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180917-34746/download"
@@ -21,7 +21,7 @@ huella: "d984e787837b7cc4"
 | Tipo de acto | Acuerdo |
 | Número | 090-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34746 (2018-09-17)\|La Gaceta 34746]] del 2018-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34746 (2018-09-17) - Delegaciones (5)\|La Gaceta 34746]] del 2018-09-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 090-2018, 091-2018, 092-2018 y 093-2018 |
 

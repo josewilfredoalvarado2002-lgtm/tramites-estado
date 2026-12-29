@@ -6,7 +6,7 @@ titulo: "DECRETO No. 292-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33392
 gaceta_fecha: "2014-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33392 (2014-03-29)|La Gaceta 33392]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33392 (2014-03-29) - Ley del Consejo Económico y Social|La Gaceta 33392]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140329-33392/download"
@@ -21,7 +21,7 @@ huella: "d9d618046d6606a3"
 | Tipo de acto | Decreto |
 | Número | 292-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33392 (2014-03-29)\|La Gaceta 33392]] del 2014-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33392 (2014-03-29) - Ley del Consejo Económico y Social\|La Gaceta 33392]] del 2014-03-29 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

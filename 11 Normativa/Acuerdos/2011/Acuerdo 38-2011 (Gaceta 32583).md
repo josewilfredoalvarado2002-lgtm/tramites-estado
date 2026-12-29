@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 38-2011"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN"
 gaceta_numero: 32583
 gaceta_fecha: "2011-08-02"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32583 (2011-08-02)|La Gaceta 32583]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32583 (2011-08-02) - Rectificación de nombramiento +3|La Gaceta 32583]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 18-B-2011, 38-2011, 2011-2011, 2012-2011. (014-2010 y GDO-110-2010 “B-36”)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110802-32583/download"
@@ -21,7 +21,7 @@ huella: "f71260186b4531f8"
 | Tipo de acto | Acuerdo |
 | Número | 38-2011 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32583 (2011-08-02)\|La Gaceta 32583]] del 2011-08-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32583 (2011-08-02) - Rectificación de nombramiento +3\|La Gaceta 32583]] del 2011-08-02 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 18-B-2011, 38-2011, 2011-2011, 2012-2011. (014-2010 y GDO-110-2010 “B-36”). |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 029-2019"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 35179
 gaceta_fecha: "2020-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35179 (2020-02-19)|La Gaceta 35179]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35179 (2020-02-19) - Organigrama del ICF|La Gaceta 35179]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo número 029-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200219-35179/download"
@@ -21,7 +21,7 @@ huella: "712a0a03192e9b69"
 | Tipo de acto | Acuerdo |
 | Número | 029-2019 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35179 (2020-02-19)\|La Gaceta 35179]] del 2020-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35179 (2020-02-19) - Organigrama del ICF\|La Gaceta 35179]] del 2020-02-19 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número 029-2019 |
 

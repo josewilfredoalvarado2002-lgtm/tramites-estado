@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 027-2021"
 emisor: "Presidencia de la República"
 gaceta_numero: 35682
 gaceta_fecha: "2021-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35682 (2021-08-09)|La Gaceta 35682]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35682 (2021-08-09) - Autorización a la PGR, escritura pública +2|La Gaceta 35682]]"
 paginas: "A. 7 - 12"
 sumario: "Acuerdo Ejecutivo número 027-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210809-35682/download"
@@ -21,7 +21,7 @@ huella: "c56f4f211fbbd62b"
 | Tipo de acto | Acuerdo |
 | Número | 027-2021 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35682 (2021-08-09)\|La Gaceta 35682]] del 2021-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35682 (2021-08-09) - Autorización a la PGR, escritura pública +2\|La Gaceta 35682]] del 2021-08-09 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 027-2021 |
 

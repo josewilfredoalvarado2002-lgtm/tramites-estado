@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 0668-SE-2022"
 emisor: "SECRETARÍA DE EDUCACIÓN"
 gaceta_numero: 36045
 gaceta_fecha: "2022-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36045 (2022-10-06)|La Gaceta 36045]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36045 (2022-10-06) - Normas de Evaluación de los Aprendizajes|La Gaceta 36045]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 0668-SE-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221006-36045/download"
@@ -21,7 +21,7 @@ huella: "65467aca0f5cb822"
 | Tipo de acto | Acuerdo |
 | Número | 0668-SE-2022 |
 | Emisor | SECRETARÍA DE EDUCACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36045 (2022-10-06)\|La Gaceta 36045]] del 2022-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36045 (2022-10-06) - Normas de Evaluación de los Aprendizajes\|La Gaceta 36045]] del 2022-10-06 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0668-SE-2022 |
 

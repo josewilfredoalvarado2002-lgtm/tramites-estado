@@ -6,7 +6,7 @@ titulo: "ACUERDO INSTITUCIONAL No. ICF-112-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 37047
 gaceta_fecha: "2026-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37047 (2026-01-19)|La Gaceta 37047]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37047 (2026-01-19) - Reforma Ley de Protección al Adulto Mayor +8|La Gaceta 37047]]"
 paginas: "A. 10 - 13"
 sumario: "Acuerdos Institucionales Nos. ICF-111-2025, ICF-112-2025, 114-2025, ICF-115-2025, ICF-118-2025, ICF-123-2025, ICF-125-2025, ICF-127-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260119-37047/download"
@@ -21,7 +21,7 @@ huella: "c7d57cd89143bf87"
 | Tipo de acto | Acuerdo |
 | Número | ICF-112-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37047 (2026-01-19)\|La Gaceta 37047]] del 2026-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37047 (2026-01-19) - Reforma Ley de Protección al Adulto Mayor +8\|La Gaceta 37047]] del 2026-01-19 |
 | Páginas | A. 10 - 13 |
 | Según el sumario de La Gaceta | Acuerdos Institucionales Nos. ICF-111-2025, ICF-112-2025, 114-2025, ICF-115-2025, ICF-118-2025, ICF-123-2025, ICF-125-2025, ICF-127-2025 |
 

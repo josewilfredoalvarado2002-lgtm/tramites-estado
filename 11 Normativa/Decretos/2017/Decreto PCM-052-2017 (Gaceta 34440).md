@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-052-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34440
 gaceta_fecha: "2017-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11)|La Gaceta 34440]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11) - Reforma Reglamento de Bonos ENEE 2013 +5|La Gaceta 34440]]"
 paginas: "A. 46 - 108"
 sumario: "Decreto Ejecutivo número PCM-052-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170911-34440/download"
@@ -21,7 +21,7 @@ huella: "ed2f9996952909f3"
 | Tipo de acto | Decreto |
 | Número | PCM-052-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11)\|La Gaceta 34440]] del 2017-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34440 (2017-09-11) - Reforma Reglamento de Bonos ENEE 2013 +5\|La Gaceta 34440]] del 2017-09-11 |
 | Páginas | A. 46 - 108 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-052-2017 |
 

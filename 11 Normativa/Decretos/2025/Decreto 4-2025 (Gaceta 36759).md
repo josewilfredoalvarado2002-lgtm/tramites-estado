@@ -6,7 +6,7 @@ titulo: "DECRETO No. 4-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 36759
 gaceta_fecha: "2025-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36759 (2025-02-06)|La Gaceta 36759]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36759 (2025-02-06) - Presupuesto General 2025 +1|La Gaceta 36759]]"
 paginas: "A. 1 - 186"
 sumario: "Decretos Nos. 4-2025, 5-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250206-36759/download"
@@ -21,7 +21,7 @@ huella: "ab3b47e6b0f0c61d"
 | Tipo de acto | Decreto |
 | Número | 4-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36759 (2025-02-06)\|La Gaceta 36759]] del 2025-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36759 (2025-02-06) - Presupuesto General 2025 +1\|La Gaceta 36759]] del 2025-02-06 |
 | Páginas | A. 1 - 186 |
 | Según el sumario de La Gaceta | Decretos Nos. 4-2025, 5-2025 |
 

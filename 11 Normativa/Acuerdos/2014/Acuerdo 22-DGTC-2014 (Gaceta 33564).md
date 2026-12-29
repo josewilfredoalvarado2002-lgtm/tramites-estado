@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 22-DGTC-2014"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación"
 gaceta_numero: 33564
 gaceta_fecha: "2014-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25)|La Gaceta 33564]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25) - Reglamento Ley de Generación de Empleo +11|La Gaceta 33564]]"
 paginas: "A. 16 - 31"
 sumario: "Acuerdo Ejecutivo Número 22-DGTC-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141025-33564/download"
@@ -21,7 +21,7 @@ huella: "06a6ff54761bc753"
 | Tipo de acto | Acuerdo |
 | Número | 22-DGTC-2014 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25)\|La Gaceta 33564]] del 2014-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25) - Reglamento Ley de Generación de Empleo +11\|La Gaceta 33564]] del 2014-10-25 |
 | Páginas | A. 16 - 31 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 22-DGTC-2014. |
 

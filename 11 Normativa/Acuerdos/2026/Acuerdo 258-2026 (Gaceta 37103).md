@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 258-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37103
 gaceta_fecha: "2026-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25)|La Gaceta 37103]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25) - Ratificación Acuerdo 001-SRECIDSM-2026 +5|La Gaceta 37103]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 258-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260325-37103/download"
@@ -21,7 +21,7 @@ huella: "e243613eaaa27aa9"
 | Tipo de acto | Acuerdo |
 | Número | 258-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25)\|La Gaceta 37103]] del 2026-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37103 (2026-03-25) - Ratificación Acuerdo 001-SRECIDSM-2026 +5\|La Gaceta 37103]] del 2026-03-25 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 258-2026 |
 

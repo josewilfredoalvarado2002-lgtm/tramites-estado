@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 147-SEDESOL-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social"
 gaceta_numero: 36973
 gaceta_fecha: "2025-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36973 (2025-10-22)|La Gaceta 36973]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36973 (2025-10-22) - Contingente de maíz blanco +2|La Gaceta 36973]]"
 paginas: "A. 5 - 10"
 sumario: "Acuerdo Ministerial No. 147-SEDESOL-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251022-36973/download"
@@ -21,7 +21,7 @@ huella: "f9f54bd981c0e0f9"
 | Tipo de acto | Acuerdo |
 | Número | 147-SEDESOL-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36973 (2025-10-22)\|La Gaceta 36973]] del 2025-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36973 (2025-10-22) - Contingente de maíz blanco +2\|La Gaceta 36973]] del 2025-10-22 |
 | Páginas | A. 5 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 147-SEDESOL-2025 |
 

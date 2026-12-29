@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 002-2025"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 36837
 gaceta_fecha: "2025-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36837 (2025-05-14)|La Gaceta 36837]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36837 (2025-05-14) - Ascensos en la Policía Nacional +1|La Gaceta 36837]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo Ejecutivo 002-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250514-36837/download"
@@ -21,7 +21,7 @@ huella: "464579f0feebc291"
 | Tipo de acto | Acuerdo |
 | Número | 002-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36837 (2025-05-14)\|La Gaceta 36837]] del 2025-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36837 (2025-05-14) - Ascensos en la Policía Nacional +1\|La Gaceta 36837]] del 2025-05-14 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 002-2025 |
 

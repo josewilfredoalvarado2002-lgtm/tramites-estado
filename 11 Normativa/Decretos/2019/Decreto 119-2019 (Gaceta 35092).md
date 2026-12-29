@@ -6,7 +6,7 @@ titulo: "DECRETO No. 119-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35092
 gaceta_fecha: "2019-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35092 (2019-11-07)|La Gaceta 35092]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35092 (2019-11-07) - Reforma Código Penal, artículo 635 +6|La Gaceta 35092]]"
 paginas: "A. 16"
 sumario: "Decreto No. 119-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191107-35092/download"
@@ -21,7 +21,7 @@ huella: "2758100d2226e582"
 | Tipo de acto | Decreto |
 | Número | 119-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35092 (2019-11-07)\|La Gaceta 35092]] del 2019-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35092 (2019-11-07) - Reforma Código Penal, artículo 635 +6\|La Gaceta 35092]] del 2019-11-07 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Decreto No. 119-2019 |
 

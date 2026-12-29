@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 439-2012"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32814
 gaceta_fecha: "2012-05-08"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32814 (2012-05-08)|La Gaceta 32814]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32814 (2012-05-08) - Delegación de firma de convenios de la ONCAE +3|La Gaceta 32814]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo No.: 439-2012 y Acuerdo Número 0444-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120508-32814/download"
@@ -21,7 +21,7 @@ huella: "8e34f5fcb0f223d1"
 | Tipo de acto | Acuerdo |
 | Número | 439-2012 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32814 (2012-05-08)\|La Gaceta 32814]] del 2012-05-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32814 (2012-05-08) - Delegación de firma de convenios de la ONCAE +3\|La Gaceta 32814]] del 2012-05-08 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No.: 439-2012 y Acuerdo Número 0444-2012. |
 

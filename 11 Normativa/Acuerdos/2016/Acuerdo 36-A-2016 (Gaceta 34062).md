@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 36-A-2016"
 emisor: "Secretaría de Derechos Humanos, Justicia Gobernación y Descentralización"
 gaceta_numero: 34062
 gaceta_fecha: "2016-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34062 (2016-06-17)|La Gaceta 34062]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34062 (2016-06-17) - Transferencia de ZOLITUR a Migración +2|La Gaceta 34062]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 28-A-2016Acuerdo Ejecutivo No.36-A-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160617-34062/download"
@@ -21,7 +21,7 @@ huella: "8cfc0553664bf7ef"
 | Tipo de acto | Acuerdo |
 | Número | 36-A-2016 |
 | Emisor | Secretaría de Derechos Humanos, Justicia Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34062 (2016-06-17)\|La Gaceta 34062]] del 2016-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34062 (2016-06-17) - Transferencia de ZOLITUR a Migración +2\|La Gaceta 34062]] del 2016-06-17 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 28-A-2016Acuerdo Ejecutivo No.36-A-2016 |
 

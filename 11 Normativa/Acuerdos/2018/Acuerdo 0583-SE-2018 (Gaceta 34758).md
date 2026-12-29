@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0583-SE-2018"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34758
 gaceta_fecha: "2018-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34758 (2018-10-01)|La Gaceta 34758]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34758 (2018-10-01) - Reglamento de Archivo, Educación|La Gaceta 34758]]"
 paginas: "A. 1 - 32"
 sumario: "Acuerdo No. 0583-SE-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181001-34758/download"
@@ -21,7 +21,7 @@ huella: "fe11f97d2e838b3f"
 | Tipo de acto | Acuerdo |
 | Número | 0583-SE-2018 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34758 (2018-10-01)\|La Gaceta 34758]] del 2018-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34758 (2018-10-01) - Reglamento de Archivo, Educación\|La Gaceta 34758]] del 2018-10-01 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. 0583-SE-2018 |
 

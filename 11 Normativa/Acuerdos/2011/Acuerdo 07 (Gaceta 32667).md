@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 07"
 emisor: "Corte Suprema de Justicia"
 gaceta_numero: 32667
 gaceta_fecha: "2011-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32667 (2011-11-12)|La Gaceta 32667]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32667 (2011-11-12) - Juzgado de Letras Penal Nacional|La Gaceta 32667]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 07.REGLAMENTO PARA LA EMISIÓN,ADMINISTRACIÓN, DISTRIBUCIÓNY USO DEL PAPEL ESPECIAL NOTARIAL"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111112-32667/download"
@@ -21,7 +21,7 @@ huella: "e701c555c81f3328"
 | Tipo de acto | Acuerdo |
 | Número | 07 |
 | Emisor | Corte Suprema de Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32667 (2011-11-12)\|La Gaceta 32667]] del 2011-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32667 (2011-11-12) - Juzgado de Letras Penal Nacional\|La Gaceta 32667]] del 2011-11-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 07.REGLAMENTO PARA LA EMISIÓN,ADMINISTRACIÓN, DISTRIBUCIÓNY USO DEL PAPEL ESPECIAL NOTARIAL |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 182-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32991
 gaceta_fecha: "2012-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32991 (2012-12-04)|La Gaceta 32991]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32991 (2012-12-04) - Ley Exoneración de Combustibles +6|La Gaceta 32991]]"
 paginas: "A. 11 - 12"
 sumario: "Decretos Nos.: 181-2012, 182-2012, 183 2012 y 184-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121204-32991/download"
@@ -21,7 +21,7 @@ huella: "2a99bc9f7191310e"
 | Tipo de acto | Decreto |
 | Número | 182-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32991 (2012-12-04)\|La Gaceta 32991]] del 2012-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32991 (2012-12-04) - Ley Exoneración de Combustibles +6\|La Gaceta 32991]] del 2012-12-04 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos.: 181-2012, 182-2012, 183 2012 y 184-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 057-B-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33619
 gaceta_fecha: "2014-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33619 (2014-12-30)|La Gaceta 33619]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33619 (2014-12-30) - Reforma Ley Alianza Público-Privada +4|La Gaceta 33619]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo Ejecutivo No. 057-A-2014 y 057-B-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141230-33619/download"
@@ -21,7 +21,7 @@ huella: "69d4ba7332b2526d"
 | Tipo de acto | Acuerdo |
 | Número | 057-B-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33619 (2014-12-30)\|La Gaceta 33619]] del 2014-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33619 (2014-12-30) - Reforma Ley Alianza Público-Privada +4\|La Gaceta 33619]] del 2014-12-30 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 057-A-2014 y 057-B-2014. |
 

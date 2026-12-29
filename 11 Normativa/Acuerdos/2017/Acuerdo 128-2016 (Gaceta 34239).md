@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 128-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34239
 gaceta_fecha: "2017-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34239 (2017-01-14)|La Gaceta 34239]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34239 (2017-01-14) - Bancos de materiales, SERMACO +1|La Gaceta 34239]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo Ministerial No. 128-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170114-34239/download"
@@ -21,7 +21,7 @@ huella: "d9876a0c85c4981b"
 | Tipo de acto | Acuerdo |
 | Número | 128-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34239 (2017-01-14)\|La Gaceta 34239]] del 2017-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34239 (2017-01-14) - Bancos de materiales, SERMACO +1\|La Gaceta 34239]] del 2017-01-14 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 128-2016 |
 

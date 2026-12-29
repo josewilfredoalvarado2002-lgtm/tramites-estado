@@ -6,7 +6,7 @@ titulo: "DECRETO No. 54-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35963
 gaceta_fecha: "2022-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35963 (2022-06-30)|La Gaceta 35963]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35963 (2022-06-30) - Ajuste tarifario de la ENEE +1|La Gaceta 35963]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto No. 54-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220630-35963/download"
@@ -21,7 +21,7 @@ huella: "20777845edc6deca"
 | Tipo de acto | Decreto |
 | Número | 54-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35963 (2022-06-30)\|La Gaceta 35963]] del 2022-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35963 (2022-06-30) - Ajuste tarifario de la ENEE +1\|La Gaceta 35963]] del 2022-06-30 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 54-2022 |
 

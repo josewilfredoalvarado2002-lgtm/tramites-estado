@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. IHTT-00012-2024"
 emisor: "Instituto Hondureño del Transporte Terrestre IHTT"
 gaceta_numero: 36704
 gaceta_fecha: "2024-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36704 (2024-12-02)|La Gaceta 36704]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36704 (2024-12-02) - Reglamento Comité de Ejecución y Caja +4|La Gaceta 36704]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos de Delegación Nos. IHTT-00012-2024, IHTT-00013-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241202-36704/download"
@@ -21,7 +21,7 @@ huella: "b4373d502b9da004"
 | Tipo de acto | Acuerdo |
 | Número | IHTT-00012-2024 |
 | Emisor | Instituto Hondureño del Transporte Terrestre IHTT |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36704 (2024-12-02)\|La Gaceta 36704]] del 2024-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36704 (2024-12-02) - Reglamento Comité de Ejecución y Caja +4\|La Gaceta 36704]] del 2024-12-02 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos de Delegación Nos. IHTT-00012-2024, IHTT-00013-2024 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 28-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33131
 gaceta_fecha: "2013-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23)|La Gaceta 33131]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23) - Reforma Decreto 229-2011 +10|La Gaceta 33131]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130523-33131/download"
@@ -21,7 +21,7 @@ huella: "3a77c2532ff467b5"
 | Tipo de acto | Decreto |
 | Número | 28-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23)\|La Gaceta 33131]] del 2013-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23) - Reforma Decreto 229-2011 +10\|La Gaceta 33131]] del 2013-05-23 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 1645"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32723
 gaceta_fecha: "2012-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32723 (2012-01-17)|La Gaceta 32723]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32723 (2012-01-17) - Salario mínimo 2012 +2|La Gaceta 32723]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos. 1605 y 1645."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210117-32722/download"
@@ -21,7 +21,7 @@ huella: "56bdc7b542b10be9"
 | Tipo de acto | Acuerdo |
 | Número | 1645 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32723 (2012-01-17)\|La Gaceta 32723]] del 2012-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32723 (2012-01-17) - Salario mínimo 2012 +2\|La Gaceta 32723]] del 2012-01-17 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1605 y 1645. |
 

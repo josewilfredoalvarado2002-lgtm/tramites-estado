@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 608-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33582
 gaceta_fecha: "2014-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33582 (2014-11-15)|La Gaceta 33582]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33582 (2014-11-15) - Normas para el Cierre Contable 2014|La Gaceta 33582]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 608-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141115-33582/download"
@@ -21,7 +21,7 @@ huella: "aeabdb57be71bf19"
 | Tipo de acto | Acuerdo |
 | Número | 608-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33582 (2014-11-15)\|La Gaceta 33582]] del 2014-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33582 (2014-11-15) - Normas para el Cierre Contable 2014\|La Gaceta 33582]] del 2014-11-15 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 608-2014. |
 

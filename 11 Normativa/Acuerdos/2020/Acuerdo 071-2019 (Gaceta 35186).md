@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 071-2019"
 emisor: "Agencia de Regulación Sanitaria"
 gaceta_numero: 35186
 gaceta_fecha: "2020-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35186 (2020-02-27)|La Gaceta 35186]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35186 (2020-02-27) - Lineamientos, Comité de Asignaciones DINAF +6|La Gaceta 35186]]"
 paginas: "A. 7"
 sumario: "Acuerdos Nos. 055-2019, 066-2019, 071-2019, 072-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200227-35186/download"
@@ -21,7 +21,7 @@ huella: "4b45056f9570dc17"
 | Tipo de acto | Acuerdo |
 | Número | 071-2019 |
 | Emisor | Agencia de Regulación Sanitaria |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35186 (2020-02-27)\|La Gaceta 35186]] del 2020-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35186 (2020-02-27) - Lineamientos, Comité de Asignaciones DINAF +6\|La Gaceta 35186]] del 2020-02-27 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 055-2019, 066-2019, 071-2019, 072-2019 |
 

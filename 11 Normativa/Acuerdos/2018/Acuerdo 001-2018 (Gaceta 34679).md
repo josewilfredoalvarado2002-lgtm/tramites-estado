@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 001-2018"
 emisor: "Secretaría de Estado en el Despacho de Turismo"
 gaceta_numero: 34679
 gaceta_fecha: "2018-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29)|La Gaceta 34679]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29) - Gabinete de Simplificación Administrativa +3|La Gaceta 34679]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo Ejecutivo No. 001-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180629-34679/download"
@@ -21,7 +21,7 @@ huella: "86a39692828306ca"
 | Tipo de acto | Acuerdo |
 | Número | 001-2018 |
 | Emisor | Secretaría de Estado en el Despacho de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29)\|La Gaceta 34679]] del 2018-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34679 (2018-06-29) - Gabinete de Simplificación Administrativa +3\|La Gaceta 34679]] del 2018-06-29 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 001-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 28-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32999
 gaceta_fecha: "2012-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32999 (2012-12-13)|La Gaceta 32999]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32999 (2012-12-13) - Dispensas de edictos matrimoniales (5)|La Gaceta 32999]]"
 paginas: "A. 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121213-32999/download"
@@ -21,7 +21,7 @@ huella: "1fcdd695b571be3e"
 | Tipo de acto | Acuerdo |
 | Número | 28-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32999 (2012-12-13)\|La Gaceta 32999]] del 2012-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32999 (2012-12-13) - Dispensas de edictos matrimoniales (5)\|La Gaceta 32999]] del 2012-12-13 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

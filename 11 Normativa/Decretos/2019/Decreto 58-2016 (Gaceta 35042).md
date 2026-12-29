@@ -6,7 +6,7 @@ titulo: "DECRETO NO. 58-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 35042
 gaceta_fecha: "2019-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35042 (2019-09-06)|La Gaceta 35042]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35042 (2019-09-06) - Contrato 152-2014 de energía +2|La Gaceta 35042]]"
 paginas: "A. 1 - 66"
 sumario: "Decreto No. 58-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190906-35042/download"
@@ -21,7 +21,7 @@ huella: "1d9e21c0c680c3ae"
 | Tipo de acto | Decreto |
 | Número | 58-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35042 (2019-09-06)\|La Gaceta 35042]] del 2019-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35042 (2019-09-06) - Contrato 152-2014 de energía +2\|La Gaceta 35042]] del 2019-09-06 |
 | Páginas | A. 1 - 66 |
 | Según el sumario de La Gaceta | Decreto No. 58-2016 |
 

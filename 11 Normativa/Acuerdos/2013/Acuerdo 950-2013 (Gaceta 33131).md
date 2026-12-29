@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 950-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33131
 gaceta_fecha: "2013-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23)|La Gaceta 33131]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23) - Reforma Decreto 229-2011 +10|La Gaceta 33131]]"
 paginas: "A. 12 - 13"
 sumario: "Acuerdos Nos.: 947-2013, 948-2013,949-2013, 950-2013, 3042-2012, 1583-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130523-33131/download"
@@ -21,7 +21,7 @@ huella: "3fd886c5339201bf"
 | Tipo de acto | Acuerdo |
 | Número | 950-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23)\|La Gaceta 33131]] del 2013-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33131 (2013-05-23) - Reforma Decreto 229-2011 +10\|La Gaceta 33131]] del 2013-05-23 |
 | Páginas | A. 12 - 13 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 947-2013, 948-2013,949-2013, 950-2013, 3042-2012, 1583-2012. |
 

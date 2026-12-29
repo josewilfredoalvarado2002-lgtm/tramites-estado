@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 521-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33888
 gaceta_fecha: "2015-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33888 (2015-11-20)|La Gaceta 33888]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33888 (2015-11-20) - Baja Honrosa en Cuerpo de Bomberos|La Gaceta 33888]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 521-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151120-33888/download"
@@ -21,7 +21,7 @@ huella: "cad77c4a8b650f3c"
 | Tipo de acto | Acuerdo |
 | Número | 521-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33888 (2015-11-20)\|La Gaceta 33888]] del 2015-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33888 (2015-11-20) - Baja Honrosa en Cuerpo de Bomberos\|La Gaceta 33888]] del 2015-11-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 521-2015. |
 

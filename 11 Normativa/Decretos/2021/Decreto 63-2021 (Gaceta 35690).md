@@ -6,7 +6,7 @@ titulo: "DECRETO No. 63-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35690
 gaceta_fecha: "2021-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35690 (2021-08-17)|La Gaceta 35690]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35690 (2021-08-17) - Préstamo BCIE 2262 +1|La Gaceta 35690]]"
 paginas: "A. 1 - 54"
 sumario: "Decreto No. 63-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210817-35690/download"
@@ -21,7 +21,7 @@ huella: "c2bef817d336c2ed"
 | Tipo de acto | Decreto |
 | Número | 63-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35690 (2021-08-17)\|La Gaceta 35690]] del 2021-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35690 (2021-08-17) - Préstamo BCIE 2262 +1\|La Gaceta 35690]] del 2021-08-17 |
 | Páginas | A. 1 - 54 |
 | Según el sumario de La Gaceta | Decreto No. 63-2021 |
 

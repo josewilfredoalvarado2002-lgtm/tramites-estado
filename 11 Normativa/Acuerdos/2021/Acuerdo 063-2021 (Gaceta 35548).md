@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 063-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35548
 gaceta_fecha: "2021-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35548 (2021-03-19)|La Gaceta 35548]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35548 (2021-03-19) - Reforma Reglamento de Cajas Chicas +3|La Gaceta 35548]]"
 paginas: "A. 10 - 11"
 sumario: "Acuerdo Ministerial No. 063-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210319-35548/download"
@@ -21,7 +21,7 @@ huella: "b4bd28c1695c2d2a"
 | Tipo de acto | Acuerdo |
 | Número | 063-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35548 (2021-03-19)\|La Gaceta 35548]] del 2021-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35548 (2021-03-19) - Reforma Reglamento de Cajas Chicas +3\|La Gaceta 35548]] del 2021-03-19 |
 | Páginas | A. 10 - 11 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 063-2021 |
 

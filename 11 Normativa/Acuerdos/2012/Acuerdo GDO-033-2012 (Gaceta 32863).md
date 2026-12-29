@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-033-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32863
 gaceta_fecha: "2012-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32863 (2012-07-04)|La Gaceta 32863]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32863 (2012-07-04) - Estrategia de abordaje ITS, VIH y Sida +3|La Gaceta 32863]]"
 paginas: "A. 19"
 sumario: "Acuerdos Nos.: GDO-033-2012, GDO-035-2012 y GDO-039-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120704-32863/download"
@@ -21,7 +21,7 @@ huella: "2de672cc2860c2f2"
 | Tipo de acto | Acuerdo |
 | Número | GDO-033-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32863 (2012-07-04)\|La Gaceta 32863]] del 2012-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32863 (2012-07-04) - Estrategia de abordaje ITS, VIH y Sida +3\|La Gaceta 32863]] del 2012-07-04 |
 | Páginas | A. 19 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-033-2012, GDO-035-2012 y GDO-039-2012. |
 

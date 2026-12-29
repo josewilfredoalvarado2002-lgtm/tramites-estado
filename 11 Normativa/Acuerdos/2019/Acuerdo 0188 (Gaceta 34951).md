@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0188"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34951
 gaceta_fecha: "2019-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34951 (2019-05-23)|La Gaceta 34951]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34951 (2019-05-23) - Supervisión de Hidroeléctrica Patuca III +8|La Gaceta 34951]]"
 paginas: "A. 23 - 25"
 sumario: "Acuerdo No. 0188"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190523-34951/download"
@@ -21,7 +21,7 @@ huella: "a8c9bda751babf63"
 | Tipo de acto | Acuerdo |
 | Número | 0188 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34951 (2019-05-23)\|La Gaceta 34951]] del 2019-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34951 (2019-05-23) - Supervisión de Hidroeléctrica Patuca III +8\|La Gaceta 34951]] del 2019-05-23 |
 | Páginas | A. 23 - 25 |
 | Según el sumario de La Gaceta | Acuerdo No. 0188 |
 

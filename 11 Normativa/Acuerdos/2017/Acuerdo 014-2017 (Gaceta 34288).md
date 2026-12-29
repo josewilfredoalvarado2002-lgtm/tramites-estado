@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 014-2017"
 emisor: "Presidencia de la República"
 gaceta_numero: 34288
 gaceta_fecha: "2017-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34288 (2017-03-13)|La Gaceta 34288]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34288 (2017-03-13) - Gastos de representación 2017 +1|La Gaceta 34288]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Ejecutivo número 014-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170313-34288/download"
@@ -21,7 +21,7 @@ huella: "a1aeb8603129b4ae"
 | Tipo de acto | Acuerdo |
 | Número | 014-2017 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34288 (2017-03-13)\|La Gaceta 34288]] del 2017-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34288 (2017-03-13) - Gastos de representación 2017 +1\|La Gaceta 34288]] del 2017-03-13 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 014-2017 |
 

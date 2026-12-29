@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-139-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35834
 gaceta_fecha: "2022-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35834 (2022-01-28)|La Gaceta 35834]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35834 (2022-01-28) - Reforma Decreto PCM-062-2020 +1|La Gaceta 35834]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo número PCM-139-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220128-35834/download"
@@ -21,7 +21,7 @@ huella: "a15ca8d2c01db2a4"
 | Tipo de acto | Decreto |
 | Número | PCM-139-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35834 (2022-01-28)\|La Gaceta 35834]] del 2022-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35834 (2022-01-28) - Reforma Decreto PCM-062-2020 +1\|La Gaceta 35834]] del 2022-01-28 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-139-2021 |
 

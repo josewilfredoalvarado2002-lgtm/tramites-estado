@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 15-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36441
 gaceta_fecha: "2024-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36441 (2024-01-23)|La Gaceta 36441]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36441 (2024-01-23) - Nombramientos y cancelaciones (3)|La Gaceta 36441]]"
 paginas: "A. 4"
 sumario: "Acuerdos Ejecutivos Nos. 14-2024, 15-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240123-36441/download"
@@ -21,7 +21,7 @@ huella: "88819c9da661ab8a"
 | Tipo de acto | Acuerdo |
 | Número | 15-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36441 (2024-01-23)\|La Gaceta 36441]] del 2024-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36441 (2024-01-23) - Nombramientos y cancelaciones (3)\|La Gaceta 36441]] del 2024-01-23 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 14-2024, 15-2024 |
 

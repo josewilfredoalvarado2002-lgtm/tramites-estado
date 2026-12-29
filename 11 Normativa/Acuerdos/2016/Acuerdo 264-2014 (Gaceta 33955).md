@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 264-2014"
 emisor: "SECRETARIA DE DERECHOS HUMANOS JUSTICIA, GOBERNACIÓN Y DESCETRALIZACIÓN"
 gaceta_numero: 33955
 gaceta_fecha: "2016-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33955 (2016-02-09)|La Gaceta 33955]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33955 (2016-02-09) - Reglamento del Comité de Humedales +3|La Gaceta 33955]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos. 264-2014, 265-2014, 266-201"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160209-33955/download"
@@ -21,7 +21,7 @@ huella: "5af3f5a15f81591b"
 | Tipo de acto | Acuerdo |
 | Número | 264-2014 |
 | Emisor | SECRETARIA DE DERECHOS HUMANOS JUSTICIA, GOBERNACIÓN Y DESCETRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33955 (2016-02-09)\|La Gaceta 33955]] del 2016-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33955 (2016-02-09) - Reglamento del Comité de Humedales +3\|La Gaceta 33955]] del 2016-02-09 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 264-2014, 265-2014, 266-201 |
 

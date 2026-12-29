@@ -6,7 +6,7 @@ titulo: "DECRETO No. 20-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33568
 gaceta_fecha: "2014-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33568 (2014-10-30)|La Gaceta 33568]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33568 (2014-10-30) - Reforma Decreto PCM-017-2014 +2|La Gaceta 33568]]"
 paginas: "A. 3 - 4"
 sumario: "Decreto No. 20-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141030-33568/download"
@@ -21,7 +21,7 @@ huella: "287038faaa85d041"
 | Tipo de acto | Decreto |
 | Número | 20-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33568 (2014-10-30)\|La Gaceta 33568]] del 2014-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33568 (2014-10-30) - Reforma Decreto PCM-017-2014 +2\|La Gaceta 33568]] del 2014-10-30 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 20-2014. |
 

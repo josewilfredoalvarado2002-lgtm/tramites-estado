@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 07-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33128
 gaceta_fecha: "2013-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33128 (2013-05-20)|La Gaceta 33128]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33128 (2013-05-20) - Amnistía de recargos municipales +9|La Gaceta 33128]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos.: 06-2013, 07-2013, 08-2013, 15-2013, 17-2013 y 23-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130520-33128/download"
@@ -21,7 +21,7 @@ huella: "bcbb5119bfa8abed"
 | Tipo de acto | Acuerdo |
 | Número | 07-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33128 (2013-05-20)\|La Gaceta 33128]] del 2013-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33128 (2013-05-20) - Amnistía de recargos municipales +9\|La Gaceta 33128]] del 2013-05-20 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 06-2013, 07-2013, 08-2013, 15-2013, 17-2013 y 23-2013. |
 

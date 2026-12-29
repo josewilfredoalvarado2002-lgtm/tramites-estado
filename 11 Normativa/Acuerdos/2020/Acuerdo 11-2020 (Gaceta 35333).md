@@ -6,7 +6,7 @@ titulo: "ACUERDO No.11/2020.- Sesión No.3847 del 24 de julio de"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35333
 gaceta_fecha: "2020-08-04"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35333 (2020-08-04)|La Gaceta 35333]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35333 (2020-08-04) - Reforma Reglamento de Garantía, Redescuento|La Gaceta 35333]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo No. 11/2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200804-35333/download"
@@ -21,7 +21,7 @@ huella: "c6a5e79c877f6f25"
 | Tipo de acto | Acuerdo |
 | Número | 11/2020 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35333 (2020-08-04)\|La Gaceta 35333]] del 2020-08-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35333 (2020-08-04) - Reforma Reglamento de Garantía, Redescuento\|La Gaceta 35333]] del 2020-08-04 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. 11/2020 |
 

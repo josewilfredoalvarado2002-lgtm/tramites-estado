@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01338"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33547
 gaceta_fecha: "2014-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33547 (2014-10-04)|La Gaceta 33547]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33547 (2014-10-04) - Bancos de materiales, PRODECON +1|La Gaceta 33547]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 01338"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141004-33547/download"
@@ -21,7 +21,7 @@ huella: "401eb011ddd95f59"
 | Tipo de acto | Acuerdo |
 | Número | 01338 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33547 (2014-10-04)\|La Gaceta 33547]] del 2014-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33547 (2014-10-04) - Bancos de materiales, PRODECON +1\|La Gaceta 33547]] del 2014-10-04 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 01338 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 32-2013"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 33226
 gaceta_fecha: "2013-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33226 (2013-09-11)|La Gaceta 33226]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33226 (2013-09-11) - Unidad de Certificados de Contingentes|La Gaceta 33226]]"
 paginas: "A. 1 - 4"
 sumario: "SECRETARÍA DE INDUSTRIA Y COMERCIO32-2013 Acuerda: Designar a la Dirección General de Integración Económica y Política Comercial dependencia de la Secretaría de Estado en los Despachos de Industria y Comercio como la Unidad Especializada para la asignación yadministración de: (a) Certificados de Contingentes de Exportación, (b) Certificado de Exportación de Bananos a la Unión Europea; y, (c) Certificados de Circulación de Mercancías EUR.1 hacia la Unión Europea."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130911-33226/download"
@@ -21,7 +21,7 @@ huella: "2c21e840767e1a5a"
 | Tipo de acto | Acuerdo |
 | Número | 32-2013 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33226 (2013-09-11)\|La Gaceta 33226]] del 2013-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33226 (2013-09-11) - Unidad de Certificados de Contingentes\|La Gaceta 33226]] del 2013-09-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE INDUSTRIA Y COMERCIO32-2013 Acuerda: Designar a la Dirección General de Integración Económica y Política Comercial dependencia de la Secretaría de Estado en los Despachos de Industria y Comercio como la Unidad Especializada para la asignación yadministración de: (a) Certificados de Contingentes de Exportación, (b) Certificado de Exportación de Bananos a la Unión Europea; y, (c) Certificados de Circulación de Mercancías EUR.1 hacia la Unión Europea. |
 

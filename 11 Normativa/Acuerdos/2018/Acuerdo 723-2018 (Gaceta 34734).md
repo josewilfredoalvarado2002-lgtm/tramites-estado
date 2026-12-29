@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 723-2018"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34734
 gaceta_fecha: "2018-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34734 (2018-09-01)|La Gaceta 34734]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34734 (2018-09-01) - Reglamento Decreto 100-2017, transporte|La Gaceta 34734]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 723-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180901-34734/download"
@@ -21,7 +21,7 @@ huella: "f1cde55d3f5afd65"
 | Tipo de acto | Acuerdo |
 | Número | 723-2018 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34734 (2018-09-01)\|La Gaceta 34734]] del 2018-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34734 (2018-09-01) - Reglamento Decreto 100-2017, transporte\|La Gaceta 34734]] del 2018-09-01 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 723-2018 |
 

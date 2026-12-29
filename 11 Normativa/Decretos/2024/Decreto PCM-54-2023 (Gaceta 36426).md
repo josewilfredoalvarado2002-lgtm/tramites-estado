@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 54-2023"
 emisor: "No consta en la fuente"
 gaceta_numero: 36426
 gaceta_fecha: "2024-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36426 (2024-01-05)|La Gaceta 36426]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36426 (2024-01-05) - Junta Administradora Especial, BANADESA|La Gaceta 36426]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240105-36426/download"
@@ -21,7 +21,7 @@ huella: "82bb19cecb18c0fb"
 | Tipo de acto | Decreto |
 | Número | PCM-54-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36426 (2024-01-05)\|La Gaceta 36426]] del 2024-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36426 (2024-01-05) - Junta Administradora Especial, BANADESA\|La Gaceta 36426]] del 2024-01-05 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

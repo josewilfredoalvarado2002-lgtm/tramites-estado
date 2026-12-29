@@ -6,7 +6,7 @@ titulo: "DECRETO No. 180-216"
 emisor: "Poder Legislativo"
 gaceta_numero: 34384
 gaceta_fecha: "2017-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07)|La Gaceta 34384]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07) - Prórroga proyecto Hospital Regional del Sur +5|La Gaceta 34384]]"
 paginas: "A. 19 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170707-34384/download"
@@ -21,7 +21,7 @@ huella: "e59db92fc3a4344b"
 | Tipo de acto | Decreto |
 | Número | 180-216 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07)\|La Gaceta 34384]] del 2017-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34384 (2017-07-07) - Prórroga proyecto Hospital Regional del Sur +5\|La Gaceta 34384]] del 2017-07-07 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

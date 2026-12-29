@@ -6,7 +6,7 @@ titulo: "DECRETO No. 21-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32519
 gaceta_fecha: "2011-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32519 (2011-05-19)|La Gaceta 32519]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32519 (2011-05-19) - Derogación Ley de Estado de Sitio +3|La Gaceta 32519]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos.: 21-2011, 22-2011 y 30-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110519-32518/download"
@@ -21,7 +21,7 @@ huella: "ffed91370be188da"
 | Tipo de acto | Decreto |
 | Número | 21-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32519 (2011-05-19)\|La Gaceta 32519]] del 2011-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32519 (2011-05-19) - Derogación Ley de Estado de Sitio +3\|La Gaceta 32519]] del 2011-05-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos.: 21-2011, 22-2011 y 30-2011. |
 

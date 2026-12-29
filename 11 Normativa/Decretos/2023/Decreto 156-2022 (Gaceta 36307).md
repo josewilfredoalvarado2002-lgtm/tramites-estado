@@ -6,7 +6,7 @@ titulo: "DECRETO No. 156-2022"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36307
 gaceta_fecha: "2023-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36307 (2023-08-14)|La Gaceta 36307]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36307 (2023-08-14) - Ratificación Decreto PCM-29-2022|La Gaceta 36307]]"
 paginas: "A. 1 - 23"
 sumario: "Decreto No. 156-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230814-36307/download"
@@ -21,7 +21,7 @@ huella: "cc241eb8c9bd5f2f"
 | Tipo de acto | Decreto |
 | Número | 156-2022 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36307 (2023-08-14)\|La Gaceta 36307]] del 2023-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36307 (2023-08-14) - Ratificación Decreto PCM-29-2022\|La Gaceta 36307]] del 2023-08-14 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | Decreto No. 156-2022 |
 

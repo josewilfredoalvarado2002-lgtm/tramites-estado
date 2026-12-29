@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-001-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36752
 gaceta_fecha: "2025-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36752 (2025-01-29)|La Gaceta 36752]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36752 (2025-01-29) - Modificación Acuerdo SAR-479-2018 +3|La Gaceta 36752]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdos Nos. SAG-001-2025, SAG-002-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250129-36752/download"
@@ -21,7 +21,7 @@ huella: "848ff36f5482490a"
 | Tipo de acto | Acuerdo |
 | Número | SAG-001-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36752 (2025-01-29)\|La Gaceta 36752]] del 2025-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36752 (2025-01-29) - Modificación Acuerdo SAR-479-2018 +3\|La Gaceta 36752]] del 2025-01-29 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-001-2025, SAG-002-2025 |
 

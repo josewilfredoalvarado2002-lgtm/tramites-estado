@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1551-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37056
 gaceta_fecha: "2026-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37056 (2026-01-29)|La Gaceta 37056]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37056 (2026-01-29) - Personalidad jurídica agua 4 Barrios|La Gaceta 37056]]"
 paginas: "A. 1 - 20"
 sumario: "Certificación, Resolución No. 1551-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260129-37056/download"
@@ -21,7 +21,7 @@ huella: "befb02ddbac818ef"
 | Tipo de acto | Resolución |
 | Número | 1551-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37056 (2026-01-29)\|La Gaceta 37056]] del 2026-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37056 (2026-01-29) - Personalidad jurídica agua 4 Barrios\|La Gaceta 37056]] del 2026-01-29 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1551-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDONÚMERO 040-2012"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF)"
 gaceta_numero: 32942
 gaceta_fecha: "2012-10-06"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32942 (2012-10-06)|La Gaceta 32942]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32942 (2012-10-06) - Ampliación de plazo de obras de 2011 +4|La Gaceta 32942]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo Número 040-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121006-32942/download"
@@ -21,7 +21,7 @@ huella: "59e247334a1a1441"
 | Tipo de acto | Acuerdo |
 | Número | 040-2012 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32942 (2012-10-06)\|La Gaceta 32942]] del 2012-10-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32942 (2012-10-06) - Ampliación de plazo de obras de 2011 +4\|La Gaceta 32942]] del 2012-10-06 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número 040-2012. |
 

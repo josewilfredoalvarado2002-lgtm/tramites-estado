@@ -6,7 +6,7 @@ titulo: "DECRETO No. 32-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34609
 gaceta_fecha: "2018-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34609 (2018-04-06)|La Gaceta 34609]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34609 (2018-04-06) - Reforma Presupuesto General 2018 +3|La Gaceta 34609]]"
 paginas: "A. 5 - 11"
 sumario: "Decreto Ejecutivo número PCM-010-2018; PODER LEGISLATIVO: Decreto No. 32-2018; SECRETARÍA DE RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo Ministerial Número 0352-2018, SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo Número SAR-057-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180406-34609/download"
@@ -21,7 +21,7 @@ huella: "a2a2087db3587cfe"
 | Tipo de acto | Decreto |
 | Número | 32-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34609 (2018-04-06)\|La Gaceta 34609]] del 2018-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34609 (2018-04-06) - Reforma Presupuesto General 2018 +3\|La Gaceta 34609]] del 2018-04-06 |
 | Páginas | A. 5 - 11 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-010-2018; PODER LEGISLATIVO: Decreto No. 32-2018; SECRETARÍA DE RECURSOS NATURALES, AMBIENTE Y MINAS: Acuerdo Ministerial Número 0352-2018, SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo Número SAR-057-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CSJ-03-2021"
 emisor: "Poder Judicial"
 gaceta_numero: 35721
 gaceta_fecha: "2021-09-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35721 (2021-09-18)|La Gaceta 35721]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35721 (2021-09-18) - Oficina Regional Contraloría del Notariado +1|La Gaceta 35721]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos. CSJ-03-2021, 04-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210918-35721/download"
@@ -21,7 +21,7 @@ huella: "eb9050cb9a5a33fa"
 | Tipo de acto | Acuerdo |
 | Número | CSJ-03-2021 |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35721 (2021-09-18)\|La Gaceta 35721]] del 2021-09-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35721 (2021-09-18) - Oficina Regional Contraloría del Notariado +1\|La Gaceta 35721]] del 2021-09-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. CSJ-03-2021, 04-2021 |
 

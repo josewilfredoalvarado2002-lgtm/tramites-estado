@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 08-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36761
 gaceta_fecha: "2025-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36761 (2025-02-08)|La Gaceta 36761]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36761 (2025-02-08) - Protección a Migrantes Hondureños|La Gaceta 36761]]"
 paginas: "A. 1 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250208-36761/download"
@@ -21,7 +21,7 @@ huella: "7cf0f7fb66070cbd"
 | Tipo de acto | Decreto |
 | Número | PCM-08-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36761 (2025-02-08)\|La Gaceta 36761]] del 2025-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36761 (2025-02-08) - Protección a Migrantes Hondureños\|La Gaceta 36761]] del 2025-02-08 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

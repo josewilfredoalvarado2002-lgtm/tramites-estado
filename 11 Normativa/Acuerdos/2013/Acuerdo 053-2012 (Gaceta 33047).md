@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 053-2012"
 emisor: "Secretaría de Estado en el Despacho de Turismo"
 gaceta_numero: 33047
 gaceta_fecha: "2013-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33047 (2013-02-09)|La Gaceta 33047]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33047 (2013-02-09) - Acuerdo de Cooperación en Turismo con Belice +1|La Gaceta 33047]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo Número 053-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130209-33047/download"
@@ -21,7 +21,7 @@ huella: "cd837fc91779fc26"
 | Tipo de acto | Acuerdo |
 | Número | 053-2012 |
 | Emisor | Secretaría de Estado en el Despacho de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33047 (2013-02-09)\|La Gaceta 33047]] del 2013-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33047 (2013-02-09) - Acuerdo de Cooperación en Turismo con Belice +1\|La Gaceta 33047]] del 2013-02-09 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 053-2012. |
 

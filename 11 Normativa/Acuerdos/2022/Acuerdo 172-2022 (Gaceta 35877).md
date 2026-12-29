@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 172-2022"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 35877
 gaceta_fecha: "2022-03-19"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35877 (2022-03-19)|La Gaceta 35877]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35877 (2022-03-19) - Nombramiento de Subsecretaria de Estado +1|La Gaceta 35877]]"
 paginas: "A. 2 - 8"
 sumario: "Acuerdo Número 172-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220319-35877/download"
@@ -21,7 +21,7 @@ huella: "255fe0c785172741"
 | Tipo de acto | Acuerdo |
 | Número | 172-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35877 (2022-03-19)\|La Gaceta 35877]] del 2022-03-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35877 (2022-03-19) - Nombramiento de Subsecretaria de Estado +1\|La Gaceta 35877]] del 2022-03-19 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Número 172-2022 |
 

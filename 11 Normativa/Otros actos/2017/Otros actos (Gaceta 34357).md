@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34357
 gaceta_fecha: "2017-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34357 (2017-06-06)|La Gaceta 34357]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34357 (2017-06-06) - Gastos de representación 2017 +2|La Gaceta 34357]]"
 paginas: "A. 1 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170606-34357/download"
@@ -21,7 +21,7 @@ huella: "b799980087827d95"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34357 (2017-06-06)\|La Gaceta 34357]] del 2017-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34357 (2017-06-06) - Gastos de representación 2017 +2\|La Gaceta 34357]] del 2017-06-06 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

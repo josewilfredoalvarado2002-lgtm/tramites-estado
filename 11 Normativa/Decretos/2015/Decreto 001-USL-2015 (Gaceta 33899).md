@@ -6,7 +6,7 @@ titulo: "DECRETO No. 001-USL-2015"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 33899
 gaceta_fecha: "2015-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33899 (2015-12-03)|La Gaceta 33899]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33899 (2015-12-03) - Financiamiento del BID +2|La Gaceta 33899]]"
 paginas: "A. 3 - 4"
 sumario: "Decreto No. 001-USL-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151203-33899-2/download"
@@ -21,7 +21,7 @@ huella: "d7d1a65fba6b47d8"
 | Tipo de acto | Decreto |
 | Número | 001-USL-2015 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33899 (2015-12-03)\|La Gaceta 33899]] del 2015-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33899 (2015-12-03) - Financiamiento del BID +2\|La Gaceta 33899]] del 2015-12-03 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 001-USL-2015. |
 

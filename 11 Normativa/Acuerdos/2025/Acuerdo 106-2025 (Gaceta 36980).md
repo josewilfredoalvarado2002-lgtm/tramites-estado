@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 106-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36980
 gaceta_fecha: "2025-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36980 (2025-10-30)|La Gaceta 36980]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36980 (2025-10-30) - Reforma Reglamento de Caminos Productivos +1|La Gaceta 36980]]"
 paginas: "A. 7 - 16"
 sumario: "Acuerdo Ministerial No. 106-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251030-36980/download"
@@ -21,7 +21,7 @@ huella: "2d65d0460c24132d"
 | Tipo de acto | Acuerdo |
 | Número | 106-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36980 (2025-10-30)\|La Gaceta 36980]] del 2025-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36980 (2025-10-30) - Reforma Reglamento de Caminos Productivos +1\|La Gaceta 36980]] del 2025-10-30 |
 | Páginas | A. 7 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 106-2025 |
 

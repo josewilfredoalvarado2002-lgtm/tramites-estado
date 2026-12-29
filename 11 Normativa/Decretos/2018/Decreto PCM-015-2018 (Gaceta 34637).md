@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 015-2018"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34637
 gaceta_fecha: "2018-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34637 (2018-05-11)|La Gaceta 34637]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34637 (2018-05-11) - Nulidad del concurso docente 2017 +1|La Gaceta 34637]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-015-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180511-34637/download"
@@ -21,7 +21,7 @@ huella: "e2f7c27a0c6e2265"
 | Tipo de acto | Decreto |
 | Número | PCM-015-2018 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34637 (2018-05-11)\|La Gaceta 34637]] del 2018-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34637 (2018-05-11) - Nulidad del concurso docente 2017 +1\|La Gaceta 34637]] del 2018-05-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-015-2018 |
 

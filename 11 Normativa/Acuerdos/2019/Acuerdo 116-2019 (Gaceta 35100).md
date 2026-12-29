@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 116-2019"
 emisor: "Secretaría de Derechos Humanos"
 gaceta_numero: 35100
 gaceta_fecha: "2019-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16)|La Gaceta 35100]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16) - Delegaciones (7)|La Gaceta 35100]]"
 paginas: "A. 7"
 sumario: "Acuerdos números 110-2019, 114-2019, 115-2019, 116-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191116-35100/download"
@@ -21,7 +21,7 @@ huella: "a72e9722a872836e"
 | Tipo de acto | Acuerdo |
 | Número | 116-2019 |
 | Emisor | Secretaría de Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16)\|La Gaceta 35100]] del 2019-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16) - Delegaciones (7)\|La Gaceta 35100]] del 2019-11-16 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos números 110-2019, 114-2019, 115-2019, 116-2019 |
 

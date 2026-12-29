@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 116-DP-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33204
 gaceta_fecha: "2013-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33204 (2013-08-16)|La Gaceta 33204]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33204 (2013-08-16) - Ley del INHIFE +1|La Gaceta 33204]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ejecutivo 116-DP-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130816-33204/download"
@@ -21,7 +21,7 @@ huella: "8bdd13a437ddc3bb"
 | Tipo de acto | Acuerdo |
 | Número | 116-DP-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33204 (2013-08-16)\|La Gaceta 33204]] del 2013-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33204 (2013-08-16) - Ley del INHIFE +1\|La Gaceta 33204]] del 2013-08-16 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 116-DP-2013 |
 

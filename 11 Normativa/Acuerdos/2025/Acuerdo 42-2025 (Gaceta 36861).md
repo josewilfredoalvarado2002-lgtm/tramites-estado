@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 42-2025"
 emisor: "Consejo Nacional Electoral (CNE)"
 gaceta_numero: 36861
 gaceta_fecha: "2025-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36861 (2025-06-11)|La Gaceta 36861]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36861 (2025-06-11) - Amnistía Tributaria Municipal +3|La Gaceta 36861]]"
 paginas: "A. 44 - 60"
 sumario: "Certificación, Acuerdo No. 42-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250611-36861/download"
@@ -21,7 +21,7 @@ huella: "4732dacdda8e39d1"
 | Tipo de acto | Acuerdo |
 | Número | 42-2025 |
 | Emisor | Consejo Nacional Electoral (CNE) |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36861 (2025-06-11)\|La Gaceta 36861]] del 2025-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36861 (2025-06-11) - Amnistía Tributaria Municipal +3\|La Gaceta 36861]] del 2025-06-11 |
 | Páginas | A. 44 - 60 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. 42-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 115-C-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33343
 gaceta_fecha: "2014-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31)|La Gaceta 33343]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31) - Ley Limitación de Telefonía +10|La Gaceta 33343]]"
 paginas: "A. 9"
 sumario: "Acuerdo No. 115-C-2013, 002-2014 y 003-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140131-33343/download"
@@ -21,7 +21,7 @@ huella: "ea46883eca39506a"
 | Tipo de acto | Acuerdo |
 | Número | 115-C-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31)\|La Gaceta 33343]] del 2014-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33343 (2014-01-31) - Ley Limitación de Telefonía +10\|La Gaceta 33343]] del 2014-01-31 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 115-C-2013, 002-2014 y 003-2014. |
 

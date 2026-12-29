@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 400-2017"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34496
 gaceta_fecha: "2017-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34496 (2017-11-20)|La Gaceta 34496]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34496 (2017-11-20) - Emergencia en el sistema de salud +1|La Gaceta 34496]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 400-2017; PODER EJECUTIVO: Decreto Ejecutivo PCM-074-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171020-34496/download"
@@ -21,7 +21,7 @@ huella: "00e3fcff104162ea"
 | Tipo de acto | Acuerdo |
 | Número | 400-2017 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34496 (2017-11-20)\|La Gaceta 34496]] del 2017-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34496 (2017-11-20) - Emergencia en el sistema de salud +1\|La Gaceta 34496]] del 2017-11-20 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 400-2017; PODER EJECUTIVO: Decreto Ejecutivo PCM-074-2017 |
 

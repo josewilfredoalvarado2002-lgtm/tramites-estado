@@ -6,7 +6,7 @@ titulo: "DECRETO No. 118-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34489
 gaceta_fecha: "2017-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34489 (2017-11-11)|La Gaceta 34489]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34489 (2017-11-11) - Presupuesto 2018, bulevar de Choluteca +1|La Gaceta 34489]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 118-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo No. 113-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171011-34489/download"
@@ -21,7 +21,7 @@ huella: "0d1e68cd38ee3ed0"
 | Tipo de acto | Decreto |
 | Número | 118-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34489 (2017-11-11)\|La Gaceta 34489]] del 2017-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34489 (2017-11-11) - Presupuesto 2018, bulevar de Choluteca +1\|La Gaceta 34489]] del 2017-11-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 118-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo No. 113-2017 |
 

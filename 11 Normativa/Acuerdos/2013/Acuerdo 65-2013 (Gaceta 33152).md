@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 65-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33152
 gaceta_fecha: "2013-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33152 (2013-06-17)|La Gaceta 33152]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33152 (2013-06-17) - Reglamento Ley de Fomento para las ONGD +1|La Gaceta 33152]]"
 paginas: "A. 3 - 12"
 sumario: "Decreto No. 78-2013.SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdo Ejecutivo Número 65-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130617-33152/download"
@@ -21,7 +21,7 @@ huella: "ba68c6a62ec1f08d"
 | Tipo de acto | Acuerdo |
 | Número | 65-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33152 (2013-06-17)\|La Gaceta 33152]] del 2013-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33152 (2013-06-17) - Reglamento Ley de Fomento para las ONGD +1\|La Gaceta 33152]] del 2013-06-17 |
 | Páginas | A. 3 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 78-2013.SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR Y POBLACIÓN: Acuerdo Ejecutivo Número 65-2013. |
 

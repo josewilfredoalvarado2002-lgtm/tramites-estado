@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 506-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35448
 gaceta_fecha: "2020-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35448 (2020-12-03)|La Gaceta 35448]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35448 (2020-12-03) - Crédito al Gobierno con fondos Stand-By +1|La Gaceta 35448]]"
 paginas: "A. 12 - 16"
 sumario: "Acuerdo No. 506-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201203-35448/download"
@@ -21,7 +21,7 @@ huella: "87deca48864053a3"
 | Tipo de acto | Acuerdo |
 | Número | 506-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35448 (2020-12-03)\|La Gaceta 35448]] del 2020-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35448 (2020-12-03) - Crédito al Gobierno con fondos Stand-By +1\|La Gaceta 35448]] del 2020-12-03 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 506-2020 |
 

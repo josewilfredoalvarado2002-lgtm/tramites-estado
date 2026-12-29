@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 002-2024"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 36526
 gaceta_fecha: "2024-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36526 (2024-05-06)|La Gaceta 36526]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36526 (2024-05-06) - Reforma Presupuesto General 2024 +3|La Gaceta 36526]]"
 paginas: "A. 11 - 20"
 sumario: "Acuerdos Ejecutivos 001-2024, 002-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240506-36526/download"
@@ -21,7 +21,7 @@ huella: "358fc31e7eb80e4a"
 | Tipo de acto | Acuerdo |
 | Número | 002-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36526 (2024-05-06)\|La Gaceta 36526]] del 2024-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36526 (2024-05-06) - Reforma Presupuesto General 2024 +3\|La Gaceta 36526]] del 2024-05-06 |
 | Páginas | A. 11 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos 001-2024, 002-2024 |
 

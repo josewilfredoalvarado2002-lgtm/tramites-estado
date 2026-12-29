@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1275-SE-2016"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34113
 gaceta_fecha: "2016-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34113 (2016-08-16)|La Gaceta 34113]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34113 (2016-08-16) - Reglamento del Archivo Institucional +1|La Gaceta 34113]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos. 1275-SE-2016, 1276-SE-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160816-34113/download"
@@ -21,7 +21,7 @@ huella: "1581d8e2e9f4f991"
 | Tipo de acto | Acuerdo |
 | Número | 1275-SE-2016 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34113 (2016-08-16)\|La Gaceta 34113]] del 2016-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34113 (2016-08-16) - Reglamento del Archivo Institucional +1\|La Gaceta 34113]] del 2016-08-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1275-SE-2016, 1276-SE-2016. |
 

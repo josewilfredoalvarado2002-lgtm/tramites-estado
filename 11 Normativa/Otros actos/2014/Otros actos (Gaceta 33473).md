@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Avisos de plaguicidas"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 33473
 gaceta_fecha: "2014-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33473 (2014-07-08)|La Gaceta 33473]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33473 (2014-07-08) - Registro de plaguicida|La Gaceta 33473]]"
 paginas: "A. 1 - 4"
 sumario: "Avisos de plaguicidas"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140708-33473/download"
@@ -21,7 +21,7 @@ huella: "620f943698589a16"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33473 (2014-07-08)\|La Gaceta 33473]] del 2014-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33473 (2014-07-08) - Registro de plaguicida\|La Gaceta 33473]] del 2014-07-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Avisos de plaguicidas |
 

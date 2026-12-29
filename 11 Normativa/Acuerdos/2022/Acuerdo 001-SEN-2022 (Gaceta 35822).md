@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-SEN-2022"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35822
 gaceta_fecha: "2022-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35822 (2022-01-14)|La Gaceta 35822]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35822 (2022-01-14) - Convenio FUNDANIQUEM, segundo nivel +6|La Gaceta 35822]]"
 paginas: "A. 16"
 sumario: "Acuerdo No. 001-SEN-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220114-35822/download"
@@ -21,7 +21,7 @@ huella: "aa5c3676d139812a"
 | Tipo de acto | Acuerdo |
 | Número | 001-SEN-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35822 (2022-01-14)\|La Gaceta 35822]] del 2022-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35822 (2022-01-14) - Convenio FUNDANIQUEM, segundo nivel +6\|La Gaceta 35822]] del 2022-01-14 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-SEN-2022 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 47-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33105
 gaceta_fecha: "2013-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33105 (2013-04-22)|La Gaceta 33105]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33105 (2013-04-22) - Ampliación de plazo Comisión Interventora +7|La Gaceta 33105]]"
 paginas: "A. 1 - 9"
 sumario: "Decretos Nos.: 47-2013, 48-2013 y 53-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130422-33105/download"
@@ -21,7 +21,7 @@ huella: "3c80a09f7b5541bf"
 | Tipo de acto | Decreto |
 | Número | 47-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33105 (2013-04-22)\|La Gaceta 33105]] del 2013-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33105 (2013-04-22) - Ampliación de plazo Comisión Interventora +7\|La Gaceta 33105]] del 2013-04-22 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decretos Nos.: 47-2013, 48-2013 y 53-2013. |
 

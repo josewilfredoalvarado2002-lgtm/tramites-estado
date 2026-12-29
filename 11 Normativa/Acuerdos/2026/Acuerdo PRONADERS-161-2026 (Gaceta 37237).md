@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. PRONADERS-161-2026"
 emisor: "PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS)"
 gaceta_numero: 37237
 gaceta_fecha: "2026-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37237 (2026-09-03)|La Gaceta 37237]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37237 (2026-09-03) - Reforma Presupuesto General 2026 +2|La Gaceta 37237]]"
 paginas: "A. 18 - 24"
 sumario: "Acuerdo Ejecutivo No. PRONADERS-161-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260903-37237/download"
@@ -21,7 +21,7 @@ huella: "af158b82a3202ce7"
 | Tipo de acto | Acuerdo |
 | Número | PRONADERS-161-2026 |
 | Emisor | PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE (PRONADERS) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37237 (2026-09-03)\|La Gaceta 37237]] del 2026-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37237 (2026-09-03) - Reforma Presupuesto General 2026 +2\|La Gaceta 37237]] del 2026-09-03 |
 | Páginas | A. 18 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. PRONADERS-161-2026 |
 

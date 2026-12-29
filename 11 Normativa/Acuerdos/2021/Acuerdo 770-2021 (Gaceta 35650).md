@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 770-2021"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 35650
 gaceta_fecha: "2021-07-08"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35650 (2021-07-08)|La Gaceta 35650]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35650 (2021-07-08) - Política Nacional de Humedales +1|La Gaceta 35650]]"
 paginas: "A. 1 - 84"
 sumario: "Acuerdo Ministerial No. 770-2021 Acuerdo No. 780-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210708-35650/download"
@@ -21,7 +21,7 @@ huella: "c1539f1fc519adad"
 | Tipo de acto | Acuerdo |
 | Número | 770-2021 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35650 (2021-07-08)\|La Gaceta 35650]] del 2021-07-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35650 (2021-07-08) - Política Nacional de Humedales +1\|La Gaceta 35650]] del 2021-07-08 |
 | Páginas | A. 1 - 84 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 770-2021 Acuerdo No. 780-2021 |
 

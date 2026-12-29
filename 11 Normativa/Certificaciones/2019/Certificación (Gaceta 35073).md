@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35073
 gaceta_fecha: "2019-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35073 (2019-10-15)|La Gaceta 35073]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35073 (2019-10-15) - Reforma Reglamento Electoral Estudiantil +1|La Gaceta 35073]]"
 paginas: "A. 3 - 8"
 sumario: "Certificación del Acuerdo CU-E-152-10-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191015-35073/download"
@@ -21,7 +21,7 @@ huella: "aed2209c36cf2f85"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35073 (2019-10-15)\|La Gaceta 35073]] del 2019-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35073 (2019-10-15) - Reforma Reglamento Electoral Estudiantil +1\|La Gaceta 35073]] del 2019-10-15 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo CU-E-152-10-2019 |
 

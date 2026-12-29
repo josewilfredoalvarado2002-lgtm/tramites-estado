@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 171-GA-2017"
 emisor: "SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL"
 gaceta_numero: 34414
 gaceta_fecha: "2017-08-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34414 (2017-08-11)|La Gaceta 34414]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34414 (2017-08-11) - Reglamento de Fondos de China Taiwán|La Gaceta 34414]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 171-GA-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170811-34414/download"
@@ -21,7 +21,7 @@ huella: "1f22423fae1418bd"
 | Tipo de acto | Acuerdo |
 | Número | 171-GA-2017 |
 | Emisor | SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34414 (2017-08-11)\|La Gaceta 34414]] del 2017-08-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34414 (2017-08-11) - Reglamento de Fondos de China Taiwán\|La Gaceta 34414]] del 2017-08-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 171-GA-2017 |
 

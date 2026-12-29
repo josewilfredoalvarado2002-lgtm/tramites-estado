@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO IHCIETI-DE-011-2025"
 emisor: "Instituto Hondureño de Ciencias, Tecnología e Innovación"
 gaceta_numero: 36874
 gaceta_fecha: "2025-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36874 (2025-06-26)|La Gaceta 36874]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36874 (2025-06-26) - Reglamento de Ayuda Social de SENACIT +7|La Gaceta 36874]]"
 paginas: "A. 27 - 32"
 sumario: "Acuerdo Número IHCIETI-DE-011-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250626-36874/download"
@@ -21,7 +21,7 @@ huella: "058c96fb2fe981f8"
 | Tipo de acto | Acuerdo |
 | Número | IHCIETI-DE-011-2025 |
 | Emisor | Instituto Hondureño de Ciencias, Tecnología e Innovación |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36874 (2025-06-26)\|La Gaceta 36874]] del 2025-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36874 (2025-06-26) - Reglamento de Ayuda Social de SENACIT +7\|La Gaceta 36874]] del 2025-06-26 |
 | Páginas | A. 27 - 32 |
 | Según el sumario de La Gaceta | Acuerdo Número IHCIETI-DE-011-2025 |
 

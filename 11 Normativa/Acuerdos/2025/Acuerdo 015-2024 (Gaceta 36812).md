@@ -6,7 +6,7 @@ titulo: "ACUERDO C.G. No. 015-2024"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 36812
 gaceta_fecha: "2025-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36812 (2025-04-09)|La Gaceta 36812]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36812 (2025-04-09) - Memorándum de Entendimiento con Austria +1|La Gaceta 36812]]"
 paginas: "A. 4 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250409-36812/download"
@@ -21,7 +21,7 @@ huella: "ed08aadab6348171"
 | Tipo de acto | Acuerdo |
 | Número | 015-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36812 (2025-04-09)\|La Gaceta 36812]] del 2025-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36812 (2025-04-09) - Memorándum de Entendimiento con Austria +1\|La Gaceta 36812]] del 2025-04-09 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

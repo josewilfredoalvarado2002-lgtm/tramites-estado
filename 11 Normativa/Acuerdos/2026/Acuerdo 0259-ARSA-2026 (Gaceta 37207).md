@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0259-ARSA-2026"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 37207
 gaceta_fecha: "2026-07-30"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37207 (2026-07-30)|La Gaceta 37207]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37207 (2026-07-30) - Estructura Dirección General Presupuesto +1|La Gaceta 37207]]"
 paginas: "A. 14 - 16"
 sumario: "Acuerdo No. 0259-ARSA-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260730-37207/download"
@@ -21,7 +21,7 @@ huella: "2aae33bf7e30da14"
 | Tipo de acto | Acuerdo |
 | Número | 0259-ARSA-2026 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37207 (2026-07-30)\|La Gaceta 37207]] del 2026-07-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37207 (2026-07-30) - Estructura Dirección General Presupuesto +1\|La Gaceta 37207]] del 2026-07-30 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 0259-ARSA-2026 |
 

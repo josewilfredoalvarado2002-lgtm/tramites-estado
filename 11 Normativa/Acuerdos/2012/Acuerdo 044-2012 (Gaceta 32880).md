@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 044-2012"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 32880
 gaceta_fecha: "2012-07-24"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32880 (2012-07-24)|La Gaceta 32880]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32880 (2012-07-24) - Normas de descanso de la Gente de Mar +2|La Gaceta 32880]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 044-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120724-32880/download"
@@ -21,7 +21,7 @@ huella: "1a05954761ab076e"
 | Tipo de acto | Acuerdo |
 | Número | 044-2012 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32880 (2012-07-24)\|La Gaceta 32880]] del 2012-07-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32880 (2012-07-24) - Normas de descanso de la Gente de Mar +2\|La Gaceta 32880]] del 2012-07-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 044-2012. |
 

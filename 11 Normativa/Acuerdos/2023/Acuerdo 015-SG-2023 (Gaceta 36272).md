@@ -6,7 +6,7 @@ titulo: "ACUERDO STLCC No. 015-SG-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRANSPARENCIA Y LUCHA CONTRA LA CORRUPCION"
 gaceta_numero: 36272
 gaceta_fecha: "2023-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36272 (2023-07-04)|La Gaceta 36272]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36272 (2023-07-04) - Reglamento Comprador Público Certificado|La Gaceta 36272]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo STLCC No. 015-SG-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230704-36272/download"
@@ -21,7 +21,7 @@ huella: "6b8c8b8907d37587"
 | Tipo de acto | Acuerdo |
 | Número | 015-SG-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE TRANSPARENCIA Y LUCHA CONTRA LA CORRUPCION |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36272 (2023-07-04)\|La Gaceta 36272]] del 2023-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36272 (2023-07-04) - Reglamento Comprador Público Certificado\|La Gaceta 36272]] del 2023-07-04 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo STLCC No. 015-SG-2023 |
 

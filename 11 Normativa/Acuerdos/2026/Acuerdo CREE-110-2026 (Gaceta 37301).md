@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-110-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica (CREE)"
 gaceta_numero: 37301
 gaceta_fecha: "2026-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37301 (2026-11-21)|La Gaceta 37301]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37301 (2026-11-21) - Contratación Temporal de Energía, Sequías +2|La Gaceta 37301]]"
 paginas: "A. 5 - 25"
 sumario: "COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA (CREE)ACUERDO CREE-110-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261121-37301/download"
@@ -21,7 +21,7 @@ huella: "8ea5e03d2944571a"
 | Tipo de acto | Acuerdo |
 | Número | CREE-110-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica (CREE) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37301 (2026-11-21)\|La Gaceta 37301]] del 2026-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37301 (2026-11-21) - Contratación Temporal de Energía, Sequías +2\|La Gaceta 37301]] del 2026-11-21 |
 | Páginas | A. 5 - 25 |
 | Según el sumario de La Gaceta | COMISIÓN REGULADORA DE ENERGÍA ELÉCTRICA (CREE)ACUERDO CREE-110-2026 |
 

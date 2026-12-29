@@ -6,7 +6,7 @@ titulo: "DECRETO No. 168-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34265
 gaceta_fecha: "2017-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34265 (2017-02-14)|La Gaceta 34265]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34265 (2017-02-14) - Reforma Ley de Cooperativas +1|La Gaceta 34265]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 168-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170214-34265/download"
@@ -21,7 +21,7 @@ huella: "29b2ee8a3d936c3f"
 | Tipo de acto | Decreto |
 | Número | 168-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34265 (2017-02-14)\|La Gaceta 34265]] del 2017-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34265 (2017-02-14) - Reforma Ley de Cooperativas +1\|La Gaceta 34265]] del 2017-02-14 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 168-2016 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 186-2018"
 emisor: "Dirección de Niñez Adolescencia y Familia DINAF"
 gaceta_numero: 34658
 gaceta_fecha: "2018-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34658 (2018-06-05)|La Gaceta 34658]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34658 (2018-06-05) - Convenio de compra de granos básicos +1|La Gaceta 34658]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo Ejecutivo No. 186-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180605-34658/download"
@@ -21,7 +21,7 @@ huella: "24ce3624b6ec5a32"
 | Tipo de acto | Acuerdo |
 | Número | 186-2018 |
 | Emisor | Dirección de Niñez Adolescencia y Familia DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34658 (2018-06-05)\|La Gaceta 34658]] del 2018-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34658 (2018-06-05) - Convenio de compra de granos básicos +1\|La Gaceta 34658]] del 2018-06-05 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 186-2018 |
 

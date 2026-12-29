@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 421-2022"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 36028
 gaceta_fecha: "2022-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36028 (2022-09-14)|La Gaceta 36028]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36028 (2022-09-14) - Premio Nacional Niñez y Adolescencia, DINAF +2|La Gaceta 36028]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 421-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220914-36028/download"
@@ -21,7 +21,7 @@ huella: "c5fc5b52617ef509"
 | Tipo de acto | Acuerdo |
 | Número | 421-2022 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36028 (2022-09-14)\|La Gaceta 36028]] del 2022-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36028 (2022-09-14) - Premio Nacional Niñez y Adolescencia, DINAF +2\|La Gaceta 36028]] del 2022-09-14 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 421-2022 |
 

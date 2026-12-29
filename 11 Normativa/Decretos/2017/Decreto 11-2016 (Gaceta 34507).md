@@ -6,7 +6,7 @@ titulo: "DECRETO No. 11-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34507
 gaceta_fecha: "2017-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34507 (2017-12-02)|La Gaceta 34507]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34507 (2017-12-02) - Contrato de desechos sólidos para energía +2|La Gaceta 34507]]"
 paginas: "A. 17 - 77"
 sumario: "Decretos Nos. 55-2016, 11-2016; SECRETARÍA DE ESTADO EN EL DESPACHO DE GOBERNACIÓN Y JUSTICIA: Certificación"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171202-34507/download"
@@ -21,7 +21,7 @@ huella: "6ed9a75c0e9e91b8"
 | Tipo de acto | Decreto |
 | Número | 11-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34507 (2017-12-02)\|La Gaceta 34507]] del 2017-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34507 (2017-12-02) - Contrato de desechos sólidos para energía +2\|La Gaceta 34507]] del 2017-12-02 |
 | Páginas | A. 17 - 77 |
 | Según el sumario de La Gaceta | Decretos Nos. 55-2016, 11-2016; SECRETARÍA DE ESTADO EN EL DESPACHO DE GOBERNACIÓN Y JUSTICIA: Certificación |
 

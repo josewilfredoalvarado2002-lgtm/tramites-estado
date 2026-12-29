@@ -6,7 +6,7 @@ titulo: "DECRETO No. 113-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33194
 gaceta_fecha: "2013-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33194 (2013-08-05)|La Gaceta 33194]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33194 (2013-08-05) - Reforma Decreto 131-2013, Junta Interventora +6|La Gaceta 33194]]"
 paginas: "A. 5 - 11"
 sumario: "Decretos Nos.: 153-2013, 157-2013, 158-2013 y 113-2013; SECRETARÍA DE ESTADO EN LOSDESPACHOS DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA.Acuerdos Nos.: 243, 0244 y 0245."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130805-33194/download"
@@ -21,7 +21,7 @@ huella: "d0cd20f7b6c1ab14"
 | Tipo de acto | Decreto |
 | Número | 113-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33194 (2013-08-05)\|La Gaceta 33194]] del 2013-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33194 (2013-08-05) - Reforma Decreto 131-2013, Junta Interventora +6\|La Gaceta 33194]] del 2013-08-05 |
 | Páginas | A. 5 - 11 |
 | Según el sumario de La Gaceta | Decretos Nos.: 153-2013, 157-2013, 158-2013 y 113-2013; SECRETARÍA DE ESTADO EN LOSDESPACHOS DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA.Acuerdos Nos.: 243, 0244 y 0245. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 004-CICESCT-2018"
 emisor: "COMISIÓN INTERINSTITUCIONAL CONTRA LA EXPLOTACIÓN SEXUAL, COMERCIAL Y TRATA DE PERSONAS DE HONDURAS"
 gaceta_numero: 34923
 gaceta_fecha: "2019-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34923 (2019-04-16)|La Gaceta 34923]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34923 (2019-04-16) - Traslados de personal en Gobernación +5|La Gaceta 34923]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 001-CICESCT-2018, 002-CICESCT-2018, 003-CICESCT-2018, 004-CICESCT-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190416-34923/download"
@@ -21,7 +21,7 @@ huella: "860a9eb3c8e405d1"
 | Tipo de acto | Acuerdo |
 | Número | 004-CICESCT-2018 |
 | Emisor | COMISIÓN INTERINSTITUCIONAL CONTRA LA EXPLOTACIÓN SEXUAL, COMERCIAL Y TRATA DE PERSONAS DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34923 (2019-04-16)\|La Gaceta 34923]] del 2019-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34923 (2019-04-16) - Traslados de personal en Gobernación +5\|La Gaceta 34923]] del 2019-04-16 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 001-CICESCT-2018, 002-CICESCT-2018, 003-CICESCT-2018, 004-CICESCT-2018 |
 

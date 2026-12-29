@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34536
 gaceta_fecha: "2018-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34536 (2018-01-08)|La Gaceta 34536]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34536 (2018-01-08) - Supresión del Fondo Vial +2|La Gaceta 34536]]"
 paginas: "A. 5 - 8"
 sumario: "Certificación No. 1571-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180108-34536/download"
@@ -21,7 +21,7 @@ huella: "4595d8429967de79"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34536 (2018-01-08)\|La Gaceta 34536]] del 2018-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34536 (2018-01-08) - Supresión del Fondo Vial +2\|La Gaceta 34536]] del 2018-01-08 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Certificación No. 1571-2017 |
 

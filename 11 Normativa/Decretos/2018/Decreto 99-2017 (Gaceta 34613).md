@@ -6,7 +6,7 @@ titulo: "DECRETO No. 99-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34613
 gaceta_fecha: "2018-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34613 (2018-04-11)|La Gaceta 34613]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34613 (2018-04-11) - Préstamo de la Alcaldía de San Lorenzo +1|La Gaceta 34613]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 99-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 1878-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180411-34613/download"
@@ -21,7 +21,7 @@ huella: "79e73910f70eb9af"
 | Tipo de acto | Decreto |
 | Número | 99-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34613 (2018-04-11)\|La Gaceta 34613]] del 2018-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34613 (2018-04-11) - Préstamo de la Alcaldía de San Lorenzo +1\|La Gaceta 34613]] del 2018-04-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 99-2017; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 1878-2017 |
 

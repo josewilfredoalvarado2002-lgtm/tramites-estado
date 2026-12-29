@@ -6,7 +6,7 @@ titulo: "DECRETO No. 94-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33241
 gaceta_fecha: "2013-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33241 (2013-09-28)|La Gaceta 33241]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33241 (2013-09-28) - Convenio de Donación para Fondo Único|La Gaceta 33241]]"
 paginas: "A. 1 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130928-33241/download"
@@ -21,7 +21,7 @@ huella: "2c74b31b1cec01da"
 | Tipo de acto | Decreto |
 | Número | 94-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33241 (2013-09-28)\|La Gaceta 33241]] del 2013-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33241 (2013-09-28) - Convenio de Donación para Fondo Único\|La Gaceta 33241]] del 2013-09-28 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 019-A"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33966
 gaceta_fecha: "2016-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33966 (2016-02-22)|La Gaceta 33966]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33966 (2016-02-22) - Acuerdo con UNICEF, familiares dependientes +3|La Gaceta 33966]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos No.019-A., 020-2016,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160222-33966/download"
@@ -21,7 +21,7 @@ huella: "18adf936f0ce8589"
 | Tipo de acto | Acuerdo |
 | Número | 019-A |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33966 (2016-02-22)\|La Gaceta 33966]] del 2016-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33966 (2016-02-22) - Acuerdo con UNICEF, familiares dependientes +3\|La Gaceta 33966]] del 2016-02-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos No.019-A., 020-2016, |
 

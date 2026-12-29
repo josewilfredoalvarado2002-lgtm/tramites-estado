@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-59-2023"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36269
 gaceta_fecha: "2023-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36269 (2023-06-30)|La Gaceta 36269]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36269 (2023-06-30) - Ajuste tarifario de la ENEE|La Gaceta 36269]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CREE-59-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230630-36269/download"
@@ -21,7 +21,7 @@ huella: "7454314e548d399a"
 | Tipo de acto | Acuerdo |
 | Número | CREE-59-2023 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36269 (2023-06-30)\|La Gaceta 36269]] del 2023-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36269 (2023-06-30) - Ajuste tarifario de la ENEE\|La Gaceta 36269]] del 2023-06-30 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CREE-59-2023 |
 

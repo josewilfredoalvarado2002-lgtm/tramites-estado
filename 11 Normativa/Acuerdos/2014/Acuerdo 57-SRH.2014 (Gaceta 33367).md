@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 57-SRH.2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33367
 gaceta_fecha: "2014-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28)|La Gaceta 33367]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28) - Reorganización de la Administración Pública +5|La Gaceta 33367]]"
 paginas: "A. 119"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140228-33367/download"
@@ -21,7 +21,7 @@ huella: "036625e5ec3ef266"
 | Tipo de acto | Acuerdo |
 | Número | 57-SRH.2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28)\|La Gaceta 33367]] del 2014-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28) - Reorganización de la Administración Pública +5\|La Gaceta 33367]] del 2014-02-28 |
 | Páginas | A. 119 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

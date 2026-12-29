@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 01-2021"
 emisor: "Presidencia de la República"
 gaceta_numero: 35481
 gaceta_fecha: "2021-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35481 (2021-01-08)|La Gaceta 35481]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35481 (2021-01-08) - Reforma Decreto PCM-119-2020 +5|La Gaceta 35481]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo número 01-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210108-35481/download"
@@ -21,7 +21,7 @@ huella: "6d92c08e359f7a1f"
 | Tipo de acto | Acuerdo |
 | Número | 01-2021 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35481 (2021-01-08)\|La Gaceta 35481]] del 2021-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35481 (2021-01-08) - Reforma Decreto PCM-119-2020 +5\|La Gaceta 35481]] del 2021-01-08 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo número 01-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 152-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35345
 gaceta_fecha: "2020-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35345 (2020-08-17)|La Gaceta 35345]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35345 (2020-08-17) - Oficina de Investigaciones Financieras OPIF +4|La Gaceta 35345]]"
 paginas: "A. 7"
 sumario: "Acuerdos Ministeriales Nos. 152-2020, 156-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200817-35345/download"
@@ -21,7 +21,7 @@ huella: "ded723d0a82725c2"
 | Tipo de acto | Acuerdo |
 | Número | 152-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35345 (2020-08-17)\|La Gaceta 35345]] del 2020-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35345 (2020-08-17) - Oficina de Investigaciones Financieras OPIF +4\|La Gaceta 35345]] del 2020-08-17 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 152-2020, 156-2020 |
 

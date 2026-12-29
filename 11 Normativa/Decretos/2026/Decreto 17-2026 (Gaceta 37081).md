@@ -6,7 +6,7 @@ titulo: "DECRETO No. 17-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37081
 gaceta_fecha: "2026-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37081 (2026-02-27)|La Gaceta 37081]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37081 (2026-02-27) - Ley de Reactivación Económica +2|La Gaceta 37081]]"
 paginas: "A. 5 - 12"
 sumario: "Decretos Nos. 12-2026, 13-2026, 17-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260227-37081/download"
@@ -21,7 +21,7 @@ huella: "fd2fc8d4e6100b71"
 | Tipo de acto | Decreto |
 | Número | 17-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37081 (2026-02-27)\|La Gaceta 37081]] del 2026-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37081 (2026-02-27) - Ley de Reactivación Económica +2\|La Gaceta 37081]] del 2026-02-27 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos. 12-2026, 13-2026, 17-2026 |
 

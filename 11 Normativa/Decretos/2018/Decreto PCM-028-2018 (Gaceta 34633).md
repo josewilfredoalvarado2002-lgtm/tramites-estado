@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-028-2018"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34633
 gaceta_fecha: "2018-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34633 (2018-05-07)|La Gaceta 34633]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34633 (2018-05-07) - Emergencia agrícola por El Niño|La Gaceta 34633]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-028-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180507-34633/download"
@@ -21,7 +21,7 @@ huella: "d65900408de99285"
 | Tipo de acto | Decreto |
 | Número | PCM-028-2018 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34633 (2018-05-07)\|La Gaceta 34633]] del 2018-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34633 (2018-05-07) - Emergencia agrícola por El Niño\|La Gaceta 34633]] del 2018-05-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-028-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-16"
 emisor: "Poder Judicial"
 gaceta_numero: 33962
 gaceta_fecha: "2016-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17)|La Gaceta 33962]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17) - Reglamento Ley de Centros de Llamadas +3|La Gaceta 33962]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 01-16"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160217-33962/download"
@@ -21,7 +21,7 @@ huella: "e848d18af1c5c623"
 | Tipo de acto | Acuerdo |
 | Número | 01-16 |
 | Emisor | Poder Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17)\|La Gaceta 33962]] del 2016-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33962 (2016-02-17) - Reglamento Ley de Centros de Llamadas +3\|La Gaceta 33962]] del 2016-02-17 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 01-16 |
 

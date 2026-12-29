@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 002-2010"
 emisor: "No consta en la fuente"
 gaceta_numero: 32455
 gaceta_fecha: "2011-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32455 (2011-03-01)|La Gaceta 32455]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32455 (2011-03-01) - Reglamento Interno del FONADERS +2|La Gaceta 32455]]"
 paginas: "A. 19 - 28"
 sumario: "PROGRAMA NACIONAL DE DESARROLLO RURAL SOSTENIBLE “PRONADERS” FONDO NACIONAL DE DESARROLLO RURAL SOSTENIBLE (FONADERS)Acuerdo No. 002-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110301-32455/download"
@@ -21,7 +21,7 @@ huella: "82aac042b954770c"
 | Tipo de acto | Acuerdo |
 | Número | 002-2010 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32455 (2011-03-01)\|La Gaceta 32455]] del 2011-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32455 (2011-03-01) - Reglamento Interno del FONADERS +2\|La Gaceta 32455]] del 2011-03-01 |
 | Páginas | A. 19 - 28 |
 | Según el sumario de La Gaceta | PROGRAMA NACIONAL DE DESARROLLO RURAL SOSTENIBLE “PRONADERS” FONDO NACIONAL DE DESARROLLO RURAL SOSTENIBLE (FONADERS)Acuerdo No. 002-2010. |
 

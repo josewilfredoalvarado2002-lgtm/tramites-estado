@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Reglamento de Viáticos y otros gastos 
 emisor: "PATRONATO NACIONAL DE LA INFANCIA"
 gaceta_numero: 37229
 gaceta_fecha: "2026-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37229 (2026-08-25)|La Gaceta 37229]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37229 (2026-08-25) - Reglamento de Viáticos del PANI|La Gaceta 37229]]"
 paginas: "A. 1 - 8"
 sumario: "Reglamento de Viáticos y otros gastos de viaje para Funcionarios, Empleados y Colaboradores del Patronato Nacional de la Infancia (PANI) OTROS AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260825-37229/download"
@@ -21,7 +21,7 @@ huella: "e519900e7cee3b85"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | PATRONATO NACIONAL DE LA INFANCIA |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37229 (2026-08-25)\|La Gaceta 37229]] del 2026-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37229 (2026-08-25) - Reglamento de Viáticos del PANI\|La Gaceta 37229]] del 2026-08-25 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Reglamento de Viáticos y otros gastos de viaje para Funcionarios, Empleados y Colaboradores del Patronato Nacional de la Infancia (PANI) OTROS AVANCE |
 

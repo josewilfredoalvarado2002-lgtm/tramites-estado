@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-019-2012"
 emisor: "Presidencia de la República"
 gaceta_numero: 32884
 gaceta_fecha: "2012-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32884 (2012-07-28)|La Gaceta 32884]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32884 (2012-07-28) - Reforma Acuerdo Ejecutivo 90-2012 +4|La Gaceta 32884]]"
 paginas: "A. 8 - 12"
 sumario: "Decretos Ejecutivos Nos.: PCM-018-2012 yPCM-019-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120728-32884/download"
@@ -21,7 +21,7 @@ huella: "4b64d9cfdfbee627"
 | Tipo de acto | Decreto |
 | Número | PCM-019-2012 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32884 (2012-07-28)\|La Gaceta 32884]] del 2012-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32884 (2012-07-28) - Reforma Acuerdo Ejecutivo 90-2012 +4\|La Gaceta 32884]] del 2012-07-28 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-018-2012 yPCM-019-2012. |
 

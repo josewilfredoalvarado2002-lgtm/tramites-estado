@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 007-2018"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 34594
 gaceta_fecha: "2018-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34594 (2018-03-16)|La Gaceta 34594]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34594 (2018-03-16) - Nombramientos y cancelaciones (2)|La Gaceta 34594]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Ejecutivos 006-2018, 007-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180316-34594/download"
@@ -21,7 +21,7 @@ huella: "1882f53dc5eca01a"
 | Tipo de acto | Acuerdo |
 | Número | 007-2018 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34594 (2018-03-16)\|La Gaceta 34594]] del 2018-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34594 (2018-03-16) - Nombramientos y cancelaciones (2)\|La Gaceta 34594]] del 2018-03-16 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos 006-2018, 007-2018 |
 

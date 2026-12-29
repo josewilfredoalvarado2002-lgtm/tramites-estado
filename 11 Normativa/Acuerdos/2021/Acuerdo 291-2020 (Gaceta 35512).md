@@ -6,7 +6,7 @@ titulo: "ACUERDO SAR No. 291-2020"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 35512
 gaceta_fecha: "2021-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35512 (2021-02-10)|La Gaceta 35512]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35512 (2021-02-10) - Reforma Régimen de Carrera del SAR|La Gaceta 35512]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo SAR-No. 291-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210210-35512/download"
@@ -21,7 +21,7 @@ huella: "a1517a00c5ab24be"
 | Tipo de acto | Acuerdo |
 | Número | 291-2020 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35512 (2021-02-10)\|La Gaceta 35512]] del 2021-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35512 (2021-02-10) - Reforma Régimen de Carrera del SAR\|La Gaceta 35512]] del 2021-02-10 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo SAR-No. 291-2020 |
 

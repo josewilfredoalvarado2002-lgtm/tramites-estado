@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0655-SE-2021"
 emisor: "Secretaría de Educación"
 gaceta_numero: 35755
 gaceta_fecha: "2021-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35755 (2021-10-26)|La Gaceta 35755]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35755 (2021-10-26) - Reforma Ley del INPREMA +3|La Gaceta 35755]]"
 paginas: "A. 9 - 13"
 sumario: "Acuerdo No. 0655-SE-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211026-35755/download"
@@ -21,7 +21,7 @@ huella: "c4cd15a47a9a45f3"
 | Tipo de acto | Acuerdo |
 | Número | 0655-SE-2021 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35755 (2021-10-26)\|La Gaceta 35755]] del 2021-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35755 (2021-10-26) - Reforma Ley del INPREMA +3\|La Gaceta 35755]] del 2021-10-26 |
 | Páginas | A. 9 - 13 |
 | Según el sumario de La Gaceta | Acuerdo No. 0655-SE-2021 |
 

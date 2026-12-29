@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 305-A-SEDESOL-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social"
 gaceta_numero: 36775
 gaceta_fecha: "2025-02-25"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36775 (2025-02-25)|La Gaceta 36775]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36775 (2025-02-25) - Reglamento Unidad de Atención Social|La Gaceta 36775]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ministerial No. 305-A-SEDESOL-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250225-36775/download"
@@ -21,7 +21,7 @@ huella: "925ff34d668811bf"
 | Tipo de acto | Acuerdo |
 | Número | 305-A-SEDESOL-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36775 (2025-02-25)\|La Gaceta 36775]] del 2025-02-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36775 (2025-02-25) - Reglamento Unidad de Atención Social\|La Gaceta 36775]] del 2025-02-25 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 305-A-SEDESOL-2024 |
 

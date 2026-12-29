@@ -6,7 +6,7 @@ titulo: "DECRETO No. 178-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34866
 gaceta_fecha: "2019-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08)|La Gaceta 34866]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08) - Ley de Control de Armas de Fuego +5|La Gaceta 34866]]"
 paginas: "A. 42"
 sumario: "Decretos Nos. 101-2018, 178-2018, 192-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190208-34866/download"
@@ -21,7 +21,7 @@ huella: "f395d78a6adb4803"
 | Tipo de acto | Decreto |
 | Número | 178-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08)\|La Gaceta 34866]] del 2019-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08) - Ley de Control de Armas de Fuego +5\|La Gaceta 34866]] del 2019-02-08 |
 | Páginas | A. 42 |
 | Según el sumario de La Gaceta | Decretos Nos. 101-2018, 178-2018, 192-2018 |
 

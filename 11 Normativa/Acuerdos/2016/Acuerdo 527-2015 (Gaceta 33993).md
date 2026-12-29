@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 527-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33993
 gaceta_fecha: "2016-03-28"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33993 (2016-03-28)|La Gaceta 33993]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33993 (2016-03-28) - Ratificación y reintegros de personal +6|La Gaceta 33993]]"
 paginas: "A. 3"
 sumario: "Acuerdo No. 503-C-2015, 527-2015, 531-A-2015, 664-A-2015, 674-A-2015, 689-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160328-33993/download"
@@ -21,7 +21,7 @@ huella: "79cc19615a681a08"
 | Tipo de acto | Acuerdo |
 | Número | 527-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33993 (2016-03-28)\|La Gaceta 33993]] del 2016-03-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33993 (2016-03-28) - Ratificación y reintegros de personal +6\|La Gaceta 33993]] del 2016-03-28 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 503-C-2015, 527-2015, 531-A-2015, 664-A-2015, 674-A-2015, 689-2015 |
 

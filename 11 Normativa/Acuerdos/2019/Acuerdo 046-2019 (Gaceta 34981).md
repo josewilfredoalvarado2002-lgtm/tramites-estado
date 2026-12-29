@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 046-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34981
 gaceta_fecha: "2019-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34981 (2019-06-27)|La Gaceta 34981]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34981 (2019-06-27) - Reforma Acuerdo 009-2019, tránsito DUCA-T +4|La Gaceta 34981]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 046-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190627-34981/download"
@@ -21,7 +21,7 @@ huella: "eb7fb94ec19fe37f"
 | Tipo de acto | Acuerdo |
 | Número | 046-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34981 (2019-06-27)\|La Gaceta 34981]] del 2019-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34981 (2019-06-27) - Reforma Acuerdo 009-2019, tránsito DUCA-T +4\|La Gaceta 34981]] del 2019-06-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 046-2019 |
 

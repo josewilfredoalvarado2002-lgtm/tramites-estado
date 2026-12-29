@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 004-B-SP-2020"
 emisor: "Presidencia"
 gaceta_numero: 35257
 gaceta_fecha: "2020-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35257 (2020-05-19)|La Gaceta 35257]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35257 (2020-05-19) - Despacho de Prioridades Presidenciales +2|La Gaceta 35257]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo número 004-A-SP-2020, 004-B-SP-2020; PODER EJECUTIVO: Decreto Ejecutivo número PCM-044-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200519-35257-2/download"
@@ -21,7 +21,7 @@ huella: "55f02657c1f7e7fd"
 | Tipo de acto | Acuerdo |
 | Número | 004-B-SP-2020 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35257 (2020-05-19)\|La Gaceta 35257]] del 2020-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35257 (2020-05-19) - Despacho de Prioridades Presidenciales +2\|La Gaceta 35257]] del 2020-05-19 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 004-A-SP-2020, 004-B-SP-2020; PODER EJECUTIVO: Decreto Ejecutivo número PCM-044-2020 |
 

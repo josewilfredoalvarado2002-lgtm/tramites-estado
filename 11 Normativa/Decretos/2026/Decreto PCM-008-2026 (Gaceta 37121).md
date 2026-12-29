@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-008-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37121
 gaceta_fecha: "2026-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37121 (2026-04-20)|La Gaceta 37121]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37121 (2026-04-20) - Proyecto de Presupuesto Reformulado 2026 +1|La Gaceta 37121]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto Ejecutivo Número PCM-008-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260420-37121/download"
@@ -21,7 +21,7 @@ huella: "1efef494f5b95361"
 | Tipo de acto | Decreto |
 | Número | PCM-008-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37121 (2026-04-20)\|La Gaceta 37121]] del 2026-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37121 (2026-04-20) - Proyecto de Presupuesto Reformulado 2026 +1\|La Gaceta 37121]] del 2026-04-20 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-008-2026 |
 

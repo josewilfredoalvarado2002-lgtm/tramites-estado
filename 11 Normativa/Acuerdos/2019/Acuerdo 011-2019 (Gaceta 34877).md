@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 011-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34877
 gaceta_fecha: "2019-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34877 (2019-02-21)|La Gaceta 34877]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34877 (2019-02-21) - Comisión Nacional de Energía Atómica +3|La Gaceta 34877]]"
 paginas: "A. 4"
 sumario: "Acuerdo número 011-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190221-34877/download"
@@ -21,7 +21,7 @@ huella: "896f534ce529cb67"
 | Tipo de acto | Acuerdo |
 | Número | 011-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34877 (2019-02-21)\|La Gaceta 34877]] del 2019-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34877 (2019-02-21) - Comisión Nacional de Energía Atómica +3\|La Gaceta 34877]] del 2019-02-21 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo número 011-2019 |
 

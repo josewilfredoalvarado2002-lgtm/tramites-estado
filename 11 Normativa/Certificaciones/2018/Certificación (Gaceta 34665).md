@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34665
 gaceta_fecha: "2018-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34665 (2018-06-13)|La Gaceta 34665]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34665 (2018-06-13) - Personalidad agua Los Cruces, Cortés|La Gaceta 34665]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180613-34665/download"
@@ -21,7 +21,7 @@ huella: "beb5748d24ddf46f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34665 (2018-06-13)\|La Gaceta 34665]] del 2018-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34665 (2018-06-13) - Personalidad agua Los Cruces, Cortés\|La Gaceta 34665]] del 2018-06-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 82-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36017
 gaceta_fecha: "2022-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36017 (2022-09-01)|La Gaceta 36017]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36017 (2022-09-01) - Reforma Ley de Transporte Terrestre +3|La Gaceta 36017]]"
 paginas: "A. 8 - 10"
 sumario: "Decretos Nos. 78-2022, 81-2022, 82-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220901-36017/download"
@@ -21,7 +21,7 @@ huella: "d16b2691efe2c2f1"
 | Tipo de acto | Decreto |
 | Número | 82-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36017 (2022-09-01)\|La Gaceta 36017]] del 2022-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36017 (2022-09-01) - Reforma Ley de Transporte Terrestre +3\|La Gaceta 36017]] del 2022-09-01 |
 | Páginas | A. 8 - 10 |
 | Según el sumario de La Gaceta | Decretos Nos. 78-2022, 81-2022, 82-2022 |
 

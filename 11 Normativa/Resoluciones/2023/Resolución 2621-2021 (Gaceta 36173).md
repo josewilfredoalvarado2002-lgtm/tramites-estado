@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 2621-2021"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36173
 gaceta_fecha: "2023-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36173 (2023-03-07)|La Gaceta 36173]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36173 (2023-03-07) - Personalidad jurídica agua Las Delicias|La Gaceta 36173]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 2621-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230307-36173/download"
@@ -21,7 +21,7 @@ huella: "1e29bdfb28d5c365"
 | Tipo de acto | Resolución |
 | Número | 2621-2021 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36173 (2023-03-07)\|La Gaceta 36173]] del 2023-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36173 (2023-03-07) - Personalidad jurídica agua Las Delicias\|La Gaceta 36173]] del 2023-03-07 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 2621-2021 |
 

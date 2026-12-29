@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 102-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33706
 gaceta_fecha: "2015-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33706 (2015-04-16)|La Gaceta 33706]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33706 (2015-04-16) - Nombramiento de Director de Correos +1|La Gaceta 33706]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. 102-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150416-33705/download"
@@ -21,7 +21,7 @@ huella: "4bd7b8bf6c087f44"
 | Tipo de acto | Acuerdo |
 | Número | 102-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33706 (2015-04-16)\|La Gaceta 33706]] del 2015-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33706 (2015-04-16) - Nombramiento de Director de Correos +1\|La Gaceta 33706]] del 2015-04-16 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. 102-2014. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 03-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33641
 gaceta_fecha: "2015-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33641 (2015-01-26)|La Gaceta 33641]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33641 (2015-01-26) - Abastecimiento de medicamentos en Salud +3|La Gaceta 33641]]"
 paginas: "A. 5 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150126-33641/download"
@@ -21,7 +21,7 @@ huella: "80ecefecc0615381"
 | Tipo de acto | Decreto |
 | Número | PCM-03-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33641 (2015-01-26)\|La Gaceta 33641]] del 2015-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33641 (2015-01-26) - Abastecimiento de medicamentos en Salud +3\|La Gaceta 33641]] del 2015-01-26 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

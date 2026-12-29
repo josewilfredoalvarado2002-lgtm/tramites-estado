@@ -6,7 +6,7 @@ titulo: "DECRETO No. 19-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33575
 gaceta_fecha: "2014-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33575 (2014-11-07)|La Gaceta 33575]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33575 (2014-11-07) - Recapitalización del Banco Central +1|La Gaceta 33575]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Nos.: 19-2014 y 38-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141107-33575/download"
@@ -21,7 +21,7 @@ huella: "bbe823c442260a01"
 | Tipo de acto | Decreto |
 | Número | 19-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33575 (2014-11-07)\|La Gaceta 33575]] del 2014-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33575 (2014-11-07) - Recapitalización del Banco Central +1\|La Gaceta 33575]] del 2014-11-07 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos.: 19-2014 y 38-2014. |
 

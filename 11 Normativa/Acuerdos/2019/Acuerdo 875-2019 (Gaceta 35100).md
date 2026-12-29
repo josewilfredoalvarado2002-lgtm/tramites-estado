@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 875-2019"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 35100
 gaceta_fecha: "2019-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16)|La Gaceta 35100]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16) - Delegaciones (7)|La Gaceta 35100]]"
 paginas: "A. 8"
 sumario: "Acuerdo número 875-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191116-35100/download"
@@ -21,7 +21,7 @@ huella: "057d5dd79ebe90b4"
 | Tipo de acto | Acuerdo |
 | Número | 875-2019 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16)\|La Gaceta 35100]] del 2019-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35100 (2019-11-16) - Delegaciones (7)\|La Gaceta 35100]] del 2019-11-16 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo número 875-2019 |
 

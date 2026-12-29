@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-094-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35830
 gaceta_fecha: "2022-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35830 (2022-01-24)|La Gaceta 35830]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35830 (2022-01-24) - Expropiación Forzosa de Asentamientos (2)|La Gaceta 35830]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo Número PCM-094-2021Decreto Ejecutivo Número PCM-116-2021; PODER LEGISLATIVO ACTA DE LA SEGUNDA SESIÓN PREPARATORIA DEL CONGRESO NACIONAL"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220124-35830/download"
@@ -21,7 +21,7 @@ huella: "d6f2749c83c99942"
 | Tipo de acto | Decreto |
 | Número | PCM-094-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35830 (2022-01-24)\|La Gaceta 35830]] del 2022-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35830 (2022-01-24) - Expropiación Forzosa de Asentamientos (2)\|La Gaceta 35830]] del 2022-01-24 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-094-2021Decreto Ejecutivo Número PCM-116-2021; PODER LEGISLATIVO ACTA DE LA SEGUNDA SESIÓN PREPARATORIA DEL CONGRESO NACIONAL |
 

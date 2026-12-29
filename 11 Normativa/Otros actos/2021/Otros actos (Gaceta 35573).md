@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35573
 gaceta_fecha: "2021-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16)|La Gaceta 35573]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16) - Norma Técnica de Fideicomisos Públicos +2|La Gaceta 35573]]"
 paginas: "A. 1 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210416-35573/download"
@@ -21,7 +21,7 @@ huella: "a7602d611be7519e"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16)\|La Gaceta 35573]] del 2021-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35573 (2021-04-16) - Norma Técnica de Fideicomisos Públicos +2\|La Gaceta 35573]] del 2021-04-16 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 335-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35960
 gaceta_fecha: "2022-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35960 (2022-06-27)|La Gaceta 35960]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35960 (2022-06-27) - Estabilización de precios de combustibles +4|La Gaceta 35960]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 335-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220627-35960/download"
@@ -21,7 +21,7 @@ huella: "d4e852a5780d525f"
 | Tipo de acto | Acuerdo |
 | Número | 335-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35960 (2022-06-27)\|La Gaceta 35960]] del 2022-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35960 (2022-06-27) - Estabilización de precios de combustibles +4\|La Gaceta 35960]] del 2022-06-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 335-2022 |
 

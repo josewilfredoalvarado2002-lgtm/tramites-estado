@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 005-2017"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 34298
 gaceta_fecha: "2017-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34298 (2017-03-24)|La Gaceta 34298]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34298 (2017-03-24) - Compraventa de inmueble por el Estado +1|La Gaceta 34298]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo Ejecutivo 005-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170324-34298/download"
@@ -21,7 +21,7 @@ huella: "8ab3f98a1853da15"
 | Tipo de acto | Acuerdo |
 | Número | 005-2017 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34298 (2017-03-24)\|La Gaceta 34298]] del 2017-03-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34298 (2017-03-24) - Compraventa de inmueble por el Estado +1\|La Gaceta 34298]] del 2017-03-24 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 005-2017 |
 

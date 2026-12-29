@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 056-SEDESOL-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Social"
 gaceta_numero: 36861
 gaceta_fecha: "2025-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36861 (2025-06-11)|La Gaceta 36861]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36861 (2025-06-11) - Amnistía Tributaria Municipal +3|La Gaceta 36861]]"
 paginas: "A. 1 - 36"
 sumario: "Acuerdo Ministerial No. 056-SEDESOL-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250611-36861/download"
@@ -21,7 +21,7 @@ huella: "da8d6162d98ebb62"
 | Tipo de acto | Acuerdo |
 | Número | 056-SEDESOL-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36861 (2025-06-11)\|La Gaceta 36861]] del 2025-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36861 (2025-06-11) - Amnistía Tributaria Municipal +3\|La Gaceta 36861]] del 2025-06-11 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 056-SEDESOL-2025 |
 

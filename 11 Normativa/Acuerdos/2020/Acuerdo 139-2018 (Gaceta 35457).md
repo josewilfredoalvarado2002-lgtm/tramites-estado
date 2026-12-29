@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 139-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35457
 gaceta_fecha: "2020-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35457 (2020-12-12)|La Gaceta 35457]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35457 (2020-12-12) - Asignación mensual, Aduana Tecún Umán +4|La Gaceta 35457]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos. 138-2018, 139-2018, 174-2018, 184-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201212-35457/download"
@@ -21,7 +21,7 @@ huella: "5847dbb3feef3360"
 | Tipo de acto | Acuerdo |
 | Número | 139-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35457 (2020-12-12)\|La Gaceta 35457]] del 2020-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35457 (2020-12-12) - Asignación mensual, Aduana Tecún Umán +4\|La Gaceta 35457]] del 2020-12-12 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 138-2018, 139-2018, 174-2018, 184-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-166-2010"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32521
 gaceta_fecha: "2011-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32521 (2011-05-21)|La Gaceta 32521]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32521 (2011-05-21) - Suscripción de préstamo con un banco +6|La Gaceta 32521]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos.: GDO-166-2010, 207 y 208."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110521-32521/download"
@@ -21,7 +21,7 @@ huella: "6426f4ea6439a72f"
 | Tipo de acto | Acuerdo |
 | Número | GDO-166-2010 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32521 (2011-05-21)\|La Gaceta 32521]] del 2011-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32521 (2011-05-21) - Suscripción de préstamo con un banco +6\|La Gaceta 32521]] del 2011-05-21 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-166-2010, 207 y 208. |
 

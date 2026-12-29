@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33653
 gaceta_fecha: "2015-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33653 (2015-02-09)|La Gaceta 33653]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33653 (2015-02-09) - Personalidad jurídica agua El Aceituno|La Gaceta 33653]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150209-33653/download"
@@ -21,7 +21,7 @@ huella: "fbee9b997aef70e7"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33653 (2015-02-09)\|La Gaceta 33653]] del 2015-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33653 (2015-02-09) - Personalidad jurídica agua El Aceituno\|La Gaceta 33653]] del 2015-02-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

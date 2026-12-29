@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33659
 gaceta_fecha: "2015-02-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33659 (2015-02-16)|La Gaceta 33659]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33659 (2015-02-16) - Certificación de resolución de Gobernación +1|La Gaceta 33659]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150216-33659/download"
@@ -21,7 +21,7 @@ huella: "b031f2363f8076f5"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33659 (2015-02-16)\|La Gaceta 33659]] del 2015-02-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33659 (2015-02-16) - Certificación de resolución de Gobernación +1\|La Gaceta 33659]] del 2015-02-16 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-12-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 37094
 gaceta_fecha: "2026-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37094 (2026-03-14)|La Gaceta 37094]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37094 (2026-03-14) - Nombramiento Comisionado Presidente, CREE|La Gaceta 37094]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo CREE-12-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260314-37094/download"
@@ -21,7 +21,7 @@ huella: "5196aba1029fa30f"
 | Tipo de acto | Acuerdo |
 | Número | CREE-12-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37094 (2026-03-14)\|La Gaceta 37094]] del 2026-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37094 (2026-03-14) - Nombramiento Comisionado Presidente, CREE\|La Gaceta 37094]] del 2026-03-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo CREE-12-2026 |
 

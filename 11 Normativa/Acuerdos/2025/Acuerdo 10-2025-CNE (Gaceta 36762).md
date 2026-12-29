@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 10-2025-CNE"
 emisor: "Consejo Nacional Electoral (CNE)"
 gaceta_numero: 36762
 gaceta_fecha: "2025-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36762 (2025-02-10)|La Gaceta 36762]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36762 (2025-02-10) - Reforma Reglamento Negociación de Valores +1|La Gaceta 36762]]"
 paginas: "A. 26 - 28"
 sumario: "Certificación, Acuerdo No. 10-2025-CNE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250210-36762/download"
@@ -21,7 +21,7 @@ huella: "76f2557c7faa4487"
 | Tipo de acto | Acuerdo |
 | Número | 10-2025-CNE |
 | Emisor | Consejo Nacional Electoral (CNE) |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36762 (2025-02-10)\|La Gaceta 36762]] del 2025-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36762 (2025-02-10) - Reforma Reglamento Negociación de Valores +1\|La Gaceta 36762]] del 2025-02-10 |
 | Páginas | A. 26 - 28 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. 10-2025-CNE |
 

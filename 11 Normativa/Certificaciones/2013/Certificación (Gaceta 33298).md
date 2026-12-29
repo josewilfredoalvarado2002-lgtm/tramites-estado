@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33298
 gaceta_fecha: "2013-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33298 (2013-12-07)|La Gaceta 33298]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33298 (2013-12-07) - Personalidad Confraternidad Honduras|La Gaceta 33298]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131207-33298/download"
@@ -21,7 +21,7 @@ huella: "19755161a376636d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33298 (2013-12-07)\|La Gaceta 33298]] del 2013-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33298 (2013-12-07) - Personalidad Confraternidad Honduras\|La Gaceta 33298]] del 2013-12-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación. |
 

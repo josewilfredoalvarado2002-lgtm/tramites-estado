@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34664
 gaceta_fecha: "2018-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34664 (2018-06-12)|La Gaceta 34664]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34664 (2018-06-12) - Delegación de firmas +2|La Gaceta 34664]]"
 paginas: "A. 3 - 8"
 sumario: "Certificación No. 1732"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180612-34664/download"
@@ -21,7 +21,7 @@ huella: "6b8e3def55190ffe"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34664 (2018-06-12)\|La Gaceta 34664]] del 2018-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34664 (2018-06-12) - Delegación de firmas +2\|La Gaceta 34664]] del 2018-06-12 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Certificación No. 1732 |
 

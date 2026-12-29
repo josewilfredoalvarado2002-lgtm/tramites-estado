@@ -6,7 +6,7 @@ titulo: "DECRETO No. 320-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33434
 gaceta_fecha: "2014-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33434 (2014-05-23)|La Gaceta 33434]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33434 (2014-05-23) - Día de la Reconciliación +3|La Gaceta 33434]]"
 paginas: "A. 1 - 2"
 sumario: "PODER LEGISLATIVO320-2013 Decreta: Declárese el 28 de junio de cada año, como DÍA DE LA RECONCILIACIÓN E INCLUSIÓN SOCIAL."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140523-33434/download"
@@ -21,7 +21,7 @@ huella: "caf65add88dbacfc"
 | Tipo de acto | Decreto |
 | Número | 320-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33434 (2014-05-23)\|La Gaceta 33434]] del 2014-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33434 (2014-05-23) - Día de la Reconciliación +3\|La Gaceta 33434]] del 2014-05-23 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO320-2013 Decreta: Declárese el 28 de junio de cada año, como DÍA DE LA RECONCILIACIÓN E INCLUSIÓN SOCIAL. |
 

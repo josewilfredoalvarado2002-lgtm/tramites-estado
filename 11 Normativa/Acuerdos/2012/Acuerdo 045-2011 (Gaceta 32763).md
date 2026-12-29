@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 045-2011"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 32763
 gaceta_fecha: "2012-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32763 (2012-03-03)|La Gaceta 32763]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32763 (2012-03-03) - Manual de Manejo de Vida Silvestre|La Gaceta 32763]]"
 paginas: "A. 1 - 28"
 sumario: "Acuerdo Número 045-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120303-32763/download"
@@ -21,7 +21,7 @@ huella: "bbe209d131f4f501"
 | Tipo de acto | Acuerdo |
 | Número | 045-2011 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32763 (2012-03-03)\|La Gaceta 32763]] del 2012-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32763 (2012-03-03) - Manual de Manejo de Vida Silvestre\|La Gaceta 32763]] del 2012-03-03 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | Acuerdo Número 045-2011. |
 

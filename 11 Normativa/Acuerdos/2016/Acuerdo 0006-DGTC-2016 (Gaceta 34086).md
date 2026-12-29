@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo No. 0006-DGTC-2016"
 emisor: "SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL"
 gaceta_numero: 34086
 gaceta_fecha: "2016-07-15"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34086 (2016-07-15)|La Gaceta 34086]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34086 (2016-07-15) - Cooperación Científica con Uruguay|La Gaceta 34086]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo Ejecutivo No. 0006-DGTC-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160715-34086/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 0006-DGTC-2016 |
 | Emisor | SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34086 (2016-07-15)\|La Gaceta 34086]] del 2016-07-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34086 (2016-07-15) - Cooperación Científica con Uruguay\|La Gaceta 34086]] del 2016-07-15 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0006-DGTC-2016 |
 

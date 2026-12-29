@@ -6,7 +6,7 @@ titulo: "DECRETO No. 17-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36484
 gaceta_fecha: "2024-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36484 (2024-03-13)|La Gaceta 36484]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36484 (2024-03-13) - Reforma Decreto 62-2022, Berta Cáceres +1|La Gaceta 36484]]"
 paginas: "A. 3 - 4"
 sumario: "Decretos Nos. 15-2024, 17-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240313-36484/download"
@@ -21,7 +21,7 @@ huella: "e26a69867ad59685"
 | Tipo de acto | Decreto |
 | Número | 17-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36484 (2024-03-13)\|La Gaceta 36484]] del 2024-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36484 (2024-03-13) - Reforma Decreto 62-2022, Berta Cáceres +1\|La Gaceta 36484]] del 2024-03-13 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 15-2024, 17-2024 |
 

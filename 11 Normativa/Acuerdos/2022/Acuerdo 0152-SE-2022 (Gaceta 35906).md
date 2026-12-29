@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0152-SE-2022"
 emisor: "Secretaría de Educación"
 gaceta_numero: 35906
 gaceta_fecha: "2022-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35906 (2022-04-25)|La Gaceta 35906]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35906 (2022-04-25) - Plan de Estudio, Banca y Finanzas +1|La Gaceta 35906]]"
 paginas: "A. 2 - 8"
 sumario: "Acuerdo No. 0152-SE-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220425-35906/download"
@@ -21,7 +21,7 @@ huella: "2872f9e2d02a20e9"
 | Tipo de acto | Acuerdo |
 | Número | 0152-SE-2022 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35906 (2022-04-25)\|La Gaceta 35906]] del 2022-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35906 (2022-04-25) - Plan de Estudio, Banca y Finanzas +1\|La Gaceta 35906]] del 2022-04-25 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 0152-SE-2022 |
 

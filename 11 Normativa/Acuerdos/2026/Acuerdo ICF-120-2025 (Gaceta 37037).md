@@ -6,7 +6,7 @@ titulo: "ACUERDO INSTITUCIONAL No. ICF-120-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 37037
 gaceta_fecha: "2026-01-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37037 (2026-01-07)|La Gaceta 37037]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37037 (2026-01-07) - Zonas de Protección, Microcuenca Martínez (5)|La Gaceta 37037]]"
 paginas: "A. 17 - 20"
 sumario: "Acuerdos Institucionales Nos. ICF-113-2025, ICF-116-2025, ICF-117-2025, ICF-119-2025, ICF-120-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260107-37037/download"
@@ -21,7 +21,7 @@ huella: "dbd108e0f287fde6"
 | Tipo de acto | Acuerdo |
 | Número | ICF-120-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37037 (2026-01-07)\|La Gaceta 37037]] del 2026-01-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37037 (2026-01-07) - Zonas de Protección, Microcuenca Martínez (5)\|La Gaceta 37037]] del 2026-01-07 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Institucionales Nos. ICF-113-2025, ICF-116-2025, ICF-117-2025, ICF-119-2025, ICF-120-2025 |
 

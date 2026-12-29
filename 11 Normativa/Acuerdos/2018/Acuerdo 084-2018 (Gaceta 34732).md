@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 084-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34732
 gaceta_fecha: "2018-08-30"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34732 (2018-08-30)|La Gaceta 34732]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34732 (2018-08-30) - Reglamento Uso de Vehículos de MIAMBIENTE +2|La Gaceta 34732]]"
 paginas: "A. 10 - 16"
 sumario: "Acuerdo Ministerial No. 1376-2018Acuerdo No. 1390-2018; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo número 084-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180830-34732/download"
@@ -21,7 +21,7 @@ huella: "7c266525792d81f0"
 | Tipo de acto | Acuerdo |
 | Número | 084-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34732 (2018-08-30)\|La Gaceta 34732]] del 2018-08-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34732 (2018-08-30) - Reglamento Uso de Vehículos de MIAMBIENTE +2\|La Gaceta 34732]] del 2018-08-30 |
 | Páginas | A. 10 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 1376-2018Acuerdo No. 1390-2018; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdo número 084-2018 |
 

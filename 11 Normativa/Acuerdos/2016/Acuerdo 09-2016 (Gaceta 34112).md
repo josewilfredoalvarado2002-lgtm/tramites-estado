@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No. 09-2016"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 34112
 gaceta_fecha: "2016-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34112 (2016-08-15)|La Gaceta 34112]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34112 (2016-08-15) - Reforma Reglamento de Monitoreo Satelital|La Gaceta 34112]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo DGMM No. 09-2016; SECRETARÍA DE INFRAESTRUCTURAY SERVICIOS PÚBLICOS: Acuerdo 00376"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160815-34112/download"
@@ -21,7 +21,7 @@ huella: "e8adc9165f2bb299"
 | Tipo de acto | Acuerdo |
 | Número | 09-2016 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34112 (2016-08-15)\|La Gaceta 34112]] del 2016-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34112 (2016-08-15) - Reforma Reglamento de Monitoreo Satelital\|La Gaceta 34112]] del 2016-08-15 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 09-2016; SECRETARÍA DE INFRAESTRUCTURAY SERVICIOS PÚBLICOS: Acuerdo 00376 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO SETUR No. 011-2018"
 emisor: "Secretaría de Turismo"
 gaceta_numero: 35042
 gaceta_fecha: "2019-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35042 (2019-09-06)|La Gaceta 35042]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35042 (2019-09-06) - Contrato 152-2014 de energía +2|La Gaceta 35042]]"
 paginas: "A. 68"
 sumario: "Acuerdo SECTUR No. 011-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190906-35042/download"
@@ -21,7 +21,7 @@ huella: "7eded4a7c7469c4d"
 | Tipo de acto | Acuerdo |
 | Número | 011-2018 |
 | Emisor | Secretaría de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35042 (2019-09-06)\|La Gaceta 35042]] del 2019-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35042 (2019-09-06) - Contrato 152-2014 de energía +2\|La Gaceta 35042]] del 2019-09-06 |
 | Páginas | A. 68 |
 | Según el sumario de La Gaceta | Acuerdo SECTUR No. 011-2018 |
 

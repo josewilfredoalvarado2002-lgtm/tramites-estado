@@ -6,7 +6,7 @@ titulo: "ACUERDO N. STSS-139-2019"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34942
 gaceta_fecha: "2019-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34942 (2019-05-13)|La Gaceta 34942]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34942 (2019-05-13) - Licencias y nombramientos en Trabajo +8|La Gaceta 34942]]"
 paginas: "A. 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190513-34942/download"
@@ -21,7 +21,7 @@ huella: "29a9e854ba230aa5"
 | Tipo de acto | Acuerdo |
 | Número | STSS-139-2019 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34942 (2019-05-13)\|La Gaceta 34942]] del 2019-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34942 (2019-05-13) - Licencias y nombramientos en Trabajo +8\|La Gaceta 34942]] del 2019-05-13 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

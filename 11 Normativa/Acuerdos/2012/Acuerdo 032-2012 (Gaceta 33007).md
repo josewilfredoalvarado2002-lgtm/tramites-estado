@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 032-2012"
 emisor: "Dirección General de la"
 gaceta_numero: 33007
 gaceta_fecha: "2012-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33007 (2012-12-22)|La Gaceta 33007]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33007 (2012-12-22) - Reforma Ley Orgánica de la Policía Nacional +2|La Gaceta 33007]]"
 paginas: "A. 6 - 44"
 sumario: "DIRECCIÓN GENERAL DE LA MARINA MERCANTE032-2012 Acuerda: Adoptar e implantar las Regulaciones relativas a la Dotación Mínima de Seguridad ajustándose a las disposiciones establecidas en el Capítulo V, Regla 14.2 del Convenio Internacional para la Seguridad de la Vida Humana en el Mar (SOLAS) y la Resolución A. 1047 (27) de la OMI.FE DE ERRATA."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121222-33007/download"
@@ -21,7 +21,7 @@ huella: "e8d7b51d3c67d8b3"
 | Tipo de acto | Acuerdo |
 | Número | 032-2012 |
 | Emisor | Dirección General de la |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33007 (2012-12-22)\|La Gaceta 33007]] del 2012-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33007 (2012-12-22) - Reforma Ley Orgánica de la Policía Nacional +2\|La Gaceta 33007]] del 2012-12-22 |
 | Páginas | A. 6 - 44 |
 | Según el sumario de La Gaceta | DIRECCIÓN GENERAL DE LA MARINA MERCANTE032-2012 Acuerda: Adoptar e implantar las Regulaciones relativas a la Dotación Mínima de Seguridad ajustándose a las disposiciones establecidas en el Capítulo V, Regla 14.2 del Convenio Internacional para la Seguridad de la Vida Humana en el Mar (SOLAS) y la Resolución A. 1047 (27) de la OMI.FE DE ERRATA. |
 

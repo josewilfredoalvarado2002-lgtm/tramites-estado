@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 917-13"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 33358
 gaceta_fecha: "2014-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33358 (2014-02-18)|La Gaceta 33358]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33358 (2014-02-18) - Alerta por escarabajo y plan sanitario +3|La Gaceta 33358]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdos Nos.: 913-13, 916-13, 917-13 y 918-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140218-33358/download"
@@ -21,7 +21,7 @@ huella: "9c3798d9ddeb68ce"
 | Tipo de acto | Acuerdo |
 | Número | 917-13 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33358 (2014-02-18)\|La Gaceta 33358]] del 2014-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33358 (2014-02-18) - Alerta por escarabajo y plan sanitario +3\|La Gaceta 33358]] del 2014-02-18 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 913-13, 916-13, 917-13 y 918-13. |
 

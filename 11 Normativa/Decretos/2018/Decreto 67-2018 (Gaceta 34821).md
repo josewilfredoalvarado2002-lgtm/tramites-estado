@@ -6,7 +6,7 @@ titulo: "DECRETO No. 67-2018"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34821
 gaceta_fecha: "2018-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34821 (2018-12-15)|La Gaceta 34821]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34821 (2018-12-15) - Reforma Decreto 142-2013, reservistas +2|La Gaceta 34821]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto 67-2018; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF: Acuerdos Ejecutivos Nos. 310-2018, 312-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181215-34821/download"
@@ -21,7 +21,7 @@ huella: "8e32dfd1b03d45bc"
 | Tipo de acto | Decreto |
 | Número | 67-2018 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34821 (2018-12-15)\|La Gaceta 34821]] del 2018-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34821 (2018-12-15) - Reforma Decreto 142-2013, reservistas +2\|La Gaceta 34821]] del 2018-12-15 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto 67-2018; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF: Acuerdos Ejecutivos Nos. 310-2018, 312-2018 |
 

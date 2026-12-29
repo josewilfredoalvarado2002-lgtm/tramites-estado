@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 539-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36347
 gaceta_fecha: "2023-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36347 (2023-09-30)|La Gaceta 36347]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36347 (2023-09-30) - Alianza de compra de granos básicos +2|La Gaceta 36347]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 539-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230930-36347/download"
@@ -21,7 +21,7 @@ huella: "2d000efecff1ffb1"
 | Tipo de acto | Resolución |
 | Número | 539-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36347 (2023-09-30)\|La Gaceta 36347]] del 2023-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36347 (2023-09-30) - Alianza de compra de granos básicos +2\|La Gaceta 36347]] del 2023-09-30 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 539-2023 |
 

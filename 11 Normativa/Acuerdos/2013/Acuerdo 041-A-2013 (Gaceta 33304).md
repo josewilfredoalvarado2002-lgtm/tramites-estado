@@ -6,7 +6,7 @@ titulo: "ACUERDO 041-A-2013"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33304
 gaceta_fecha: "2013-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33304 (2013-12-14)|La Gaceta 33304]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33304 (2013-12-14) - Precio de tronconaje o canon del ICF|La Gaceta 33304]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 041-A-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131214-33304/download"
@@ -21,7 +21,7 @@ huella: "1c835b79e18f188e"
 | Tipo de acto | Acuerdo |
 | Número | 041-A-2013 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33304 (2013-12-14)\|La Gaceta 33304]] del 2013-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33304 (2013-12-14) - Precio de tronconaje o canon del ICF\|La Gaceta 33304]] del 2013-12-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo 041-A-2013. |
 

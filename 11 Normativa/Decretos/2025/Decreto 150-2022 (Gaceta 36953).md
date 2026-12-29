@@ -6,7 +6,7 @@ titulo: "DECRETO No. 150-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36953
 gaceta_fecha: "2025-09-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36953 (2025-09-27)|La Gaceta 36953]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36953 (2025-09-27) - Reglamento para la Farmacovigilancia +2|La Gaceta 36953]]"
 paginas: "A. 25 - 26"
 sumario: "Decreto No. 150-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250927-36953/download"
@@ -21,7 +21,7 @@ huella: "c5fcf659089f1b3f"
 | Tipo de acto | Decreto |
 | Número | 150-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36953 (2025-09-27)\|La Gaceta 36953]] del 2025-09-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36953 (2025-09-27) - Reglamento para la Farmacovigilancia +2\|La Gaceta 36953]] del 2025-09-27 |
 | Páginas | A. 25 - 26 |
 | Según el sumario de La Gaceta | Decreto No. 150-2022 |
 

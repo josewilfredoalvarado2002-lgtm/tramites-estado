@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 418-2017"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34723
 gaceta_fecha: "2018-08-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34723 (2018-08-20)|La Gaceta 34723]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34723 (2018-08-20) - Comisión Transformación Sistema de Salud +4|La Gaceta 34723]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdos Nos. 418-2017, 419-2017, 420-2017 y 423-2017.PODER EJECUTIVO: Decreto Ejecutivo número PCM-026-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180820-34723/download"
@@ -21,7 +21,7 @@ huella: "1cded29b3922a7b9"
 | Tipo de acto | Acuerdo |
 | Número | 418-2017 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34723 (2018-08-20)\|La Gaceta 34723]] del 2018-08-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34723 (2018-08-20) - Comisión Transformación Sistema de Salud +4\|La Gaceta 34723]] del 2018-08-20 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 418-2017, 419-2017, 420-2017 y 423-2017.PODER EJECUTIVO: Decreto Ejecutivo número PCM-026-2018 |
 

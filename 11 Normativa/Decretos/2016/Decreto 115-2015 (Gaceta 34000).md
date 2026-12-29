@@ -6,7 +6,7 @@ titulo: "DECRETO No 115-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 34000
 gaceta_fecha: "2016-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34000 (2016-04-05)|La Gaceta 34000]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34000 (2016-04-05) - Ley de Protección y Bienestar Animal +2|La Gaceta 34000]]"
 paginas: "A. 23 - 32"
 sumario: "Decreto No. 115-2015 (LEY DE PROTECCIÓN Y BIENESTAR ANIMAL)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160405-34000/download"
@@ -21,7 +21,7 @@ huella: "9e740f7592f3bc69"
 | Tipo de acto | Decreto |
 | Número | 115-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34000 (2016-04-05)\|La Gaceta 34000]] del 2016-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34000 (2016-04-05) - Ley de Protección y Bienestar Animal +2\|La Gaceta 34000]] del 2016-04-05 |
 | Páginas | A. 23 - 32 |
 | Según el sumario de La Gaceta | Decreto No. 115-2015 (LEY DE PROTECCIÓN Y BIENESTAR ANIMAL) |
 

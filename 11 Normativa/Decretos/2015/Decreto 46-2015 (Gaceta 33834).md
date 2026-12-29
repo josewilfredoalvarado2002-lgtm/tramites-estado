@@ -6,7 +6,7 @@ titulo: "DECRETO No. 46-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33834
 gaceta_fecha: "2015-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33834 (2015-09-14)|La Gaceta 33834]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33834 (2015-09-14) - Ley de Sistemas de Pago y Liquidación +8|La Gaceta 33834]]"
 paginas: "A. 1 - 10"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150914-33834/download"
@@ -21,7 +21,7 @@ huella: "b9f4099e6e148686"
 | Tipo de acto | Decreto |
 | Número | 46-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33834 (2015-09-14)\|La Gaceta 33834]] del 2015-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33834 (2015-09-14) - Ley de Sistemas de Pago y Liquidación +8\|La Gaceta 33834]] del 2015-09-14 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 434"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34630
 gaceta_fecha: "2018-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34630 (2018-05-03)|La Gaceta 34630]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34630 (2018-05-03) - Estrategia de Cuencas Hidrográficas +1|La Gaceta 34630]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo número 434"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180503-34630/download"
@@ -21,7 +21,7 @@ huella: "f6724f1ce8adf5e7"
 | Tipo de acto | Acuerdo |
 | Número | 434 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34630 (2018-05-03)\|La Gaceta 34630]] del 2018-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34630 (2018-05-03) - Estrategia de Cuencas Hidrográficas +1\|La Gaceta 34630]] del 2018-05-03 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo número 434 |
 

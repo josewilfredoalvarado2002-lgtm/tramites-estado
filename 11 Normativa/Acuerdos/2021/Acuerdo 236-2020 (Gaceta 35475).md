@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 236-2020"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 35475
 gaceta_fecha: "2021-01-02"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35475 (2021-01-02)|La Gaceta 35475]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35475 (2021-01-02) - Acuerdo Reino Unido y Centroamérica +4|La Gaceta 35475]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ministeriales Nos. 236-2020, 237-2020, (Acuerdo 239-2020), 240-2020, 241-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210102-35475/download"
@@ -21,7 +21,7 @@ huella: "1b67941130d0e0af"
 | Tipo de acto | Acuerdo |
 | Número | 236-2020 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35475 (2021-01-02)\|La Gaceta 35475]] del 2021-01-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35475 (2021-01-02) - Acuerdo Reino Unido y Centroamérica +4\|La Gaceta 35475]] del 2021-01-02 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 236-2020, 237-2020, (Acuerdo 239-2020), 240-2020, 241-2020 |
 

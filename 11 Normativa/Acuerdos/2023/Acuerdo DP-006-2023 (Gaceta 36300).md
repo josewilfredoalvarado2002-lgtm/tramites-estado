@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DP-006-2023"
 emisor: "No consta en la fuente"
 gaceta_numero: 36300
 gaceta_fecha: "2023-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36300 (2023-08-05)|La Gaceta 36300]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36300 (2023-08-05) - Derogación Decreto 116-2019, Ley Especial +1|La Gaceta 36300]]"
 paginas: "A. 3 - 11"
 sumario: "PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE SEDECOAS/PRONADERS: Acuerdo No. DP-006-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230805-36300/download"
@@ -21,7 +21,7 @@ huella: "7992c9a49e9752d7"
 | Tipo de acto | Acuerdo |
 | Número | DP-006-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36300 (2023-08-05)\|La Gaceta 36300]] del 2023-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36300 (2023-08-05) - Derogación Decreto 116-2019, Ley Especial +1\|La Gaceta 36300]] del 2023-08-05 |
 | Páginas | A. 3 - 11 |
 | Según el sumario de La Gaceta | PROGRAMA NACIONAL DE DESARROLLO RURAL Y URBANO SOSTENIBLE SEDECOAS/PRONADERS: Acuerdo No. DP-006-2023 |
 

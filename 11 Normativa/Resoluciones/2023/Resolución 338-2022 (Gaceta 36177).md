@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 338-2022"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36177
 gaceta_fecha: "2023-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36177 (2023-03-11)|La Gaceta 36177]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36177 (2023-03-11) - Personalidad jurídica agua Rancho Pericón|La Gaceta 36177]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 338-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230311-36177/download"
@@ -21,7 +21,7 @@ huella: "a62c75efa7e69a98"
 | Tipo de acto | Resolución |
 | Número | 338-2022 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36177 (2023-03-11)\|La Gaceta 36177]] del 2023-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36177 (2023-03-11) - Personalidad jurídica agua Rancho Pericón\|La Gaceta 36177]] del 2023-03-11 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 338-2022 |
 

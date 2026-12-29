@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-007-2017"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Areas Protegidas y Vida Silvestre"
 gaceta_numero: 34320
 gaceta_fecha: "2017-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34320 (2017-04-22)|La Gaceta 34320]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34320 (2017-04-22) - Zonas de regularización, Trojes +1|La Gaceta 34320]]"
 paginas: "A. 9 - 16"
 sumario: "Acuerdos números 005-2017, 007-2017 008-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170422-34320/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 007-2017 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Areas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34320 (2017-04-22)\|La Gaceta 34320]] del 2017-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34320 (2017-04-22) - Zonas de regularización, Trojes +1\|La Gaceta 34320]] del 2017-04-22 |
 | Páginas | A. 9 - 16 |
 | Según el sumario de La Gaceta | Acuerdos números 005-2017, 007-2017 008-2017 |
 

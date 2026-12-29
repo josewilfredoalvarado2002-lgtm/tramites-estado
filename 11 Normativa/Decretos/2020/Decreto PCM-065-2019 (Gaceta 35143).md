@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-065-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35143
 gaceta_fecha: "2020-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08)|La Gaceta 35143]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08) - Homenaje a Carlos Humberto Fortín +4|La Gaceta 35143]]"
 paginas: "A. 15 - 20"
 sumario: "Decreto Ejecutivo número PCM-065-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200108-35143/download"
@@ -21,7 +21,7 @@ huella: "3eda9bd310e08c19"
 | Tipo de acto | Decreto |
 | Número | PCM-065-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08)\|La Gaceta 35143]] del 2020-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35143 (2020-01-08) - Homenaje a Carlos Humberto Fortín +4\|La Gaceta 35143]] del 2020-01-08 |
 | Páginas | A. 15 - 20 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-065-2019 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 92-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33273
 gaceta_fecha: "2013-11-08"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33273 (2013-11-08)|La Gaceta 33273]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33273 (2013-11-08) - Ley de Maternidad y Paternidad +1|La Gaceta 33273]]"
 paginas: "A. 1 - 8"
 sumario: "92-2013 PODER LEGISLATIVO Decreta: LEY ESPECIAL PARA UNA MATERNIDAD Y PATERNIDAD RESPONSABLE.Decreto No. 93-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131108-33273/download"
@@ -21,7 +21,7 @@ huella: "914c9cc6c8da12a7"
 | Tipo de acto | Decreto |
 | Número | 92-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33273 (2013-11-08)\|La Gaceta 33273]] del 2013-11-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33273 (2013-11-08) - Ley de Maternidad y Paternidad +1\|La Gaceta 33273]] del 2013-11-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | 92-2013 PODER LEGISLATIVO Decreta: LEY ESPECIAL PARA UNA MATERNIDAD Y PATERNIDAD RESPONSABLE.Decreto No. 93-2013. |
 

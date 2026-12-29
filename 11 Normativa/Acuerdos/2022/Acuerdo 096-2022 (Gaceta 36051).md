@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 096-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36051
 gaceta_fecha: "2022-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36051 (2022-10-14)|La Gaceta 36051]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36051 (2022-10-14) - Derogación Acuerdo 089-2022|La Gaceta 36051]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ministerial No. 096-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221014-36051/download"
@@ -21,7 +21,7 @@ huella: "e94b25685ff58005"
 | Tipo de acto | Acuerdo |
 | Número | 096-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36051 (2022-10-14)\|La Gaceta 36051]] del 2022-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36051 (2022-10-14) - Derogación Acuerdo 089-2022\|La Gaceta 36051]] del 2022-10-14 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 096-2022 |
 

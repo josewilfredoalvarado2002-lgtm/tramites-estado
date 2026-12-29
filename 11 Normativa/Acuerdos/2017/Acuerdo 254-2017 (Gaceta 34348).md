@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 254-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34348
 gaceta_fecha: "2017-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26)|La Gaceta 34348]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26) - Préstamo de Finanzas con el INP +3|La Gaceta 34348]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdo Ejecutivo No. 254-2017Acuerdo número 255"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170526-34348-2/download"
@@ -21,7 +21,7 @@ huella: "24a94654f7fa494d"
 | Tipo de acto | Acuerdo |
 | Número | 254-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26)\|La Gaceta 34348]] del 2017-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34348 (2017-05-26) - Préstamo de Finanzas con el INP +3\|La Gaceta 34348]] del 2017-05-26 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 254-2017Acuerdo número 255 |
 

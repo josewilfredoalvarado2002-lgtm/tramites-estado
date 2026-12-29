@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 35-2/2015.- Sesión No."
 emisor: "No consta en la fuente"
 gaceta_numero: 33656
 gaceta_fecha: "2015-02-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33656 (2015-02-12)|La Gaceta 33656]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33656 (2015-02-12) - Tasa de Política Monetaria +1|La Gaceta 33656]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150212-33656/download"
@@ -21,7 +21,7 @@ huella: "e74a805958c1fefc"
 | Tipo de acto | Resolución |
 | Número | 35-2/2015 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33656 (2015-02-12)\|La Gaceta 33656]] del 2015-02-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33656 (2015-02-12) - Tasa de Política Monetaria +1\|La Gaceta 33656]] del 2015-02-12 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

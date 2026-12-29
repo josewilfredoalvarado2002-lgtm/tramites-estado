@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 050-2020"
 emisor: "Agencia de Regulación Sanitaria"
 gaceta_numero: 35498
 gaceta_fecha: "2021-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35498 (2021-01-26)|La Gaceta 35498]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35498 (2021-01-26) - Acción de personal de la Presidencia +3|La Gaceta 35498]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 050-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210126-35498/download"
@@ -21,7 +21,7 @@ huella: "f9fd871e2725221e"
 | Tipo de acto | Acuerdo |
 | Número | 050-2020 |
 | Emisor | Agencia de Regulación Sanitaria |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35498 (2021-01-26)\|La Gaceta 35498]] del 2021-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35498 (2021-01-26) - Acción de personal de la Presidencia +3\|La Gaceta 35498]] del 2021-01-26 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 050-2020 |
 

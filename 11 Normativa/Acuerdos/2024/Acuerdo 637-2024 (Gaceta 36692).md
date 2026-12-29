@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 637-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36692
 gaceta_fecha: "2024-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36692 (2024-11-18)|La Gaceta 36692]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36692 (2024-11-18) - Marco de Bonos Verdes y Sostenibles|La Gaceta 36692]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número 637-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241118-36692/download"
@@ -21,7 +21,7 @@ huella: "e51f44eb5244248d"
 | Tipo de acto | Acuerdo |
 | Número | 637-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36692 (2024-11-18)\|La Gaceta 36692]] del 2024-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36692 (2024-11-18) - Marco de Bonos Verdes y Sostenibles\|La Gaceta 36692]] del 2024-11-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 637-2024 |
 

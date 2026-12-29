@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 310-2021"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 35567
 gaceta_fecha: "2021-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10)|La Gaceta 35567]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10) - Autorización a la PGR, resolución SAG +6|La Gaceta 35567]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdos Nos. 310-2021, 311-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210410-35567/download"
@@ -21,7 +21,7 @@ huella: "100a496975c0e0e0"
 | Tipo de acto | Acuerdo |
 | Número | 310-2021 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10)\|La Gaceta 35567]] del 2021-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35567 (2021-04-10) - Autorización a la PGR, resolución SAG +6\|La Gaceta 35567]] del 2021-04-10 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 310-2021, 311-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO HONDUTEL-001-02-2025"
 emisor: "Empresa Hondureña de Telecomunicaciones HONDUTEL"
 gaceta_numero: 36793
 gaceta_fecha: "2025-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36793 (2025-03-18)|La Gaceta 36793]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36793 (2025-03-18) - Reforma Decreto PCM 40-2024 +2|La Gaceta 36793]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo HONDUTEL-001-02-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250318-36793/download"
@@ -21,7 +21,7 @@ huella: "f229060ed94359ad"
 | Tipo de acto | Acuerdo |
 | Número | HONDUTEL-001-02-2025 |
 | Emisor | Empresa Hondureña de Telecomunicaciones HONDUTEL |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36793 (2025-03-18)\|La Gaceta 36793]] del 2025-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36793 (2025-03-18) - Reforma Decreto PCM 40-2024 +2\|La Gaceta 36793]] del 2025-03-18 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo HONDUTEL-001-02-2025 |
 

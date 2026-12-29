@@ -6,7 +6,7 @@ titulo: "ACUERDO 218-2022"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36058
 gaceta_fecha: "2022-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24)|La Gaceta 36058]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24) - Subsidio al combustible diésel +5|La Gaceta 36058]]"
 paginas: "A. 29 - 38"
 sumario: "Acuerdos Nos. SAG-192-2022, 196-2022, 203-2022, 206-2022, 207-2022, 213-2022, 214-2022, A-217-2022, A-218-2022, Acuerdos Nos. SAG-219-2022, 220-2022, 221-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221024-36058/download"
@@ -21,7 +21,7 @@ huella: "999187977f12b962"
 | Tipo de acto | Acuerdo |
 | Número | 218-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24)\|La Gaceta 36058]] del 2022-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24) - Subsidio al combustible diésel +5\|La Gaceta 36058]] del 2022-10-24 |
 | Páginas | A. 29 - 38 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-192-2022, 196-2022, 203-2022, 206-2022, 207-2022, 213-2022, 214-2022, A-217-2022, A-218-2022, Acuerdos Nos. SAG-219-2022, 220-2022, 221-2022 |
 

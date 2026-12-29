@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0185-ARSA-2025"
 emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 36954
 gaceta_fecha: "2025-09-29"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36954 (2025-09-29)|La Gaceta 36954]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36954 (2025-09-29) - Reglamento para la Tecnovigilancia|La Gaceta 36954]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. 0185-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250929-36954/download"
@@ -21,7 +21,7 @@ huella: "5a6935be12c60543"
 | Tipo de acto | Acuerdo |
 | Número | 0185-ARSA-2025 |
 | Emisor | Agencia de Regulación Sanitaria (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36954 (2025-09-29)\|La Gaceta 36954]] del 2025-09-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36954 (2025-09-29) - Reglamento para la Tecnovigilancia\|La Gaceta 36954]] del 2025-09-29 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 0185-ARSA-2025 |
 

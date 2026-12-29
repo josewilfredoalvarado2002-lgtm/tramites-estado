@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D. SENASA 004-2021"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 35733
 gaceta_fecha: "2021-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35733 (2021-09-30)|La Gaceta 35733]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35733 (2021-09-30) - Reforma Reglamento de Tasas del SENASA +2|La Gaceta 35733]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo C.D. SENASA 004-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210930-35733/download"
@@ -21,7 +21,7 @@ huella: "67c519bf912237af"
 | Tipo de acto | Acuerdo |
 | Número | 004-2021 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35733 (2021-09-30)\|La Gaceta 35733]] del 2021-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35733 (2021-09-30) - Reforma Reglamento de Tasas del SENASA +2\|La Gaceta 35733]] del 2021-09-30 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo C.D. SENASA 004-2021 |
 

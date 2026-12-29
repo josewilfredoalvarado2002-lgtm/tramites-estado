@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: CORTE INTERAMERICANA DE DERECHOS HUMAN
 emisor: "No consta en la fuente"
 gaceta_numero: 33512
 gaceta_fecha: "2014-08-22"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33512 (2014-08-22)|La Gaceta 33512]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33512 (2014-08-22) - Sentencia Corte IDH caso Luna López|La Gaceta 33512]]"
 paginas: "A. 1 - 4"
 sumario: "CORTE INTERAMERICANA DE DERECHOS HUMANOS: Resumen Oficial emitido por la Corte Interamericana."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140822-33512/download"
@@ -21,7 +21,7 @@ huella: "0da305296d10332f"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33512 (2014-08-22)\|La Gaceta 33512]] del 2014-08-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33512 (2014-08-22) - Sentencia Corte IDH caso Luna López\|La Gaceta 33512]] del 2014-08-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | CORTE INTERAMERICANA DE DERECHOS HUMANOS: Resumen Oficial emitido por la Corte Interamericana. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 46-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33931
 gaceta_fecha: "2016-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33931 (2016-01-12)|La Gaceta 33931]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33931 (2016-01-12) - Cancelación y nombramiento de funcionarios +2|La Gaceta 33931]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 45-2015 y 46-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160112-33931/download"
@@ -21,7 +21,7 @@ huella: "bf29a3974320ac7f"
 | Tipo de acto | Acuerdo |
 | Número | 46-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33931 (2016-01-12)\|La Gaceta 33931]] del 2016-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33931 (2016-01-12) - Cancelación y nombramiento de funcionarios +2\|La Gaceta 33931]] del 2016-01-12 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 45-2015 y 46-2015. |
 

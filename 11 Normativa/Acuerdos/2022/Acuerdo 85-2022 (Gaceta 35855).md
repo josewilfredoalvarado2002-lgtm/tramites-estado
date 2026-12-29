@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 85-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35855
 gaceta_fecha: "2022-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35855 (2022-02-22)|La Gaceta 35855]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35855 (2022-02-22) - Préstamo JICA HO-C2 +12|La Gaceta 35855]]"
 paginas: "A. 17 - 18"
 sumario: "Acuerdos Ejecutivos Nos. 3-2022, 93-2022, 25-2022, 28-2022, 35-2022, 61-2022, 85-2022, 90-2022, 94-2022, 29-2022, 23-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220222-35855/download"
@@ -21,7 +21,7 @@ huella: "6ae3bb3319a81004"
 | Tipo de acto | Acuerdo |
 | Número | 85-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35855 (2022-02-22)\|La Gaceta 35855]] del 2022-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35855 (2022-02-22) - Préstamo JICA HO-C2 +12\|La Gaceta 35855]] del 2022-02-22 |
 | Páginas | A. 17 - 18 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 3-2022, 93-2022, 25-2022, 28-2022, 35-2022, 61-2022, 85-2022, 90-2022, 94-2022, 29-2022, 23-2022 |
 

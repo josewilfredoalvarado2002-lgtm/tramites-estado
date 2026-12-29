@@ -6,7 +6,7 @@ titulo: "DECRETO No. 146-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35426
 gaceta_fecha: "2020-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35426 (2020-11-11)|La Gaceta 35426]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35426 (2020-11-11) - Ley de Gestión Electrónica Judicial +1|La Gaceta 35426]]"
 paginas: "A. 9 - 20"
 sumario: "Decreto No. 146-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201111-35426/download"
@@ -21,7 +21,7 @@ huella: "73591ea99c076ea4"
 | Tipo de acto | Decreto |
 | Número | 146-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35426 (2020-11-11)\|La Gaceta 35426]] del 2020-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35426 (2020-11-11) - Ley de Gestión Electrónica Judicial +1\|La Gaceta 35426]] del 2020-11-11 |
 | Páginas | A. 9 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 146-2020 |
 

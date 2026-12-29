@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 37014
 gaceta_fecha: "2025-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37014 (2025-12-09)|La Gaceta 37014]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37014 (2025-12-09) - Guía de Inclusión, Personas Discapacidad +1|La Gaceta 37014]]"
 paginas: "A. 1 - 44"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251209-37014/download"
@@ -21,7 +21,7 @@ huella: "76cf671e115ef01d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37014 (2025-12-09)\|La Gaceta 37014]] del 2025-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37014 (2025-12-09) - Guía de Inclusión, Personas Discapacidad +1\|La Gaceta 37014]] del 2025-12-09 |
 | Páginas | A. 1 - 44 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

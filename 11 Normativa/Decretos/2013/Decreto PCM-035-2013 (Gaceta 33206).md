@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-035-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33206
 gaceta_fecha: "2013-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33206 (2013-08-19)|La Gaceta 33206]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33206 (2013-08-19) - Comisión de Productos Químicos|La Gaceta 33206]]"
 paginas: "A. 1 - 8"
 sumario: "PODER EJECUTIVOPCM-035-2013 Decreta: CREACIÓN DE LA COMISIÓNNACIONAL PARA LA GESTIÓN AMBIENTALMENTE RACIONAL DE LOS PRODUCTOS QUÍMICOS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130819-33206/download"
@@ -21,7 +21,7 @@ huella: "40af925ac527ee5f"
 | Tipo de acto | Decreto |
 | Número | PCM-035-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33206 (2013-08-19)\|La Gaceta 33206]] del 2013-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33206 (2013-08-19) - Comisión de Productos Químicos\|La Gaceta 33206]] del 2013-08-19 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-035-2013 Decreta: CREACIÓN DE LA COMISIÓNNACIONAL PARA LA GESTIÓN AMBIENTALMENTE RACIONAL DE LOS PRODUCTOS QUÍMICOS. |
 

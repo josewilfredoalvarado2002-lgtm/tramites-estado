@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 234-2013"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 33117
 gaceta_fecha: "2013-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33117 (2013-05-07)|La Gaceta 33117]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33117 (2013-05-07) - Monitoreo del caracol gigante|La Gaceta 33117]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 234-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130507-33117/download"
@@ -21,7 +21,7 @@ huella: "d9b6ec3133e8755a"
 | Tipo de acto | Acuerdo |
 | Número | 234-2013 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33117 (2013-05-07)\|La Gaceta 33117]] del 2013-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33117 (2013-05-07) - Monitoreo del caracol gigante\|La Gaceta 33117]] del 2013-05-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 234-2013. |
 

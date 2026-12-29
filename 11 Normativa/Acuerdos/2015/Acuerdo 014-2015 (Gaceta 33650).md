@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 014-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33650
 gaceta_fecha: "2015-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33650 (2015-02-05)|La Gaceta 33650]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33650 (2015-02-05) - Banco de materiales, Maraita +1|La Gaceta 33650]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 014-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150205-33650/download"
@@ -21,7 +21,7 @@ huella: "b1b1df48605647b7"
 | Tipo de acto | Acuerdo |
 | Número | 014-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33650 (2015-02-05)\|La Gaceta 33650]] del 2015-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33650 (2015-02-05) - Banco de materiales, Maraita +1\|La Gaceta 33650]] del 2015-02-05 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 014-2015 |
 

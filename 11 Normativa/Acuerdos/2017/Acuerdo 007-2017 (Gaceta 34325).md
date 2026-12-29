@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 007-2017"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 34325
 gaceta_fecha: "2017-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34325 (2017-04-28)|La Gaceta 34325]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34325 (2017-04-28) - Cese de Subdirector General de la Policía +3|La Gaceta 34325]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdo Ejecutivo 007-2017 Acuerdo número 2399-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170428-34325/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 007-2017 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34325 (2017-04-28)\|La Gaceta 34325]] del 2017-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34325 (2017-04-28) - Cese de Subdirector General de la Policía +3\|La Gaceta 34325]] del 2017-04-28 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 007-2017 Acuerdo número 2399-2017 |
 

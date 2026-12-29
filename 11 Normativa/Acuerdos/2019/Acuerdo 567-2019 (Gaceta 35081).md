@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 567-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35081
 gaceta_fecha: "2019-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35081 (2019-10-25)|La Gaceta 35081]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35081 (2019-10-25) - Reforma Reglamento de Gestores +4|La Gaceta 35081]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo No. 567-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191025-35081/download"
@@ -21,7 +21,7 @@ huella: "ebd7688b35edc915"
 | Tipo de acto | Acuerdo |
 | Número | 567-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35081 (2019-10-25)\|La Gaceta 35081]] del 2019-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35081 (2019-10-25) - Reforma Reglamento de Gestores +4\|La Gaceta 35081]] del 2019-10-25 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 567-2019 |
 

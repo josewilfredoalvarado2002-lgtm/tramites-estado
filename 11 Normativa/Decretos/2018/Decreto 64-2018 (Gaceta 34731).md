@@ -6,7 +6,7 @@ titulo: "DECRETO No. 64-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34731
 gaceta_fecha: "2018-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34731 (2018-08-29)|La Gaceta 34731]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34731 (2018-08-29) - Contrato Hospital Policlínico de Siguatepeque +3|La Gaceta 34731]]"
 paginas: "A. 24 - 60"
 sumario: "Acuerdo Ejecutivo No. 040-2018; SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL: Acuerdo No. 142-GA-2018; PODE LEGISLATIVO: Decretos Nos. 63-2018, 64-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180829-34731/download"
@@ -21,7 +21,7 @@ huella: "b4c1b284830c8329"
 | Tipo de acto | Decreto |
 | Número | 64-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34731 (2018-08-29)\|La Gaceta 34731]] del 2018-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34731 (2018-08-29) - Contrato Hospital Policlínico de Siguatepeque +3\|La Gaceta 34731]] del 2018-08-29 |
 | Páginas | A. 24 - 60 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 040-2018; SECRETARÍA DE RELACIONES EXTERIORES Y COOPERACIÓN INTERNACIONAL: Acuerdo No. 142-GA-2018; PODE LEGISLATIVO: Decretos Nos. 63-2018, 64-2018 |
 

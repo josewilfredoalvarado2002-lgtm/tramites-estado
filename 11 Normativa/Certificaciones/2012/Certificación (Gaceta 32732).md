@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32732
 gaceta_fecha: "2012-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32732 (2012-01-27)|La Gaceta 32732]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32732 (2012-01-27) - Personalidad Vida con Propósito +1|La Gaceta 32732]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210127-32731/download"
@@ -21,7 +21,7 @@ huella: "d4bf3f1ca0ff69ef"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32732 (2012-01-27)\|La Gaceta 32732]] del 2012-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32732 (2012-01-27) - Personalidad Vida con Propósito +1\|La Gaceta 32732]] del 2012-01-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

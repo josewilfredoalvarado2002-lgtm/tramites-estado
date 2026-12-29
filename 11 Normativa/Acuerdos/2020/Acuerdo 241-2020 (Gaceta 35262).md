@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 241-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35262
 gaceta_fecha: "2020-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35262 (2020-05-24)|La Gaceta 35262]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35262 (2020-05-24) - Procedimientos ante BCIE y BID +2|La Gaceta 35262]]"
 paginas: "A. 9 - 32"
 sumario: "Decreto Ejecutivo número PCM-046-2020, 047-2020; SECRETARÍA DE FINANZAS: Acuerdo No. 241-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200524-35262-2/download"
@@ -21,7 +21,7 @@ huella: "6bc3a3e83b329e62"
 | Tipo de acto | Acuerdo |
 | Número | 241-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35262 (2020-05-24)\|La Gaceta 35262]] del 2020-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35262 (2020-05-24) - Procedimientos ante BCIE y BID +2\|La Gaceta 35262]] del 2020-05-24 |
 | Páginas | A. 9 - 32 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-046-2020, 047-2020; SECRETARÍA DE FINANZAS: Acuerdo No. 241-2020 |
 

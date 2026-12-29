@@ -6,7 +6,7 @@ titulo: "DECRETO No. 78-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35719
 gaceta_fecha: "2021-09-16"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35719 (2021-09-16)|La Gaceta 35719]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35719 (2021-09-16) - Ley Extraordinaria de Transporte Terrestre +1|La Gaceta 35719]]"
 paginas: "A. 13 - 20"
 sumario: "Decreto No. 78-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210916-35719/download"
@@ -21,7 +21,7 @@ huella: "e45af6be07c5db12"
 | Tipo de acto | Decreto |
 | Número | 78-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35719 (2021-09-16)\|La Gaceta 35719]] del 2021-09-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35719 (2021-09-16) - Ley Extraordinaria de Transporte Terrestre +1\|La Gaceta 35719]] del 2021-09-16 |
 | Páginas | A. 13 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 78-2021 |
 

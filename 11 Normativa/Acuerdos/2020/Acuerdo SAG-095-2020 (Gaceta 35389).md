@@ -6,7 +6,7 @@ titulo: "ACUERDO N. SAG-095-2020"
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 35389
 gaceta_fecha: "2020-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35389 (2020-10-02)|La Gaceta 35389]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35389 (2020-10-02) - Reglamento de Arribo y Zarpe de Buques +2|La Gaceta 35389]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo N. SAG-095-2020; DIRECCIÓN GENERAL DE LA MARINA MERCANTE: Acuerdos DGMM No. 009-2020, DGMM No. 010/2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201002-35389/download"
@@ -21,7 +21,7 @@ huella: "f7fea6d3252060ad"
 | Tipo de acto | Acuerdo |
 | Número | SAG-095-2020 |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35389 (2020-10-02)\|La Gaceta 35389]] del 2020-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35389 (2020-10-02) - Reglamento de Arribo y Zarpe de Buques +2\|La Gaceta 35389]] del 2020-10-02 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo N. SAG-095-2020; DIRECCIÓN GENERAL DE LA MARINA MERCANTE: Acuerdos DGMM No. 009-2020, DGMM No. 010/2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1129-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33857
 gaceta_fecha: "2015-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33857 (2015-10-14)|La Gaceta 33857]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33857 (2015-10-14) - Establecimientos de harinas y grasas|La Gaceta 33857]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 1129-15."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151014-33857/download"
@@ -21,7 +21,7 @@ huella: "ba7aeb6c9dc4ebb3"
 | Tipo de acto | Acuerdo |
 | Número | 1129-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33857 (2015-10-14)\|La Gaceta 33857]] del 2015-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33857 (2015-10-14) - Establecimientos de harinas y grasas\|La Gaceta 33857]] del 2015-10-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 1129-15. |
 

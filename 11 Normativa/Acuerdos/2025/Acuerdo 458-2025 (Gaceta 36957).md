@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 458-2025"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia Y Descentralización"
 gaceta_numero: 36957
 gaceta_fecha: "2025-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36957 (2025-10-02)|La Gaceta 36957]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36957 (2025-10-02) - Nombramiento, Consejo Nacional Inversiones +2|La Gaceta 36957]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos. 450-2025, 458-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251002-36957/download"
@@ -21,7 +21,7 @@ huella: "045584b2316d2e64"
 | Tipo de acto | Acuerdo |
 | Número | 458-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia Y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36957 (2025-10-02)\|La Gaceta 36957]] del 2025-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36957 (2025-10-02) - Nombramiento, Consejo Nacional Inversiones +2\|La Gaceta 36957]] del 2025-10-02 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 450-2025, 458-2025 |
 

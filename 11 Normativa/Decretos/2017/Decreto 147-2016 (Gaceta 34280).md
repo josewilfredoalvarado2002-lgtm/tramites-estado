@@ -6,7 +6,7 @@ titulo: "DECRETO NO. 147-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34280
 gaceta_fecha: "2017-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34280 (2017-03-03)|La Gaceta 34280]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34280 (2017-03-03) - Reforma Decreto PCM-067-2014, vivienda +4|La Gaceta 34280]]"
 paginas: "A. 15 - 32"
 sumario: "Decreto número 147-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170303-34280/download"
@@ -21,7 +21,7 @@ huella: "08731ff6e910ea66"
 | Tipo de acto | Decreto |
 | Número | 147-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34280 (2017-03-03)\|La Gaceta 34280]] del 2017-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34280 (2017-03-03) - Reforma Decreto PCM-067-2014, vivienda +4\|La Gaceta 34280]] del 2017-03-03 |
 | Páginas | A. 15 - 32 |
 | Según el sumario de La Gaceta | Decreto número 147-2016 |
 

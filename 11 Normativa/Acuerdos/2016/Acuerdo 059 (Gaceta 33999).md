@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 059"
 emisor: "Secretaría de Fianzas"
 gaceta_numero: 33999
 gaceta_fecha: "2016-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33999 (2016-04-04)|La Gaceta 33999]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33999 (2016-04-04) - Convenio de compra de maíz, sorgo y soya +4|La Gaceta 33999]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Número. 059"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160404-33999/download"
@@ -21,7 +21,7 @@ huella: "a92a316663055dd9"
 | Tipo de acto | Acuerdo |
 | Número | 059 |
 | Emisor | Secretaría de Fianzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33999 (2016-04-04)\|La Gaceta 33999]] del 2016-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33999 (2016-04-04) - Convenio de compra de maíz, sorgo y soya +4\|La Gaceta 33999]] del 2016-04-04 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Número. 059 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 191-2020"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35343
 gaceta_fecha: "2020-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35343 (2020-08-14)|La Gaceta 35343]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35343 (2020-08-14) - Reglamento Ley Soberanía del Espacio Aéreo +4|La Gaceta 35343]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdo Ministerial No. 191-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200814-35343/download"
@@ -21,7 +21,7 @@ huella: "1358dd705e8e5845"
 | Tipo de acto | Acuerdo |
 | Número | 191-2020 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35343 (2020-08-14)\|La Gaceta 35343]] del 2020-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35343 (2020-08-14) - Reglamento Ley Soberanía del Espacio Aéreo +4\|La Gaceta 35343]] del 2020-08-14 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 191-2020 |
 

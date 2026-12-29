@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 152-2015"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33715
 gaceta_fecha: "2015-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33715 (2015-04-27)|La Gaceta 33715]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33715 (2015-04-27) - Casco Histórico de La Paz +14|La Gaceta 33715]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdos Nos.: 149-2015, 150-2015, 151-2015, 152-2015, 153-2015, 154-015,155-2015, 2111-2014, 2112-2014, 2113-2014, 2134-2014, 2135-2014, 2136-201"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150427-33715/download"
@@ -21,7 +21,7 @@ huella: "b0c0b20685966d61"
 | Tipo de acto | Acuerdo |
 | Número | 152-2015 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33715 (2015-04-27)\|La Gaceta 33715]] del 2015-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33715 (2015-04-27) - Casco Histórico de La Paz +14\|La Gaceta 33715]] del 2015-04-27 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 149-2015, 150-2015, 151-2015, 152-2015, 153-2015, 154-015,155-2015, 2111-2014, 2112-2014, 2113-2014, 2134-2014, 2135-2014, 2136-201 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-339-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG)"
 gaceta_numero: 37242
 gaceta_fecha: "2026-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37242 (2026-09-09)|La Gaceta 37242]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37242 (2026-09-09) - Ajuste Salarial de Servidores Públicos +1|La Gaceta 37242]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. SAG-339-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260909-37242/download"
@@ -21,7 +21,7 @@ huella: "971773e48b52b968"
 | Tipo de acto | Acuerdo |
 | Número | SAG-339-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37242 (2026-09-09)\|La Gaceta 37242]] del 2026-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37242 (2026-09-09) - Ajuste Salarial de Servidores Públicos +1\|La Gaceta 37242]] del 2026-09-09 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-339-2026 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 39-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34657
 gaceta_fecha: "2018-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04)|La Gaceta 34657]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04) - Reforma Ley de Tarjetas de Crédito +3|La Gaceta 34657]]"
 paginas: "A. 8 - 9"
 sumario: "Decreto No. 39-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180604-34657/download"
@@ -21,7 +21,7 @@ huella: "d341027cf80c6fdc"
 | Tipo de acto | Decreto |
 | Número | 39-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04)\|La Gaceta 34657]] del 2018-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34657 (2018-06-04) - Reforma Ley de Tarjetas de Crédito +3\|La Gaceta 34657]] del 2018-06-04 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Decreto No. 39-2018 |
 

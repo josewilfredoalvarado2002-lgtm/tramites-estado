@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0878"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 32508
 gaceta_fecha: "2011-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32508 (2011-05-06)|La Gaceta 32508]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32508 (2011-05-06) - Convenio docente asistencial Salud-UNITEC +7|La Gaceta 32508]]"
 paginas: "A. 3"
 sumario: "Acuerdo No. 0878 y 202."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110506-32508/download"
@@ -21,7 +21,7 @@ huella: "543272272be6c056"
 | Tipo de acto | Acuerdo |
 | Número | 0878 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32508 (2011-05-06)\|La Gaceta 32508]] del 2011-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32508 (2011-05-06) - Convenio docente asistencial Salud-UNITEC +7\|La Gaceta 32508]] del 2011-05-06 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 0878 y 202. |
 

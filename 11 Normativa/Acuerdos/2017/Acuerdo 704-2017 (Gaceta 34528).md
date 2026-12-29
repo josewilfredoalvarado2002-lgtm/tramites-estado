@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 704-2017"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34528
 gaceta_fecha: "2017-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34528 (2017-12-28)|La Gaceta 34528]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34528 (2017-12-28) - Reglamento Aduanero de Reexportación|La Gaceta 34528]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 704-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171228-34528/download"
@@ -21,7 +21,7 @@ huella: "72a3f00185ca730c"
 | Tipo de acto | Acuerdo |
 | Número | 704-2017 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34528 (2017-12-28)\|La Gaceta 34528]] del 2017-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34528 (2017-12-28) - Reglamento Aduanero de Reexportación\|La Gaceta 34528]] del 2017-12-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 704-2017 |
 

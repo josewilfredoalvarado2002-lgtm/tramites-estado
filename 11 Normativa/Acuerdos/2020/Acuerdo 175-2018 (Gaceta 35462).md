@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 175-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35462
 gaceta_fecha: "2020-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35462 (2020-12-17)|La Gaceta 35462]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35462 (2020-12-17) - Procedimientos de Pequeña Minería Metálica +3|La Gaceta 35462]]"
 paginas: "A. 12"
 sumario: "Acuerdo No. 175-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201217-35462/download"
@@ -21,7 +21,7 @@ huella: "7f5963054b69a762"
 | Tipo de acto | Acuerdo |
 | Número | 175-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35462 (2020-12-17)\|La Gaceta 35462]] del 2020-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35462 (2020-12-17) - Procedimientos de Pequeña Minería Metálica +3\|La Gaceta 35462]] del 2020-12-17 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 175-2018 |
 

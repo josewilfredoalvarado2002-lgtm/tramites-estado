@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 171-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36286
 gaceta_fecha: "2023-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36286 (2023-07-20)|La Gaceta 36286]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36286 (2023-07-20) - Comisión Interventora Sistema Penitenciario +3|La Gaceta 36286]]"
 paginas: "A. 5"
 sumario: "Acuerdos Ejecutivos Nos. 171-2023, 174-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230720-36286/download"
@@ -21,7 +21,7 @@ huella: "d1590219a9a8e927"
 | Tipo de acto | Acuerdo |
 | Número | 171-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36286 (2023-07-20)\|La Gaceta 36286]] del 2023-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36286 (2023-07-20) - Comisión Interventora Sistema Penitenciario +3\|La Gaceta 36286]] del 2023-07-20 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 171-2023, 174-2023 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 028-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35899
 gaceta_fecha: "2022-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35899 (2022-04-18)|La Gaceta 35899]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35899 (2022-04-18) - Contingente de jugo de naranja congelado +8|La Gaceta 35899]]"
 paginas: "A. 2 - 6"
 sumario: "Acuerdos Ministeriales Nos. 027-2022, 028-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220418-35899/download"
@@ -21,7 +21,7 @@ huella: "1eb18986769a5884"
 | Tipo de acto | Acuerdo |
 | Número | 028-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35899 (2022-04-18)\|La Gaceta 35899]] del 2022-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35899 (2022-04-18) - Contingente de jugo de naranja congelado +8\|La Gaceta 35899]] del 2022-04-18 |
 | Páginas | A. 2 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 027-2022, 028-2022 |
 

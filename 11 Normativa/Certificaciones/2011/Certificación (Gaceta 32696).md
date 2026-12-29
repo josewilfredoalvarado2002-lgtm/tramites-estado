@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 32696
 gaceta_fecha: "2011-12-16"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32696 (2011-12-16)|La Gaceta 32696]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32696 (2011-12-16) - Bono Presidencial Ciudadano de Oro +2|La Gaceta 32696]]"
 paginas: "A. 5 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111216-32696/download"
@@ -21,7 +21,7 @@ huella: "c9030d448d946d80"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32696 (2011-12-16)\|La Gaceta 32696]] del 2011-12-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32696 (2011-12-16) - Bono Presidencial Ciudadano de Oro +2\|La Gaceta 32696]] del 2011-12-16 |
 | Páginas | A. 5 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-342-2022"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36086
 gaceta_fecha: "2022-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36086 (2022-11-25)|La Gaceta 36086]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36086 (2022-11-25) - Alquiler de oficinas, Ciudad Mujer +1|La Gaceta 36086]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo número SAR-342-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221125-36086/download"
@@ -21,7 +21,7 @@ huella: "a89f6477adeb7c8f"
 | Tipo de acto | Acuerdo |
 | Número | SAR-342-2022 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36086 (2022-11-25)\|La Gaceta 36086]] del 2022-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36086 (2022-11-25) - Alquiler de oficinas, Ciudad Mujer +1\|La Gaceta 36086]] del 2022-11-25 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo número SAR-342-2022 |
 

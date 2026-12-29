@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS 411-2023"
 emisor: "No consta en la fuente"
 gaceta_numero: 36309
 gaceta_fecha: "2023-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36309 (2023-08-16)|La Gaceta 36309]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36309 (2023-08-16) - Salario Mínimo del Sector Maquilador 2023|La Gaceta 36309]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230816-36309/download"
@@ -21,7 +21,7 @@ huella: "40426b40f12ee9e6"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-411-2023 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36309 (2023-08-16)\|La Gaceta 36309]] del 2023-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36309 (2023-08-16) - Salario Mínimo del Sector Maquilador 2023\|La Gaceta 36309]] del 2023-08-16 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO SETUR No. 005-2022"
 emisor: "Secretaría de Estado en el Despacho de Turismo"
 gaceta_numero: 35870
 gaceta_fecha: "2022-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35870 (2022-03-11)|La Gaceta 35870]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35870 (2022-03-11) - Delegaciones (2)|La Gaceta 35870]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Setur No. 005-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220311-35870/download"
@@ -21,7 +21,7 @@ huella: "6b8ec90870f11bd2"
 | Tipo de acto | Acuerdo |
 | Número | 005-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35870 (2022-03-11)\|La Gaceta 35870]] del 2022-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35870 (2022-03-11) - Delegaciones (2)\|La Gaceta 35870]] del 2022-03-11 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Setur No. 005-2022 |
 

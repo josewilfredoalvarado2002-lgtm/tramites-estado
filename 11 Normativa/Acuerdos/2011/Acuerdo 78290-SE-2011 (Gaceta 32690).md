@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 78290-SE-2011"
 emisor: "Secretaría de Educación"
 gaceta_numero: 32690
 gaceta_fecha: "2011-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32690 (2011-12-09)|La Gaceta 32690]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32690 (2011-12-09) - Sistema de Monitoreo de Educación +1|La Gaceta 32690]]"
 paginas: "A. 1 - 2"
 sumario: "SECRETARÍA DE EDUCACIÓN78290-SE-2011 Acuerda: Crear el Sistema de Monitoreo de la Gestión por Resultados de la Secretaría de Educación de Honduras, en el nivel central y desconcentrado."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111209-32690/download"
@@ -21,7 +21,7 @@ huella: "a46896d47b8682fc"
 | Tipo de acto | Acuerdo |
 | Número | 78290-SE-2011 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32690 (2011-12-09)\|La Gaceta 32690]] del 2011-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32690 (2011-12-09) - Sistema de Monitoreo de Educación +1\|La Gaceta 32690]] del 2011-12-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | SECRETARÍA DE EDUCACIÓN78290-SE-2011 Acuerda: Crear el Sistema de Monitoreo de la Gestión por Resultados de la Secretaría de Educación de Honduras, en el nivel central y desconcentrado. |
 

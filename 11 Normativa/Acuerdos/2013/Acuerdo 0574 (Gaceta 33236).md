@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0574"
 emisor: "No consta en la fuente"
 gaceta_numero: 33236
 gaceta_fecha: "2013-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33236 (2013-09-23)|La Gaceta 33236]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33236 (2013-09-23) - Desazolvamiento del Río Choluteca|La Gaceta 33236]]"
 paginas: "A. 1 - 4"
 sumario: "SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA “SOPTRAVI”Acuerdo No. 0574."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130923-33236/download"
@@ -21,7 +21,7 @@ huella: "a25cfe4d2b77f155"
 | Tipo de acto | Acuerdo |
 | Número | 0574 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33236 (2013-09-23)\|La Gaceta 33236]] del 2013-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33236 (2013-09-23) - Desazolvamiento del Río Choluteca\|La Gaceta 33236]] del 2013-09-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA “SOPTRAVI”Acuerdo No. 0574. |
 

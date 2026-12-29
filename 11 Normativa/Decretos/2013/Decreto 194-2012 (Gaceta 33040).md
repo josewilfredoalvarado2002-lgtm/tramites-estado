@@ -6,7 +6,7 @@ titulo: "DECRETO No. 194-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33040
 gaceta_fecha: "2013-02-01"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33040 (2013-02-01)|La Gaceta 33040]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33040 (2013-02-01) - Bicentenario de la Constitución de Cádiz +4|La Gaceta 33040]]"
 paginas: "A. 6 - 7"
 sumario: "Decretos Nos.: 176-2012, 180-2012, 186-2012, 194-2012 y 208-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130201-33040/download"
@@ -21,7 +21,7 @@ huella: "a557f4678592289a"
 | Tipo de acto | Decreto |
 | Número | 194-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33040 (2013-02-01)\|La Gaceta 33040]] del 2013-02-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33040 (2013-02-01) - Bicentenario de la Constitución de Cádiz +4\|La Gaceta 33040]] del 2013-02-01 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Decretos Nos.: 176-2012, 180-2012, 186-2012, 194-2012 y 208-2012. |
 

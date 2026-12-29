@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 15/2022"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 36043
 gaceta_fecha: "2022-10-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36043 (2022-10-04)|La Gaceta 36043]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36043 (2022-10-04) - Truncamiento total de cheques|La Gaceta 36043]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 15/2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221004-36043/download"
@@ -21,7 +21,7 @@ huella: "f8b2a5727ac254a7"
 | Tipo de acto | Acuerdo |
 | Número | 15/2022 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36043 (2022-10-04)\|La Gaceta 36043]] del 2022-10-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36043 (2022-10-04) - Truncamiento total de cheques\|La Gaceta 36043]] del 2022-10-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 15/2022 |
 

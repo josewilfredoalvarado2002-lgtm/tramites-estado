@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 21-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35194
 gaceta_fecha: "2020-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35194 (2020-03-07)|La Gaceta 35194]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35194 (2020-03-07) - Fideicomisos del Instituto de la Propiedad +7|La Gaceta 35194]]"
 paginas: "A. 58"
 sumario: "Decretos Nos. 9-2020, 11-2020, 12-2020, 21-2020; COPECO: Acuerdos Nos. 001-2019, 002-2019; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdos Nos. 21-2020, 79-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200307-35194/download"
@@ -21,7 +21,7 @@ huella: "07d3f1d7f9e07d6d"
 | Tipo de acto | Acuerdo |
 | Número | 21-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35194 (2020-03-07)\|La Gaceta 35194]] del 2020-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35194 (2020-03-07) - Fideicomisos del Instituto de la Propiedad +7\|La Gaceta 35194]] del 2020-03-07 |
 | Páginas | A. 58 |
 | Según el sumario de La Gaceta | Decretos Nos. 9-2020, 11-2020, 12-2020, 21-2020; COPECO: Acuerdos Nos. 001-2019, 002-2019; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdos Nos. 21-2020, 79-2019 |
 

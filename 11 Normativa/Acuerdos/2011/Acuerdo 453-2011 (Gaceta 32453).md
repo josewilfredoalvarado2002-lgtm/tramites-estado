@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 453-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32453
 gaceta_fecha: "2011-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32453 (2011-02-26)|La Gaceta 32453]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32453 (2011-02-26) - Vice Alcalde de Yocón +8|La Gaceta 32453]]"
 paginas: "A. 5"
 sumario: "Acuerdos Nos.: 246-2011, 264-2010, 276-2010, 452-2011, 453-2011, 1524-2010, GDO124-2010, GDO-125-2010, GDO-126-2010,GDO-174-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110226-32453/download"
@@ -21,7 +21,7 @@ huella: "91affb8a9e3bb9eb"
 | Tipo de acto | Acuerdo |
 | Número | 453-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32453 (2011-02-26)\|La Gaceta 32453]] del 2011-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32453 (2011-02-26) - Vice Alcalde de Yocón +8\|La Gaceta 32453]] del 2011-02-26 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 246-2011, 264-2010, 276-2010, 452-2011, 453-2011, 1524-2010, GDO124-2010, GDO-125-2010, GDO-126-2010,GDO-174-2010. |
 

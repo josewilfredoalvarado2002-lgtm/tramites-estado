@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-155-2017"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34369
 gaceta_fecha: "2017-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34369 (2017-06-20)|La Gaceta 34369]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34369 (2017-06-20) - Reforma Reglamento de Agencias de Empleo +1|La Gaceta 34369]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. STSS-155-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170620-34369/download"
@@ -21,7 +21,7 @@ huella: "38c13f89d1ff4043"
 | Tipo de acto | Acuerdo |
 | Número | STSS-155-2017 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34369 (2017-06-20)\|La Gaceta 34369]] del 2017-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34369 (2017-06-20) - Reforma Reglamento de Agencias de Empleo +1\|La Gaceta 34369]] del 2017-06-20 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-155-2017 |
 

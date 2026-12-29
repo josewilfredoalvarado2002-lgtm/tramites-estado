@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-093-2017"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34533
 gaceta_fecha: "2018-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34533 (2018-01-04)|La Gaceta 34533]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34533 (2018-01-04) - Reforma Decreto PCM-071-2017, Palmerola +3|La Gaceta 34533]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Ejecutivos números PCM-093-2017, 094-2017 y 001-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180104-34533/download"
@@ -21,7 +21,7 @@ huella: "2ba9f764fe79c529"
 | Tipo de acto | Decreto |
 | Número | PCM-093-2017 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34533 (2018-01-04)\|La Gaceta 34533]] del 2018-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34533 (2018-01-04) - Reforma Decreto PCM-071-2017, Palmerola +3\|La Gaceta 34533]] del 2018-01-04 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-093-2017, 094-2017 y 001-2018 |
 

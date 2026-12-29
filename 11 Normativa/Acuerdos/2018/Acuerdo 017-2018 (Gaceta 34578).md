@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 017-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34578
 gaceta_fecha: "2018-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34578 (2018-02-26)|La Gaceta 34578]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34578 (2018-02-26) - Zona de regularización, refugio silvestre +2|La Gaceta 34578]]"
 paginas: "A. 4 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180226-34578-2/download"
@@ -21,7 +21,7 @@ huella: "cd5c65fb0fbc0911"
 | Tipo de acto | Acuerdo |
 | Número | 017-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34578 (2018-02-26)\|La Gaceta 34578]] del 2018-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34578 (2018-02-26) - Zona de regularización, refugio silvestre +2\|La Gaceta 34578]] del 2018-02-26 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

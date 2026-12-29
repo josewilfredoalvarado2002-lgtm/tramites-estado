@@ -6,7 +6,7 @@ titulo: "DECRETO No. 37-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36313
 gaceta_fecha: "2023-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36313 (2023-08-21)|La Gaceta 36313]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36313 (2023-08-21) - Reglamento Fondo de Garantía Mipyme +2|La Gaceta 36313]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 37-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230821-36313/download"
@@ -21,7 +21,7 @@ huella: "c780e6c44d1a0338"
 | Tipo de acto | Decreto |
 | Número | 37-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36313 (2023-08-21)\|La Gaceta 36313]] del 2023-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36313 (2023-08-21) - Reglamento Fondo de Garantía Mipyme +2\|La Gaceta 36313]] del 2023-08-21 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 37-2023 |
 

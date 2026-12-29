@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 065-SEDIS-2018"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 34742
 gaceta_fecha: "2018-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34742 (2018-09-11)|La Gaceta 34742]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34742 (2018-09-11) - Manual de Selección de Proyectos, SEDIS +2|La Gaceta 34742]]"
 paginas: "A. 5 - 11"
 sumario: "Acuerdo Ministerial número 065-SEDIS-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180911-34742/download"
@@ -21,7 +21,7 @@ huella: "57e3befba61de4b1"
 | Tipo de acto | Acuerdo |
 | Número | 065-SEDIS-2018 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34742 (2018-09-11)\|La Gaceta 34742]] del 2018-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34742 (2018-09-11) - Manual de Selección de Proyectos, SEDIS +2\|La Gaceta 34742]] del 2018-09-11 |
 | Páginas | A. 5 - 11 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 065-SEDIS-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO SAG-407-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG)"
 gaceta_numero: 37286
 gaceta_fecha: "2026-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37286 (2026-11-04)|La Gaceta 37286]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37286 (2026-11-04) - Mecanismo de Gestión Sostenible, Nacaome +2|La Gaceta 37286]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdos Nos. SAG-400-2026, SAG-407-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261104-37286/download"
@@ -21,7 +21,7 @@ huella: "75b5d147f026160a"
 | Tipo de acto | Acuerdo |
 | Número | SAG-407-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37286 (2026-11-04)\|La Gaceta 37286]] del 2026-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37286 (2026-11-04) - Mecanismo de Gestión Sostenible, Nacaome +2\|La Gaceta 37286]] del 2026-11-04 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-400-2026, SAG-407-2026 |
 

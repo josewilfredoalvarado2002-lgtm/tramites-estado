@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. 01-PROASOL-2023"
 emisor: "Secretaria General del Programa de Acción Solidaria (PROASOL) Programa de Acción Solidaria PROASOL"
 gaceta_numero: 36281
 gaceta_fecha: "2023-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36281 (2023-07-14)|La Gaceta 36281]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36281 (2023-07-14) - Nombramiento de Director de INHGEOMIN +2|La Gaceta 36281]]"
 paginas: "A. 4 - 56"
 sumario: "Acuerdos de Delegación Nos. 01-A PROASOL-2023, 01-PROASOL-2023Convenios 001-PROASOL-BANADESA-2023, 002-SG-PROASOL-2023, 003-SG-PROASOL- 2023, 004-SG-PROASOL-2023, 005-SG PROASOL-2023, 006-SG-PROASOL-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230714-36281/download"
@@ -21,7 +21,7 @@ huella: "3f76a7139762d275"
 | Tipo de acto | Acuerdo |
 | Número | 01-PROASOL-2023 |
 | Emisor | Secretaria General del Programa de Acción Solidaria (PROASOL) Programa de Acción Solidaria PROASOL |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36281 (2023-07-14)\|La Gaceta 36281]] del 2023-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36281 (2023-07-14) - Nombramiento de Director de INHGEOMIN +2\|La Gaceta 36281]] del 2023-07-14 |
 | Páginas | A. 4 - 56 |
 | Según el sumario de La Gaceta | Acuerdos de Delegación Nos. 01-A PROASOL-2023, 01-PROASOL-2023Convenios 001-PROASOL-BANADESA-2023, 002-SG-PROASOL-2023, 003-SG-PROASOL- 2023, 004-SG-PROASOL-2023, 005-SG PROASOL-2023, 006-SG-PROASOL-2023 |
 

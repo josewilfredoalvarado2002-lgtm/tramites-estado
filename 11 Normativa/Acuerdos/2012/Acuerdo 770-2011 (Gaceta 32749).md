@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 770-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32749
 gaceta_fecha: "2012-02-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32749 (2012-02-16)|La Gaceta 32749]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32749 (2012-02-16) - Convenios Educación, INPREMA y Finanzas +4|La Gaceta 32749]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 770-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120216-32750/download"
@@ -21,7 +21,7 @@ huella: "d56bc7794b03e2a5"
 | Tipo de acto | Acuerdo |
 | Número | 770-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32749 (2012-02-16)\|La Gaceta 32749]] del 2012-02-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32749 (2012-02-16) - Convenios Educación, INPREMA y Finanzas +4\|La Gaceta 32749]] del 2012-02-16 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 770-2011. |
 

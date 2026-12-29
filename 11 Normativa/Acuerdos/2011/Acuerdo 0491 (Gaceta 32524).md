@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0491"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32524
 gaceta_fecha: "2011-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25)|La Gaceta 32524]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25) - Ley Fortalecimiento de la Educación Pública +5|La Gaceta 32524]]"
 paginas: "A. 13 - 14"
 sumario: "Acuerdos Nos. 0419, 480. 0491"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110525-32524/download"
@@ -21,7 +21,7 @@ huella: "a8339591ae4deba4"
 | Tipo de acto | Acuerdo |
 | Número | 0491 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25)\|La Gaceta 32524]] del 2011-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25) - Ley Fortalecimiento de la Educación Pública +5\|La Gaceta 32524]] del 2011-05-25 |
 | Páginas | A. 13 - 14 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 0419, 480. 0491 |
 

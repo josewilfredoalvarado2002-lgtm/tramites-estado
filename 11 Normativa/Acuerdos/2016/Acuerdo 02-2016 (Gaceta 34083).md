@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 02-2016"
 emisor: "DIRECCIÓN DE NIÑEZ , ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 34083
 gaceta_fecha: "2016-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34083 (2016-07-12)|La Gaceta 34083]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34083 (2016-07-12) - Autorización de actuaciones +5|La Gaceta 34083]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Nos. 655-A-2015, 02-2016,07-2016, 09-2016, 10-2016, 11-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160712-34083/download"
@@ -21,7 +21,7 @@ huella: "cd3efeb4bc284b08"
 | Tipo de acto | Acuerdo |
 | Número | 02-2016 |
 | Emisor | DIRECCIÓN DE NIÑEZ , ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34083 (2016-07-12)\|La Gaceta 34083]] del 2016-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34083 (2016-07-12) - Autorización de actuaciones +5\|La Gaceta 34083]] del 2016-07-12 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 655-A-2015, 02-2016,07-2016, 09-2016, 10-2016, 11-2016 |
 

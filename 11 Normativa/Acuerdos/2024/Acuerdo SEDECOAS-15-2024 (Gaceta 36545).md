@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEDECOAS-15-2024"
 emisor: "Fondo Hondureño de Inversión Social FHIS"
 gaceta_numero: 36545
 gaceta_fecha: "2024-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36545 (2024-05-28)|La Gaceta 36545]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36545 (2024-05-28) - Ley del Fondo de Reserva Laboral +2|La Gaceta 36545]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdo No. SEDECOAS-15-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240528-36545/download"
@@ -21,7 +21,7 @@ huella: "058edbef5d65f30f"
 | Tipo de acto | Acuerdo |
 | Número | SEDECOAS-15-2024 |
 | Emisor | Fondo Hondureño de Inversión Social FHIS |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36545 (2024-05-28)\|La Gaceta 36545]] del 2024-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36545 (2024-05-28) - Ley del Fondo de Reserva Laboral +2\|La Gaceta 36545]] del 2024-05-28 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. SEDECOAS-15-2024 |
 

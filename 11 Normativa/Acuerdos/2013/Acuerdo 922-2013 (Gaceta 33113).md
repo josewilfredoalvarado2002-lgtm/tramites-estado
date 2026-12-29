@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 922-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33113
 gaceta_fecha: "2013-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02)|La Gaceta 33113]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02) - Contrato comercial COPECO-001-2012 +5|La Gaceta 33113]]"
 paginas: "A. 131 - 132"
 sumario: "Acuerdos Nos.: 486-2013, 507-2013,922-2013 y 923-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130502-33113/download"
@@ -21,7 +21,7 @@ huella: "8e5e4c98fc73862e"
 | Tipo de acto | Acuerdo |
 | Número | 922-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02)\|La Gaceta 33113]] del 2013-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33113 (2013-05-02) - Contrato comercial COPECO-001-2012 +5\|La Gaceta 33113]] del 2013-05-02 |
 | Páginas | A. 131 - 132 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 486-2013, 507-2013,922-2013 y 923-2013 |
 

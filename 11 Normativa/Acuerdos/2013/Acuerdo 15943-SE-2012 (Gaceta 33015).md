@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 15943-SE-2012"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33015
 gaceta_fecha: "2013-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33015 (2013-01-03)|La Gaceta 33015]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33015 (2013-01-03) - Año de la Alfabetización Obligatoria 2013|La Gaceta 33015]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130103-33015/download"
@@ -21,7 +21,7 @@ huella: "712ed05a537ebf83"
 | Tipo de acto | Acuerdo |
 | Número | 15943-SE-2012 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33015 (2013-01-03)\|La Gaceta 33015]] del 2013-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33015 (2013-01-03) - Año de la Alfabetización Obligatoria 2013\|La Gaceta 33015]] del 2013-01-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

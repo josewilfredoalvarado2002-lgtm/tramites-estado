@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-146-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35472
 gaceta_fecha: "2020-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35472 (2020-12-29)|La Gaceta 35472]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35472 (2020-12-29) - Prórrogas de estados de emergencia (3)|La Gaceta 35472]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Ejecutivos números PCM-146-2020, 147-2020, 148-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201229-35472/download"
@@ -21,7 +21,7 @@ huella: "5fbec9df1a62fe1a"
 | Tipo de acto | Decreto |
 | Número | PCM-146-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35472 (2020-12-29)\|La Gaceta 35472]] del 2020-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35472 (2020-12-29) - Prórrogas de estados de emergencia (3)\|La Gaceta 35472]] del 2020-12-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-146-2020, 147-2020, 148-2020 |
 

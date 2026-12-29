@@ -6,7 +6,7 @@ titulo: "DECRETO No. 88-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35447
 gaceta_fecha: "2020-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35447 (2020-12-02)|La Gaceta 35447]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35447 (2020-12-02) - Contratos de energía 04 y 15-2018 (2)|La Gaceta 35447]]"
 paginas: "A. 57 - 104"
 sumario: "Decretos Nos. 87-2020, 88-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201202-35447/download"
@@ -21,7 +21,7 @@ huella: "169cabf91bacc10a"
 | Tipo de acto | Decreto |
 | Número | 88-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35447 (2020-12-02)\|La Gaceta 35447]] del 2020-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35447 (2020-12-02) - Contratos de energía 04 y 15-2018 (2)\|La Gaceta 35447]] del 2020-12-02 |
 | Páginas | A. 57 - 104 |
 | Según el sumario de La Gaceta | Decretos Nos. 87-2020, 88-2020 |
 

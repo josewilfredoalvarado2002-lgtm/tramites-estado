@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 32504
 gaceta_fecha: "2011-05-02"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32504 (2011-05-02)|La Gaceta 32504]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32504 (2011-05-02) - Dispensas de edictos matrimoniales (2)|La Gaceta 32504]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110502-32504/download"
@@ -21,7 +21,7 @@ huella: "d03b637f6f25b856"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32504 (2011-05-02)\|La Gaceta 32504]] del 2011-05-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32504 (2011-05-02) - Dispensas de edictos matrimoniales (2)\|La Gaceta 32504]] del 2011-05-02 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

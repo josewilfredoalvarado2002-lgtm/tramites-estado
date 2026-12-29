@@ -6,7 +6,7 @@ titulo: "DECRETO No. 118-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 36064
 gaceta_fecha: "2022-10-31"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31)|La Gaceta 36064]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31) - Reforma Ley del FHIS +5|La Gaceta 36064]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto No. 118-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221031-36064/download"
@@ -21,7 +21,7 @@ huella: "e77c46b557cc4ec4"
 | Tipo de acto | Decreto |
 | Número | 118-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31)\|La Gaceta 36064]] del 2022-10-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36064 (2022-10-31) - Reforma Ley del FHIS +5\|La Gaceta 36064]] del 2022-10-31 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 118-2022 |
 

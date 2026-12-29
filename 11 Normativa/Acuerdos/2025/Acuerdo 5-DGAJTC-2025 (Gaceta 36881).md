@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 5-DGAJTC-2025"
 emisor: "Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 36881
 gaceta_fecha: "2025-07-04"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36881 (2025-07-04)|La Gaceta 36881]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36881 (2025-07-04) - Día de la Riqueza Musical Garífuna +4|La Gaceta 36881]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo Ejecutivo No. 5-DGAJTC-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250704-36881/download"
@@ -21,7 +21,7 @@ huella: "e22c588f02aea032"
 | Tipo de acto | Acuerdo |
 | Número | 5-DGAJTC-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36881 (2025-07-04)\|La Gaceta 36881]] del 2025-07-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36881 (2025-07-04) - Día de la Riqueza Musical Garífuna +4\|La Gaceta 36881]] del 2025-07-04 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 5-DGAJTC-2025 |
 

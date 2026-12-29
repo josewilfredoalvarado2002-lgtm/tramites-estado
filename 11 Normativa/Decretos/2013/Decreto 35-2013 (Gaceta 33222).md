@@ -6,7 +6,7 @@ titulo: "DECRETO No. 35-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33222
 gaceta_fecha: "2013-09-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06)|La Gaceta 33222]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06) - Ley Régimen de Aportaciones Privadas (RAP) +7|La Gaceta 33222]]"
 paginas: "A. 1 - 46"
 sumario: "PODER LEGISLATIVO 35-2013 Decreta: CÓDIGO DE LA NIÑEZ Y LA ADOLESCENCIA."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130906-33222/download"
@@ -21,7 +21,7 @@ huella: "e65b5770f5f37830"
 | Tipo de acto | Decreto |
 | Número | 35-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06)\|La Gaceta 33222]] del 2013-09-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33222 (2013-09-06) - Ley Régimen de Aportaciones Privadas (RAP) +7\|La Gaceta 33222]] del 2013-09-06 |
 | Páginas | A. 1 - 46 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO 35-2013 Decreta: CÓDIGO DE LA NIÑEZ Y LA ADOLESCENCIA. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-115-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35757
 gaceta_fecha: "2021-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35757 (2021-10-28)|La Gaceta 35757]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35757 (2021-10-28) - Subsecretaría de Estado de Caficultura +3|La Gaceta 35757]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo Número PCM-115-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211028-35757/download"
@@ -21,7 +21,7 @@ huella: "f363c90a8b83a76b"
 | Tipo de acto | Decreto |
 | Número | PCM-115-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35757 (2021-10-28)\|La Gaceta 35757]] del 2021-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35757 (2021-10-28) - Subsecretaría de Estado de Caficultura +3\|La Gaceta 35757]] del 2021-10-28 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-115-2021 |
 

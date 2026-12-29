@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 182-2017.; Resolución No. 
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34459
 gaceta_fecha: "2017-10-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34459 (2017-10-05)|La Gaceta 34459]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34459 (2017-10-05) - Delegación en Secretaría General|La Gaceta 34459]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo No. 182-2017.; Resolución No. 1425-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171005-34459/download"
@@ -21,7 +21,7 @@ huella: "aadf8b1f4f53a7de"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34459 (2017-10-05)\|La Gaceta 34459]] del 2017-10-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34459 (2017-10-05) - Delegación en Secretaría General\|La Gaceta 34459]] del 2017-10-05 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 182-2017.; Resolución No. 1425-2015. |
 

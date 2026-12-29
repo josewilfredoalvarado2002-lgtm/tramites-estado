@@ -6,7 +6,7 @@ titulo: "DECRETO No. 142-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 35078
 gaceta_fecha: "2019-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22)|La Gaceta 35078]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22) - Reglamento de Especies Monetarias +4|La Gaceta 35078]]"
 paginas: "A. 4 - 5"
 sumario: "Decretos Nos. 142-2018, 65-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191022-35078/download"
@@ -21,7 +21,7 @@ huella: "3e64d3bddba16d36"
 | Tipo de acto | Decreto |
 | Número | 142-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22)\|La Gaceta 35078]] del 2019-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35078 (2019-10-22) - Reglamento de Especies Monetarias +4\|La Gaceta 35078]] del 2019-10-22 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 142-2018, 65-2019 |
 

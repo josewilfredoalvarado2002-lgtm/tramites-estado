@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1456-11"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32727
 gaceta_fecha: "2012-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32727 (2012-01-21)|La Gaceta 32727]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32727 (2012-01-21) - Contrato carretera Tegucigalpa-Catacamas +2|La Gaceta 32727]]"
 paginas: "A. 9"
 sumario: "Acuerdo No. 1456-11"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210121-32726/download"
@@ -21,7 +21,7 @@ huella: "0cee14f03881f973"
 | Tipo de acto | Acuerdo |
 | Número | 1456-11 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32727 (2012-01-21)\|La Gaceta 32727]] del 2012-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32727 (2012-01-21) - Contrato carretera Tegucigalpa-Catacamas +2\|La Gaceta 32727]] del 2012-01-21 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 1456-11 |
 

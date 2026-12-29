@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 28-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32548
 gaceta_fecha: "2011-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32548 (2011-06-22)|La Gaceta 32548]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32548 (2011-06-22) - Prórroga temporal a regidor municipal +9|La Gaceta 32548]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos.: 28-2011, 32-2011, 4852011, 486-2011, 488-2011, 1025-2011,1026-2011, GDO-004-2011, GDO-005-2011 y GDO-006-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110622-32548/download"
@@ -21,7 +21,7 @@ huella: "86ee50e2a9cc950a"
 | Tipo de acto | Acuerdo |
 | Número | 28-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32548 (2011-06-22)\|La Gaceta 32548]] del 2011-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32548 (2011-06-22) - Prórroga temporal a regidor municipal +9\|La Gaceta 32548]] del 2011-06-22 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 28-2011, 32-2011, 4852011, 486-2011, 488-2011, 1025-2011,1026-2011, GDO-004-2011, GDO-005-2011 y GDO-006-2011. |
 

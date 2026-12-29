@@ -6,7 +6,7 @@ titulo: "DECRETO No. 22-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37100
 gaceta_fecha: "2026-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37100 (2026-03-21)|La Gaceta 37100]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37100 (2026-03-21) - Reforma Ley de Tránsito|La Gaceta 37100]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 22-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260321-37100/download"
@@ -21,7 +21,7 @@ huella: "05ebd80f2a0ef511"
 | Tipo de acto | Decreto |
 | Número | 22-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37100 (2026-03-21)\|La Gaceta 37100]] del 2026-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37100 (2026-03-21) - Reforma Ley de Tránsito\|La Gaceta 37100]] del 2026-03-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 22-2026 |
 

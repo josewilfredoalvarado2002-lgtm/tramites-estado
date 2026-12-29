@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 74-2025"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 37010
 gaceta_fecha: "2025-12-04"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37010 (2025-12-04)|La Gaceta 37010]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37010 (2025-12-04) - Reglamento de Reclamos Electorales +3|La Gaceta 37010]]"
 paginas: "A. 5 - 12"
 sumario: "Certificación, Acuerdo No. 74-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251204-37010/download"
@@ -21,7 +21,7 @@ huella: "b692c798c105c5c9"
 | Tipo de acto | Acuerdo |
 | Número | 74-2025 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37010 (2025-12-04)\|La Gaceta 37010]] del 2025-12-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37010 (2025-12-04) - Reglamento de Reclamos Electorales +3\|La Gaceta 37010]] del 2025-12-04 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. 74-2025 |
 

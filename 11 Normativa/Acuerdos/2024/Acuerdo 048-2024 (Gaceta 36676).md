@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 048-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36676
 gaceta_fecha: "2024-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36676 (2024-10-30)|La Gaceta 36676]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36676 (2024-10-30) - Nombramiento de Subdirector General +1|La Gaceta 36676]]"
 paginas: "A. 2 - 12"
 sumario: "Acuerdo Ministerial No. 0712-2024; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE Acuerdo No. 048-2024; DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA Acuerdo DNII- No. 028-2022, 29-2022, 30-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241030-36676/download"
@@ -21,7 +21,7 @@ huella: "74183d5328397a6b"
 | Tipo de acto | Acuerdo |
 | Número | 048-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36676 (2024-10-30)\|La Gaceta 36676]] del 2024-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36676 (2024-10-30) - Nombramiento de Subdirector General +1\|La Gaceta 36676]] del 2024-10-30 |
 | Páginas | A. 2 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 0712-2024; INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE Acuerdo No. 048-2024; DIRECCIÓN NACIONAL DE INVESTIGACIÓN E INTELIGENCIA Acuerdo DNII- No. 028-2022, 29-2022, 30-2022 |
 

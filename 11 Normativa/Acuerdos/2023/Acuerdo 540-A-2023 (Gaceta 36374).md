@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 540-A-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36374
 gaceta_fecha: "2023-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03)|La Gaceta 36374]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03) - Reforma Estructura Organizacional del SAR +4|La Gaceta 36374]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos. 540-A-2023, 667-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231103-36374/download"
@@ -21,7 +21,7 @@ huella: "f451f580d5c421d3"
 | Tipo de acto | Acuerdo |
 | Número | 540-A-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03)\|La Gaceta 36374]] del 2023-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36374 (2023-11-03) - Reforma Estructura Organizacional del SAR +4\|La Gaceta 36374]] del 2023-11-03 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 540-A-2023, 667-2023 |
 

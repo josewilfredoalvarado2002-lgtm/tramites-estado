@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 063-SEDIS-2018"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 34739
 gaceta_fecha: "2018-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34739 (2018-09-07)|La Gaceta 34739]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34739 (2018-09-07) - Manual Bono Vida Mejor, Discapacidad|La Gaceta 34739]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 063-SEDIS-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180907-34739/download"
@@ -21,7 +21,7 @@ huella: "68ea80f759057488"
 | Tipo de acto | Acuerdo |
 | Número | 063-SEDIS-2018 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34739 (2018-09-07)\|La Gaceta 34739]] del 2018-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34739 (2018-09-07) - Manual Bono Vida Mejor, Discapacidad\|La Gaceta 34739]] del 2018-09-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 063-SEDIS-2018 |
 

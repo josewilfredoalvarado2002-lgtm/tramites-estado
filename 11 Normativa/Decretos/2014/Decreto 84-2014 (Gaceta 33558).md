@@ -6,7 +6,7 @@ titulo: "DECRETO No. 84-2014"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 33558
 gaceta_fecha: "2014-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33558 (2014-10-17)|La Gaceta 33558]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33558 (2014-10-17) - Política Nacional de Vivienda +2|La Gaceta 33558]]"
 paginas: "A. 8 - 20"
 sumario: "Decreto No. 84-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141017-33558/download"
@@ -21,7 +21,7 @@ huella: "e98b548f6990b2db"
 | Tipo de acto | Decreto |
 | Número | 84-2014 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33558 (2014-10-17)\|La Gaceta 33558]] del 2014-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33558 (2014-10-17) - Política Nacional de Vivienda +2\|La Gaceta 33558]] del 2014-10-17 |
 | Páginas | A. 8 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 84-2014. |
 

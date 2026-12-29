@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 029-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36465
 gaceta_fecha: "2024-02-20"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36465 (2024-02-20)|La Gaceta 36465]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36465 (2024-02-20) - Resolución de integración centroamericana +2|La Gaceta 36465]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Ministeriales Nos. 029-2024, 031-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240220-36465/download"
@@ -21,7 +21,7 @@ huella: "6a4ef0d221fb2ad5"
 | Tipo de acto | Acuerdo |
 | Número | 029-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36465 (2024-02-20)\|La Gaceta 36465]] del 2024-02-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36465 (2024-02-20) - Resolución de integración centroamericana +2\|La Gaceta 36465]] del 2024-02-20 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 029-2024, 031-2024 |
 

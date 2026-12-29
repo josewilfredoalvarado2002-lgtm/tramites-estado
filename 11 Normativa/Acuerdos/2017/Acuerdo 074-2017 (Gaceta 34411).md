@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 074-2017"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34411
 gaceta_fecha: "2017-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34411 (2017-08-08)|La Gaceta 34411]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34411 (2017-08-08) - Licencias de importación de cebolla|La Gaceta 34411]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número 074-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170808-34411/download"
@@ -21,7 +21,7 @@ huella: "c8e7272c66d0bcfd"
 | Tipo de acto | Acuerdo |
 | Número | 074-2017 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34411 (2017-08-08)\|La Gaceta 34411]] del 2017-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34411 (2017-08-08) - Licencias de importación de cebolla\|La Gaceta 34411]] del 2017-08-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número 074-2017 |
 

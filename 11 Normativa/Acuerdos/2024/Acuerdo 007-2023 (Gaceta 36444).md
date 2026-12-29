@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 007-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE SEGURIDAD"
 gaceta_numero: 36444
 gaceta_fecha: "2024-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36444 (2024-01-26)|La Gaceta 36444]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36444 (2024-01-26) - Ascensos en la Policía Nacional +7|La Gaceta 36444]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdos Ejecutivos Nos. 007-2023, 008-2023, 009-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240126-36444/download"
@@ -21,7 +21,7 @@ huella: "93def78dc0d0079b"
 | Tipo de acto | Acuerdo |
 | Número | 007-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE SEGURIDAD |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36444 (2024-01-26)\|La Gaceta 36444]] del 2024-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36444 (2024-01-26) - Ascensos en la Policía Nacional +7\|La Gaceta 36444]] del 2024-01-26 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 007-2023, 008-2023, 009-2023 |
 

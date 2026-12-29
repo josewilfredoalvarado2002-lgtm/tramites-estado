@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 73-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35874
 gaceta_fecha: "2022-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35874 (2022-03-16)|La Gaceta 35874]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35874 (2022-03-16) - Nombramiento de Comisionado de COPECO +11|La Gaceta 35874]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Nos. 73-2022, 118-2022, 121-2022, 137-2022, 138-2022, 146-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220316-35874/download"
@@ -21,7 +21,7 @@ huella: "d5284025f3d3b055"
 | Tipo de acto | Acuerdo |
 | Número | 73-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35874 (2022-03-16)\|La Gaceta 35874]] del 2022-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35874 (2022-03-16) - Nombramiento de Comisionado de COPECO +11\|La Gaceta 35874]] del 2022-03-16 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 73-2022, 118-2022, 121-2022, 137-2022, 138-2022, 146-2022 |
 

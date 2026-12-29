@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Banco Hondureño para la Producción y la Vivienda BANHPROVI"
 gaceta_numero: 37212
 gaceta_fecha: "2026-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37212 (2026-08-05)|La Gaceta 37212]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37212 (2026-08-05) - Reglamento del Servicio de Emprendimiento +2|La Gaceta 37212]]"
 paginas: "A. 22 - 32"
 sumario: "Certificación, Resolución-CD-142-24-07/2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260805-37212/download"
@@ -21,7 +21,7 @@ huella: "20352aa46be645f1"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Banco Hondureño para la Producción y la Vivienda BANHPROVI |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37212 (2026-08-05)\|La Gaceta 37212]] del 2026-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37212 (2026-08-05) - Reglamento del Servicio de Emprendimiento +2\|La Gaceta 37212]] del 2026-08-05 |
 | Páginas | A. 22 - 32 |
 | Según el sumario de La Gaceta | Certificación, Resolución-CD-142-24-07/2026 |
 

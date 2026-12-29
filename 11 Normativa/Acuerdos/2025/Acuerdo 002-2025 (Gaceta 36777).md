@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 002-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36777
 gaceta_fecha: "2025-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36777 (2025-02-27)|La Gaceta 36777]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36777 (2025-02-27) - Uso de vehículos del Estado +5|La Gaceta 36777]]"
 paginas: "A. 21 - 24"
 sumario: "Acuerdo Ejecutivo Número 002-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250227-36777/download"
@@ -21,7 +21,7 @@ huella: "1519388da05fcb93"
 | Tipo de acto | Acuerdo |
 | Número | 002-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36777 (2025-02-27)\|La Gaceta 36777]] del 2025-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36777 (2025-02-27) - Uso de vehículos del Estado +5\|La Gaceta 36777]] del 2025-02-27 |
 | Páginas | A. 21 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 002-2025 |
 

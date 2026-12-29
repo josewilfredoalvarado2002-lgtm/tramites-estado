@@ -6,7 +6,7 @@ titulo: "DECRETO No. 266-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33336
 gaceta_fecha: "2014-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33336 (2014-01-23)|La Gaceta 33336]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33336 (2014-01-23) - Ley para Optimizar la Administración Pública +2|La Gaceta 33336]]"
 paginas: "A. 19 - 34"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140123-33336/download"
@@ -21,7 +21,7 @@ huella: "d666959f2c5b6d80"
 | Tipo de acto | Decreto |
 | Número | 266-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33336 (2014-01-23)\|La Gaceta 33336]] del 2014-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33336 (2014-01-23) - Ley para Optimizar la Administración Pública +2\|La Gaceta 33336]] del 2014-01-23 |
 | Páginas | A. 19 - 34 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

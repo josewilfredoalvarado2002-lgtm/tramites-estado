@@ -6,7 +6,7 @@ titulo: "DECRETO No. 278-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37323
 gaceta_fecha: "2026-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37323 (2026-12-17)|La Gaceta 37323]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37323 (2026-12-17) - Contratación directa de la CREE +3|La Gaceta 37323]]"
 paginas: "A. 7 - 13"
 sumario: "Decreto No. 278-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261217-37323/download"
@@ -21,7 +21,7 @@ huella: "989b59a12cf0cbb4"
 | Tipo de acto | Decreto |
 | Número | 278-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37323 (2026-12-17)\|La Gaceta 37323]] del 2026-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37323 (2026-12-17) - Contratación directa de la CREE +3\|La Gaceta 37323]] del 2026-12-17 |
 | Páginas | A. 7 - 13 |
 | Según el sumario de La Gaceta | Decreto No. 278-2026 |
 

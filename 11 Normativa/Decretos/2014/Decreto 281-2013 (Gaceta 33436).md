@@ -6,7 +6,7 @@ titulo: "DECRETO No. 281-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33436
 gaceta_fecha: "2014-05-26"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33436 (2014-05-26)|La Gaceta 33436]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33436 (2014-05-26) - Ley de Protección de la Actividad Informal +4|La Gaceta 33436]]"
 paginas: "A. 4 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140526-33436/download"
@@ -21,7 +21,7 @@ huella: "fd1fb6bc12ec5d54"
 | Tipo de acto | Decreto |
 | Número | 281-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33436 (2014-05-26)\|La Gaceta 33436]] del 2014-05-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33436 (2014-05-26) - Ley de Protección de la Actividad Informal +4\|La Gaceta 33436]] del 2014-05-26 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

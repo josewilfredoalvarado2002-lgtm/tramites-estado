@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33811
 gaceta_fecha: "2015-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33811 (2015-08-18)|La Gaceta 33811]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33811 (2015-08-18) - Personalidad Fundación para el Desarrollo|La Gaceta 33811]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150818-33811/download"
@@ -21,7 +21,7 @@ huella: "c29fe786c5d8b56b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33811 (2015-08-18)\|La Gaceta 33811]] del 2015-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33811 (2015-08-18) - Personalidad Fundación para el Desarrollo\|La Gaceta 33811]] del 2015-08-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

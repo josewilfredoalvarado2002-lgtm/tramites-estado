@@ -6,7 +6,7 @@ titulo: "DECRETO No. 148-2022"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36153
 gaceta_fecha: "2023-02-11"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36153 (2023-02-11)|La Gaceta 36153]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36153 (2023-02-11) - Crédito, Municipalidad de Choluteca +1|La Gaceta 36153]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 148-2022; SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 019-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230211-36153/download"
@@ -21,7 +21,7 @@ huella: "7ffe7b3a9571e818"
 | Tipo de acto | Decreto |
 | Número | 148-2022 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36153 (2023-02-11)\|La Gaceta 36153]] del 2023-02-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36153 (2023-02-11) - Crédito, Municipalidad de Choluteca +1\|La Gaceta 36153]] del 2023-02-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 148-2022; SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdo Ministerial No. 019-2023 |
 

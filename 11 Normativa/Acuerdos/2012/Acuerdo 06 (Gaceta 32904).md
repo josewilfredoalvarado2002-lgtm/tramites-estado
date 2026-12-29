@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 06"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 32904
 gaceta_fecha: "2012-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32904 (2012-08-21)|La Gaceta 32904]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32904 (2012-08-21) - Reglamento Sanitario Internacional|La Gaceta 32904]]"
 paginas: "A. 1 - 40"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120821-32904/download"
@@ -21,7 +21,7 @@ huella: "5b5a3883d8b6b620"
 | Tipo de acto | Acuerdo |
 | Número | 06 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32904 (2012-08-21)\|La Gaceta 32904]] del 2012-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32904 (2012-08-21) - Reglamento Sanitario Internacional\|La Gaceta 32904]] del 2012-08-21 |
 | Páginas | A. 1 - 40 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

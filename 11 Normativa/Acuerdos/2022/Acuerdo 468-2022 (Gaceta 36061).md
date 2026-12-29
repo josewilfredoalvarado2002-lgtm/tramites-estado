@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 468-2022"
 emisor: "PRESIDENCIA DE LA REPÚBLICA DE HONDURAS"
 gaceta_numero: 36061
 gaceta_fecha: "2022-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27)|La Gaceta 36061]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27) - Préstamo BCIE +3|La Gaceta 36061]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo Ejecutivo número 468-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221027-36061/download"
@@ -21,7 +21,7 @@ huella: "5774140b8511d980"
 | Tipo de acto | Acuerdo |
 | Número | 468-2022 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27)\|La Gaceta 36061]] del 2022-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36061 (2022-10-27) - Préstamo BCIE +3\|La Gaceta 36061]] del 2022-10-27 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 468-2022 |
 

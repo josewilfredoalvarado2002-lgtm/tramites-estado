@@ -6,7 +6,7 @@ titulo: "DECRETO No. 359-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33379
 gaceta_fecha: "2014-03-14"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33379 (2014-03-14)|La Gaceta 33379]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33379 (2014-03-14) - Interpretación sobre seguridad privada +2|La Gaceta 33379]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140314-33379/download"
@@ -21,7 +21,7 @@ huella: "7e0ba67b1137029a"
 | Tipo de acto | Decreto |
 | Número | 359-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33379 (2014-03-14)\|La Gaceta 33379]] del 2014-03-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33379 (2014-03-14) - Interpretación sobre seguridad privada +2\|La Gaceta 33379]] del 2014-03-14 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

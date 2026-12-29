@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2018"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34560
 gaceta_fecha: "2018-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34560 (2018-02-05)|La Gaceta 34560]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34560 (2018-02-05) - Contingente de jugo de naranja +3|La Gaceta 34560]]"
 paginas: "A. 6 - 12"
 sumario: "Acuerdo No. 001-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180205-34560/download"
@@ -21,7 +21,7 @@ huella: "939498279846441e"
 | Tipo de acto | Acuerdo |
 | Número | 001-2018 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34560 (2018-02-05)\|La Gaceta 34560]] del 2018-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34560 (2018-02-05) - Contingente de jugo de naranja +3\|La Gaceta 34560]] del 2018-02-05 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2018 |
 

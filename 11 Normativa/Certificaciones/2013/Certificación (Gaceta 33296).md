@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33296
 gaceta_fecha: "2013-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33296 (2013-12-05)|La Gaceta 33296]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33296 (2013-12-05) - Personalidad Iglesia Arca de Jehová|La Gaceta 33296]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131205-33296/download"
@@ -21,7 +21,7 @@ huella: "f4b09029d80374b7"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33296 (2013-12-05)\|La Gaceta 33296]] del 2013-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33296 (2013-12-05) - Personalidad Iglesia Arca de Jehová\|La Gaceta 33296]] del 2013-12-05 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación. |
 

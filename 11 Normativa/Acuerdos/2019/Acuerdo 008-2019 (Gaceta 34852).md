@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 008-2019"
 emisor: "Presidencia"
 gaceta_numero: 34852
 gaceta_fecha: "2019-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34852 (2019-01-23)|La Gaceta 34852]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34852 (2019-01-23) - Ajuste salarial de empleados públicos +2|La Gaceta 34852]]"
 paginas: "A. 9 - 10"
 sumario: "Acuerdo Ejecutivo número 008-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190123-34852/download"
@@ -21,7 +21,7 @@ huella: "ec2e70cc1de6ab77"
 | Tipo de acto | Acuerdo |
 | Número | 008-2019 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34852 (2019-01-23)\|La Gaceta 34852]] del 2019-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34852 (2019-01-23) - Ajuste salarial de empleados públicos +2\|La Gaceta 34852]] del 2019-01-23 |
 | Páginas | A. 9 - 10 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 008-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 003-2011"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 32498
 gaceta_fecha: "2011-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32498 (2011-04-25)|La Gaceta 32498]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32498 (2011-04-25) - Dispensas de edictos matrimoniales +3|La Gaceta 32498]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo No. 003-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110425-32498/download"
@@ -21,7 +21,7 @@ huella: "547d043073b7853c"
 | Tipo de acto | Acuerdo |
 | Número | 003-2011 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32498 (2011-04-25)\|La Gaceta 32498]] del 2011-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32498 (2011-04-25) - Dispensas de edictos matrimoniales +3\|La Gaceta 32498]] del 2011-04-25 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 003-2011. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Universidad Nacional Autónoma de Honduras UNAH"
 gaceta_numero: 34319
 gaceta_fecha: "2017-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34319 (2017-04-21)|La Gaceta 34319]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34319 (2017-04-21) - Reglamento Junta de Dirección Universitaria +1|La Gaceta 34319]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170421-34319/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Universidad Nacional Autónoma de Honduras UNAH |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34319 (2017-04-21)\|La Gaceta 34319]] del 2017-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34319 (2017-04-21) - Reglamento Junta de Dirección Universitaria +1\|La Gaceta 34319]] del 2017-04-21 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

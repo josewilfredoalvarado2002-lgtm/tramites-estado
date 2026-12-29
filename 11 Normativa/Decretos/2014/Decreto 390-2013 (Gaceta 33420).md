@@ -6,7 +6,7 @@ titulo: "DECRETO No. 390-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33420
 gaceta_fecha: "2014-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07)|La Gaceta 33420]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07) - Reforma Ley de Propiedad +4|La Gaceta 33420]]"
 paginas: "A. 1 - 5"
 sumario: "PODER LEGISLATIVO390-2013 Decreta: Reformar los Artículos 8, 37, 44, 45, 47, 54, 55 y 70 de la Ley de Propiedad, contenida en el Decreto número 82-2004 del 28 de mayo de 2004 y sus subsecuentes reformas."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140507-33420/download"
@@ -21,7 +21,7 @@ huella: "4de3f7906ed2f272"
 | Tipo de acto | Decreto |
 | Número | 390-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07)\|La Gaceta 33420]] del 2014-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33420 (2014-05-07) - Reforma Ley de Propiedad +4\|La Gaceta 33420]] del 2014-05-07 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO390-2013 Decreta: Reformar los Artículos 8, 37, 44, 45, 47, 54, 55 y 70 de la Ley de Propiedad, contenida en el Decreto número 82-2004 del 28 de mayo de 2004 y sus subsecuentes reformas. |
 

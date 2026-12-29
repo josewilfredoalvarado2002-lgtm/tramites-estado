@@ -6,7 +6,7 @@ titulo: "DECRETO No. 221-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33041
 gaceta_fecha: "2013-02-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33041 (2013-02-02)|La Gaceta 33041]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33041 (2013-02-02) - Autorización de financiamiento, terreno|La Gaceta 33041]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130202-33041/download"
@@ -21,7 +21,7 @@ huella: "4975d750a408087e"
 | Tipo de acto | Decreto |
 | Número | 221-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33041 (2013-02-02)\|La Gaceta 33041]] del 2013-02-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33041 (2013-02-02) - Autorización de financiamiento, terreno\|La Gaceta 33041]] del 2013-02-02 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

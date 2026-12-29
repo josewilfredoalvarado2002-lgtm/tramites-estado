@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36049
 gaceta_fecha: "2022-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36049 (2022-10-11)|La Gaceta 36049]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36049 (2022-10-11) - Personalidad jurídica agua San José de Ramos|La Gaceta 36049]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221011-36049/download"
@@ -21,7 +21,7 @@ huella: "77a1d9f822beb654"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36049 (2022-10-11)\|La Gaceta 36049]] del 2022-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36049 (2022-10-11) - Personalidad jurídica agua San José de Ramos\|La Gaceta 36049]] del 2022-10-11 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

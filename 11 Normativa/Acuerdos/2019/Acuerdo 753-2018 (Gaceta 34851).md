@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 753-2018"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34851
 gaceta_fecha: "2019-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22)|La Gaceta 34851]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22) - Reforma Presupuesto 2019, artículo 191 +4|La Gaceta 34851]]"
 paginas: "A. 3 - 5"
 sumario: "Acuerdos números: 838, 839, 753-2018, 754-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190122-34851/download"
@@ -21,7 +21,7 @@ huella: "b94940a5e6e03b14"
 | Tipo de acto | Acuerdo |
 | Número | 753-2018 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22)\|La Gaceta 34851]] del 2019-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22) - Reforma Presupuesto 2019, artículo 191 +4\|La Gaceta 34851]] del 2019-01-22 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Acuerdos números: 838, 839, 753-2018, 754-2018 |
 

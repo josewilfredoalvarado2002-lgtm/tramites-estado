@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 006-2023"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE SEGURIDAD"
 gaceta_numero: 36436
 gaceta_fecha: "2024-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36436 (2024-01-17)|La Gaceta 36436]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36436 (2024-01-17) - Ascenso a Subinspectores Auxiliares|La Gaceta 36436]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo No. 006-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240117-36436/download"
@@ -21,7 +21,7 @@ huella: "a163ef3f8931cdaf"
 | Tipo de acto | Acuerdo |
 | Número | 006-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE SEGURIDAD |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36436 (2024-01-17)\|La Gaceta 36436]] del 2024-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36436 (2024-01-17) - Ascenso a Subinspectores Auxiliares\|La Gaceta 36436]] del 2024-01-17 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 006-2023 |
 

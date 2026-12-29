@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 036-2010"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32481
 gaceta_fecha: "2011-03-31"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32481 (2011-03-31)|La Gaceta 32481]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32481 (2011-03-31) - Dispensas de edictos matrimoniales (6)|La Gaceta 32481]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 031-2010, 032-2010, 033- 2010, 035-2010, 036-2010, 034-2010 y463-2011 (B-12)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110331-32481/download"
@@ -21,7 +21,7 @@ huella: "4fd23a3d7f541501"
 | Tipo de acto | Acuerdo |
 | Número | 036-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32481 (2011-03-31)\|La Gaceta 32481]] del 2011-03-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32481 (2011-03-31) - Dispensas de edictos matrimoniales (6)\|La Gaceta 32481]] del 2011-03-31 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 031-2010, 032-2010, 033- 2010, 035-2010, 036-2010, 034-2010 y463-2011 (B-12). |
 

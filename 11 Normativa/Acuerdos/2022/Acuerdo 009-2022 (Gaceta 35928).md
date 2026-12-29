@@ -6,7 +6,7 @@ titulo: "ACUERDO SETUR No. 009-2022"
 emisor: "Secretaría de Estado en los Despachos de Turismo"
 gaceta_numero: 35928
 gaceta_fecha: "2022-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35928 (2022-05-20)|La Gaceta 35928]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35928 (2022-05-20) - Nombramiento en el Consejo Servicio Civil +3|La Gaceta 35928]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo SETUR No. 009-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220520-35928/download"
@@ -21,7 +21,7 @@ huella: "54321053b8f1ca87"
 | Tipo de acto | Acuerdo |
 | Número | 009-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35928 (2022-05-20)\|La Gaceta 35928]] del 2022-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35928 (2022-05-20) - Nombramiento en el Consejo Servicio Civil +3\|La Gaceta 35928]] del 2022-05-20 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo SETUR No. 009-2022 |
 

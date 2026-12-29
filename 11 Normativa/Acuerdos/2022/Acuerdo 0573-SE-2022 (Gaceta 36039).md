@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0573-SE-2022"
 emisor: "Secretaría de Educación"
 gaceta_numero: 36039
 gaceta_fecha: "2022-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36039 (2022-09-28)|La Gaceta 36039]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36039 (2022-09-28) - Reglamento de Becas +1|La Gaceta 36039]]"
 paginas: "A. 4 - 12"
 sumario: "Acuerdo No. 0573-SE-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220928-36039/download"
@@ -21,7 +21,7 @@ huella: "246f5fd6576a54d1"
 | Tipo de acto | Acuerdo |
 | Número | 0573-SE-2022 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36039 (2022-09-28)\|La Gaceta 36039]] del 2022-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36039 (2022-09-28) - Reglamento de Becas +1\|La Gaceta 36039]] del 2022-09-28 |
 | Páginas | A. 4 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0573-SE-2022 |
 

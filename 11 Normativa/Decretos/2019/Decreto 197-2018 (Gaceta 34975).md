@@ -6,7 +6,7 @@ titulo: "DECRETO No. 197-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34975
 gaceta_fecha: "2019-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34975 (2019-06-20)|La Gaceta 34975]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34975 (2019-06-20) - Tratado de Libre Comercio con Corea +3|La Gaceta 34975]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 197-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190620-34975/download"
@@ -21,7 +21,7 @@ huella: "efe7ed8436c4e5d0"
 | Tipo de acto | Decreto |
 | Número | 197-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34975 (2019-06-20)\|La Gaceta 34975]] del 2019-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34975 (2019-06-20) - Tratado de Libre Comercio con Corea +3\|La Gaceta 34975]] del 2019-06-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 197-2018 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 179-2017"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 34485
 gaceta_fecha: "2017-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34485 (2017-11-07)|La Gaceta 34485]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34485 (2017-11-07) - Soporte técnico ORACLE del SAR +1|La Gaceta 34485]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 179-2017Acuerdo Ejecutivo No. SAR-036-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171007-34485/download"
@@ -21,7 +21,7 @@ huella: "8dad06f47061dfcb"
 | Tipo de acto | Acuerdo |
 | Número | 179-2017 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34485 (2017-11-07)\|La Gaceta 34485]] del 2017-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34485 (2017-11-07) - Soporte técnico ORACLE del SAR +1\|La Gaceta 34485]] del 2017-11-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 179-2017Acuerdo Ejecutivo No. SAR-036-2017 |
 

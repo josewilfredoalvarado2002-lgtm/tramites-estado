@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2760"
 emisor: "Secretaría de Salud"
 gaceta_numero: 32937
 gaceta_fecha: "2012-09-29"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32937 (2012-09-29)|La Gaceta 32937]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32937 (2012-09-29) - Manual de las Regiones Sanitarias +1|La Gaceta 32937]]"
 paginas: "A. 1 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120929-32937/download"
@@ -21,7 +21,7 @@ huella: "74837cd25c9fea5e"
 | Tipo de acto | Acuerdo |
 | Número | 2760 |
 | Emisor | Secretaría de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32937 (2012-09-29)\|La Gaceta 32937]] del 2012-09-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32937 (2012-09-29) - Manual de las Regiones Sanitarias +1\|La Gaceta 32937]] del 2012-09-29 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

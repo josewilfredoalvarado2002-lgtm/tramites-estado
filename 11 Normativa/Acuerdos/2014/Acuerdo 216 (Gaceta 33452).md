@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 216"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33452
 gaceta_fecha: "2014-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33452 (2014-06-13)|La Gaceta 33452]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33452 (2014-06-13) - Ley de Recompensa +3|La Gaceta 33452]]"
 paginas: "A. 23 - 24"
 sumario: "Acuerdos Nos.: 378-A-2014, 378-B-2014 y Acuerdo Ejecutivo Número 216."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140613-33452/download"
@@ -21,7 +21,7 @@ huella: "15577dbbc4c7bb35"
 | Tipo de acto | Acuerdo |
 | Número | 216 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33452 (2014-06-13)\|La Gaceta 33452]] del 2014-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33452 (2014-06-13) - Ley de Recompensa +3\|La Gaceta 33452]] del 2014-06-13 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 378-A-2014, 378-B-2014 y Acuerdo Ejecutivo Número 216. |
 

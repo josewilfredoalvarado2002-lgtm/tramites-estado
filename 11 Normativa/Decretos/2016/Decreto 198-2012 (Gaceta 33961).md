@@ -6,7 +6,7 @@ titulo: "DECRETO No. 198-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33961
 gaceta_fecha: "2016-02-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33961 (2016-02-16)|La Gaceta 33961]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33961 (2016-02-16) - Contrato de energía Río Humuya +1|La Gaceta 33961]]"
 paginas: "A. 1 - 13"
 sumario: "Decreto No. 198-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160216-33961/download"
@@ -21,7 +21,7 @@ huella: "4b18dfbf76ef9781"
 | Tipo de acto | Decreto |
 | Número | 198-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33961 (2016-02-16)\|La Gaceta 33961]] del 2016-02-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33961 (2016-02-16) - Contrato de energía Río Humuya +1\|La Gaceta 33961]] del 2016-02-16 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | Decreto No. 198-2012 |
 

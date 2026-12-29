@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-DGACPM-2015"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 33741
 gaceta_fecha: "2015-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33741 (2015-05-28)|La Gaceta 33741]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33741 (2015-05-28) - Reglamento Protección Hondureños Migrantes +3|La Gaceta 33741]]"
 paginas: "A. 68 - 76"
 sumario: "Acuerdo No. 001-DGACPM-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150528-33741/download"
@@ -21,7 +21,7 @@ huella: "10ed179f859d85af"
 | Tipo de acto | Acuerdo |
 | Número | 001-DGACPM-2015 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33741 (2015-05-28)\|La Gaceta 33741]] del 2015-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33741 (2015-05-28) - Reglamento Protección Hondureños Migrantes +3\|La Gaceta 33741]] del 2015-05-28 |
 | Páginas | A. 68 - 76 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-DGACPM-2015 |
 

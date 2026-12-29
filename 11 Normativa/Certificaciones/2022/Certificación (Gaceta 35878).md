@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35878
 gaceta_fecha: "2022-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21)|La Gaceta 35878]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21) - Nombramiento de Gerenta Administrativa +5|La Gaceta 35878]]"
 paginas: "A. 5 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220321-35878/download"
@@ -21,7 +21,7 @@ huella: "0318c09081884b40"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21)\|La Gaceta 35878]] del 2022-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35878 (2022-03-21) - Nombramiento de Gerenta Administrativa +5\|La Gaceta 35878]] del 2022-03-21 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

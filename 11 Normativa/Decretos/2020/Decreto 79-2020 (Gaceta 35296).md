@@ -6,7 +6,7 @@ titulo: "DECRETO No. 79-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35296
 gaceta_fecha: "2020-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35296 (2020-06-27)|La Gaceta 35296]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35296 (2020-06-27) - Ley Temporal sobre Huellas Dactilares +2|La Gaceta 35296]]"
 paginas: "A. 4 - 7"
 sumario: "Decretos Nos. 77-2020, 79-2020, 81-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200627-35296/download"
@@ -21,7 +21,7 @@ huella: "08c6b603e7fbaada"
 | Tipo de acto | Decreto |
 | Número | 79-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35296 (2020-06-27)\|La Gaceta 35296]] del 2020-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35296 (2020-06-27) - Ley Temporal sobre Huellas Dactilares +2\|La Gaceta 35296]] del 2020-06-27 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Decretos Nos. 77-2020, 79-2020, 81-2020 |
 

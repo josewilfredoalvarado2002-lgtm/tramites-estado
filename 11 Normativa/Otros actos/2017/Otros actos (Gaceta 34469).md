@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: ALCALDÍA MUNICIPAL DEL DISTRITO CENTRA
 emisor: "No consta en la fuente"
 gaceta_numero: 34469
 gaceta_fecha: "2017-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34469 (2017-10-18)|La Gaceta 34469]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34469 (2017-10-18) - Reglamento de Reducción de Riesgo, AMDC|La Gaceta 34469]]"
 paginas: "A. 1 - 20"
 sumario: "ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL; Certiﬁcación del Acuerdo No. 029"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171018-34469/download"
@@ -21,7 +21,7 @@ huella: "d14a17835096b49e"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34469 (2017-10-18)\|La Gaceta 34469]] del 2017-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34469 (2017-10-18) - Reglamento de Reducción de Riesgo, AMDC\|La Gaceta 34469]] del 2017-10-18 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL; Certiﬁcación del Acuerdo No. 029 |
 

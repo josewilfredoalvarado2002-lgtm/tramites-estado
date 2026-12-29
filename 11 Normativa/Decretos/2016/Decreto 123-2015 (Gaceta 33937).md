@@ -6,7 +6,7 @@ titulo: "DECRETO No. 123-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33937
 gaceta_fecha: "2016-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33937 (2016-01-19)|La Gaceta 33937]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33937 (2016-01-19) - Reforma Reglamento del CEDIJ, artículo 60 +2|La Gaceta 33937]]"
 paginas: "A. 5 - 8"
 sumario: "Decreto No. 123-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160119-33937/download"
@@ -21,7 +21,7 @@ huella: "d171e549cb0a42bd"
 | Tipo de acto | Decreto |
 | Número | 123-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33937 (2016-01-19)\|La Gaceta 33937]] del 2016-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33937 (2016-01-19) - Reforma Reglamento del CEDIJ, artículo 60 +2\|La Gaceta 33937]] del 2016-01-19 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 123-2015. |
 

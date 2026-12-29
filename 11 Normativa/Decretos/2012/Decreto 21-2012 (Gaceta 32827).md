@@ -6,7 +6,7 @@ titulo: "DECRETO No. 21-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32827
 gaceta_fecha: "2012-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32827 (2012-05-23)|La Gaceta 32827]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32827 (2012-05-23) - Ley Protección de Obtenciones Vegetales +1|La Gaceta 32827]]"
 paginas: "A. 1 - 11"
 sumario: "PODER LEGISLATIVO21-2012 Decreta: LEY PARA LA PROTECCIÓNDE OBTENCIONES DE VEGETALES."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120523-32827/download"
@@ -21,7 +21,7 @@ huella: "99f73a14710ccab2"
 | Tipo de acto | Decreto |
 | Número | 21-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32827 (2012-05-23)\|La Gaceta 32827]] del 2012-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32827 (2012-05-23) - Ley Protección de Obtenciones Vegetales +1\|La Gaceta 32827]] del 2012-05-23 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO21-2012 Decreta: LEY PARA LA PROTECCIÓNDE OBTENCIONES DE VEGETALES. |
 

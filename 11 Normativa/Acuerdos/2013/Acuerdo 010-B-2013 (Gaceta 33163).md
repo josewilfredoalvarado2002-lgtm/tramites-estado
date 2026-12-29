@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 010-B-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33163
 gaceta_fecha: "2013-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33163 (2013-06-29)|La Gaceta 33163]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33163 (2013-06-29) - Permiso sin goce de sueldo +2|La Gaceta 33163]]"
 paginas: "A. 1 - 2"
 sumario: "PODER EJECUTIVO010-B-2013 Acuerda: Conceder permiso sin goce de sueldo, efectivo del 24 de mayo al 24 de noviembre de 2013, al ciudadano GUSTAVOALBERTO PÉREZ CRUZ."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130629-33163/download"
@@ -21,7 +21,7 @@ huella: "07f7c4e778a45d23"
 | Tipo de acto | Acuerdo |
 | Número | 010-B-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33163 (2013-06-29)\|La Gaceta 33163]] del 2013-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33163 (2013-06-29) - Permiso sin goce de sueldo +2\|La Gaceta 33163]] del 2013-06-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO010-B-2013 Acuerda: Conceder permiso sin goce de sueldo, efectivo del 24 de mayo al 24 de noviembre de 2013, al ciudadano GUSTAVOALBERTO PÉREZ CRUZ. |
 

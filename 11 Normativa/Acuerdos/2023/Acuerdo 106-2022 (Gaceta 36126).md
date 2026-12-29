@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 106-2022"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36126
 gaceta_fecha: "2023-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36126 (2023-01-11)|La Gaceta 36126]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36126 (2023-01-11) - Delegaciones (3)|La Gaceta 36126]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdo Ejecutivo Número 002-SEP-2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdos Nos. 106-2022, 906-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230111-36126/download"
@@ -21,7 +21,7 @@ huella: "e7892919b043d164"
 | Tipo de acto | Acuerdo |
 | Número | 106-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36126 (2023-01-11)\|La Gaceta 36126]] del 2023-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36126 (2023-01-11) - Delegaciones (3)\|La Gaceta 36126]] del 2023-01-11 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 002-SEP-2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdos Nos. 106-2022, 906-2022 |
 

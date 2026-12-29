@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01/2023"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 36149
 gaceta_fecha: "2023-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36149 (2023-02-07)|La Gaceta 36149]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36149 (2023-02-07) - Derogación Acuerdo 07-2022 del BCH +2|La Gaceta 36149]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 01/2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230207-36149/download"
@@ -21,7 +21,7 @@ huella: "46c171110728ccdf"
 | Tipo de acto | Acuerdo |
 | Número | 01/2023 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36149 (2023-02-07)\|La Gaceta 36149]] del 2023-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36149 (2023-02-07) - Derogación Acuerdo 07-2022 del BCH +2\|La Gaceta 36149]] del 2023-02-07 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 01/2023 |
 

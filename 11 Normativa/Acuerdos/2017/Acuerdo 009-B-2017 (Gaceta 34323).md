@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 009-B-2017"
 emisor: "Presidencia de la República"
 gaceta_numero: 34323
 gaceta_fecha: "2017-04-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34323 (2017-04-26)|La Gaceta 34323]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34323 (2017-04-26) - Préstamo BCIE 2098 +2|La Gaceta 34323]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo número 009-B-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170426-34323/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 009-B-2017 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34323 (2017-04-26)\|La Gaceta 34323]] del 2017-04-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34323 (2017-04-26) - Préstamo BCIE 2098 +2\|La Gaceta 34323]] del 2017-04-26 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 009-B-2017 |
 

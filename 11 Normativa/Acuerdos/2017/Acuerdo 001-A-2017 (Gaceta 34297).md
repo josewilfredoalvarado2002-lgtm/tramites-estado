@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-A-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34297
 gaceta_fecha: "2017-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34297 (2017-03-23)|La Gaceta 34297]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34297 (2017-03-23) - Política de Control Interno +3|La Gaceta 34297]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. 001-A-2017, Acuerdo Número: 143"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170323-34297-2/download"
@@ -21,7 +21,7 @@ huella: "024eddd87a6c4a60"
 | Tipo de acto | Acuerdo |
 | Número | 001-A-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34297 (2017-03-23)\|La Gaceta 34297]] del 2017-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34297 (2017-03-23) - Política de Control Interno +3\|La Gaceta 34297]] del 2017-03-23 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-A-2017, Acuerdo Número: 143 |
 

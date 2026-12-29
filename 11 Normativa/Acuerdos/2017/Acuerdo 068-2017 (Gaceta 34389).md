@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 068-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34389
 gaceta_fecha: "2017-07-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34389 (2017-07-13)|La Gaceta 34389]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34389 (2017-07-13) - Licencias de importación de cebolla|La Gaceta 34389]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número 068-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170713-34389/download"
@@ -21,7 +21,7 @@ huella: "41e671ed6752f243"
 | Tipo de acto | Acuerdo |
 | Número | 068-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34389 (2017-07-13)\|La Gaceta 34389]] del 2017-07-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34389 (2017-07-13) - Licencias de importación de cebolla\|La Gaceta 34389]] del 2017-07-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número 068-2017 |
 

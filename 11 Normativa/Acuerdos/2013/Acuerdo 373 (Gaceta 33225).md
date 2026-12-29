@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 373"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33225
 gaceta_fecha: "2013-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33225 (2013-09-10)|La Gaceta 33225]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33225 (2013-09-10) - Reforma Reglamento Letras de la Tesorería +3|La Gaceta 33225]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No.: 373. Acuerdos Ejecutivos Nos.: 440, y 445-2013 y Acuerdo No. 449-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130910-33225/download"
@@ -21,7 +21,7 @@ huella: "3ca49323b9a8e79a"
 | Tipo de acto | Acuerdo |
 | Número | 373 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33225 (2013-09-10)\|La Gaceta 33225]] del 2013-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33225 (2013-09-10) - Reforma Reglamento Letras de la Tesorería +3\|La Gaceta 33225]] del 2013-09-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No.: 373. Acuerdos Ejecutivos Nos.: 440, y 445-2013 y Acuerdo No. 449-2013. |
 

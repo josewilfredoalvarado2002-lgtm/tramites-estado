@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 173-2019"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 35025
 gaceta_fecha: "2019-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35025 (2019-08-17)|La Gaceta 35025]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35025 (2019-08-17) - Delegación, Consolidación Familiar +1|La Gaceta 35025]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 173-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190817-35025/download"
@@ -21,7 +21,7 @@ huella: "68df59c49ca57de8"
 | Tipo de acto | Acuerdo |
 | Número | 173-2019 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35025 (2019-08-17)\|La Gaceta 35025]] del 2019-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35025 (2019-08-17) - Delegación, Consolidación Familiar +1\|La Gaceta 35025]] del 2019-08-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 173-2019 |
 

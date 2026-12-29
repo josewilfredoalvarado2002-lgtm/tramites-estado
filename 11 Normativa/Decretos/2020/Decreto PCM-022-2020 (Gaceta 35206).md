@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-022-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35206
 gaceta_fecha: "2020-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35206 (2020-03-21)|La Gaceta 35206]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35206 (2020-03-21) - Reforma Decreto PCM-021-2020, restricciones +3|La Gaceta 35206]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200321-35206/download"
@@ -21,7 +21,7 @@ huella: "c2bddbca909e05e5"
 | Tipo de acto | Decreto |
 | Número | PCM-022-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35206 (2020-03-21)\|La Gaceta 35206]] del 2020-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35206 (2020-03-21) - Reforma Decreto PCM-021-2020, restricciones +3\|La Gaceta 35206]] del 2020-03-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

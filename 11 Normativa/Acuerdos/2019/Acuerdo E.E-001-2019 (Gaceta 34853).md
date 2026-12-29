@@ -6,7 +6,7 @@ titulo: "ACUERDO No. E.E-001-2019"
 emisor: "Secretaría de Relaciones Exteriores y Cooperación Internacional"
 gaceta_numero: 34853
 gaceta_fecha: "2019-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24)|La Gaceta 34853]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24) - Reglamento Ley Orgánica del PANI +5|La Gaceta 34853]]"
 paginas: "A. 10"
 sumario: "Acuerdos Nos. E.E.-001-2019, E.E.-002-2019, E.E. 003-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190124-34853/download"
@@ -21,7 +21,7 @@ huella: "f035dc33c116caf4"
 | Tipo de acto | Acuerdo |
 | Número | E.E-001-2019 |
 | Emisor | Secretaría de Relaciones Exteriores y Cooperación Internacional |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24)\|La Gaceta 34853]] del 2019-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24) - Reglamento Ley Orgánica del PANI +5\|La Gaceta 34853]] del 2019-01-24 |
 | Páginas | A. 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos. E.E.-001-2019, E.E.-002-2019, E.E. 003-2019 |
 

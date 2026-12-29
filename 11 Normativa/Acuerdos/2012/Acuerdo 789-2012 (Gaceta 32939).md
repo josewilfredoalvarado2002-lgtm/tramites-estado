@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 789-2012"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32939
 gaceta_fecha: "2012-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02)|La Gaceta 32939]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02) - Asignación al Despacho Presidencial +7|La Gaceta 32939]]"
 paginas: "A. 5 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121002-32939/download"
@@ -21,7 +21,7 @@ huella: "91009e5ba06efe0e"
 | Tipo de acto | Acuerdo |
 | Número | 789-2012 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02)\|La Gaceta 32939]] del 2012-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32939 (2012-10-02) - Asignación al Despacho Presidencial +7\|La Gaceta 32939]] del 2012-10-02 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

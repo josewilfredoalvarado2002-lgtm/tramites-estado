@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Nos.: G.D.F.M. -18-2010,G.D.F.
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA"
 gaceta_numero: 32500
 gaceta_fecha: "2011-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32500 (2011-04-27)|La Gaceta 32500]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32500 (2011-04-27) - Dispensas de edictos matrimoniales|La Gaceta 32500]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Nos.: G.D.F.M. -18-2010,G.D.F.M. -19-2010, G.D.F.M. -21-2010, G.D.F.M. -22-2010, G.D.F.M. -26-2010 y 633-A-2007 (B-29)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110427-32500/download"
@@ -21,7 +21,7 @@ huella: "3479af983ae1cdb7"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN Y JUSTICIA |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32500 (2011-04-27)\|La Gaceta 32500]] del 2011-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32500 (2011-04-27) - Dispensas de edictos matrimoniales\|La Gaceta 32500]] del 2011-04-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: G.D.F.M. -18-2010,G.D.F.M. -19-2010, G.D.F.M. -21-2010, G.D.F.M. -22-2010, G.D.F.M. -26-2010 y 633-A-2007 (B-29). |
 

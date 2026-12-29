@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación No. 2207-2017"
 emisor: "SECRETARÍA DE GOBERNACIÓN,JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 34674
 gaceta_fecha: "2018-06-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34674 (2018-06-23)|La Gaceta 34674]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34674 (2018-06-23) - Personalidad agua Santa Lucía, Ocotepeque|La Gaceta 34674]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación No. 2207-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180623-34674/download"
@@ -21,7 +21,7 @@ huella: "3a04de7459102f91"
 | Tipo de acto | Certificación |
 | Número | 2207-2017 |
 | Emisor | SECRETARÍA DE GOBERNACIÓN,JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34674 (2018-06-23)\|La Gaceta 34674]] del 2018-06-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34674 (2018-06-23) - Personalidad agua Santa Lucía, Ocotepeque\|La Gaceta 34674]] del 2018-06-23 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación No. 2207-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO CONAPROFOR 001-2019"
 emisor: "COMITÉ NACIONAL DE PROTECCIÓN FORESTAL (CONAPROFOR)"
 gaceta_numero: 35058
 gaceta_fecha: "2019-09-25"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35058 (2019-09-25)|La Gaceta 35058]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35058 (2019-09-25) - Zonas de riesgo por plaga forestal +1|La Gaceta 35058]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Conaprofor 001-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190925-35058/download"
@@ -21,7 +21,7 @@ huella: "d21b483fded4ab3e"
 | Tipo de acto | Acuerdo |
 | Número | 001-2019 |
 | Emisor | COMITÉ NACIONAL DE PROTECCIÓN FORESTAL (CONAPROFOR) |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35058 (2019-09-25)\|La Gaceta 35058]] del 2019-09-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35058 (2019-09-25) - Zonas de riesgo por plaga forestal +1\|La Gaceta 35058]] del 2019-09-25 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Conaprofor 001-2019 |
 

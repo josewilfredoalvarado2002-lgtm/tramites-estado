@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 352-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35925
 gaceta_fecha: "2022-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35925 (2022-05-17)|La Gaceta 35925]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35925 (2022-05-17) - Exoneración del café, Impuesto sobre Ventas +5|La Gaceta 35925]]"
 paginas: "A. 6 - 8"
 sumario: "Acuerdo Ejecutivo No. 352-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220517-35925/download"
@@ -21,7 +21,7 @@ huella: "6ed5300dee4416dd"
 | Tipo de acto | Acuerdo |
 | Número | 352-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35925 (2022-05-17)\|La Gaceta 35925]] del 2022-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35925 (2022-05-17) - Exoneración del café, Impuesto sobre Ventas +5\|La Gaceta 35925]] del 2022-05-17 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 352-2022 |
 

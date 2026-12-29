@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-020-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34983
 gaceta_fecha: "2019-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29)|La Gaceta 34983]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29) - Reglamento de la Reserva, Fuerzas Armadas +5|La Gaceta 34983]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto Ejecutivo número PCM-020-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190629-34983/download"
@@ -21,7 +21,7 @@ huella: "da9b24870ad12ab8"
 | Tipo de acto | Decreto |
 | Número | PCM-020-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29)\|La Gaceta 34983]] del 2019-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34983 (2019-06-29) - Reglamento de la Reserva, Fuerzas Armadas +5\|La Gaceta 34983]] del 2019-06-29 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-020-2019 |
 

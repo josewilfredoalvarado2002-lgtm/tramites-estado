@@ -6,7 +6,7 @@ titulo: "DECRETO No. 24-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33104
 gaceta_fecha: "2013-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20)|La Gaceta 33104]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20) - Suspensión de concesiones mineras +3|La Gaceta 33104]]"
 paginas: "A. 1 - 36"
 sumario: "PODER LEGISLATIVO24-2013 Decreta: Aprobar el Contrato No. 54-2012 relativo al “Suministro de Energía Eléctrica entre la Sociedad Honduran Green Power Corporation, S.A. de C.V., y la Empresa Nacional de Energía Eléctrica con Recursos Naturales. Decreto No. 11-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130420-33104/download"
@@ -21,7 +21,7 @@ huella: "42a5b9ebe9531b2b"
 | Tipo de acto | Decreto |
 | Número | 24-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20)\|La Gaceta 33104]] del 2013-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33104 (2013-04-20) - Suspensión de concesiones mineras +3\|La Gaceta 33104]] del 2013-04-20 |
 | Páginas | A. 1 - 36 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO24-2013 Decreta: Aprobar el Contrato No. 54-2012 relativo al “Suministro de Energía Eléctrica entre la Sociedad Honduran Green Power Corporation, S.A. de C.V., y la Empresa Nacional de Energía Eléctrica con Recursos Naturales. Decreto No. 11-2013. |
 

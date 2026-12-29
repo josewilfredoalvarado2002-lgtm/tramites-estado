@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 685"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 34023
 gaceta_fecha: "2016-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03)|La Gaceta 34023]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03) - Reforma Decreto PCM-36-2014 +6|La Gaceta 34023]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 685."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160503-34023/download"
@@ -21,7 +21,7 @@ huella: "4b8c18c1baa05f3e"
 | Tipo de acto | Acuerdo |
 | Número | 685 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03)\|La Gaceta 34023]] del 2016-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34023 (2016-05-03) - Reforma Decreto PCM-36-2014 +6\|La Gaceta 34023]] del 2016-05-03 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 685. |
 

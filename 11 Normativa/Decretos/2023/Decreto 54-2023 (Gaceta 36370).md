@@ -6,7 +6,7 @@ titulo: "DECRETO No. 54-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36370
 gaceta_fecha: "2023-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36370 (2023-10-30)|La Gaceta 36370]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36370 (2023-10-30) - Ley de Transacciones de Carbono Forestal +2|La Gaceta 36370]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto No. 54-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231030-36370/download"
@@ -21,7 +21,7 @@ huella: "104549893d8df414"
 | Tipo de acto | Decreto |
 | Número | 54-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36370 (2023-10-30)\|La Gaceta 36370]] del 2023-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36370 (2023-10-30) - Ley de Transacciones de Carbono Forestal +2\|La Gaceta 36370]] del 2023-10-30 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 54-2023 |
 

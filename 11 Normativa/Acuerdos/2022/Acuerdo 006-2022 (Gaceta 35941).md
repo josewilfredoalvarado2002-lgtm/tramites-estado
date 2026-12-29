@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 006-2022"
 emisor: "Instituto Nacional de Conservación Forestal ICF"
 gaceta_numero: 35941
 gaceta_fecha: "2022-06-04"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35941 (2022-06-04)|La Gaceta 35941]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35941 (2022-06-04) - Plan de Manejo, Refugio Bahía de Tela +6|La Gaceta 35941]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 006-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220604-35941/download"
@@ -21,7 +21,7 @@ huella: "61e489f14dc02f38"
 | Tipo de acto | Acuerdo |
 | Número | 006-2022 |
 | Emisor | Instituto Nacional de Conservación Forestal ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35941 (2022-06-04)\|La Gaceta 35941]] del 2022-06-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35941 (2022-06-04) - Plan de Manejo, Refugio Bahía de Tela +6\|La Gaceta 35941]] del 2022-06-04 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 006-2022 |
 

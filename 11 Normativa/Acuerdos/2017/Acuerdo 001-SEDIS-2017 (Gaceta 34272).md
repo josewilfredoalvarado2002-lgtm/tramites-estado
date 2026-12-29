@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 001-SEDIS-2017"
 emisor: "Secretaría de Desarrollo e Inclusión Social"
 gaceta_numero: 34272
 gaceta_fecha: "2017-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22)|La Gaceta 34272]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22) - Reglamento de Antecedentes Policiales +3|La Gaceta 34272]]"
 paginas: "A. 32 - 33"
 sumario: "Acuerdo Ejecutivo número 001-SEDIS-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170222-34272/download"
@@ -21,7 +21,7 @@ huella: "30b19502f08c8bc2"
 | Tipo de acto | Acuerdo |
 | Número | 001-SEDIS-2017 |
 | Emisor | Secretaría de Desarrollo e Inclusión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22)\|La Gaceta 34272]] del 2017-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34272 (2017-02-22) - Reglamento de Antecedentes Policiales +3\|La Gaceta 34272]] del 2017-02-22 |
 | Páginas | A. 32 - 33 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 001-SEDIS-2017 |
 

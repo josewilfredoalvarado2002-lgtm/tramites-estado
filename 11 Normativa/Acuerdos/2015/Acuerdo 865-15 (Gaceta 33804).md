@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 865-15"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33804
 gaceta_fecha: "2015-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33804 (2015-08-10)|La Gaceta 33804]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33804 (2015-08-10) - Redes suríperas para captura de camarón|La Gaceta 33804]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 865-15."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150810-33804/download"
@@ -21,7 +21,7 @@ huella: "4cadec1d81d315d1"
 | Tipo de acto | Acuerdo |
 | Número | 865-15 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33804 (2015-08-10)\|La Gaceta 33804]] del 2015-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33804 (2015-08-10) - Redes suríperas para captura de camarón\|La Gaceta 33804]] del 2015-08-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 865-15. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1166-A-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33178
 gaceta_fecha: "2013-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33178 (2013-07-17)|La Gaceta 33178]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33178 (2013-07-17) - Secretario General por ley +3|La Gaceta 33178]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 1156-A-2013, 1166-A-2013, 1436-2013,1445-A-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130717-33178/download"
@@ -21,7 +21,7 @@ huella: "a345d640c272af7d"
 | Tipo de acto | Acuerdo |
 | Número | 1166-A-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33178 (2013-07-17)\|La Gaceta 33178]] del 2013-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33178 (2013-07-17) - Secretario General por ley +3\|La Gaceta 33178]] del 2013-07-17 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1156-A-2013, 1166-A-2013, 1436-2013,1445-A-2013. |
 

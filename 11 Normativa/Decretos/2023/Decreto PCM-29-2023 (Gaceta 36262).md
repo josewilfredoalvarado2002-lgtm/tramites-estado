@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 29-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36262
 gaceta_fecha: "2023-06-23"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36262 (2023-06-23)|La Gaceta 36262]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36262 (2023-06-23) - Reglamento Inscripción Partidos Políticos +1|La Gaceta 36262]]"
 paginas: "A. 8 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230623-36262/download"
@@ -21,7 +21,7 @@ huella: "8bcec909337536cb"
 | Tipo de acto | Decreto |
 | Número | PCM-29-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36262 (2023-06-23)\|La Gaceta 36262]] del 2023-06-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36262 (2023-06-23) - Reglamento Inscripción Partidos Políticos +1\|La Gaceta 36262]] del 2023-06-23 |
 | Páginas | A. 8 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 003-2012"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 32774
 gaceta_fecha: "2012-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16)|La Gaceta 32774]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16) - Bono compensatorio al transporte +15|La Gaceta 32774]]"
 paginas: "A. 10 - 20"
 sumario: "Acuerdo No. 003-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120316-32774/download"
@@ -21,7 +21,7 @@ huella: "ef1ed1eae1477993"
 | Tipo de acto | Acuerdo |
 | Número | 003-2012 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16)\|La Gaceta 32774]] del 2012-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32774 (2012-03-16) - Bono compensatorio al transporte +15\|La Gaceta 32774]] del 2012-03-16 |
 | Páginas | A. 10 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 003-2012. |
 

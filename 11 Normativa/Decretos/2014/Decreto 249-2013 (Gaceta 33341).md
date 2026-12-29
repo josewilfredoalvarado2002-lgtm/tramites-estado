@@ -6,7 +6,7 @@ titulo: "DECRETO No. 249-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33341
 gaceta_fecha: "2014-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33341 (2014-01-29)|La Gaceta 33341]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33341 (2014-01-29) - Reforma Reglamento del Poder Ejecutivo +1|La Gaceta 33341]]"
 paginas: "A. 1 - 15"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140129-33341/download"
@@ -21,7 +21,7 @@ huella: "57a00426ffb70d3c"
 | Tipo de acto | Decreto |
 | Número | 249-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33341 (2014-01-29)\|La Gaceta 33341]] del 2014-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33341 (2014-01-29) - Reforma Reglamento del Poder Ejecutivo +1\|La Gaceta 33341]] del 2014-01-29 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

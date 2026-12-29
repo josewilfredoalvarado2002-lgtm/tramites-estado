@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 463-2025"
 emisor: "Municipalidad de Danlí"
 gaceta_numero: 37036
 gaceta_fecha: "2026-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37036 (2026-01-06)|La Gaceta 37036]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37036 (2026-01-06) - Derogación Acuerdo 098-2020 +1|La Gaceta 37036]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 463-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260106-37036/download"
@@ -21,7 +21,7 @@ huella: "44e05c7933c4346e"
 | Tipo de acto | Acuerdo |
 | Número | 463-2025 |
 | Emisor | Municipalidad de Danlí |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37036 (2026-01-06)\|La Gaceta 37036]] del 2026-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37036 (2026-01-06) - Derogación Acuerdo 098-2020 +1\|La Gaceta 37036]] del 2026-01-06 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 463-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 173-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32975
 gaceta_fecha: "2012-11-15"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32975 (2012-11-15)|La Gaceta 32975]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32975 (2012-11-15) - Contrato de arrendamiento para Defensa|La Gaceta 32975]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 173-2012. Decreta: Aprobar en todas y cada una de sus partes el “CONTRATO DE ARRENDAMIENTO CON OPCIÓN A COMPRA”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121115-32975/download"
@@ -21,7 +21,7 @@ huella: "7686a3c7f2aec74e"
 | Tipo de acto | Decreto |
 | Número | 173-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32975 (2012-11-15)\|La Gaceta 32975]] del 2012-11-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32975 (2012-11-15) - Contrato de arrendamiento para Defensa\|La Gaceta 32975]] del 2012-11-15 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 173-2012. Decreta: Aprobar en todas y cada una de sus partes el “CONTRATO DE ARRENDAMIENTO CON OPCIÓN A COMPRA”. |
 

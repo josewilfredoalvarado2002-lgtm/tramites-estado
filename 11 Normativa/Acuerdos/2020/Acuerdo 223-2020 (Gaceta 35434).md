@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 223-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35434
 gaceta_fecha: "2020-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35434 (2020-11-19)|La Gaceta 35434]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35434 (2020-11-19) - Precios máximos de la canasta básica +5|La Gaceta 35434]]"
 paginas: "A. 9 - 11"
 sumario: "Acuerdo Ministerial No. 218-2020, 221-2020, 222-2020, 223-2020, 224-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201119-35434/download"
@@ -21,7 +21,7 @@ huella: "2b25c669a6e4e0e2"
 | Tipo de acto | Acuerdo |
 | Número | 223-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35434 (2020-11-19)\|La Gaceta 35434]] del 2020-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35434 (2020-11-19) - Precios máximos de la canasta básica +5\|La Gaceta 35434]] del 2020-11-19 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 218-2020, 221-2020, 222-2020, 223-2020, 224-2020 |
 

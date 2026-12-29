@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "INSTITUTO DE LA PROPIEDAD"
 gaceta_numero: 34970
 gaceta_fecha: "2019-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34970 (2019-06-14)|La Gaceta 34970]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34970 (2019-06-14) - Compra de maíz y sorgo +8|La Gaceta 34970]]"
 paginas: "A. 18 - 24"
 sumario: "Certificación del Acuerdo No.CD-IP-008-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190614-34970/download"
@@ -21,7 +21,7 @@ huella: "b6bbd965ffa10993"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO DE LA PROPIEDAD |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34970 (2019-06-14)\|La Gaceta 34970]] del 2019-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34970 (2019-06-14) - Compra de maíz y sorgo +8\|La Gaceta 34970]] del 2019-06-14 |
 | Páginas | A. 18 - 24 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo No.CD-IP-008-2019 |
 

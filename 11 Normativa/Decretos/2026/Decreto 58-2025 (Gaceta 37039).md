@@ -6,7 +6,7 @@ titulo: "DECRETO No. 58-2025"
 emisor: "Poder Legislativo"
 gaceta_numero: 37039
 gaceta_fecha: "2026-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37039 (2026-01-09)|La Gaceta 37039]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37039 (2026-01-09) - Escrutinio general de actas por el CNE +1|La Gaceta 37039]]"
 paginas: "A. 9 - 12"
 sumario: "Decreto No. 58-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260109-37039/download"
@@ -21,7 +21,7 @@ huella: "7f8781a18f307b4d"
 | Tipo de acto | Decreto |
 | Número | 58-2025 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37039 (2026-01-09)\|La Gaceta 37039]] del 2026-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37039 (2026-01-09) - Escrutinio general de actas por el CNE +1\|La Gaceta 37039]] del 2026-01-09 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 58-2025 |
 

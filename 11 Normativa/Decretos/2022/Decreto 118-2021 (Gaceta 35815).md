@@ -6,7 +6,7 @@ titulo: "DECRETO No. 118-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35815
 gaceta_fecha: "2022-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35815 (2022-01-06)|La Gaceta 35815]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35815 (2022-01-06) - Reforma Ley del INJUPEMP +5|La Gaceta 35815]]"
 paginas: "A. 4 - 5"
 sumario: "Decretos Nos. 115-2021, 118-2021, 122-2021, 125-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220106-35815/download"
@@ -21,7 +21,7 @@ huella: "71b50d92f2c756c7"
 | Tipo de acto | Decreto |
 | Número | 118-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35815 (2022-01-06)\|La Gaceta 35815]] del 2022-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35815 (2022-01-06) - Reforma Ley del INJUPEMP +5\|La Gaceta 35815]] del 2022-01-06 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Decretos Nos. 115-2021, 118-2021, 122-2021, 125-2021 |
 

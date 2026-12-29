@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 480-2023"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36429
 gaceta_fecha: "2024-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36429 (2024-01-09)|La Gaceta 36429]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36429 (2024-01-09) - Financiamiento del Banco Mundial +4|La Gaceta 36429]]"
 paginas: "A. 7 - 10"
 sumario: "Acuerdos Ejecutivos Números 462-2023, 463-2023, 480-2023, 481-2023, 482-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240109-36429/download"
@@ -21,7 +21,7 @@ huella: "cebe8f5e4dd19e36"
 | Tipo de acto | Acuerdo |
 | Número | 480-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36429 (2024-01-09)\|La Gaceta 36429]] del 2024-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36429 (2024-01-09) - Financiamiento del Banco Mundial +4\|La Gaceta 36429]] del 2024-01-09 |
 | Páginas | A. 7 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números 462-2023, 463-2023, 480-2023, 481-2023, 482-2023 |
 

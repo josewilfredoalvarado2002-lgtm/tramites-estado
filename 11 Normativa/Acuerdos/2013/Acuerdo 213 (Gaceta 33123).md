@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 213"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33123
 gaceta_fecha: "2013-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33123 (2013-05-14)|La Gaceta 33123]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33123 (2013-05-14) - Comisionados para revisar recurso humano +3|La Gaceta 33123]]"
 paginas: "A. 6 - 17"
 sumario: "Acuerdo Ministerial No. 213. Acuerdo Ejecutivo No. 225-2013 yAcuerdo No. 228-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130514-33123/download"
@@ -21,7 +21,7 @@ huella: "f41bf6918945979c"
 | Tipo de acto | Acuerdo |
 | Número | 213 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33123 (2013-05-14)\|La Gaceta 33123]] del 2013-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33123 (2013-05-14) - Comisionados para revisar recurso humano +3\|La Gaceta 33123]] del 2013-05-14 |
 | Páginas | A. 6 - 17 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 213. Acuerdo Ejecutivo No. 225-2013 yAcuerdo No. 228-2013. |
 

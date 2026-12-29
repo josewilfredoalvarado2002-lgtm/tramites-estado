@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1-2015."
 emisor: "Instituto Nacional Penitenciario"
 gaceta_numero: 33920
 gaceta_fecha: "2015-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33920 (2015-12-29)|La Gaceta 33920]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33920 (2015-12-29) - Reglamento de la Carrera Penitenciaria +2|La Gaceta 33920]]"
 paginas: "A. 1 - 44"
 sumario: "Acuerdo No. 1-2015 y 2-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151229-33920/download"
@@ -21,7 +21,7 @@ huella: "43e66df5baf27e82"
 | Tipo de acto | Acuerdo |
 | Número | 1-2015 |
 | Emisor | Instituto Nacional Penitenciario |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33920 (2015-12-29)\|La Gaceta 33920]] del 2015-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33920 (2015-12-29) - Reglamento de la Carrera Penitenciaria +2\|La Gaceta 33920]] del 2015-12-29 |
 | Páginas | A. 1 - 44 |
 | Según el sumario de La Gaceta | Acuerdo No. 1-2015 y 2-2015. |
 

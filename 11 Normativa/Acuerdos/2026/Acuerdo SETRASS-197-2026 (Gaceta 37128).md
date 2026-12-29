@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SETRASS-197-2026"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 37128
 gaceta_fecha: "2026-04-28"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37128 (2026-04-28)|La Gaceta 37128]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37128 (2026-04-28) - Estructura de Inspección de Trabajo +3|La Gaceta 37128]]"
 paginas: "A. 5 - 13"
 sumario: "Acuerdo Ejecutivo No. 199-2026 Acuerdos Nos. SETRASS-197-2026, SETRASS-201-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260428-37128/download"
@@ -21,7 +21,7 @@ huella: "486af94a3ca6a97a"
 | Tipo de acto | Acuerdo |
 | Número | SETRASS-197-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37128 (2026-04-28)\|La Gaceta 37128]] del 2026-04-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37128 (2026-04-28) - Estructura de Inspección de Trabajo +3\|La Gaceta 37128]] del 2026-04-28 |
 | Páginas | A. 5 - 13 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 199-2026 Acuerdos Nos. SETRASS-197-2026, SETRASS-201-2026 |
 

@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34747
 gaceta_fecha: "2018-09-18"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34747 (2018-09-18)|La Gaceta 34747]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34747 (2018-09-18) - Norma de Supervisión de Cooperativas +2|La Gaceta 34747]]"
 paginas: "A. 1 - 30"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180918-34747/download"
@@ -21,7 +21,7 @@ huella: "e7a37d2802cb0524"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34747 (2018-09-18)\|La Gaceta 34747]] del 2018-09-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34747 (2018-09-18) - Norma de Supervisión de Cooperativas +2\|La Gaceta 34747]] del 2018-09-18 |
 | Páginas | A. 1 - 30 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

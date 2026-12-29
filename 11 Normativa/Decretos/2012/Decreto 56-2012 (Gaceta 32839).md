@@ -6,7 +6,7 @@ titulo: "DECRETO No. 56-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32839
 gaceta_fecha: "2012-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32839 (2012-06-06)|La Gaceta 32839]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32839 (2012-06-06) - Contrato de enlace de datos de la DEI +1|La Gaceta 32839]]"
 paginas: "A. 1 - 11"
 sumario: "Decreto No. 56-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120606-32839/download"
@@ -21,7 +21,7 @@ huella: "44c4960ce9cba424"
 | Tipo de acto | Decreto |
 | Número | 56-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32839 (2012-06-06)\|La Gaceta 32839]] del 2012-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32839 (2012-06-06) - Contrato de enlace de datos de la DEI +1\|La Gaceta 32839]] del 2012-06-06 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Decreto No. 56-2012. |
 

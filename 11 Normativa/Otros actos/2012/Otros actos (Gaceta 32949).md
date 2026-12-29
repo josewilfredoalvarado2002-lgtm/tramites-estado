@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 32949
 gaceta_fecha: "2012-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32949 (2012-10-16)|La Gaceta 32949]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32949 (2012-10-16) - Reglamento Venta de Alimentos en Escuelas +1|La Gaceta 32949]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121016-32949/download"
@@ -21,7 +21,7 @@ huella: "42a1c4172477c9bb"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32949 (2012-10-16)\|La Gaceta 32949]] del 2012-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32949 (2012-10-16) - Reglamento Venta de Alimentos en Escuelas +1\|La Gaceta 32949]] del 2012-10-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

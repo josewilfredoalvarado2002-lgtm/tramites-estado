@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-37-2026"
 emisor: "Comisión Reguladora de Energía Eléctrica (CREE)"
 gaceta_numero: 37156
 gaceta_fecha: "2026-06-01"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37156 (2026-06-01)|La Gaceta 37156]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37156 (2026-06-01) - Regulación Aeronáutica RAC-19|La Gaceta 37156]]"
 paginas: "A. 1 - 168"
 sumario: "Acuerdo CREE-37-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260601-37156/download"
@@ -21,7 +21,7 @@ huella: "d4a0cd57ac984fac"
 | Tipo de acto | Acuerdo |
 | Número | CREE-37-2026 |
 | Emisor | Comisión Reguladora de Energía Eléctrica (CREE) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37156 (2026-06-01)\|La Gaceta 37156]] del 2026-06-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37156 (2026-06-01) - Regulación Aeronáutica RAC-19\|La Gaceta 37156]] del 2026-06-01 |
 | Páginas | A. 1 - 168 |
 | Según el sumario de La Gaceta | Acuerdo CREE-37-2026 |
 

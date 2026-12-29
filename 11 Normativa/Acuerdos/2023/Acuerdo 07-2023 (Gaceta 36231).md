@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 07/2023"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 36231
 gaceta_fecha: "2023-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36231 (2023-05-18)|La Gaceta 36231]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36231 (2023-05-18) - Suspensión del truncamiento de cheques|La Gaceta 36231]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 07/2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230518-36231/download"
@@ -21,7 +21,7 @@ huella: "d04029e4b668bed4"
 | Tipo de acto | Acuerdo |
 | Número | 07/2023 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36231 (2023-05-18)\|La Gaceta 36231]] del 2023-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36231 (2023-05-18) - Suspensión del truncamiento de cheques\|La Gaceta 36231]] del 2023-05-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 07/2023 |
 

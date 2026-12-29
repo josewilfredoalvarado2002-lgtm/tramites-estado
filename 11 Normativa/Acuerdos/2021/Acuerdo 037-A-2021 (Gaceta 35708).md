@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 037-A-2021"
 emisor: "Presidencia de la República"
 gaceta_numero: 35708
 gaceta_fecha: "2021-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35708 (2021-09-04)|La Gaceta 35708]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35708 (2021-09-04) - Escritura pública del Estado +1|La Gaceta 35708]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo Ejecutivo número 037-A-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210904-35708/download"
@@ -21,7 +21,7 @@ huella: "fc231e42d44dbad4"
 | Tipo de acto | Acuerdo |
 | Número | 037-A-2021 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35708 (2021-09-04)\|La Gaceta 35708]] del 2021-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35708 (2021-09-04) - Escritura pública del Estado +1\|La Gaceta 35708]] del 2021-09-04 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 037-A-2021 |
 

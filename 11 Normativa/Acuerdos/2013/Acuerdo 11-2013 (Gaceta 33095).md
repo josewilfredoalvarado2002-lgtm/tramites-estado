@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 11-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33095
 gaceta_fecha: "2013-04-10"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33095 (2013-04-10)|La Gaceta 33095]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33095 (2013-04-10) - Venta de inmueble donado +2|La Gaceta 33095]]"
 paginas: "A. 8"
 sumario: "Acuerdo Ejecutivo No. 11-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130410-33095/download"
@@ -21,7 +21,7 @@ huella: "26c2e2642f78b63a"
 | Tipo de acto | Acuerdo |
 | Número | 11-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33095 (2013-04-10)\|La Gaceta 33095]] del 2013-04-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33095 (2013-04-10) - Venta de inmueble donado +2\|La Gaceta 33095]] del 2013-04-10 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 11-2013. |
 

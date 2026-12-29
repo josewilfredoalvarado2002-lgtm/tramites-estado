@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 32727
 gaceta_fecha: "2012-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32727 (2012-01-21)|La Gaceta 32727]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32727 (2012-01-21) - Contrato carretera Tegucigalpa-Catacamas +2|La Gaceta 32727]]"
 paginas: "A. 9 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210121-32726/download"
@@ -21,7 +21,7 @@ huella: "0f0348fec26404ac"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32727 (2012-01-21)\|La Gaceta 32727]] del 2012-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32727 (2012-01-21) - Contrato carretera Tegucigalpa-Catacamas +2\|La Gaceta 32727]] del 2012-01-21 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

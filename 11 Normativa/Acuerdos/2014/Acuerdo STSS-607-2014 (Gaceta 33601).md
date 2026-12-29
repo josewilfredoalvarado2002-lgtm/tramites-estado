@@ -6,7 +6,7 @@ titulo: "ACUERDO STSS-607-2014"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 33601
 gaceta_fecha: "2014-12-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33601 (2014-12-08)|La Gaceta 33601]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33601 (2014-12-08) - Convenios sobre jornadas de trabajo|La Gaceta 33601]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141208-33601/download"
@@ -21,7 +21,7 @@ huella: "203bd644f8bb09fe"
 | Tipo de acto | Acuerdo |
 | Número | STSS-607-2014 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33601 (2014-12-08)\|La Gaceta 33601]] del 2014-12-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33601 (2014-12-08) - Convenios sobre jornadas de trabajo\|La Gaceta 33601]] del 2014-12-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

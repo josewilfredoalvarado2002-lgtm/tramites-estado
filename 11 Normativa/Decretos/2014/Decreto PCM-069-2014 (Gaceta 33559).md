@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-069-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33559
 gaceta_fecha: "2014-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33559 (2014-10-18)|La Gaceta 33559]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33559 (2014-10-18) - Subsecretaría de Asuntos Interinstitucionales|La Gaceta 33559]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-069-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141018-33559/download"
@@ -21,7 +21,7 @@ huella: "582ee0f466edc084"
 | Tipo de acto | Decreto |
 | Número | PCM-069-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33559 (2014-10-18)\|La Gaceta 33559]] del 2014-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33559 (2014-10-18) - Subsecretaría de Asuntos Interinstitucionales\|La Gaceta 33559]] del 2014-10-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-069-2014. |
 

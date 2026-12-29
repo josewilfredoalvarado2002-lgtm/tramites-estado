@@ -6,7 +6,7 @@ titulo: "DECRETO No. 87-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34167
 gaceta_fecha: "2016-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34167 (2016-10-22)|La Gaceta 34167]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34167 (2016-10-22) - Supervisión Teupasenti-Las Crucitas +3|La Gaceta 34167]]"
 paginas: "A. 1 - 17"
 sumario: "Decretos No. 87-2016 y 116-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161022-34167/download"
@@ -21,7 +21,7 @@ huella: "abd1c7d905ddfe81"
 | Tipo de acto | Decreto |
 | Número | 87-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34167 (2016-10-22)\|La Gaceta 34167]] del 2016-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34167 (2016-10-22) - Supervisión Teupasenti-Las Crucitas +3\|La Gaceta 34167]] del 2016-10-22 |
 | Páginas | A. 1 - 17 |
 | Según el sumario de La Gaceta | Decretos No. 87-2016 y 116-2015. |
 

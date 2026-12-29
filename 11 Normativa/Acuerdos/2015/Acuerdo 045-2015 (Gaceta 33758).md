@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 045-2015"
 emisor: "Instituto Hondureño de Turismo"
 gaceta_numero: 33758
 gaceta_fecha: "2015-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33758 (2015-06-17)|La Gaceta 33758]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33758 (2015-06-17) - Etiquetado de cilindros de GLP +2|La Gaceta 33758]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 045-2015, 046-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150617-33758/download"
@@ -21,7 +21,7 @@ huella: "54ee79e5eef04ad9"
 | Tipo de acto | Acuerdo |
 | Número | 045-2015 |
 | Emisor | Instituto Hondureño de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33758 (2015-06-17)\|La Gaceta 33758]] del 2015-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33758 (2015-06-17) - Etiquetado de cilindros de GLP +2\|La Gaceta 33758]] del 2015-06-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 045-2015, 046-2015. |
 

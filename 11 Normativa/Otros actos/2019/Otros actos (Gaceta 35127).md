@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35127
 gaceta_fecha: "2019-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35127 (2019-12-18)|La Gaceta 35127]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35127 (2019-12-18) - Traslado presupuestario 2019 +3|La Gaceta 35127]]"
 paginas: "A. 1 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191218-35127/download"
@@ -21,7 +21,7 @@ huella: "58c315435e7e702e"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35127 (2019-12-18)\|La Gaceta 35127]] del 2019-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35127 (2019-12-18) - Traslado presupuestario 2019 +3\|La Gaceta 35127]] del 2019-12-18 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

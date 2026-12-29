@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 023-2015"
 emisor: "Instituto de Conservación Forestal"
 gaceta_numero: 33861
 gaceta_fecha: "2015-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33861 (2015-10-19)|La Gaceta 33861]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33861 (2015-10-19) - Delegaciones (3)|La Gaceta 33861]]"
 paginas: "A. 13"
 sumario: "Decreto Ejecutivo Número PCM-052-2015. A.1-12; INSTITUTO DE CONSERVACIÓN FORESTAL: Acuerdo Número 023-2015.SECRETARÍA DE SEGURIDAD: Acuerdo Número 0947-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151019-33861/download"
@@ -21,7 +21,7 @@ huella: "31507f24bb346940"
 | Tipo de acto | Acuerdo |
 | Número | 023-2015 |
 | Emisor | Instituto de Conservación Forestal |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33861 (2015-10-19)\|La Gaceta 33861]] del 2015-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33861 (2015-10-19) - Delegaciones (3)\|La Gaceta 33861]] del 2015-10-19 |
 | Páginas | A. 13 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-052-2015. A.1-12; INSTITUTO DE CONSERVACIÓN FORESTAL: Acuerdo Número 023-2015.SECRETARÍA DE SEGURIDAD: Acuerdo Número 0947-2015 |
 

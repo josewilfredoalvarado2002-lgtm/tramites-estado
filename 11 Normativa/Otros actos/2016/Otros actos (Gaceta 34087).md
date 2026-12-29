@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo No. 006-2016; Acuerdo
 emisor: "SECRETARÍA DE SEGURIDAD"
 gaceta_numero: 34087
 gaceta_fecha: "2016-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34087 (2016-07-16)|La Gaceta 34087]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34087 (2016-07-16) - Compraventa de inmueble por el Estado|La Gaceta 34087]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 006-2016; Acuerdo No. 934-16"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160716-34087/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE SEGURIDAD |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34087 (2016-07-16)\|La Gaceta 34087]] del 2016-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34087 (2016-07-16) - Compraventa de inmueble por el Estado\|La Gaceta 34087]] del 2016-07-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 006-2016; Acuerdo No. 934-16 |
 

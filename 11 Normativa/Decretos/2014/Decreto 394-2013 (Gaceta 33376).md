@@ -6,7 +6,7 @@ titulo: "DECRETO No. 394-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33376
 gaceta_fecha: "2014-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33376 (2014-03-11)|La Gaceta 33376]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33376 (2014-03-11) - Convenio de Crédito con UniCredit Bank +3|La Gaceta 33376]]"
 paginas: "A. 1 - 10"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140311-33376/download"
@@ -21,7 +21,7 @@ huella: "396197d94ea3e699"
 | Tipo de acto | Decreto |
 | Número | 394-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33376 (2014-03-11)\|La Gaceta 33376]] del 2014-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33376 (2014-03-11) - Convenio de Crédito con UniCredit Bank +3\|La Gaceta 33376]] del 2014-03-11 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 257-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35295
 gaceta_fecha: "2020-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35295 (2020-06-26)|La Gaceta 35295]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35295 (2020-06-26) - Reglamento Estructura Orgánica UTEP-APP +2|La Gaceta 35295]]"
 paginas: "A. 8 - 14"
 sumario: "Acuerdos números 257-2020, 258-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200626-35295/download"
@@ -21,7 +21,7 @@ huella: "a009e47c62d8c84f"
 | Tipo de acto | Acuerdo |
 | Número | 257-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35295 (2020-06-26)\|La Gaceta 35295]] del 2020-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35295 (2020-06-26) - Reglamento Estructura Orgánica UTEP-APP +2\|La Gaceta 35295]] del 2020-06-26 |
 | Páginas | A. 8 - 14 |
 | Según el sumario de La Gaceta | Acuerdos números 257-2020, 258-2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1965-SE-14"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33592
 gaceta_fecha: "2014-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33592 (2014-11-27)|La Gaceta 33592]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33592 (2014-11-27) - Financiamiento con Credit Suisse +5|La Gaceta 33592]]"
 paginas: "A. 6 - 9"
 sumario: "Acuerdo No. 1965-SE-14."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141127-33592/download"
@@ -21,7 +21,7 @@ huella: "bf57447a55c6a8b2"
 | Tipo de acto | Acuerdo |
 | Número | 1965-SE-14 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33592 (2014-11-27)\|La Gaceta 33592]] del 2014-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33592 (2014-11-27) - Financiamiento con Credit Suisse +5\|La Gaceta 33592]] del 2014-11-27 |
 | Páginas | A. 6 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 1965-SE-14. |
 

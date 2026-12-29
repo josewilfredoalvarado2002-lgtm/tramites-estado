@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 016-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36142
 gaceta_fecha: "2023-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36142 (2023-01-30)|La Gaceta 36142]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36142 (2023-01-30) - Resolución COMIECO 468-2022 +4|La Gaceta 36142]]"
 paginas: "A. 10 - 12"
 sumario: "Decreto Ejecutivo Número 01-2023; SECRETARIA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 012-2023, 013-2023, 014-2023, 016-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230130-36142/download"
@@ -21,7 +21,7 @@ huella: "b9fe4fc8a9797024"
 | Tipo de acto | Acuerdo |
 | Número | 016-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36142 (2023-01-30)\|La Gaceta 36142]] del 2023-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36142 (2023-01-30) - Resolución COMIECO 468-2022 +4\|La Gaceta 36142]] del 2023-01-30 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número 01-2023; SECRETARIA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 012-2023, 013-2023, 014-2023, 016-2023 |
 

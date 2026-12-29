@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 21-2016."
 emisor: "No consta en la fuente"
 gaceta_numero: 34270
 gaceta_fecha: "2017-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34270 (2017-02-19)|La Gaceta 34270]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34270 (2017-02-19) - Bajas deshonrosas en Bomberos +2|La Gaceta 34270]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170219-34270/download"
@@ -21,7 +21,7 @@ huella: "c4571da04e88b527"
 | Tipo de acto | Acuerdo |
 | Número | 21-2016 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34270 (2017-02-19)\|La Gaceta 34270]] del 2017-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34270 (2017-02-19) - Bajas deshonrosas en Bomberos +2\|La Gaceta 34270]] del 2017-02-19 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

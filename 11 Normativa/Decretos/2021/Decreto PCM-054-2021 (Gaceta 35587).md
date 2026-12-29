@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-054-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35587
 gaceta_fecha: "2021-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35587 (2021-04-30)|La Gaceta 35587]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35587 (2021-04-30) - Reforma Presupuesto General 2021 +3|La Gaceta 35587]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto Ejecutivo número PCM-054-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210430-35587/download"
@@ -21,7 +21,7 @@ huella: "24c4bbd519c6e075"
 | Tipo de acto | Decreto |
 | Número | PCM-054-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35587 (2021-04-30)\|La Gaceta 35587]] del 2021-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35587 (2021-04-30) - Reforma Presupuesto General 2021 +3\|La Gaceta 35587]] del 2021-04-30 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-054-2021 |
 

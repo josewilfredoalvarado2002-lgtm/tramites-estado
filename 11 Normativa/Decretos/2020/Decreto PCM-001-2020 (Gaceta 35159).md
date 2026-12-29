@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-001-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35159
 gaceta_fecha: "2020-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35159 (2020-01-27)|La Gaceta 35159]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35159 (2020-01-27) - Reforma Decreto PCM-034-2019, SENPRENDE +1|La Gaceta 35159]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-001-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200127-35159/download"
@@ -21,7 +21,7 @@ huella: "3f94fde9a65ca16d"
 | Tipo de acto | Decreto |
 | Número | PCM-001-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35159 (2020-01-27)\|La Gaceta 35159]] del 2020-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35159 (2020-01-27) - Reforma Decreto PCM-034-2019, SENPRENDE +1\|La Gaceta 35159]] del 2020-01-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-001-2020 |
 

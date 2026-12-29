@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-046-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35031
 gaceta_fecha: "2019-08-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35031 (2019-08-24)|La Gaceta 35031]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35031 (2019-08-24) - Medidas de Simplificación Administrativa +5|La Gaceta 35031]]"
 paginas: "A. 34 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190824-35031/download"
@@ -21,7 +21,7 @@ huella: "55ad8d3164569731"
 | Tipo de acto | Decreto |
 | Número | PCM-046-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35031 (2019-08-24)\|La Gaceta 35031]] del 2019-08-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35031 (2019-08-24) - Medidas de Simplificación Administrativa +5\|La Gaceta 35031]] del 2019-08-24 |
 | Páginas | A. 34 - 36 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

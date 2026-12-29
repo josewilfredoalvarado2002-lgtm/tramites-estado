@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 0596"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32861
 gaceta_fecha: "2012-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32861 (2012-07-02)|La Gaceta 32861]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32861 (2012-07-02) - Préstamo del BID +3|La Gaceta 32861]]"
 paginas: "A. 1"
 sumario: "Acuerdos Ejecutivos Nos.: 0596, 0605 y 0606.Acuerdo Ministerial No.0613-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120702-32861/download"
@@ -21,7 +21,7 @@ huella: "9fa97bcf1a55668f"
 | Tipo de acto | Acuerdo |
 | Número | 0596 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32861 (2012-07-02)\|La Gaceta 32861]] del 2012-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32861 (2012-07-02) - Préstamo del BID +3\|La Gaceta 32861]] del 2012-07-02 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 0596, 0605 y 0606.Acuerdo Ministerial No.0613-2012 |
 

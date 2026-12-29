@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo CREE-099; SECRETARÍA DE ESTADO
 emisor: "COMISIÓN REGULADORA DE ENERGÍA ELECTRICA CREE"
 gaceta_numero: 35463
 gaceta_fecha: "2020-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35463 (2020-12-18)|La Gaceta 35463]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35463 (2020-12-18) - Reforma Reglamento del Servicio Eléctrico|La Gaceta 35463]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo CREE-099; SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍAFE DE ERRATA"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201218-35463/download"
@@ -21,7 +21,7 @@ huella: "be9d43d632431c83"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMISIÓN REGULADORA DE ENERGÍA ELECTRICA CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35463 (2020-12-18)\|La Gaceta 35463]] del 2020-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35463 (2020-12-18) - Reforma Reglamento del Servicio Eléctrico\|La Gaceta 35463]] del 2020-12-18 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo CREE-099; SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍAFE DE ERRATA |
 

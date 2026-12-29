@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 0058-SE-2014"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33371
 gaceta_fecha: "2014-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33371 (2014-03-05)|La Gaceta 33371]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33371 (2014-03-05) - Reglamento del Gobierno Estudiantil +2|La Gaceta 33371]]"
 paginas: "A. 7 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140305-33371/download"
@@ -21,7 +21,7 @@ huella: "cd251b405cc89989"
 | Tipo de acto | Acuerdo |
 | Número | 0058-SE-2014 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33371 (2014-03-05)\|La Gaceta 33371]] del 2014-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33371 (2014-03-05) - Reglamento del Gobierno Estudiantil +2\|La Gaceta 33371]] del 2014-03-05 |
 | Páginas | A. 7 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

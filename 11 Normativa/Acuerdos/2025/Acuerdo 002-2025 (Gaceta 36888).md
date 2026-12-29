@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D. SENASA 002-2025"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 36888
 gaceta_fecha: "2025-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36888 (2025-07-12)|La Gaceta 36888]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36888 (2025-07-12) - Reforma Reglamento de Tasas del SENASA +1|La Gaceta 36888]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo C.D. SENASA 002-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250712-36888/download"
@@ -21,7 +21,7 @@ huella: "dace5a5a66a29002"
 | Tipo de acto | Acuerdo |
 | Número | 002-2025 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36888 (2025-07-12)\|La Gaceta 36888]] del 2025-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36888 (2025-07-12) - Reforma Reglamento de Tasas del SENASA +1\|La Gaceta 36888]] del 2025-07-12 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo C.D. SENASA 002-2025 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33536
 gaceta_fecha: "2014-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33536 (2014-09-20)|La Gaceta 33536]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33536 (2014-09-20) - Personalidad agua Marías del Pacón|La Gaceta 33536]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140920-33536/download"
@@ -21,7 +21,7 @@ huella: "440169d53daf096f"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33536 (2014-09-20)\|La Gaceta 33536]] del 2014-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33536 (2014-09-20) - Personalidad agua Marías del Pacón\|La Gaceta 33536]] del 2014-09-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34450
 gaceta_fecha: "2017-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34450 (2017-09-23)|La Gaceta 34450]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34450 (2017-09-23) - Creación del INAMI +1|La Gaceta 34450]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170923-34450/download"
@@ -21,7 +21,7 @@ huella: "d49c5d480dc7076a"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34450 (2017-09-23)\|La Gaceta 34450]] del 2017-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34450 (2017-09-23) - Creación del INAMI +1\|La Gaceta 34450]] del 2017-09-23 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

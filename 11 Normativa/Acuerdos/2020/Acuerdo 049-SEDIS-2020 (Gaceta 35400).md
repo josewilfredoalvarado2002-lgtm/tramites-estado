@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 049-SEDIS-2020"
 emisor: "SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL"
 gaceta_numero: 35400
 gaceta_fecha: "2020-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35400 (2020-10-15)|La Gaceta 35400]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35400 (2020-10-15) - Requisitos de contingentes de importación +3|La Gaceta 35400]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ministerial No. 049-SEDIS-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 202-2020, 203-2020, 204-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201015-35400/download"
@@ -21,7 +21,7 @@ huella: "df23a96e72d27617"
 | Tipo de acto | Acuerdo |
 | Número | 049-SEDIS-2020 |
 | Emisor | SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35400 (2020-10-15)\|La Gaceta 35400]] del 2020-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35400 (2020-10-15) - Requisitos de contingentes de importación +3\|La Gaceta 35400]] del 2020-10-15 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 049-SEDIS-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 202-2020, 203-2020, 204-2020 |
 

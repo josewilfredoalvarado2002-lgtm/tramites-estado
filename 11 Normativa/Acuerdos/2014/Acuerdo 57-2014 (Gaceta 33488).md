@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 57-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33488
 gaceta_fecha: "2014-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33488 (2014-07-25)|La Gaceta 33488]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33488 (2014-07-25) - Compra de terreno en Río Amarillo +11|La Gaceta 33488]]"
 paginas: "A. 12"
 sumario: "Acuerdo Ejecutivo No. 008-2014; SECRETARÍA DE ESTADO EN LOS DESPACHOSDE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN.Acuerdos Nos.: 48-2014, 50-2014, 51-2014, 52-2014, 53-2014, 55-2014, 57-2014 y 58-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140725-33488/download"
@@ -21,7 +21,7 @@ huella: "f2a012886c71be46"
 | Tipo de acto | Acuerdo |
 | Número | 57-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33488 (2014-07-25)\|La Gaceta 33488]] del 2014-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33488 (2014-07-25) - Compra de terreno en Río Amarillo +11\|La Gaceta 33488]] del 2014-07-25 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 008-2014; SECRETARÍA DE ESTADO EN LOS DESPACHOSDE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN.Acuerdos Nos.: 48-2014, 50-2014, 51-2014, 52-2014, 53-2014, 55-2014, 57-2014 y 58-2014 |
 

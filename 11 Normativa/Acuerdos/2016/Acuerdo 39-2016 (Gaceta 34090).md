@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 39-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34090
 gaceta_fecha: "2016-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34090 (2016-07-20)|La Gaceta 34090]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34090 (2016-07-20) - Registro de Asociaciones Civiles +2|La Gaceta 34090]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 39-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160720-34090/download"
@@ -21,7 +21,7 @@ huella: "b22d86fd6e2b843d"
 | Tipo de acto | Acuerdo |
 | Número | 39-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34090 (2016-07-20)\|La Gaceta 34090]] del 2016-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34090 (2016-07-20) - Registro de Asociaciones Civiles +2\|La Gaceta 34090]] del 2016-07-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 39-2016 |
 

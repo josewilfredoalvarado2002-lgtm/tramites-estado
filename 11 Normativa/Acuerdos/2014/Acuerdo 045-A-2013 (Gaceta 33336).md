@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 045-A-2013"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 33336
 gaceta_fecha: "2014-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33336 (2014-01-23)|La Gaceta 33336]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33336 (2014-01-23) - Ley para Optimizar la Administración Pública +2|La Gaceta 33336]]"
 paginas: "A. 34 - 44"
 sumario: "Acuerdo No.: 045-A-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140123-33336/download"
@@ -21,7 +21,7 @@ huella: "d4276b48a9923c62"
 | Tipo de acto | Acuerdo |
 | Número | 045-A-2013 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33336 (2014-01-23)\|La Gaceta 33336]] del 2014-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33336 (2014-01-23) - Ley para Optimizar la Administración Pública +2\|La Gaceta 33336]] del 2014-01-23 |
 | Páginas | A. 34 - 44 |
 | Según el sumario de La Gaceta | Acuerdo No.: 045-A-2013. |
 

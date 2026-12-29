@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación del Acuerdo No. 006"
 emisor: "ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL"
 gaceta_numero: 35258
 gaceta_fecha: "2020-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35258 (2020-05-20)|La Gaceta 35258]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35258 (2020-05-20) - Reforma Plan de Arbitrios 2020|La Gaceta 35258]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación del Acuerdo No. 006"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200520-35258-2/download"
@@ -21,7 +21,7 @@ huella: "34c9d25a647d42af"
 | Tipo de acto | Certificación |
 | Número | 006 |
 | Emisor | ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35258 (2020-05-20)\|La Gaceta 35258]] del 2020-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35258 (2020-05-20) - Reforma Plan de Arbitrios 2020\|La Gaceta 35258]] del 2020-05-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo No. 006 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-007-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36793
 gaceta_fecha: "2025-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36793 (2025-03-18)|La Gaceta 36793]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36793 (2025-03-18) - Reforma Decreto PCM 40-2024 +2|La Gaceta 36793]]"
 paginas: "A. 7"
 sumario: "Acuerdo No. SAG-007-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250318-36793/download"
@@ -21,7 +21,7 @@ huella: "c56883a3aea2c958"
 | Tipo de acto | Acuerdo |
 | Número | SAG-007-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36793 (2025-03-18)\|La Gaceta 36793]] del 2025-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36793 (2025-03-18) - Reforma Decreto PCM 40-2024 +2\|La Gaceta 36793]] del 2025-03-18 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-007-2025 |
 

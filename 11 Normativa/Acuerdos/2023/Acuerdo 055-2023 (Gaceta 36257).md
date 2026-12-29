@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 055-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36257
 gaceta_fecha: "2023-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36257 (2023-06-17)|La Gaceta 36257]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36257 (2023-06-17) - Reconocimientos del Congreso Nacional +5|La Gaceta 36257]]"
 paginas: "A. 14 - 16"
 sumario: "Acuerdos Ministeriales Nos. 034-2023, 040-2023, 055-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230617-36257/download"
@@ -21,7 +21,7 @@ huella: "2d2aeee8a643c1d5"
 | Tipo de acto | Acuerdo |
 | Número | 055-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36257 (2023-06-17)\|La Gaceta 36257]] del 2023-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36257 (2023-06-17) - Reconocimientos del Congreso Nacional +5\|La Gaceta 36257]] del 2023-06-17 |
 | Páginas | A. 14 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 034-2023, 040-2023, 055-2023 |
 

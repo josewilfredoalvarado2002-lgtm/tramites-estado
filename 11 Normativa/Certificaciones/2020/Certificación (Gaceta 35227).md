@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35227
 gaceta_fecha: "2020-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35227 (2020-04-16)|La Gaceta 35227]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35227 (2020-04-16) - Personalidad agua Los Mangos, Choluteca|La Gaceta 35227]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200416-35227/download"
@@ -21,7 +21,7 @@ huella: "3affb739cd7cab5d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35227 (2020-04-16)\|La Gaceta 35227]] del 2020-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35227 (2020-04-16) - Personalidad agua Los Mangos, Choluteca\|La Gaceta 35227]] del 2020-04-16 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

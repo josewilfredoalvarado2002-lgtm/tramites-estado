@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. DE-MP-032-2015"
 emisor: "NSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE. ICF"
 gaceta_numero: 33916
 gaceta_fecha: "2015-12-23"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33916 (2015-12-23)|La Gaceta 33916]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33916 (2015-12-23) - Amnistía en deudas de energía eléctrica +2|La Gaceta 33916]]"
 paginas: "A. 3 - 7"
 sumario: "Resolución No. DE-MP-032-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151223-33916/download"
@@ -21,7 +21,7 @@ huella: "6f870a334386d973"
 | Tipo de acto | Resolución |
 | Número | DE-MP-032-2015 |
 | Emisor | NSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE. ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33916 (2015-12-23)\|La Gaceta 33916]] del 2015-12-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33916 (2015-12-23) - Amnistía en deudas de energía eléctrica +2\|La Gaceta 33916]] del 2015-12-23 |
 | Páginas | A. 3 - 7 |
 | Según el sumario de La Gaceta | Resolución No. DE-MP-032-2015. |
 

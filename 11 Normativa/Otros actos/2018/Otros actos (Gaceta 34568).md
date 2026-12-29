@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo 0166; Acuerdo Ejecutivo número
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34568
 gaceta_fecha: "2018-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34568 (2018-02-14)|La Gaceta 34568]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34568 (2018-02-14) - Bancos de materiales, COVIHONDURAS|La Gaceta 34568]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo 0166; Acuerdo Ejecutivo número 0049-SEP-2017; Acuerdo Ministerial No. 013-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180214-34568/download"
@@ -21,7 +21,7 @@ huella: "fa1d4911250fc150"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34568 (2018-02-14)\|La Gaceta 34568]] del 2018-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34568 (2018-02-14) - Bancos de materiales, COVIHONDURAS\|La Gaceta 34568]] del 2018-02-14 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo 0166; Acuerdo Ejecutivo número 0049-SEP-2017; Acuerdo Ministerial No. 013-2018 |
 

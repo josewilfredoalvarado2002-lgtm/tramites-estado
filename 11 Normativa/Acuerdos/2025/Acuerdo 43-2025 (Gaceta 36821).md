@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 43-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36821
 gaceta_fecha: "2025-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36821 (2025-04-24)|La Gaceta 36821]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36821 (2025-04-24) - Nombramiento, Instituto Memoria Histórica +4|La Gaceta 36821]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 162-2024, 43-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250424-36821/download"
@@ -21,7 +21,7 @@ huella: "b180cebf3c35e2f8"
 | Tipo de acto | Acuerdo |
 | Número | 43-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36821 (2025-04-24)\|La Gaceta 36821]] del 2025-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36821 (2025-04-24) - Nombramiento, Instituto Memoria Histórica +4\|La Gaceta 36821]] del 2025-04-24 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 162-2024, 43-2025 |
 

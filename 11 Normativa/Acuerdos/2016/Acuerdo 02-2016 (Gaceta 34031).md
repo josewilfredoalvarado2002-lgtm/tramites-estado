@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 02-2016"
 emisor: "Corte Suprema de Justicia"
 gaceta_numero: 34031
 gaceta_fecha: "2016-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34031 (2016-05-12)|La Gaceta 34031]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34031 (2016-05-12) - Política contra el Racismo +2|La Gaceta 34031]]"
 paginas: "A. 41 - 44"
 sumario: "Acuerdos Nos. 01-2016, 02-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160512-34031/download"
@@ -21,7 +21,7 @@ huella: "725212504fc599ff"
 | Tipo de acto | Acuerdo |
 | Número | 02-2016 |
 | Emisor | Corte Suprema de Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34031 (2016-05-12)\|La Gaceta 34031]] del 2016-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34031 (2016-05-12) - Política contra el Racismo +2\|La Gaceta 34031]] del 2016-05-12 |
 | Páginas | A. 41 - 44 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 01-2016, 02-2016 |
 

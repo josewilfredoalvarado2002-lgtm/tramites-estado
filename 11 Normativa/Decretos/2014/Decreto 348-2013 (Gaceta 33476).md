@@ -6,7 +6,7 @@ titulo: "DECRETO No. 348-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33476
 gaceta_fecha: "2014-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33476 (2014-07-11)|La Gaceta 33476]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33476 (2014-07-11) - Reforma Decreto 176-2013 +18|La Gaceta 33476]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdos Nos.: 77-2014, 78-2014, 79-2014, 81-2014, 81-A-2014, 82-2014, 82-A-2014, 113-2014,14-2014, 131-2014, 223-2014, 224-2014, 225-2014, 226-2014, 227-2014 y 228-2014.PODER EJECUTIVO: Decretos Ejecutivos Nos.: PCM-33-2014 y PCM 35-2014.PODER LEGISLATIVO: Decreto No. 348-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140711-33476/download"
@@ -21,7 +21,7 @@ huella: "44066e2cf01e96ed"
 | Tipo de acto | Decreto |
 | Número | 348-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33476 (2014-07-11)\|La Gaceta 33476]] del 2014-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33476 (2014-07-11) - Reforma Decreto 176-2013 +18\|La Gaceta 33476]] del 2014-07-11 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 77-2014, 78-2014, 79-2014, 81-2014, 81-A-2014, 82-2014, 82-A-2014, 113-2014,14-2014, 131-2014, 223-2014, 224-2014, 225-2014, 226-2014, 227-2014 y 228-2014.PODER EJECUTIVO: Decretos Ejecutivos Nos.: PCM-33-2014 y PCM 35-2014.PODER LEGISLATIVO: Decreto No. 348-2013 |
 

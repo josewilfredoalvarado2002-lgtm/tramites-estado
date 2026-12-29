@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 255"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33229
 gaceta_fecha: "2013-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33229 (2013-09-14)|La Gaceta 33229]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33229 (2013-09-14) - Reglamento de Becas de la SEFIN +1|La Gaceta 33229]]"
 paginas: "A. 4 - 8"
 sumario: "SECRETARÍA DE FINANZAS255 Acuerda: REGLAMENTO DE BECAS PARA EMPLEADOS Y FUNCIONARIOS DE LA SEFIN."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130914-33229/download"
@@ -21,7 +21,7 @@ huella: "e3c007d64da9ae1e"
 | Tipo de acto | Acuerdo |
 | Número | 255 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33229 (2013-09-14)\|La Gaceta 33229]] del 2013-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33229 (2013-09-14) - Reglamento de Becas de la SEFIN +1\|La Gaceta 33229]] del 2013-09-14 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | SECRETARÍA DE FINANZAS255 Acuerda: REGLAMENTO DE BECAS PARA EMPLEADOS Y FUNCIONARIOS DE LA SEFIN. |
 

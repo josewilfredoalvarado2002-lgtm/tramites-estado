@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreta: Ratificar el DECRETO No.237- 2
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 33086
 gaceta_fecha: "2013-03-27"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33086 (2013-03-27)|La Gaceta 33086]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33086 (2013-03-27) - Ratificación del Decreto 237-2012|La Gaceta 33086]]"
 paginas: "A. 1 - 8"
 sumario: "Decreta: Ratificar el DECRETO No.237- 2012 de fecha 23 de enero de 2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130327-33086/download"
@@ -21,7 +21,7 @@ huella: "deb33355b313843e"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33086 (2013-03-27)\|La Gaceta 33086]] del 2013-03-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33086 (2013-03-27) - Ratificación del Decreto 237-2012\|La Gaceta 33086]] del 2013-03-27 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreta: Ratificar el DECRETO No.237- 2012 de fecha 23 de enero de 2013. |
 

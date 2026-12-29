@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 035-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35358
 gaceta_fecha: "2020-08-31"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35358 (2020-08-31)|La Gaceta 35358]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35358 (2020-08-31) - Modelo de Gestión por Resultados +5|La Gaceta 35358]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo Ejecutivo número 035-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200831-35358/download"
@@ -21,7 +21,7 @@ huella: "a6d5b5a1f5229807"
 | Tipo de acto | Acuerdo |
 | Número | 035-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35358 (2020-08-31)\|La Gaceta 35358]] del 2020-08-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35358 (2020-08-31) - Modelo de Gestión por Resultados +5\|La Gaceta 35358]] del 2020-08-31 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 035-2020 |
 

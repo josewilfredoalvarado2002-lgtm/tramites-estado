@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32559
 gaceta_fecha: "2011-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32559 (2011-07-05)|La Gaceta 32559]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32559 (2011-07-05) - Licencias de distribuidor (3)|La Gaceta 32559]]"
 paginas: "A. 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110705-32559/download"
@@ -21,7 +21,7 @@ huella: "52cdbcd449b965ac"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32559 (2011-07-05)\|La Gaceta 32559]] del 2011-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32559 (2011-07-05) - Licencias de distribuidor (3)\|La Gaceta 32559]] del 2011-07-05 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

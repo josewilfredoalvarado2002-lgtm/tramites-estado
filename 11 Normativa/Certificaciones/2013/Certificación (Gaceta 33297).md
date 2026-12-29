@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33297
 gaceta_fecha: "2013-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33297 (2013-12-06)|La Gaceta 33297]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33297 (2013-12-06) - Personalidad Iglesia Casa de Dios Danlí|La Gaceta 33297]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131206-33297/download"
@@ -21,7 +21,7 @@ huella: "ab47399f23e3355d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33297 (2013-12-06)\|La Gaceta 33297]] del 2013-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33297 (2013-12-06) - Personalidad Iglesia Casa de Dios Danlí\|La Gaceta 33297]] del 2013-12-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación. |
 

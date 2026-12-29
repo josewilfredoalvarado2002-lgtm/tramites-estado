@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 008-2014"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 33480
 gaceta_fecha: "2014-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33480 (2014-07-16)|La Gaceta 33480]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33480 (2014-07-16) - Reglamento de Junta Nominadora +6|La Gaceta 33480]]"
 paginas: "A. 5 - 7"
 sumario: "Acuerdos Ejecutivos Nos.: 006-2014, 007-2014 y 008-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140716-33480/download"
@@ -21,7 +21,7 @@ huella: "6c2f4ed9512ed329"
 | Tipo de acto | Acuerdo |
 | Número | 008-2014 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33480 (2014-07-16)\|La Gaceta 33480]] del 2014-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33480 (2014-07-16) - Reglamento de Junta Nominadora +6\|La Gaceta 33480]] del 2014-07-16 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 006-2014, 007-2014 y 008-2014. |
 

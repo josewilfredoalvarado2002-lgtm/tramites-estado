@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34192
 gaceta_fecha: "2016-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34192 (2016-11-21)|La Gaceta 34192]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34192 (2016-11-21) - Habilitación de Transportistas Aduaneros +1|La Gaceta 34192]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161121-34192/download"
@@ -21,7 +21,7 @@ huella: "3f5c318315c082e1"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34192 (2016-11-21)\|La Gaceta 34192]] del 2016-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34192 (2016-11-21) - Habilitación de Transportistas Aduaneros +1\|La Gaceta 34192]] del 2016-11-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

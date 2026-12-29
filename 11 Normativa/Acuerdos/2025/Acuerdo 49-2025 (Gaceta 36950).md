@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. 49-2025"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 36950
 gaceta_fecha: "2025-09-24"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36950 (2025-09-24)|La Gaceta 36950]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36950 (2025-09-24) - Estructura de la Administración Aduanera +2|La Gaceta 36950]]"
 paginas: "A. 53 - 60"
 sumario: "Acuerdo de DeclaratoriaDE-DCHA-026-2025, DE-DCHA-028-2025,DE-DCHA-049-2025, DE-DCHA-051-2025,DE-DCHA-052-2025; CONSEJO NACIONAL ELECTORALCNE: Certificación, Acuerdo No. 49-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250924-36950/download"
@@ -21,7 +21,7 @@ huella: "4b2f67aee1835a9b"
 | Tipo de acto | Acuerdo |
 | Número | 49-2025 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36950 (2025-09-24)\|La Gaceta 36950]] del 2025-09-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36950 (2025-09-24) - Estructura de la Administración Aduanera +2\|La Gaceta 36950]] del 2025-09-24 |
 | Páginas | A. 53 - 60 |
 | Según el sumario de La Gaceta | Acuerdo de DeclaratoriaDE-DCHA-026-2025, DE-DCHA-028-2025,DE-DCHA-049-2025, DE-DCHA-051-2025,DE-DCHA-052-2025; CONSEJO NACIONAL ELECTORALCNE: Certificación, Acuerdo No. 49-2025 |
 

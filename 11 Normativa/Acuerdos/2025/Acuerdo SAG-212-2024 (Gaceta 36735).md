@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-212-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36735
 gaceta_fecha: "2025-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36735 (2025-01-09)|La Gaceta 36735]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36735 (2025-01-09) - Tasas progresivas Impuesto Sobre la Renta +1|La Gaceta 36735]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. SAG-212-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250109-36735/download"
@@ -21,7 +21,7 @@ huella: "2c7b5bd0d536bcc4"
 | Tipo de acto | Acuerdo |
 | Número | SAG-212-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36735 (2025-01-09)\|La Gaceta 36735]] del 2025-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36735 (2025-01-09) - Tasas progresivas Impuesto Sobre la Renta +1\|La Gaceta 36735]] del 2025-01-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-212-2024 |
 

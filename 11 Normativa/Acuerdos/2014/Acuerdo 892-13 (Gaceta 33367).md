@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 892-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33367
 gaceta_fecha: "2014-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28)|La Gaceta 33367]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28) - Reorganización de la Administración Pública +5|La Gaceta 33367]]"
 paginas: "A. 120"
 sumario: "Acuerdo No. 892-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140228-33367/download"
@@ -21,7 +21,7 @@ huella: "16c5298c7385a596"
 | Tipo de acto | Acuerdo |
 | Número | 892-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28)\|La Gaceta 33367]] del 2014-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33367 (2014-02-28) - Reorganización de la Administración Pública +5\|La Gaceta 33367]] del 2014-02-28 |
 | Páginas | A. 120 |
 | Según el sumario de La Gaceta | Acuerdo No. 892-13. |
 

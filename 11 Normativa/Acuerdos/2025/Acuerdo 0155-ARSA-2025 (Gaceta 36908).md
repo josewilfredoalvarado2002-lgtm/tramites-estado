@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0155-ARSA-2025"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36908
 gaceta_fecha: "2025-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36908 (2025-08-05)|La Gaceta 36908]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36908 (2025-08-05) - Reglamento de Firma Electrónica +1|La Gaceta 36908]]"
 paginas: "A. 12"
 sumario: "Acuerdo No. 0155-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250805-36908/download"
@@ -21,7 +21,7 @@ huella: "467c842cc09e2d9e"
 | Tipo de acto | Acuerdo |
 | Número | 0155-ARSA-2025 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36908 (2025-08-05)\|La Gaceta 36908]] del 2025-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36908 (2025-08-05) - Reglamento de Firma Electrónica +1\|La Gaceta 36908]] del 2025-08-05 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0155-ARSA-2025 |
 

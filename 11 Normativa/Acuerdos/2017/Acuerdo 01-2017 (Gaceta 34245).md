@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-2017"
 emisor: "Instituto Hondureño de Turismo"
 gaceta_numero: 34245
 gaceta_fecha: "2017-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34245 (2017-01-21)|La Gaceta 34245]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34245 (2017-01-21) - Reforma Reglamento Evaluación Ambiental +3|La Gaceta 34245]]"
 paginas: "A. 5 - 7"
 sumario: "Acuerdo No. 01-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170121-34245/download"
@@ -21,7 +21,7 @@ huella: "0b671229977b5e35"
 | Tipo de acto | Acuerdo |
 | Número | 01-2017 |
 | Emisor | Instituto Hondureño de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34245 (2017-01-21)\|La Gaceta 34245]] del 2017-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34245 (2017-01-21) - Reforma Reglamento Evaluación Ambiental +3\|La Gaceta 34245]] del 2017-01-21 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 01-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 782-2021"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 35664
 gaceta_fecha: "2021-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35664 (2021-07-22)|La Gaceta 35664]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35664 (2021-07-22) - Delegaciones (2)|La Gaceta 35664]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 782-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210722-35664/download"
@@ -21,7 +21,7 @@ huella: "87ce10ca54f52e51"
 | Tipo de acto | Acuerdo |
 | Número | 782-2021 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35664 (2021-07-22)\|La Gaceta 35664]] del 2021-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35664 (2021-07-22) - Delegaciones (2)\|La Gaceta 35664]] del 2021-07-22 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 782-2021 |
 

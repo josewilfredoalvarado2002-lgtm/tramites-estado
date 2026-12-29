@@ -6,7 +6,7 @@ titulo: "DECRETO No. 155-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33050
 gaceta_fecha: "2013-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33050 (2013-02-13)|La Gaceta 33050]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33050 (2013-02-13) - Ley Especial de Apoyo a la MIPYME +3|La Gaceta 33050]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130213-33050/download"
@@ -21,7 +21,7 @@ huella: "48eb37146216a101"
 | Tipo de acto | Decreto |
 | Número | 155-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33050 (2013-02-13)\|La Gaceta 33050]] del 2013-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33050 (2013-02-13) - Ley Especial de Apoyo a la MIPYME +3\|La Gaceta 33050]] del 2013-02-13 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

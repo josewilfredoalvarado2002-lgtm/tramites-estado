@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-005-2019"
 emisor: "Ministerio Público Fiscalía General de la República"
 gaceta_numero: 34876
 gaceta_fecha: "2019-02-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34876 (2019-02-20)|La Gaceta 34876]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34876 (2019-02-20) - Reforma Presupuesto General 2019 +1|La Gaceta 34876]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. FGR-005-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190220-34876/download"
@@ -21,7 +21,7 @@ huella: "5e55d2a8120593f7"
 | Tipo de acto | Acuerdo |
 | Número | FGR-005-2019 |
 | Emisor | Ministerio Público Fiscalía General de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34876 (2019-02-20)\|La Gaceta 34876]] del 2019-02-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34876 (2019-02-20) - Reforma Presupuesto General 2019 +1\|La Gaceta 34876]] del 2019-02-20 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. FGR-005-2019 |
 

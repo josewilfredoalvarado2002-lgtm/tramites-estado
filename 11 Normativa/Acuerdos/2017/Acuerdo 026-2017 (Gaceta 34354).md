@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 026-2017"
 emisor: "Presidencia de la República"
 gaceta_numero: 34354
 gaceta_fecha: "2017-06-02"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34354 (2017-06-02)|La Gaceta 34354]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34354 (2017-06-02) - Nombramiento de Director de la OABI +1|La Gaceta 34354]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número 026-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170602-34354/download"
@@ -21,7 +21,7 @@ huella: "03b61fd3642fd8e9"
 | Tipo de acto | Acuerdo |
 | Número | 026-2017 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34354 (2017-06-02)\|La Gaceta 34354]] del 2017-06-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34354 (2017-06-02) - Nombramiento de Director de la OABI +1\|La Gaceta 34354]] del 2017-06-02 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 026-2017 |
 

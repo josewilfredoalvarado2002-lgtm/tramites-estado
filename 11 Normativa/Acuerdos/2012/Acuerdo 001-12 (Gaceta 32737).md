@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-12"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32737
 gaceta_fecha: "2012-02-02"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32737 (2012-02-02)|La Gaceta 32737]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32737 (2012-02-02) - Zarpe de la flota pesquera industrial|La Gaceta 32737]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120202-32737/download"
@@ -21,7 +21,7 @@ huella: "870b53ab239f1d88"
 | Tipo de acto | Acuerdo |
 | Número | 001-12 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32737 (2012-02-02)\|La Gaceta 32737]] del 2012-02-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32737 (2012-02-02) - Zarpe de la flota pesquera industrial\|La Gaceta 32737]] del 2012-02-02 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

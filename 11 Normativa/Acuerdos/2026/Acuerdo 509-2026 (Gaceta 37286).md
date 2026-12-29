@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 509-2026"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE (SERNA)"
 gaceta_numero: 37286
 gaceta_fecha: "2026-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37286 (2026-11-04)|La Gaceta 37286]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37286 (2026-11-04) - Mecanismo de Gestión Sostenible, Nacaome +2|La Gaceta 37286]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ministerial No. 509-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261104-37286/download"
@@ -21,7 +21,7 @@ huella: "489c24205613d71d"
 | Tipo de acto | Acuerdo |
 | Número | 509-2026 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE (SERNA) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37286 (2026-11-04)\|La Gaceta 37286]] del 2026-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37286 (2026-11-04) - Mecanismo de Gestión Sostenible, Nacaome +2\|La Gaceta 37286]] del 2026-11-04 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 509-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 130-2019"
 emisor: "Secretaría de Derechos Humanos"
 gaceta_numero: 35136
 gaceta_fecha: "2019-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35136 (2019-12-30)|La Gaceta 35136]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35136 (2019-12-30) - Centros Regionales, Escuelas Normales +7|La Gaceta 35136]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 130-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191230-35136/download"
@@ -21,7 +21,7 @@ huella: "898bee6772b0013e"
 | Tipo de acto | Acuerdo |
 | Número | 130-2019 |
 | Emisor | Secretaría de Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35136 (2019-12-30)\|La Gaceta 35136]] del 2019-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35136 (2019-12-30) - Centros Regionales, Escuelas Normales +7\|La Gaceta 35136]] del 2019-12-30 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 130-2019 |
 

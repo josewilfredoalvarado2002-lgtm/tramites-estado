@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0088"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33986
 gaceta_fecha: "2016-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33986 (2016-03-16)|La Gaceta 33986]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33986 (2016-03-16) - Bancos de materiales, ADASA +1|La Gaceta 33986]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 0088, 0089"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160316-33986/download"
@@ -21,7 +21,7 @@ huella: "bfed769337d61c13"
 | Tipo de acto | Acuerdo |
 | Número | 0088 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33986 (2016-03-16)\|La Gaceta 33986]] del 2016-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33986 (2016-03-16) - Bancos de materiales, ADASA +1\|La Gaceta 33986]] del 2016-03-16 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 0088, 0089 |
 

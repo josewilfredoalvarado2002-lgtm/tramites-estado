@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 069-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36539
 gaceta_fecha: "2024-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36539 (2024-05-21)|La Gaceta 36539]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36539 (2024-05-21) - Protocolo de Discriminación de Género +1|La Gaceta 36539]]"
 paginas: "A. 46 - 48"
 sumario: "Acuerdo Ministerial No. 069-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240521-36539/download"
@@ -21,7 +21,7 @@ huella: "2251fbd46aea9222"
 | Tipo de acto | Acuerdo |
 | Número | 069-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36539 (2024-05-21)\|La Gaceta 36539]] del 2024-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36539 (2024-05-21) - Protocolo de Discriminación de Género +1\|La Gaceta 36539]] del 2024-05-21 |
 | Páginas | A. 46 - 48 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 069-2024 |
 

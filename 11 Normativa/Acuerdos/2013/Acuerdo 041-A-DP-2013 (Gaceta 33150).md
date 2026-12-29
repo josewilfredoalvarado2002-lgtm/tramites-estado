@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 041-A-DP-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33150
 gaceta_fecha: "2013-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14)|La Gaceta 33150]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14) - Reforma Presupuesto General 2013 +3|La Gaceta 33150]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdos Ejecutivos Números: 041-DP-2013 y 041-A-DP-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130614-33150/download"
@@ -21,7 +21,7 @@ huella: "b25146ad3ba3b9ae"
 | Tipo de acto | Acuerdo |
 | Número | 041-A-DP-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14)\|La Gaceta 33150]] del 2013-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33150 (2013-06-14) - Reforma Presupuesto General 2013 +3\|La Gaceta 33150]] del 2013-06-14 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Números: 041-DP-2013 y 041-A-DP-2013. |
 

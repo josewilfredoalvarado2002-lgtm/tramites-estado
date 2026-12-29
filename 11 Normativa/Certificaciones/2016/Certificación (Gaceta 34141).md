@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34141
 gaceta_fecha: "2016-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34141 (2016-09-19)|La Gaceta 34141]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34141 (2016-09-19) - Personalidad agua San Martín, Arizona|La Gaceta 34141]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160919-34141/download"
@@ -21,7 +21,7 @@ huella: "e7d343329c59f50a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34141 (2016-09-19)\|La Gaceta 34141]] del 2016-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34141 (2016-09-19) - Personalidad agua San Martín, Arizona\|La Gaceta 34141]] del 2016-09-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

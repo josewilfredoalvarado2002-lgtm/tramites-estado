@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 018-2019"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34977
 gaceta_fecha: "2019-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34977 (2019-06-22)|La Gaceta 34977]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34977 (2019-06-22) - Condecoración a Embajadora de México +3|La Gaceta 34977]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo número 018-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190622-34977/download"
@@ -21,7 +21,7 @@ huella: "b8e72157e6cca289"
 | Tipo de acto | Acuerdo |
 | Número | 018-2019 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34977 (2019-06-22)\|La Gaceta 34977]] del 2019-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34977 (2019-06-22) - Condecoración a Embajadora de México +3\|La Gaceta 34977]] del 2019-06-22 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número 018-2019 |
 

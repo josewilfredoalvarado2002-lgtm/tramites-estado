@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 639-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34497
 gaceta_fecha: "2017-11-21"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21)|La Gaceta 34497]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21) - Reforma Acuerdo Ejecutivo 052-2016 +3|La Gaceta 34497]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 639-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo No. 055-2017 SECRETARÍA DE TRABAJO Y SEGURIDAD SOCIAL: Certificación del Acuerdo No. STSS-159-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-075-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171021-34497/download"
@@ -21,7 +21,7 @@ huella: "ce8fb51ae93daf4f"
 | Tipo de acto | Acuerdo |
 | Número | 639-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21)\|La Gaceta 34497]] del 2017-11-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34497 (2017-11-21) - Reforma Acuerdo Ejecutivo 052-2016 +3\|La Gaceta 34497]] del 2017-11-21 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 639-2017; SECRETARÍA DE ESTADO DE LA PRESIDENCIA: Acuerdo Ejecutivo No. 055-2017 SECRETARÍA DE TRABAJO Y SEGURIDAD SOCIAL: Certificación del Acuerdo No. STSS-159-2017; PODER EJECUTIVO: Decreto Ejecutivo número PCM-075-2017 |
 

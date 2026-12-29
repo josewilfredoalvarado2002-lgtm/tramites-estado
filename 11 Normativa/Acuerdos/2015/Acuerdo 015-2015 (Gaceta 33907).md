@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 015-2015"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 33907
 gaceta_fecha: "2015-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33907 (2015-12-12)|La Gaceta 33907]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33907 (2015-12-12) - Compraventa de inmueble por el Estado|La Gaceta 33907]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo 015-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151212-33907/download"
@@ -21,7 +21,7 @@ huella: "240b9f7c78432f9d"
 | Tipo de acto | Acuerdo |
 | Número | 015-2015 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33907 (2015-12-12)\|La Gaceta 33907]] del 2015-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33907 (2015-12-12) - Compraventa de inmueble por el Estado\|La Gaceta 33907]] del 2015-12-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 015-2015. |
 

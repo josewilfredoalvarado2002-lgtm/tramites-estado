@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: SECRETARÍA DE FINANZAS; Acuerdos Núme
 emisor: "No consta en la fuente"
 gaceta_numero: 34089
 gaceta_fecha: "2016-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34089 (2016-07-19)|La Gaceta 34089]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34089 (2016-07-19) - Delegación en Subsecretaria de Crédito|La Gaceta 34089]]"
 paginas: "A. 1 - 4"
 sumario: "SECRETARÍA DE FINANZAS; Acuerdos Números 263, 273, 278"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160719-34089/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34089 (2016-07-19)\|La Gaceta 34089]] del 2016-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34089 (2016-07-19) - Delegación en Subsecretaria de Crédito\|La Gaceta 34089]] del 2016-07-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | SECRETARÍA DE FINANZAS; Acuerdos Números 263, 273, 278 |
 

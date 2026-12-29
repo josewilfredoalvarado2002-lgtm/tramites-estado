@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 013-2011"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 32517
 gaceta_fecha: "2011-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32517 (2011-05-17)|La Gaceta 32517]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32517 (2011-05-17) - Reforma Reglamento del Poder Ejecutivo +2|La Gaceta 32517]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos.: 013-2011 y 012-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110517-32517/download"
@@ -21,7 +21,7 @@ huella: "123ee6623c531ceb"
 | Tipo de acto | Acuerdo |
 | Número | 013-2011 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLOFORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32517 (2011-05-17)\|La Gaceta 32517]] del 2011-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32517 (2011-05-17) - Reforma Reglamento del Poder Ejecutivo +2\|La Gaceta 32517]] del 2011-05-17 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 013-2011 y 012-2011. |
 

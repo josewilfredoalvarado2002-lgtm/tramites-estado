@@ -6,7 +6,7 @@ titulo: "ACUERDO No. ADUANAS-DE-021-2022"
 emisor: "Administración Aduanera de Honduras"
 gaceta_numero: 35935
 gaceta_fecha: "2022-05-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35935 (2022-05-28)|La Gaceta 35935]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35935 (2022-05-28) - Reforma, Operaciones de Mercado Abierto +3|La Gaceta 35935]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. ADUANAS-DE-021-2022, 022-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220528-35935/download"
@@ -21,7 +21,7 @@ huella: "557be72b2a72581c"
 | Tipo de acto | Acuerdo |
 | Número | ADUANAS-DE-021-2022 |
 | Emisor | Administración Aduanera de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35935 (2022-05-28)\|La Gaceta 35935]] del 2022-05-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35935 (2022-05-28) - Reforma, Operaciones de Mercado Abierto +3\|La Gaceta 35935]] del 2022-05-28 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. ADUANAS-DE-021-2022, 022-2022 |
 

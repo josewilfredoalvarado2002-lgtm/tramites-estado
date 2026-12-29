@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 029-2015"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 33887
 gaceta_fecha: "2015-11-19"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33887 (2015-11-19)|La Gaceta 33887]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33887 (2015-11-19) - Precios máximos, Acuerdo 117-2015 +1|La Gaceta 33887]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Número 029-2015 A"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151119-33887/download"
@@ -21,7 +21,7 @@ huella: "5ea5a6c925eb9e36"
 | Tipo de acto | Acuerdo |
 | Número | 029-2015 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33887 (2015-11-19)\|La Gaceta 33887]] del 2015-11-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33887 (2015-11-19) - Precios máximos, Acuerdo 117-2015 +1\|La Gaceta 33887]] del 2015-11-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Número 029-2015 A |
 

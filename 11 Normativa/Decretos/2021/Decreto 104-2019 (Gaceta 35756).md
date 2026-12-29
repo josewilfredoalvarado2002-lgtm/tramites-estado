@@ -6,7 +6,7 @@ titulo: "DECRETO No. 104-2019"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35756
 gaceta_fecha: "2021-10-27"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35756 (2021-10-27)|La Gaceta 35756]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35756 (2021-10-27) - Reforma Decreto 198-2018 +1|La Gaceta 35756]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto No. 104-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211027-35756/download"
@@ -21,7 +21,7 @@ huella: "e4d8ab14932597d3"
 | Tipo de acto | Decreto |
 | Número | 104-2019 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35756 (2021-10-27)\|La Gaceta 35756]] del 2021-10-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35756 (2021-10-27) - Reforma Decreto 198-2018 +1\|La Gaceta 35756]] del 2021-10-27 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto No. 104-2019 |
 

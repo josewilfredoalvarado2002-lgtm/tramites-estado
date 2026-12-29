@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34302
 gaceta_fecha: "2017-03-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34302 (2017-03-29)|La Gaceta 34302]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34302 (2017-03-29) - Contratos de consultoría en emergencia +7|La Gaceta 34302]]"
 paginas: "A. 19 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170329-34302/download"
@@ -21,7 +21,7 @@ huella: "8c67d84b90b12a31"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34302 (2017-03-29)\|La Gaceta 34302]] del 2017-03-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34302 (2017-03-29) - Contratos de consultoría en emergencia +7\|La Gaceta 34302]] del 2017-03-29 |
 | Páginas | A. 19 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

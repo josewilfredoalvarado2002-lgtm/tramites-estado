@@ -6,7 +6,7 @@ titulo: "DECRETO No. 137-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34560
 gaceta_fecha: "2018-02-05"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34560 (2018-02-05)|La Gaceta 34560]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34560 (2018-02-05) - Contingente de jugo de naranja +3|La Gaceta 34560]]"
 paginas: "A. 2 - 3"
 sumario: "Decretos Nos. 134-2017, 137-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180205-34560/download"
@@ -21,7 +21,7 @@ huella: "e2bac7c144d47821"
 | Tipo de acto | Decreto |
 | Número | 137-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34560 (2018-02-05)\|La Gaceta 34560]] del 2018-02-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34560 (2018-02-05) - Contingente de jugo de naranja +3\|La Gaceta 34560]] del 2018-02-05 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 134-2017, 137-2017 |
 

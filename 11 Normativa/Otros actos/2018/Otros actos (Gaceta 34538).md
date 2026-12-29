@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Guía de Procesos y Procedimientos del 
 emisor: "SAG-SENASA SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA"
 gaceta_numero: 34538
 gaceta_fecha: "2018-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34538 (2018-01-10)|La Gaceta 34538]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34538 (2018-01-10) - Guía de organismos transgénicos, SENASA|La Gaceta 34538]]"
 paginas: "A. 1 - 12"
 sumario: "Guía de Procesos y Procedimientos del Sistema Regulatorio de Organismos Genéticamente Modificados para la Toma de Decisiones."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180110-34538/download"
@@ -21,7 +21,7 @@ huella: "900b8b73a58de8f5"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SAG-SENASA SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34538 (2018-01-10)\|La Gaceta 34538]] del 2018-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34538 (2018-01-10) - Guía de organismos transgénicos, SENASA\|La Gaceta 34538]] del 2018-01-10 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Guía de Procesos y Procedimientos del Sistema Regulatorio de Organismos Genéticamente Modificados para la Toma de Decisiones. |
 

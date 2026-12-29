@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 020-2020"
 emisor: "SECRETARÍA DE SALUD"
 gaceta_numero: 35188
 gaceta_fecha: "2020-02-29"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35188 (2020-02-29)|La Gaceta 35188]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35188 (2020-02-29) - Plan ante Alertas Epidemiológicas|La Gaceta 35188]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. 020-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200229-35188/download"
@@ -21,7 +21,7 @@ huella: "ae2b1c19e491726f"
 | Tipo de acto | Acuerdo |
 | Número | 020-2020 |
 | Emisor | SECRETARÍA DE SALUD |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35188 (2020-02-29)\|La Gaceta 35188]] del 2020-02-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35188 (2020-02-29) - Plan ante Alertas Epidemiológicas\|La Gaceta 35188]] del 2020-02-29 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 020-2020 |
 

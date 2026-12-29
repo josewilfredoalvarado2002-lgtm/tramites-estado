@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 098-2020"
 emisor: "No consta en la fuente"
 gaceta_numero: 35287
 gaceta_fecha: "2020-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35287 (2020-06-18)|La Gaceta 35287]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35287 (2020-06-18) - Transporte de carga costarricense|La Gaceta 35287]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200618-35287/download"
@@ -21,7 +21,7 @@ huella: "3904235588f0f39a"
 | Tipo de acto | Acuerdo |
 | Número | 098-2020 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35287 (2020-06-18)\|La Gaceta 35287]] del 2020-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35287 (2020-06-18) - Transporte de carga costarricense\|La Gaceta 35287]] del 2020-06-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

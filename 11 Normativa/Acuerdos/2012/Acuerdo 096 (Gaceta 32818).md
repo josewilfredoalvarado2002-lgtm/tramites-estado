@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 096"
 emisor: "Secretaría de Estado en el Despacho de Salud"
 gaceta_numero: 32818
 gaceta_fecha: "2012-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32818 (2012-05-12)|La Gaceta 32818]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32818 (2012-05-12) - Reglamento Clínicas Médicas Móviles +3|La Gaceta 32818]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 096."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120512-32818/download"
@@ -21,7 +21,7 @@ huella: "219791bb5d2bf0fe"
 | Tipo de acto | Acuerdo |
 | Número | 096 |
 | Emisor | Secretaría de Estado en el Despacho de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32818 (2012-05-12)\|La Gaceta 32818]] del 2012-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32818 (2012-05-12) - Reglamento Clínicas Médicas Móviles +3\|La Gaceta 32818]] del 2012-05-12 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 096. |
 

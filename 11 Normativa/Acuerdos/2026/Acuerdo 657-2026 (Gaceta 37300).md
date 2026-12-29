@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 657-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37300
 gaceta_fecha: "2026-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37300 (2026-11-20)|La Gaceta 37300]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37300 (2026-11-20) - Reglamento Ley del Retorno de Migrantes +7|La Gaceta 37300]]"
 paginas: "A. 20 - 33"
 sumario: "Acuerdo Número 657-2026, Acuerdos Ejecutivos Numeros 682-2026, 683-2026, 691-2026, 692-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261120-37300/download"
@@ -21,7 +21,7 @@ huella: "717a53b5eb612418"
 | Tipo de acto | Acuerdo |
 | Número | 657-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37300 (2026-11-20)\|La Gaceta 37300]] del 2026-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37300 (2026-11-20) - Reglamento Ley del Retorno de Migrantes +7\|La Gaceta 37300]] del 2026-11-20 |
 | Páginas | A. 20 - 33 |
 | Según el sumario de La Gaceta | Acuerdo Número 657-2026, Acuerdos Ejecutivos Numeros 682-2026, 683-2026, 691-2026, 692-2026 |
 

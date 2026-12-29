@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 302-2018"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34662
 gaceta_fecha: "2018-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34662 (2018-06-09)|La Gaceta 34662]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34662 (2018-06-09) - Delegaciones (2)|La Gaceta 34662]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. 302-2018, 556-A"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180609-34662/download"
@@ -21,7 +21,7 @@ huella: "8d3654717f489b71"
 | Tipo de acto | Acuerdo |
 | Número | 302-2018 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34662 (2018-06-09)\|La Gaceta 34662]] del 2018-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34662 (2018-06-09) - Delegaciones (2)\|La Gaceta 34662]] del 2018-06-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 302-2018, 556-A |
 

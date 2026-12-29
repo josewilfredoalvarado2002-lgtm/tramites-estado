@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO A-156-2010"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 32447
 gaceta_fecha: "2011-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32447 (2011-02-19)|La Gaceta 32447]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32447 (2011-02-19) - Dispensas de edictos matrimoniales +4|La Gaceta 32447]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo No. A-156-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110219-32447/download"
@@ -21,7 +21,7 @@ huella: "c6a55878c7cea3ab"
 | Tipo de acto | Acuerdo |
 | Número | A-156-2010 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32447 (2011-02-19)\|La Gaceta 32447]] del 2011-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32447 (2011-02-19) - Dispensas de edictos matrimoniales +4\|La Gaceta 32447]] del 2011-02-19 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. A-156-2010. |
 

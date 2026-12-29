@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 23-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36219
 gaceta_fecha: "2023-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36219 (2023-05-04)|La Gaceta 36219]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36219 (2023-05-04) - Reforma Decreto PCM-008-97|La Gaceta 36219]]"
 paginas: "A. 1 - 16"
 sumario: "Decreto Ejecutivo Número PCM 23-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230504-36219/download"
@@ -21,7 +21,7 @@ huella: "378c12fae9fa53a1"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36219 (2023-05-04)\|La Gaceta 36219]] del 2023-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36219 (2023-05-04) - Reforma Decreto PCM-008-97\|La Gaceta 36219]] del 2023-05-04 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 23-2023 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0522"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 35811
 gaceta_fecha: "2021-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31)|La Gaceta 35811]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31) - Vigencia de Subsidios de Gas Licuado +9|La Gaceta 35811]]"
 paginas: "A. 38 - 64"
 sumario: "Acuerdo Ejecutivo No. 0522"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211231-35811/download"
@@ -21,7 +21,7 @@ huella: "229aa04ae023be43"
 | Tipo de acto | Acuerdo |
 | Número | 0522 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31)\|La Gaceta 35811]] del 2021-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35811 (2021-12-31) - Vigencia de Subsidios de Gas Licuado +9\|La Gaceta 35811]] del 2021-12-31 |
 | Páginas | A. 38 - 64 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0522 |
 

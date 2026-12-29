@@ -6,7 +6,7 @@ titulo: "ACUERDO SETUR No. 001-2021"
 emisor: "Secretaría de Turismo"
 gaceta_numero: 35755
 gaceta_fecha: "2021-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35755 (2021-10-26)|La Gaceta 35755]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35755 (2021-10-26) - Reforma Ley del INPREMA +3|La Gaceta 35755]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo SETUR No. 001-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211026-35755/download"
@@ -21,7 +21,7 @@ huella: "7ad3db38ba09d58e"
 | Tipo de acto | Acuerdo |
 | Número | 001-2021 |
 | Emisor | Secretaría de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35755 (2021-10-26)\|La Gaceta 35755]] del 2021-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35755 (2021-10-26) - Reforma Ley del INPREMA +3\|La Gaceta 35755]] del 2021-10-26 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo SETUR No. 001-2021 |
 

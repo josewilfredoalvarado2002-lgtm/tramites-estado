@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-008-2012"
 emisor: "Presidencia de la República"
 gaceta_numero: 32784
 gaceta_fecha: "2012-03-28"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32784 (2012-03-28)|La Gaceta 32784]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32784 (2012-03-28) - Emergencia en la Granja Penal de Comayagua +1|La Gaceta 32784]]"
 paginas: "A. 5 - 8"
 sumario: "Decretos Ejecutivos Nos.: PCM-006-2012 y PCM-008-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120328-32784/download"
@@ -21,7 +21,7 @@ huella: "6e81199f29180772"
 | Tipo de acto | Decreto |
 | Número | PCM-008-2012 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32784 (2012-03-28)\|La Gaceta 32784]] del 2012-03-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32784 (2012-03-28) - Emergencia en la Granja Penal de Comayagua +1\|La Gaceta 32784]] del 2012-03-28 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-006-2012 y PCM-008-2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 018-2011"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32660
 gaceta_fecha: "2011-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32660 (2011-11-04)|La Gaceta 32660]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32660 (2011-11-04) - Dispensas de edictos matrimoniales (6)|La Gaceta 32660]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: GDO-044-2011, GDO-045-2011, 019-2011, 018-2011,017-2011 y 016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111104-32660/download"
@@ -21,7 +21,7 @@ huella: "bc75072395de6da5"
 | Tipo de acto | Acuerdo |
 | Número | 018-2011 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32660 (2011-11-04)\|La Gaceta 32660]] del 2011-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32660 (2011-11-04) - Dispensas de edictos matrimoniales (6)\|La Gaceta 32660]] del 2011-11-04 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-044-2011, GDO-045-2011, 019-2011, 018-2011,017-2011 y 016. |
 

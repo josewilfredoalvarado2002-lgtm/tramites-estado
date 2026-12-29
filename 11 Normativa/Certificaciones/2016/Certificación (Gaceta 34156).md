@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Comisión Nacional de Bancos y Seguros Tegucigalpa, M.D.C. Honduras"
 gaceta_numero: 34156
 gaceta_fecha: "2016-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34156 (2016-10-07)|La Gaceta 34156]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34156 (2016-10-07) - Manual de Proyectos por la Comunidad +2|La Gaceta 34156]]"
 paginas: "A. 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161007-34156/download"
@@ -21,7 +21,7 @@ huella: "b25aa27248304005"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Comisión Nacional de Bancos y Seguros Tegucigalpa, M.D.C. Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34156 (2016-10-07)\|La Gaceta 34156]] del 2016-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34156 (2016-10-07) - Manual de Proyectos por la Comunidad +2\|La Gaceta 34156]] del 2016-10-07 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 084-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36030
 gaceta_fecha: "2022-09-17"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36030 (2022-09-17)|La Gaceta 36030]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36030 (2022-09-17) - Contingente de arroz pilado +2|La Gaceta 36030]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdos Ministeriales Nos. 084-2022, 085-2022, 087-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220917-36030/download"
@@ -21,7 +21,7 @@ huella: "2bd3ce8dfbc69803"
 | Tipo de acto | Acuerdo |
 | Número | 084-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36030 (2022-09-17)\|La Gaceta 36030]] del 2022-09-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36030 (2022-09-17) - Contingente de arroz pilado +2\|La Gaceta 36030]] del 2022-09-17 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 084-2022, 085-2022, 087-2022 |
 

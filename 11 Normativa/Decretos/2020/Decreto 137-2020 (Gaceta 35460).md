@@ -6,7 +6,7 @@ titulo: "DECRETO No. 137-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35460
 gaceta_fecha: "2020-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35460 (2020-12-15)|La Gaceta 35460]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35460 (2020-12-15) - Reforma Ley de Financiamiento de Partidos +1|La Gaceta 35460]]"
 paginas: "A. 6 - 12"
 sumario: "Decreto No. 137-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201215-35460/download"
@@ -21,7 +21,7 @@ huella: "692ff94e7b281197"
 | Tipo de acto | Decreto |
 | Número | 137-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35460 (2020-12-15)\|La Gaceta 35460]] del 2020-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35460 (2020-12-15) - Reforma Ley de Financiamiento de Partidos +1\|La Gaceta 35460]] del 2020-12-15 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 137-2020 |
 

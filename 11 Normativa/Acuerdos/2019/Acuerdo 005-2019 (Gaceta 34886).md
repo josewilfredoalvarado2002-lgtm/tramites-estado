@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D.SENASA 005-2019"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 34886
 gaceta_fecha: "2019-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34886 (2019-03-04)|La Gaceta 34886]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34886 (2019-03-04) - Reglamento de Tasas por Servicios +2|La Gaceta 34886]]"
 paginas: "A. 1 - 47"
 sumario: "Acuerdo C.D.SENASA 005-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190304-34886/download"
@@ -21,7 +21,7 @@ huella: "0d93646e145079b9"
 | Tipo de acto | Acuerdo |
 | Número | 005-2019 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34886 (2019-03-04)\|La Gaceta 34886]] del 2019-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34886 (2019-03-04) - Reglamento de Tasas por Servicios +2\|La Gaceta 34886]] del 2019-03-04 |
 | Páginas | A. 1 - 47 |
 | Según el sumario de La Gaceta | Acuerdo C.D.SENASA 005-2019 |
 

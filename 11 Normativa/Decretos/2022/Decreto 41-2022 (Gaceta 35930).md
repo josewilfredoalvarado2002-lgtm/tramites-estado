@@ -6,7 +6,7 @@ titulo: "DECRETO No. 41-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35930
 gaceta_fecha: "2022-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35930 (2022-05-23)|La Gaceta 35930]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35930 (2022-05-23) - Día del Trabajador de la Construcción +4|La Gaceta 35930]]"
 paginas: "A. 4 - 6"
 sumario: "Decretos Nos. 40-2022, 41-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220523-35930/download"
@@ -21,7 +21,7 @@ huella: "a5a55ed792ed87ec"
 | Tipo de acto | Decreto |
 | Número | 41-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35930 (2022-05-23)\|La Gaceta 35930]] del 2022-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35930 (2022-05-23) - Día del Trabajador de la Construcción +4\|La Gaceta 35930]] del 2022-05-23 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Decretos Nos. 40-2022, 41-2022 |
 

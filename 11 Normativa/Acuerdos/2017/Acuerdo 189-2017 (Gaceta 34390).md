@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 189-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34390
 gaceta_fecha: "2017-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34390 (2017-07-14)|La Gaceta 34390]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34390 (2017-07-14) - Préstamo BID 3723-BL-HO +2|La Gaceta 34390]]"
 paginas: "A. 33 - 35"
 sumario: "Decreto No. 36-2017; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdo No. 189-2017, 214-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170714-34390/download"
@@ -21,7 +21,7 @@ huella: "141d6234ac4c0c61"
 | Tipo de acto | Acuerdo |
 | Número | 189-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34390 (2017-07-14)\|La Gaceta 34390]] del 2017-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34390 (2017-07-14) - Préstamo BID 3723-BL-HO +2\|La Gaceta 34390]] del 2017-07-14 |
 | Páginas | A. 33 - 35 |
 | Según el sumario de La Gaceta | Decreto No. 36-2017; SECRETARÍA DE AGRICULTURA Y GANADERÍA: Acuerdo No. 189-2017, 214-2017 |
 

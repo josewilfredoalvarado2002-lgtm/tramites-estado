@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34947
 gaceta_fecha: "2019-05-18"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34947 (2019-05-18)|La Gaceta 34947]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34947 (2019-05-18) - Personalidad agua Gualtaya, Copán|La Gaceta 34947]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190518-34947/download"
@@ -21,7 +21,7 @@ huella: "4458e21136625579"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34947 (2019-05-18)\|La Gaceta 34947]] del 2019-05-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34947 (2019-05-18) - Personalidad agua Gualtaya, Copán\|La Gaceta 34947]] del 2019-05-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 258-2022"
 emisor: "Agencia de Regulación Sanitaria Arsa"
 gaceta_numero: 36054
 gaceta_fecha: "2022-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36054 (2022-10-18)|La Gaceta 36054]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36054 (2022-10-18) - Aduana de Palmerola, sustancias controladas|La Gaceta 36054]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 258-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221018-36054/download"
@@ -21,7 +21,7 @@ huella: "ce3b729225c55a59"
 | Tipo de acto | Acuerdo |
 | Número | 258-2022 |
 | Emisor | Agencia de Regulación Sanitaria Arsa |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36054 (2022-10-18)\|La Gaceta 36054]] del 2022-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36054 (2022-10-18) - Aduana de Palmerola, sustancias controladas\|La Gaceta 36054]] del 2022-10-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 258-2022 |
 

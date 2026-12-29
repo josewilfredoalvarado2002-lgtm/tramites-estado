@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33754
 gaceta_fecha: "2015-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12)|La Gaceta 33754]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12) - Pago de viáticos y pasajes +7|La Gaceta 33754]]"
 paginas: "A. 11 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150612-33754/download"
@@ -21,7 +21,7 @@ huella: "911b5a69031742af"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12)\|La Gaceta 33754]] del 2015-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33754 (2015-06-12) - Pago de viáticos y pasajes +7\|La Gaceta 33754]] del 2015-06-12 |
 | Páginas | A. 11 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

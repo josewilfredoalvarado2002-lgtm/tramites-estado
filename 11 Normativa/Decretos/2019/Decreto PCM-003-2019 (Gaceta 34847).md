@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-003-2019"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34847
 gaceta_fecha: "2019-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17)|La Gaceta 34847]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17) - Reforma Decreto PCM-071-2018 +5|La Gaceta 34847]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-003-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190117-34847/download"
@@ -21,7 +21,7 @@ huella: "02fb269eb362c197"
 | Tipo de acto | Decreto |
 | Número | PCM-003-2019 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17)\|La Gaceta 34847]] del 2019-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17) - Reforma Decreto PCM-071-2018 +5\|La Gaceta 34847]] del 2019-01-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-003-2019 |
 

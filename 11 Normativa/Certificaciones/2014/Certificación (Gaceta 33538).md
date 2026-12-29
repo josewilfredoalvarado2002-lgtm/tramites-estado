@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33538
 gaceta_fecha: "2014-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33538 (2014-09-23)|La Gaceta 33538]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33538 (2014-09-23) - Personalidad jurídica agua Granados Abajo|La Gaceta 33538]]"
 paginas: "A. 1 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140923-33538/download"
@@ -21,7 +21,7 @@ huella: "a4c60b3e92b29293"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33538 (2014-09-23)\|La Gaceta 33538]] del 2014-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33538 (2014-09-23) - Personalidad jurídica agua Granados Abajo\|La Gaceta 33538]] del 2014-09-23 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

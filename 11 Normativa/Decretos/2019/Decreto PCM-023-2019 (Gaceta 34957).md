@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-023-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34957
 gaceta_fecha: "2019-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34957 (2019-05-30)|La Gaceta 34957]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34957 (2019-05-30) - Delegación de funciones en la ONCAE +3|La Gaceta 34957]]"
 paginas: "A. 4 - 7"
 sumario: "Decreto Ejecutivo número PCM-023-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190530-34957/download"
@@ -21,7 +21,7 @@ huella: "f4f74f585343ba28"
 | Tipo de acto | Decreto |
 | Número | PCM-023-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34957 (2019-05-30)\|La Gaceta 34957]] del 2019-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34957 (2019-05-30) - Delegación de funciones en la ONCAE +3\|La Gaceta 34957]] del 2019-05-30 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-023-2019 |
 

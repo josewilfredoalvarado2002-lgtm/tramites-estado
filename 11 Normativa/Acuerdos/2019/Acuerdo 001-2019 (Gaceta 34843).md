@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 001-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34843
 gaceta_fecha: "2019-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34843 (2019-01-12)|La Gaceta 34843]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34843 (2019-01-12) - Transferencia de inmueble por la PGR +1|La Gaceta 34843]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo número No. 001-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190112-34843/download"
@@ -21,7 +21,7 @@ huella: "d8b462a84c838ab5"
 | Tipo de acto | Acuerdo |
 | Número | 001-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34843 (2019-01-12)\|La Gaceta 34843]] del 2019-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34843 (2019-01-12) - Transferencia de inmueble por la PGR +1\|La Gaceta 34843]] del 2019-01-12 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo número No. 001-2019 |
 

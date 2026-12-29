@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 219-2014"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33395
 gaceta_fecha: "2014-04-02"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33395 (2014-04-02)|La Gaceta 33395]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33395 (2014-04-02) - Integración del FONAC +5|La Gaceta 33395]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo Número 219-2014.SECRETARÍA DE ESTADO EN EL DESPACHO DE SEGURIDAD.Acuerdos Números: 0418-2014 y0424-2014.0415-SE 2014; SECRETARÍA DE EDUCACIÓN"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140402-33395/download"
@@ -21,7 +21,7 @@ huella: "3fd1ded4a495f67f"
 | Tipo de acto | Acuerdo |
 | Número | 219-2014 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33395 (2014-04-02)\|La Gaceta 33395]] del 2014-04-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33395 (2014-04-02) - Integración del FONAC +5\|La Gaceta 33395]] del 2014-04-02 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 219-2014.SECRETARÍA DE ESTADO EN EL DESPACHO DE SEGURIDAD.Acuerdos Números: 0418-2014 y0424-2014.0415-SE 2014; SECRETARÍA DE EDUCACIÓN |
 

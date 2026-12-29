@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-13-2025"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36752
 gaceta_fecha: "2025-01-29"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36752 (2025-01-29)|La Gaceta 36752]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36752 (2025-01-29) - Modificación Acuerdo SAR-479-2018 +3|La Gaceta 36752]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Números SAR-636-2024, SAR-13-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250129-36752/download"
@@ -21,7 +21,7 @@ huella: "0536c22480ea4297"
 | Tipo de acto | Acuerdo |
 | Número | SAR-13-2025 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36752 (2025-01-29)\|La Gaceta 36752]] del 2025-01-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36752 (2025-01-29) - Modificación Acuerdo SAR-479-2018 +3\|La Gaceta 36752]] del 2025-01-29 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Números SAR-636-2024, SAR-13-2025 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 142-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35433
 gaceta_fecha: "2020-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35433 (2020-11-18)|La Gaceta 35433]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35433 (2020-11-18) - Reforma Decreto PCM-109-2020, emergencia +2|La Gaceta 35433]]"
 paginas: "A. 13 - 68"
 sumario: "Decreto No. 142-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201118-35433/download"
@@ -21,7 +21,7 @@ huella: "06c14000762faed7"
 | Tipo de acto | Decreto |
 | Número | 142-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35433 (2020-11-18)\|La Gaceta 35433]] del 2020-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35433 (2020-11-18) - Reforma Decreto PCM-109-2020, emergencia +2\|La Gaceta 35433]] del 2020-11-18 |
 | Páginas | A. 13 - 68 |
 | Según el sumario de La Gaceta | Decreto No. 142-2020 |
 

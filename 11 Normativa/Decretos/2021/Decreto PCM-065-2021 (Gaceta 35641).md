@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-065-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35641
 gaceta_fecha: "2021-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35641 (2021-06-28)|La Gaceta 35641]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35641 (2021-06-28) - Partida presupuestaria de la Presidencia +2|La Gaceta 35641]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo número PCM-065-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210628-35641/download"
@@ -21,7 +21,7 @@ huella: "31fb746f70ab3804"
 | Tipo de acto | Decreto |
 | Número | PCM-065-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35641 (2021-06-28)\|La Gaceta 35641]] del 2021-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35641 (2021-06-28) - Partida presupuestaria de la Presidencia +2\|La Gaceta 35641]] del 2021-06-28 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-065-2021 |
 

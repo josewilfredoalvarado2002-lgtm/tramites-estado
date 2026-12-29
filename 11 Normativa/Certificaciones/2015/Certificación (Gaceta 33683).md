@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Comisión Nacional de Bancos y Seguros"
 gaceta_numero: 33683
 gaceta_fecha: "2015-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33683 (2015-03-16)|La Gaceta 33683]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33683 (2015-03-16) - Reglamento de Suboficiales Militares +1|La Gaceta 33683]]"
 paginas: "A. 11 - 24"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150316-33683/download"
@@ -21,7 +21,7 @@ huella: "6ec07c0f8c1b8c16"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Comisión Nacional de Bancos y Seguros |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33683 (2015-03-16)\|La Gaceta 33683]] del 2015-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33683 (2015-03-16) - Reglamento de Suboficiales Militares +1\|La Gaceta 33683]] del 2015-03-16 |
 | Páginas | A. 11 - 24 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

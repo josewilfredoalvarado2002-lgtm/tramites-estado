@@ -6,7 +6,7 @@ titulo: "DECRETO No. 14-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32786
 gaceta_fecha: "2012-03-30"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32786 (2012-03-30)|La Gaceta 32786]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32786 (2012-03-30) - Plan de Ahorro de Combustibles y Energía +5|La Gaceta 32786]]"
 paginas: "A. 1 - 2"
 sumario: "PODER LEGISLATIVO14-2012 Decreta: Exonerar directa y expresamente a la EMPRESA NACIONAL DE ARTESGRÁFICAS (ENAG), Órgano Desconcentrado, adscrito a la Secretaría de Estadoen los Despachos del Interior y Población, del pago del Impuesto al Activo Neto y delpago del Impuesto Sobre Ventas,exclusivamente en la adquisición estricta debienes y servicios necesarios en el cumplimiento de sus funciones legales."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120330-32786/download"
@@ -21,7 +21,7 @@ huella: "e08f63ad2fe7783e"
 | Tipo de acto | Decreto |
 | Número | 14-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32786 (2012-03-30)\|La Gaceta 32786]] del 2012-03-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32786 (2012-03-30) - Plan de Ahorro de Combustibles y Energía +5\|La Gaceta 32786]] del 2012-03-30 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO14-2012 Decreta: Exonerar directa y expresamente a la EMPRESA NACIONAL DE ARTESGRÁFICAS (ENAG), Órgano Desconcentrado, adscrito a la Secretaría de Estadoen los Despachos del Interior y Población, del pago del Impuesto al Activo Neto y delpago del Impuesto Sobre Ventas,exclusivamente en la adquisición estricta debienes y servicios necesarios en el cumplimiento de sus funciones legales. |
 

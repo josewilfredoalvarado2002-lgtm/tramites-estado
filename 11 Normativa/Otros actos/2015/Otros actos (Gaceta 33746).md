@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33746
 gaceta_fecha: "2015-06-03"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33746 (2015-06-03)|La Gaceta 33746]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33746 (2015-06-03) - Bancos de materiales, El Carbón-Bonito +1|La Gaceta 33746]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150603-33746/download"
@@ -21,7 +21,7 @@ huella: "74ca014369f320e9"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33746 (2015-06-03)\|La Gaceta 33746]] del 2015-06-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33746 (2015-06-03) - Bancos de materiales, El Carbón-Bonito +1\|La Gaceta 33746]] del 2015-06-03 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

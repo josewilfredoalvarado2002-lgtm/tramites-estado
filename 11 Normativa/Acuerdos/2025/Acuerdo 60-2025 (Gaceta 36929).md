@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 60-2025"
 emisor: "No consta en la fuente"
 gaceta_numero: 36929
 gaceta_fecha: "2025-08-29"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36929 (2025-08-29)|La Gaceta 36929]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36929 (2025-08-29) - Zonas de Protección Forestal, Auastingni (4)|La Gaceta 36929]]"
 paginas: "A. 17 - 25"
 sumario: "Acuerdos Nos. DE-DCHA-047-2025, 059-2025, 60-2025,62-2025."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250829-36929/download"
@@ -21,7 +21,7 @@ huella: "5a41ad1bd9e52cc9"
 | Tipo de acto | Acuerdo |
 | Número | 60-2025 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36929 (2025-08-29)\|La Gaceta 36929]] del 2025-08-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36929 (2025-08-29) - Zonas de Protección Forestal, Auastingni (4)\|La Gaceta 36929]] del 2025-08-29 |
 | Páginas | A. 17 - 25 |
 | Según el sumario de La Gaceta | Acuerdos Nos. DE-DCHA-047-2025, 059-2025, 60-2025,62-2025. |
 

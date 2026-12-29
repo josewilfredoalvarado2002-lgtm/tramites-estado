@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 20-2017"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34241
 gaceta_fecha: "2017-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34241 (2017-01-17)|La Gaceta 34241]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34241 (2017-01-17) - Plazo para Precios de Transferencia +1|La Gaceta 34241]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo Ejecutivo No. 20-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170117-34241/download"
@@ -21,7 +21,7 @@ huella: "a95e72da7a48bfe1"
 | Tipo de acto | Acuerdo |
 | Número | 20-2017 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34241 (2017-01-17)\|La Gaceta 34241]] del 2017-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34241 (2017-01-17) - Plazo para Precios de Transferencia +1\|La Gaceta 34241]] del 2017-01-17 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 20-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO DE EMERGENCIA No. 007-2012"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 32897
 gaceta_fecha: "2012-08-12"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32897 (2012-08-12)|La Gaceta 32897]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32897 (2012-08-12) - Emergencia para elecciones primarias 2012|La Gaceta 32897]]"
 paginas: "A. 1 - 3"
 sumario: "TRIBUNAL SUPREMO ELECTORAL007-2012 Acuerda: DECLARAR Situación de Emergencia para la compra osuministro de bienes y servicios, que sean necesarios para la práctica de laselecciones primarias que se llevarán a cabo el domingo dieciocho (18) denoviembre del año dos mil doce (2012), sin sujetarse al cumplimientode los requisitos de licitación o concurso; siempre y cuando los plazosestablecidos en el Cronograma Electoral no permitan realizar una licitaciónpública. Esta circunstancia será calificada por el Pleno del Tribunal Supremo Electoral."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120812-32897/download"
@@ -21,7 +21,7 @@ huella: "b130686cc585d54d"
 | Tipo de acto | Acuerdo |
 | Número | 007-2012 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32897 (2012-08-12)\|La Gaceta 32897]] del 2012-08-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32897 (2012-08-12) - Emergencia para elecciones primarias 2012\|La Gaceta 32897]] del 2012-08-12 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | TRIBUNAL SUPREMO ELECTORAL007-2012 Acuerda: DECLARAR Situación de Emergencia para la compra osuministro de bienes y servicios, que sean necesarios para la práctica de laselecciones primarias que se llevarán a cabo el domingo dieciocho (18) denoviembre del año dos mil doce (2012), sin sujetarse al cumplimientode los requisitos de licitación o concurso; siempre y cuando los plazosestablecidos en el Cronograma Electoral no permitan realizar una licitaciónpública. Esta circunstancia será calificada por el Pleno del Tribunal Supremo Electoral. |
 

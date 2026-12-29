@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 042-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33220
 gaceta_fecha: "2013-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33220 (2013-09-04)|La Gaceta 33220]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33220 (2013-09-04) - Reglamento Ley General de Minería|La Gaceta 33220]]"
 paginas: "A. 1 - 24"
 sumario: "PODER EJECUTIVO042-2013 Decreta: Aprobar REGLAMENTO DE LA LEY GENERAL DE LA MINERÍA."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130904-33220/download"
@@ -21,7 +21,7 @@ huella: "828847676cdf84ca"
 | Tipo de acto | Acuerdo |
 | Número | 042-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33220 (2013-09-04)\|La Gaceta 33220]] del 2013-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33220 (2013-09-04) - Reglamento Ley General de Minería\|La Gaceta 33220]] del 2013-09-04 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO042-2013 Decreta: Aprobar REGLAMENTO DE LA LEY GENERAL DE LA MINERÍA. |
 

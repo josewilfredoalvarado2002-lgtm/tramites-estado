@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 337-2023"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36257
 gaceta_fecha: "2023-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36257 (2023-06-17)|La Gaceta 36257]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36257 (2023-06-17) - Reconocimientos del Congreso Nacional +5|La Gaceta 36257]]"
 paginas: "A. 4 - 7"
 sumario: "Acuerdo No. 337-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230617-36257/download"
@@ -21,7 +21,7 @@ huella: "c683474f4c130d7a"
 | Tipo de acto | Acuerdo |
 | Número | 337-2023 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36257 (2023-06-17)\|La Gaceta 36257]] del 2023-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36257 (2023-06-17) - Reconocimientos del Congreso Nacional +5\|La Gaceta 36257]] del 2023-06-17 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 337-2023 |
 

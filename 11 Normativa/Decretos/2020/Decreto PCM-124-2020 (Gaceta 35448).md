@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-124-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35448
 gaceta_fecha: "2020-12-03"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35448 (2020-12-03)|La Gaceta 35448]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35448 (2020-12-03) - Crédito al Gobierno con fondos Stand-By +1|La Gaceta 35448]]"
 paginas: "A. 1 - 11"
 sumario: "Decreto Ejecutivo número PCM-124-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201203-35448/download"
@@ -21,7 +21,7 @@ huella: "bcf270f009614723"
 | Tipo de acto | Decreto |
 | Número | PCM-124-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35448 (2020-12-03)\|La Gaceta 35448]] del 2020-12-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35448 (2020-12-03) - Crédito al Gobierno con fondos Stand-By +1\|La Gaceta 35448]] del 2020-12-03 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-124-2020 |
 

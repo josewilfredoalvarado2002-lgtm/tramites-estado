@@ -6,7 +6,7 @@ titulo: "DECRETO No. 196-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37261
 gaceta_fecha: "2026-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37261 (2026-10-02)|La Gaceta 37261]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37261 (2026-10-02) - Reforma exención de placas vehiculares +3|La Gaceta 37261]]"
 paginas: "A. 30 - 34"
 sumario: "Decreto No. 196-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261002-37261/download"
@@ -21,7 +21,7 @@ huella: "db7b8c792df46805"
 | Tipo de acto | Decreto |
 | Número | 196-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37261 (2026-10-02)\|La Gaceta 37261]] del 2026-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37261 (2026-10-02) - Reforma exención de placas vehiculares +3\|La Gaceta 37261]] del 2026-10-02 |
 | Páginas | A. 30 - 34 |
 | Según el sumario de La Gaceta | Decreto No. 196-2026 |
 

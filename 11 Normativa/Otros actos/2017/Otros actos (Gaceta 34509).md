@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34509
 gaceta_fecha: "2017-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34509 (2017-12-05)|La Gaceta 34509]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34509 (2017-12-05) - Suspensión de garantías por seis días +1|La Gaceta 34509]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171205-34509/download"
@@ -21,7 +21,7 @@ huella: "e33f50902e05bdcb"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34509 (2017-12-05)\|La Gaceta 34509]] del 2017-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34509 (2017-12-05) - Suspensión de garantías por seis días +1\|La Gaceta 34509]] del 2017-12-05 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

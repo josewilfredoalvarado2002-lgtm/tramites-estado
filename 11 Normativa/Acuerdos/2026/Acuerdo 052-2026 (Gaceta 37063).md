@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 052-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37063
 gaceta_fecha: "2026-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37063 (2026-02-06)|La Gaceta 37063]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37063 (2026-02-06) - Ley Medidas Excepcionales Salud +52|La Gaceta 37063]]"
 paginas: "A. 51"
 sumario: "Acuerdos Ejecutivos Nos. 001-2026, 002-2026, 003-2026, 004-2026, 005-2026, 006-2026, 007-2026, 009-2026, 010-2026, 0011-2026, 012-2026, 016-2026, 019-2026, 020-2026, 021-2026, 022-2026, 023-2026, 024-2026, 025-2026, 027-2026, 028-2026, 029-2026, 030-2026, 032-2026, 033-2026, 036-2026, 037-2026, 038-2026, 039-2026, 040-2026, 041-2026, 042-2026, 044-2026, 045-2026, 046-2026, 048-2026, 050-2026, 052-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260206-37063/download"
@@ -21,7 +21,7 @@ huella: "9cffada52ca80df3"
 | Tipo de acto | Acuerdo |
 | Número | 052-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37063 (2026-02-06)\|La Gaceta 37063]] del 2026-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37063 (2026-02-06) - Ley Medidas Excepcionales Salud +52\|La Gaceta 37063]] del 2026-02-06 |
 | Páginas | A. 51 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 001-2026, 002-2026, 003-2026, 004-2026, 005-2026, 006-2026, 007-2026, 009-2026, 010-2026, 0011-2026, 012-2026, 016-2026, 019-2026, 020-2026, 021-2026, 022-2026, 023-2026, 024-2026, 025-2026, 027-2026, 028-2026, 029-2026, 030-2026, 032-2026, 033-2026, 036-2026, 037-2026, 038-2026, 039-2026, 040-2026, 041-2026, 042-2026, 044-2026, 045-2026, 046-2026, 048-2026, 050-2026, 052-2026 |
 

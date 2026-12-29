@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 32-2022"
 emisor: "Presidencia de la República de Hondurras"
 gaceta_numero: 35876
 gaceta_fecha: "2022-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35876 (2022-03-18)|La Gaceta 35876]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35876 (2022-03-18) - Nombramiento de Secretaria de Turismo +1|La Gaceta 35876]]"
 paginas: "A. 1"
 sumario: "Acuerdo Ejecutivo No. 32-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220318-35876/download"
@@ -21,7 +21,7 @@ huella: "4cfd15ac94111e80"
 | Tipo de acto | Acuerdo |
 | Número | 32-2022 |
 | Emisor | Presidencia de la República de Hondurras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35876 (2022-03-18)\|La Gaceta 35876]] del 2022-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35876 (2022-03-18) - Nombramiento de Secretaria de Turismo +1\|La Gaceta 35876]] del 2022-03-18 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 32-2022 |
 

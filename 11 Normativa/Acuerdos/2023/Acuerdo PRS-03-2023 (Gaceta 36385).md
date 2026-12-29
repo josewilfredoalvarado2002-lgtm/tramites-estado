@@ -6,7 +6,7 @@ titulo: "ACUERDO No. PRS-03-2023"
 emisor: "PROGRAMA DE LA RED SOLIDARIA"
 gaceta_numero: 36385
 gaceta_fecha: "2023-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36385 (2023-11-16)|La Gaceta 36385]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36385 (2023-11-16) - Unidad de Gestión de Calidad de la ARSA +3|La Gaceta 36385]]"
 paginas: "A. 9 - 15"
 sumario: "Acuerdo No. PRS-03-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231116-36385/download"
@@ -21,7 +21,7 @@ huella: "f95d2c39617b5e2c"
 | Tipo de acto | Acuerdo |
 | Número | PRS-03-2023 |
 | Emisor | PROGRAMA DE LA RED SOLIDARIA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36385 (2023-11-16)\|La Gaceta 36385]] del 2023-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36385 (2023-11-16) - Unidad de Gestión de Calidad de la ARSA +3\|La Gaceta 36385]] del 2023-11-16 |
 | Páginas | A. 9 - 15 |
 | Según el sumario de La Gaceta | Acuerdo No. PRS-03-2023 |
 

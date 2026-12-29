@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 02-2020"
 emisor: "Consejo Nacional Electoral CERTIFICACIÓN"
 gaceta_numero: 35315
 gaceta_fecha: "2020-07-16"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16)|La Gaceta 35315]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16) - Reforma Ley de Auxilio al Sector Productivo +6|La Gaceta 35315]]"
 paginas: "A. 35 - 40"
 sumario: "Certificación Acuerdo No. 02-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200716-35315/download"
@@ -21,7 +21,7 @@ huella: "1953b28fd312ecf8"
 | Tipo de acto | Acuerdo |
 | Número | 02-2020 |
 | Emisor | Consejo Nacional Electoral CERTIFICACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16)\|La Gaceta 35315]] del 2020-07-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35315 (2020-07-16) - Reforma Ley de Auxilio al Sector Productivo +6\|La Gaceta 35315]] del 2020-07-16 |
 | Páginas | A. 35 - 40 |
 | Según el sumario de La Gaceta | Certificación Acuerdo No. 02-2020 |
 

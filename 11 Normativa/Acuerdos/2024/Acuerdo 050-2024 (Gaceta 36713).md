@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 050-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36713
 gaceta_fecha: "2024-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36713 (2024-12-12)|La Gaceta 36713]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36713 (2024-12-12) - Comité Técnico del Reglamento EUDR +1|La Gaceta 36713]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo No. 050-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241212-36713/download"
@@ -21,7 +21,7 @@ huella: "49ecbca0819eb26a"
 | Tipo de acto | Acuerdo |
 | Número | 050-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36713 (2024-12-12)\|La Gaceta 36713]] del 2024-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36713 (2024-12-12) - Comité Técnico del Reglamento EUDR +1\|La Gaceta 36713]] del 2024-12-12 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 050-2024 |
 

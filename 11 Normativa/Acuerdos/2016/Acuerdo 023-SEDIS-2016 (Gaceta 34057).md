@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 023-SEDIS-2016"
 emisor: "TITUTO NACIONAL DE JUBILACIONES Y PENSIONES"
 gaceta_numero: 34057
 gaceta_fecha: "2016-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34057 (2016-06-11)|La Gaceta 34057]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34057 (2016-06-11) - Reglamento Ley del INJUPEMP +1|La Gaceta 34057]]"
 paginas: "A. 1 - 11"
 sumario: "Acuerdo Ejecutivo No. 023-SEDIS-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160611-34057/download"
@@ -21,7 +21,7 @@ huella: "93f28075fb632cd9"
 | Tipo de acto | Acuerdo |
 | Número | 023-SEDIS-2016 |
 | Emisor | TITUTO NACIONAL DE JUBILACIONES Y PENSIONES |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34057 (2016-06-11)\|La Gaceta 34057]] del 2016-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34057 (2016-06-11) - Reglamento Ley del INJUPEMP +1\|La Gaceta 34057]] del 2016-06-11 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 023-SEDIS-2016 |
 

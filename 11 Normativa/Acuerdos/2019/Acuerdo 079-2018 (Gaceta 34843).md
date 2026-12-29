@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 079-2018"
 emisor: "PRESIDENCIA DE LA REPÚBLICA"
 gaceta_numero: 34843
 gaceta_fecha: "2019-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34843 (2019-01-12)|La Gaceta 34843]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34843 (2019-01-12) - Transferencia de inmueble por la PGR +1|La Gaceta 34843]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo número 079-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190112-34843/download"
@@ -21,7 +21,7 @@ huella: "5588250fdbf03fbe"
 | Tipo de acto | Acuerdo |
 | Número | 079-2018 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34843 (2019-01-12)\|La Gaceta 34843]] del 2019-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34843 (2019-01-12) - Transferencia de inmueble por la PGR +1\|La Gaceta 34843]] del 2019-01-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 079-2018 |
 

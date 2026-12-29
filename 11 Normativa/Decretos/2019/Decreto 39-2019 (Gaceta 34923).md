@@ -6,7 +6,7 @@ titulo: "DECRETO No. 39-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34923
 gaceta_fecha: "2019-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34923 (2019-04-16)|La Gaceta 34923]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34923 (2019-04-16) - Traslados de personal en Gobernación +5|La Gaceta 34923]]"
 paginas: "A. 4"
 sumario: "Decreto No. 39-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190416-34923/download"
@@ -21,7 +21,7 @@ huella: "7606c8ad591377b8"
 | Tipo de acto | Decreto |
 | Número | 39-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34923 (2019-04-16)\|La Gaceta 34923]] del 2019-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34923 (2019-04-16) - Traslados de personal en Gobernación +5\|La Gaceta 34923]] del 2019-04-16 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Decreto No. 39-2019 |
 

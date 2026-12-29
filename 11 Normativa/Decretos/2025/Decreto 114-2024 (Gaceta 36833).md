@@ -6,7 +6,7 @@ titulo: "DECRETO No. 114-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36833
 gaceta_fecha: "2025-05-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09)|La Gaceta 36833]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09) - Reforma Ley de Fomento para la Lectura +2|La Gaceta 36833]]"
 paginas: "A. 7 - 9"
 sumario: "Decreto No. 114-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250509-36833/download"
@@ -21,7 +21,7 @@ huella: "11d3ccdf40fb4e2d"
 | Tipo de acto | Decreto |
 | Número | 114-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09)\|La Gaceta 36833]] del 2025-05-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36833 (2025-05-09) - Reforma Ley de Fomento para la Lectura +2\|La Gaceta 36833]] del 2025-05-09 |
 | Páginas | A. 7 - 9 |
 | Según el sumario de La Gaceta | Decreto No. 114-2024 |
 

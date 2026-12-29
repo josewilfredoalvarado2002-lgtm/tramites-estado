@@ -6,7 +6,7 @@ titulo: "CERTIFICACION"
 emisor: "No consta en la fuente"
 gaceta_numero: 33703
 gaceta_fecha: "2015-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33703 (2015-04-11)|La Gaceta 33703]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33703 (2015-04-11) - Anulación de cancelación de personal +5|La Gaceta 33703]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150411-33703/download"
@@ -21,7 +21,7 @@ huella: "7527969b8bd7a550"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33703 (2015-04-11)\|La Gaceta 33703]] del 2015-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33703 (2015-04-11) - Anulación de cancelación de personal +5\|La Gaceta 33703]] del 2015-04-11 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

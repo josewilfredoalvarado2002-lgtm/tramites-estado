@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 0602-ARSA-2026"
 emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 37300
 gaceta_fecha: "2026-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37300 (2026-11-20)|La Gaceta 37300]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37300 (2026-11-20) - Reglamento Ley del Retorno de Migrantes +7|La Gaceta 37300]]"
 paginas: "A. 11 - 16"
 sumario: "ACUERDO NÚMERO 0602-ARSA-2026; SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL: Acuerdo C.G. No. 004-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261120-37300/download"
@@ -21,7 +21,7 @@ huella: "e7a262875fb40f6a"
 | Tipo de acto | Acuerdo |
 | Número | 0602-ARSA-2026 |
 | Emisor | Agencia de Regulación Sanitaria (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37300 (2026-11-20)\|La Gaceta 37300]] del 2026-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37300 (2026-11-20) - Reglamento Ley del Retorno de Migrantes +7\|La Gaceta 37300]] del 2026-11-20 |
 | Páginas | A. 11 - 16 |
 | Según el sumario de La Gaceta | ACUERDO NÚMERO 0602-ARSA-2026; SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL: Acuerdo C.G. No. 004-2026 |
 

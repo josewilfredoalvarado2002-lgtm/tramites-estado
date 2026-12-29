@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 011-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36527
 gaceta_fecha: "2024-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36527 (2024-05-07)|La Gaceta 36527]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36527 (2024-05-07) - Reforma Ley Cultura Física y Deporte, Sambo +3|La Gaceta 36527]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo No. 011-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240507-36527/download"
@@ -21,7 +21,7 @@ huella: "0c3a9b2ea8352ff2"
 | Tipo de acto | Acuerdo |
 | Número | 011-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36527 (2024-05-07)\|La Gaceta 36527]] del 2024-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36527 (2024-05-07) - Reforma Ley Cultura Física y Deporte, Sambo +3\|La Gaceta 36527]] del 2024-05-07 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 011-2024 |
 

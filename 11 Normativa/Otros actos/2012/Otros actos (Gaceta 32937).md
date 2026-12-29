@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 32937
 gaceta_fecha: "2012-09-29"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32937 (2012-09-29)|La Gaceta 32937]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32937 (2012-09-29) - Manual de las Regiones Sanitarias +1|La Gaceta 32937]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120929-32937/download"
@@ -21,7 +21,7 @@ huella: "1e8109b8733c15d8"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32937 (2012-09-29)\|La Gaceta 32937]] del 2012-09-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32937 (2012-09-29) - Manual de las Regiones Sanitarias +1\|La Gaceta 32937]] del 2012-09-29 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

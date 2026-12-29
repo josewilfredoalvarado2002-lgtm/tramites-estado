@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 027-A-2021"
 emisor: "Presidencia de la República"
 gaceta_numero: 35642
 gaceta_fecha: "2021-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35642 (2021-06-29)|La Gaceta 35642]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35642 (2021-06-29) - Donación de inmueble al Poder Judicial +5|La Gaceta 35642]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo número 027-A-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210629-35642/download"
@@ -21,7 +21,7 @@ huella: "c7bf69bdcf727441"
 | Tipo de acto | Acuerdo |
 | Número | 027-A-2021 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35642 (2021-06-29)\|La Gaceta 35642]] del 2021-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35642 (2021-06-29) - Donación de inmueble al Poder Judicial +5\|La Gaceta 35642]] del 2021-06-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 027-A-2021 |
 

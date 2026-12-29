@@ -6,7 +6,7 @@ titulo: "DECRETO No. 66-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32954
 gaceta_fecha: "2012-10-22"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32954 (2012-10-22)|La Gaceta 32954]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32954 (2012-10-22) - Contrato de energía hidroeléctrica Churune +2|La Gaceta 32954]]"
 paginas: "A. 8 - 15"
 sumario: "Decreto No. 28-2012Decreto No. 66-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121022-32954/download"
@@ -21,7 +21,7 @@ huella: "affb8245f49d8099"
 | Tipo de acto | Decreto |
 | Número | 66-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32954 (2012-10-22)\|La Gaceta 32954]] del 2012-10-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32954 (2012-10-22) - Contrato de energía hidroeléctrica Churune +2\|La Gaceta 32954]] del 2012-10-22 |
 | Páginas | A. 8 - 15 |
 | Según el sumario de La Gaceta | Decreto No. 28-2012Decreto No. 66-2012. |
 

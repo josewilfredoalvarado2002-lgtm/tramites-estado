@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 013-2016"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33965
 gaceta_fecha: "2016-02-20"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33965 (2016-02-20)|La Gaceta 33965]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33965 (2016-02-20) - Contingente de maíz blanco 2016 +1|La Gaceta 33965]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Ministeriales Nos. 013-2016, 014-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160220-33965/download"
@@ -21,7 +21,7 @@ huella: "c5c54e1183aabd05"
 | Tipo de acto | Acuerdo |
 | Número | 013-2016 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33965 (2016-02-20)\|La Gaceta 33965]] del 2016-02-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33965 (2016-02-20) - Contingente de maíz blanco 2016 +1\|La Gaceta 33965]] del 2016-02-20 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 013-2016, 014-2016. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No.08-2024"
 emisor: "Consejo Nacional Electoral (CNE)"
 gaceta_numero: 36611
 gaceta_fecha: "2024-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36611 (2024-08-13)|La Gaceta 36611]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36611 (2024-08-13) - Reglamento de Observación Electoral +3|La Gaceta 36611]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Acuerdo No.08-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240813-36611/download"
@@ -21,7 +21,7 @@ huella: "55cc090ac2ed2d56"
 | Tipo de acto | Acuerdo |
 | Número | 08-2024 |
 | Emisor | Consejo Nacional Electoral (CNE) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36611 (2024-08-13)\|La Gaceta 36611]] del 2024-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36611 (2024-08-13) - Reglamento de Observación Electoral +3\|La Gaceta 36611]] del 2024-08-13 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No.08-2024 |
 

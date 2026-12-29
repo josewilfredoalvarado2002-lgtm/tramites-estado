@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 045-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33342
 gaceta_fecha: "2014-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33342 (2014-01-30)|La Gaceta 33342]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33342 (2014-01-30) - Bonificación Especial Compensatoria +2|La Gaceta 33342]]"
 paginas: "A. 2 - 7"
 sumario: "Acuerdos Ejecutivos Nos.: 003-2014 y 045-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140130-33342/download"
@@ -21,7 +21,7 @@ huella: "7fdef20365891287"
 | Tipo de acto | Acuerdo |
 | Número | 045-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33342 (2014-01-30)\|La Gaceta 33342]] del 2014-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33342 (2014-01-30) - Bonificación Especial Compensatoria +2\|La Gaceta 33342]] del 2014-01-30 |
 | Páginas | A. 2 - 7 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 003-2014 y 045-2013. |
 

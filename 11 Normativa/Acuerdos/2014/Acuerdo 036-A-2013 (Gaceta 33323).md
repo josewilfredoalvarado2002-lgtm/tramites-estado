@@ -6,7 +6,7 @@ titulo: "ACUERDO-036-A-2013."
 emisor: "DE PROCEDIMIENTOS PARA LA CERTIFICACIÓN Y REGISTRO DE RESERVAS NATURALES PRIVADAS"
 gaceta_numero: 33323
 gaceta_fecha: "2014-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08)|La Gaceta 33323]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08) - Convenios de Comanejo en Áreas Protegidas +5|La Gaceta 33323]]"
 paginas: "A. 9 - 24"
 sumario: "Acuerdos Nos.:034-A-2013, 035-A-2013, 036-A-2013, y ICF-037-A-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140108-33323/download"
@@ -21,7 +21,7 @@ huella: "fc27396d7ebcca2e"
 | Tipo de acto | Acuerdo |
 | Número | 036-A-2013 |
 | Emisor | DE PROCEDIMIENTOS PARA LA CERTIFICACIÓN Y REGISTRO DE RESERVAS NATURALES PRIVADAS |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08)\|La Gaceta 33323]] del 2014-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08) - Convenios de Comanejo en Áreas Protegidas +5\|La Gaceta 33323]] del 2014-01-08 |
 | Páginas | A. 9 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Nos.:034-A-2013, 035-A-2013, 036-A-2013, y ICF-037-A-2013. |
 

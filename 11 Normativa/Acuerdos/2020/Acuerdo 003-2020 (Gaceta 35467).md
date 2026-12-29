@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 003-2020"
 emisor: "Secretaría de Salud"
 gaceta_numero: 35467
 gaceta_fecha: "2020-12-22"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35467 (2020-12-22)|La Gaceta 35467]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35467 (2020-12-22) - Reforma Decreto 148-2020, Reglas Fiscales +4|La Gaceta 35467]]"
 paginas: "A. 18 - 24"
 sumario: "Acuerdo Ejecutivo No. 003-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201222-35467/download"
@@ -21,7 +21,7 @@ huella: "18b8402859f9b6bc"
 | Tipo de acto | Acuerdo |
 | Número | 003-2020 |
 | Emisor | Secretaría de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35467 (2020-12-22)\|La Gaceta 35467]] del 2020-12-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35467 (2020-12-22) - Reforma Decreto 148-2020, Reglas Fiscales +4\|La Gaceta 35467]] del 2020-12-22 |
 | Páginas | A. 18 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 003-2020 |
 

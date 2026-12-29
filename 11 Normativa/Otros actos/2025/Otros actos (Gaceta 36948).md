@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos de DeclaratoriaDE-DCHA-012-202
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 36948
 gaceta_fecha: "2025-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36948 (2025-09-22)|La Gaceta 36948]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36948 (2025-09-22) - Zona de Protección, El Manantial|La Gaceta 36948]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdos de DeclaratoriaDE-DCHA-012-2025, DE-DCHA-013-2025,DE-DCHA-014-2025, DE-DCHA-015-2025,DE-DCHA-016-2025, DE-DCHA-018-2025,DE-DCHA-019-2025, DE-DCHA-020-2025,DE-DCHA-021-2025, DE-DCHA-022-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250922-36948/download"
@@ -21,7 +21,7 @@ huella: "6a510f8467dfa18c"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36948 (2025-09-22)\|La Gaceta 36948]] del 2025-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36948 (2025-09-22) - Zona de Protección, El Manantial\|La Gaceta 36948]] del 2025-09-22 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdos de DeclaratoriaDE-DCHA-012-2025, DE-DCHA-013-2025,DE-DCHA-014-2025, DE-DCHA-015-2025,DE-DCHA-016-2025, DE-DCHA-018-2025,DE-DCHA-019-2025, DE-DCHA-020-2025,DE-DCHA-021-2025, DE-DCHA-022-2025 |
 

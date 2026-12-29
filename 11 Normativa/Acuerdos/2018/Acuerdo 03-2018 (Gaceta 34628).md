@@ -6,7 +6,7 @@ titulo: "ACUERDO No.03/2018.- Sesión No.3724 del 20 de abril de"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 34628
 gaceta_fecha: "2018-04-30"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34628 (2018-04-30)|La Gaceta 34628]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34628 (2018-04-30) - Reforma Reglamento Directorio del BCH +1|La Gaceta 34628]]"
 paginas: "A. 3 - 13"
 sumario: "Acuerdos Nos. 02/2018, 03/2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180430-34628/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 03/2018 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34628 (2018-04-30)\|La Gaceta 34628]] del 2018-04-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34628 (2018-04-30) - Reforma Reglamento Directorio del BCH +1\|La Gaceta 34628]] del 2018-04-30 |
 | Páginas | A. 3 - 13 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 02/2018, 03/2018 |
 

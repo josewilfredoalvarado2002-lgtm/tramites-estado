@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 239-2023"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36375
 gaceta_fecha: "2023-11-04"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36375 (2023-11-04)|La Gaceta 36375]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36375 (2023-11-04) - Nombramientos y cancelaciones (8)|La Gaceta 36375]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Ejecutivos Nos. 239-2023, 242-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231104-36375/download"
@@ -21,7 +21,7 @@ huella: "57ce46d1f505deeb"
 | Tipo de acto | Acuerdo |
 | Número | 239-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36375 (2023-11-04)\|La Gaceta 36375]] del 2023-11-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36375 (2023-11-04) - Nombramientos y cancelaciones (8)\|La Gaceta 36375]] del 2023-11-04 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 239-2023, 242-2023 |
 

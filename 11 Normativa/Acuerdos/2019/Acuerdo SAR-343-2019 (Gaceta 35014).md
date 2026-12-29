@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-343-2019"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 35014
 gaceta_fecha: "2019-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35014 (2019-08-05)|La Gaceta 35014]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35014 (2019-08-05) - Declaración Mensual de Compras +1|La Gaceta 35014]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo número SAR-343-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190805-35014/download"
@@ -21,7 +21,7 @@ huella: "8d2ab40790a2b046"
 | Tipo de acto | Acuerdo |
 | Número | SAR-343-2019 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35014 (2019-08-05)\|La Gaceta 35014]] del 2019-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35014 (2019-08-05) - Declaración Mensual de Compras +1\|La Gaceta 35014]] del 2019-08-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo número SAR-343-2019 |
 

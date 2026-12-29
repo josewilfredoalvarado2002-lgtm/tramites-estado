@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. IDECOAS-0011-2018"
 emisor: "Instituto de Desarrollo Comunitario, Agua y Saneamiento"
 gaceta_numero: 34840
 gaceta_fecha: "2019-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09)|La Gaceta 34840]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09) - Reforma Ley Orgánica del Poder Legislativo +4|La Gaceta 34840]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdos Nos. IDECOAS-0011-2018, 0012-2018, 013-2018, 014-2018, 015-2018, 016-2018, 024-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190109-34840/download"
@@ -21,7 +21,7 @@ huella: "4e97274eafa06d2c"
 | Tipo de acto | Acuerdo |
 | Número | IDECOAS-0011-2018 |
 | Emisor | Instituto de Desarrollo Comunitario, Agua y Saneamiento |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09)\|La Gaceta 34840]] del 2019-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34840 (2019-01-09) - Reforma Ley Orgánica del Poder Legislativo +4\|La Gaceta 34840]] del 2019-01-09 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos. IDECOAS-0011-2018, 0012-2018, 013-2018, 014-2018, 015-2018, 016-2018, 024-2018 |
 

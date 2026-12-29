@@ -6,7 +6,7 @@ titulo: "DECRETO No. 252-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33315
 gaceta_fecha: "2013-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33315 (2013-12-28)|La Gaceta 33315]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33315 (2013-12-28) - Reforma Ley Montaña de Botaderos +5|La Gaceta 33315]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Nos.: 252-2013, 261-2013, 272- 2013 y 279-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131228-33315/download"
@@ -21,7 +21,7 @@ huella: "fb2b7634dd0ec8d0"
 | Tipo de acto | Decreto |
 | Número | 252-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33315 (2013-12-28)\|La Gaceta 33315]] del 2013-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33315 (2013-12-28) - Reforma Ley Montaña de Botaderos +5\|La Gaceta 33315]] del 2013-12-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos.: 252-2013, 261-2013, 272- 2013 y 279-2013 |
 

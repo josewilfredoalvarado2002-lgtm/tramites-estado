@@ -6,7 +6,7 @@ titulo: "ACUERDO STSS-259-2011"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 32544
 gaceta_fecha: "2011-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32544 (2011-06-17)|La Gaceta 32544]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32544 (2011-06-17) - Estructura Dirección General de Empleo|La Gaceta 32544]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo STSS-259-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110617-32544/download"
@@ -21,7 +21,7 @@ huella: "806fda46dda063e3"
 | Tipo de acto | Acuerdo |
 | Número | STSS-259-2011 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32544 (2011-06-17)\|La Gaceta 32544]] del 2011-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32544 (2011-06-17) - Estructura Dirección General de Empleo\|La Gaceta 32544]] del 2011-06-17 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo STSS-259-2011. |
 

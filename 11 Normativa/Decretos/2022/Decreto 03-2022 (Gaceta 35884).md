@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 03-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35884
 gaceta_fecha: "2022-03-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35884 (2022-03-28)|La Gaceta 35884]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35884 (2022-03-28) - Reforma Ley de Municipalidades +4|La Gaceta 35884]]"
 paginas: "A. 8 - 12"
 sumario: "Decreto Ejecutivo número 03-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220328-35884/download"
@@ -21,7 +21,7 @@ huella: "07ba419851db961a"
 | Tipo de acto | Decreto |
 | Número | 03-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35884 (2022-03-28)\|La Gaceta 35884]] del 2022-03-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35884 (2022-03-28) - Reforma Ley de Municipalidades +4\|La Gaceta 35884]] del 2022-03-28 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número 03-2022 |
 

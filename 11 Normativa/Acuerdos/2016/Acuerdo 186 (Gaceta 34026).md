@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 186"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34026
 gaceta_fecha: "2016-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34026 (2016-05-06)|La Gaceta 34026]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34026 (2016-05-06) - Delegación en Subsecretario de Finanzas +2|La Gaceta 34026]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Número 186"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160506-34026/download"
@@ -21,7 +21,7 @@ huella: "a08e6e0ea35eba31"
 | Tipo de acto | Acuerdo |
 | Número | 186 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34026 (2016-05-06)\|La Gaceta 34026]] del 2016-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34026 (2016-05-06) - Delegación en Subsecretario de Finanzas +2\|La Gaceta 34026]] del 2016-05-06 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Número 186 |
 

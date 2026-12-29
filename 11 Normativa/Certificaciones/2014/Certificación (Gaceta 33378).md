@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33378
 gaceta_fecha: "2014-03-13"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33378 (2014-03-13)|La Gaceta 33378]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33378 (2014-03-13) - Personalidad jurídica AMIR|La Gaceta 33378]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140313-33378/download"
@@ -21,7 +21,7 @@ huella: "646d7ca4c7dc9dbc"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33378 (2014-03-13)\|La Gaceta 33378]] del 2014-03-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33378 (2014-03-13) - Personalidad jurídica AMIR\|La Gaceta 33378]] del 2014-03-13 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación. |
 

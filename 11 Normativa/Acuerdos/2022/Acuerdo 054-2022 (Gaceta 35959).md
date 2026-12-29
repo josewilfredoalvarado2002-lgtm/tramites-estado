@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 054-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35959
 gaceta_fecha: "2022-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35959 (2022-06-25)|La Gaceta 35959]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35959 (2022-06-25) - Prórroga Acuerdo 110-2020 +1|La Gaceta 35959]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdos Ministeriales números 054-2022, 055-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220625-35959/download"
@@ -21,7 +21,7 @@ huella: "ec076332d0bc4b0f"
 | Tipo de acto | Acuerdo |
 | Número | 054-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35959 (2022-06-25)\|La Gaceta 35959]] del 2022-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35959 (2022-06-25) - Prórroga Acuerdo 110-2020 +1\|La Gaceta 35959]] del 2022-06-25 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales números 054-2022, 055-2022 |
 

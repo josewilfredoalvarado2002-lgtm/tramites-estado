@@ -6,7 +6,7 @@ titulo: "DECRETO No. 251-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32773
 gaceta_fecha: "2012-03-15"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32773 (2012-03-15)|La Gaceta 32773]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32773 (2012-03-15) - Contrato supervisión CA-5 Norte, Sección I +1|La Gaceta 32773]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto No. 251-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120315-32773/download"
@@ -21,7 +21,7 @@ huella: "91d01e965f013942"
 | Tipo de acto | Decreto |
 | Número | 251-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32773 (2012-03-15)\|La Gaceta 32773]] del 2012-03-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32773 (2012-03-15) - Contrato supervisión CA-5 Norte, Sección I +1\|La Gaceta 32773]] del 2012-03-15 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto No. 251-2011. |
 

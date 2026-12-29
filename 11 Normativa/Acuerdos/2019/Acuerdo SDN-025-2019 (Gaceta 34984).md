@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. SDN-025-2019"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34984
 gaceta_fecha: "2019-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34984 (2019-07-01)|La Gaceta 34984]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34984 (2019-07-01) - Reglamento Ley de Aeronáutica Civil +1|La Gaceta 34984]]"
 paginas: "A. 19 - 68"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190701-34984/download"
@@ -21,7 +21,7 @@ huella: "80bcca870f020800"
 | Tipo de acto | Acuerdo |
 | Número | SDN-025-2019 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34984 (2019-07-01)\|La Gaceta 34984]] del 2019-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34984 (2019-07-01) - Reglamento Ley de Aeronáutica Civil +1\|La Gaceta 34984]] del 2019-07-01 |
 | Páginas | A. 19 - 68 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 200-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33045
 gaceta_fecha: "2013-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33045 (2013-02-07)|La Gaceta 33045]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33045 (2013-02-07) - Comisión Interventora de HONDUTEL +3|La Gaceta 33045]]"
 paginas: "A. 1 - 30"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130207-33045/download"
@@ -21,7 +21,7 @@ huella: "5da0df2f46210e9b"
 | Tipo de acto | Decreto |
 | Número | 200-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33045 (2013-02-07)\|La Gaceta 33045]] del 2013-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33045 (2013-02-07) - Comisión Interventora de HONDUTEL +3\|La Gaceta 33045]] del 2013-02-07 |
 | Páginas | A. 1 - 30 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

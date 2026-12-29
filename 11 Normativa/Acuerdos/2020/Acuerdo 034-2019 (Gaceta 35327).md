@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 034-2019"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y vidas Silvestres"
 gaceta_numero: 35327
 gaceta_fecha: "2020-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35327 (2020-07-28)|La Gaceta 35327]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35327 (2020-07-28) - Restricción de derechos fundamentales +2|La Gaceta 35327]]"
 paginas: "A. 12 - 16"
 sumario: "Acuerdo No. 034-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200728-35327/download"
@@ -21,7 +21,7 @@ huella: "5882d5f96855efce"
 | Tipo de acto | Acuerdo |
 | Número | 034-2019 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y vidas Silvestres |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35327 (2020-07-28)\|La Gaceta 35327]] del 2020-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35327 (2020-07-28) - Restricción de derechos fundamentales +2\|La Gaceta 35327]] del 2020-07-28 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 034-2019 |
 

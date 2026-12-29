@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-017-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33729
 gaceta_fecha: "2015-05-14"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33729 (2015-05-14)|La Gaceta 33729]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33729 (2015-05-14) - Reforma Ley del INJUPEMP +3|La Gaceta 33729]]"
 paginas: "A. 7 - 14"
 sumario: "Decretos Ejecutivos Nos: PCM-017-2015,PCM-018-2015 y PCM-021-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150514-33729/download"
@@ -21,7 +21,7 @@ huella: "c6e4a682836c2ddb"
 | Tipo de acto | Decreto |
 | Número | PCM-017-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33729 (2015-05-14)\|La Gaceta 33729]] del 2015-05-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33729 (2015-05-14) - Reforma Ley del INJUPEMP +3\|La Gaceta 33729]] del 2015-05-14 |
 | Páginas | A. 7 - 14 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos: PCM-017-2015,PCM-018-2015 y PCM-021-2015. |
 

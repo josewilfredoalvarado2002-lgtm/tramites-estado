@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 73-2019"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35164
 gaceta_fecha: "2020-02-01"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35164 (2020-02-01)|La Gaceta 35164]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35164 (2020-02-01) - Reglamento Ley de Actividades Nucleares +1|La Gaceta 35164]]"
 paginas: "A. 1 - 17"
 sumario: "Acuerdos Ejecutivos Nos. 73-2019, 076-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200201-35164/download"
@@ -21,7 +21,7 @@ huella: "8c931c436b17f3cf"
 | Tipo de acto | Acuerdo |
 | Número | 73-2019 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35164 (2020-02-01)\|La Gaceta 35164]] del 2020-02-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35164 (2020-02-01) - Reglamento Ley de Actividades Nucleares +1\|La Gaceta 35164]] del 2020-02-01 |
 | Páginas | A. 1 - 17 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 73-2019, 076-2019 |
 

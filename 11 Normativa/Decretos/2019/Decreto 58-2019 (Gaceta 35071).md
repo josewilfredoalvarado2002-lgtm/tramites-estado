@@ -6,7 +6,7 @@ titulo: "DECRETO No. 58-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35071
 gaceta_fecha: "2019-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35071 (2019-10-11)|La Gaceta 35071]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35071 (2019-10-11) - Reforma Ley de Transporte Terrestre +6|La Gaceta 35071]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos. 58-2019, 61-2019, 114-2019,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191011-35071/download"
@@ -21,7 +21,7 @@ huella: "ed45e44ff9d240ea"
 | Tipo de acto | Decreto |
 | Número | 58-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35071 (2019-10-11)\|La Gaceta 35071]] del 2019-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35071 (2019-10-11) - Reforma Ley de Transporte Terrestre +6\|La Gaceta 35071]] del 2019-10-11 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos. 58-2019, 61-2019, 114-2019, |
 

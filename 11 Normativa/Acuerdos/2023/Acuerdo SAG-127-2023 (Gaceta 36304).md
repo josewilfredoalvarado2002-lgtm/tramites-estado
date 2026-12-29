@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-127-2023"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36304
 gaceta_fecha: "2023-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36304 (2023-08-10)|La Gaceta 36304]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36304 (2023-08-10) - Subsidio a combustibles +5|La Gaceta 36304]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdos Nos. SAG-125-2023, SAG-126-2023, SAG-127-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230810-36304/download"
@@ -21,7 +21,7 @@ huella: "2279a6ca3bb8ce71"
 | Tipo de acto | Acuerdo |
 | Número | SAG-127-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36304 (2023-08-10)\|La Gaceta 36304]] del 2023-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36304 (2023-08-10) - Subsidio a combustibles +5\|La Gaceta 36304]] del 2023-08-10 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-125-2023, SAG-126-2023, SAG-127-2023 |
 

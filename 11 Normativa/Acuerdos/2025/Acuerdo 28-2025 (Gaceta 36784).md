@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO 28-2025"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 36784
 gaceta_fecha: "2025-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36784 (2025-03-07)|La Gaceta 36784]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36784 (2025-03-07) - Reglamento Transmisión de Resultados|La Gaceta 36784]]"
 paginas: "A. 1 - 12"
 sumario: "Certificación, Acuerdo 28-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250307-36784/download"
@@ -21,7 +21,7 @@ huella: "5288f94fb826fb1a"
 | Tipo de acto | Acuerdo |
 | Número | 28-2025 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36784 (2025-03-07)\|La Gaceta 36784]] del 2025-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36784 (2025-03-07) - Reglamento Transmisión de Resultados\|La Gaceta 36784]] del 2025-03-07 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo 28-2025 |
 

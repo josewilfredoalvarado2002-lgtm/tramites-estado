@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D. SENASA 003-2019"
 emisor: "SAG-SENASA SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA"
 gaceta_numero: 34879
 gaceta_fecha: "2019-02-23"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34879 (2019-02-23)|La Gaceta 34879]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34879 (2019-02-23) - Reglamento de la Cadena de Naranja +2|La Gaceta 34879]]"
 paginas: "A. 1 - 7"
 sumario: "Acuerdos C.D.SENASA 003-2019, 004-2019,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190223-34879/download"
@@ -21,7 +21,7 @@ huella: "b40984ec6e9f84b4"
 | Tipo de acto | Acuerdo |
 | Número | 003-2019 |
 | Emisor | SAG-SENASA SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34879 (2019-02-23)\|La Gaceta 34879]] del 2019-02-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34879 (2019-02-23) - Reglamento de la Cadena de Naranja +2\|La Gaceta 34879]] del 2019-02-23 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Acuerdos C.D.SENASA 003-2019, 004-2019, |
 

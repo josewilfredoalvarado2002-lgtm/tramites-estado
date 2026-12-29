@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35943
 gaceta_fecha: "2022-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35943 (2022-06-07)|La Gaceta 35943]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35943 (2022-06-07) - Tribunal de Sentencia de Roatán +1|La Gaceta 35943]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220607-35943/download"
@@ -21,7 +21,7 @@ huella: "f6ddaebfd8441d3f"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35943 (2022-06-07)\|La Gaceta 35943]] del 2022-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35943 (2022-06-07) - Tribunal de Sentencia de Roatán +1\|La Gaceta 35943]] del 2022-06-07 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

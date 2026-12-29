@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 2233-11"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32731
 gaceta_fecha: "2012-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32731 (2012-01-26)|La Gaceta 32731]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32731 (2012-01-26) - Ley de Fondos de Garantía Recíproca +13|La Gaceta 32731]]"
 paginas: "A. 69 - 72"
 sumario: "Acuerdo No. 2233-11."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210126-32730/download"
@@ -21,7 +21,7 @@ huella: "a9fb1a4351082b49"
 | Tipo de acto | Acuerdo |
 | Número | 2233-11 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32731 (2012-01-26)\|La Gaceta 32731]] del 2012-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32731 (2012-01-26) - Ley de Fondos de Garantía Recíproca +13\|La Gaceta 32731]] del 2012-01-26 |
 | Páginas | A. 69 - 72 |
 | Según el sumario de La Gaceta | Acuerdo No. 2233-11. |
 

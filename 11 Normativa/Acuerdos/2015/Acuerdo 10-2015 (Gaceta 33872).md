@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 10-2015"
 emisor: "Secretaría de Salud"
 gaceta_numero: 33872
 gaceta_fecha: "2015-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33872 (2015-11-02)|La Gaceta 33872]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33872 (2015-11-02) - Ampliación presupuestaria 2015 +2|La Gaceta 33872]]"
 paginas: "A. 8 - 9"
 sumario: "Acuerdo No. 10-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151102-33872/download"
@@ -21,7 +21,7 @@ huella: "4b1e54ffdb60e151"
 | Tipo de acto | Acuerdo |
 | Número | 10-2015 |
 | Emisor | Secretaría de Salud |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33872 (2015-11-02)\|La Gaceta 33872]] del 2015-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33872 (2015-11-02) - Ampliación presupuestaria 2015 +2\|La Gaceta 33872]] del 2015-11-02 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 10-2015. |
 

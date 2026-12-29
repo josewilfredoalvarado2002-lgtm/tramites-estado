@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 031-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37314
 gaceta_fecha: "2026-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37314 (2026-12-07)|La Gaceta 37314]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37314 (2026-12-07) - Estructura Organizativa de la SECAPPH +2|La Gaceta 37314]]"
 paginas: "A. 3 - 40"
 sumario: "Acuerdo Ejecutivo Número 062-DP-2026Decreto Ejecutivo Número 031-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261207-37314/download"
@@ -21,7 +21,7 @@ huella: "b136deca977c50db"
 | Tipo de acto | Decreto |
 | Número | 031-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37314 (2026-12-07)\|La Gaceta 37314]] del 2026-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37314 (2026-12-07) - Estructura Organizativa de la SECAPPH +2\|La Gaceta 37314]] del 2026-12-07 |
 | Páginas | A. 3 - 40 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 062-DP-2026Decreto Ejecutivo Número 031-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 73-2011"
 emisor: "SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR Y POBLACIÓN"
 gaceta_numero: 32709
 gaceta_fecha: "2011-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32709 (2011-12-31)|La Gaceta 32709]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32709 (2011-12-31) - Cancelación en el Cuerpo de Bomberos +2|La Gaceta 32709]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. 71-2011, 73-2011, GDO 075-2011, GDO-074-2011 y N=01-KGDSB-2011. (58-2011 y 260 B-12)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111231-32709/download"
@@ -21,7 +21,7 @@ huella: "e8d0250fb7f3713a"
 | Tipo de acto | Acuerdo |
 | Número | 73-2011 |
 | Emisor | SECRETARÍA DE ESTADO EN LOSDESPACHOS DEL INTERIOR Y POBLACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32709 (2011-12-31)\|La Gaceta 32709]] del 2011-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32709 (2011-12-31) - Cancelación en el Cuerpo de Bomberos +2\|La Gaceta 32709]] del 2011-12-31 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 71-2011, 73-2011, GDO 075-2011, GDO-074-2011 y N=01-KGDSB-2011. (58-2011 y 260 B-12). |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 92-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32870
 gaceta_fecha: "2012-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32870 (2012-07-12)|La Gaceta 32870]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32870 (2012-07-12) - Reforma Ley Fortalecimiento Ingresos +3|La Gaceta 32870]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto No. 85-2012, 91-2012, 92-2012y 93-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120712-32870/download"
@@ -21,7 +21,7 @@ huella: "186206c690e793af"
 | Tipo de acto | Decreto |
 | Número | 92-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32870 (2012-07-12)\|La Gaceta 32870]] del 2012-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32870 (2012-07-12) - Reforma Ley Fortalecimiento Ingresos +3\|La Gaceta 32870]] del 2012-07-12 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 85-2012, 91-2012, 92-2012y 93-2012. |
 

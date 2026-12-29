@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 003-2016"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 34134
 gaceta_fecha: "2016-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34134 (2016-09-09)|La Gaceta 34134]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34134 (2016-09-09) - Reglamento de Paridad y Alternancia +1|La Gaceta 34134]]"
 paginas: "A. 1 - 15"
 sumario: "Acuerdo Número 003-2016Resolución No. 018-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160909-34134/download"
@@ -21,7 +21,7 @@ huella: "61a7ea69aecc126e"
 | Tipo de acto | Acuerdo |
 | Número | 003-2016 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34134 (2016-09-09)\|La Gaceta 34134]] del 2016-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34134 (2016-09-09) - Reglamento de Paridad y Alternancia +1\|La Gaceta 34134]] del 2016-09-09 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | Acuerdo Número 003-2016Resolución No. 018-2016 |
 

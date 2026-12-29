@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 026-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36581
 gaceta_fecha: "2024-07-09"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36581 (2024-07-09)|La Gaceta 36581]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36581 (2024-07-09) - Garantía de Normas Técnicas Forestales +1|La Gaceta 36581]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdos Nos. 026-2024, 029-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240709-36581/download"
@@ -21,7 +21,7 @@ huella: "77d23c580c7e323f"
 | Tipo de acto | Acuerdo |
 | Número | 026-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36581 (2024-07-09)\|La Gaceta 36581]] del 2024-07-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36581 (2024-07-09) - Garantía de Normas Técnicas Forestales +1\|La Gaceta 36581]] del 2024-07-09 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 026-2024, 029-2024 |
 

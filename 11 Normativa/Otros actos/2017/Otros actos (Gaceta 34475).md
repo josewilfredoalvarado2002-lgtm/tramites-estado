@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Nos. 322-2017, 327-2017 y 330-
 emisor: "SECRETARÍA DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 34475
 gaceta_fecha: "2017-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34475 (2017-10-26)|La Gaceta 34475]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34475 (2017-10-26) - Contrato de consultoría 040 en emergencia|La Gaceta 34475]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdos Nos. 322-2017, 327-2017 y 330-2017.; Decretos Ejecutivos Nos. 003-2017 y 067-2017; Decretos Nos. 73-2017 y 82-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171026-34475/download"
@@ -21,7 +21,7 @@ huella: "2657910cde4ee7cf"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34475 (2017-10-26)\|La Gaceta 34475]] del 2017-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34475 (2017-10-26) - Contrato de consultoría 040 en emergencia\|La Gaceta 34475]] del 2017-10-26 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 322-2017, 327-2017 y 330-2017.; Decretos Ejecutivos Nos. 003-2017 y 067-2017; Decretos Nos. 73-2017 y 82-2017 |
 

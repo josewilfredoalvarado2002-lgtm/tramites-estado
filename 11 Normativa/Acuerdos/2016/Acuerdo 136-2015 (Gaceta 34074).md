@@ -6,7 +6,7 @@ titulo: "ACUERDO CONACAFE S.O. No. 136/2015"
 emisor: "Consejo Nacional del Café"
 gaceta_numero: 34074
 gaceta_fecha: "2016-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34074 (2016-07-01)|La Gaceta 34074]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34074 (2016-07-01) - Reglamento de Comercialización de Café +1|La Gaceta 34074]]"
 paginas: "A. 1 - 25"
 sumario: "Acuerdo CONACAFE S.O No. 136/2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160701-34074/download"
@@ -21,7 +21,7 @@ huella: "0560a3e52c0a72b8"
 | Tipo de acto | Acuerdo |
 | Número | 136/2015 |
 | Emisor | Consejo Nacional del Café |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34074 (2016-07-01)\|La Gaceta 34074]] del 2016-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34074 (2016-07-01) - Reglamento de Comercialización de Café +1\|La Gaceta 34074]] del 2016-07-01 |
 | Páginas | A. 1 - 25 |
 | Según el sumario de La Gaceta | Acuerdo CONACAFE S.O No. 136/2015 |
 

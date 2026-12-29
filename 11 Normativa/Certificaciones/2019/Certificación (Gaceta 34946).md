@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34946
 gaceta_fecha: "2019-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34946 (2019-05-17)|La Gaceta 34946]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34946 (2019-05-17) - Cancelación de Contrato de Fideicomiso +1|La Gaceta 34946]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190517-34946/download"
@@ -21,7 +21,7 @@ huella: "92a87e11073eda70"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34946 (2019-05-17)\|La Gaceta 34946]] del 2019-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34946 (2019-05-17) - Cancelación de Contrato de Fideicomiso +1\|La Gaceta 34946]] del 2019-05-17 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

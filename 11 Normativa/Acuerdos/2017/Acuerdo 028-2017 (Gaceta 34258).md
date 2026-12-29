@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 028-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34258
 gaceta_fecha: "2017-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34258 (2017-02-06)|La Gaceta 34258]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34258 (2017-02-06) - Reglamento Comité Corredores Biológicos +3|La Gaceta 34258]]"
 paginas: "A. 12 - 16"
 sumario: "Acuerdos números: 028-2017, 029"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170205-34258/download"
@@ -21,7 +21,7 @@ huella: "81c213f138e2a33b"
 | Tipo de acto | Acuerdo |
 | Número | 028-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34258 (2017-02-06)\|La Gaceta 34258]] del 2017-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34258 (2017-02-06) - Reglamento Comité Corredores Biológicos +3\|La Gaceta 34258]] del 2017-02-06 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Acuerdos números: 028-2017, 029 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 139-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37211
 gaceta_fecha: "2026-08-04"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37211 (2026-08-04)|La Gaceta 37211]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37211 (2026-08-04) - Integrantes de la Asamblea del FONAC +3|La Gaceta 37211]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdos Números 139-2026, 415-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260804-37211/download"
@@ -21,7 +21,7 @@ huella: "4efa8bd7a01cb263"
 | Tipo de acto | Acuerdo |
 | Número | 139-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37211 (2026-08-04)\|La Gaceta 37211]] del 2026-08-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37211 (2026-08-04) - Integrantes de la Asamblea del FONAC +3\|La Gaceta 37211]] del 2026-08-04 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Números 139-2026, 415-2026 |
 

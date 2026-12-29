@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 015-2012."
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 32996
 gaceta_fecha: "2012-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32996 (2012-12-10)|La Gaceta 32996]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32996 (2012-12-10) - Declaratoria de elecciones primarias 2012|La Gaceta 32996]]"
 paginas: "A. 1 - 256"
 sumario: "TRIBUNAL SUPREMO ELECTORAL015-2012 Acuerda: EMITIR LA DECLARATORIA DE ELECCIONES DEL PROCESO ELECTORAL PRIMARIO 2012, PARA LOS PARTIDOS LIBERAL, NACIONAL Y LIBERTAD Y REFUNDACIÓN."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121210-32996/download"
@@ -21,7 +21,7 @@ huella: "8afc384f7076a7a6"
 | Tipo de acto | Acuerdo |
 | Número | 015-2012 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32996 (2012-12-10)\|La Gaceta 32996]] del 2012-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32996 (2012-12-10) - Declaratoria de elecciones primarias 2012\|La Gaceta 32996]] del 2012-12-10 |
 | Páginas | A. 1 - 256 |
 | Según el sumario de La Gaceta | TRIBUNAL SUPREMO ELECTORAL015-2012 Acuerda: EMITIR LA DECLARATORIA DE ELECCIONES DEL PROCESO ELECTORAL PRIMARIO 2012, PARA LOS PARTIDOS LIBERAL, NACIONAL Y LIBERTAD Y REFUNDACIÓN. |
 

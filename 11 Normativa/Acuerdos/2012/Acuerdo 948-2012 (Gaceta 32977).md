@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 948-2012"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 32977
 gaceta_fecha: "2012-11-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32977 (2012-11-17)|La Gaceta 32977]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32977 (2012-11-17) - Reglamento de Alimentación Escolar +1|La Gaceta 32977]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 948-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121117-32977/download"
@@ -21,7 +21,7 @@ huella: "1f4e9cf5214d3ec7"
 | Tipo de acto | Acuerdo |
 | Número | 948-2012 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32977 (2012-11-17)\|La Gaceta 32977]] del 2012-11-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32977 (2012-11-17) - Reglamento de Alimentación Escolar +1\|La Gaceta 32977]] del 2012-11-17 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 948-2012 |
 

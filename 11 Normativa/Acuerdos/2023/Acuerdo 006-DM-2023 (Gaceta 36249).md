@@ -6,7 +6,7 @@ titulo: "ACUERDO 006-DM-2023"
 emisor: "DIRECCIÓN DE GESTIÓN POR RESULTADOS"
 gaceta_numero: 36249
 gaceta_fecha: "2023-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36249 (2023-06-08)|La Gaceta 36249]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36249 (2023-06-08) - Reglamento de Organización de la DIGER|La Gaceta 36249]]"
 paginas: "A. 1 - 32"
 sumario: "Acuerdo 006-DM-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230608-36249/download"
@@ -21,7 +21,7 @@ huella: "ca9903f32f5ef099"
 | Tipo de acto | Acuerdo |
 | Número | 006-DM-2023 |
 | Emisor | DIRECCIÓN DE GESTIÓN POR RESULTADOS |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36249 (2023-06-08)\|La Gaceta 36249]] del 2023-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36249 (2023-06-08) - Reglamento de Organización de la DIGER\|La Gaceta 36249]] del 2023-06-08 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Acuerdo 006-DM-2023 |
 

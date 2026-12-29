@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 038-SJDDHH-2012"
 emisor: "Secretaría de Estado en los Despachos de Justicia y Derechos Humanos"
 gaceta_numero: 32958
 gaceta_fecha: "2012-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32958 (2012-10-26)|La Gaceta 32958]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32958 (2012-10-26) - Indultos +2|La Gaceta 32958]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos.: 038-SJDDHH-2012 y 041-SJDDHH-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121026-32958/download"
@@ -21,7 +21,7 @@ huella: "281a783218e29663"
 | Tipo de acto | Acuerdo |
 | Número | 038-SJDDHH-2012 |
 | Emisor | Secretaría de Estado en los Despachos de Justicia y Derechos Humanos |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32958 (2012-10-26)\|La Gaceta 32958]] del 2012-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32958 (2012-10-26) - Indultos +2\|La Gaceta 32958]] del 2012-10-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 038-SJDDHH-2012 y 041-SJDDHH-2012. |
 

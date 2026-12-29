@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-164-2018"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 34622
 gaceta_fecha: "2018-04-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34622 (2018-04-23)|La Gaceta 34622]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34622 (2018-04-23) - Fideicomiso para compra de medicamentos +2|La Gaceta 34622]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdo No. SCGG-00160-2018; SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo número SAR-164-2018; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-021-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180423-34622/download"
@@ -21,7 +21,7 @@ huella: "f9f326317d8ea868"
 | Tipo de acto | Acuerdo |
 | Número | SAR-164-2018 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34622 (2018-04-23)\|La Gaceta 34622]] del 2018-04-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34622 (2018-04-23) - Fideicomiso para compra de medicamentos +2\|La Gaceta 34622]] del 2018-04-23 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. SCGG-00160-2018; SERVICIO DE ADMINISTRACIÓN DE RENTAS: Acuerdo número SAR-164-2018; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-021-2018 |
 

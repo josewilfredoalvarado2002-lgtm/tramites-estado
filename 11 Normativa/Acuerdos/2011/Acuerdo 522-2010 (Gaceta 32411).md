@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 522-2010"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32411
 gaceta_fecha: "2011-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32411 (2011-01-08)|La Gaceta 32411]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32411 (2011-01-08) - Gastos de matrícula (6)|La Gaceta 32411]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 241-2010, 245-2010,246-2010, 247-2010, 522-2010, 617-2010. (B-8 Acuerdo No. 667-2010"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110108-32411/download"
@@ -21,7 +21,7 @@ huella: "1ed9c921a4391a1c"
 | Tipo de acto | Acuerdo |
 | Número | 522-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32411 (2011-01-08)\|La Gaceta 32411]] del 2011-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32411 (2011-01-08) - Gastos de matrícula (6)\|La Gaceta 32411]] del 2011-01-08 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 241-2010, 245-2010,246-2010, 247-2010, 522-2010, 617-2010. (B-8 Acuerdo No. 667-2010 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 316-2021"
 emisor: "SECRETARÍA DE SALUD"
 gaceta_numero: 35566
 gaceta_fecha: "2021-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35566 (2021-04-09)|La Gaceta 35566]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35566 (2021-04-09) - Unidad Administradora PROSALH|La Gaceta 35566]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 316-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210409-35566/download"
@@ -21,7 +21,7 @@ huella: "d0bc96d53b20672f"
 | Tipo de acto | Acuerdo |
 | Número | 316-2021 |
 | Emisor | SECRETARÍA DE SALUD |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35566 (2021-04-09)\|La Gaceta 35566]] del 2021-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35566 (2021-04-09) - Unidad Administradora PROSALH\|La Gaceta 35566]] del 2021-04-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 316-2021 |
 

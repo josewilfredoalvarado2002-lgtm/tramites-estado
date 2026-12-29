@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 709-2021"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 35597
 gaceta_fecha: "2021-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35597 (2021-05-12)|La Gaceta 35597]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35597 (2021-05-12) - Reglamento de Recursos Genéticos +1|La Gaceta 35597]]"
 paginas: "A. 12"
 sumario: "Acuerdo Ministerial No. 706-2021Acuerdo No. 709-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210512-35597/download"
@@ -21,7 +21,7 @@ huella: "435f4ae5bf1e2697"
 | Tipo de acto | Acuerdo |
 | Número | 709-2021 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35597 (2021-05-12)\|La Gaceta 35597]] del 2021-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35597 (2021-05-12) - Reglamento de Recursos Genéticos +1\|La Gaceta 35597]] del 2021-05-12 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 706-2021Acuerdo No. 709-2021 |
 

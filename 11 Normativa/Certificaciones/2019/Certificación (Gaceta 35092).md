@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Consejo Nacional del Café"
 gaceta_numero: 35092
 gaceta_fecha: "2019-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35092 (2019-11-07)|La Gaceta 35092]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35092 (2019-11-07) - Reforma Código Penal, artículo 635 +6|La Gaceta 35092]]"
 paginas: "A. 14 - 15"
 sumario: "Certificación del Acuerdo Conacafe S.O. No. 167-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191107-35092/download"
@@ -21,7 +21,7 @@ huella: "6b2a779810cb6867"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Consejo Nacional del Café |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35092 (2019-11-07)\|La Gaceta 35092]] del 2019-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35092 (2019-11-07) - Reforma Código Penal, artículo 635 +6\|La Gaceta 35092]] del 2019-11-07 |
 | Páginas | A. 14 - 15 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo Conacafe S.O. No. 167-2019 |
 

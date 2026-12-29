@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 325-2024"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE NIÑEZ, ADOLESCENCIA Y FAMILIA"
 gaceta_numero: 36718
 gaceta_fecha: "2024-12-18"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36718 (2024-12-18)|La Gaceta 36718]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36718 (2024-12-18) - Protocolo de Familias de Protección|La Gaceta 36718]]"
 paginas: "A. 1 - 40"
 sumario: "Acuerdo No. 325-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241218-36718/download"
@@ -21,7 +21,7 @@ huella: "6bd8244b1479505a"
 | Tipo de acto | Acuerdo |
 | Número | 325-2024 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE NIÑEZ, ADOLESCENCIA Y FAMILIA |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36718 (2024-12-18)\|La Gaceta 36718]] del 2024-12-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36718 (2024-12-18) - Protocolo de Familias de Protección\|La Gaceta 36718]] del 2024-12-18 |
 | Páginas | A. 1 - 40 |
 | Según el sumario de La Gaceta | Acuerdo No. 325-2024 |
 

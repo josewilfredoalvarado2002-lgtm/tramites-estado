@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 133-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33638
 gaceta_fecha: "2015-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33638 (2015-01-22)|La Gaceta 33638]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33638 (2015-01-22) - Nombramiento de Enlace con el Congreso|La Gaceta 33638]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 133-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150122-33638/download"
@@ -21,7 +21,7 @@ huella: "5648ce10edaea0e0"
 | Tipo de acto | Acuerdo |
 | Número | 133-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33638 (2015-01-22)\|La Gaceta 33638]] del 2015-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33638 (2015-01-22) - Nombramiento de Enlace con el Congreso\|La Gaceta 33638]] del 2015-01-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 133-2014. |
 

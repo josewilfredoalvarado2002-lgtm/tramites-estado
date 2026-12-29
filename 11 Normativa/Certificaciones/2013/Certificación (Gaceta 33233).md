@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33233
 gaceta_fecha: "2013-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33233 (2013-09-19)|La Gaceta 33233]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33233 (2013-09-19) - Revisión de expedientes de la SERNA +2|La Gaceta 33233]]"
 paginas: "A. 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130919-33233/download"
@@ -21,7 +21,7 @@ huella: "d7ff0fa85f92ef72"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33233 (2013-09-19)\|La Gaceta 33233]] del 2013-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33233 (2013-09-19) - Revisión de expedientes de la SERNA +2\|La Gaceta 33233]] del 2013-09-19 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

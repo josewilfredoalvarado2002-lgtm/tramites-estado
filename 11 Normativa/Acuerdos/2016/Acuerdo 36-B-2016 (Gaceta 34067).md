@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 36-B-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34067
 gaceta_fecha: "2016-06-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34067 (2016-06-23)|La Gaceta 34067]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34067 (2016-06-23) - Reglamento Ley del FONAC|La Gaceta 34067]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo Número 36-B-2016 A. 1-6"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160623-34067/download"
@@ -21,7 +21,7 @@ huella: "08255c778e82fa2c"
 | Tipo de acto | Acuerdo |
 | Número | 36-B-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34067 (2016-06-23)\|La Gaceta 34067]] del 2016-06-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34067 (2016-06-23) - Reglamento Ley del FONAC\|La Gaceta 34067]] del 2016-06-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 36-B-2016 A. 1-6 |
 

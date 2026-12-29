@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-001-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35476
 gaceta_fecha: "2021-01-03"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35476 (2021-01-03)|La Gaceta 35476]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35476 (2021-01-03) - Restricción de derechos fundamentales|La Gaceta 35476]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-001-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210103-35476/download"
@@ -21,7 +21,7 @@ huella: "650b3903207a6448"
 | Tipo de acto | Decreto |
 | Número | PCM-001-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35476 (2021-01-03)\|La Gaceta 35476]] del 2021-01-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35476 (2021-01-03) - Restricción de derechos fundamentales\|La Gaceta 35476]] del 2021-01-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-001-2021 |
 

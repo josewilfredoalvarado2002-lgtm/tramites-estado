@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-045-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32605
 gaceta_fecha: "2011-08-27"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32605 (2011-08-27)|La Gaceta 32605]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32605 (2011-08-27) - Expropiaciones de asentamientos humanos (4)|La Gaceta 32605]]"
 paginas: "A. 5 - 6"
 sumario: "Decretos Nos.: PCM-043-2011, PCM-044-2011, PCM-045-2011 y PCM-046-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110827-32605/download"
@@ -21,7 +21,7 @@ huella: "9954cd7d9a75d066"
 | Tipo de acto | Decreto |
 | Número | PCM-045-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32605 (2011-08-27)\|La Gaceta 32605]] del 2011-08-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32605 (2011-08-27) - Expropiaciones de asentamientos humanos (4)\|La Gaceta 32605]] del 2011-08-27 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Decretos Nos.: PCM-043-2011, PCM-044-2011, PCM-045-2011 y PCM-046-2011. |
 

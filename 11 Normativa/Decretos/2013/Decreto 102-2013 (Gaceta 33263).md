@@ -6,7 +6,7 @@ titulo: "DECRETO No. 102-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33263
 gaceta_fecha: "2013-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33263 (2013-10-28)|La Gaceta 33263]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33263 (2013-10-28) - Reglamento Comisión contra el Contrabando +4|La Gaceta 33263]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto No. 102-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131028-33263-2/download"
@@ -21,7 +21,7 @@ huella: "c77be30055580a9a"
 | Tipo de acto | Decreto |
 | Número | 102-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33263 (2013-10-28)\|La Gaceta 33263]] del 2013-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33263 (2013-10-28) - Reglamento Comisión contra el Contrabando +4\|La Gaceta 33263]] del 2013-10-28 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 102-2013. |
 

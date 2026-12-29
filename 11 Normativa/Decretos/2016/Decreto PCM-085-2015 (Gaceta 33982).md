@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-085-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33982
 gaceta_fecha: "2016-03-11"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33982 (2016-03-11)|La Gaceta 33982]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33982 (2016-03-11) - Reglamento Interno Coordinación de Gobierno +3|La Gaceta 33982]]"
 paginas: "A. 18 - 21"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160311-33982/download"
@@ -21,7 +21,7 @@ huella: "c9d8fa989c906cfa"
 | Tipo de acto | Decreto |
 | Número | PCM-085-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33982 (2016-03-11)\|La Gaceta 33982]] del 2016-03-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33982 (2016-03-11) - Reglamento Interno Coordinación de Gobierno +3\|La Gaceta 33982]] del 2016-03-11 |
 | Páginas | A. 18 - 21 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

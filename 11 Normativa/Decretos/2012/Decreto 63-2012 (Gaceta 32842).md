@@ -6,7 +6,7 @@ titulo: "DECRETO No. 63-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32842
 gaceta_fecha: "2012-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32842 (2012-06-09)|La Gaceta 32842]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32842 (2012-06-09) - Proyecto Boulevard Oeste, interés nacional +1|La Gaceta 32842]]"
 paginas: "A. 3 - 4"
 sumario: "Decreto No. 22-2012 y 63-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120609-32842/download"
@@ -21,7 +21,7 @@ huella: "93a1d9ea2689b1cc"
 | Tipo de acto | Decreto |
 | Número | 63-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32842 (2012-06-09)\|La Gaceta 32842]] del 2012-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32842 (2012-06-09) - Proyecto Boulevard Oeste, interés nacional +1\|La Gaceta 32842]] del 2012-06-09 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 22-2012 y 63-2012. |
 

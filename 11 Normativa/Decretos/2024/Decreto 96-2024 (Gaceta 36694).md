@@ -6,7 +6,7 @@ titulo: "DECRETO No. 96-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36694
 gaceta_fecha: "2024-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36694 (2024-11-20)|La Gaceta 36694]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36694 (2024-11-20) - Préstamo BID 5875-BL-HO|La Gaceta 36694]]"
 paginas: "A. 1 - 80"
 sumario: "Decreto No. 96-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241120-36694/download"
@@ -21,7 +21,7 @@ huella: "b6d905ac3dce23cf"
 | Tipo de acto | Decreto |
 | Número | 96-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36694 (2024-11-20)\|La Gaceta 36694]] del 2024-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36694 (2024-11-20) - Préstamo BID 5875-BL-HO\|La Gaceta 36694]] del 2024-11-20 |
 | Páginas | A. 1 - 80 |
 | Según el sumario de La Gaceta | Decreto No. 96-2024 |
 

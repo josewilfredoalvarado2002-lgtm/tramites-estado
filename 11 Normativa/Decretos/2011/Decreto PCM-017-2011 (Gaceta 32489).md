@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-017-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32489
 gaceta_fecha: "2011-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32489 (2011-04-09)|La Gaceta 32489]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32489 (2011-04-09) - Interpretación Ley del Impuesto sobre Ventas +2|La Gaceta 32489]]"
 paginas: "A. 3 - 4"
 sumario: "Decreto Ejecutivo Número PCM-017-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110409-32489/download"
@@ -21,7 +21,7 @@ huella: "a4c32f7430eafa4f"
 | Tipo de acto | Decreto |
 | Número | PCM-017-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32489 (2011-04-09)\|La Gaceta 32489]] del 2011-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32489 (2011-04-09) - Interpretación Ley del Impuesto sobre Ventas +2\|La Gaceta 32489]] del 2011-04-09 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-017-2011. |
 

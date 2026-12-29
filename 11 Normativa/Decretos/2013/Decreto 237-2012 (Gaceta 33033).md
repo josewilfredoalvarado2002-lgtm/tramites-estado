@@ -6,7 +6,7 @@ titulo: "DECRETO No. 237-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 33033
 gaceta_fecha: "2013-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33033 (2013-01-24)|La Gaceta 33033]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33033 (2013-01-24) - Reforma Ley de Seguridad Poblacional +7|La Gaceta 33033]]"
 paginas: "A. 16 - 20"
 sumario: "Decretos Nos.: 222-2012, 231-2012, 2322012, 233-2012, 234-2012, 235-2012,236-2012 y 237-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130124-33033/download"
@@ -21,7 +21,7 @@ huella: "e43828aedfe5b642"
 | Tipo de acto | Decreto |
 | Número | 237-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33033 (2013-01-24)\|La Gaceta 33033]] del 2013-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33033 (2013-01-24) - Reforma Ley de Seguridad Poblacional +7\|La Gaceta 33033]] del 2013-01-24 |
 | Páginas | A. 16 - 20 |
 | Según el sumario de La Gaceta | Decretos Nos.: 222-2012, 231-2012, 2322012, 233-2012, 234-2012, 235-2012,236-2012 y 237-2012. |
 

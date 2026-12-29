@@ -6,7 +6,7 @@ titulo: "ACUERDO SEN-008-2020"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35267
 gaceta_fecha: "2020-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35267 (2020-05-29)|La Gaceta 35267]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35267 (2020-05-29) - Prórroga para Comercialización Hidrocarburos|La Gaceta 35267]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo SEN-008-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200529-35267/download"
@@ -21,7 +21,7 @@ huella: "1bbcbbbdf4cb5c6f"
 | Tipo de acto | Acuerdo |
 | Número | SEN-008-2020 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35267 (2020-05-29)\|La Gaceta 35267]] del 2020-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35267 (2020-05-29) - Prórroga para Comercialización Hidrocarburos\|La Gaceta 35267]] del 2020-05-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo SEN-008-2020 |
 

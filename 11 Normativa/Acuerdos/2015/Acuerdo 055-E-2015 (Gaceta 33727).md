@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 055-E-2015"
 emisor: "Registro Nacional de las Personas"
 gaceta_numero: 33727
 gaceta_fecha: "2015-05-12"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33727 (2015-05-12)|La Gaceta 33727]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33727 (2015-05-12) - Reforma Reglamento Ley del RNP|La Gaceta 33727]]"
 paginas: "A. 1 - 52"
 sumario: "Acuerdo Número 055-E-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150512-33727/download"
@@ -21,7 +21,7 @@ huella: "ed80150ba623cdd1"
 | Tipo de acto | Acuerdo |
 | Número | 055-E-2015 |
 | Emisor | Registro Nacional de las Personas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33727 (2015-05-12)\|La Gaceta 33727]] del 2015-05-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33727 (2015-05-12) - Reforma Reglamento Ley del RNP\|La Gaceta 33727]] del 2015-05-12 |
 | Páginas | A. 1 - 52 |
 | Según el sumario de La Gaceta | Acuerdo Número 055-E-2015. |
 

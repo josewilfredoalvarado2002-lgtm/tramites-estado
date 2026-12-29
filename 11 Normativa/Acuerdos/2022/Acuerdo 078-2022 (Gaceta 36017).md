@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 078-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36017
 gaceta_fecha: "2022-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36017 (2022-09-01)|La Gaceta 36017]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36017 (2022-09-01) - Reforma Ley de Transporte Terrestre +3|La Gaceta 36017]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo Ministerial No. 078-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220901-36017/download"
@@ -21,7 +21,7 @@ huella: "dfbf54bb95131b83"
 | Tipo de acto | Acuerdo |
 | Número | 078-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36017 (2022-09-01)\|La Gaceta 36017]] del 2022-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36017 (2022-09-01) - Reforma Ley de Transporte Terrestre +3\|La Gaceta 36017]] del 2022-09-01 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 078-2022 |
 

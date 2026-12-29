@@ -6,7 +6,7 @@ titulo: "ACUERDO C.G. No. 029-2024"
 emisor: "Secretaría de Estado en el Despacho de Defensa"
 gaceta_numero: 36741
 gaceta_fecha: "2025-01-16"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36741 (2025-01-16)|La Gaceta 36741]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36741 (2025-01-16) - Ascensos en las Fuerzas Armadas (2)|La Gaceta 36741]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos C.G. No. 029-2024, 030-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250116-36741/download"
@@ -21,7 +21,7 @@ huella: "0be855609b86d6a5"
 | Tipo de acto | Acuerdo |
 | Número | 029-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36741 (2025-01-16)\|La Gaceta 36741]] del 2025-01-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36741 (2025-01-16) - Ascensos en las Fuerzas Armadas (2)\|La Gaceta 36741]] del 2025-01-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos C.G. No. 029-2024, 030-2024 |
 

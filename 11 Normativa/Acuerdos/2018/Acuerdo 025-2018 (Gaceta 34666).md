@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 025-2018"
 emisor: "Agencia de Regulación Sanitaria (ARSA)"
 gaceta_numero: 34666
 gaceta_fecha: "2018-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34666 (2018-06-14)|La Gaceta 34666]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34666 (2018-06-14) - Reglamento Protección de Datos de Prueba +1|La Gaceta 34666]]"
 paginas: "A. 6 - 12"
 sumario: "Acuerdos Nos. 024-2018, 025-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180614-34666/download"
@@ -21,7 +21,7 @@ huella: "13e36a6be7a3fbe3"
 | Tipo de acto | Acuerdo |
 | Número | 025-2018 |
 | Emisor | Agencia de Regulación Sanitaria (ARSA) |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34666 (2018-06-14)\|La Gaceta 34666]] del 2018-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34666 (2018-06-14) - Reglamento Protección de Datos de Prueba +1\|La Gaceta 34666]] del 2018-06-14 |
 | Páginas | A. 6 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 024-2018, 025-2018 |
 

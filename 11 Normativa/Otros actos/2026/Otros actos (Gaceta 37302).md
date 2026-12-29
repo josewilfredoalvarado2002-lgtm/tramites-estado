@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación, Resolución"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 37302
 gaceta_fecha: "2026-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37302 (2026-11-23)|La Gaceta 37302]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37302 (2026-11-23) - Personalidad jurídica agua Guachipilín|La Gaceta 37302]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261123-37302/download"
@@ -21,7 +21,7 @@ huella: "89cab4d43c876023"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37302 (2026-11-23)\|La Gaceta 37302]] del 2026-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37302 (2026-11-23) - Personalidad jurídica agua Guachipilín\|La Gaceta 37302]] del 2026-11-23 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución |
 

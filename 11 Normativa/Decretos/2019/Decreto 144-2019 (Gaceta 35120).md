@@ -6,7 +6,7 @@ titulo: "DECRETO No. 144-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35120
 gaceta_fecha: "2019-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35120 (2019-12-10)|La Gaceta 35120]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35120 (2019-12-10) - Préstamo BID 4713-BL-HO +1|La Gaceta 35120]]"
 paginas: "A. 1 - 50"
 sumario: "Decretos Números 144-2019, 158-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191210-35120/download"
@@ -21,7 +21,7 @@ huella: "88448ca1f912b548"
 | Tipo de acto | Decreto |
 | Número | 144-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35120 (2019-12-10)\|La Gaceta 35120]] del 2019-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35120 (2019-12-10) - Préstamo BID 4713-BL-HO +1\|La Gaceta 35120]] del 2019-12-10 |
 | Páginas | A. 1 - 50 |
 | Según el sumario de La Gaceta | Decretos Números 144-2019, 158-2019 |
 

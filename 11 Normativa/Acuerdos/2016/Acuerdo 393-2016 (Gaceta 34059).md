@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 393-2016"
 emisor: "Secretaría de Derechos Gobernación y Descentralización"
 gaceta_numero: 34059
 gaceta_fecha: "2016-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34059 (2016-06-14)|La Gaceta 34059]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34059 (2016-06-14) - Ampliación presupuestaria del MP +2|La Gaceta 34059]]"
 paginas: "A. 5 - 12"
 sumario: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 1734-2014Acuerdo Número 393-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160614-34059/download"
@@ -21,7 +21,7 @@ huella: "8086e451a96bf332"
 | Tipo de acto | Acuerdo |
 | Número | 393-2016 |
 | Emisor | Secretaría de Derechos Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34059 (2016-06-14)\|La Gaceta 34059]] del 2016-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34059 (2016-06-14) - Ampliación presupuestaria del MP +2\|La Gaceta 34059]] del 2016-06-14 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 1734-2014Acuerdo Número 393-2016 |
 

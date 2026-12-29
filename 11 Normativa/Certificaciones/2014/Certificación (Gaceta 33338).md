@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33338
 gaceta_fecha: "2014-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33338 (2014-01-25)|La Gaceta 33338]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33338 (2014-01-25) - Reconocimiento a empleadas del Congreso +3|La Gaceta 33338]]"
 paginas: "A. 5 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140125-33338/download"
@@ -21,7 +21,7 @@ huella: "2229219c58eb4920"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33338 (2014-01-25)\|La Gaceta 33338]] del 2014-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33338 (2014-01-25) - Reconocimiento a empleadas del Congreso +3\|La Gaceta 33338]] del 2014-01-25 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

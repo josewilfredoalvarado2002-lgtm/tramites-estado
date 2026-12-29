@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-388-2018"
 emisor: "SERVICIO DE ADMINISTRACIÓN DE RENTAS"
 gaceta_numero: 34770
 gaceta_fecha: "2018-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34770 (2018-10-17)|La Gaceta 34770]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34770 (2018-10-17) - Prórroga Plan de Cierre de Minas +1|La Gaceta 34770]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo número SAR-388-2018; INSTITUTO HONDUREÑO DE GEOLOGÍA Y MINAS INHGEOMIN: Acuerdo INHGEOMIN No. 076/09/2018; SECRETARÍA DE DESARROLLO ECONÓMICOFe de Errata"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181017-34770/download"
@@ -21,7 +21,7 @@ huella: "36f3280a562aae57"
 | Tipo de acto | Acuerdo |
 | Número | SAR-388-2018 |
 | Emisor | SERVICIO DE ADMINISTRACIÓN DE RENTAS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34770 (2018-10-17)\|La Gaceta 34770]] del 2018-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34770 (2018-10-17) - Prórroga Plan de Cierre de Minas +1\|La Gaceta 34770]] del 2018-10-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo número SAR-388-2018; INSTITUTO HONDUREÑO DE GEOLOGÍA Y MINAS INHGEOMIN: Acuerdo INHGEOMIN No. 076/09/2018; SECRETARÍA DE DESARROLLO ECONÓMICOFe de Errata |
 

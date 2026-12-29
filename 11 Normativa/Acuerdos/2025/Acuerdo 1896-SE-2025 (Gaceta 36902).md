@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1896-SE-2025"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36902
 gaceta_fecha: "2025-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36902 (2025-07-29)|La Gaceta 36902]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36902 (2025-07-29) - Reglamento Entornos Alimentarios Saludables|La Gaceta 36902]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 1896-SE-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250729-36902/download"
@@ -21,7 +21,7 @@ huella: "ce60f0295d6c78a3"
 | Tipo de acto | Acuerdo |
 | Número | 1896-SE-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36902 (2025-07-29)\|La Gaceta 36902]] del 2025-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36902 (2025-07-29) - Reglamento Entornos Alimentarios Saludables\|La Gaceta 36902]] del 2025-07-29 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 1896-SE-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2325-SE-2015"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33936
 gaceta_fecha: "2016-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33936 (2016-01-18)|La Gaceta 33936]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33936 (2016-01-18) - Plan de Estudios Bachillerato Internacional +6|La Gaceta 33936]]"
 paginas: "A. 46 - 64"
 sumario: "Acuerdos Nos.: 1641-SE-2015, 1873-SE2015, 1874-SE-2015, 1877-SE-2015, 2145-SE-2015, 2324-SE-2015 y 2325-SE-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160118-33936/download"
@@ -21,7 +21,7 @@ huella: "62cc3ab3bb9d591d"
 | Tipo de acto | Acuerdo |
 | Número | 2325-SE-2015 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33936 (2016-01-18)\|La Gaceta 33936]] del 2016-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33936 (2016-01-18) - Plan de Estudios Bachillerato Internacional +6\|La Gaceta 33936]] del 2016-01-18 |
 | Páginas | A. 46 - 64 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1641-SE-2015, 1873-SE2015, 1874-SE-2015, 1877-SE-2015, 2145-SE-2015, 2324-SE-2015 y 2325-SE-2015. |
 

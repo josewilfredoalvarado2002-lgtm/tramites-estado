@@ -6,7 +6,7 @@ titulo: "DECRETO No. 102-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36699
 gaceta_fecha: "2024-11-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36699 (2024-11-26)|La Gaceta 36699]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36699 (2024-11-26) - Acuerdo de Transporte Aéreo con España +1|La Gaceta 36699]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 102-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241126-36699/download"
@@ -21,7 +21,7 @@ huella: "4c899b3c5277c22b"
 | Tipo de acto | Decreto |
 | Número | 102-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36699 (2024-11-26)\|La Gaceta 36699]] del 2024-11-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36699 (2024-11-26) - Acuerdo de Transporte Aéreo con España +1\|La Gaceta 36699]] del 2024-11-26 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 102-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.M. No. 003-2016"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 34111
 gaceta_fecha: "2016-08-13"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34111 (2016-08-13)|La Gaceta 34111]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34111 (2016-08-13) - Reglamento Junta de Industria Militar +2|La Gaceta 34111]]"
 paginas: "A. 27 - 36"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160813-34111/download"
@@ -21,7 +21,7 @@ huella: "192a9150a28d0865"
 | Tipo de acto | Acuerdo |
 | Número | 003-2016 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34111 (2016-08-13)\|La Gaceta 34111]] del 2016-08-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34111 (2016-08-13) - Reglamento Junta de Industria Militar +2\|La Gaceta 34111]] del 2016-08-13 |
 | Páginas | A. 27 - 36 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

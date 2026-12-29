@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 19"
 emisor: "Dirección de Niñez Adolescencia y Familia DINAF"
 gaceta_numero: 34313
 gaceta_fecha: "2017-04-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11)|La Gaceta 34313]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11) - Bancos de materiales, COVIHONDURAS +2|La Gaceta 34313]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdo 0119"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170411-34313/download"
@@ -21,7 +21,7 @@ huella: "8f72c654b4fbb20c"
 | Tipo de acto | Acuerdo |
 | Número | 19 |
 | Emisor | Dirección de Niñez Adolescencia y Familia DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11)\|La Gaceta 34313]] del 2017-04-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34313 (2017-04-11) - Bancos de materiales, COVIHONDURAS +2\|La Gaceta 34313]] del 2017-04-11 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdo 0119 |
 

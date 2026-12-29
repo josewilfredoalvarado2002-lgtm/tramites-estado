@@ -6,7 +6,7 @@ titulo: "DECRETO No. 136-2020"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35662
 gaceta_fecha: "2021-07-20"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35662 (2021-07-20)|La Gaceta 35662]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35662 (2021-07-20) - Reforma Reglamento Fondo de Garantía +1|La Gaceta 35662]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 136-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210720-35662/download"
@@ -21,7 +21,7 @@ huella: "a5144618cbab3a66"
 | Tipo de acto | Decreto |
 | Número | 136-2020 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35662 (2021-07-20)\|La Gaceta 35662]] del 2021-07-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35662 (2021-07-20) - Reforma Reglamento Fondo de Garantía +1\|La Gaceta 35662]] del 2021-07-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 136-2020 |
 

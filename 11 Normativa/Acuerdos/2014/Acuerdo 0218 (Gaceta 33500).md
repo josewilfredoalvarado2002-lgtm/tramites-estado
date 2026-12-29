@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0218"
 emisor: "Secretaría de Estado en los Despachos de Infraestructura y Servicios Públicos (INSEP)"
 gaceta_numero: 33500
 gaceta_fecha: "2014-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33500 (2014-08-08)|La Gaceta 33500]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33500 (2014-08-08) - Contratación directa de consultoría, INSEP|La Gaceta 33500]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 0218"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140808-33500/download"
@@ -21,7 +21,7 @@ huella: "c152194efd14f427"
 | Tipo de acto | Acuerdo |
 | Número | 0218 |
 | Emisor | Secretaría de Estado en los Despachos de Infraestructura y Servicios Públicos (INSEP) |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33500 (2014-08-08)\|La Gaceta 33500]] del 2014-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33500 (2014-08-08) - Contratación directa de consultoría, INSEP\|La Gaceta 33500]] del 2014-08-08 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 0218 |
 

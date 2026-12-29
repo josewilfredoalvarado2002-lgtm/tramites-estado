@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-076-2012"
 emisor: "Secretaría de Estado en"
 gaceta_numero: 32961
 gaceta_fecha: "2012-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32961 (2012-10-30)|La Gaceta 32961]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32961 (2012-10-30) - Dispensas de edictos matrimoniales (5)|La Gaceta 32961]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: GDO-072-2012, GDO073-2012, GDO-074-2012, GDO-075-2012, GDO-076-2012 y GDO-077-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121030-32961/download"
@@ -21,7 +21,7 @@ huella: "f3e3be14f720f4b4"
 | Tipo de acto | Acuerdo |
 | Número | GDO-076-2012 |
 | Emisor | Secretaría de Estado en |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32961 (2012-10-30)\|La Gaceta 32961]] del 2012-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32961 (2012-10-30) - Dispensas de edictos matrimoniales (5)\|La Gaceta 32961]] del 2012-10-30 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-072-2012, GDO073-2012, GDO-074-2012, GDO-075-2012, GDO-076-2012 y GDO-077-2012. |
 

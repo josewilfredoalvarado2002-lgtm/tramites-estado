@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 101-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36236
 gaceta_fecha: "2023-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36236 (2023-05-24)|La Gaceta 36236]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36236 (2023-05-24) - Comisión Interventora de Centros Penales +2|La Gaceta 36236]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 101-2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo No. 362-2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. SAG-076-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230524-36236/download"
@@ -21,7 +21,7 @@ huella: "c97b4346033fa7a8"
 | Tipo de acto | Acuerdo |
 | Número | 101-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36236 (2023-05-24)\|La Gaceta 36236]] del 2023-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36236 (2023-05-24) - Comisión Interventora de Centros Penales +2\|La Gaceta 36236]] del 2023-05-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 101-2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdo No. 362-2023; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA: Acuerdo No. SAG-076-2023 |
 

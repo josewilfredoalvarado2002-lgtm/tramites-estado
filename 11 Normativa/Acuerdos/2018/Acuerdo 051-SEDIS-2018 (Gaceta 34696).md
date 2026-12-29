@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 051-SEDIS-2018"
 emisor: "SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL"
 gaceta_numero: 34696
 gaceta_fecha: "2018-07-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34696 (2018-07-19)|La Gaceta 34696]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34696 (2018-07-19) - Reglamento de Fondos para Ayudas Sociales +1|La Gaceta 34696]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos números 051-SEDIS-2018, 052-SEDIS-2018,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180719-34696/download"
@@ -21,7 +21,7 @@ huella: "f2141989ce069363"
 | Tipo de acto | Acuerdo |
 | Número | 051-SEDIS-2018 |
 | Emisor | SECRETARÍA DE DESARROLLO E INCLUSIÓN SOCIAL |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34696 (2018-07-19)\|La Gaceta 34696]] del 2018-07-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34696 (2018-07-19) - Reglamento de Fondos para Ayudas Sociales +1\|La Gaceta 34696]] del 2018-07-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 051-SEDIS-2018, 052-SEDIS-2018, |
 

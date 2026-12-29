@@ -6,7 +6,7 @@ titulo: "DECRETO No. 22-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35589
 gaceta_fecha: "2021-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35589 (2021-05-04)|La Gaceta 35589]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35589 (2021-05-04) - Elección de Auditora del TSC +4|La Gaceta 35589]]"
 paginas: "A. 8"
 sumario: "Decreto No. 22-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210504-35589/download"
@@ -21,7 +21,7 @@ huella: "f378afc7c9f3fb86"
 | Tipo de acto | Decreto |
 | Número | 22-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35589 (2021-05-04)\|La Gaceta 35589]] del 2021-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35589 (2021-05-04) - Elección de Auditora del TSC +4\|La Gaceta 35589]] del 2021-05-04 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Decreto No. 22-2021 |
 

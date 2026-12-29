@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0156-SE-2025"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36780
 gaceta_fecha: "2025-03-03"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36780 (2025-03-03)|La Gaceta 36780]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36780 (2025-03-03) - Malla Curricular, Bachillerato en Ciencias +2|La Gaceta 36780]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdos Nos. 0122-SE-2025, 0123-SE-2025, 0156-SE-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250303-36780/download"
@@ -21,7 +21,7 @@ huella: "4ca98ff988ab822e"
 | Tipo de acto | Acuerdo |
 | Número | 0156-SE-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36780 (2025-03-03)\|La Gaceta 36780]] del 2025-03-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36780 (2025-03-03) - Malla Curricular, Bachillerato en Ciencias +2\|La Gaceta 36780]] del 2025-03-03 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 0122-SE-2025, 0123-SE-2025, 0156-SE-2025 |
 

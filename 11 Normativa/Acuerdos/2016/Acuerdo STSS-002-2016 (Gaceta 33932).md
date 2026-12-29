@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. STSS-002-2016"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 33932
 gaceta_fecha: "2016-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33932 (2016-01-13)|La Gaceta 33932]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33932 (2016-01-13) - Reforma Decreto PCM-067-2014, vivienda +5|La Gaceta 33932]]"
 paginas: "A. 30 - 32"
 sumario: "Acuerdo Ejecutivo No. STSS-002-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160113-33932/download"
@@ -21,7 +21,7 @@ huella: "8c1a6bf8f39868d4"
 | Tipo de acto | Acuerdo |
 | Número | STSS-002-2016 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33932 (2016-01-13)\|La Gaceta 33932]] del 2016-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33932 (2016-01-13) - Reforma Decreto PCM-067-2014, vivienda +5\|La Gaceta 33932]] del 2016-01-13 |
 | Páginas | A. 30 - 32 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. STSS-002-2016. |
 

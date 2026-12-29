@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0263-ARSA-2025"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 37055
 gaceta_fecha: "2026-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37055 (2026-01-28)|La Gaceta 37055]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37055 (2026-01-28) - Reglamento Técnico de Harina de Maíz +2|La Gaceta 37055]]"
 paginas: "A. 67 - 80"
 sumario: "Acuerdos Nos. 0142-ARSA-2025, 0256-ARSA-2025, 0263-ARSA-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260128-37055/download"
@@ -21,7 +21,7 @@ huella: "31be701732033b30"
 | Tipo de acto | Acuerdo |
 | Número | 0263-ARSA-2025 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37055 (2026-01-28)\|La Gaceta 37055]] del 2026-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37055 (2026-01-28) - Reglamento Técnico de Harina de Maíz +2\|La Gaceta 37055]] del 2026-01-28 |
 | Páginas | A. 67 - 80 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 0142-ARSA-2025, 0256-ARSA-2025, 0263-ARSA-2025 |
 

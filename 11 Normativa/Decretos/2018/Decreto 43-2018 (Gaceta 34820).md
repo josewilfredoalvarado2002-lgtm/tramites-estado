@@ -6,7 +6,7 @@ titulo: "DECRETO No. 43-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34820
 gaceta_fecha: "2018-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34820 (2018-12-14)|La Gaceta 34820]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34820 (2018-12-14) - Políticas del Sector Hídrico +4|La Gaceta 34820]]"
 paginas: "A. 35 - 36"
 sumario: "Acuerdo Ministerial número 083-SEDIS-2018; PODER EJECUTIVO: Decretos Ejecutivos números PCM-073-2018, 076-2018; PODER LEGISLATIVO: Decretos Nos. 42-2018, 43-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181214-34820/download"
@@ -21,7 +21,7 @@ huella: "0dab2a2fd880b972"
 | Tipo de acto | Decreto |
 | Número | 43-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34820 (2018-12-14)\|La Gaceta 34820]] del 2018-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34820 (2018-12-14) - Políticas del Sector Hídrico +4\|La Gaceta 34820]] del 2018-12-14 |
 | Páginas | A. 35 - 36 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 083-SEDIS-2018; PODER EJECUTIVO: Decretos Ejecutivos números PCM-073-2018, 076-2018; PODER LEGISLATIVO: Decretos Nos. 42-2018, 43-2018 |
 

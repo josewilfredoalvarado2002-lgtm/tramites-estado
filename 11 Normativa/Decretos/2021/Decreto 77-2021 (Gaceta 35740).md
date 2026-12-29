@@ -6,7 +6,7 @@ titulo: "DECRETO No. 77-2021"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35740
 gaceta_fecha: "2021-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35740 (2021-10-07)|La Gaceta 35740]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35740 (2021-10-07) - Obra vial en acceso de la UNAH-VS|La Gaceta 35740]]"
 paginas: "A. 1 - 56"
 sumario: "Decreto No. 77-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211007-35740/download"
@@ -21,7 +21,7 @@ huella: "a519a6af5bf606f5"
 | Tipo de acto | Decreto |
 | Número | 77-2021 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35740 (2021-10-07)\|La Gaceta 35740]] del 2021-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35740 (2021-10-07) - Obra vial en acceso de la UNAH-VS\|La Gaceta 35740]] del 2021-10-07 |
 | Páginas | A. 1 - 56 |
 | Según el sumario de La Gaceta | Decreto No. 77-2021 |
 

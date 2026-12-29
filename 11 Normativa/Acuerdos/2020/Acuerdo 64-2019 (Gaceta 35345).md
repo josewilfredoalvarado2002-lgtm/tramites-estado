@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 64-2019"
 emisor: "SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 35345
 gaceta_fecha: "2020-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35345 (2020-08-17)|La Gaceta 35345]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35345 (2020-08-17) - Oficina de Investigaciones Financieras OPIF +4|La Gaceta 35345]]"
 paginas: "A. 1"
 sumario: "Acuerdos números 64-2019, 65-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200817-35345/download"
@@ -21,7 +21,7 @@ huella: "59154501801ca2bb"
 | Tipo de acto | Acuerdo |
 | Número | 64-2019 |
 | Emisor | SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35345 (2020-08-17)\|La Gaceta 35345]] del 2020-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35345 (2020-08-17) - Oficina de Investigaciones Financieras OPIF +4\|La Gaceta 35345]] del 2020-08-17 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos números 64-2019, 65-2019 |
 

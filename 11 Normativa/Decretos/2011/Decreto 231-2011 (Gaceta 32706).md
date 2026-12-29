@@ -6,7 +6,7 @@ titulo: "DECRETO No. 231-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32706
 gaceta_fecha: "2011-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28)|La Gaceta 32706]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28) - Ley del Consejo de la Judicatura +5|La Gaceta 32706]]"
 paginas: "A. 13"
 sumario: "PODER LEGISLATIVO219-2011 Decreta: LEY DEL CONSEJO DE LAJUDICATURA Y LA CARRERA JUDICIAL.231-2011 Decreta: Establecer una amnistía tributaria en el pago de intereses, multas, recargos e impuestos personales que determine la “Ley de Municipalidades”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111228-32706/download"
@@ -21,7 +21,7 @@ huella: "083c7483f2e6f1f8"
 | Tipo de acto | Decreto |
 | Número | 231-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28)\|La Gaceta 32706]] del 2011-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32706 (2011-12-28) - Ley del Consejo de la Judicatura +5\|La Gaceta 32706]] del 2011-12-28 |
 | Páginas | A. 13 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO219-2011 Decreta: LEY DEL CONSEJO DE LAJUDICATURA Y LA CARRERA JUDICIAL.231-2011 Decreta: Establecer una amnistía tributaria en el pago de intereses, multas, recargos e impuestos personales que determine la “Ley de Municipalidades”. |
 

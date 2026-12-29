@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Derechos Humanos, Justicia Gobernación y Descentralización"
 gaceta_numero: 34318
 gaceta_fecha: "2017-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34318 (2017-04-20)|La Gaceta 34318]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34318 (2017-04-20) - Suspensión temporal de cargo +2|La Gaceta 34318]]"
 paginas: "A. 3 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170420-34318/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Derechos Humanos, Justicia Gobernación y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34318 (2017-04-20)\|La Gaceta 34318]] del 2017-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34318 (2017-04-20) - Suspensión temporal de cargo +2\|La Gaceta 34318]] del 2017-04-20 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

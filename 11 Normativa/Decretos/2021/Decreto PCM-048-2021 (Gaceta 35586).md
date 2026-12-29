@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-048-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35586
 gaceta_fecha: "2021-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35586 (2021-04-29)|La Gaceta 35586]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35586 (2021-04-29) - Ley Especial de Vacunas y Tratamientos +2|La Gaceta 35586]]"
 paginas: "A. 1 - 5"
 sumario: "Decreto Ejecutivo número PCM-048-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210429-35586/download"
@@ -21,7 +21,7 @@ huella: "52f33e96a7b55208"
 | Tipo de acto | Decreto |
 | Número | PCM-048-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35586 (2021-04-29)\|La Gaceta 35586]] del 2021-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35586 (2021-04-29) - Ley Especial de Vacunas y Tratamientos +2\|La Gaceta 35586]] del 2021-04-29 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-048-2021 |
 

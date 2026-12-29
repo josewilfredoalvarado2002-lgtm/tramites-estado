@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 20-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36602
 gaceta_fecha: "2024-08-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36602 (2024-08-02)|La Gaceta 36602]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36602 (2024-08-02) - Reglamento Caja Chica, Partidos Políticos +2|La Gaceta 36602]]"
 paginas: "A. 1 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240802-36602/download"
@@ -21,7 +21,7 @@ huella: "49ab210cade9d1dc"
 | Tipo de acto | Decreto |
 | Número | PCM-20-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36602 (2024-08-02)\|La Gaceta 36602]] del 2024-08-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36602 (2024-08-02) - Reglamento Caja Chica, Partidos Políticos +2\|La Gaceta 36602]] del 2024-08-02 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

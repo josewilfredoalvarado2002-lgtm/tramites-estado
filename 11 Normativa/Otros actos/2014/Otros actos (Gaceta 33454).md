@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 33454
 gaceta_fecha: "2014-06-16"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33454 (2014-06-16)|La Gaceta 33454]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33454 (2014-06-16) - Reglamento de la Ley de Cooperativas +3|La Gaceta 33454]]"
 paginas: "A. 1 - 13"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140616-33454/download"
@@ -21,7 +21,7 @@ huella: "4aa131390c6d91b0"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33454 (2014-06-16)\|La Gaceta 33454]] del 2014-06-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33454 (2014-06-16) - Reglamento de la Ley de Cooperativas +3\|La Gaceta 33454]] del 2014-06-16 |
 | Páginas | A. 1 - 13 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35937
 gaceta_fecha: "2022-05-31"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35937 (2022-05-31)|La Gaceta 35937]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35937 (2022-05-31) - Personalidad jurídica agua San José Miramar|La Gaceta 35937]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220531-35937/download"
@@ -21,7 +21,7 @@ huella: "d43599b4a7349306"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35937 (2022-05-31)\|La Gaceta 35937]] del 2022-05-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35937 (2022-05-31) - Personalidad jurídica agua San José Miramar\|La Gaceta 35937]] del 2022-05-31 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

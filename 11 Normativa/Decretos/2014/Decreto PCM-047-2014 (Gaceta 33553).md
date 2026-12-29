@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-047-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33553
 gaceta_fecha: "2014-10-11"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33553 (2014-10-11)|La Gaceta 33553]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33553 (2014-10-11) - Agencia Hondureña de Aeronáutica Civil +1|La Gaceta 33553]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Ejecutivos Nos.: PCM-047-2014 y PCM-65-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141011-33553/download"
@@ -21,7 +21,7 @@ huella: "839a26c7078c3749"
 | Tipo de acto | Decreto |
 | Número | PCM-047-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33553 (2014-10-11)\|La Gaceta 33553]] del 2014-10-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33553 (2014-10-11) - Agencia Hondureña de Aeronáutica Civil +1\|La Gaceta 33553]] del 2014-10-11 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-047-2014 y PCM-65-2014. |
 

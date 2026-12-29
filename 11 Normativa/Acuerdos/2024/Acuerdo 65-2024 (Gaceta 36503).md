@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 65-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36503
 gaceta_fecha: "2024-04-08"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36503 (2024-04-08)|La Gaceta 36503]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36503 (2024-04-08) - Prórroga de nombramiento, INPREMA +11|La Gaceta 36503]]"
 paginas: "A. 3"
 sumario: "Acuerdos Ejecutivos Nos. 056-2024, 60-2024, 65-2024, 66-2024, 67-2024,68-2024, 70-2024, 71-2024, 72-2024, 77-2024, 90-2024, 91-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240408-36503/download"
@@ -21,7 +21,7 @@ huella: "37d77660872a8d96"
 | Tipo de acto | Acuerdo |
 | Número | 65-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36503 (2024-04-08)\|La Gaceta 36503]] del 2024-04-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36503 (2024-04-08) - Prórroga de nombramiento, INPREMA +11\|La Gaceta 36503]] del 2024-04-08 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 056-2024, 60-2024, 65-2024, 66-2024, 67-2024,68-2024, 70-2024, 71-2024, 72-2024, 77-2024, 90-2024, 91-2024 |
 

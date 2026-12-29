@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM- 041-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34055
 gaceta_fecha: "2016-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34055 (2016-06-09)|La Gaceta 34055]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34055 (2016-06-09) - Modificación concesión de Palmerola +1|La Gaceta 34055]]"
 paginas: "A. 1 - 9"
 sumario: "Decreto Ejecutivo Número PCM- 041-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160609-34055/download"
@@ -21,7 +21,7 @@ huella: "c3cfb5f164b1019a"
 | Tipo de acto | Decreto |
 | Número | PCM-041-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34055 (2016-06-09)\|La Gaceta 34055]] del 2016-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34055 (2016-06-09) - Modificación concesión de Palmerola +1\|La Gaceta 34055]] del 2016-06-09 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM- 041-2016 |
 

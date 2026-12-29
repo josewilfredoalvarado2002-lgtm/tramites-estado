@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33132
 gaceta_fecha: "2013-05-24"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33132 (2013-05-24)|La Gaceta 33132]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33132 (2013-05-24) - Convocatoria a elecciones generales 2013 +1|La Gaceta 33132]]"
 paginas: "A. 10 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130524-33132/download"
@@ -21,7 +21,7 @@ huella: "f20ad07b137280e9"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33132 (2013-05-24)\|La Gaceta 33132]] del 2013-05-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33132 (2013-05-24) - Convocatoria a elecciones generales 2013 +1\|La Gaceta 33132]] del 2013-05-24 |
 | Páginas | A. 10 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

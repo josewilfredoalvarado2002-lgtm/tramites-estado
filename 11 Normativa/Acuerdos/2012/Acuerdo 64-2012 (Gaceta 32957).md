@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 64-2012"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 32957
 gaceta_fecha: "2012-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32957 (2012-10-25)|La Gaceta 32957]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32957 (2012-10-25) - Vehículos del Estado para el TSE +6|La Gaceta 32957]]"
 paginas: "A. 13 - 18"
 sumario: "Acuerdo No. 64-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121025-32957/download"
@@ -21,7 +21,7 @@ huella: "cfafb432b3ea1280"
 | Tipo de acto | Acuerdo |
 | Número | 64-2012 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32957 (2012-10-25)\|La Gaceta 32957]] del 2012-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32957 (2012-10-25) - Vehículos del Estado para el TSE +6\|La Gaceta 32957]] del 2012-10-25 |
 | Páginas | A. 13 - 18 |
 | Según el sumario de La Gaceta | Acuerdo No. 64-2012 |
 

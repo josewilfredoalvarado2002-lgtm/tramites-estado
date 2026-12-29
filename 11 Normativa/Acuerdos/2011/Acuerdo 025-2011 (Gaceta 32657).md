@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 025-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32657
 gaceta_fecha: "2011-11-01"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32657 (2011-11-01)|La Gaceta 32657]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32657 (2011-11-01) - Compra de equipo médico para Defensa +3|La Gaceta 32657]]"
 paginas: "A. 2"
 sumario: "Acuerdo Ejecutivo No. 034-A-2010.SECRETARÍA DE ESTADO EN ELDESPACHO DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: 025-2011, 026-2011,015-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111101-32657/download"
@@ -21,7 +21,7 @@ huella: "583964877fa2790f"
 | Tipo de acto | Acuerdo |
 | Número | 025-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32657 (2011-11-01)\|La Gaceta 32657]] del 2011-11-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32657 (2011-11-01) - Compra de equipo médico para Defensa +3\|La Gaceta 32657]] del 2011-11-01 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 034-A-2010.SECRETARÍA DE ESTADO EN ELDESPACHO DEL INTERIOR Y POBLACIÓN: Acuerdos Nos.: 025-2011, 026-2011,015-2011. |
 

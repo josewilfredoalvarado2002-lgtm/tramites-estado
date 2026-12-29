@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 082-2016"
 emisor: "Instituto Hondureño de Turismo"
 gaceta_numero: 34168
 gaceta_fecha: "2016-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24)|La Gaceta 34168]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24) - Amnistía Tributaria Municipal +5|La Gaceta 34168]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 082-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161024-34168/download"
@@ -21,7 +21,7 @@ huella: "55f1ee0a6176c6d9"
 | Tipo de acto | Acuerdo |
 | Número | 082-2016 |
 | Emisor | Instituto Hondureño de Turismo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24)\|La Gaceta 34168]] del 2016-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34168 (2016-10-24) - Amnistía Tributaria Municipal +5\|La Gaceta 34168]] del 2016-10-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 082-2016. |
 

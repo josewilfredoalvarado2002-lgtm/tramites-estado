@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 35859
 gaceta_fecha: "2022-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35859 (2022-02-26)|La Gaceta 35859]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35859 (2022-02-26) - Personalidad jurídica agua San José Brisas|La Gaceta 35859]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220226-35859/download"
@@ -21,7 +21,7 @@ huella: "836b2dae5e70106e"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35859 (2022-02-26)\|La Gaceta 35859]] del 2022-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35859 (2022-02-26) - Personalidad jurídica agua San José Brisas\|La Gaceta 35859]] del 2022-02-26 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 103-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35095
 gaceta_fecha: "2019-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35095 (2019-11-11)|La Gaceta 35095]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35095 (2019-11-11) - Contratos de donación con Bancomext +1|La Gaceta 35095]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 103-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191111-35095/download"
@@ -21,7 +21,7 @@ huella: "9f27fc49d6e61f0a"
 | Tipo de acto | Acuerdo |
 | Número | 103-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35095 (2019-11-11)\|La Gaceta 35095]] del 2019-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35095 (2019-11-11) - Contratos de donación con Bancomext +1\|La Gaceta 35095]] del 2019-11-11 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 103-2019 |
 

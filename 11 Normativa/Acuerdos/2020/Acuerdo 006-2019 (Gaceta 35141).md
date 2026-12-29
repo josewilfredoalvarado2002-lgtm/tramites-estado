@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 006-2019"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 35141
 gaceta_fecha: "2020-01-06"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35141 (2020-01-06)|La Gaceta 35141]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35141 (2020-01-06) - Ascensos en la Policía Nacional (3)|La Gaceta 35141]]"
 paginas: "A. 2 - 8"
 sumario: "Acuerdos Ejecutivos Nos. 006-2019, 007-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200106-35141/download"
@@ -21,7 +21,7 @@ huella: "de9546e166db10a7"
 | Tipo de acto | Acuerdo |
 | Número | 006-2019 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35141 (2020-01-06)\|La Gaceta 35141]] del 2020-01-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35141 (2020-01-06) - Ascensos en la Policía Nacional (3)\|La Gaceta 35141]] del 2020-01-06 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 006-2019, 007-2019 |
 

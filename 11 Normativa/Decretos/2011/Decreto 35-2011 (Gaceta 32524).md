@@ -6,7 +6,7 @@ titulo: "DECRETO No. 35-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32524
 gaceta_fecha: "2011-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25)|La Gaceta 32524]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25) - Ley Fortalecimiento de la Educación Pública +5|La Gaceta 32524]]"
 paginas: "A. 1 - 7"
 sumario: "35-2011 PODER LEGISLATIVO LEY DE FORTALECIMIENTO A LA EDUCACIÓN PÚBLICA Y LA PARTICIPACIÓN COMUNITARIA.Decreto No. 43-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110525-32524/download"
@@ -21,7 +21,7 @@ huella: "1efb1ebda4e3287e"
 | Tipo de acto | Decreto |
 | Número | 35-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25)\|La Gaceta 32524]] del 2011-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32524 (2011-05-25) - Ley Fortalecimiento de la Educación Pública +5\|La Gaceta 32524]] del 2011-05-25 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | 35-2011 PODER LEGISLATIVO LEY DE FORTALECIMIENTO A LA EDUCACIÓN PÚBLICA Y LA PARTICIPACIÓN COMUNITARIA.Decreto No. 43-2011. |
 

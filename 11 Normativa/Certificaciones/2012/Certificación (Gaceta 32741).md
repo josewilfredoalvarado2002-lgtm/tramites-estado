@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 32741
 gaceta_fecha: "2012-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32741 (2012-02-07)|La Gaceta 32741]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32741 (2012-02-07) - Personalidad jurídica Lomas del Guijarro|La Gaceta 32741]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120207-32741/download"
@@ -21,7 +21,7 @@ huella: "28ffbe11aa687bdc"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32741 (2012-02-07)\|La Gaceta 32741]] del 2012-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32741 (2012-02-07) - Personalidad jurídica Lomas del Guijarro\|La Gaceta 32741]] del 2012-02-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

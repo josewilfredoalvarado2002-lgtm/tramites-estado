@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 265-2015"
 emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 33740
 gaceta_fecha: "2015-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33740 (2015-05-27)|La Gaceta 33740]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33740 (2015-05-27) - Directrices de Selección de Medicamentos +1|La Gaceta 33740]]"
 paginas: "A. 103 - 104"
 sumario: "Acuerdo No. 265-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150527-33740/download"
@@ -21,7 +21,7 @@ huella: "5ef71b41455f3c97"
 | Tipo de acto | Acuerdo |
 | Número | 265-2015 |
 | Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33740 (2015-05-27)\|La Gaceta 33740]] del 2015-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33740 (2015-05-27) - Directrices de Selección de Medicamentos +1\|La Gaceta 33740]] del 2015-05-27 |
 | Páginas | A. 103 - 104 |
 | Según el sumario de La Gaceta | Acuerdo No. 265-2015. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS-001-2012"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 32723
 gaceta_fecha: "2012-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32723 (2012-01-17)|La Gaceta 32723]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32723 (2012-01-17) - Salario mínimo 2012 +2|La Gaceta 32723]]"
 paginas: "A. 4 - 16"
 sumario: "Acuerdo No. STSS-001-2012Acuerdo Tripartito Sobre la Revisión del Salario Mínimo para los años 2012 y 2013Acuerdo de Protección, Estabilidad de Empleo, Fortalecimiento del Sector Laboraly Empresarial de la Maquila Hondureña."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210117-32722/download"
@@ -21,7 +21,7 @@ huella: "e96f647219bcf1ae"
 | Tipo de acto | Acuerdo |
 | Número | STSS-001-2012 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32723 (2012-01-17)\|La Gaceta 32723]] del 2012-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32723 (2012-01-17) - Salario mínimo 2012 +2\|La Gaceta 32723]] del 2012-01-17 |
 | Páginas | A. 4 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-001-2012Acuerdo Tripartito Sobre la Revisión del Salario Mínimo para los años 2012 y 2013Acuerdo de Protección, Estabilidad de Empleo, Fortalecimiento del Sector Laboraly Empresarial de la Maquila Hondureña. |
 

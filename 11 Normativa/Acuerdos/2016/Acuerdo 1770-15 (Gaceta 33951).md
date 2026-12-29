@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1770-15"
 emisor: "Secretaría de Estado en"
 gaceta_numero: 33951
 gaceta_fecha: "2016-02-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33951 (2016-02-04)|La Gaceta 33951]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33951 (2016-02-04) - Cesantías en Cuerpo de Bomberos +18|La Gaceta 33951]]"
 paginas: "A. 12"
 sumario: "Acuerdos Nos. 1588-15, 1595-15, 1761-15, 1763-15, 1770-15, 1771-15, 1772-15, 1773-15, 1911-15"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160204-33951/download"
@@ -21,7 +21,7 @@ huella: "a8e0671410479b37"
 | Tipo de acto | Acuerdo |
 | Número | 1770-15 |
 | Emisor | Secretaría de Estado en |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33951 (2016-02-04)\|La Gaceta 33951]] del 2016-02-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33951 (2016-02-04) - Cesantías en Cuerpo de Bomberos +18\|La Gaceta 33951]] del 2016-02-04 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 1588-15, 1595-15, 1761-15, 1763-15, 1770-15, 1771-15, 1772-15, 1773-15, 1911-15 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 026-A-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37111
 gaceta_fecha: "2026-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37111 (2026-04-07)|La Gaceta 37111]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37111 (2026-04-07) - Nombramientos y cancelaciones (3)|La Gaceta 37111]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos. 026-A-DP-2026, 030-DP-2026,031-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260407-37111/download"
@@ -21,7 +21,7 @@ huella: "f9a3e1642f95394a"
 | Tipo de acto | Acuerdo |
 | Número | 026-A-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37111 (2026-04-07)\|La Gaceta 37111]] del 2026-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37111 (2026-04-07) - Nombramientos y cancelaciones (3)\|La Gaceta 37111]] del 2026-04-07 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 026-A-DP-2026, 030-DP-2026,031-DP-2026 |
 

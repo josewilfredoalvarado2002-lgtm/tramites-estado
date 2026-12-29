@@ -6,7 +6,7 @@ titulo: "DECRETO No. 416-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33459
 gaceta_fecha: "2014-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33459 (2014-06-21)|La Gaceta 33459]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33459 (2014-06-21) - Contrata de aguas Arenal Etapa 4 +1|La Gaceta 33459]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140621-33459/download"
@@ -21,7 +21,7 @@ huella: "3e568e1659f0f790"
 | Tipo de acto | Decreto |
 | Número | 416-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33459 (2014-06-21)\|La Gaceta 33459]] del 2014-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33459 (2014-06-21) - Contrata de aguas Arenal Etapa 4 +1\|La Gaceta 33459]] del 2014-06-21 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

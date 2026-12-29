@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 011-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35551
 gaceta_fecha: "2021-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35551 (2021-03-22)|La Gaceta 35551]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35551 (2021-03-22) - Donación a la Comisión de Vivienda +1|La Gaceta 35551]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. 011-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210322-35551/download"
@@ -21,7 +21,7 @@ huella: "25d714c38d6ff9ff"
 | Tipo de acto | Acuerdo |
 | Número | 011-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35551 (2021-03-22)\|La Gaceta 35551]] del 2021-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35551 (2021-03-22) - Donación a la Comisión de Vivienda +1\|La Gaceta 35551]] del 2021-03-22 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. 011-2021 |
 

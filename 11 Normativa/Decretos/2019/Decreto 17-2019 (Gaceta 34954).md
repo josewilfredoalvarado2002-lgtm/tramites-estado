@@ -6,7 +6,7 @@ titulo: "DECRETO No. 17-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34954
 gaceta_fecha: "2019-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34954 (2019-05-27)|La Gaceta 34954]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34954 (2019-05-27) - Reforma Decreto 117-2018, contrato de AMDC +2|La Gaceta 34954]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Nos. 17-2019, 163-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190527-34954/download"
@@ -21,7 +21,7 @@ huella: "d481f6dac6891161"
 | Tipo de acto | Decreto |
 | Número | 17-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34954 (2019-05-27)\|La Gaceta 34954]] del 2019-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34954 (2019-05-27) - Reforma Decreto 117-2018, contrato de AMDC +2\|La Gaceta 34954]] del 2019-05-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 17-2019, 163-2018 |
 

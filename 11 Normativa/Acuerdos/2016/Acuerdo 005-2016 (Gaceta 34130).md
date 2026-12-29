@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 005-2016"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34130
 gaceta_fecha: "2016-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34130 (2016-09-04)|La Gaceta 34130]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34130 (2016-09-04) - Emergencia por azolvamiento de ríos +3|La Gaceta 34130]]"
 paginas: "A. 10 - 12"
 sumario: "Decretos Ejecutivos Números PCM-043-2016052-2016, 059-2016; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA: Acuerdo No. 005-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160904-34130/download"
@@ -21,7 +21,7 @@ huella: "a4a05549acd34d29"
 | Tipo de acto | Acuerdo |
 | Número | 005-2016 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34130 (2016-09-04)\|La Gaceta 34130]] del 2016-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34130 (2016-09-04) - Emergencia por azolvamiento de ríos +3\|La Gaceta 34130]] del 2016-09-04 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números PCM-043-2016052-2016, 059-2016; DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA: Acuerdo No. 005-2016 |
 

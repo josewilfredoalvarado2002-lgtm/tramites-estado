@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 03-2012"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32866
 gaceta_fecha: "2012-07-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32866 (2012-07-07)|La Gaceta 32866]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32866 (2012-07-07) - Reglamento Ley de Parque Nacional +2|La Gaceta 32866]]"
 paginas: "A. 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120707-32866/download"
@@ -21,7 +21,7 @@ huella: "6f563a4b9d6d2aa8"
 | Tipo de acto | Acuerdo |
 | Número | 03-2012 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32866 (2012-07-07)\|La Gaceta 32866]] del 2012-07-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32866 (2012-07-07) - Reglamento Ley de Parque Nacional +2\|La Gaceta 32866]] del 2012-07-07 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

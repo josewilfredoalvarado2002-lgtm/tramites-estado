@@ -6,7 +6,7 @@ titulo: "DECRETO No. 23-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34719
 gaceta_fecha: "2018-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34719 (2018-08-15)|La Gaceta 34719]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34719 (2018-08-15) - Consejo Nacional de Logística +4|La Gaceta 34719]]"
 paginas: "A. 19 - 20"
 sumario: "Decretos Ejecutivos números PCM-046-2018, PCM-053-2018, PCM-054-2018 y PCM-055-2018.PODER LEGISLATIVO: Decreto No. 23-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180815-34719/download"
@@ -21,7 +21,7 @@ huella: "d87fc7f9ee1fc4f5"
 | Tipo de acto | Decreto |
 | Número | 23-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34719 (2018-08-15)\|La Gaceta 34719]] del 2018-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34719 (2018-08-15) - Consejo Nacional de Logística +4\|La Gaceta 34719]] del 2018-08-15 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-046-2018, PCM-053-2018, PCM-054-2018 y PCM-055-2018.PODER LEGISLATIVO: Decreto No. 23-2018. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33564
 gaceta_fecha: "2014-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25)|La Gaceta 33564]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25) - Reglamento Ley de Generación de Empleo +11|La Gaceta 33564]]"
 paginas: "A. 38 - 40"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141025-33564/download"
@@ -21,7 +21,7 @@ huella: "0b271331b54687e8"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25)\|La Gaceta 33564]] del 2014-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33564 (2014-10-25) - Reglamento Ley de Generación de Empleo +11\|La Gaceta 33564]] del 2014-10-25 |
 | Páginas | A. 38 - 40 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

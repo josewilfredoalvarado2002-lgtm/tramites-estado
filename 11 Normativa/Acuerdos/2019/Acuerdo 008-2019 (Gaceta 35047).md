@@ -6,7 +6,7 @@ titulo: "ACUERDO C.D. SENASA 008-2019"
 emisor: "Servicio Nacional de Sanidad e Inocuidad Agroalimentaria"
 gaceta_numero: 35047
 gaceta_fecha: "2019-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35047 (2019-09-12)|La Gaceta 35047]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35047 (2019-09-12) - Proyecto de Presupuesto General 2020 +6|La Gaceta 35047]]"
 paginas: "A. 15 - 19"
 sumario: "Acuerdo C.D.SENASA 008-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190912-35047/download"
@@ -21,7 +21,7 @@ huella: "0d62b804cd7c427b"
 | Tipo de acto | Acuerdo |
 | Número | 008-2019 |
 | Emisor | Servicio Nacional de Sanidad e Inocuidad Agroalimentaria |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35047 (2019-09-12)\|La Gaceta 35047]] del 2019-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35047 (2019-09-12) - Proyecto de Presupuesto General 2020 +6\|La Gaceta 35047]] del 2019-09-12 |
 | Páginas | A. 15 - 19 |
 | Según el sumario de La Gaceta | Acuerdo C.D.SENASA 008-2019 |
 

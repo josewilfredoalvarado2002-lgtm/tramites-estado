@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 251-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35280
 gaceta_fecha: "2020-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35280 (2020-06-11)|La Gaceta 35280]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35280 (2020-06-11) - Financiamiento del Banco Mundial +4|La Gaceta 35280]]"
 paginas: "A. 16"
 sumario: "Acuerdos Ejecutivos números 239-2020, 240-2020, 251-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200611-35280/download"
@@ -21,7 +21,7 @@ huella: "8aa43899a910b4ce"
 | Tipo de acto | Acuerdo |
 | Número | 251-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35280 (2020-06-11)\|La Gaceta 35280]] del 2020-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35280 (2020-06-11) - Financiamiento del Banco Mundial +4\|La Gaceta 35280]] del 2020-06-11 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 239-2020, 240-2020, 251-2020 |
 

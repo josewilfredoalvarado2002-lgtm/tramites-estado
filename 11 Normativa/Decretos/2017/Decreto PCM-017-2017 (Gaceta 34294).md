@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-017-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34294
 gaceta_fecha: "2017-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34294 (2017-03-20)|La Gaceta 34294]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34294 (2017-03-20) - Consejo Nacional de Energía +2|La Gaceta 34294]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Ejecutivos números PCM- 017-2017 y 020-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170317-34292-2/download"
@@ -21,7 +21,7 @@ huella: "3f9ce1c5d9882e29"
 | Tipo de acto | Decreto |
 | Número | PCM-017-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34294 (2017-03-20)\|La Gaceta 34294]] del 2017-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34294 (2017-03-20) - Consejo Nacional de Energía +2\|La Gaceta 34294]] del 2017-03-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM- 017-2017 y 020-2017 |
 

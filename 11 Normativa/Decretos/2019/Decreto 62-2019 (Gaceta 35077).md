@@ -6,7 +6,7 @@ titulo: "DECRETO No. 62-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35077
 gaceta_fecha: "2019-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35077 (2019-10-19)|La Gaceta 35077]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35077 (2019-10-19) - Interpretación Ley Precios de Transferencia +1|La Gaceta 35077]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos Nos. 62-2019, 73-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191019-35077/download"
@@ -21,7 +21,7 @@ huella: "68285891f8ace370"
 | Tipo de acto | Decreto |
 | Número | 62-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35077 (2019-10-19)\|La Gaceta 35077]] del 2019-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35077 (2019-10-19) - Interpretación Ley Precios de Transferencia +1\|La Gaceta 35077]] del 2019-10-19 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 62-2019, 73-2019 |
 

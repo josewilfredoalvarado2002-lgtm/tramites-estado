@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 666-13"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33293
 gaceta_fecha: "2013-12-02"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33293 (2013-12-02)|La Gaceta 33293]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33293 (2013-12-02) - Renovación de arrendamiento, San Bernardo +3|La Gaceta 33293]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Nos.: 666-13, 667-2013 y 668-13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131202-33293/download"
@@ -21,7 +21,7 @@ huella: "b49a112c41833869"
 | Tipo de acto | Acuerdo |
 | Número | 666-13 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33293 (2013-12-02)\|La Gaceta 33293]] del 2013-12-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33293 (2013-12-02) - Renovación de arrendamiento, San Bernardo +3\|La Gaceta 33293]] del 2013-12-02 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 666-13, 667-2013 y 668-13. |
 

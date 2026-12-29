@@ -6,7 +6,7 @@ titulo: "DECRETO No. 34-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35235
 gaceta_fecha: "2020-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35235 (2020-04-25)|La Gaceta 35235]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35235 (2020-04-25) - Marco Macro Fiscal 2021-2024 +8|La Gaceta 35235]]"
 paginas: "A. 14 - 21"
 sumario: "Decretos Nos. 34-2020, 35-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200425-35235/download"
@@ -21,7 +21,7 @@ huella: "353318283858b857"
 | Tipo de acto | Decreto |
 | Número | 34-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35235 (2020-04-25)\|La Gaceta 35235]] del 2020-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35235 (2020-04-25) - Marco Macro Fiscal 2021-2024 +8\|La Gaceta 35235]] del 2020-04-25 |
 | Páginas | A. 14 - 21 |
 | Según el sumario de La Gaceta | Decretos Nos. 34-2020, 35-2020 |
 

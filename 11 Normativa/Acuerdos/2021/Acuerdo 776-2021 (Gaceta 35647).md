@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 776-2021"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 35647
 gaceta_fecha: "2021-07-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05)|La Gaceta 35647]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05) - Ley Rutas Aéreas de Bajo Costo +12|La Gaceta 35647]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Nos. 773-2021, 776-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210705-35647/download"
@@ -21,7 +21,7 @@ huella: "dc55c26179305dca"
 | Tipo de acto | Acuerdo |
 | Número | 776-2021 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05)\|La Gaceta 35647]] del 2021-07-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35647 (2021-07-05) - Ley Rutas Aéreas de Bajo Costo +12\|La Gaceta 35647]] del 2021-07-05 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 773-2021, 776-2021 |
 

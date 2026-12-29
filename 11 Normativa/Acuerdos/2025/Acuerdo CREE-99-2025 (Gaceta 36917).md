@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-99-2025"
 emisor: "Comisión Reguladora de Energía Eléctrica CREE"
 gaceta_numero: 36917
 gaceta_fecha: "2025-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36917 (2025-08-15)|La Gaceta 36917]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36917 (2025-08-15) - Reglamento del Servicio Eléctrico|La Gaceta 36917]]"
 paginas: "A. 1 - 52"
 sumario: "Acuerdo CREE-99-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250815-36917/download"
@@ -21,7 +21,7 @@ huella: "3e696cfa810b7225"
 | Tipo de acto | Acuerdo |
 | Número | CREE-99-2025 |
 | Emisor | Comisión Reguladora de Energía Eléctrica CREE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36917 (2025-08-15)\|La Gaceta 36917]] del 2025-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36917 (2025-08-15) - Reglamento del Servicio Eléctrico\|La Gaceta 36917]] del 2025-08-15 |
 | Páginas | A. 1 - 52 |
 | Según el sumario de La Gaceta | Acuerdo CREE-99-2025 |
 

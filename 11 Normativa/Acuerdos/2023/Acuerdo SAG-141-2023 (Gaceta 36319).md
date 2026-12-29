@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-141-2023"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36319
 gaceta_fecha: "2023-08-28"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36319 (2023-08-28)|La Gaceta 36319]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36319 (2023-08-28) - Banco de Préstamo, Naco-La Entrada +1|La Gaceta 36319]]"
 paginas: "A. 10 - 12"
 sumario: "Acuerdo SAG-132-2023, Acuerdo No. SAG-141-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230828-36319/download"
@@ -21,7 +21,7 @@ huella: "3558289104f5dc88"
 | Tipo de acto | Acuerdo |
 | Número | SAG-141-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36319 (2023-08-28)\|La Gaceta 36319]] del 2023-08-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36319 (2023-08-28) - Banco de Préstamo, Naco-La Entrada +1\|La Gaceta 36319]] del 2023-08-28 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Acuerdo SAG-132-2023, Acuerdo No. SAG-141-2023 |
 

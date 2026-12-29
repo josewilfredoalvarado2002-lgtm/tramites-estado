@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-063-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35620
 gaceta_fecha: "2021-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35620 (2021-06-06)|La Gaceta 35620]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35620 (2021-06-06) - Prórroga de restricción de derechos|La Gaceta 35620]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-063-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210606-35620/download"
@@ -21,7 +21,7 @@ huella: "cee4f0124f27354a"
 | Tipo de acto | Decreto |
 | Número | PCM-063-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35620 (2021-06-06)\|La Gaceta 35620]] del 2021-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35620 (2021-06-06) - Prórroga de restricción de derechos\|La Gaceta 35620]] del 2021-06-06 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-063-2021 |
 

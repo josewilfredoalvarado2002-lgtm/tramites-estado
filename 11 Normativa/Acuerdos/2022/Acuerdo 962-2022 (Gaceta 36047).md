@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 962-2022"
 emisor: "Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente"
 gaceta_numero: 36047
 gaceta_fecha: "2022-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36047 (2022-10-08)|La Gaceta 36047]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36047 (2022-10-08) - Logo de la SERNA|La Gaceta 36047]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 962-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221008-36047/download"
@@ -21,7 +21,7 @@ huella: "72cbc9db9c707ec5"
 | Tipo de acto | Acuerdo |
 | Número | 962-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36047 (2022-10-08)\|La Gaceta 36047]] del 2022-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36047 (2022-10-08) - Logo de la SERNA\|La Gaceta 36047]] del 2022-10-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 962-2022 |
 

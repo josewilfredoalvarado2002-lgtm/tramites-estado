@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No.6-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36613
 gaceta_fecha: "2024-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36613 (2024-08-15)|La Gaceta 36613]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36613 (2024-08-15) - Permisos para Cónsules Honorarios (3)|La Gaceta 36613]]"
 paginas: "A. 5 - 8"
 sumario: "Resolución Nos. 4-2024, 5-2024, 6-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240815-36613/download"
@@ -21,7 +21,7 @@ huella: "77958bcfbd66efbc"
 | Tipo de acto | Resolución |
 | Número | 6-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36613 (2024-08-15)\|La Gaceta 36613]] del 2024-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36613 (2024-08-15) - Permisos para Cónsules Honorarios (3)\|La Gaceta 36613]] del 2024-08-15 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Resolución Nos. 4-2024, 5-2024, 6-2024 |
 

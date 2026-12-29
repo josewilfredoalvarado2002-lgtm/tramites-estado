@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN No. 50-2/2016"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 33968
 gaceta_fecha: "2016-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33968 (2016-02-24)|La Gaceta 33968]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33968 (2016-02-24) - Reforma Decreto 307-2013, Centro Cívico +3|La Gaceta 33968]]"
 paginas: "A. 14 - 15"
 sumario: "Acuerdo No.01/2016 Resoluciones Nos. 50-2/2016, 51-2/2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160224-33968/download"
@@ -21,7 +21,7 @@ huella: "40aa7c0160c2580c"
 | Tipo de acto | Resolución |
 | Número | 50-2/2016 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33968 (2016-02-24)\|La Gaceta 33968]] del 2016-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33968 (2016-02-24) - Reforma Decreto 307-2013, Centro Cívico +3\|La Gaceta 33968]] del 2016-02-24 |
 | Páginas | A. 14 - 15 |
 | Según el sumario de La Gaceta | Acuerdo No.01/2016 Resoluciones Nos. 50-2/2016, 51-2/2016 |
 

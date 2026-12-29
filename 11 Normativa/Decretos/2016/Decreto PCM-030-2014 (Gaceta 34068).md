@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-030-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34068
 gaceta_fecha: "2016-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34068 (2016-06-24)|La Gaceta 34068]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34068 (2016-06-24) - Unidad de Proyección Social Presidencial +4|La Gaceta 34068]]"
 paginas: "A. 66 - 68"
 sumario: "Decretos Ejecutivos Números PCM-030-2014,PCM-045-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160624-34068/download"
@@ -21,7 +21,7 @@ huella: "020124bda90f91bb"
 | Tipo de acto | Decreto |
 | Número | PCM-030-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34068 (2016-06-24)\|La Gaceta 34068]] del 2016-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34068 (2016-06-24) - Unidad de Proyección Social Presidencial +4\|La Gaceta 34068]] del 2016-06-24 |
 | Páginas | A. 66 - 68 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números PCM-030-2014,PCM-045-2016 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 029-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33762
 gaceta_fecha: "2015-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33762 (2015-06-22)|La Gaceta 33762]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33762 (2015-06-22) - Registro de la Marca Honduras +3|La Gaceta 33762]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo Número 029-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150622-33762/download"
@@ -21,7 +21,7 @@ huella: "96859848c3bcdedd"
 | Tipo de acto | Acuerdo |
 | Número | 029-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33762 (2015-06-22)\|La Gaceta 33762]] del 2015-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33762 (2015-06-22) - Registro de la Marca Honduras +3\|La Gaceta 33762]] del 2015-06-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 029-2015 |
 

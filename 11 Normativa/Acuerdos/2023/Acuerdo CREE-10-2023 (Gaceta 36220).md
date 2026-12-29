@@ -6,7 +6,7 @@ titulo: "ACUERDO CREE-10-2023"
 emisor: "Comisión Reguladora de Energía Eléctrica"
 gaceta_numero: 36220
 gaceta_fecha: "2023-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36220 (2023-05-05)|La Gaceta 36220]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36220 (2023-05-05) - Monitoreo de la Unidad de Financiamiento|La Gaceta 36220]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo CREE-10-2023; CONSEJO NACIONAL ELECTORAL: Acuerdo No. 01-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230505-36220/download"
@@ -21,7 +21,7 @@ huella: "69b38720ce3e220c"
 | Tipo de acto | Acuerdo |
 | Número | CREE-10-2023 |
 | Emisor | Comisión Reguladora de Energía Eléctrica |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36220 (2023-05-05)\|La Gaceta 36220]] del 2023-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36220 (2023-05-05) - Monitoreo de la Unidad de Financiamiento\|La Gaceta 36220]] del 2023-05-05 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo CREE-10-2023; CONSEJO NACIONAL ELECTORAL: Acuerdo No. 01-2023 |
 

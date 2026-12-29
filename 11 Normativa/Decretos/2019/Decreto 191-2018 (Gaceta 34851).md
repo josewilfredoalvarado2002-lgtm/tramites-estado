@@ -6,7 +6,7 @@ titulo: "DECRETO No. 191-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34851
 gaceta_fecha: "2019-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22)|La Gaceta 34851]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22) - Reforma Presupuesto 2019, artículo 191 +4|La Gaceta 34851]]"
 paginas: "A. 7 - 8"
 sumario: "Decreto No. 191-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190122-34851/download"
@@ -21,7 +21,7 @@ huella: "c9753ab1e9988837"
 | Tipo de acto | Decreto |
 | Número | 191-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22)\|La Gaceta 34851]] del 2019-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34851 (2019-01-22) - Reforma Presupuesto 2019, artículo 191 +4\|La Gaceta 34851]] del 2019-01-22 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 191-2018 |
 

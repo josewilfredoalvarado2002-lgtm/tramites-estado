@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 14-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36195
 gaceta_fecha: "2023-04-01"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36195 (2023-04-01)|La Gaceta 36195]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36195 (2023-04-01) - Prórroga Emergencia Sistema Penitenciario|La Gaceta 36195]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 14-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230401-36195/download"
@@ -21,7 +21,7 @@ huella: "ba3ecbce76747498"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36195 (2023-04-01)\|La Gaceta 36195]] del 2023-04-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36195 (2023-04-01) - Prórroga Emergencia Sistema Penitenciario\|La Gaceta 36195]] del 2023-04-01 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 14-2023 |
 

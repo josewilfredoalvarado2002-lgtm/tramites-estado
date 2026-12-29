@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35299
 gaceta_fecha: "2020-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30)|La Gaceta 35299]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30) - Comercialización de madera de pino +2|La Gaceta 35299]]"
 paginas: "A. 1 - 23"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200630-35299/download"
@@ -21,7 +21,7 @@ huella: "647cbad42f311f37"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30)\|La Gaceta 35299]] del 2020-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35299 (2020-06-30) - Comercialización de madera de pino +2\|La Gaceta 35299]] del 2020-06-30 |
 | Páginas | A. 1 - 23 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

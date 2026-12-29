@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34446
 gaceta_fecha: "2017-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34446 (2017-09-19)|La Gaceta 34446]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34446 (2017-09-19) - Proyecto Código Verde Más +3|La Gaceta 34446]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170919-34446-2/download"
@@ -21,7 +21,7 @@ huella: "2c87524074fda6bb"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34446 (2017-09-19)\|La Gaceta 34446]] del 2017-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34446 (2017-09-19) - Proyecto Código Verde Más +3\|La Gaceta 34446]] del 2017-09-19 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

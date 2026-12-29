@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 02-SG/SRE-2012"
 emisor: "Secretaría de Relaciones Exteriores"
 gaceta_numero: 32859
 gaceta_fecha: "2012-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32859 (2012-06-29)|La Gaceta 32859]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32859 (2012-06-29) - Reglamento Decreto 263-2011, consulares +1|La Gaceta 32859]]"
 paginas: "A. 1 - 11"
 sumario: "Acuerdos Ejecutivos Nos. 02-SG/SRE-2012 y 118-GA/2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120629-32859/download"
@@ -21,7 +21,7 @@ huella: "1fd9fab9492a6368"
 | Tipo de acto | Acuerdo |
 | Número | 02-SG/SRE-2012 |
 | Emisor | Secretaría de Relaciones Exteriores |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32859 (2012-06-29)\|La Gaceta 32859]] del 2012-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32859 (2012-06-29) - Reglamento Decreto 263-2011, consulares +1\|La Gaceta 32859]] del 2012-06-29 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 02-SG/SRE-2012 y 118-GA/2012. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 191"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33400
 gaceta_fecha: "2014-04-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33400 (2014-04-08)|La Gaceta 33400]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33400 (2014-04-08) - Convenio de Crédito con UniCredit Bank|La Gaceta 33400]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140408-33400/download"
@@ -21,7 +21,7 @@ huella: "da55bf4e2e2080f3"
 | Tipo de acto | Acuerdo |
 | Número | 191 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33400 (2014-04-08)\|La Gaceta 33400]] del 2014-04-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33400 (2014-04-08) - Convenio de Crédito con UniCredit Bank\|La Gaceta 33400]] del 2014-04-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 95-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37191
 gaceta_fecha: "2026-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37191 (2026-07-11)|La Gaceta 37191]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37191 (2026-07-11) - Adenda 1 Contrato SG-010, INP +3|La Gaceta 37191]]"
 paginas: "A. 1 - 6"
 sumario: "Decretos Nos. 95-2026, 136-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260711-37191/download"
@@ -21,7 +21,7 @@ huella: "591f60dbb22ffb78"
 | Tipo de acto | Decreto |
 | Número | 95-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37191 (2026-07-11)\|La Gaceta 37191]] del 2026-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37191 (2026-07-11) - Adenda 1 Contrato SG-010, INP +3\|La Gaceta 37191]] del 2026-07-11 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decretos Nos. 95-2026, 136-2026 |
 

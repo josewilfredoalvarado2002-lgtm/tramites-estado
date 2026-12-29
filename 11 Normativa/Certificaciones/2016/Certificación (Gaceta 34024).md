@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34024
 gaceta_fecha: "2016-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34024 (2016-05-04)|La Gaceta 34024]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34024 (2016-05-04) - Ley de Responsabilidad Fiscal +4|La Gaceta 34024]]"
 paginas: "A. 24 - 28"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160504-34024/download"
@@ -21,7 +21,7 @@ huella: "c8364e2f5d4a44dd"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34024 (2016-05-04)\|La Gaceta 34024]] del 2016-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34024 (2016-05-04) - Ley de Responsabilidad Fiscal +4\|La Gaceta 34024]] del 2016-05-04 |
 | Páginas | A. 24 - 28 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN NÚMERO 051-2012."
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 32891
 gaceta_fecha: "2012-08-06"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32891 (2012-08-06)|La Gaceta 32891]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32891 (2012-08-06) - Actualización domiciliaria electoral +1|La Gaceta 32891]]"
 paginas: "A. 1 - 10"
 sumario: "Resolución Número 051-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120806-32891/download"
@@ -21,7 +21,7 @@ huella: "0fb7711e584abd59"
 | Tipo de acto | Resolución |
 | Número | 051-2012 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32891 (2012-08-06)\|La Gaceta 32891]] del 2012-08-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32891 (2012-08-06) - Actualización domiciliaria electoral +1\|La Gaceta 32891]] del 2012-08-06 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Resolución Número 051-2012. |
 

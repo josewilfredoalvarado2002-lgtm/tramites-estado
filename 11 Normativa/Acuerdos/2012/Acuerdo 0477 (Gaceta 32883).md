@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0477"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32883
 gaceta_fecha: "2012-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32883 (2012-07-27)|La Gaceta 32883]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32883 (2012-07-27) - Delegación de funciones en Finanzas +7|La Gaceta 32883]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Nos.:0476, 0477, 0478,0495, 0626-2012 y 0630-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120727-32883/download"
@@ -21,7 +21,7 @@ huella: "39654b44364ffafc"
 | Tipo de acto | Acuerdo |
 | Número | 0477 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32883 (2012-07-27)\|La Gaceta 32883]] del 2012-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32883 (2012-07-27) - Delegación de funciones en Finanzas +7\|La Gaceta 32883]] del 2012-07-27 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.:0476, 0477, 0478,0495, 0626-2012 y 0630-2012. |
 

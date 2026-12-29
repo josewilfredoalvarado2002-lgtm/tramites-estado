@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0008"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33974
 gaceta_fecha: "2016-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33974 (2016-03-02)|La Gaceta 33974]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33974 (2016-03-02) - Bancos de materiales, CAABSA +1|La Gaceta 33974]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. 0008"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160302-33974/download"
@@ -21,7 +21,7 @@ huella: "b5c146771fbbdeaf"
 | Tipo de acto | Acuerdo |
 | Número | 0008 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33974 (2016-03-02)\|La Gaceta 33974]] del 2016-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33974 (2016-03-02) - Bancos de materiales, CAABSA +1\|La Gaceta 33974]] del 2016-03-02 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. 0008 |
 

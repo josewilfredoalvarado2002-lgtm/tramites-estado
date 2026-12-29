@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0538-SE-2023"
 emisor: "Secretaría de Estado en el Despacho de Educación"
 gaceta_numero: 36265
 gaceta_fecha: "2023-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36265 (2023-06-26)|La Gaceta 36265]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36265 (2023-06-26) - Reglamento del Instructor PROHECO +1|La Gaceta 36265]]"
 paginas: "A. 20 - 28"
 sumario: "Acuerdo Ministerial No. 0466-SE-2023, Acuerdo No. 0538-SE-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230626-36265/download"
@@ -21,7 +21,7 @@ huella: "5165a6aa7e43465b"
 | Tipo de acto | Acuerdo |
 | Número | 0538-SE-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36265 (2023-06-26)\|La Gaceta 36265]] del 2023-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36265 (2023-06-26) - Reglamento del Instructor PROHECO +1\|La Gaceta 36265]] del 2023-06-26 |
 | Páginas | A. 20 - 28 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 0466-SE-2023, Acuerdo No. 0538-SE-2023 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-039-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35494
 gaceta_fecha: "2021-01-22"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35494 (2021-01-22)|La Gaceta 35494]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35494 (2021-01-22) - Reforma de la Constitución +2|La Gaceta 35494]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Ejecutivos números PCM-039-2020, 009-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210122-35494/download"
@@ -21,7 +21,7 @@ huella: "ae75f7b065af7d51"
 | Tipo de acto | Decreto |
 | Número | PCM-039-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35494 (2021-01-22)\|La Gaceta 35494]] del 2021-01-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35494 (2021-01-22) - Reforma de la Constitución +2\|La Gaceta 35494]] del 2021-01-22 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números PCM-039-2020, 009-2021 |
 

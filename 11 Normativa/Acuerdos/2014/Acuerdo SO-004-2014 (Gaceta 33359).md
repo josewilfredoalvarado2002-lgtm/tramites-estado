@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SO-004-2014"
 emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 33359
 gaceta_fecha: "2014-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33359 (2014-02-19)|La Gaceta 33359]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33359 (2014-02-19) - Reforma Ley del Consejo de la Judicatura +2|La Gaceta 33359]]"
 paginas: "A. 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140219-33359/download"
@@ -21,7 +21,7 @@ huella: "7500cc9141b3ab32"
 | Tipo de acto | Acuerdo |
 | Número | SO-004-2014 |
 | Emisor | Instituto de Acceso a la Información Pública |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33359 (2014-02-19)\|La Gaceta 33359]] del 2014-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33359 (2014-02-19) - Reforma Ley del Consejo de la Judicatura +2\|La Gaceta 33359]] del 2014-02-19 |
 | Páginas | A. 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

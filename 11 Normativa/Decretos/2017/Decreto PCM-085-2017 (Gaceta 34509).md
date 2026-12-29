@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-085-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34509
 gaceta_fecha: "2017-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34509 (2017-12-05)|La Gaceta 34509]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34509 (2017-12-05) - Suspensión de garantías por seis días +1|La Gaceta 34509]]"
 paginas: "A. 3 - 8"
 sumario: "Acuerdo Ejecutivo 013-2017; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-085-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171205-34509/download"
@@ -21,7 +21,7 @@ huella: "bf5e891c948c7f09"
 | Tipo de acto | Decreto |
 | Número | PCM-085-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34509 (2017-12-05)\|La Gaceta 34509]] del 2017-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34509 (2017-12-05) - Suspensión de garantías por seis días +1\|La Gaceta 34509]] del 2017-12-05 |
 | Páginas | A. 3 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 013-2017; PODER EJECUTIVO: Decreto Ejecutivo Número PCM-085-2017 |
 

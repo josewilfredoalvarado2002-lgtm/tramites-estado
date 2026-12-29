@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 285-2022"
 emisor: "Presidencia de la República de Honduras"
 gaceta_numero: 35919
 gaceta_fecha: "2022-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35919 (2022-05-10)|La Gaceta 35919]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35919 (2022-05-10) - Reglamento Especial Elecciones Municipales +13|La Gaceta 35919]]"
 paginas: "A. 17"
 sumario: "Acuerdos Ejecutivos Nos. 166-2022, 167-2022, 282-2022, 283-2022, 284-2022, 285-2022, 286-2022, 287-2022, 288-2022, 289-2022, 290-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220510-35919/download"
@@ -21,7 +21,7 @@ huella: "4a5434ddf39ff5d8"
 | Tipo de acto | Acuerdo |
 | Número | 285-2022 |
 | Emisor | Presidencia de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35919 (2022-05-10)\|La Gaceta 35919]] del 2022-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35919 (2022-05-10) - Reglamento Especial Elecciones Municipales +13\|La Gaceta 35919]] del 2022-05-10 |
 | Páginas | A. 17 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 166-2022, 167-2022, 282-2022, 283-2022, 284-2022, 285-2022, 286-2022, 287-2022, 288-2022, 289-2022, 290-2022 |
 

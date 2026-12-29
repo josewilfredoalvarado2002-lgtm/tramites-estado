@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 053-2018"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 34756
 gaceta_fecha: "2018-09-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34756 (2018-09-28)|La Gaceta 34756]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34756 (2018-09-28) - Reforma Ley de Fondos de Garantía Recíproca +3|La Gaceta 34756]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 053-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180928-34756/download"
@@ -21,7 +21,7 @@ huella: "8bea3d00e6cda24d"
 | Tipo de acto | Acuerdo |
 | Número | 053-2018 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34756 (2018-09-28)\|La Gaceta 34756]] del 2018-09-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34756 (2018-09-28) - Reforma Ley de Fondos de Garantía Recíproca +3\|La Gaceta 34756]] del 2018-09-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 053-2018 |
 

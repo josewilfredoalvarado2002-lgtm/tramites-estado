@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. STSS-329-2011"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 32632
 gaceta_fecha: "2011-09-29"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32632 (2011-09-29)|La Gaceta 32632]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32632 (2011-09-29) - Importación de arroz pilado +2|La Gaceta 32632]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. STSS-329-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110929-32632/download"
@@ -21,7 +21,7 @@ huella: "9c540300b65a6a63"
 | Tipo de acto | Acuerdo |
 | Número | STSS-329-2011 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32632 (2011-09-29)\|La Gaceta 32632]] del 2011-09-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32632 (2011-09-29) - Importación de arroz pilado +2\|La Gaceta 32632]] del 2011-09-29 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-329-2011. |
 

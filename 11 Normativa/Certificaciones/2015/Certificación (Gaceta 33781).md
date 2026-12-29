@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33781
 gaceta_fecha: "2015-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33781 (2015-07-14)|La Gaceta 33781]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33781 (2015-07-14) - Personalidad Iglesia Victoria de Cristo|La Gaceta 33781]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150714-33781/download"
@@ -21,7 +21,7 @@ huella: "3c30686319e211fa"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33781 (2015-07-14)\|La Gaceta 33781]] del 2015-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33781 (2015-07-14) - Personalidad Iglesia Victoria de Cristo\|La Gaceta 33781]] del 2015-07-14 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

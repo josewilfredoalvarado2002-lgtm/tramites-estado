@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 004-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34546
 gaceta_fecha: "2018-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34546 (2018-01-19)|La Gaceta 34546]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34546 (2018-01-19) - Presupuesto General 2018 +3|La Gaceta 34546]]"
 paginas: "A. 83 - 84"
 sumario: "Acuerdo Ministerial número 004-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180119-34546/download"
@@ -21,7 +21,7 @@ huella: "170143db02f3e900"
 | Tipo de acto | Acuerdo |
 | Número | 004-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34546 (2018-01-19)\|La Gaceta 34546]] del 2018-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34546 (2018-01-19) - Presupuesto General 2018 +3\|La Gaceta 34546]] del 2018-01-19 |
 | Páginas | A. 83 - 84 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 004-2018 |
 

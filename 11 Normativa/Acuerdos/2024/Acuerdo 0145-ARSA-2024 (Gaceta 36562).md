@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0145-ARSA-2024"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36562
 gaceta_fecha: "2024-06-17"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36562 (2024-06-17)|La Gaceta 36562]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36562 (2024-06-17) - Resolución de integración centroamericana +3|La Gaceta 36562]]"
 paginas: "A. 8"
 sumario: "Acuerdo Ministerial No. 0145-ARSA-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240617-36562/download"
@@ -21,7 +21,7 @@ huella: "10cff19f3803335a"
 | Tipo de acto | Acuerdo |
 | Número | 0145-ARSA-2024 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36562 (2024-06-17)\|La Gaceta 36562]] del 2024-06-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36562 (2024-06-17) - Resolución de integración centroamericana +3\|La Gaceta 36562]] del 2024-06-17 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 0145-ARSA-2024 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 137-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34242
 gaceta_fecha: "2017-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34242 (2017-01-18)|La Gaceta 34242]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34242 (2017-01-18) - Ley de Financiamiento de Partidos +1|La Gaceta 34242]]"
 paginas: "A. 1 - 22"
 sumario: "Decreto No. 137-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170118-34242/download"
@@ -21,7 +21,7 @@ huella: "7d09aa1d140fde62"
 | Tipo de acto | Decreto |
 | Número | 137-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34242 (2017-01-18)\|La Gaceta 34242]] del 2017-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34242 (2017-01-18) - Ley de Financiamiento de Partidos +1\|La Gaceta 34242]] del 2017-01-18 |
 | Páginas | A. 1 - 22 |
 | Según el sumario de La Gaceta | Decreto No. 137-2016 |
 

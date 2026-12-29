@@ -6,7 +6,7 @@ titulo: "DECRETO No. 9-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33503
 gaceta_fecha: "2014-08-12"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33503 (2014-08-12)|La Gaceta 33503]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33503 (2014-08-12) - Contrato de energía, SERNA|La Gaceta 33503]]"
 paginas: "A. 1 - 16"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140812-33503/download"
@@ -21,7 +21,7 @@ huella: "5bb5e3e17d7f0255"
 | Tipo de acto | Decreto |
 | Número | 9-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33503 (2014-08-12)\|La Gaceta 33503]] del 2014-08-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33503 (2014-08-12) - Contrato de energía, SERNA\|La Gaceta 33503]] del 2014-08-12 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

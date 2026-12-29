@@ -6,7 +6,7 @@ titulo: "DECRETO No. 229-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33257
 gaceta_fecha: "2013-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33257 (2013-10-19)|La Gaceta 33257]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33257 (2013-10-19) - Contrato supervisión Catacamas-Río Tinto +2|La Gaceta 33257]]"
 paginas: "A. 16 - 27"
 sumario: "Decretos Nos.: 229-2013 y 230-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131019-33257/download"
@@ -21,7 +21,7 @@ huella: "3bde669ea8df8090"
 | Tipo de acto | Decreto |
 | Número | 229-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33257 (2013-10-19)\|La Gaceta 33257]] del 2013-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33257 (2013-10-19) - Contrato supervisión Catacamas-Río Tinto +2\|La Gaceta 33257]] del 2013-10-19 |
 | Páginas | A. 16 - 27 |
 | Según el sumario de La Gaceta | Decretos Nos.: 229-2013 y 230-2013. |
 

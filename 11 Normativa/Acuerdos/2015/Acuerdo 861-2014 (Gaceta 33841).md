@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 861-2014"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33841
 gaceta_fecha: "2015-09-23"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33841 (2015-09-23)|La Gaceta 33841]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33841 (2015-09-23) - Papel membretado de Gobernación +6|La Gaceta 33841]]"
 paginas: "A. 5 - 6"
 sumario: "Acuerdos Nos.: 421-2014, 423-2014, 424-2014, 435-A-2014, 442-2014, 861-2014 y 885-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150923-33841/download"
@@ -21,7 +21,7 @@ huella: "15817dfb4b300144"
 | Tipo de acto | Acuerdo |
 | Número | 861-2014 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33841 (2015-09-23)\|La Gaceta 33841]] del 2015-09-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33841 (2015-09-23) - Papel membretado de Gobernación +6\|La Gaceta 33841]] del 2015-09-23 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 421-2014, 423-2014, 424-2014, 435-A-2014, 442-2014, 861-2014 y 885-2014. |
 

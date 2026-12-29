@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 001-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36638
 gaceta_fecha: "2024-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36638 (2024-09-12)|La Gaceta 36638]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36638 (2024-09-12) - Tabla de Concurso del Profesional Médico|La Gaceta 36638]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo Ejecutivo Número 001-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240912-36638/download"
@@ -21,7 +21,7 @@ huella: "4823f790c109d344"
 | Tipo de acto | Acuerdo |
 | Número | 001-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36638 (2024-09-12)\|La Gaceta 36638]] del 2024-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36638 (2024-09-12) - Tabla de Concurso del Profesional Médico\|La Gaceta 36638]] del 2024-09-12 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 001-2024 |
 

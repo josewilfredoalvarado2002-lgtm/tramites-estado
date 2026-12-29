@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo FGR-JAZ-12-2024"
 emisor: "MINISTERIO PÚBLICO"
 gaceta_numero: 36563
 gaceta_fecha: "2024-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36563 (2024-06-18)|La Gaceta 36563]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36563 (2024-06-18) - Delegación en Fiscal General Adjunto|La Gaceta 36563]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo FGR-JAZ-12-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240618-36563/download"
@@ -21,7 +21,7 @@ huella: "3c7c5752a69db515"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | MINISTERIO PÚBLICO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36563 (2024-06-18)\|La Gaceta 36563]] del 2024-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36563 (2024-06-18) - Delegación en Fiscal General Adjunto\|La Gaceta 36563]] del 2024-06-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo FGR-JAZ-12-2024 |
 

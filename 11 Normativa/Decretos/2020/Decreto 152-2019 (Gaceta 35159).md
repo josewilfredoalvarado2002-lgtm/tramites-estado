@@ -6,7 +6,7 @@ titulo: "DECRETO No. 152-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35159
 gaceta_fecha: "2020-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35159 (2020-01-27)|La Gaceta 35159]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35159 (2020-01-27) - Reforma Decreto PCM-034-2019, SENPRENDE +1|La Gaceta 35159]]"
 paginas: "A. 5 - 20"
 sumario: "Decreto No. 152-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200127-35159/download"
@@ -21,7 +21,7 @@ huella: "9ddf1d5e81dbe5b4"
 | Tipo de acto | Decreto |
 | Número | 152-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35159 (2020-01-27)\|La Gaceta 35159]] del 2020-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35159 (2020-01-27) - Reforma Decreto PCM-034-2019, SENPRENDE +1\|La Gaceta 35159]] del 2020-01-27 |
 | Páginas | A. 5 - 20 |
 | Según el sumario de La Gaceta | Decreto No. 152-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 212-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35123
 gaceta_fecha: "2019-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13)|La Gaceta 35123]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13) - Reglamento de Valores Gubernamentales +5|La Gaceta 35123]]"
 paginas: "A. 10 - 25"
 sumario: "Acuerdo No. 212-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191213-35123/download"
@@ -21,7 +21,7 @@ huella: "a51769c0371cf81b"
 | Tipo de acto | Acuerdo |
 | Número | 212-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13)\|La Gaceta 35123]] del 2019-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35123 (2019-12-13) - Reglamento de Valores Gubernamentales +5\|La Gaceta 35123]] del 2019-12-13 |
 | Páginas | A. 10 - 25 |
 | Según el sumario de La Gaceta | Acuerdo No. 212-2019 |
 

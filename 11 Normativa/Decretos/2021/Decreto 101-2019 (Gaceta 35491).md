@@ -6,7 +6,7 @@ titulo: "DECRETO No. 101-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35491
 gaceta_fecha: "2021-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35491 (2021-01-19)|La Gaceta 35491]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35491 (2021-01-19) - Interpretación Ley de la Palma Aceitera +2|La Gaceta 35491]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Nos. 101-2019, 20-2020, 179-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210119-35491/download"
@@ -21,7 +21,7 @@ huella: "56934ebd5f8ebfb2"
 | Tipo de acto | Decreto |
 | Número | 101-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35491 (2021-01-19)\|La Gaceta 35491]] del 2021-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35491 (2021-01-19) - Interpretación Ley de la Palma Aceitera +2\|La Gaceta 35491]] del 2021-01-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Nos. 101-2019, 20-2020, 179-2020 |
 

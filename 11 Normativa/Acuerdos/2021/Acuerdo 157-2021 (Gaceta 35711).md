@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 157-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35711
 gaceta_fecha: "2021-09-07"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35711 (2021-09-07)|La Gaceta 35711]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35711 (2021-09-07) - Manual de la Unión Aduanera +1|La Gaceta 35711]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Ministeriales Nos. 157-2021, 159-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210907-35711/download"
@@ -21,7 +21,7 @@ huella: "655522991572dfc8"
 | Tipo de acto | Acuerdo |
 | Número | 157-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35711 (2021-09-07)\|La Gaceta 35711]] del 2021-09-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35711 (2021-09-07) - Manual de la Unión Aduanera +1\|La Gaceta 35711]] del 2021-09-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 157-2021, 159-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NUMERO 320-2022"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35928
 gaceta_fecha: "2022-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35928 (2022-05-20)|La Gaceta 35928]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35928 (2022-05-20) - Nombramiento en el Consejo Servicio Civil +3|La Gaceta 35928]]"
 paginas: "A. 2 - 3"
 sumario: "Decretos Nos. 320-2022, 322,2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220520-35928/download"
@@ -21,7 +21,7 @@ huella: "e1c661a9472b9726"
 | Tipo de acto | Acuerdo |
 | Número | 320-2022 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35928 (2022-05-20)\|La Gaceta 35928]] del 2022-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35928 (2022-05-20) - Nombramiento en el Consejo Servicio Civil +3\|La Gaceta 35928]] del 2022-05-20 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos. 320-2022, 322,2022 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1410-C-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33844
 gaceta_fecha: "2015-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33844 (2015-09-26)|La Gaceta 33844]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33844 (2015-09-26) - Nombramientos y cancelaciones (10)|La Gaceta 33844]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos.: 1410-C-2014, 1409-F-2014, 1424-2014, 1425-2014, 1426-2014, 1427-2014, 1428-2014, 1395-C-2014, 1395-D-2014, y 1739-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150926-33844/download"
@@ -21,7 +21,7 @@ huella: "41f23881aa2c8166"
 | Tipo de acto | Acuerdo |
 | Número | 1410-C-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33844 (2015-09-26)\|La Gaceta 33844]] del 2015-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33844 (2015-09-26) - Nombramientos y cancelaciones (10)\|La Gaceta 33844]] del 2015-09-26 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1410-C-2014, 1409-F-2014, 1424-2014, 1425-2014, 1426-2014, 1427-2014, 1428-2014, 1395-C-2014, 1395-D-2014, y 1739-2014. |
 

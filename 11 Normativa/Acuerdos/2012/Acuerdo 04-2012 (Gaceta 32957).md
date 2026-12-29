@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 04-2012"
 emisor: "Corte Suprema de Justicia"
 gaceta_numero: 32957
 gaceta_fecha: "2012-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32957 (2012-10-25)|La Gaceta 32957]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32957 (2012-10-25) - Vehículos del Estado para el TSE +6|La Gaceta 32957]]"
 paginas: "A. 19 - 20"
 sumario: "Acuerdos Nos.: 02 y 04-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121025-32957/download"
@@ -21,7 +21,7 @@ huella: "928d5ae01a6cafa6"
 | Tipo de acto | Acuerdo |
 | Número | 04-2012 |
 | Emisor | Corte Suprema de Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32957 (2012-10-25)\|La Gaceta 32957]] del 2012-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32957 (2012-10-25) - Vehículos del Estado para el TSE +6\|La Gaceta 32957]] del 2012-10-25 |
 | Páginas | A. 19 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 02 y 04-2012. |
 

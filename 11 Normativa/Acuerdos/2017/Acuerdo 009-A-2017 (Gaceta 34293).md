@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 009-A-2017"
 emisor: "Presidencia"
 gaceta_numero: 34293
 gaceta_fecha: "2017-03-18"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34293 (2017-03-18)|La Gaceta 34293]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34293 (2017-03-18) - Gastos de representación 2017 +2|La Gaceta 34293]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Ejecutivos números 009-2017 y 009-A-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170318-34293/download"
@@ -21,7 +21,7 @@ huella: "1e78e6a462dabd9e"
 | Tipo de acto | Acuerdo |
 | Número | 009-A-2017 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34293 (2017-03-18)\|La Gaceta 34293]] del 2017-03-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34293 (2017-03-18) - Gastos de representación 2017 +2\|La Gaceta 34293]] del 2017-03-18 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 009-2017 y 009-A-2017 |
 

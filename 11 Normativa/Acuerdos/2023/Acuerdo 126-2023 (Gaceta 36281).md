@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 126-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36281
 gaceta_fecha: "2023-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36281 (2023-07-14)|La Gaceta 36281]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36281 (2023-07-14) - Nombramiento de Director de INHGEOMIN +2|La Gaceta 36281]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 126-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230714-36281/download"
@@ -21,7 +21,7 @@ huella: "16dc30d809b1a2f6"
 | Tipo de acto | Acuerdo |
 | Número | 126-2023 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36281 (2023-07-14)\|La Gaceta 36281]] del 2023-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36281 (2023-07-14) - Nombramiento de Director de INHGEOMIN +2\|La Gaceta 36281]] del 2023-07-14 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 126-2023 |
 

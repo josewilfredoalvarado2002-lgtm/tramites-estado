@@ -6,7 +6,7 @@ titulo: "DECRETO No. 99-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32934
 gaceta_fecha: "2012-09-26"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32934 (2012-09-26)|La Gaceta 32934]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32934 (2012-09-26) - Contrato fideicomiso carretera El Obispo|La Gaceta 32934]]"
 paginas: "A. 1 - 12"
 sumario: "PODER LEGISLATIVO99-2012 Decreta: Aprobar en todas y cada unade sus partes el CONTRATO DE FIDEICOMISO DEL PROYECTO DCONSTRUCCIÓN CARRETERA EL OBISPO – EMPALME CON CARRETERA A LA ESPERANZA; REHABILITACIÓN SAN MIGUELITO- SAN JUAN; BACHEO DEL TRAMO SAN JUAN –GRACIAS – SANTA ROSA DE COPÁN Y MANTENIMIENTO DE LA CARRETERA DESDE LA ESPERANZA HASTA SANTA ROSA DE COPÁN”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120926-32934/download"
@@ -21,7 +21,7 @@ huella: "a3da5997bbeec851"
 | Tipo de acto | Decreto |
 | Número | 99-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32934 (2012-09-26)\|La Gaceta 32934]] del 2012-09-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32934 (2012-09-26) - Contrato fideicomiso carretera El Obispo\|La Gaceta 32934]] del 2012-09-26 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO99-2012 Decreta: Aprobar en todas y cada unade sus partes el CONTRATO DE FIDEICOMISO DEL PROYECTO DCONSTRUCCIÓN CARRETERA EL OBISPO – EMPALME CON CARRETERA A LA ESPERANZA; REHABILITACIÓN SAN MIGUELITO- SAN JUAN; BACHEO DEL TRAMO SAN JUAN –GRACIAS – SANTA ROSA DE COPÁN Y MANTENIMIENTO DE LA CARRETERA DESDE LA ESPERANZA HASTA SANTA ROSA DE COPÁN”. |
 

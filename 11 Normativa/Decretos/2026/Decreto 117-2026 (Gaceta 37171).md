@@ -6,7 +6,7 @@ titulo: "DECRETO No. 117-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37171
 gaceta_fecha: "2026-06-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37171 (2026-06-18)|La Gaceta 37171]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37171 (2026-06-18) - Reforma Presupuesto General 2026 +2|La Gaceta 37171]]"
 paginas: "A. 4 - 8"
 sumario: "Decreto No. 117-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260618-37171/download"
@@ -21,7 +21,7 @@ huella: "d2774732ac9e57c6"
 | Tipo de acto | Decreto |
 | Número | 117-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37171 (2026-06-18)\|La Gaceta 37171]] del 2026-06-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37171 (2026-06-18) - Reforma Presupuesto General 2026 +2\|La Gaceta 37171]] del 2026-06-18 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 117-2026 |
 

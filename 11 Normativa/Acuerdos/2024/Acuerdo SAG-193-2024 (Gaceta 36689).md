@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-193-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36689
 gaceta_fecha: "2024-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36689 (2024-11-14)|La Gaceta 36689]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36689 (2024-11-14) - Delegaciones (5)|La Gaceta 36689]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. SAG-193-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241114-36689/download"
@@ -21,7 +21,7 @@ huella: "e695069357e93279"
 | Tipo de acto | Acuerdo |
 | Número | SAG-193-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36689 (2024-11-14)\|La Gaceta 36689]] del 2024-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36689 (2024-11-14) - Delegaciones (5)\|La Gaceta 36689]] del 2024-11-14 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-193-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 171-2023"
 emisor: "Dirección Ejecutiva de la Niñez, Adolescencia y Familia DINAF"
 gaceta_numero: 36232
 gaceta_fecha: "2023-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36232 (2023-05-19)|La Gaceta 36232]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36232 (2023-05-19) - Derogación de acuerdo de delegación +3|La Gaceta 36232]]"
 paginas: "A. 3 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230519-36232/download"
@@ -21,7 +21,7 @@ huella: "8d1bf9560d4b5097"
 | Tipo de acto | Acuerdo |
 | Número | 171-2023 |
 | Emisor | Dirección Ejecutiva de la Niñez, Adolescencia y Familia DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36232 (2023-05-19)\|La Gaceta 36232]] del 2023-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36232 (2023-05-19) - Derogación de acuerdo de delegación +3\|La Gaceta 36232]] del 2023-05-19 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

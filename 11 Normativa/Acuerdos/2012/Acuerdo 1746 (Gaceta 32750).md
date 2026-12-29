@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 1746"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32750
 gaceta_fecha: "2012-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32750 (2012-02-17)|La Gaceta 32750]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32750 (2012-02-17) - Convenio de Pago con la AMDC +3|La Gaceta 32750]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos Nos.: 1476, 1744, 1746 y 1778."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120217-32751/download"
@@ -21,7 +21,7 @@ huella: "00122c63384a8faa"
 | Tipo de acto | Acuerdo |
 | Número | 1746 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32750 (2012-02-17)\|La Gaceta 32750]] del 2012-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32750 (2012-02-17) - Convenio de Pago con la AMDC +3\|La Gaceta 32750]] del 2012-02-17 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 1476, 1744, 1746 y 1778. |
 

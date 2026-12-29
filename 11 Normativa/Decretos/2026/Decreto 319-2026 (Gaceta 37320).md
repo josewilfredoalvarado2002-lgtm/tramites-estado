@@ -6,7 +6,7 @@ titulo: "DECRETO No. 319-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37320
 gaceta_fecha: "2026-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37320 (2026-12-14)|La Gaceta 37320]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37320 (2026-12-14) - Ley Apoyo Documental, Trabajo en Extranjero +5|La Gaceta 37320]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 319-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261214-37320/download"
@@ -21,7 +21,7 @@ huella: "05cc4e95afefedea"
 | Tipo de acto | Decreto |
 | Número | 319-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37320 (2026-12-14)\|La Gaceta 37320]] del 2026-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37320 (2026-12-14) - Ley Apoyo Documental, Trabajo en Extranjero +5\|La Gaceta 37320]] del 2026-12-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 319-2026 |
 

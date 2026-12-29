@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 005-2025"
 emisor: "Fondo Hondureño de Inversión Social"
 gaceta_numero: 36870
 gaceta_fecha: "2025-06-21"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36870 (2025-06-21)|La Gaceta 36870]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36870 (2025-06-21) - Compraventa de inmueble del INPREMA|La Gaceta 36870]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 005-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250621-36870/download"
@@ -21,7 +21,7 @@ huella: "362e88d7991c4e2b"
 | Tipo de acto | Acuerdo |
 | Número | 005-2025 |
 | Emisor | Fondo Hondureño de Inversión Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36870 (2025-06-21)\|La Gaceta 36870]] del 2025-06-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36870 (2025-06-21) - Compraventa de inmueble del INPREMA\|La Gaceta 36870]] del 2025-06-21 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 005-2025 |
 

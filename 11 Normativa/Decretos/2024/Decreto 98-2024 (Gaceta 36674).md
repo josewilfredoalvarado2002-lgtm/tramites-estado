@@ -6,7 +6,7 @@ titulo: "DECRETO No. 98-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36674
 gaceta_fecha: "2024-10-28"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36674 (2024-10-28)|La Gaceta 36674]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36674 (2024-10-28) - Reglamento de Fiscalización Sanitaria +1|La Gaceta 36674]]"
 paginas: "A. 1 - 8"
 sumario: "Decretos No. 98-2024; AGENCIA DE REGULACIÓN SANITARIA ARSA: Acuerdo No. 0633-ARSA-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241028-36674/download"
@@ -21,7 +21,7 @@ huella: "5d3705db2dcd6a51"
 | Tipo de acto | Decreto |
 | Número | 98-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36674 (2024-10-28)\|La Gaceta 36674]] del 2024-10-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36674 (2024-10-28) - Reglamento de Fiscalización Sanitaria +1\|La Gaceta 36674]] del 2024-10-28 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decretos No. 98-2024; AGENCIA DE REGULACIÓN SANITARIA ARSA: Acuerdo No. 0633-ARSA-2023 |
 

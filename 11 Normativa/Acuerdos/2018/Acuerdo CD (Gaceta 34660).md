@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. CD SENASA-05-2018"
 emisor: "SAG - SENASA SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA"
 gaceta_numero: 34660
 gaceta_fecha: "2018-06-07"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34660 (2018-06-07)|La Gaceta 34660]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34660 (2018-06-07) - Reglamento Establecimientos Importadores|La Gaceta 34660]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. CD SENASA-05-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180607-34660/download"
@@ -21,7 +21,7 @@ huella: "ed6fee2c8981d116"
 | Tipo de acto | Acuerdo |
 | Número | CD |
 | Emisor | SAG - SENASA SERVICIO NACIONAL DE SANIDAD E INOCUIDAD AGROALIMENTARIA |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34660 (2018-06-07)\|La Gaceta 34660]] del 2018-06-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34660 (2018-06-07) - Reglamento Establecimientos Importadores\|La Gaceta 34660]] del 2018-06-07 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. CD SENASA-05-2018 |
 

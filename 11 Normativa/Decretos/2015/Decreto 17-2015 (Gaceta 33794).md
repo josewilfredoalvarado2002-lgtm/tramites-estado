@@ -6,7 +6,7 @@ titulo: "DECRETO No. 17-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33794
 gaceta_fecha: "2015-07-29"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33794 (2015-07-29)|La Gaceta 33794]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33794 (2015-07-29) - Premio al Mejor Deportista Hondureño +1|La Gaceta 33794]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150729-33794/download"
@@ -21,7 +21,7 @@ huella: "02f952c6a736b509"
 | Tipo de acto | Decreto |
 | Número | 17-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33794 (2015-07-29)\|La Gaceta 33794]] del 2015-07-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33794 (2015-07-29) - Premio al Mejor Deportista Hondureño +1\|La Gaceta 33794]] del 2015-07-29 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

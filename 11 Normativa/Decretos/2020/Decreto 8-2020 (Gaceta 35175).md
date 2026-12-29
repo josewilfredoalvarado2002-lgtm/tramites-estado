@@ -6,7 +6,7 @@ titulo: "DECRETO No. 8-2020"
 emisor: "Poder Legislativo"
 gaceta_numero: 35175
 gaceta_fecha: "2020-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35175 (2020-02-14)|La Gaceta 35175]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35175 (2020-02-14) - Reforma Ley de Zona Libre de Puerto Cortés +3|La Gaceta 35175]]"
 paginas: "A. 36 - 44"
 sumario: "Decreto No. 8-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200214-35175/download"
@@ -21,7 +21,7 @@ huella: "92e72a76e9066291"
 | Tipo de acto | Decreto |
 | Número | 8-2020 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35175 (2020-02-14)\|La Gaceta 35175]] del 2020-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35175 (2020-02-14) - Reforma Ley de Zona Libre de Puerto Cortés +3\|La Gaceta 35175]] del 2020-02-14 |
 | Páginas | A. 36 - 44 |
 | Según el sumario de La Gaceta | Decreto No. 8-2020 |
 

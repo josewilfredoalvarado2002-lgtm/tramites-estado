@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Nos. J.D. 002-20-12-2023,J.D. 
 emisor: "CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS"
 gaceta_numero: 36540
 gaceta_fecha: "2024-05-22"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36540 (2024-05-22)|La Gaceta 36540]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36540 (2024-05-22) - Reforma Acuerdo J.D. 002-01-02-2023|La Gaceta 36540]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdos Nos. J.D. 002-20-12-2023,J.D. 003-20-12-2023; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240522-36540/download"
@@ -21,7 +21,7 @@ huella: "385335220c73aa30"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36540 (2024-05-22)\|La Gaceta 36540]] del 2024-05-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36540 (2024-05-22) - Reforma Acuerdo J.D. 002-01-02-2023\|La Gaceta 36540]] del 2024-05-22 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos. J.D. 002-20-12-2023,J.D. 003-20-12-2023; AVANCE |
 

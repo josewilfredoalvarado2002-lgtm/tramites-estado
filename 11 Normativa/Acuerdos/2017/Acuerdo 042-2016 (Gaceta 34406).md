@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 042-2016"
 emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 34406
 gaceta_fecha: "2017-08-02"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34406 (2017-08-02)|La Gaceta 34406]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34406 (2017-08-02) - Información reservada de la DINAF +1|La Gaceta 34406]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos. 042-2016, 054-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170802-34406/download"
@@ -21,7 +21,7 @@ huella: "1b3771f50fee80ce"
 | Tipo de acto | Acuerdo |
 | Número | 042-2016 |
 | Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34406 (2017-08-02)\|La Gaceta 34406]] del 2017-08-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34406 (2017-08-02) - Información reservada de la DINAF +1\|La Gaceta 34406]] del 2017-08-02 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 042-2016, 054-2017 |
 

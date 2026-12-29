@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 721-2014"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33621
 gaceta_fecha: "2015-01-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33621 (2015-01-02)|La Gaceta 33621]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33621 (2015-01-02) - Contrato supervisión bacheo Ruta 20 +2|La Gaceta 33621]]"
 paginas: "A. 11 - 16"
 sumario: "Acuerdo Ejecutivo No. 721-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150102-33621/download"
@@ -21,7 +21,7 @@ huella: "270c167e19f610d6"
 | Tipo de acto | Acuerdo |
 | Número | 721-2014 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33621 (2015-01-02)\|La Gaceta 33621]] del 2015-01-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33621 (2015-01-02) - Contrato supervisión bacheo Ruta 20 +2\|La Gaceta 33621]] del 2015-01-02 |
 | Páginas | A. 11 - 16 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 721-2014. |
 

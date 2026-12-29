@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-074-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35793
 gaceta_fecha: "2021-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35793 (2021-12-09)|La Gaceta 35793]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35793 (2021-12-09) - Expropiación Forzosa de Asentamientos +1|La Gaceta 35793]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto Ejecutivo número PCM-074-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211209-35793/download"
@@ -21,7 +21,7 @@ huella: "c80836ebcf3a7469"
 | Tipo de acto | Decreto |
 | Número | PCM-074-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35793 (2021-12-09)\|La Gaceta 35793]] del 2021-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35793 (2021-12-09) - Expropiación Forzosa de Asentamientos +1\|La Gaceta 35793]] del 2021-12-09 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-074-2021 |
 

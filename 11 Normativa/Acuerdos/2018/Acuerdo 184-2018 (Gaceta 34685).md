@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 184-2018"
 emisor: "Dirección de Niñez Adolescencia y Familia"
 gaceta_numero: 34685
 gaceta_fecha: "2018-07-06"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34685 (2018-07-06)|La Gaceta 34685]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34685 (2018-07-06) - Reglamento de Caja Chica de la DINAF +4|La Gaceta 34685]]"
 paginas: "A. 1 - 15"
 sumario: "Acuerdos Nos. 184-2018, 244-2018; PODER EJECUTIVO: Decretos Ejecutivos números PCM-024-2018, 037-2018 y 045-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180706-34685/download"
@@ -21,7 +21,7 @@ huella: "1aa24ec96b6d93f8"
 | Tipo de acto | Acuerdo |
 | Número | 184-2018 |
 | Emisor | Dirección de Niñez Adolescencia y Familia |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34685 (2018-07-06)\|La Gaceta 34685]] del 2018-07-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34685 (2018-07-06) - Reglamento de Caja Chica de la DINAF +4\|La Gaceta 34685]] del 2018-07-06 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 184-2018, 244-2018; PODER EJECUTIVO: Decretos Ejecutivos números PCM-024-2018, 037-2018 y 045-2018. |
 

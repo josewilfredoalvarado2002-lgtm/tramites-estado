@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-027-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32517
 gaceta_fecha: "2011-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32517 (2011-05-17)|La Gaceta 32517]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32517 (2011-05-17) - Reforma Reglamento del Poder Ejecutivo +2|La Gaceta 32517]]"
 paginas: "A. 1 - 6"
 sumario: "PODER EJECUTIVOPCM-027-2011Decreta: Reformar por adición los Artículos 87-D, 87-E y 87-F, al Reglamento de Organización, Funcionamiento y Competencias del Poder Ejecutivo."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110517-32517/download"
@@ -21,7 +21,7 @@ huella: "d25084e0ec1777cd"
 | Tipo de acto | Decreto |
 | Número | PCM-027-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32517 (2011-05-17)\|La Gaceta 32517]] del 2011-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32517 (2011-05-17) - Reforma Reglamento del Poder Ejecutivo +2\|La Gaceta 32517]] del 2011-05-17 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-027-2011Decreta: Reformar por adición los Artículos 87-D, 87-E y 87-F, al Reglamento de Organización, Funcionamiento y Competencias del Poder Ejecutivo. |
 

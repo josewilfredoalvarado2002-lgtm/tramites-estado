@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 35153
 gaceta_fecha: "2020-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35153 (2020-01-20)|La Gaceta 35153]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35153 (2020-01-20) - Cancelación de Secretario de Estado +1|La Gaceta 35153]]"
 paginas: "A. 2 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200120-35153/download"
@@ -21,7 +21,7 @@ huella: "1323d773149b0d60"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35153 (2020-01-20)\|La Gaceta 35153]] del 2020-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35153 (2020-01-20) - Cancelación de Secretario de Estado +1\|La Gaceta 35153]] del 2020-01-20 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

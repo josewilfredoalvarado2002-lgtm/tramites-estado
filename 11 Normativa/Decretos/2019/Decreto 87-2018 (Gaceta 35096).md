@@ -6,7 +6,7 @@ titulo: "DECRETO No. 87-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 35096
 gaceta_fecha: "2019-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12)|La Gaceta 35096]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12) - Política Pública de Educación Inclusiva +4|La Gaceta 35096]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 87-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191112-35096/download"
@@ -21,7 +21,7 @@ huella: "62ec5a089f63e3fc"
 | Tipo de acto | Decreto |
 | Número | 87-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12)\|La Gaceta 35096]] del 2019-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35096 (2019-11-12) - Política Pública de Educación Inclusiva +4\|La Gaceta 35096]] del 2019-11-12 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 87-2018 |
 

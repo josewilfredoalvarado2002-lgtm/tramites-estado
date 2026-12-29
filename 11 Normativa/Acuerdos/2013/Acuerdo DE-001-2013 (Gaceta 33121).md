@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DE-001-2013"
 emisor: "Instituto Nacional de Formación Profesional INFOP"
 gaceta_numero: 33121
 gaceta_fecha: "2013-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33121 (2013-05-11)|La Gaceta 33121]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33121 (2013-05-11) - Delegaciones en el INFOP +2|La Gaceta 33121]]"
 paginas: "A. 1"
 sumario: "Acuerdo No. DE-001-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130511-33121/download"
@@ -21,7 +21,7 @@ huella: "b5b4bf0a035bbbc4"
 | Tipo de acto | Acuerdo |
 | Número | DE-001-2013 |
 | Emisor | Instituto Nacional de Formación Profesional INFOP |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33121 (2013-05-11)\|La Gaceta 33121]] del 2013-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33121 (2013-05-11) - Delegaciones en el INFOP +2\|La Gaceta 33121]] del 2013-05-11 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdo No. DE-001-2013. |
 

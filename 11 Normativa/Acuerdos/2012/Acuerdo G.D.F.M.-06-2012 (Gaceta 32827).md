@@ -6,7 +6,7 @@ titulo: "ACUERDO No. G.D.F.M. 06-2012"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32827
 gaceta_fecha: "2012-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32827 (2012-05-23)|La Gaceta 32827]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32827 (2012-05-23) - Ley Protección de Obtenciones Vegetales +1|La Gaceta 32827]]"
 paginas: "A. 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120523-32827/download"
@@ -21,7 +21,7 @@ huella: "17f04c0d633b8ef6"
 | Tipo de acto | Acuerdo |
 | Número | G.D.F.M.-06-2012 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32827 (2012-05-23)\|La Gaceta 32827]] del 2012-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32827 (2012-05-23) - Ley Protección de Obtenciones Vegetales +1\|La Gaceta 32827]] del 2012-05-23 |
 | Páginas | A. 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 052-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35520
 gaceta_fecha: "2021-02-18"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35520 (2021-02-18)|La Gaceta 35520]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35520 (2021-02-18) - Transferencia a INVEST-H +1|La Gaceta 35520]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo número 052-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210218-35520/download"
@@ -21,7 +21,7 @@ huella: "db13c391ec4699e6"
 | Tipo de acto | Acuerdo |
 | Número | 052-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35520 (2021-02-18)\|La Gaceta 35520]] del 2021-02-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35520 (2021-02-18) - Transferencia a INVEST-H +1\|La Gaceta 35520]] del 2021-02-18 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo número 052-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 06-2012"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32841
 gaceta_fecha: "2012-06-08"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32841 (2012-06-08)|La Gaceta 32841]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32841 (2012-06-08) - Préstamo del BID +5|La Gaceta 32841]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos.: 06-2012, 07-2012. Acuerdo Ministerial No. 051-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120608-32841/download"
@@ -21,7 +21,7 @@ huella: "2fc3e5354e325a2f"
 | Tipo de acto | Acuerdo |
 | Número | 06-2012 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32841 (2012-06-08)\|La Gaceta 32841]] del 2012-06-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32841 (2012-06-08) - Préstamo del BID +5\|La Gaceta 32841]] del 2012-06-08 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 06-2012, 07-2012. Acuerdo Ministerial No. 051-2012. |
 

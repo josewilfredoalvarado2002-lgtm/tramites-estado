@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35170
 gaceta_fecha: "2020-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35170 (2020-02-08)|La Gaceta 35170]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35170 (2020-02-08) - Reforma Normas de Cartera de Cooperativas +1|La Gaceta 35170]]"
 paginas: "A. 7 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200208-35170/download"
@@ -21,7 +21,7 @@ huella: "a39eaf72e90184b3"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35170 (2020-02-08)\|La Gaceta 35170]] del 2020-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35170 (2020-02-08) - Reforma Normas de Cartera de Cooperativas +1\|La Gaceta 35170]] del 2020-02-08 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

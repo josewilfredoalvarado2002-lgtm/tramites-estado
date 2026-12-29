@@ -6,7 +6,7 @@ titulo: "ACUERDO ADMINISTRATIVO No. 001-2020-TSC"
 emisor: "No consta en la fuente"
 gaceta_numero: 35410
 gaceta_fecha: "2020-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35410 (2020-10-26)|La Gaceta 35410]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35410 (2020-10-26) - Reforma Reglamento Ley Orgánica del TSC +4|La Gaceta 35410]]"
 paginas: "A. 8 - 11"
 sumario: "Nos. 001-2020-TSC, 002-2020-TSC"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201026-35410/download"
@@ -21,7 +21,7 @@ huella: "7cb4bc2abf101487"
 | Tipo de acto | Acuerdo |
 | Número | 001-2020-TSC |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35410 (2020-10-26)\|La Gaceta 35410]] del 2020-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35410 (2020-10-26) - Reforma Reglamento Ley Orgánica del TSC +4\|La Gaceta 35410]] del 2020-10-26 |
 | Páginas | A. 8 - 11 |
 | Según el sumario de La Gaceta | Nos. 001-2020-TSC, 002-2020-TSC |
 

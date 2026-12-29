@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 43-2023"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36349
 gaceta_fecha: "2023-10-03"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36349 (2023-10-03)|La Gaceta 36349]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36349 (2023-10-03) - Prórroga de restricción de derechos +2|La Gaceta 36349]]"
 paginas: "A. 13 - 17"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231003-36349/download"
@@ -21,7 +21,7 @@ huella: "5721802c98c78ac0"
 | Tipo de acto | Decreto |
 | Número | PCM-43-2023 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36349 (2023-10-03)\|La Gaceta 36349]] del 2023-10-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36349 (2023-10-03) - Prórroga de restricción de derechos +2\|La Gaceta 36349]] del 2023-10-03 |
 | Páginas | A. 13 - 17 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

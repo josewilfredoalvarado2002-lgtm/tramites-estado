@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SE-025-2014"
 emisor: "Instituto de Acceso a la Información Pública"
 gaceta_numero: 33478
 gaceta_fecha: "2014-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33478 (2014-07-14)|La Gaceta 33478]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33478 (2014-07-14) - Admisión del IAIP en Red de Transparencia|La Gaceta 33478]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. SE-025-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140714-33478-2/download"
@@ -21,7 +21,7 @@ huella: "30dd25092ac817d4"
 | Tipo de acto | Acuerdo |
 | Número | SE-025-2014 |
 | Emisor | Instituto de Acceso a la Información Pública |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33478 (2014-07-14)\|La Gaceta 33478]] del 2014-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33478 (2014-07-14) - Admisión del IAIP en Red de Transparencia\|La Gaceta 33478]] del 2014-07-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. SE-025-2014. |
 

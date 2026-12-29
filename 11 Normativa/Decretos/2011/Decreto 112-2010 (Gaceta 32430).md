@@ -6,7 +6,7 @@ titulo: "DECRETO No. 112-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32430
 gaceta_fecha: "2011-01-31"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32430 (2011-01-31)|La Gaceta 32430]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32430 (2011-01-31) - Contrato graderías estadio de La Ceiba +2|La Gaceta 32430]]"
 paginas: "A. 1 - 17"
 sumario: "PODER LEGISLATIVO112-2010 Decreta: Aprobar en todas y cada una de sus partes, la “MODIFICACIÓN No. 3DEL CONTRATO DE CONSTRUCCIÓN DEL PROYECTO “AMPLIACIÓN DE GRADERÍAS DEL ESTADIO MUNICIPAL “NILMO EDWARD,” DE LACIUDAD DE LA CEIBA, DEPARTAMENTO DE ATLANTIDA”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110131-32430/download"
@@ -21,7 +21,7 @@ huella: "4ce753b8bdd932fb"
 | Tipo de acto | Decreto |
 | Número | 112-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32430 (2011-01-31)\|La Gaceta 32430]] del 2011-01-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32430 (2011-01-31) - Contrato graderías estadio de La Ceiba +2\|La Gaceta 32430]] del 2011-01-31 |
 | Páginas | A. 1 - 17 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO112-2010 Decreta: Aprobar en todas y cada una de sus partes, la “MODIFICACIÓN No. 3DEL CONTRATO DE CONSTRUCCIÓN DEL PROYECTO “AMPLIACIÓN DE GRADERÍAS DEL ESTADIO MUNICIPAL “NILMO EDWARD,” DE LACIUDAD DE LA CEIBA, DEPARTAMENTO DE ATLANTIDA”. |
 

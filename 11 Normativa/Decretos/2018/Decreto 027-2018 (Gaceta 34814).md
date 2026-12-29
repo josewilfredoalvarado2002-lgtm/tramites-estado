@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 027-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34814
 gaceta_fecha: "2018-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34814 (2018-12-07)|La Gaceta 34814]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34814 (2018-12-07) - Reforma Ley de Transporte Terrestre +7|La Gaceta 34814]]"
 paginas: "A. 12 - 16"
 sumario: "Decretos Nos. 58-2018, 66-2018, 99-2018, 136-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdos Nos. 75-2018, 76-2018; SECRETARÍA DE EDUCACIÓN: Acuerdo No. 1293-SE-2018; PODER EJECUTIVO: Decreto Ejecutivo número 027-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181207-34814/download"
@@ -21,7 +21,7 @@ huella: "1f6952e173038b3e"
 | Tipo de acto | Decreto |
 | Número | 027-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34814 (2018-12-07)\|La Gaceta 34814]] del 2018-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34814 (2018-12-07) - Reforma Ley de Transporte Terrestre +7\|La Gaceta 34814]] del 2018-12-07 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Decretos Nos. 58-2018, 66-2018, 99-2018, 136-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Acuerdos Nos. 75-2018, 76-2018; SECRETARÍA DE EDUCACIÓN: Acuerdo No. 1293-SE-2018; PODER EJECUTIVO: Decreto Ejecutivo número 027-2018 |
 

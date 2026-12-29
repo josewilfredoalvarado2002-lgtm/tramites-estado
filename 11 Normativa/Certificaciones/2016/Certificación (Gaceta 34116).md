@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34116
 gaceta_fecha: "2016-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34116 (2016-08-19)|La Gaceta 34116]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34116 (2016-08-19) - Reforma Reglamento Evaluación Ambiental +1|La Gaceta 34116]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160819-34116/download"
@@ -21,7 +21,7 @@ huella: "9688c6bc284722e5"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34116 (2016-08-19)\|La Gaceta 34116]] del 2016-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34116 (2016-08-19) - Reforma Reglamento Evaluación Ambiental +1\|La Gaceta 34116]] del 2016-08-19 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

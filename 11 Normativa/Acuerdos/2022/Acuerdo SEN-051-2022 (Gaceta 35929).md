@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SEN-051-2022"
 emisor: "Secretaría de Estado en el Despacho de Energía"
 gaceta_numero: 35929
 gaceta_fecha: "2022-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35929 (2022-05-21)|La Gaceta 35929]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35929 (2022-05-21) - Viaje oficial a Abu Dhabi, Energía +3|La Gaceta 35929]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos Nos. SEN-050-2022, SEN-051-2022, SEN-060-2022, SEN-061-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220521-35929/download"
@@ -21,7 +21,7 @@ huella: "cc23f1923c6eabb8"
 | Tipo de acto | Acuerdo |
 | Número | SEN-051-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Energía |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35929 (2022-05-21)\|La Gaceta 35929]] del 2022-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35929 (2022-05-21) - Viaje oficial a Abu Dhabi, Energía +3\|La Gaceta 35929]] del 2022-05-21 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SEN-050-2022, SEN-051-2022, SEN-060-2022, SEN-061-2022 |
 

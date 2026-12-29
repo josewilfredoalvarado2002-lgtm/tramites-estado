@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Convocatoria"
 emisor: "JUNTA PROPONENTE MINISTERIO PÚBLICO"
 gaceta_numero: 36258
 gaceta_fecha: "2023-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36258 (2023-06-19)|La Gaceta 36258]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36258 (2023-06-19) - Convocatoria Junta Proponente, Fiscalía|La Gaceta 36258]]"
 paginas: "A. 1 - 4"
 sumario: "Convocatoria"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230619-36258/download"
@@ -21,7 +21,7 @@ huella: "1dc05135eaa7f3a2"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | JUNTA PROPONENTE MINISTERIO PÚBLICO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36258 (2023-06-19)\|La Gaceta 36258]] del 2023-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36258 (2023-06-19) - Convocatoria Junta Proponente, Fiscalía\|La Gaceta 36258]] del 2023-06-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Convocatoria |
 

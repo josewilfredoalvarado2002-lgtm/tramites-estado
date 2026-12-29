@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 169-2022"
 emisor: "No consta en la fuente"
 gaceta_numero: 35927
 gaceta_fecha: "2022-05-19"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35927 (2022-05-19)|La Gaceta 35927]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35927 (2022-05-19) - Nombramiento de Director Nacional|La Gaceta 35927]]"
 paginas: "A. 1 - 4"
 sumario: "No. 169-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220519-35927/download"
@@ -21,7 +21,7 @@ huella: "a26d6648eaff55ee"
 | Tipo de acto | Acuerdo |
 | Número | 169-2022 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35927 (2022-05-19)\|La Gaceta 35927]] del 2022-05-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35927 (2022-05-19) - Nombramiento de Director Nacional\|La Gaceta 35927]] del 2022-05-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No. 169-2022 |
 

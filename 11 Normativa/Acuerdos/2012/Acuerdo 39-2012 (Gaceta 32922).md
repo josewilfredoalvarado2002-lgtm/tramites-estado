@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 39-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32922
 gaceta_fecha: "2012-09-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32922 (2012-09-11)|La Gaceta 32922]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32922 (2012-09-11) - Cancelación de Secretario de Finanzas +5|La Gaceta 32922]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 34-2012, 36-2012, 037-2012, 38-2012, 39-2012 y 17-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120911-32922/download"
@@ -21,7 +21,7 @@ huella: "c16190f0daacaaeb"
 | Tipo de acto | Acuerdo |
 | Número | 39-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32922 (2012-09-11)\|La Gaceta 32922]] del 2012-09-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32922 (2012-09-11) - Cancelación de Secretario de Finanzas +5\|La Gaceta 32922]] del 2012-09-11 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 34-2012, 36-2012, 037-2012, 38-2012, 39-2012 y 17-2012. |
 

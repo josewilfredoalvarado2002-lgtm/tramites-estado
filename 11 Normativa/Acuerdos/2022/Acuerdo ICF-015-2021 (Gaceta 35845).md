@@ -6,7 +6,7 @@ titulo: "ACUERDO No. ICF-015-2021"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL ÁREAS PROTEGIDAS Y VIDA SILVESTRE - ICF"
 gaceta_numero: 35845
 gaceta_fecha: "2022-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35845 (2022-02-10)|La Gaceta 35845]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35845 (2022-02-10) - Combate de incendios forestales +1|La Gaceta 35845]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. ICF-015-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220210-35845/download"
@@ -21,7 +21,7 @@ huella: "6d113f7fa8035cf5"
 | Tipo de acto | Acuerdo |
 | Número | ICF-015-2021 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL ÁREAS PROTEGIDAS Y VIDA SILVESTRE - ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35845 (2022-02-10)\|La Gaceta 35845]] del 2022-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35845 (2022-02-10) - Combate de incendios forestales +1\|La Gaceta 35845]] del 2022-02-10 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. ICF-015-2021 |
 

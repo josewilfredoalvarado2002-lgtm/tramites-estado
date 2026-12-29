@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 328-2014"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33947
 gaceta_fecha: "2016-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33947 (2016-01-30)|La Gaceta 33947]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33947 (2016-01-30) - Préstamo de L500 millones +12|La Gaceta 33947]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 37-2015, 326-2014, 327-2014,328-2014, 329-2014, 330-2014, 331-2014,332-2014, 333-2014, 334-2014, 335-2014, 336-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160130-33947/download"
@@ -21,7 +21,7 @@ huella: "8bb13e845bf81511"
 | Tipo de acto | Acuerdo |
 | Número | 328-2014 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33947 (2016-01-30)\|La Gaceta 33947]] del 2016-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33947 (2016-01-30) - Préstamo de L500 millones +12\|La Gaceta 33947]] del 2016-01-30 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 37-2015, 326-2014, 327-2014,328-2014, 329-2014, 330-2014, 331-2014,332-2014, 333-2014, 334-2014, 335-2014, 336-2014. |
 

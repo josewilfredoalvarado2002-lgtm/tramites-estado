@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1756-2021"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36166
 gaceta_fecha: "2023-02-27"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36166 (2023-02-27)|La Gaceta 36166]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36166 (2023-02-27) - Personalidad jurídica agua Delicias|La Gaceta 36166]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1756-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230227-36166/download"
@@ -21,7 +21,7 @@ huella: "b66d23acd02d4348"
 | Tipo de acto | Resolución |
 | Número | 1756-2021 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36166 (2023-02-27)\|La Gaceta 36166]] del 2023-02-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36166 (2023-02-27) - Personalidad jurídica agua Delicias\|La Gaceta 36166]] del 2023-02-27 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1756-2021 |
 

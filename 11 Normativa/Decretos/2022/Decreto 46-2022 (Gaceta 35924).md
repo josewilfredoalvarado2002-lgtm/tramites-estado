@@ -6,7 +6,7 @@ titulo: "DECRETO No. 46-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35924
 gaceta_fecha: "2022-05-16"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35924 (2022-05-16)|La Gaceta 35924]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35924 (2022-05-16) - Ley Especial Energía Eléctrica +3|La Gaceta 35924]]"
 paginas: "A. 12 - 32"
 sumario: "Decreto No. 46-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220516-35924/download"
@@ -21,7 +21,7 @@ huella: "21fa19f6ff46d895"
 | Tipo de acto | Decreto |
 | Número | 46-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35924 (2022-05-16)\|La Gaceta 35924]] del 2022-05-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35924 (2022-05-16) - Ley Especial Energía Eléctrica +3\|La Gaceta 35924]] del 2022-05-16 |
 | Páginas | A. 12 - 32 |
 | Según el sumario de La Gaceta | Decreto No. 46-2022 |
 

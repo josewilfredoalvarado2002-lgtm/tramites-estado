@@ -6,7 +6,7 @@ titulo: "DECRETO No. 82-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36634
 gaceta_fecha: "2024-09-08"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36634 (2024-09-08)|La Gaceta 36634]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36634 (2024-09-08) - Presupuesto Elecciones Primarias 2025|La Gaceta 36634]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 82-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240908-36634/download"
@@ -21,7 +21,7 @@ huella: "bdd8437e5e97174b"
 | Tipo de acto | Decreto |
 | Número | 82-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36634 (2024-09-08)\|La Gaceta 36634]] del 2024-09-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36634 (2024-09-08) - Presupuesto Elecciones Primarias 2025\|La Gaceta 36634]] del 2024-09-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 82-2024 |
 

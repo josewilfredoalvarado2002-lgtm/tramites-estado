@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 004-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35157
 gaceta_fecha: "2020-01-25"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35157 (2020-01-25)|La Gaceta 35157]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35157 (2020-01-25) - Reforma Código Tributario, artículo 70 +6|La Gaceta 35157]]"
 paginas: "A. 10"
 sumario: "Acuerdos números 002-2020, 003-2020,004-2020, 005-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200125-35157/download"
@@ -21,7 +21,7 @@ huella: "de52d7c348bac201"
 | Tipo de acto | Acuerdo |
 | Número | 004-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35157 (2020-01-25)\|La Gaceta 35157]] del 2020-01-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35157 (2020-01-25) - Reforma Código Tributario, artículo 70 +6\|La Gaceta 35157]] del 2020-01-25 |
 | Páginas | A. 10 |
 | Según el sumario de La Gaceta | Acuerdos números 002-2020, 003-2020,004-2020, 005-2020 |
 

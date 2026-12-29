@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO C.G. No. 010-2018"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL"
 gaceta_numero: 34788
 gaceta_fecha: "2018-11-07"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34788 (2018-11-07)|La Gaceta 34788]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34788 (2018-11-07) - Escrituración de inmueble para Defensa|La Gaceta 34788]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo C.G. No. 010-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181107-34788/download"
@@ -21,7 +21,7 @@ huella: "ad71bcaf0697ee86"
 | Tipo de acto | Acuerdo |
 | Número | 010-2018 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DEFENSA NACIONAL |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34788 (2018-11-07)\|La Gaceta 34788]] del 2018-11-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34788 (2018-11-07) - Escrituración de inmueble para Defensa\|La Gaceta 34788]] del 2018-11-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo C.G. No. 010-2018 |
 

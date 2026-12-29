@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 385-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35822
 gaceta_fecha: "2022-01-14"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35822 (2022-01-14)|La Gaceta 35822]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35822 (2022-01-14) - Convenio FUNDANIQUEM, segundo nivel +6|La Gaceta 35822]]"
 paginas: "A. 14"
 sumario: "Acuerdos Nos. 383-2021, 384-2021, 385-2021, 434-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220114-35822/download"
@@ -21,7 +21,7 @@ huella: "da5d2611f7fe2708"
 | Tipo de acto | Acuerdo |
 | Número | 385-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35822 (2022-01-14)\|La Gaceta 35822]] del 2022-01-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35822 (2022-01-14) - Convenio FUNDANIQUEM, segundo nivel +6\|La Gaceta 35822]] del 2022-01-14 |
 | Páginas | A. 14 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 383-2021, 384-2021, 385-2021, 434-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 12-2024"
 emisor: "No consta en la fuente"
 gaceta_numero: 37180
 gaceta_fecha: "2026-06-29"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37180 (2026-06-29)|La Gaceta 37180]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37180 (2026-06-29) - Contrato Hospital San Isidro de Tocoa +1|La Gaceta 37180]]"
 paginas: "A. 498 - 521"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260629-37180/download"
@@ -21,7 +21,7 @@ huella: "b7fe9b82515d4cc6"
 | Tipo de acto | Acuerdo |
 | Número | 12-2024 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37180 (2026-06-29)\|La Gaceta 37180]] del 2026-06-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37180 (2026-06-29) - Contrato Hospital San Isidro de Tocoa +1\|La Gaceta 37180]] del 2026-06-29 |
 | Páginas | A. 498 - 521 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

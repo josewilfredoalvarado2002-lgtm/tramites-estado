@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No.031-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36612
 gaceta_fecha: "2024-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36612 (2024-08-14)|La Gaceta 36612]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36612 (2024-08-14) - Donación de inmueble a la SIT +2|La Gaceta 36612]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 031-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240814-36612/download"
@@ -21,7 +21,7 @@ huella: "e8696d01b4467a45"
 | Tipo de acto | Acuerdo |
 | Número | 031-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36612 (2024-08-14)\|La Gaceta 36612]] del 2024-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36612 (2024-08-14) - Donación de inmueble a la SIT +2\|La Gaceta 36612]] del 2024-08-14 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 031-2024 |
 

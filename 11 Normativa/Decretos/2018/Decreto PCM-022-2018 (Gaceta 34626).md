@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-022-2018"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34626
 gaceta_fecha: "2018-04-27"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34626 (2018-04-27)|La Gaceta 34626]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34626 (2018-04-27) - Marco Macro Fiscal 2019-2022|La Gaceta 34626]]"
 paginas: "A. 1 - 88"
 sumario: "Decreto Ejecutivo número PCM-022-2018; MARCO MACRO FISCAL DE MEDIANO PLAZO (MMFMP) 2019-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180427-34626/download"
@@ -21,7 +21,7 @@ huella: "ff5c978f5a196abf"
 | Tipo de acto | Decreto |
 | Número | PCM-022-2018 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34626 (2018-04-27)\|La Gaceta 34626]] del 2018-04-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34626 (2018-04-27) - Marco Macro Fiscal 2019-2022\|La Gaceta 34626]] del 2018-04-27 |
 | Páginas | A. 1 - 88 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-022-2018; MARCO MACRO FISCAL DE MEDIANO PLAZO (MMFMP) 2019-2022 |
 

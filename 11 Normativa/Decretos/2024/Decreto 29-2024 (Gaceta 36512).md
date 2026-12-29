@@ -6,7 +6,7 @@ titulo: "DECRETO No. 29-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36512
 gaceta_fecha: "2024-04-18"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36512 (2024-04-18)|La Gaceta 36512]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36512 (2024-04-18) - Reforma Ley contra la Violencia Doméstica +3|La Gaceta 36512]]"
 paginas: "A. 5 - 7"
 sumario: "Decretos Nos. 23-2024, 29-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240418-36512/download"
@@ -21,7 +21,7 @@ huella: "6fe63af24f419e86"
 | Tipo de acto | Decreto |
 | Número | 29-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36512 (2024-04-18)\|La Gaceta 36512]] del 2024-04-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36512 (2024-04-18) - Reforma Ley contra la Violencia Doméstica +3\|La Gaceta 36512]] del 2024-04-18 |
 | Páginas | A. 5 - 7 |
 | Según el sumario de La Gaceta | Decretos Nos. 23-2024, 29-2024 |
 

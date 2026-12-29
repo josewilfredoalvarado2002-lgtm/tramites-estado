@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-213-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG"
 gaceta_numero: 37223
 gaceta_fecha: "2026-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37223 (2026-08-18)|La Gaceta 37223]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37223 (2026-08-18) - Fe de erratas, Reglamento Capital Semilla +1|La Gaceta 37223]]"
 paginas: "A. 3 - 12"
 sumario: "Acuerdo No. SAG-213-2026, Fe de Errata No. 001-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260818-37223/download"
@@ -21,7 +21,7 @@ huella: "054a31a9c7c58c6b"
 | Tipo de acto | Acuerdo |
 | Número | SAG-213-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería SAG |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37223 (2026-08-18)\|La Gaceta 37223]] del 2026-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37223 (2026-08-18) - Fe de erratas, Reglamento Capital Semilla +1\|La Gaceta 37223]] del 2026-08-18 |
 | Páginas | A. 3 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-213-2026, Fe de Errata No. 001-2026 |
 

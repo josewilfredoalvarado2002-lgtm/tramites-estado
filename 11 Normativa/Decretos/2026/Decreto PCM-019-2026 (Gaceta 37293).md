@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-019-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37293
 gaceta_fecha: "2026-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37293 (2026-11-12)|La Gaceta 37293]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37293 (2026-11-12) - Emergencia Ambiental, Río Plátano +1|La Gaceta 37293]]"
 paginas: "A. 1 - 16"
 sumario: "Decretos Ejecutivos Nos. PCM-019-2026, PCM-021-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261112-27293/download"
@@ -21,7 +21,7 @@ huella: "6dac4feadfbae88e"
 | Tipo de acto | Decreto |
 | Número | PCM-019-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37293 (2026-11-12)\|La Gaceta 37293]] del 2026-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37293 (2026-11-12) - Emergencia Ambiental, Río Plátano +1\|La Gaceta 37293]] del 2026-11-12 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos. PCM-019-2026, PCM-021-2026 |
 

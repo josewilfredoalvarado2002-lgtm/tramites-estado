@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34317
 gaceta_fecha: "2017-04-19"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34317 (2017-04-19)|La Gaceta 34317]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34317 (2017-04-19) - Rectificación Acuerdo 5478 de Salud +2|La Gaceta 34317]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170419-34317/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34317 (2017-04-19)\|La Gaceta 34317]] del 2017-04-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34317 (2017-04-19) - Rectificación Acuerdo 5478 de Salud +2\|La Gaceta 34317]] del 2017-04-19 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

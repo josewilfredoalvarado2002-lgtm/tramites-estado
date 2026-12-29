@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 84-2014"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33673
 gaceta_fecha: "2015-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33673 (2015-03-04)|La Gaceta 33673]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33673 (2015-03-04) - Nombramiento de Director del INA|La Gaceta 33673]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 84-2014 CORTE INTERAMERICANA DE DERECHOS HUMANOS.Resumen Oficial emitido por la Corte Interamericana. Sentencia de 27 de Abril de 2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150304-33673/download"
@@ -21,7 +21,7 @@ huella: "e2281ce2f518d03f"
 | Tipo de acto | Acuerdo |
 | Número | 84-2014 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33673 (2015-03-04)\|La Gaceta 33673]] del 2015-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33673 (2015-03-04) - Nombramiento de Director del INA\|La Gaceta 33673]] del 2015-03-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 84-2014 CORTE INTERAMERICANA DE DERECHOS HUMANOS.Resumen Oficial emitido por la Corte Interamericana. Sentencia de 27 de Abril de 2012. |
 

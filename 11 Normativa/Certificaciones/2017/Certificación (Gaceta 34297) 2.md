@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34297
 gaceta_fecha: "2017-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34297 (2017-03-23)|La Gaceta 34297]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34297 (2017-03-23) - Política de Control Interno +3|La Gaceta 34297]]"
 paginas: "A. 3 - 4"
 sumario: "Certificaciones"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170323-34297-2/download"
@@ -21,7 +21,7 @@ huella: "80311bf5f5bbc162"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34297 (2017-03-23)\|La Gaceta 34297]] del 2017-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34297 (2017-03-23) - Política de Control Interno +3\|La Gaceta 34297]] del 2017-03-23 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Certificaciones |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 003-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35279
 gaceta_fecha: "2020-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35279 (2020-06-10)|La Gaceta 35279]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35279 (2020-06-10) - Reforma Código Procesal Penal, artículo 184 +2|La Gaceta 35279]]"
 paginas: "A. 1 - 6"
 sumario: "Decreto Ejecutivo número 003-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200610-35279/download"
@@ -21,7 +21,7 @@ huella: "c13d7c8515d46103"
 | Tipo de acto | Decreto |
 | Número | 003-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35279 (2020-06-10)\|La Gaceta 35279]] del 2020-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35279 (2020-06-10) - Reforma Código Procesal Penal, artículo 184 +2\|La Gaceta 35279]] del 2020-06-10 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número 003-2020 |
 

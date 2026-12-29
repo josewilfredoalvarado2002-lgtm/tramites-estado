@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0001"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34866
 gaceta_fecha: "2019-02-08"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08)|La Gaceta 34866]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08) - Ley de Control de Armas de Fuego +5|La Gaceta 34866]]"
 paginas: "A. 44 - 45"
 sumario: "Acuerdo Ejecutivo No. 0001"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190208-34866/download"
@@ -21,7 +21,7 @@ huella: "0df7edc67b975f3b"
 | Tipo de acto | Acuerdo |
 | Número | 0001 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08)\|La Gaceta 34866]] del 2019-02-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34866 (2019-02-08) - Ley de Control de Armas de Fuego +5\|La Gaceta 34866]] del 2019-02-08 |
 | Páginas | A. 44 - 45 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0001 |
 

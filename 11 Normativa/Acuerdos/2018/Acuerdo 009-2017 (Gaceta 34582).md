@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 009-2017"
 emisor: "SECRETARÍA DE SALUD"
 gaceta_numero: 34582
 gaceta_fecha: "2018-03-02"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34582 (2018-03-02)|La Gaceta 34582]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34582 (2018-03-02) - Nombramiento de integrantes, agua potable +1|La Gaceta 34582]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 009-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180302-34582/download"
@@ -21,7 +21,7 @@ huella: "cd25ff4ec54ce25b"
 | Tipo de acto | Acuerdo |
 | Número | 009-2017 |
 | Emisor | SECRETARÍA DE SALUD |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34582 (2018-03-02)\|La Gaceta 34582]] del 2018-03-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34582 (2018-03-02) - Nombramiento de integrantes, agua potable +1\|La Gaceta 34582]] del 2018-03-02 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 009-2017 |
 

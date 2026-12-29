@@ -6,7 +6,7 @@ titulo: "RESOLUCIÓN-CD-135-22-07/2026"
 emisor: "Banco Hondureño para la Producción y la Vivienda (BANHPROVI)"
 gaceta_numero: 37200
 gaceta_fecha: "2026-07-22"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37200 (2026-07-22)|La Gaceta 37200]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37200 (2026-07-22) - Auxilio a hondureños retornados, INM +3|La Gaceta 37200]]"
 paginas: "A. 12 - 28"
 sumario: "Certificación, Resolución-CD-135-22-07/2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260722-37200/download"
@@ -21,7 +21,7 @@ huella: "75b8d2fed7f94a14"
 | Tipo de acto | Resolución |
 | Número | CD-135-22-07/2026 |
 | Emisor | Banco Hondureño para la Producción y la Vivienda (BANHPROVI) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37200 (2026-07-22)\|La Gaceta 37200]] del 2026-07-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37200 (2026-07-22) - Auxilio a hondureños retornados, INM +3\|La Gaceta 37200]] del 2026-07-22 |
 | Páginas | A. 12 - 28 |
 | Según el sumario de La Gaceta | Certificación, Resolución-CD-135-22-07/2026 |
 

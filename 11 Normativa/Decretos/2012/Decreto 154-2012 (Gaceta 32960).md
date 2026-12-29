@@ -6,7 +6,7 @@ titulo: "DECRETO No. 154-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32960
 gaceta_fecha: "2012-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32960 (2012-10-29)|La Gaceta 32960]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32960 (2012-10-29) - Reforma Código Tributario +1|La Gaceta 32960]]"
 paginas: "A. 3"
 sumario: "Nos.: 139-2012 y 154-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121029-32960/download"
@@ -21,7 +21,7 @@ huella: "f176994fb49409a2"
 | Tipo de acto | Decreto |
 | Número | 154-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32960 (2012-10-29)\|La Gaceta 32960]] del 2012-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32960 (2012-10-29) - Reforma Código Tributario +1\|La Gaceta 32960]] del 2012-10-29 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Nos.: 139-2012 y 154-2012. |
 

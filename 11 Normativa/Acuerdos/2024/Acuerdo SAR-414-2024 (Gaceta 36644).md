@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR-414-2024"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 36644
 gaceta_fecha: "2024-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36644 (2024-09-19)|La Gaceta 36644]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36644 (2024-09-19) - Reforma Régimen de Carrera del SAR|La Gaceta 36644]]"
 paginas: "A. 1 - 24"
 sumario: "Acuerdo No. SAR-414-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240919-36644/download"
@@ -21,7 +21,7 @@ huella: "778a5af1182d0a00"
 | Tipo de acto | Acuerdo |
 | Número | SAR-414-2024 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36644 (2024-09-19)\|La Gaceta 36644]] del 2024-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36644 (2024-09-19) - Reforma Régimen de Carrera del SAR\|La Gaceta 36644]] del 2024-09-19 |
 | Páginas | A. 1 - 24 |
 | Según el sumario de La Gaceta | Acuerdo No. SAR-414-2024 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33787
 gaceta_fecha: "2015-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33787 (2015-07-21)|La Gaceta 33787]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33787 (2015-07-21) - Tasa de costos por medidas del ICF +2|La Gaceta 33787]]"
 paginas: "A. 4 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150721-33787/download"
@@ -21,7 +21,7 @@ huella: "e90d5d820ff94b9b"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33787 (2015-07-21)\|La Gaceta 33787]] del 2015-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33787 (2015-07-21) - Tasa de costos por medidas del ICF +2\|La Gaceta 33787]] del 2015-07-21 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

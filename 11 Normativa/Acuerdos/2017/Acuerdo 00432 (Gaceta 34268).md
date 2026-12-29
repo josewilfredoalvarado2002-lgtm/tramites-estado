@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 00432"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34268
 gaceta_fecha: "2017-02-17"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34268 (2017-02-17)|La Gaceta 34268]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34268 (2017-02-17) - Bancos de materiales, Corredor Agrícola +3|La Gaceta 34268]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo No. 00432"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170217-34268/download"
@@ -21,7 +21,7 @@ huella: "d80f558324bf1af7"
 | Tipo de acto | Acuerdo |
 | Número | 00432 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34268 (2017-02-17)\|La Gaceta 34268]] del 2017-02-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34268 (2017-02-17) - Bancos de materiales, Corredor Agrícola +3\|La Gaceta 34268]] del 2017-02-17 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 00432 |
 

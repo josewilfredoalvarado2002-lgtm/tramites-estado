@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2020"
 emisor: "JUNTA DIRECTIVA FONDO DE PREVISIÓN SOCIAL DE LOS NOTARIOS"
 gaceta_numero: 35156
 gaceta_fecha: "2020-01-23"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35156 (2020-01-23)|La Gaceta 35156]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35156 (2020-01-23) - Reforma Reglamento Fondo de los Notarios +1|La Gaceta 35156]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo número 001-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200123-35156/download"
@@ -21,7 +21,7 @@ huella: "fce4db29383e0716"
 | Tipo de acto | Acuerdo |
 | Número | 001-2020 |
 | Emisor | JUNTA DIRECTIVA FONDO DE PREVISIÓN SOCIAL DE LOS NOTARIOS |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35156 (2020-01-23)\|La Gaceta 35156]] del 2020-01-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35156 (2020-01-23) - Reforma Reglamento Fondo de los Notarios +1\|La Gaceta 35156]] del 2020-01-23 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo número 001-2020 |
 

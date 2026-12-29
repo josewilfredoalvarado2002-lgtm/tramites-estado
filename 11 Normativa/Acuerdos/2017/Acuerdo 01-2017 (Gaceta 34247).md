@@ -6,7 +6,7 @@ titulo: "ACUERDO No.01/2017.- Sesión No.3657 del 12 de enero"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 34247
 gaceta_fecha: "2017-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34247 (2017-01-24)|La Gaceta 34247]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34247 (2017-01-24) - Reforma Reglamento Cuentas de Depósito|La Gaceta 34247]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. 01/2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170124-34247/download"
@@ -21,7 +21,7 @@ huella: "d6b843b38b0deb67"
 | Tipo de acto | Acuerdo |
 | Número | 01/2017 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34247 (2017-01-24)\|La Gaceta 34247]] del 2017-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34247 (2017-01-24) - Reforma Reglamento Cuentas de Depósito\|La Gaceta 34247]] del 2017-01-24 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 01/2017 |
 

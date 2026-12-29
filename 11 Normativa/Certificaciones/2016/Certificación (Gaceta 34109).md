@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Banco Hondureño para la Producción y la Vivienda (BANHPROVI)"
 gaceta_numero: 34109
 gaceta_fecha: "2016-08-11"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34109 (2016-08-11)|La Gaceta 34109]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34109 (2016-08-11) - Reforma Ley de Órganos Jurisdiccionales +2|La Gaceta 34109]]"
 paginas: "A. 1 - 40"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160811-34109/download"
@@ -21,7 +21,7 @@ huella: "20bf0ddf9f8e69e8"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Banco Hondureño para la Producción y la Vivienda (BANHPROVI) |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34109 (2016-08-11)\|La Gaceta 34109]] del 2016-08-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34109 (2016-08-11) - Reforma Ley de Órganos Jurisdiccionales +2\|La Gaceta 34109]] del 2016-08-11 |
 | Páginas | A. 1 - 40 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

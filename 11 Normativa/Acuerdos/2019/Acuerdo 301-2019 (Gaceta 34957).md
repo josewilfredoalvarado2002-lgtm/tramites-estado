@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 301-2019"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34957
 gaceta_fecha: "2019-05-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34957 (2019-05-30)|La Gaceta 34957]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34957 (2019-05-30) - Delegación de funciones en la ONCAE +3|La Gaceta 34957]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo número 301-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190530-34957/download"
@@ -21,7 +21,7 @@ huella: "804081204be79df6"
 | Tipo de acto | Acuerdo |
 | Número | 301-2019 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34957 (2019-05-30)\|La Gaceta 34957]] del 2019-05-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34957 (2019-05-30) - Delegación de funciones en la ONCAE +3\|La Gaceta 34957]] del 2019-05-30 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo número 301-2019 |
 

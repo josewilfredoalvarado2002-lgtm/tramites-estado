@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, RESOLUCIÓN No. 1584-2021"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36387
 gaceta_fecha: "2023-11-18"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36387 (2023-11-18)|La Gaceta 36387]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36387 (2023-11-18) - Personalidad jurídica agua Santa Cruz Seales|La Gaceta 36387]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1584-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231118-36387/download"
@@ -21,7 +21,7 @@ huella: "fbf79b40ebbab247"
 | Tipo de acto | Resolución |
 | Número | 1584-2021 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36387 (2023-11-18)\|La Gaceta 36387]] del 2023-11-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36387 (2023-11-18) - Personalidad jurídica agua Santa Cruz Seales\|La Gaceta 36387]] del 2023-11-18 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1584-2021 |
 

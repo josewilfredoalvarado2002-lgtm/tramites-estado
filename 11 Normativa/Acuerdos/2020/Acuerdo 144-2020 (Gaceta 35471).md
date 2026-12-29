@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 144-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35471
 gaceta_fecha: "2020-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28)|La Gaceta 35471]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28) - Reforma Código Tributario +5|La Gaceta 35471]]"
 paginas: "A. 31 - 36"
 sumario: "Acuerdo número 144-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201228-35471/download"
@@ -21,7 +21,7 @@ huella: "2d69b7f8e18791f2"
 | Tipo de acto | Acuerdo |
 | Número | 144-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28)\|La Gaceta 35471]] del 2020-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35471 (2020-12-28) - Reforma Código Tributario +5\|La Gaceta 35471]] del 2020-12-28 |
 | Páginas | A. 31 - 36 |
 | Según el sumario de La Gaceta | Acuerdo número 144-2020 |
 

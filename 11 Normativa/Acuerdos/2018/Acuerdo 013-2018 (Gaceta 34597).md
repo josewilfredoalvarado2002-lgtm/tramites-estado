@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 013-2018"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 34597
 gaceta_fecha: "2018-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34597 (2018-03-20)|La Gaceta 34597]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34597 (2018-03-20) - Zona de regularización, Parque Nacional|La Gaceta 34597]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo número 013-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180320-34597/download"
@@ -21,7 +21,7 @@ huella: "4b451876bc347182"
 | Tipo de acto | Acuerdo |
 | Número | 013-2018 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34597 (2018-03-20)\|La Gaceta 34597]] del 2018-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34597 (2018-03-20) - Zona de regularización, Parque Nacional\|La Gaceta 34597]] del 2018-03-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo número 013-2018 |
 

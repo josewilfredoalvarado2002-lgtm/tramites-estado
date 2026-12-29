@@ -6,7 +6,7 @@ titulo: "DECRETO No. 146-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33232
 gaceta_fecha: "2013-09-18"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33232 (2013-09-18)|La Gaceta 33232]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33232 (2013-09-18) - Reforma Decreto 204-2012, concesiones +4|La Gaceta 33232]]"
 paginas: "A. 4 - 20"
 sumario: "Decretos Nos.: 127-2013, 151-2013, 146-2013, 163-2013 y 175-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130918-33232/download"
@@ -21,7 +21,7 @@ huella: "f736ca1c0ffe69aa"
 | Tipo de acto | Decreto |
 | Número | 146-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33232 (2013-09-18)\|La Gaceta 33232]] del 2013-09-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33232 (2013-09-18) - Reforma Decreto 204-2012, concesiones +4\|La Gaceta 33232]] del 2013-09-18 |
 | Páginas | A. 4 - 20 |
 | Según el sumario de La Gaceta | Decretos Nos.: 127-2013, 151-2013, 146-2013, 163-2013 y 175-2013. |
 

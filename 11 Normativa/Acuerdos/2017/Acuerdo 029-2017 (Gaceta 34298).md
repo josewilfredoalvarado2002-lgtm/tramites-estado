@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 029-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34298
 gaceta_fecha: "2017-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34298 (2017-03-24)|La Gaceta 34298]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34298 (2017-03-24) - Compraventa de inmueble por el Estado +1|La Gaceta 34298]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 029-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170324-34298/download"
@@ -21,7 +21,7 @@ huella: "88a666db9ec14c45"
 | Tipo de acto | Acuerdo |
 | Número | 029-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34298 (2017-03-24)\|La Gaceta 34298]] del 2017-03-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34298 (2017-03-24) - Compraventa de inmueble por el Estado +1\|La Gaceta 34298]] del 2017-03-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 029-2017 |
 

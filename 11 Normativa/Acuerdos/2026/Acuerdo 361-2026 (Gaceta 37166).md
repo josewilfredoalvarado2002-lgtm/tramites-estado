@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 361-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37166
 gaceta_fecha: "2026-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37166 (2026-06-12)|La Gaceta 37166]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37166 (2026-06-12) - Reforma Código de Familia +9|La Gaceta 37166]]"
 paginas: "A. 22 - 24"
 sumario: "Acuerdo Números 280-2026, 319-2026, 325-2026, 361-2026, 362-2026, 365-2026, 396-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260612-37166/download"
@@ -21,7 +21,7 @@ huella: "d121f1aa7b6faf1d"
 | Tipo de acto | Acuerdo |
 | Número | 361-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37166 (2026-06-12)\|La Gaceta 37166]] del 2026-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37166 (2026-06-12) - Reforma Código de Familia +9\|La Gaceta 37166]] del 2026-06-12 |
 | Páginas | A. 22 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Números 280-2026, 319-2026, 325-2026, 361-2026, 362-2026, 365-2026, 396-2026 |
 

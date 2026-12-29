@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33066
 gaceta_fecha: "2013-03-04"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33066 (2013-03-04)|La Gaceta 33066]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33066 (2013-03-04) - Reforma Decreto 183-2012, Bonos Soberanos +3|La Gaceta 33066]]"
 paginas: "A. 5 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130304-33066/download"
@@ -21,7 +21,7 @@ huella: "cc1e28aab3bf1a15"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33066 (2013-03-04)\|La Gaceta 33066]] del 2013-03-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33066 (2013-03-04) - Reforma Decreto 183-2012, Bonos Soberanos +3\|La Gaceta 33066]] del 2013-03-04 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

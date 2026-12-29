@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NO. 297-2018"
 emisor: "DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF"
 gaceta_numero: 34806
 gaceta_fecha: "2018-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34806 (2018-11-28)|La Gaceta 34806]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34806 (2018-11-28) - Ley Micro y Pequeña Empresa +4|La Gaceta 34806]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 297-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181128-347806/download"
@@ -21,7 +21,7 @@ huella: "49cfd193dbcc4a4f"
 | Tipo de acto | Acuerdo |
 | Número | 297-2018 |
 | Emisor | DIRECCIÓN DE NIÑEZ ADOLESCENCIA Y FAMILIA DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34806 (2018-11-28)\|La Gaceta 34806]] del 2018-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34806 (2018-11-28) - Ley Micro y Pequeña Empresa +4\|La Gaceta 34806]] del 2018-11-28 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 297-2018 |
 

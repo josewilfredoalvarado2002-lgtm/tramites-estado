@@ -6,7 +6,7 @@ titulo: "DECRETO No. 127-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32419
 gaceta_fecha: "2011-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32419 (2011-01-18)|La Gaceta 32419]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32419 (2011-01-18) - Convenio de Financiamiento 816-HN con el FIDA +2|La Gaceta 32419]]"
 paginas: "A. 10 - 12"
 sumario: "Decretos Nos.: 256-2010, 258-2010 y 127-2010"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110118-32419/download"
@@ -21,7 +21,7 @@ huella: "4bdbf286e789660b"
 | Tipo de acto | Decreto |
 | Número | 127-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32419 (2011-01-18)\|La Gaceta 32419]] del 2011-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32419 (2011-01-18) - Convenio de Financiamiento 816-HN con el FIDA +2\|La Gaceta 32419]] del 2011-01-18 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Decretos Nos.: 256-2010, 258-2010 y 127-2010 |
 

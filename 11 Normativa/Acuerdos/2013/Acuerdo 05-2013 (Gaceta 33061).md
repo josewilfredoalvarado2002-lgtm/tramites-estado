@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 05-2013"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 33061
 gaceta_fecha: "2013-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33061 (2013-02-26)|La Gaceta 33061]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33061 (2013-02-26) - Emisión de Letras del Banco Central +6|La Gaceta 33061]]"
 paginas: "A. 2"
 sumario: "Acuerdo No. 453-2013, 05-2013, 06-2013, 08-2013, 07-2013, y 483-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130226-33061/download"
@@ -21,7 +21,7 @@ huella: "93caa93e1d5bfb28"
 | Tipo de acto | Acuerdo |
 | Número | 05-2013 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33061 (2013-02-26)\|La Gaceta 33061]] del 2013-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33061 (2013-02-26) - Emisión de Letras del Banco Central +6\|La Gaceta 33061]] del 2013-02-26 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 453-2013, 05-2013, 06-2013, 08-2013, 07-2013, y 483-2013. |
 

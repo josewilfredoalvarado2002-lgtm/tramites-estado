@@ -6,7 +6,7 @@ titulo: "DECRETO No. 131-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34169
 gaceta_fecha: "2016-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34169 (2016-10-25)|La Gaceta 34169]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34169 (2016-10-25) - Modificación presupuestaria 2016 +14|La Gaceta 34169]]"
 paginas: "A. 10 - 12"
 sumario: "Decreto No. 131-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161025-34169/download"
@@ -21,7 +21,7 @@ huella: "525218caf76f55e4"
 | Tipo de acto | Decreto |
 | Número | 131-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34169 (2016-10-25)\|La Gaceta 34169]] del 2016-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34169 (2016-10-25) - Modificación presupuestaria 2016 +14\|La Gaceta 34169]] del 2016-10-25 |
 | Páginas | A. 10 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 131-2016 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 056-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35282
 gaceta_fecha: "2020-06-13"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35282 (2020-06-13)|La Gaceta 35282]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35282 (2020-06-13) - Licencias de importación de cebolla +2|La Gaceta 35282]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ministeriale No. 056-2020, Acuerdo No. 058-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200613-35282/download"
@@ -21,7 +21,7 @@ huella: "7565e24affccb930"
 | Tipo de acto | Acuerdo |
 | Número | 056-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35282 (2020-06-13)\|La Gaceta 35282]] del 2020-06-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35282 (2020-06-13) - Licencias de importación de cebolla +2\|La Gaceta 35282]] del 2020-06-13 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministeriale No. 056-2020, Acuerdo No. 058-2020 |
 

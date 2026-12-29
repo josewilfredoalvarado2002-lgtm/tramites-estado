@@ -6,7 +6,7 @@ titulo: "DECRETO No. 278-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33316
 gaceta_fecha: "2013-12-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33316 (2013-12-30)|La Gaceta 33316]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33316 (2013-12-30) - Ley Ordenamiento Finanzas Públicas +7|La Gaceta 33316]]"
 paginas: "A. 1 - 16"
 sumario: "PODER LEGISLATIVO278-2013 Decreta: LEY DE ORDENAMIENTO DE LAS FINANZAS PÚBLICAS, CONTROL DE LAS EXONERACIONES Y MEDIDAS ANTIEVASIÓN."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131230-33316/download"
@@ -21,7 +21,7 @@ huella: "b0fa7be437d7333c"
 | Tipo de acto | Decreto |
 | Número | 278-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33316 (2013-12-30)\|La Gaceta 33316]] del 2013-12-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33316 (2013-12-30) - Ley Ordenamiento Finanzas Públicas +7\|La Gaceta 33316]] del 2013-12-30 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO278-2013 Decreta: LEY DE ORDENAMIENTO DE LAS FINANZAS PÚBLICAS, CONTROL DE LAS EXONERACIONES Y MEDIDAS ANTIEVASIÓN. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-129-2010"
 emisor: "Secretaría de Estado en los Despachos de Gobernación y Justicia"
 gaceta_numero: 32498
 gaceta_fecha: "2011-04-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32498 (2011-04-25)|La Gaceta 32498]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32498 (2011-04-25) - Dispensas de edictos matrimoniales +3|La Gaceta 32498]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: GDO-127-2010, GDO-128 2010, GDO-129-2010 y GDO-130-2010. (GDO-131-2010 y 454-2011 B-27 y B-28)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110425-32498/download"
@@ -21,7 +21,7 @@ huella: "cdf9a4eef5ebc1b5"
 | Tipo de acto | Acuerdo |
 | Número | GDO-129-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32498 (2011-04-25)\|La Gaceta 32498]] del 2011-04-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32498 (2011-04-25) - Dispensas de edictos matrimoniales +3\|La Gaceta 32498]] del 2011-04-25 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-127-2010, GDO-128 2010, GDO-129-2010 y GDO-130-2010. (GDO-131-2010 y 454-2011 B-27 y B-28). |
 

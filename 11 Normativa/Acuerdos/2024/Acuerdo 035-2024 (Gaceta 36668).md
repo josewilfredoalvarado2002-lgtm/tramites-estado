@@ -6,7 +6,7 @@ titulo: "ACUERDO - 035-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36668
 gaceta_fecha: "2024-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36668 (2024-10-19)|La Gaceta 36668]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36668 (2024-10-19) - Normativa de Resina de Pino +1|La Gaceta 36668]]"
 paginas: "A. 1 - 11"
 sumario: "Acuerdos Nos. - 035-2024, 043-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241019-36668/download"
@@ -21,7 +21,7 @@ huella: "e1663d10af2cf0a6"
 | Tipo de acto | Acuerdo |
 | Número | 035-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36668 (2024-10-19)\|La Gaceta 36668]] del 2024-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36668 (2024-10-19) - Normativa de Resina de Pino +1\|La Gaceta 36668]] del 2024-10-19 |
 | Páginas | A. 1 - 11 |
 | Según el sumario de La Gaceta | Acuerdos Nos. - 035-2024, 043-2024 |
 

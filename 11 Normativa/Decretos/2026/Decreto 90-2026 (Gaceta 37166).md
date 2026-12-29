@@ -6,7 +6,7 @@ titulo: "DECRETO No. 90-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37166
 gaceta_fecha: "2026-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37166 (2026-06-12)|La Gaceta 37166]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37166 (2026-06-12) - Reforma Código de Familia +9|La Gaceta 37166]]"
 paginas: "A. 6 - 8"
 sumario: "Decretos Nos. 78-2026, 90-2026, 91-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260612-37166/download"
@@ -21,7 +21,7 @@ huella: "a36551260a25bb50"
 | Tipo de acto | Decreto |
 | Número | 90-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37166 (2026-06-12)\|La Gaceta 37166]] del 2026-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37166 (2026-06-12) - Reforma Código de Familia +9\|La Gaceta 37166]] del 2026-06-12 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | Decretos Nos. 78-2026, 90-2026, 91-2026 |
 

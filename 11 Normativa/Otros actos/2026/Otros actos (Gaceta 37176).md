@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación, Resolución GEE No.406/
 emisor: "COMISIÓN NACIONAL DE BANCOS Y SEGUROS (CNBS)"
 gaceta_numero: 37176
 gaceta_fecha: "2026-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37176 (2026-06-24)|La Gaceta 37176]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37176 (2026-06-24) - Reforma Reglamento de Reaseguros|La Gaceta 37176]]"
 paginas: "A. 1 - 52"
 sumario: "Certificación, Resolución GEE No.406/04-06-2026; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260624-37176/download"
@@ -21,7 +21,7 @@ huella: "e68a2835d69e5914"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMISIÓN NACIONAL DE BANCOS Y SEGUROS (CNBS) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37176 (2026-06-24)\|La Gaceta 37176]] del 2026-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37176 (2026-06-24) - Reforma Reglamento de Reaseguros\|La Gaceta 37176]] del 2026-06-24 |
 | Páginas | A. 1 - 52 |
 | Según el sumario de La Gaceta | Certificación, Resolución GEE No.406/04-06-2026; AVANCE |
 

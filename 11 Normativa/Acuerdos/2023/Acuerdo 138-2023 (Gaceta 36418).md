@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 138-2023"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36418
 gaceta_fecha: "2023-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36418 (2023-12-26)|La Gaceta 36418]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36418 (2023-12-26) - Delegaciones (3)|La Gaceta 36418]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ministeriales Nos. 137-2023, 138-2023, 139-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231226-36418/download"
@@ -21,7 +21,7 @@ huella: "a92268be4ea753b1"
 | Tipo de acto | Acuerdo |
 | Número | 138-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36418 (2023-12-26)\|La Gaceta 36418]] del 2023-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36418 (2023-12-26) - Delegaciones (3)\|La Gaceta 36418]] del 2023-12-26 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 137-2023, 138-2023, 139-2023 |
 

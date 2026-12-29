@@ -6,7 +6,7 @@ titulo: "ACUERDO NUMERO 307-2014"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33530
 gaceta_fecha: "2014-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33530 (2014-09-12)|La Gaceta 33530]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33530 (2014-09-12) - Compensación de precios de combustibles +1|La Gaceta 33530]]"
 paginas: "A. 1"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140912-33530/download"
@@ -21,7 +21,7 @@ huella: "75820715b3710723"
 | Tipo de acto | Acuerdo |
 | Número | 307-2014 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33530 (2014-09-12)\|La Gaceta 33530]] del 2014-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33530 (2014-09-12) - Compensación de precios de combustibles +1\|La Gaceta 33530]] del 2014-09-12 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

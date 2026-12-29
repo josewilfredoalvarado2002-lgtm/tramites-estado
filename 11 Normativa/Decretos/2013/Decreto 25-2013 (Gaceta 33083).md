@@ -6,7 +6,7 @@ titulo: "DECRETO No. 25-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33083
 gaceta_fecha: "2013-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33083 (2013-03-23)|La Gaceta 33083]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33083 (2013-03-23) - Reforma Ley Orgánica de la Policía Nacional +3|La Gaceta 33083]]"
 paginas: "A. 8 - 9"
 sumario: "Decretos Nos.: 228-2012, 25-2013,46-2013 y 205-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130323-33083/download"
@@ -21,7 +21,7 @@ huella: "698a23e8702bf28a"
 | Tipo de acto | Decreto |
 | Número | 25-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33083 (2013-03-23)\|La Gaceta 33083]] del 2013-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33083 (2013-03-23) - Reforma Ley Orgánica de la Policía Nacional +3\|La Gaceta 33083]] del 2013-03-23 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | Decretos Nos.: 228-2012, 25-2013,46-2013 y 205-2012. |
 

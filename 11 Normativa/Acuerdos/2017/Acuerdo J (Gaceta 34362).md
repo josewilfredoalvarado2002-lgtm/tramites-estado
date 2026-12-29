@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. J.D. 02-05-30-2017"
 emisor: "CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS CONSUCOOP"
 gaceta_numero: 34362
 gaceta_fecha: "2017-06-12"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34362 (2017-06-12)|La Gaceta 34362]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34362 (2017-06-12) - Reforma norma Fondo Cooperativo|La Gaceta 34362]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. J.D. 02-05-30-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170612-34362/download"
@@ -21,7 +21,7 @@ huella: "cee46fe11e750008"
 | Tipo de acto | Acuerdo |
 | Número | J |
 | Emisor | CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS CONSUCOOP |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34362 (2017-06-12)\|La Gaceta 34362]] del 2017-06-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34362 (2017-06-12) - Reforma norma Fondo Cooperativo\|La Gaceta 34362]] del 2017-06-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. J.D. 02-05-30-2017 |
 

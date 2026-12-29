@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. STSS-008-2017"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 34261
 gaceta_fecha: "2017-02-09"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34261 (2017-02-09)|La Gaceta 34261]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34261 (2017-02-09) - Gradualidad de contribuciones sociales +1|La Gaceta 34261]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. STSS-008-2017Acuerdo No. STSS-013-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170209-34261/download"
@@ -21,7 +21,7 @@ huella: "8dcb9e5539e9e171"
 | Tipo de acto | Acuerdo |
 | Número | STSS-008-2017 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34261 (2017-02-09)\|La Gaceta 34261]] del 2017-02-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34261 (2017-02-09) - Gradualidad de contribuciones sociales +1\|La Gaceta 34261]] del 2017-02-09 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. STSS-008-2017Acuerdo No. STSS-013-2017 |
 

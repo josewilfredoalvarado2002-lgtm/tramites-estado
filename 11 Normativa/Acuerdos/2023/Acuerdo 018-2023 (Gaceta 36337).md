@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO-018-2023"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 36337
 gaceta_fecha: "2023-09-19"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36337 (2023-09-19)|La Gaceta 36337]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36337 (2023-09-19) - Secretaría Técnica del AVA FLEGT|La Gaceta 36337]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número-018-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230919-36337/download"
@@ -21,7 +21,7 @@ huella: "c2994e6648e15621"
 | Tipo de acto | Acuerdo |
 | Número | 018-2023 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36337 (2023-09-19)\|La Gaceta 36337]] del 2023-09-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36337 (2023-09-19) - Secretaría Técnica del AVA FLEGT\|La Gaceta 36337]] del 2023-09-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número-018-2023 |
 

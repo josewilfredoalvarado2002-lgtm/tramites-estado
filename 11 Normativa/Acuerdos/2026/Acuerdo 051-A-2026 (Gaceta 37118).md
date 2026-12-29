@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 051-A-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37118
 gaceta_fecha: "2026-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37118 (2026-04-16)|La Gaceta 37118]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37118 (2026-04-16) - Nombramientos y cancelaciones, Ejecutivo +23|La Gaceta 37118]]"
 paginas: "A. 4"
 sumario: "Acuerdos Ejecutivos Nos. 037-A-2026, 038-A-2026, 049-A-2026, 051-A-2026, 061-2026, 069-A-2026, 170-2026, 178-2026, 180-2026, 181-2026, 182-2026, 183-2026, 191-2026, 196-2026, 198-2026, 201-2026, 221-2026, 241-2026, 242-2026, 253-2026, 254-2026, 255-2026, 256-2026, 278-2026."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260416-37118/download"
@@ -21,7 +21,7 @@ huella: "360e5d93abfe0fd0"
 | Tipo de acto | Acuerdo |
 | Número | 051-A-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37118 (2026-04-16)\|La Gaceta 37118]] del 2026-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37118 (2026-04-16) - Nombramientos y cancelaciones, Ejecutivo +23\|La Gaceta 37118]] del 2026-04-16 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 037-A-2026, 038-A-2026, 049-A-2026, 051-A-2026, 061-2026, 069-A-2026, 170-2026, 178-2026, 180-2026, 181-2026, 182-2026, 183-2026, 191-2026, 196-2026, 198-2026, 201-2026, 221-2026, 241-2026, 242-2026, 253-2026, 254-2026, 255-2026, 256-2026, 278-2026. |
 

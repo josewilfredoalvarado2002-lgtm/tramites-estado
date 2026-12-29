@@ -6,7 +6,7 @@ titulo: "DECRETO No. 131-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32628
 gaceta_fecha: "2011-09-24"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32628 (2011-09-24)|La Gaceta 32628]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32628 (2011-09-24) - Intervención del IHNFA +6|La Gaceta 32628]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 131-2011 y 157-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110924-32628/download"
@@ -21,7 +21,7 @@ huella: "378071723148cb66"
 | Tipo de acto | Decreto |
 | Número | 131-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32628 (2011-09-24)\|La Gaceta 32628]] del 2011-09-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32628 (2011-09-24) - Intervención del IHNFA +6\|La Gaceta 32628]] del 2011-09-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 131-2011 y 157-2011 |
 

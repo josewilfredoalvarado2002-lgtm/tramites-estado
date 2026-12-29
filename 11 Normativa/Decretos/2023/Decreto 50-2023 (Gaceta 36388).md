@@ -6,7 +6,7 @@ titulo: "DECRETO No. 50-2023"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 36388
 gaceta_fecha: "2023-11-20"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36388 (2023-11-20)|La Gaceta 36388]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36388 (2023-11-20) - Ley de la Ruta Garífuna +1|La Gaceta 36388]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Nos. 50-2023, 58-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231120-36388/download"
@@ -21,7 +21,7 @@ huella: "a6d81e46bbb3143c"
 | Tipo de acto | Decreto |
 | Número | 50-2023 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36388 (2023-11-20)\|La Gaceta 36388]] del 2023-11-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36388 (2023-11-20) - Ley de la Ruta Garífuna +1\|La Gaceta 36388]] del 2023-11-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Nos. 50-2023, 58-2023 |
 

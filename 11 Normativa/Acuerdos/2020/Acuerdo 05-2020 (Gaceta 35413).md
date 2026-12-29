@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación 398-2020, Acuerdo No. 05
 emisor: "CONSEJO NACIONAL ELECTORAL"
 gaceta_numero: 35413
 gaceta_fecha: "2020-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35413 (2020-10-29)|La Gaceta 35413]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35413 (2020-10-29) - Reglamento Inscripción Movimientos Internos|La Gaceta 35413]]"
 paginas: "A. 1 - 16"
 sumario: "Certificación 398-2020, Acuerdo No. 05-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201029-35413/download"
@@ -21,7 +21,7 @@ huella: "f59991ba1ac51900"
 | Tipo de acto | Acuerdo |
 | Número | 05-2020 |
 | Emisor | CONSEJO NACIONAL ELECTORAL |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35413 (2020-10-29)\|La Gaceta 35413]] del 2020-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35413 (2020-10-29) - Reglamento Inscripción Movimientos Internos\|La Gaceta 35413]] del 2020-10-29 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Certificación 398-2020, Acuerdo No. 05-2020 |
 

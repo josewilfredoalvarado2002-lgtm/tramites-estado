@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-999-16"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 34223
 gaceta_fecha: "2016-12-27"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34223 (2016-12-27)|La Gaceta 34223]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34223 (2016-12-27) - Presupuesto 2017, Disposiciones Generales +1|La Gaceta 34223]]"
 paginas: "A. 87 - 92"
 sumario: "Acuerdo No. A-999-16"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161227-34223/download"
@@ -21,7 +21,7 @@ huella: "d86a40876bbdc565"
 | Tipo de acto | Acuerdo |
 | Número | A-999-16 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34223 (2016-12-27)\|La Gaceta 34223]] del 2016-12-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34223 (2016-12-27) - Presupuesto 2017, Disposiciones Generales +1\|La Gaceta 34223]] del 2016-12-27 |
 | Páginas | A. 87 - 92 |
 | Según el sumario de La Gaceta | Acuerdo No. A-999-16 |
 

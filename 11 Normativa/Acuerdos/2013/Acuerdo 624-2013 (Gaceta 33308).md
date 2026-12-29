@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 624-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33308
 gaceta_fecha: "2013-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33308 (2013-12-19)|La Gaceta 33308]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33308 (2013-12-19) - Delegación en Control de Franquicias|La Gaceta 33308]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Número 624-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131219-33308/download"
@@ -21,7 +21,7 @@ huella: "d3cec08abae5769c"
 | Tipo de acto | Acuerdo |
 | Número | 624-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33308 (2013-12-19)\|La Gaceta 33308]] del 2013-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33308 (2013-12-19) - Delegación en Control de Franquicias\|La Gaceta 33308]] del 2013-12-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 624-2013 |
 

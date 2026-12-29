@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33333
 gaceta_fecha: "2014-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33333 (2014-01-20)|La Gaceta 33333]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33333 (2014-01-20) - Personalidad Iglesia Oasis de Salvación|La Gaceta 33333]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140120-33333/download"
@@ -21,7 +21,7 @@ huella: "864bf7186c757444"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33333 (2014-01-20)\|La Gaceta 33333]] del 2014-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33333 (2014-01-20) - Personalidad Iglesia Oasis de Salvación\|La Gaceta 33333]] del 2014-01-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación. |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ministerial N.º367-2026; Certi
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE (SERNA)"
 gaceta_numero: 37161
 gaceta_fecha: "2026-06-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37161 (2026-06-06)|La Gaceta 37161]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37161 (2026-06-06) - Delegación en Secretario General|La Gaceta 37161]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Ministerial N.º367-2026; Certificaciones, Resoluciones CD-89-14-05/2026, CD-90-14-05/2026; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260606-37161/download"
@@ -21,7 +21,7 @@ huella: "3233f30a24b3c1aa"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE RECURSOS NATURALES Y AMBIENTE (SERNA) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37161 (2026-06-06)\|La Gaceta 37161]] del 2026-06-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37161 (2026-06-06) - Delegación en Secretario General\|La Gaceta 37161]] del 2026-06-06 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial N.º367-2026; Certificaciones, Resoluciones CD-89-14-05/2026, CD-90-14-05/2026; AVANCE |
 

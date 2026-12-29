@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 040-2013"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33115
 gaceta_fecha: "2013-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33115 (2013-05-04)|La Gaceta 33115]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33115 (2013-05-04) - Reglamento de emisión de bonos|La Gaceta 33115]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 040-2013"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130504-33115/download"
@@ -21,7 +21,7 @@ huella: "620e97c4cdc17dd4"
 | Tipo de acto | Acuerdo |
 | Número | 040-2013 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33115 (2013-05-04)\|La Gaceta 33115]] del 2013-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33115 (2013-05-04) - Reglamento de emisión de bonos\|La Gaceta 33115]] del 2013-05-04 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 040-2013 |
 

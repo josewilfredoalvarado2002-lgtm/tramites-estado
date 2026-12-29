@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 240-2018"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34872
 gaceta_fecha: "2019-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34872 (2019-02-15)|La Gaceta 34872]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34872 (2019-02-15) - Recursos para obligaciones de COALIANZA +5|La Gaceta 34872]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos. 233-2018, 234-2018, 236-2018, 240-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190215-34872/download"
@@ -21,7 +21,7 @@ huella: "253e81674711065f"
 | Tipo de acto | Acuerdo |
 | Número | 240-2018 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34872 (2019-02-15)\|La Gaceta 34872]] del 2019-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34872 (2019-02-15) - Recursos para obligaciones de COALIANZA +5\|La Gaceta 34872]] del 2019-02-15 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 233-2018, 234-2018, 236-2018, 240-2018 |
 

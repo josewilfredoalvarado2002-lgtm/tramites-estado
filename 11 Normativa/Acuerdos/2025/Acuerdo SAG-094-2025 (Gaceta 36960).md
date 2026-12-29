@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-094-2025"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36960
 gaceta_fecha: "2025-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36960 (2025-10-07)|La Gaceta 36960]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36960 (2025-10-07) - Reglamento de Cobro del Canon de Pesca +2|La Gaceta 36960]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo No. SAG-094-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251007-36960/download"
@@ -21,7 +21,7 @@ huella: "b2f2b7e93df68803"
 | Tipo de acto | Acuerdo |
 | Número | SAG-094-2025 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36960 (2025-10-07)\|La Gaceta 36960]] del 2025-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36960 (2025-10-07) - Reglamento de Cobro del Canon de Pesca +2\|La Gaceta 36960]] del 2025-10-07 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-094-2025 |
 

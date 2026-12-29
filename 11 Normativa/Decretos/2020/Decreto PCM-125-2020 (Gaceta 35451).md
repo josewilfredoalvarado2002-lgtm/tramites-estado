@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-125-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35451
 gaceta_fecha: "2020-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35451 (2020-12-06)|La Gaceta 35451]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35451 (2020-12-06) - Prórroga de restricción de derechos|La Gaceta 35451]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-125-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201206-35451/download"
@@ -21,7 +21,7 @@ huella: "d084948f771677b2"
 | Tipo de acto | Decreto |
 | Número | PCM-125-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35451 (2020-12-06)\|La Gaceta 35451]] del 2020-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35451 (2020-12-06) - Prórroga de restricción de derechos\|La Gaceta 35451]] del 2020-12-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-125-2020 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01413"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 33630
 gaceta_fecha: "2015-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33630 (2015-01-13)|La Gaceta 33630]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33630 (2015-01-13) - Reforma Ley Protección Especial Funcionarios +4|La Gaceta 33630]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo No. 01413."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150113-33630/download"
@@ -21,7 +21,7 @@ huella: "79852d9283a72027"
 | Tipo de acto | Acuerdo |
 | Número | 01413 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33630 (2015-01-13)\|La Gaceta 33630]] del 2015-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33630 (2015-01-13) - Reforma Ley Protección Especial Funcionarios +4\|La Gaceta 33630]] del 2015-01-13 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 01413. |
 

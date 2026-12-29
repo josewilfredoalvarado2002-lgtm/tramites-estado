@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34921
 gaceta_fecha: "2019-04-13"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34921 (2019-04-13)|La Gaceta 34921]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34921 (2019-04-13) - Personalidad agua Buenos Aires y Miramar|La Gaceta 34921]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190413-34921/download"
@@ -21,7 +21,7 @@ huella: "6e0083c95c7721bf"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34921 (2019-04-13)\|La Gaceta 34921]] del 2019-04-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34921 (2019-04-13) - Personalidad agua Buenos Aires y Miramar\|La Gaceta 34921]] del 2019-04-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

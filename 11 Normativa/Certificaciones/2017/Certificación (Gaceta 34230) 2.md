@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "INSTITUTO DE LA PROPIEDAD"
 gaceta_numero: 34230
 gaceta_fecha: "2017-01-04"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34230 (2017-01-04)|La Gaceta 34230]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34230 (2017-01-04) - Estructura Tribunal Superior de Cuentas +2|La Gaceta 34230]]"
 paginas: "A. 6 - 7"
 sumario: "Certificación A."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170104-34230/download"
@@ -21,7 +21,7 @@ huella: "7d81907bda0bcdea"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO DE LA PROPIEDAD |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34230 (2017-01-04)\|La Gaceta 34230]] del 2017-01-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34230 (2017-01-04) - Estructura Tribunal Superior de Cuentas +2\|La Gaceta 34230]] del 2017-01-04 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Certificación A. |
 

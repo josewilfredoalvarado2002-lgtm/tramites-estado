@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DNII-001-2019"
 emisor: "Dirección Nacional de Investigación e Inteligencia División de Seguridad Aeroportuaria"
 gaceta_numero: 34970
 gaceta_fecha: "2019-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34970 (2019-06-14)|La Gaceta 34970]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34970 (2019-06-14) - Compra de maíz y sorgo +8|La Gaceta 34970]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos Nos. DNII-001-2019, DNII-002-2019, DNII-003-2019, DNII-004-2019, DNII-005-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190614-34970/download"
@@ -21,7 +21,7 @@ huella: "66069e7cc69de0e4"
 | Tipo de acto | Acuerdo |
 | Número | DNII-001-2019 |
 | Emisor | Dirección Nacional de Investigación e Inteligencia División de Seguridad Aeroportuaria |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34970 (2019-06-14)\|La Gaceta 34970]] del 2019-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34970 (2019-06-14) - Compra de maíz y sorgo +8\|La Gaceta 34970]] del 2019-06-14 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. DNII-001-2019, DNII-002-2019, DNII-003-2019, DNII-004-2019, DNII-005-2019 |
 

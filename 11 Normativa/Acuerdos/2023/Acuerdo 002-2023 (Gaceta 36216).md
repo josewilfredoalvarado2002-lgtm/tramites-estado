@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 002-2023"
 emisor: "Secretaría de Estado en el Despacho de Seguridad"
 gaceta_numero: 36216
 gaceta_fecha: "2023-04-29"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36216 (2023-04-29)|La Gaceta 36216]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36216 (2023-04-29) - Grado de Oficial Investigador Policial +1|La Gaceta 36216]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdo Ejecutivo 001-2023, 002-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230429-36216/download"
@@ -21,7 +21,7 @@ huella: "4170f461d9a382a3"
 | Tipo de acto | Acuerdo |
 | Número | 002-2023 |
 | Emisor | Secretaría de Estado en el Despacho de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36216 (2023-04-29)\|La Gaceta 36216]] del 2023-04-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36216 (2023-04-29) - Grado de Oficial Investigador Policial +1\|La Gaceta 36216]] del 2023-04-29 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo 001-2023, 002-2023 |
 

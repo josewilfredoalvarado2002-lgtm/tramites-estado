@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2188-SE-2014"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33620
 gaceta_fecha: "2014-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33620 (2014-12-31)|La Gaceta 33620]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33620 (2014-12-31) - Prohibición de consolidar sueldos +2|La Gaceta 33620]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo No. 2188-SE-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141231-33620/download"
@@ -21,7 +21,7 @@ huella: "2da704ede8d6e002"
 | Tipo de acto | Acuerdo |
 | Número | 2188-SE-2014 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33620 (2014-12-31)\|La Gaceta 33620]] del 2014-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33620 (2014-12-31) - Prohibición de consolidar sueldos +2\|La Gaceta 33620]] del 2014-12-31 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 2188-SE-2014. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO No. CU-O-042-05-2025"
 emisor: "Universidad Nacional Autónoma de Honduras"
 gaceta_numero: 36875
 gaceta_fecha: "2025-06-27"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36875 (2025-06-27)|La Gaceta 36875]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36875 (2025-06-27) - Reglamento de Viáticos de la UNAH +2|La Gaceta 36875]]"
 paginas: "A. 2 - 12"
 sumario: "Certificación, Acuerdo No. CU-O-042-05-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250627-36875/download"
@@ -21,7 +21,7 @@ huella: "786a9dec53248675"
 | Tipo de acto | Acuerdo |
 | Número | CU-O-042-05-2025 |
 | Emisor | Universidad Nacional Autónoma de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36875 (2025-06-27)\|La Gaceta 36875]] del 2025-06-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36875 (2025-06-27) - Reglamento de Viáticos de la UNAH +2\|La Gaceta 36875]] del 2025-06-27 |
 | Páginas | A. 2 - 12 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo No. CU-O-042-05-2025 |
 

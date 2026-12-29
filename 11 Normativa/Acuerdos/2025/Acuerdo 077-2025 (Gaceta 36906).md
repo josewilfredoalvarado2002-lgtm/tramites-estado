@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 077-2025"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36906
 gaceta_fecha: "2025-08-02"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36906 (2025-08-02)|La Gaceta 36906]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36906 (2025-08-02) - Arancel de productos laminados de acero|La Gaceta 36906]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Ministerial No. 077-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250802-36906/download"
@@ -21,7 +21,7 @@ huella: "c244e369f1237c6a"
 | Tipo de acto | Acuerdo |
 | Número | 077-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36906 (2025-08-02)\|La Gaceta 36906]] del 2025-08-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36906 (2025-08-02) - Arancel de productos laminados de acero\|La Gaceta 36906]] del 2025-08-02 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 077-2025 |
 

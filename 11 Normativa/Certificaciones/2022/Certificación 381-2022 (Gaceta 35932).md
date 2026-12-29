@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN 381-2022"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 35932
 gaceta_fecha: "2022-05-25"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35932 (2022-05-25)|La Gaceta 35932]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35932 (2022-05-25) - Política de Internacionalización, UNAH +1|La Gaceta 35932]]"
 paginas: "A. 37 - 44"
 sumario: "Certificación 381-2022 del AcuerdoNo. 02-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220525-35932/download"
@@ -21,7 +21,7 @@ huella: "10ec03238c7339f7"
 | Tipo de acto | Certificación |
 | Número | 381-2022 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35932 (2022-05-25)\|La Gaceta 35932]] del 2022-05-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35932 (2022-05-25) - Política de Internacionalización, UNAH +1\|La Gaceta 35932]] del 2022-05-25 |
 | Páginas | A. 37 - 44 |
 | Según el sumario de La Gaceta | Certificación 381-2022 del AcuerdoNo. 02-2022 |
 

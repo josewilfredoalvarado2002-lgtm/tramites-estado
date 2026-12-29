@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM 13-2023"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 36185
 gaceta_fecha: "2023-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36185 (2023-03-21)|La Gaceta 36185]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36185 (2023-03-21) - Programa de Memoria, Verdad y Reparación|La Gaceta 36185]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM 13-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230321-36185/download"
@@ -21,7 +21,7 @@ huella: "9db1e242944543a0"
 | Tipo de acto | Decreto |
 | Número | PCM |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36185 (2023-03-21)\|La Gaceta 36185]] del 2023-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36185 (2023-03-21) - Programa de Memoria, Verdad y Reparación\|La Gaceta 36185]] del 2023-03-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM 13-2023 |
 

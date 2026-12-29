@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 171-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36608
 gaceta_fecha: "2024-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36608 (2024-08-09)|La Gaceta 36608]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36608 (2024-08-09) - Contratación directa del CNE, impresoras +2|La Gaceta 36608]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivo No. 166-2024, No. 171-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240809-36608/download"
@@ -21,7 +21,7 @@ huella: "4180022e89a0dd50"
 | Tipo de acto | Acuerdo |
 | Número | 171-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36608 (2024-08-09)\|La Gaceta 36608]] del 2024-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36608 (2024-08-09) - Contratación directa del CNE, impresoras +2\|La Gaceta 36608]] del 2024-08-09 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivo No. 166-2024, No. 171-2024 |
 

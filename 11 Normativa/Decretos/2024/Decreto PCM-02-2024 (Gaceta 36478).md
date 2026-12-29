@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 02-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36478
 gaceta_fecha: "2024-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36478 (2024-03-06)|La Gaceta 36478]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36478 (2024-03-06) - Gabinete Sectorial de Inversión Pública +2|La Gaceta 36478]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240306-36478/download"
@@ -21,7 +21,7 @@ huella: "acb73b6f4e51a9eb"
 | Tipo de acto | Decreto |
 | Número | PCM-02-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36478 (2024-03-06)\|La Gaceta 36478]] del 2024-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36478 (2024-03-06) - Gabinete Sectorial de Inversión Pública +2\|La Gaceta 36478]] del 2024-03-06 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

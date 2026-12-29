@@ -6,7 +6,7 @@ titulo: "DECRETO No. 26-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33798
 gaceta_fecha: "2015-08-03"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33798 (2015-08-03)|La Gaceta 33798]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33798 (2015-08-03) - Traspaso de terreno de Radio Nacional|La Gaceta 33798]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150803-33798/download"
@@ -21,7 +21,7 @@ huella: "63999af37663aafc"
 | Tipo de acto | Decreto |
 | Número | 26-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33798 (2015-08-03)\|La Gaceta 33798]] del 2015-08-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33798 (2015-08-03) - Traspaso de terreno de Radio Nacional\|La Gaceta 33798]] del 2015-08-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

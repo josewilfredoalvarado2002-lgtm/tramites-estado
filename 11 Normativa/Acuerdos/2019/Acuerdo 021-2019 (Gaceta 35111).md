@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 021-2019"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 35111
 gaceta_fecha: "2019-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35111 (2019-11-29)|La Gaceta 35111]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35111 (2019-11-29) - Zona sujeta a regularización|La Gaceta 35111]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo número 021-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191129-35111/download"
@@ -21,7 +21,7 @@ huella: "abeb11adeca75f88"
 | Tipo de acto | Acuerdo |
 | Número | 021-2019 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35111 (2019-11-29)\|La Gaceta 35111]] del 2019-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35111 (2019-11-29) - Zona sujeta a regularización\|La Gaceta 35111]] del 2019-11-29 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo número 021-2019 |
 

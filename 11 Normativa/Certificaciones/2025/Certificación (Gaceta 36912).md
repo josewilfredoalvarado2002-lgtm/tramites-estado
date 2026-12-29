@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36912
 gaceta_fecha: "2025-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36912 (2025-08-09)|La Gaceta 36912]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36912 (2025-08-09) - Personalidad jurídica agua La Ermita|La Gaceta 36912]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación, Resolución No. 1580-2024."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250809-36912/download"
@@ -21,7 +21,7 @@ huella: "67b3e396a8fa70a4"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36912 (2025-08-09)\|La Gaceta 36912]] del 2025-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36912 (2025-08-09) - Personalidad jurídica agua La Ermita\|La Gaceta 36912]] del 2025-08-09 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación, Resolución No. 1580-2024. |
 

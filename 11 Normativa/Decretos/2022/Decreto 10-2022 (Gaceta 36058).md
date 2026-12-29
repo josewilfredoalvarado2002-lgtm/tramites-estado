@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 10-2022"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36058
 gaceta_fecha: "2022-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24)|La Gaceta 36058]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24) - Subsidio al combustible diésel +5|La Gaceta 36058]]"
 paginas: "A. 45 - 48"
 sumario: "Decreto Ejecutivo número 10-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221024-36058/download"
@@ -21,7 +21,7 @@ huella: "597cdd98a071e35f"
 | Tipo de acto | Decreto |
 | Número | 10-2022 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24)\|La Gaceta 36058]] del 2022-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36058 (2022-10-24) - Subsidio al combustible diésel +5\|La Gaceta 36058]] del 2022-10-24 |
 | Páginas | A. 45 - 48 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número 10-2022 |
 

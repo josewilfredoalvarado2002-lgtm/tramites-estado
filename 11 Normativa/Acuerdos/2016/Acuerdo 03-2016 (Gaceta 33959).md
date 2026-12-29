@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 03-2016"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33959
 gaceta_fecha: "2016-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33959 (2016-02-13)|La Gaceta 33959]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33959 (2016-02-13) - Reforma Reglamento de Tasas del SENASA +2|La Gaceta 33959]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdos Ejecutivos Nos.: 02-2016, 03-2016.Acuerdo No. 46-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160213-33959/download"
@@ -21,7 +21,7 @@ huella: "11752b4e39e25ceb"
 | Tipo de acto | Acuerdo |
 | Número | 03-2016 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33959 (2016-02-13)\|La Gaceta 33959]] del 2016-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33959 (2016-02-13) - Reforma Reglamento de Tasas del SENASA +2\|La Gaceta 33959]] del 2016-02-13 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 02-2016, 03-2016.Acuerdo No. 46-2016. |
 

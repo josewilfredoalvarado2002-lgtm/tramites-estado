@@ -6,7 +6,7 @@ titulo: "ACUERDO SETUR No. 021-2020"
 emisor: "SECRETARÍA DE TURISMO"
 gaceta_numero: 35408
 gaceta_fecha: "2020-10-24"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35408 (2020-10-24)|La Gaceta 35408]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35408 (2020-10-24) - Precio de alimento balanceado +3|La Gaceta 35408]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo SETUR No. 021-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 211-2020, 212-2020, 213-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201024-35408/download"
@@ -21,7 +21,7 @@ huella: "8f63d38eeb35976b"
 | Tipo de acto | Acuerdo |
 | Número | 021-2020 |
 | Emisor | SECRETARÍA DE TURISMO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35408 (2020-10-24)\|La Gaceta 35408]] del 2020-10-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35408 (2020-10-24) - Precio de alimento balanceado +3\|La Gaceta 35408]] del 2020-10-24 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo SETUR No. 021-2020; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Ministeriales Nos. 211-2020, 212-2020, 213-2020 |
 

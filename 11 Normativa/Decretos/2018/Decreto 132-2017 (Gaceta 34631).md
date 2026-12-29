@@ -6,7 +6,7 @@ titulo: "DECRETO No. 132-2017"
 emisor: "Poder Legislativo"
 gaceta_numero: 34631
 gaceta_fecha: "2018-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34631 (2018-05-04)|La Gaceta 34631]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34631 (2018-05-04) - Refugio Marino Bahía de Tela +1|La Gaceta 34631]]"
 paginas: "A. 4 - 12"
 sumario: "Decreto No. 132-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180504-34631/download"
@@ -21,7 +21,7 @@ huella: "271311c5ea989d22"
 | Tipo de acto | Decreto |
 | Número | 132-2017 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34631 (2018-05-04)\|La Gaceta 34631]] del 2018-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34631 (2018-05-04) - Refugio Marino Bahía de Tela +1\|La Gaceta 34631]] del 2018-05-04 |
 | Páginas | A. 4 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 132-2017 |
 

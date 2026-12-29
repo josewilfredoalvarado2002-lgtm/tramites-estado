@@ -6,7 +6,7 @@ titulo: "DECRETO No. 84-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36658
 gaceta_fecha: "2024-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36658 (2024-10-07)|La Gaceta 36658]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36658 (2024-10-07) - Ley del Presupuesto Electoral|La Gaceta 36658]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 84-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241007-36658/download"
@@ -21,7 +21,7 @@ huella: "62555d4a899622f2"
 | Tipo de acto | Decreto |
 | Número | 84-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36658 (2024-10-07)\|La Gaceta 36658]] del 2024-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36658 (2024-10-07) - Ley del Presupuesto Electoral\|La Gaceta 36658]] del 2024-10-07 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 84-2024 |
 

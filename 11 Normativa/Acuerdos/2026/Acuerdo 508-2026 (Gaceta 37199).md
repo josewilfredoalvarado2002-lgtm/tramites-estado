@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 508-2026"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 37199
 gaceta_fecha: "2026-07-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37199 (2026-07-21)|La Gaceta 37199]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37199 (2026-07-21) - Reglamento Ley de Ingreso de Divisas|La Gaceta 37199]]"
 paginas: "A. 1 - 12"
 sumario: "Acuerdo Número 508-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260721-37199/download"
@@ -21,7 +21,7 @@ huella: "bd413dc1bb068641"
 | Tipo de acto | Acuerdo |
 | Número | 508-2026 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37199 (2026-07-21)\|La Gaceta 37199]] del 2026-07-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37199 (2026-07-21) - Reglamento Ley de Ingreso de Divisas\|La Gaceta 37199]] del 2026-07-21 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Número 508-2026 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 193-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35791
 gaceta_fecha: "2021-12-07"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35791 (2021-12-07)|La Gaceta 35791]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35791 (2021-12-07) - Reglamento Rotación de Cargos, Aduanas +1|La Gaceta 35791]]"
 paginas: "A. 1 - 15"
 sumario: "Acuerdo Ministerial número No.193-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211207-35791/download"
@@ -21,7 +21,7 @@ huella: "d17069a50068490e"
 | Tipo de acto | Acuerdo |
 | Número | 193-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35791 (2021-12-07)\|La Gaceta 35791]] del 2021-12-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35791 (2021-12-07) - Reglamento Rotación de Cargos, Aduanas +1\|La Gaceta 35791]] del 2021-12-07 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número No.193-2021 |
 

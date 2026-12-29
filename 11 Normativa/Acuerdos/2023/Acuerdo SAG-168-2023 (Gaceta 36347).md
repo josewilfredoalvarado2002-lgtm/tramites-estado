@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-168-2023"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36347
 gaceta_fecha: "2023-09-30"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36347 (2023-09-30)|La Gaceta 36347]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36347 (2023-09-30) - Alianza de compra de granos básicos +2|La Gaceta 36347]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdos Nos. SAG-167-2023, SAG-168-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230930-36347/download"
@@ -21,7 +21,7 @@ huella: "b958608806c41701"
 | Tipo de acto | Acuerdo |
 | Número | SAG-168-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36347 (2023-09-30)\|La Gaceta 36347]] del 2023-09-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36347 (2023-09-30) - Alianza de compra de granos básicos +2\|La Gaceta 36347]] del 2023-09-30 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Nos. SAG-167-2023, SAG-168-2023 |
 

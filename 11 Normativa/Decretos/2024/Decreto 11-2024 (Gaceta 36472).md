@@ -6,7 +6,7 @@ titulo: "DECRETO No.11-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36472
 gaceta_fecha: "2024-02-28"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36472 (2024-02-28)|La Gaceta 36472]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36472 (2024-02-28) - Préstamo BID 5831-BL-HO|La Gaceta 36472]]"
 paginas: "A. 1 - 100"
 sumario: "Decretos Nos. 11-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240228-36472/download"
@@ -21,7 +21,7 @@ huella: "bc5a15ff38af783f"
 | Tipo de acto | Decreto |
 | Número | 11-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36472 (2024-02-28)\|La Gaceta 36472]] del 2024-02-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36472 (2024-02-28) - Préstamo BID 5831-BL-HO\|La Gaceta 36472]] del 2024-02-28 |
 | Páginas | A. 1 - 100 |
 | Según el sumario de La Gaceta | Decretos Nos. 11-2024 |
 

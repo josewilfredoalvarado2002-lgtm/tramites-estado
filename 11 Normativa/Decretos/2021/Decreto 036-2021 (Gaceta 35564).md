@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 036-2021"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35564
 gaceta_fecha: "2021-04-07"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35564 (2021-04-07)|La Gaceta 35564]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35564 (2021-04-07) - Programa de Viviendas Sociales, IP +2|La Gaceta 35564]]"
 paginas: "A. 1 - 5"
 sumario: "Decretos Ejecutivos números 036-2021, PCM - 038-2021, 040-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210407-35564/download"
@@ -21,7 +21,7 @@ huella: "d1052ccb23c43c4a"
 | Tipo de acto | Decreto |
 | Número | 036-2021 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35564 (2021-04-07)\|La Gaceta 35564]] del 2021-04-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35564 (2021-04-07) - Programa de Viviendas Sociales, IP +2\|La Gaceta 35564]] del 2021-04-07 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos números 036-2021, PCM - 038-2021, 040-2021 |
 

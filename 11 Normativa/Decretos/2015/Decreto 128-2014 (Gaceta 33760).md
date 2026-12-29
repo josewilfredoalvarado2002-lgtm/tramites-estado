@@ -6,7 +6,7 @@ titulo: "DECRETO No. 128-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33760
 gaceta_fecha: "2015-06-19"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33760 (2015-06-19)|La Gaceta 33760]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33760 (2015-06-19) - Contrato de energía Planta BECO 60 +5|La Gaceta 33760]]"
 paginas: "A. 1 - 14"
 sumario: "Decreto No. 128-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150619-33760/download"
@@ -21,7 +21,7 @@ huella: "721db2e4e3a4988a"
 | Tipo de acto | Decreto |
 | Número | 128-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33760 (2015-06-19)\|La Gaceta 33760]] del 2015-06-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33760 (2015-06-19) - Contrato de energía Planta BECO 60 +5\|La Gaceta 33760]] del 2015-06-19 |
 | Páginas | A. 1 - 14 |
 | Según el sumario de La Gaceta | Decreto No. 128-2014 |
 

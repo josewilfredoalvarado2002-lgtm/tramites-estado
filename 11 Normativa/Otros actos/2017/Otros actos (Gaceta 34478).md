@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: SECRETARÍA DE SEGURIDAD; Acuerdo Ejecu
 emisor: "No consta en la fuente"
 gaceta_numero: 34478
 gaceta_fecha: "2017-10-30"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34478 (2017-10-30)|La Gaceta 34478]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34478 (2017-10-30) - Nombramiento de Subdirector de la Policía|La Gaceta 34478]]"
 paginas: "A. 1 - 20"
 sumario: "SECRETARÍA DE SEGURIDAD; Acuerdo Ejecutivo 012-2017; Acuerdo Ejecutivo No. 017-2017; Decretos Ejecutivos Nos. PCM-066-2017 y PCM-072-2017; Decretos Nos. 100-2017 y 123-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171030-34478/download"
@@ -21,7 +21,7 @@ huella: "d4b046eca257536d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34478 (2017-10-30)\|La Gaceta 34478]] del 2017-10-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34478 (2017-10-30) - Nombramiento de Subdirector de la Policía\|La Gaceta 34478]] del 2017-10-30 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | SECRETARÍA DE SEGURIDAD; Acuerdo Ejecutivo 012-2017; Acuerdo Ejecutivo No. 017-2017; Decretos Ejecutivos Nos. PCM-066-2017 y PCM-072-2017; Decretos Nos. 100-2017 y 123-2017 |
 

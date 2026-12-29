@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 18-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36818
 gaceta_fecha: "2025-04-21"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36818 (2025-04-21)|La Gaceta 36818]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36818 (2025-04-21) - Prórroga de nombramiento, Interventora 911 +3|La Gaceta 36818]]"
 paginas: "A. 4"
 sumario: "Acuerdos Ejecutivos Nos. 15-2025, 16-2025, 17-2025, 18-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250421-36818/download"
@@ -21,7 +21,7 @@ huella: "a243816d384930c6"
 | Tipo de acto | Acuerdo |
 | Número | 18-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36818 (2025-04-21)\|La Gaceta 36818]] del 2025-04-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36818 (2025-04-21) - Prórroga de nombramiento, Interventora 911 +3\|La Gaceta 36818]] del 2025-04-21 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 15-2025, 16-2025, 17-2025, 18-2025 |
 

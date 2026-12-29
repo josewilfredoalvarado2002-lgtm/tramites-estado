@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 36067
 gaceta_fecha: "2022-11-03"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36067 (2022-11-03)|La Gaceta 36067]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36067 (2022-11-03) - Personalidad jurídica agua Colonia San José|La Gaceta 36067]]"
 paginas: "A. 1 - 8"
 sumario: "Certificación No. 2447-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221103-36067/download"
@@ -21,7 +21,7 @@ huella: "0b17eba558ad6bdd"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36067 (2022-11-03)\|La Gaceta 36067]] del 2022-11-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36067 (2022-11-03) - Personalidad jurídica agua Colonia San José\|La Gaceta 36067]] del 2022-11-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Certificación No. 2447-2021 |
 

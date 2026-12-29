@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-004-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33045
 gaceta_fecha: "2013-02-07"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33045 (2013-02-07)|La Gaceta 33045]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33045 (2013-02-07) - Comisión Interventora de HONDUTEL +3|La Gaceta 33045]]"
 paginas: "A. 34 - 40"
 sumario: "Acuerdo Ejecutivo Número 002-2013.Decreto Ejecutivo Número PCM-002-2013.Decreto Ejecutivo Número PCM-004-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130207-33045/download"
@@ -21,7 +21,7 @@ huella: "8057dd914f09ef59"
 | Tipo de acto | Decreto |
 | Número | PCM-004-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33045 (2013-02-07)\|La Gaceta 33045]] del 2013-02-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33045 (2013-02-07) - Comisión Interventora de HONDUTEL +3\|La Gaceta 33045]] del 2013-02-07 |
 | Páginas | A. 34 - 40 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 002-2013.Decreto Ejecutivo Número PCM-002-2013.Decreto Ejecutivo Número PCM-004-2013. |
 

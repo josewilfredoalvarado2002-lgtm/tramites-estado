@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33779
 gaceta_fecha: "2015-07-11"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33779 (2015-07-11)|La Gaceta 33779]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33779 (2015-07-11) - Personalidad Liga Fútbol Instituciones +1|La Gaceta 33779]]"
 paginas: "A. 7 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150711-33779/download"
@@ -21,7 +21,7 @@ huella: "720fcb4e9659ccb3"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33779 (2015-07-11)\|La Gaceta 33779]] del 2015-07-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33779 (2015-07-11) - Personalidad Liga Fútbol Instituciones +1\|La Gaceta 33779]] del 2015-07-11 |
 | Páginas | A. 7 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

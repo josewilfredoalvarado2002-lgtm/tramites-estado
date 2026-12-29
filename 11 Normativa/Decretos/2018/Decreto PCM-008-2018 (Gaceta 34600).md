@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-008-2018"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34600
 gaceta_fecha: "2018-03-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34600 (2018-03-23)|La Gaceta 34600]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34600 (2018-03-23) - Estructura de la Coordinación de Gobierno +3|La Gaceta 34600]]"
 paginas: "A. 16 - 19"
 sumario: "Decreto Ejecutivo número PCM-009-2018 PCM-008-2018 y PCM-016-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180323-34600/download"
@@ -21,7 +21,7 @@ huella: "d1abbcc71c62bb8c"
 | Tipo de acto | Decreto |
 | Número | PCM-008-2018 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34600 (2018-03-23)\|La Gaceta 34600]] del 2018-03-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34600 (2018-03-23) - Estructura de la Coordinación de Gobierno +3\|La Gaceta 34600]] del 2018-03-23 |
 | Páginas | A. 16 - 19 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-009-2018 PCM-008-2018 y PCM-016-2018 |
 

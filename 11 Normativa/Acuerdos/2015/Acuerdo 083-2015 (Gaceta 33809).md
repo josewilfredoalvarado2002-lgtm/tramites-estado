@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 083-2015"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 33809
 gaceta_fecha: "2015-08-15"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33809 (2015-08-15)|La Gaceta 33809]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33809 (2015-08-15) - Reforma Acuerdo 068-2012, firmas delegadas|La Gaceta 33809]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial No. 083-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150815-33809/download"
@@ -21,7 +21,7 @@ huella: "596ae5ed5c121460"
 | Tipo de acto | Acuerdo |
 | Número | 083-2015 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33809 (2015-08-15)\|La Gaceta 33809]] del 2015-08-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33809 (2015-08-15) - Reforma Acuerdo 068-2012, firmas delegadas\|La Gaceta 33809]] del 2015-08-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 083-2015. |
 

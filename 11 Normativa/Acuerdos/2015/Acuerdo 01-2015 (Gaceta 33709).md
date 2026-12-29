@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01-2015"
 emisor: "Consejo de la Judicatura y de la Carrera Judicial"
 gaceta_numero: 33709
 gaceta_fecha: "2015-04-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20)|La Gaceta 33709]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20) - Reforma Ley de Mercado de Valores +5|La Gaceta 33709]]"
 paginas: "A. 8 - 10"
 sumario: "Acuerdo No. 01-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150420-33709/download"
@@ -21,7 +21,7 @@ huella: "039bb98f89d385b4"
 | Tipo de acto | Acuerdo |
 | Número | 01-2015 |
 | Emisor | Consejo de la Judicatura y de la Carrera Judicial |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20)\|La Gaceta 33709]] del 2015-04-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33709 (2015-04-20) - Reforma Ley de Mercado de Valores +5\|La Gaceta 33709]] del 2015-04-20 |
 | Páginas | A. 8 - 10 |
 | Según el sumario de La Gaceta | Acuerdo No. 01-2015. |
 

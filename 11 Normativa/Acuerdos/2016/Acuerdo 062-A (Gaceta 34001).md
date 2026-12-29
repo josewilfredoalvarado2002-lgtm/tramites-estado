@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 062-A"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34001
 gaceta_fecha: "2016-04-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34001 (2016-04-06)|La Gaceta 34001]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34001 (2016-04-06) - Ampliación de plazos, ejercicio 2015 +1|La Gaceta 34001]]"
 paginas: "A. 2 - 6"
 sumario: "Acuerdos Ministeriales Nos. 035-A-2016062-A."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160406-34001/download"
@@ -21,7 +21,7 @@ huella: "d682a4162b23e310"
 | Tipo de acto | Acuerdo |
 | Número | 062-A |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34001 (2016-04-06)\|La Gaceta 34001]] del 2016-04-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34001 (2016-04-06) - Ampliación de plazos, ejercicio 2015 +1\|La Gaceta 34001]] del 2016-04-06 |
 | Páginas | A. 2 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 035-A-2016062-A. |
 

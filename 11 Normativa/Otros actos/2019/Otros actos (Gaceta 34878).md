@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación de los Acuerdos Nos. 002
 emisor: "ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL"
 gaceta_numero: 34878
 gaceta_fecha: "2019-02-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34878 (2019-02-22)|La Gaceta 34878]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34878 (2019-02-22) - Reforma Plan de Arbitrios 2013|La Gaceta 34878]]"
 paginas: "A. 1 - 4"
 sumario: "Certificación de los Acuerdos Nos. 002, 043-A.; AVANCE"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190222-34878/download"
@@ -21,7 +21,7 @@ huella: "66da253c8ed72321"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | ALCALDÍA MUNICIPAL DEL DISTRITO CENTRAL |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34878 (2019-02-22)\|La Gaceta 34878]] del 2019-02-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34878 (2019-02-22) - Reforma Plan de Arbitrios 2013\|La Gaceta 34878]] del 2019-02-22 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Certificación de los Acuerdos Nos. 002, 043-A.; AVANCE |
 

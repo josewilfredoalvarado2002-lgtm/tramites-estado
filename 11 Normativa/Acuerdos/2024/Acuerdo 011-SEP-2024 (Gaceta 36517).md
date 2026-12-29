@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN, ACUERDO NÚMERO 011-SEP-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36517
 gaceta_fecha: "2024-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36517 (2024-04-24)|La Gaceta 36517]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36517 (2024-04-24) - Sesiones del Congreso Nacional, mayo 2024 +1|La Gaceta 36517]]"
 paginas: "A. 1 - 15"
 sumario: "Certificación, Acuerdo Número 011-SEP-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240424-36517/download"
@@ -21,7 +21,7 @@ huella: "19334094853387d3"
 | Tipo de acto | Acuerdo |
 | Número | 011-SEP-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36517 (2024-04-24)\|La Gaceta 36517]] del 2024-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36517 (2024-04-24) - Sesiones del Congreso Nacional, mayo 2024 +1\|La Gaceta 36517]] del 2024-04-24 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | Certificación, Acuerdo Número 011-SEP-2024 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 115-2021"
 emisor: "Secretaría de Gobernación Justicia y Descentralización"
 gaceta_numero: 35770
 gaceta_fecha: "2021-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35770 (2021-11-12)|La Gaceta 35770]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35770 (2021-11-12) - Reforma Decreto PCM-118-2021, Vida Mejor +2|La Gaceta 35770]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. 115-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211112-35770/download"
@@ -21,7 +21,7 @@ huella: "2aa7f39d48702387"
 | Tipo de acto | Acuerdo |
 | Número | 115-2021 |
 | Emisor | Secretaría de Gobernación Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35770 (2021-11-12)\|La Gaceta 35770]] del 2021-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35770 (2021-11-12) - Reforma Decreto PCM-118-2021, Vida Mejor +2\|La Gaceta 35770]] del 2021-11-12 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 115-2021 |
 

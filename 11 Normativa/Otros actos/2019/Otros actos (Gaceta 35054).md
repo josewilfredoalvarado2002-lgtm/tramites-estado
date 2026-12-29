@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35054
 gaceta_fecha: "2019-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35054 (2019-09-20)|La Gaceta 35054]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35054 (2019-09-20) - Recursos del Programa Presidencial +1|La Gaceta 35054]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190920-35054/download"
@@ -21,7 +21,7 @@ huella: "a86b75a8ff70c8d5"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35054 (2019-09-20)\|La Gaceta 35054]] del 2019-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35054 (2019-09-20) - Recursos del Programa Presidencial +1\|La Gaceta 35054]] del 2019-09-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

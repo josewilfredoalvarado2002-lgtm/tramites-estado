@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 48-2017"
 emisor: "Presidencia de la República"
 gaceta_numero: 34314
 gaceta_fecha: "2017-04-12"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34314 (2017-04-12)|La Gaceta 34314]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34314 (2017-04-12) - Transferencia presupuestaria, Institución 31|La Gaceta 34314]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 48-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170412-34314/download"
@@ -21,7 +21,7 @@ huella: "83e5a4de7a63aad3"
 | Tipo de acto | Acuerdo |
 | Número | 48-2017 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34314 (2017-04-12)\|La Gaceta 34314]] del 2017-04-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34314 (2017-04-12) - Transferencia presupuestaria, Institución 31\|La Gaceta 34314]] del 2017-04-12 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 48-2017 |
 

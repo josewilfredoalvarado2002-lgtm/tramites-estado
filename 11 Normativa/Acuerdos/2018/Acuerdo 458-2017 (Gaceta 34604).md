@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 458-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34604
 gaceta_fecha: "2018-03-28"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34604 (2018-03-28)|La Gaceta 34604]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34604 (2018-03-28) - Contrato en estanques de cosecha de agua|La Gaceta 34604]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 458-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180328-34604/download"
@@ -21,7 +21,7 @@ huella: "2bb238abfea0099d"
 | Tipo de acto | Acuerdo |
 | Número | 458-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34604 (2018-03-28)\|La Gaceta 34604]] del 2018-03-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34604 (2018-03-28) - Contrato en estanques de cosecha de agua\|La Gaceta 34604]] del 2018-03-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 458-2017 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO 166-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35122
 gaceta_fecha: "2019-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35122 (2019-12-12)|La Gaceta 35122]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35122 (2019-12-12) - Reforma Ley del FONAC +4|La Gaceta 35122]]"
 paginas: "A. 11 - 12"
 sumario: "Decretos Números 162-2019, 166-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191212-35122/download"
@@ -21,7 +21,7 @@ huella: "c7bf891c86f58a1a"
 | Tipo de acto | Decreto |
 | Número | 166-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35122 (2019-12-12)\|La Gaceta 35122]] del 2019-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35122 (2019-12-12) - Reforma Ley del FONAC +4\|La Gaceta 35122]] del 2019-12-12 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Decretos Números 162-2019, 166-2019 |
 

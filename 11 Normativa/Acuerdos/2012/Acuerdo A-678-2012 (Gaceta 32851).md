@@ -6,7 +6,7 @@ titulo: "ACUERDO No. A-678-2012"
 emisor: "Secretaría de Estado en el Despacho de Agricultura y Ganadería"
 gaceta_numero: 32851
 gaceta_fecha: "2012-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32851 (2012-06-20)|La Gaceta 32851]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32851 (2012-06-20) - Contingente de arroz granza RD-CAFTA +7|La Gaceta 32851]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo No. A-678-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120620-32851/download"
@@ -21,7 +21,7 @@ huella: "b58449b5f3b97e1f"
 | Tipo de acto | Acuerdo |
 | Número | A-678-2012 |
 | Emisor | Secretaría de Estado en el Despacho de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32851 (2012-06-20)\|La Gaceta 32851]] del 2012-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32851 (2012-06-20) - Contingente de arroz granza RD-CAFTA +7\|La Gaceta 32851]] del 2012-06-20 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo No. A-678-2012 |
 

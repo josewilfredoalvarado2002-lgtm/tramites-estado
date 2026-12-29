@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 062-2017"
 emisor: "Presidencia de la República"
 gaceta_numero: 34516
 gaceta_fecha: "2017-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34516 (2017-12-13)|La Gaceta 34516]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34516 (2017-12-13) - Gastos de representación 2017 +5|La Gaceta 34516]]"
 paginas: "A. 7"
 sumario: "Acuerdo No. 401-2017; PRESIDENCIA DE LA REPÚBLICA: Acuerdos Ejecutivos números 062-2017,046-2017, 046-A-2017, 046-B-2017 y"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171213-34516/download"
@@ -21,7 +21,7 @@ huella: "ce88deb2b83d050c"
 | Tipo de acto | Acuerdo |
 | Número | 062-2017 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34516 (2017-12-13)\|La Gaceta 34516]] del 2017-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34516 (2017-12-13) - Gastos de representación 2017 +5\|La Gaceta 34516]] del 2017-12-13 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Acuerdo No. 401-2017; PRESIDENCIA DE LA REPÚBLICA: Acuerdos Ejecutivos números 062-2017,046-2017, 046-A-2017, 046-B-2017 y |
 

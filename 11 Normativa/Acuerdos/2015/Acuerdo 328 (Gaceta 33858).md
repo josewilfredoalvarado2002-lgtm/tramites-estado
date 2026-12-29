@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 328"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33858
 gaceta_fecha: "2015-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33858 (2015-10-15)|La Gaceta 33858]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33858 (2015-10-15) - Financiamiento del BCIE +1|La Gaceta 33858]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Ejecutivos Nos.: 328 y 438."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151015-33858/download"
@@ -21,7 +21,7 @@ huella: "54ded9fcffe811ec"
 | Tipo de acto | Acuerdo |
 | Número | 328 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33858 (2015-10-15)\|La Gaceta 33858]] del 2015-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33858 (2015-10-15) - Financiamiento del BCIE +1\|La Gaceta 33858]] del 2015-10-15 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 328 y 438. |
 

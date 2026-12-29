@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 019-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34872
 gaceta_fecha: "2019-02-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34872 (2019-02-15)|La Gaceta 34872]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34872 (2019-02-15) - Recursos para obligaciones de COALIANZA +5|La Gaceta 34872]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ministerial No. 019-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190215-34872/download"
@@ -21,7 +21,7 @@ huella: "2ec25dad109a4bf9"
 | Tipo de acto | Acuerdo |
 | Número | 019-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34872 (2019-02-15)\|La Gaceta 34872]] del 2019-02-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34872 (2019-02-15) - Recursos para obligaciones de COALIANZA +5\|La Gaceta 34872]] del 2019-02-15 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 019-2019 |
 

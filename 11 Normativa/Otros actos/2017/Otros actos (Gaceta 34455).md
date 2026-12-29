@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Decreto Ejecutivo Número PCM-062-2017.
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 34455
 gaceta_fecha: "2017-09-29"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34455 (2017-09-29)|La Gaceta 34455]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34455 (2017-09-29) - Fondo para Renovación de Cilindros|La Gaceta 34455]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto Ejecutivo Número PCM-062-2017.; Decreto No. 93-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170929-34455/download"
@@ -21,7 +21,7 @@ huella: "7d0fe7c239c5eb5a"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34455 (2017-09-29)\|La Gaceta 34455]] del 2017-09-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34455 (2017-09-29) - Fondo para Renovación de Cilindros\|La Gaceta 34455]] del 2017-09-29 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-062-2017.; Decreto No. 93-2017. |
 

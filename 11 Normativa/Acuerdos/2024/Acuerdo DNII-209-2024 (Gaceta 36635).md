@@ -6,7 +6,7 @@ titulo: "ACUERDO No. DNII-209-2024"
 emisor: "Dirección Nacional de Investigación e Inteligencia"
 gaceta_numero: 36635
 gaceta_fecha: "2024-09-09"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36635 (2024-09-09)|La Gaceta 36635]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36635 (2024-09-09) - Reglamento Servicios de Dinero Electrónico +1|La Gaceta 36635]]"
 paginas: "A. 25 - 28"
 sumario: "Acuerdo No. DNII-209-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240909-36635/download"
@@ -21,7 +21,7 @@ huella: "b00f8ca9b09c9515"
 | Tipo de acto | Acuerdo |
 | Número | DNII-209-2024 |
 | Emisor | Dirección Nacional de Investigación e Inteligencia |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36635 (2024-09-09)\|La Gaceta 36635]] del 2024-09-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36635 (2024-09-09) - Reglamento Servicios de Dinero Electrónico +1\|La Gaceta 36635]] del 2024-09-09 |
 | Páginas | A. 25 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. DNII-209-2024 |
 

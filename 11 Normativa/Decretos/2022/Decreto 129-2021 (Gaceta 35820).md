@@ -6,7 +6,7 @@ titulo: "DECRETO No. 129-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35820
 gaceta_fecha: "2022-01-12"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35820 (2022-01-12)|La Gaceta 35820]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35820 (2022-01-12) - Reforma Decreto 100-2017 +1|La Gaceta 35820]]"
 paginas: "A. 53 - 64"
 sumario: "Acuerdo número 2393-2021; PODER LEGISLATIVO: Decreto No. 129-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220112-35820/download"
@@ -21,7 +21,7 @@ huella: "dbea495e6a657904"
 | Tipo de acto | Decreto |
 | Número | 129-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35820 (2022-01-12)\|La Gaceta 35820]] del 2022-01-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35820 (2022-01-12) - Reforma Decreto 100-2017 +1\|La Gaceta 35820]] del 2022-01-12 |
 | Páginas | A. 53 - 64 |
 | Según el sumario de La Gaceta | Acuerdo número 2393-2021; PODER LEGISLATIVO: Decreto No. 129-2021 |
 

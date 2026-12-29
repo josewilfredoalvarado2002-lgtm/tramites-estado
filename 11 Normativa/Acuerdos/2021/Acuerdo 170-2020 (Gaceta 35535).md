@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 170-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35535
 gaceta_fecha: "2021-03-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35535 (2021-03-05)|La Gaceta 35535]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35535 (2021-03-05) - Precio máximo de venta al consumidor +2|La Gaceta 35535]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 170-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210305-35535/download"
@@ -21,7 +21,7 @@ huella: "e3d2d3a7b256f8b4"
 | Tipo de acto | Acuerdo |
 | Número | 170-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35535 (2021-03-05)\|La Gaceta 35535]] del 2021-03-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35535 (2021-03-05) - Precio máximo de venta al consumidor +2\|La Gaceta 35535]] del 2021-03-05 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 170-2020 |
 

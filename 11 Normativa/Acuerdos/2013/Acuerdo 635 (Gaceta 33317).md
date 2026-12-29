@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 635"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 33317
 gaceta_fecha: "2013-12-31"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33317 (2013-12-31)|La Gaceta 33317]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33317 (2013-12-31) - Crédito con UniCredit Bank +3|La Gaceta 33317]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos.: 634, 635, 637 y638."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131231-33317/download"
@@ -21,7 +21,7 @@ huella: "094c711d06f31052"
 | Tipo de acto | Acuerdo |
 | Número | 635 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33317 (2013-12-31)\|La Gaceta 33317]] del 2013-12-31 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33317 (2013-12-31) - Crédito con UniCredit Bank +3\|La Gaceta 33317]] del 2013-12-31 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 634, 635, 637 y638. |
 

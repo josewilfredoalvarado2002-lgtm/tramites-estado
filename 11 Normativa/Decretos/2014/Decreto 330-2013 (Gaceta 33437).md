@@ -6,7 +6,7 @@ titulo: "DECRETO No. 330-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33437
 gaceta_fecha: "2014-05-27"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33437 (2014-05-27)|La Gaceta 33437]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33437 (2014-05-27) - Reforma Ley Mecanismo contra la Tortura +2|La Gaceta 33437]]"
 paginas: "A. 2 - 3"
 sumario: "Decretos Nos.: 285-2013, 330-2013 y 356-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140527-33437/download"
@@ -21,7 +21,7 @@ huella: "9ca9463208a9e8b0"
 | Tipo de acto | Decreto |
 | Número | 330-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33437 (2014-05-27)\|La Gaceta 33437]] del 2014-05-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33437 (2014-05-27) - Reforma Ley Mecanismo contra la Tortura +2\|La Gaceta 33437]] del 2014-05-27 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Decretos Nos.: 285-2013, 330-2013 y 356-2013. |
 

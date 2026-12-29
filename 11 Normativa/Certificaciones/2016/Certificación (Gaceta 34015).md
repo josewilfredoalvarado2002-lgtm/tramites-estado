@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34015
 gaceta_fecha: "2016-04-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34015 (2016-04-23)|La Gaceta 34015]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34015 (2016-04-23) - Convenio con la OEA para la MACCIH +2|La Gaceta 34015]]"
 paginas: "A. 17 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160423-34015/download"
@@ -21,7 +21,7 @@ huella: "334173c12cc0c5ae"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34015 (2016-04-23)\|La Gaceta 34015]] del 2016-04-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34015 (2016-04-23) - Convenio con la OEA para la MACCIH +2\|La Gaceta 34015]] del 2016-04-23 |
 | Páginas | A. 17 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

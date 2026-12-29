@@ -6,7 +6,7 @@ titulo: "DECRETO No. 53-2017"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 34816
 gaceta_fecha: "2018-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34816 (2018-12-10)|La Gaceta 34816]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34816 (2018-12-10) - Reglamento Ley Micro y Pequeña Empresa +1|La Gaceta 34816]]"
 paginas: "A. 1 - 44"
 sumario: "Decreto No. 53-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 826-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181210-34816/download"
@@ -21,7 +21,7 @@ huella: "3220885dd3c242e5"
 | Tipo de acto | Decreto |
 | Número | 53-2017 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34816 (2018-12-10)\|La Gaceta 34816]] del 2018-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34816 (2018-12-10) - Reglamento Ley Micro y Pequeña Empresa +1\|La Gaceta 34816]] del 2018-12-10 |
 | Páginas | A. 1 - 44 |
 | Según el sumario de La Gaceta | Decreto No. 53-2017; SECRETARÍA DE FINANZAS: Acuerdo No. 826-2018 |
 

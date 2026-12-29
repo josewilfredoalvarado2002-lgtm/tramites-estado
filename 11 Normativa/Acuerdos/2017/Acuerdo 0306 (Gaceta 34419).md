@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0306"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34419
 gaceta_fecha: "2017-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34419 (2017-08-17)|La Gaceta 34419]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34419 (2017-08-17) - Ley de Fomento al Turismo +7|La Gaceta 34419]]"
 paginas: "A. 56 - 59"
 sumario: "Decretos Nos. 58-2017, 65-2017, 66-2017, 68-2017, 34-2017Decreto No. 39-2017 (Pág. 60)SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdos números 0305, 0306"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170817-34419/download"
@@ -21,7 +21,7 @@ huella: "11dac9d491828aa5"
 | Tipo de acto | Acuerdo |
 | Número | 0306 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34419 (2017-08-17)\|La Gaceta 34419]] del 2017-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34419 (2017-08-17) - Ley de Fomento al Turismo +7\|La Gaceta 34419]] del 2017-08-17 |
 | Páginas | A. 56 - 59 |
 | Según el sumario de La Gaceta | Decretos Nos. 58-2017, 65-2017, 66-2017, 68-2017, 34-2017Decreto No. 39-2017 (Pág. 60)SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS: Acuerdos números 0305, 0306 |
 

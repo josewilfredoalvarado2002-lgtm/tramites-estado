@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33734
 gaceta_fecha: "2015-05-20"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33734 (2015-05-20)|La Gaceta 33734]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33734 (2015-05-20) - Contrata de aguas Río Santiago +2|La Gaceta 33734]]"
 paginas: "A. 11 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150520-33734/download"
@@ -21,7 +21,7 @@ huella: "b8720861db518d61"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33734 (2015-05-20)\|La Gaceta 33734]] del 2015-05-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33734 (2015-05-20) - Contrata de aguas Río Santiago +2\|La Gaceta 33734]] del 2015-05-20 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

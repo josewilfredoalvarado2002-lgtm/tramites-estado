@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-122-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35444
 gaceta_fecha: "2020-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35444 (2020-11-29)|La Gaceta 35444]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35444 (2020-11-29) - Prórroga de restricción de derechos|La Gaceta 35444]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo número PCM-122-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201129-35444/download"
@@ -21,7 +21,7 @@ huella: "2618f520818c160c"
 | Tipo de acto | Decreto |
 | Número | PCM-122-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35444 (2020-11-29)\|La Gaceta 35444]] del 2020-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35444 (2020-11-29) - Prórroga de restricción de derechos\|La Gaceta 35444]] del 2020-11-29 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-122-2020 |
 

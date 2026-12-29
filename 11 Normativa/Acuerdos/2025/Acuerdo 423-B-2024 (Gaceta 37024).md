@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 423-B-2024"
 emisor: "Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización"
 gaceta_numero: 37024
 gaceta_fecha: "2025-12-20"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37024 (2025-12-20)|La Gaceta 37024]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37024 (2025-12-20) - Revocación de delegación, Defensa Nacional +2|La Gaceta 37024]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 423-B-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251220-37024/download"
@@ -21,7 +21,7 @@ huella: "b212ad116c375bb2"
 | Tipo de acto | Acuerdo |
 | Número | 423-B-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37024 (2025-12-20)\|La Gaceta 37024]] del 2025-12-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37024 (2025-12-20) - Revocación de delegación, Defensa Nacional +2\|La Gaceta 37024]] del 2025-12-20 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 423-B-2024 |
 

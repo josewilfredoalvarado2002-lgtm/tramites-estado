@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-026-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33160
 gaceta_fecha: "2013-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33160 (2013-06-26)|La Gaceta 33160]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33160 (2013-06-26) - Acuerdo de Asociación con la Unión Europea +3|La Gaceta 33160]]"
 paginas: "A. 7 - 17"
 sumario: "Decretos Ejecutivos Nos.: PCM-025-2013 y PCM-026-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130626-33160/download"
@@ -21,7 +21,7 @@ huella: "e0d7ab196b1baeaa"
 | Tipo de acto | Decreto |
 | Número | PCM-026-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33160 (2013-06-26)\|La Gaceta 33160]] del 2013-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33160 (2013-06-26) - Acuerdo de Asociación con la Unión Europea +3\|La Gaceta 33160]] del 2013-06-26 |
 | Páginas | A. 7 - 17 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-025-2013 y PCM-026-2013. |
 

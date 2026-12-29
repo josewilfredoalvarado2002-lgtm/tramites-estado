@@ -6,7 +6,7 @@ titulo: "ACUERDO 046-2022"
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF)"
 gaceta_numero: 36267
 gaceta_fecha: "2023-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36267 (2023-06-28)|La Gaceta 36267]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36267 (2023-06-28) - Plan de Manejo, Parque Pico Bonito|La Gaceta 36267]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 046-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230628-36267/download"
@@ -21,7 +21,7 @@ huella: "ce02d5824276e470"
 | Tipo de acto | Acuerdo |
 | Número | 046-2022 |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36267 (2023-06-28)\|La Gaceta 36267]] del 2023-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36267 (2023-06-28) - Plan de Manejo, Parque Pico Bonito\|La Gaceta 36267]] del 2023-06-28 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo 046-2022 |
 

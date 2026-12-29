@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Universidad Nacional Autónoma de Honduras Junta de Dirección Universitaria"
 gaceta_numero: 32872
 gaceta_fecha: "2012-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32872 (2012-07-14)|La Gaceta 32872]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32872 (2012-07-14) - Manual de Inventario de Bienes de la UNAH +1|La Gaceta 32872]]"
 paginas: "A. 6 - 116"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120714-32872/download"
@@ -21,7 +21,7 @@ huella: "b59207b9c296dd3a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Universidad Nacional Autónoma de Honduras Junta de Dirección Universitaria |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32872 (2012-07-14)\|La Gaceta 32872]] del 2012-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32872 (2012-07-14) - Manual de Inventario de Bienes de la UNAH +1\|La Gaceta 32872]] del 2012-07-14 |
 | Páginas | A. 6 - 116 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

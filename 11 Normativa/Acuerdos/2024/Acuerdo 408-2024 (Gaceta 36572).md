@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 408-2024"
 emisor: "Secretaría de Estado en el Despacho de Finanzas"
 gaceta_numero: 36572
 gaceta_fecha: "2024-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36572 (2024-06-28)|La Gaceta 36572]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36572 (2024-06-28) - Reforma Reglamento del Presupuesto|La Gaceta 36572]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo No. 408-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240628-36572/download"
@@ -21,7 +21,7 @@ huella: "dfa61a1dc3d228fa"
 | Tipo de acto | Acuerdo |
 | Número | 408-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36572 (2024-06-28)\|La Gaceta 36572]] del 2024-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36572 (2024-06-28) - Reforma Reglamento del Presupuesto\|La Gaceta 36572]] del 2024-06-28 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 408-2024 |
 

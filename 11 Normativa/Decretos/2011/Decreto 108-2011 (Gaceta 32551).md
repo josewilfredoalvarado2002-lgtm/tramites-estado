@@ -6,7 +6,7 @@ titulo: "DECRETO No. 108-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32551
 gaceta_fecha: "2011-06-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32551 (2011-06-25)|La Gaceta 32551]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32551 (2011-06-25) - Interpretación Decreto 42-2011 +1|La Gaceta 32551]]"
 paginas: "A. 44"
 sumario: "Acuerdo No. DEI-SG-043-2011.PODER LEGISLATIVO: Decreto No. 108-2011"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110625-32551/download"
@@ -21,7 +21,7 @@ huella: "0d27580f1626489f"
 | Tipo de acto | Decreto |
 | Número | 108-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32551 (2011-06-25)\|La Gaceta 32551]] del 2011-06-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32551 (2011-06-25) - Interpretación Decreto 42-2011 +1\|La Gaceta 32551]] del 2011-06-25 |
 | Páginas | A. 44 |
 | Según el sumario de La Gaceta | Acuerdo No. DEI-SG-043-2011.PODER LEGISLATIVO: Decreto No. 108-2011 |
 

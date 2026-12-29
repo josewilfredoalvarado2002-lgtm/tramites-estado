@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: INSTITUTO NACIONAL PENITENCIARIOLPN-INP
 emisor: "No consta en la fuente"
 gaceta_numero: 37074
 gaceta_fecha: "2026-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37074 (2026-02-19)|La Gaceta 37074]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37074 (2026-02-19) - Licitación de seguros, INP|La Gaceta 37074]]"
 paginas: "A. 1 - 4"
 sumario: "INSTITUTO NACIONAL PENITENCIARIOLPN-INP-GC-GA-002-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260219-37074/download"
@@ -21,7 +21,7 @@ huella: "ff8d645e215b0983"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37074 (2026-02-19)\|La Gaceta 37074]] del 2026-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37074 (2026-02-19) - Licitación de seguros, INP\|La Gaceta 37074]] del 2026-02-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | INSTITUTO NACIONAL PENITENCIARIOLPN-INP-GC-GA-002-2026 |
 

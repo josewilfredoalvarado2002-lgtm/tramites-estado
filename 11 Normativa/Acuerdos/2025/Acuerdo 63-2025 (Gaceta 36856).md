@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 63-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36856
 gaceta_fecha: "2025-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05)|La Gaceta 36856]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05) - Reforma Ley de Tarjetas de Crédito +5|La Gaceta 36856]]"
 paginas: "A. 12 - 13"
 sumario: "Acuerdo Ejecutivo No. 63-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250605-36856/download"
@@ -21,7 +21,7 @@ huella: "1d0c2b98cae911d7"
 | Tipo de acto | Acuerdo |
 | Número | 63-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05)\|La Gaceta 36856]] del 2025-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36856 (2025-06-05) - Reforma Ley de Tarjetas de Crédito +5\|La Gaceta 36856]] del 2025-06-05 |
 | Páginas | A. 12 - 13 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 63-2025 |
 

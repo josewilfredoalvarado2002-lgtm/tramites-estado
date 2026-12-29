@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Marco para la Competividad de l
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA"
 gaceta_numero: 36263
 gaceta_fecha: "2023-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36263 (2023-06-24)|La Gaceta 36263]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36263 (2023-06-24) - Acuerdo Marco del Rubro de Marañón|La Gaceta 36263]]"
 paginas: "A. 1 - 60"
 sumario: "Acuerdo Marco para la Competividad de la Cadena Agroalimentaria del Rubro de Marañón entre la Secretaría de Estado en los Despachos de Agricultura y Ganadería y el Sector Privado (2022-2026)"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230624-36263/download"
@@ -21,7 +21,7 @@ huella: "f95fd5adcda4d5fe"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE AGRICULTURA Y GANADERÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36263 (2023-06-24)\|La Gaceta 36263]] del 2023-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36263 (2023-06-24) - Acuerdo Marco del Rubro de Marañón\|La Gaceta 36263]] del 2023-06-24 |
 | Páginas | A. 1 - 60 |
 | Según el sumario de La Gaceta | Acuerdo Marco para la Competividad de la Cadena Agroalimentaria del Rubro de Marañón entre la Secretaría de Estado en los Despachos de Agricultura y Ganadería y el Sector Privado (2022-2026) |
 

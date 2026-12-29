@@ -6,7 +6,7 @@ titulo: "DECRETO No. 238-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32691
 gaceta_fecha: "2011-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32691 (2011-12-10)|La Gaceta 32691]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32691 (2011-12-10) - Ley Precios de Transferencia +7|La Gaceta 32691]]"
 paginas: "A. 46 - 52"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111210-32691/download"
@@ -21,7 +21,7 @@ huella: "eda8fdc30a4bb9a7"
 | Tipo de acto | Decreto |
 | Número | 238-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32691 (2011-12-10)\|La Gaceta 32691]] del 2011-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32691 (2011-12-10) - Ley Precios de Transferencia +7\|La Gaceta 32691]] del 2011-12-10 |
 | Páginas | A. 46 - 52 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 45-2023"
 emisor: "Poder Legislativo"
 gaceta_numero: 36323
 gaceta_fecha: "2023-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36323 (2023-09-01)|La Gaceta 36323]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36323 (2023-09-01) - Subsidio a combustibles +3|La Gaceta 36323]]"
 paginas: "A. 5 - 9"
 sumario: "Decretos Nos. 45-2023, 47-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230901-36323/download"
@@ -21,7 +21,7 @@ huella: "554408ad8da2449f"
 | Tipo de acto | Decreto |
 | Número | 45-2023 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36323 (2023-09-01)\|La Gaceta 36323]] del 2023-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36323 (2023-09-01) - Subsidio a combustibles +3\|La Gaceta 36323]] del 2023-09-01 |
 | Páginas | A. 5 - 9 |
 | Según el sumario de La Gaceta | Decretos Nos. 45-2023, 47-2023 |
 

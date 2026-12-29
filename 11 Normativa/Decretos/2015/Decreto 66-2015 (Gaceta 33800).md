@@ -6,7 +6,7 @@ titulo: "DECRETO No. 66-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33800
 gaceta_fecha: "2015-08-05"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33800 (2015-08-05)|La Gaceta 33800]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33800 (2015-08-05) - Plazo para declaraciones tributarias omisas +2|La Gaceta 33800]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150805-33800/download"
@@ -21,7 +21,7 @@ huella: "02e7e0a570296097"
 | Tipo de acto | Decreto |
 | Número | 66-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33800 (2015-08-05)\|La Gaceta 33800]] del 2015-08-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33800 (2015-08-05) - Plazo para declaraciones tributarias omisas +2\|La Gaceta 33800]] del 2015-08-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-120-2020"
 emisor: "PODER EJECUTIVO"
 gaceta_numero: 35446
 gaceta_fecha: "2020-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35446 (2020-12-01)|La Gaceta 35446]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35446 (2020-12-01) - Calamidad pública por ETA e IOTA|La Gaceta 35446]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo Número PCM-120-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201201-35446/download"
@@ -21,7 +21,7 @@ huella: "5415ad3009bedbaa"
 | Tipo de acto | Decreto |
 | Número | PCM-120-2020 |
 | Emisor | PODER EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35446 (2020-12-01)\|La Gaceta 35446]] del 2020-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35446 (2020-12-01) - Calamidad pública por ETA e IOTA\|La Gaceta 35446]] del 2020-12-01 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-120-2020 |
 

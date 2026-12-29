@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No.- 0795-SE-2018"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34784
 gaceta_fecha: "2018-11-02"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34784 (2018-11-02)|La Gaceta 34784]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34784 (2018-11-02) - Reglamento Certificación de Discapacidad +1|La Gaceta 34784]]"
 paginas: "A. 16"
 sumario: "Acuerdo Ministerial No. 0795-SE-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181102-34784/download"
@@ -21,7 +21,7 @@ huella: "283f3ab2e3f92053"
 | Tipo de acto | Acuerdo |
 | Número | 0795-SE-2018 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34784 (2018-11-02)\|La Gaceta 34784]] del 2018-11-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34784 (2018-11-02) - Reglamento Certificación de Discapacidad +1\|La Gaceta 34784]] del 2018-11-02 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 0795-SE-2018 |
 

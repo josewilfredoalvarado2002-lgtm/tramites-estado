@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 133-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35656
 gaceta_fecha: "2021-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35656 (2021-07-14)|La Gaceta 35656]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35656 (2021-07-14) - Reforma Reglamento Fondo de Garantía +1|La Gaceta 35656]]"
 paginas: "A. 21 - 24"
 sumario: "Acuerdo Ministerial No. 133-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210714-35656/download"
@@ -21,7 +21,7 @@ huella: "7e2af1bce0fec7f8"
 | Tipo de acto | Acuerdo |
 | Número | 133-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35656 (2021-07-14)\|La Gaceta 35656]] del 2021-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35656 (2021-07-14) - Reforma Reglamento Fondo de Garantía +1\|La Gaceta 35656]] del 2021-07-14 |
 | Páginas | A. 21 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 133-2021 |
 

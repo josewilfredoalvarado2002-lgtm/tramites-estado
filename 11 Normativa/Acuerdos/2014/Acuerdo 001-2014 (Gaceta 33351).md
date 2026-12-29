@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 001-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33351
 gaceta_fecha: "2014-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33351 (2014-02-10)|La Gaceta 33351]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33351 (2014-02-10) - Ley de Patronatos +7|La Gaceta 33351]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo Ejecutivo Número 001-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140210-33351/download"
@@ -21,7 +21,7 @@ huella: "a53d2e3449badf4b"
 | Tipo de acto | Acuerdo |
 | Número | 001-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33351 (2014-02-10)\|La Gaceta 33351]] del 2014-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33351 (2014-02-10) - Ley de Patronatos +7\|La Gaceta 33351]] del 2014-02-10 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 001-2014. |
 

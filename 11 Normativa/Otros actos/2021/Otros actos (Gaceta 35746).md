@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 35746
 gaceta_fecha: "2021-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35746 (2021-10-14)|La Gaceta 35746]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35746 (2021-10-14) - Reglamento Sufragio Lugar de Permanencia +1|La Gaceta 35746]]"
 paginas: "A. 1 - 40"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211014-35746/download"
@@ -21,7 +21,7 @@ huella: "b08698bfd78d677a"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35746 (2021-10-14)\|La Gaceta 35746]] del 2021-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35746 (2021-10-14) - Reglamento Sufragio Lugar de Permanencia +1\|La Gaceta 35746]] del 2021-10-14 |
 | Páginas | A. 1 - 40 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

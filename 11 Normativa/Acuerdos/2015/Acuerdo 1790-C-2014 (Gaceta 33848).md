@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1790-C-2014"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 33848
 gaceta_fecha: "2015-10-01"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33848 (2015-10-01)|La Gaceta 33848]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33848 (2015-10-01) - Préstamo BID 3371-BL-HO +3|La Gaceta 33848]]"
 paginas: "A. 36"
 sumario: "Decretos Nos.: 87-2015 y 88-2015.EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos.: 1790-D-2014 y 1790-C-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151001-33848/download"
@@ -21,7 +21,7 @@ huella: "aa0441ec6f7853bd"
 | Tipo de acto | Acuerdo |
 | Número | 1790-C-2014 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33848 (2015-10-01)\|La Gaceta 33848]] del 2015-10-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33848 (2015-10-01) - Préstamo BID 3371-BL-HO +3\|La Gaceta 33848]] del 2015-10-01 |
 | Páginas | A. 36 |
 | Según el sumario de La Gaceta | Decretos Nos.: 87-2015 y 88-2015.EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos.: 1790-D-2014 y 1790-C-2014. |
 

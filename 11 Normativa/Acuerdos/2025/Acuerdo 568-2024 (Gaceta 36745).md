@@ -6,7 +6,7 @@ titulo: "ACUERDO SETRASS No. 568-2024"
 emisor: "Secretaría de Estado en los Despachos de Trabajo y Seguridad Social"
 gaceta_numero: 36745
 gaceta_fecha: "2025-01-21"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36745 (2025-01-21)|La Gaceta 36745]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36745 (2025-01-21) - Prórroga Acuerdo 625-2023, SIHCAL +3|La Gaceta 36745]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos SETRASS No. 501-2024, 568-2024, 569-2024, 573-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250121-36745/download"
@@ -21,7 +21,7 @@ huella: "a10dee268f7ea6a7"
 | Tipo de acto | Acuerdo |
 | Número | 568-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36745 (2025-01-21)\|La Gaceta 36745]] del 2025-01-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36745 (2025-01-21) - Prórroga Acuerdo 625-2023, SIHCAL +3\|La Gaceta 36745]] del 2025-01-21 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos SETRASS No. 501-2024, 568-2024, 569-2024, 573-2024 |
 

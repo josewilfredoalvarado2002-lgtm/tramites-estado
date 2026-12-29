@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34320
 gaceta_fecha: "2017-04-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34320 (2017-04-22)|La Gaceta 34320]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34320 (2017-04-22) - Zonas de regularización, Trojes +1|La Gaceta 34320]]"
 paginas: "A. 1 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170422-34320/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34320 (2017-04-22)\|La Gaceta 34320]] del 2017-04-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34320 (2017-04-22) - Zonas de regularización, Trojes +1\|La Gaceta 34320]] del 2017-04-22 |
 | Páginas | A. 1 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

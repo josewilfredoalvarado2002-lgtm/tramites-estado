@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAR 1227-2017"
 emisor: "Servicio de Administración de Rentas (SAR)"
 gaceta_numero: 34847
 gaceta_fecha: "2019-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17)|La Gaceta 34847]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17) - Reforma Decreto PCM-071-2018 +5|La Gaceta 34847]]"
 paginas: "A. 6 - 14"
 sumario: "Acuerdos Números SAR-1227-2017 y 11-2019."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190117-34847/download"
@@ -21,7 +21,7 @@ huella: "54c87b970624fa21"
 | Tipo de acto | Acuerdo |
 | Número | SAR-1227-2017 |
 | Emisor | Servicio de Administración de Rentas (SAR) |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17)\|La Gaceta 34847]] del 2019-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34847 (2019-01-17) - Reforma Decreto PCM-071-2018 +5\|La Gaceta 34847]] del 2019-01-17 |
 | Páginas | A. 6 - 14 |
 | Según el sumario de La Gaceta | Acuerdos Números SAR-1227-2017 y 11-2019. |
 

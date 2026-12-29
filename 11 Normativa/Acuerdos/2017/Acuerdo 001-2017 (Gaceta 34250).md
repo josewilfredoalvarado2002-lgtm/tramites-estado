@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34250
 gaceta_fecha: "2017-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34250 (2017-01-27)|La Gaceta 34250]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34250 (2017-01-27) - Requisitos de registro de plaguicidas +1|La Gaceta 34250]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo No. 001-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170127-34250/download"
@@ -21,7 +21,7 @@ huella: "971e9166dce0a54d"
 | Tipo de acto | Acuerdo |
 | Número | 001-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34250 (2017-01-27)\|La Gaceta 34250]] del 2017-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34250 (2017-01-27) - Requisitos de registro de plaguicidas +1\|La Gaceta 34250]] del 2017-01-27 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo No. 001-2017 |
 

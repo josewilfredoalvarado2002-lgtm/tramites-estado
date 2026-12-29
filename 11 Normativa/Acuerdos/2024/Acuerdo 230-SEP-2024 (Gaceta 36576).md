@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 230-SEP-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36576
 gaceta_fecha: "2024-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36576 (2024-07-03)|La Gaceta 36576]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36576 (2024-07-03) - Protocolo en Casos de Acoso Sexual +3|La Gaceta 36576]]"
 paginas: "A. 1 - 21"
 sumario: "Acuerdo Número 230-SEP-2024, Acuerdo Ejecutivo No. 156-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240703-36576/download"
@@ -21,7 +21,7 @@ huella: "0159920005f5bb2c"
 | Tipo de acto | Acuerdo |
 | Número | 230-SEP-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36576 (2024-07-03)\|La Gaceta 36576]] del 2024-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36576 (2024-07-03) - Protocolo en Casos de Acoso Sexual +3\|La Gaceta 36576]] del 2024-07-03 |
 | Páginas | A. 1 - 21 |
 | Según el sumario de La Gaceta | Acuerdo Número 230-SEP-2024, Acuerdo Ejecutivo No. 156-2024 |
 

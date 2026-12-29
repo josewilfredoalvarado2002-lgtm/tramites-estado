@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 018-2025"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF"
 gaceta_numero: 36806
 gaceta_fecha: "2025-04-02"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36806 (2025-04-02)|La Gaceta 36806]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36806 (2025-04-02) - Adenda Plan de Manejo Pico Pijol +3|La Gaceta 36806]]"
 paginas: "A. 6 - 11"
 sumario: "Acuerdos Nos. 013-2025, 015-2025, 018-2025, 021-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250402-36806/download"
@@ -21,7 +21,7 @@ huella: "15c47d0534a64ecb"
 | Tipo de acto | Acuerdo |
 | Número | 018-2025 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre ICF |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36806 (2025-04-02)\|La Gaceta 36806]] del 2025-04-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36806 (2025-04-02) - Adenda Plan de Manejo Pico Pijol +3\|La Gaceta 36806]] del 2025-04-02 |
 | Páginas | A. 6 - 11 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 013-2025, 015-2025, 018-2025, 021-2025 |
 

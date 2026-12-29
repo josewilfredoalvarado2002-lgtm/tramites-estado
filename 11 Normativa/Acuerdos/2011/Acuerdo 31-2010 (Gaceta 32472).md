@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 31-2010"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32472
 gaceta_fecha: "2011-03-21"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32472 (2011-03-21)|La Gaceta 32472]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32472 (2011-03-21) - Dispensas de edictos matrimoniales (6)|La Gaceta 32472]]"
 paginas: "A. 2"
 sumario: "Acuerdos Nos.: 07-2011, 08-2011, 31- 2010, 36-2010, 37-2010, GDO-145-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110321-32472/download"
@@ -21,7 +21,7 @@ huella: "46e3ec6f65a05357"
 | Tipo de acto | Acuerdo |
 | Número | 31-2010 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32472 (2011-03-21)\|La Gaceta 32472]] del 2011-03-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32472 (2011-03-21) - Dispensas de edictos matrimoniales (6)\|La Gaceta 32472]] del 2011-03-21 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 07-2011, 08-2011, 31- 2010, 36-2010, 37-2010, GDO-145-2010. |
 

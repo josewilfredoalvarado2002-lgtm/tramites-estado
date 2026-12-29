@@ -6,7 +6,7 @@ titulo: "DECRETO No. 240-2011"
 emisor: "Poder Legislativo"
 gaceta_numero: 32692
 gaceta_fecha: "2011-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32692 (2011-12-12)|La Gaceta 32692]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32692 (2011-12-12) - Ley Consejo Nacional de Defensa y Seguridad +1|La Gaceta 32692]]"
 paginas: "A. 4 - 16"
 sumario: "240-2011 Decreta: Se prohíbe transportarse más de una persona en vehículos motorizados de dos (2) ruedas."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111212-32692/download"
@@ -21,7 +21,7 @@ huella: "afff2fe9f2167df5"
 | Tipo de acto | Decreto |
 | Número | 240-2011 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32692 (2011-12-12)\|La Gaceta 32692]] del 2011-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32692 (2011-12-12) - Ley Consejo Nacional de Defensa y Seguridad +1\|La Gaceta 32692]] del 2011-12-12 |
 | Páginas | A. 4 - 16 |
 | Según el sumario de La Gaceta | 240-2011 Decreta: Se prohíbe transportarse más de una persona en vehículos motorizados de dos (2) ruedas. |
 

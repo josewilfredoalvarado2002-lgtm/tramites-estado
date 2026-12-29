@@ -6,7 +6,7 @@ titulo: "DECRETO No. 172-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35160
 gaceta_fecha: "2020-01-28"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35160 (2020-01-28)|La Gaceta 35160]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35160 (2020-01-28) - Interpretación Ley de Responsabilidad Fiscal +3|La Gaceta 35160]]"
 paginas: "A. 49 - 52"
 sumario: "Decretos Nos. 150-2019, 156-2019,172-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200128-35160/download"
@@ -21,7 +21,7 @@ huella: "0b89873c09f77a31"
 | Tipo de acto | Decreto |
 | Número | 172-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35160 (2020-01-28)\|La Gaceta 35160]] del 2020-01-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35160 (2020-01-28) - Interpretación Ley de Responsabilidad Fiscal +3\|La Gaceta 35160]] del 2020-01-28 |
 | Páginas | A. 49 - 52 |
 | Según el sumario de La Gaceta | Decretos Nos. 150-2019, 156-2019,172-2019 |
 

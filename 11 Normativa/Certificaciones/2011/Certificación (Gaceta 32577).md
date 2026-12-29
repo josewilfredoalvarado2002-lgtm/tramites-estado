@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Instituto de la Propiedad"
 gaceta_numero: 32577
 gaceta_fecha: "2011-07-26"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32577 (2011-07-26)|La Gaceta 32577]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32577 (2011-07-26) - Prórroga del arancel cero al frijol rojo +5|La Gaceta 32577]]"
 paginas: "A. 7 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110726-32577/download"
@@ -21,7 +21,7 @@ huella: "8f56ea31273c9aa2"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Instituto de la Propiedad |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32577 (2011-07-26)\|La Gaceta 32577]] del 2011-07-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32577 (2011-07-26) - Prórroga del arancel cero al frijol rojo +5\|La Gaceta 32577]] del 2011-07-26 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

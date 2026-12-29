@@ -6,7 +6,7 @@ titulo: "DECRETO No. 35-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37105
 gaceta_fecha: "2026-03-27"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37105 (2026-03-27)|La Gaceta 37105]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37105 (2026-03-27) - Reforma Ley de Municipalidades +6|La Gaceta 37105]]"
 paginas: "A. 11 - 38"
 sumario: "Decretos Nos. 35-2026, 36-2026, 37-2026, 46-2026Resolución No. 2-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260327-37105/download"
@@ -21,7 +21,7 @@ huella: "d85184ffd471eafc"
 | Tipo de acto | Decreto |
 | Número | 35-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37105 (2026-03-27)\|La Gaceta 37105]] del 2026-03-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37105 (2026-03-27) - Reforma Ley de Municipalidades +6\|La Gaceta 37105]] del 2026-03-27 |
 | Páginas | A. 11 - 38 |
 | Según el sumario de La Gaceta | Decretos Nos. 35-2026, 36-2026, 37-2026, 46-2026Resolución No. 2-2026 |
 

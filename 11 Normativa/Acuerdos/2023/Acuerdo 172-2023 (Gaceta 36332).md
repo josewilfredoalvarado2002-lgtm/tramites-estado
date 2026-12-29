@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 172-2023"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 36332
 gaceta_fecha: "2023-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36332 (2023-09-12)|La Gaceta 36332]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36332 (2023-09-12) - Interventores del Sistema Penitenciario +23|La Gaceta 36332]]"
 paginas: "A. 18 - 19"
 sumario: "Acuerdos Ejecutivos Nos. 131-2023, 153-2023, 154-2023, 156-2023, 161-2023, 162-2023, 163-2023, 164-2023, 168-2023, 172-2023, 177-2023, 179-2023, Acuerdo No. 546-2023, 547-2023, 460-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230912-36332/download"
@@ -21,7 +21,7 @@ huella: "1b3e0356f0a293aa"
 | Tipo de acto | Acuerdo |
 | Número | 172-2023 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36332 (2023-09-12)\|La Gaceta 36332]] del 2023-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36332 (2023-09-12) - Interventores del Sistema Penitenciario +23\|La Gaceta 36332]] del 2023-09-12 |
 | Páginas | A. 18 - 19 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 131-2023, 153-2023, 154-2023, 156-2023, 161-2023, 162-2023, 163-2023, 164-2023, 168-2023, 172-2023, 177-2023, 179-2023, Acuerdo No. 546-2023, 547-2023, 460-2023 |
 

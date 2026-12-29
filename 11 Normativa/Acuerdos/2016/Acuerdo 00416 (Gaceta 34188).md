@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 00416"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34188
 gaceta_fecha: "2016-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34188 (2016-11-16)|La Gaceta 34188]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34188 (2016-11-16) - Bancos de materiales, SERMACO +1|La Gaceta 34188]]"
 paginas: "A. 4 - 8"
 sumario: "Acuerdos Nos. 00415, 00416"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161116-34188/download"
@@ -21,7 +21,7 @@ huella: "7d816af7cb7cce5a"
 | Tipo de acto | Acuerdo |
 | Número | 00416 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34188 (2016-11-16)\|La Gaceta 34188]] del 2016-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34188 (2016-11-16) - Bancos de materiales, SERMACO +1\|La Gaceta 34188]] del 2016-11-16 |
 | Páginas | A. 4 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 00415, 00416 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-044-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33229
 gaceta_fecha: "2013-09-14"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33229 (2013-09-14)|La Gaceta 33229]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33229 (2013-09-14) - Reglamento de Becas de la SEFIN +1|La Gaceta 33229]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo Número PCM-044-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130914-33229/download"
@@ -21,7 +21,7 @@ huella: "7de965f86552db0a"
 | Tipo de acto | Decreto |
 | Número | PCM-044-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33229 (2013-09-14)\|La Gaceta 33229]] del 2013-09-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33229 (2013-09-14) - Reglamento de Becas de la SEFIN +1\|La Gaceta 33229]] del 2013-09-14 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-044-2013. |
 

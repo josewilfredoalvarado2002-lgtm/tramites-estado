@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 343-2022"
 emisor: "PRESIDENCIA DE LA REPÚBLICAACUERDO EJECUTIVO"
 gaceta_numero: 35930
 gaceta_fecha: "2022-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35930 (2022-05-23)|La Gaceta 35930]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35930 (2022-05-23) - Día del Trabajador de la Construcción +4|La Gaceta 35930]]"
 paginas: "A. 1"
 sumario: "No. 343-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220523-35930/download"
@@ -21,7 +21,7 @@ huella: "e414d5a660bd6758"
 | Tipo de acto | Acuerdo |
 | Número | 343-2022 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICAACUERDO EJECUTIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35930 (2022-05-23)\|La Gaceta 35930]] del 2022-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35930 (2022-05-23) - Día del Trabajador de la Construcción +4\|La Gaceta 35930]] del 2022-05-23 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | No. 343-2022 |
 

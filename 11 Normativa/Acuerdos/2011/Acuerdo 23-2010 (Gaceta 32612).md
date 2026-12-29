@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 23-2010"
 emisor: "Secretaría de Estado en"
 gaceta_numero: 32612
 gaceta_fecha: "2011-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32612 (2011-09-05)|La Gaceta 32612]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32612 (2011-09-05) - Dispensas de edictos matrimoniales (7)|La Gaceta 32612]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 17, 18, 19, 21-2010, 23-2010, 25-2010 y 35."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110905-32612/download"
@@ -21,7 +21,7 @@ huella: "95455313a5220225"
 | Tipo de acto | Acuerdo |
 | Número | 23-2010 |
 | Emisor | Secretaría de Estado en |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32612 (2011-09-05)\|La Gaceta 32612]] del 2011-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32612 (2011-09-05) - Dispensas de edictos matrimoniales (7)\|La Gaceta 32612]] del 2011-09-05 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 17, 18, 19, 21-2010, 23-2010, 25-2010 y 35. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 165-A"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34586
 gaceta_fecha: "2018-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34586 (2018-03-07)|La Gaceta 34586]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34586 (2018-03-07) - Delegación de firmas +5|La Gaceta 34586]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos números: 163-A, 165-A, 300-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180307-34586/download"
@@ -21,7 +21,7 @@ huella: "ab7fc229623a4794"
 | Tipo de acto | Acuerdo |
 | Número | 165-A |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34586 (2018-03-07)\|La Gaceta 34586]] del 2018-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34586 (2018-03-07) - Delegación de firmas +5\|La Gaceta 34586]] del 2018-03-07 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos números: 163-A, 165-A, 300-2018 |
 

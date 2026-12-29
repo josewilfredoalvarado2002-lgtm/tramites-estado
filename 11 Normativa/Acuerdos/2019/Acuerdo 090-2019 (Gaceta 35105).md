@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 090-2019"
 emisor: "Registro Nacional de las Personas"
 gaceta_numero: 35105
 gaceta_fecha: "2019-11-22"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35105 (2019-11-22)|La Gaceta 35105]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35105 (2019-11-22) - Reglamento de Viáticos del RNP +1|La Gaceta 35105]]"
 paginas: "A. 1 - 10"
 sumario: "Acuerdo número 090-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191122-35105/download"
@@ -21,7 +21,7 @@ huella: "f38ed783dc0b3a61"
 | Tipo de acto | Acuerdo |
 | Número | 090-2019 |
 | Emisor | Registro Nacional de las Personas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35105 (2019-11-22)\|La Gaceta 35105]] del 2019-11-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35105 (2019-11-22) - Reglamento de Viáticos del RNP +1\|La Gaceta 35105]] del 2019-11-22 |
 | Páginas | A. 1 - 10 |
 | Según el sumario de La Gaceta | Acuerdo número 090-2019 |
 

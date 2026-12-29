@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 203"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34040
 gaceta_fecha: "2016-05-23"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34040 (2016-05-23)|La Gaceta 34040]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34040 (2016-05-23) - Reforma Decreto 107-2011, aguas marinas +1|La Gaceta 34040]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Número 203"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160523-34040/download"
@@ -21,7 +21,7 @@ huella: "26f4de1d8a0fa847"
 | Tipo de acto | Acuerdo |
 | Número | 203 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34040 (2016-05-23)\|La Gaceta 34040]] del 2016-05-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34040 (2016-05-23) - Reforma Decreto 107-2011, aguas marinas +1\|La Gaceta 34040]] del 2016-05-23 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 203 |
 

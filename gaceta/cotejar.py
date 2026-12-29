@@ -20,6 +20,7 @@ from multiprocessing import Pool
 from zoneinfo import ZoneInfo
 
 from . import extraer as E
+from . import nombres as N
 from . import portada as P
 from . import reparar as R
 from . import texto as T
@@ -328,6 +329,7 @@ def aplicar(resultados, hoy):
     for r, x in escribir.items():
         E.escribir(r, x)
     E.escribir(MOVIDAS, json.dumps(anotar_movidas(movidas, pares), ensure_ascii=False, indent=1) + "\n")
+    N.nombrar(hechas)
     E.escribir("estado/gaceta.json", json.dumps(estado, ensure_ascii=False, indent=1, sort_keys=True))
     indices(hechas)
     return informe

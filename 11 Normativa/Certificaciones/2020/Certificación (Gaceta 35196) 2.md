@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Administración Aduanera de Honduras"
 gaceta_numero: 35196
 gaceta_fecha: "2020-03-10"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35196 (2020-03-10)|La Gaceta 35196]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35196 (2020-03-10) - Combustible para Ambulancia Aérea +2|La Gaceta 35196]]"
 paginas: "A. 5 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200310-35196/download"
@@ -21,7 +21,7 @@ huella: "bf1348bc02ce7f30"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Administración Aduanera de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35196 (2020-03-10)\|La Gaceta 35196]] del 2020-03-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35196 (2020-03-10) - Combustible para Ambulancia Aérea +2\|La Gaceta 35196]] del 2020-03-10 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

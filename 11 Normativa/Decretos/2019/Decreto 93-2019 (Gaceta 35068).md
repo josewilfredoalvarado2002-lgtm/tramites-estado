@@ -6,7 +6,7 @@ titulo: "DECRETO No. 93-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35068
 gaceta_fecha: "2019-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35068 (2019-10-08)|La Gaceta 35068]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35068 (2019-10-08) - Ley Especial de Gente de Mar +2|La Gaceta 35068]]"
 paginas: "A. 2 - 13"
 sumario: "Decreto No. 79-2019, 93-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191008-35068/download"
@@ -21,7 +21,7 @@ huella: "cbd8284c9a07e6d0"
 | Tipo de acto | Decreto |
 | Número | 93-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35068 (2019-10-08)\|La Gaceta 35068]] del 2019-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35068 (2019-10-08) - Ley Especial de Gente de Mar +2\|La Gaceta 35068]] del 2019-10-08 |
 | Páginas | A. 2 - 13 |
 | Según el sumario de La Gaceta | Decreto No. 79-2019, 93-2019 |
 

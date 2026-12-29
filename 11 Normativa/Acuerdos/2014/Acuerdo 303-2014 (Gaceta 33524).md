@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 303-2014"
 emisor: "No consta en la fuente"
 gaceta_numero: 33524
 gaceta_fecha: "2014-09-05"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33524 (2014-09-05)|La Gaceta 33524]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33524 (2014-09-05) - Suspensión del Acuerdo 291-2014 +2|La Gaceta 33524]]"
 paginas: "A. 1 - 2"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140905-33524-2/download"
@@ -21,7 +21,7 @@ huella: "b9ea23c402cd8e95"
 | Tipo de acto | Acuerdo |
 | Número | 303-2014 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33524 (2014-09-05)\|La Gaceta 33524]] del 2014-09-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33524 (2014-09-05) - Suspensión del Acuerdo 291-2014 +2\|La Gaceta 33524]] del 2014-09-05 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

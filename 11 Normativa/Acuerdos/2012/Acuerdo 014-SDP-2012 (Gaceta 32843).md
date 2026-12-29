@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 014-SDP-2012"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32843
 gaceta_fecha: "2012-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32843 (2012-06-11)|La Gaceta 32843]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32843 (2012-06-11) - Reglamento Interno de Personal, Secretaría +3|La Gaceta 32843]]"
 paginas: "A. 9 - 19"
 sumario: "Acuerdo Ejecutivo Número 014-SDP-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120611-32843/download"
@@ -21,7 +21,7 @@ huella: "02b408d86741fb6d"
 | Tipo de acto | Acuerdo |
 | Número | 014-SDP-2012 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32843 (2012-06-11)\|La Gaceta 32843]] del 2012-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32843 (2012-06-11) - Reglamento Interno de Personal, Secretaría +3\|La Gaceta 32843]] del 2012-06-11 |
 | Páginas | A. 9 - 19 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 014-SDP-2012. |
 

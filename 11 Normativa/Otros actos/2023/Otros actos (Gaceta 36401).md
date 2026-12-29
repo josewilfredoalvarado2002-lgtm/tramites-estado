@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdan; Fe de Errata"
 emisor: "COLEGIO DE PROFESIONALES FORESTALES DE HONDURAS (COLPROFORH) Y COLEGIO DE INGENIEROS FORESTALES DE HONDURAS (CIFH)"
 gaceta_numero: 36401
 gaceta_fecha: "2023-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36401 (2023-12-05)|La Gaceta 36401]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36401 (2023-12-05) - Técnico Forestal Calificado|La Gaceta 36401]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdan; Fe de Errata"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231205-36401/download"
@@ -21,7 +21,7 @@ huella: "631a2d0bc2c50681"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COLEGIO DE PROFESIONALES FORESTALES DE HONDURAS (COLPROFORH) Y COLEGIO DE INGENIEROS FORESTALES DE HONDURAS (CIFH) |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36401 (2023-12-05)\|La Gaceta 36401]] del 2023-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36401 (2023-12-05) - Técnico Forestal Calificado\|La Gaceta 36401]] del 2023-12-05 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdan; Fe de Errata |
 

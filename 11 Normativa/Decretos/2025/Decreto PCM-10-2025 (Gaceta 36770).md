@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 10-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36770
 gaceta_fecha: "2025-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36770 (2025-02-19)|La Gaceta 36770]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36770 (2025-02-19) - Educación vial en nivel medio +2|La Gaceta 36770]]"
 paginas: "A. 1 - 14"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250219-36770/download"
@@ -21,7 +21,7 @@ huella: "8ad5935ce228abad"
 | Tipo de acto | Decreto |
 | Número | PCM-10-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36770 (2025-02-19)\|La Gaceta 36770]] del 2025-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36770 (2025-02-19) - Educación vial en nivel medio +2\|La Gaceta 36770]] del 2025-02-19 |
 | Páginas | A. 1 - 14 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

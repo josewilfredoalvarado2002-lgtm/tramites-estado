@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDO-040-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32647
 gaceta_fecha: "2011-10-19"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32647 (2011-10-19)|La Gaceta 32647]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32647 (2011-10-19) - Dispensas de edictos matrimoniales (4)|La Gaceta 32647]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: GDO-040-2011, GDO041-2011, 42, 43 y N-01-F-GDSB-2011.(N-01-E-GDSB-2011 B- 23-24)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111019-32647/download"
@@ -21,7 +21,7 @@ huella: "1b2e70b066cbeec2"
 | Tipo de acto | Acuerdo |
 | Número | GDO-040-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32647 (2011-10-19)\|La Gaceta 32647]] del 2011-10-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32647 (2011-10-19) - Dispensas de edictos matrimoniales (4)\|La Gaceta 32647]] del 2011-10-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-040-2011, GDO041-2011, 42, 43 y N-01-F-GDSB-2011.(N-01-E-GDSB-2011 B- 23-24). |
 

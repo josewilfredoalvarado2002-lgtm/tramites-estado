@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-054-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33817
 gaceta_fecha: "2015-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33817 (2015-08-25)|La Gaceta 33817]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33817 (2015-08-25) - Reglamento de Juntas de Selección Docente +3|La Gaceta 33817]]"
 paginas: "A. 26 - 28"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150825-33817/download"
@@ -21,7 +21,7 @@ huella: "b28bb482642bab4b"
 | Tipo de acto | Decreto |
 | Número | PCM-054-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33817 (2015-08-25)\|La Gaceta 33817]] del 2015-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33817 (2015-08-25) - Reglamento de Juntas de Selección Docente +3\|La Gaceta 33817]] del 2015-08-25 |
 | Páginas | A. 26 - 28 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

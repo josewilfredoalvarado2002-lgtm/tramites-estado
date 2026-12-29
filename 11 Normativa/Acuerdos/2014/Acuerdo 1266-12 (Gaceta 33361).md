@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1266-12"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 33361
 gaceta_fecha: "2014-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33361 (2014-02-21)|La Gaceta 33361]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33361 (2014-02-21) - Convenio de compra de maíz, sorgo y soya +13|La Gaceta 33361]]"
 paginas: "A. 6 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140221-33361/download"
@@ -21,7 +21,7 @@ huella: "bf03500c356cba98"
 | Tipo de acto | Acuerdo |
 | Número | 1266-12 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33361 (2014-02-21)\|La Gaceta 33361]] del 2014-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33361 (2014-02-21) - Convenio de compra de maíz, sorgo y soya +13\|La Gaceta 33361]] del 2014-02-21 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

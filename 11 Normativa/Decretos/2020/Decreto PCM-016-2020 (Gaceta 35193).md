@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-016-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35193
 gaceta_fecha: "2020-03-06"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35193 (2020-03-06)|La Gaceta 35193]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35193 (2020-03-06) - Reforma Decreto PCM-005-2020, emergencia +1|La Gaceta 35193]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo número-023-2019; PODER EJECUTIVO: Decreto Ejecutivo número PCM-016-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200306-35193/download"
@@ -21,7 +21,7 @@ huella: "7ef57c28f156fef0"
 | Tipo de acto | Decreto |
 | Número | PCM-016-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35193 (2020-03-06)\|La Gaceta 35193]] del 2020-03-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35193 (2020-03-06) - Reforma Decreto PCM-005-2020, emergencia +1\|La Gaceta 35193]] del 2020-03-06 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo número-023-2019; PODER EJECUTIVO: Decreto Ejecutivo número PCM-016-2020 |
 

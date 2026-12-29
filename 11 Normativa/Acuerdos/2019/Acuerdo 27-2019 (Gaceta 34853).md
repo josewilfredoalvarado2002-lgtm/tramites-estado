@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 27-2019"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 34853
 gaceta_fecha: "2019-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24)|La Gaceta 34853]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24) - Reglamento Ley Orgánica del PANI +5|La Gaceta 34853]]"
 paginas: "A. 9"
 sumario: "Acuerdo No. 27-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190124-34853/download"
@@ -21,7 +21,7 @@ huella: "adabde831347d5bc"
 | Tipo de acto | Acuerdo |
 | Número | 27-2019 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24)\|La Gaceta 34853]] del 2019-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34853 (2019-01-24) - Reglamento Ley Orgánica del PANI +5\|La Gaceta 34853]] del 2019-01-24 |
 | Páginas | A. 9 |
 | Según el sumario de La Gaceta | Acuerdo No. 27-2019 |
 

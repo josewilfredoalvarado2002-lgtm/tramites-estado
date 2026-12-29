@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo No. 325-A. Acuerdo N�
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34449
 gaceta_fecha: "2017-09-22"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34449 (2017-09-22)|La Gaceta 34449]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34449 (2017-09-22) - Proyecto de Presupuesto General|La Gaceta 34449]]"
 paginas: "A. 1 - 28"
 sumario: "Acuerdo Ejecutivo No. 325-A. Acuerdo Número: 563."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170922-34449/download"
@@ -21,7 +21,7 @@ huella: "ae21592dd055ca93"
 | Tipo de acto | Acuerdo |
 | Número | 325-A |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34449 (2017-09-22)\|La Gaceta 34449]] del 2017-09-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34449 (2017-09-22) - Proyecto de Presupuesto General\|La Gaceta 34449]] del 2017-09-22 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 325-A. Acuerdo Número: 563. |
 

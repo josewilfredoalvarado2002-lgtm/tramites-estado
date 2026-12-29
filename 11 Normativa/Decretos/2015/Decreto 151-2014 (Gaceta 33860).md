@@ -6,7 +6,7 @@ titulo: "DECRETO No. 151-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33860
 gaceta_fecha: "2015-10-17"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33860 (2015-10-17)|La Gaceta 33860]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33860 (2015-10-17) - Contrato de energía 045-2011 +1|La Gaceta 33860]]"
 paginas: "A. 1 - 50"
 sumario: "Decretos Nos. 151-2014 y 113-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151017-33860/download"
@@ -21,7 +21,7 @@ huella: "deda79d4827bd82a"
 | Tipo de acto | Decreto |
 | Número | 151-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33860 (2015-10-17)\|La Gaceta 33860]] del 2015-10-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33860 (2015-10-17) - Contrato de energía 045-2011 +1\|La Gaceta 33860]] del 2015-10-17 |
 | Páginas | A. 1 - 50 |
 | Según el sumario de La Gaceta | Decretos Nos. 151-2014 y 113-2015 |
 

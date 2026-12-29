@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-119-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36612
 gaceta_fecha: "2024-08-14"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36612 (2024-08-14)|La Gaceta 36612]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36612 (2024-08-14) - Donación de inmueble a la SIT +2|La Gaceta 36612]]"
 paginas: "A. 5"
 sumario: "Acuerdo No. SAG-119-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240814-36612/download"
@@ -21,7 +21,7 @@ huella: "731b434b0172cd83"
 | Tipo de acto | Acuerdo |
 | Número | SAG-119-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36612 (2024-08-14)\|La Gaceta 36612]] del 2024-08-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36612 (2024-08-14) - Donación de inmueble a la SIT +2\|La Gaceta 36612]] del 2024-08-14 |
 | Páginas | A. 5 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-119-2024 |
 

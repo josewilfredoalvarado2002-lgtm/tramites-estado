@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35144
 gaceta_fecha: "2020-01-09"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35144 (2020-01-09)|La Gaceta 35144]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35144 (2020-01-09) - Personalidad agua Magueyal, Ocotepeque|La Gaceta 35144]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200109-35144/download"
@@ -21,7 +21,7 @@ huella: "6073e5e68c201f61"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35144 (2020-01-09)\|La Gaceta 35144]] del 2020-01-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35144 (2020-01-09) - Personalidad agua Magueyal, Ocotepeque\|La Gaceta 35144]] del 2020-01-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

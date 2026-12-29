@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-007-2022"
 emisor: "MINISTERIO PÚBLICO"
 gaceta_numero: 36128
 gaceta_fecha: "2023-01-13"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36128 (2023-01-13)|La Gaceta 36128]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36128 (2023-01-13) - Reforma Reglamento Carrera Ministerio Público +1|La Gaceta 36128]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdos Nos. FGR-007-2022, FGR-009-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230113-36128/download"
@@ -21,7 +21,7 @@ huella: "ea838409a54bd111"
 | Tipo de acto | Acuerdo |
 | Número | FGR-007-2022 |
 | Emisor | MINISTERIO PÚBLICO |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36128 (2023-01-13)\|La Gaceta 36128]] del 2023-01-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36128 (2023-01-13) - Reforma Reglamento Carrera Ministerio Público +1\|La Gaceta 36128]] del 2023-01-13 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdos Nos. FGR-007-2022, FGR-009-2022 |
 

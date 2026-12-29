@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 11-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32951
 gaceta_fecha: "2012-10-18"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32951 (2012-10-18)|La Gaceta 32951]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32951 (2012-10-18) - Préstamo temporal con el FHIS +4|La Gaceta 32951]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 27-2012, GDO-068-2012,28-2012 y 11-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121018-32951/download"
@@ -21,7 +21,7 @@ huella: "efbec6bea60a5eff"
 | Tipo de acto | Acuerdo |
 | Número | 11-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32951 (2012-10-18)\|La Gaceta 32951]] del 2012-10-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32951 (2012-10-18) - Préstamo temporal con el FHIS +4\|La Gaceta 32951]] del 2012-10-18 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 27-2012, GDO-068-2012,28-2012 y 11-2012. |
 

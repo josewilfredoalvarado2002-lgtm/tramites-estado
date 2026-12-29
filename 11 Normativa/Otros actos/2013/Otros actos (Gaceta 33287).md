@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerda: REGLAMENTO DEL CONSEJO ASESOR 
 emisor: "DIRECCIÓN GENERAL DE LA MARINA MERCANTE"
 gaceta_numero: 33287
 gaceta_fecha: "2013-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33287 (2013-11-25)|La Gaceta 33287]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33287 (2013-11-25) - Reglamento del Consejo Asesor Marítimo|La Gaceta 33287]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerda: REGLAMENTO DEL CONSEJO ASESOR MARÍTIMO."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131125-33287/download"
@@ -21,7 +21,7 @@ huella: "9656bdfb94458ce8"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | DIRECCIÓN GENERAL DE LA MARINA MERCANTE |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33287 (2013-11-25)\|La Gaceta 33287]] del 2013-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33287 (2013-11-25) - Reglamento del Consejo Asesor Marítimo\|La Gaceta 33287]] del 2013-11-25 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerda: REGLAMENTO DEL CONSEJO ASESOR MARÍTIMO. |
 

@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 34432
 gaceta_fecha: "2017-09-01"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34432 (2017-09-01)|La Gaceta 34432]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34432 (2017-09-01) - Delegaciones (2)|La Gaceta 34432]]"
 paginas: "A. 1 - 3"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170901-34432/download"
@@ -21,7 +21,7 @@ huella: "702533e783e2a189"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34432 (2017-09-01)\|La Gaceta 34432]] del 2017-09-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34432 (2017-09-01) - Delegaciones (2)\|La Gaceta 34432]] del 2017-09-01 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

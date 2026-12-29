@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 161-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37024
 gaceta_fecha: "2025-12-20"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37024 (2025-12-20)|La Gaceta 37024]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37024 (2025-12-20) - Revocación de delegación, Defensa Nacional +2|La Gaceta 37024]]"
 paginas: "A. 2"
 sumario: "Acuerdos Ejecutivos Nos. 160-2025,161-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251220-37024/download"
@@ -21,7 +21,7 @@ huella: "d5b04d47b29661de"
 | Tipo de acto | Acuerdo |
 | Número | 161-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37024 (2025-12-20)\|La Gaceta 37024]] del 2025-12-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37024 (2025-12-20) - Revocación de delegación, Defensa Nacional +2\|La Gaceta 37024]] del 2025-12-20 |
 | Páginas | A. 2 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 160-2025,161-2025 |
 

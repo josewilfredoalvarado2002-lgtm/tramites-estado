@@ -6,7 +6,7 @@ titulo: "DECRETO No. 187-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37269
 gaceta_fecha: "2026-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37269 (2026-10-14)|La Gaceta 37269]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37269 (2026-10-14) - Partida para asilo San Vicente de Paúl +3|La Gaceta 37269]]"
 paginas: "A. 4 - 6"
 sumario: "Decretos Nos. 184-2026, 187-2026,194-2026, 200-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261014-37269/download"
@@ -21,7 +21,7 @@ huella: "c11d52c651505894"
 | Tipo de acto | Decreto |
 | Número | 187-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37269 (2026-10-14)\|La Gaceta 37269]] del 2026-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37269 (2026-10-14) - Partida para asilo San Vicente de Paúl +3\|La Gaceta 37269]] del 2026-10-14 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Decretos Nos. 184-2026, 187-2026,194-2026, 200-2026 |
 

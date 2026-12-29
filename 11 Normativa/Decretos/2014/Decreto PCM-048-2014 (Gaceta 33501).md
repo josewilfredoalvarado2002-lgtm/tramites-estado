@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-048-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33501
 gaceta_fecha: "2014-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33501 (2014-08-09)|La Gaceta 33501]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33501 (2014-08-09) - Reglamento Pruebas de Confianza del MP +3|La Gaceta 33501]]"
 paginas: "A. 1 - 4"
 sumario: "Decretos Ejecutivos Nos.: PCM-048-2014,PCM-049-2014 y PCM-050-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140809-33501/download"
@@ -21,7 +21,7 @@ huella: "e98225782766bae6"
 | Tipo de acto | Decreto |
 | Número | PCM-048-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33501 (2014-08-09)\|La Gaceta 33501]] del 2014-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33501 (2014-08-09) - Reglamento Pruebas de Confianza del MP +3\|La Gaceta 33501]] del 2014-08-09 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Nos.: PCM-048-2014,PCM-049-2014 y PCM-050-2014. |
 

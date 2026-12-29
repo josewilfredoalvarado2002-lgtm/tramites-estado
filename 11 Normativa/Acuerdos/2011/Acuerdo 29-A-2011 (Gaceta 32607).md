@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 29-A-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32607
 gaceta_fecha: "2011-08-30"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32607 (2011-08-30)|La Gaceta 32607]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32607 (2011-08-30) - Precios de los combustibles +8|La Gaceta 32607]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos.: 29-A-2011, 29-B-2011, 474-A-2011, 2888-2011, 3393-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110830-32607/download"
@@ -21,7 +21,7 @@ huella: "805b78f737a7a117"
 | Tipo de acto | Acuerdo |
 | Número | 29-A-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32607 (2011-08-30)\|La Gaceta 32607]] del 2011-08-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32607 (2011-08-30) - Precios de los combustibles +8\|La Gaceta 32607]] del 2011-08-30 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 29-A-2011, 29-B-2011, 474-A-2011, 2888-2011, 3393-2011. |
 

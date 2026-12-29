@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 36250
 gaceta_fecha: "2023-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36250 (2023-06-09)|La Gaceta 36250]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36250 (2023-06-09) - Administración de Fondo Contravalor Japón +1|La Gaceta 36250]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230609-36250/download"
@@ -21,7 +21,7 @@ huella: "e0e149847322432e"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36250 (2023-06-09)\|La Gaceta 36250]] del 2023-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36250 (2023-06-09) - Administración de Fondo Contravalor Japón +1\|La Gaceta 36250]] del 2023-06-09 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

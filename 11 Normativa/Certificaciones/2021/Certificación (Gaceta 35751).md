@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35751
 gaceta_fecha: "2021-10-20"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20)|La Gaceta 35751]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20) - Renovación de Contratos de Usufructo +4|La Gaceta 35751]]"
 paginas: "A. 9 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211020-35751/download"
@@ -21,7 +21,7 @@ huella: "0b77492507102235"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20)\|La Gaceta 35751]] del 2021-10-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35751 (2021-10-20) - Renovación de Contratos de Usufructo +4\|La Gaceta 35751]] del 2021-10-20 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

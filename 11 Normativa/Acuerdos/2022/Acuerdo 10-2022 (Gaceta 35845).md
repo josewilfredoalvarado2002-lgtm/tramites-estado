@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 10-2022"
 emisor: "PRESIDENCIA DE LA REPÚBLICA DE HONDURAS"
 gaceta_numero: 35845
 gaceta_fecha: "2022-02-10"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35845 (2022-02-10)|La Gaceta 35845]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35845 (2022-02-10) - Combate de incendios forestales +1|La Gaceta 35845]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdo Ejecutivo No. 10-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220210-35845/download"
@@ -21,7 +21,7 @@ huella: "7c04e5ca70601a29"
 | Tipo de acto | Acuerdo |
 | Número | 10-2022 |
 | Emisor | PRESIDENCIA DE LA REPÚBLICA DE HONDURAS |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35845 (2022-02-10)\|La Gaceta 35845]] del 2022-02-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35845 (2022-02-10) - Combate de incendios forestales +1\|La Gaceta 35845]] del 2022-02-10 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 10-2022 |
 

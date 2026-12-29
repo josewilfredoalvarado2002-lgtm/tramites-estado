@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo No. 481-2017"
 emisor: "SECRETARÍA DE FINANZAS"
 gaceta_numero: 34413
 gaceta_fecha: "2017-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34413 (2017-08-10)|La Gaceta 34413]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34413 (2017-08-10) - Reglamento del Régimen de Facturación|La Gaceta 34413]]"
 paginas: "A. 1 - 28"
 sumario: "Acuerdo No. 481-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170810-34413/download"
@@ -21,7 +21,7 @@ huella: "4464fb2d7c5f3974"
 | Tipo de acto | Acuerdo |
 | Número | 481-2017 |
 | Emisor | SECRETARÍA DE FINANZAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34413 (2017-08-10)\|La Gaceta 34413]] del 2017-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34413 (2017-08-10) - Reglamento del Régimen de Facturación\|La Gaceta 34413]] del 2017-08-10 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. 481-2017 |
 

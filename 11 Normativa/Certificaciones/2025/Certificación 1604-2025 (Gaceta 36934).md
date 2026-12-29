@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN 1604-2025"
 emisor: "Consejo Nacional Electoral CNE"
 gaceta_numero: 36934
 gaceta_fecha: "2025-09-04"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36934 (2025-09-04)|La Gaceta 36934]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36934 (2025-09-04) - Integración de planillas por sentencia, CNE (11)|La Gaceta 36934]]"
 paginas: "A. 4 - 6"
 sumario: "Certificación 1603-2025, 1604-2025,1605-2025, 1606-2025, 1607-2025,1608-2025, 1609-2025, 1610-2025,1611-2025, 1612-2025, 1613-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250904-36934/download"
@@ -21,7 +21,7 @@ huella: "1931282d67abcf82"
 | Tipo de acto | Certificación |
 | Número | 1604-2025 |
 | Emisor | Consejo Nacional Electoral CNE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36934 (2025-09-04)\|La Gaceta 36934]] del 2025-09-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36934 (2025-09-04) - Integración de planillas por sentencia, CNE (11)\|La Gaceta 36934]] del 2025-09-04 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Certificación 1603-2025, 1604-2025,1605-2025, 1606-2025, 1607-2025,1608-2025, 1609-2025, 1610-2025,1611-2025, 1612-2025, 1613-2025 |
 

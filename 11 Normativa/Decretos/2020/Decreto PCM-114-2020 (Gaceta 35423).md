@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-114-2020"
 emisor: "No consta en la fuente"
 gaceta_numero: 35423
 gaceta_fecha: "2020-11-08"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35423 (2020-11-08)|La Gaceta 35423]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35423 (2020-11-08) - Prórroga de restricción de derechos|La Gaceta 35423]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201108-35423/download"
@@ -21,7 +21,7 @@ huella: "e7752fce7b73d1b2"
 | Tipo de acto | Decreto |
 | Número | PCM-114-2020 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35423 (2020-11-08)\|La Gaceta 35423]] del 2020-11-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35423 (2020-11-08) - Prórroga de restricción de derechos\|La Gaceta 35423]] del 2020-11-08 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO OPCE No. 073-2026"
 emisor: "OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR (OPCE)"
 gaceta_numero: 37321
 gaceta_fecha: "2026-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37321 (2026-12-15)|La Gaceta 37321]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37321 (2026-12-15) - Ascensos en las Fuerzas Armadas +12|La Gaceta 37321]]"
 paginas: "A. 9 - 19"
 sumario: "Acuerdos OPCE Nos. 071-2026, 072-2026, 073-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261215-37321/download"
@@ -21,7 +21,7 @@ huella: "75f879e031a157a5"
 | Tipo de acto | Acuerdo |
 | Número | 073-2026 |
 | Emisor | OFICINA PRESIDENCIAL DE COMERCIO EXTERIOR (OPCE) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37321 (2026-12-15)\|La Gaceta 37321]] del 2026-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37321 (2026-12-15) - Ascensos en las Fuerzas Armadas +12\|La Gaceta 37321]] del 2026-12-15 |
 | Páginas | A. 9 - 19 |
 | Según el sumario de La Gaceta | Acuerdos OPCE Nos. 071-2026, 072-2026, 073-2026 |
 

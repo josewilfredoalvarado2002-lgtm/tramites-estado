@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 145-2024"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 36623
 gaceta_fecha: "2024-08-27"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36623 (2024-08-27)|La Gaceta 36623]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36623 (2024-08-27) - Delegaciones (2)|La Gaceta 36623]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdos S.D.N. Nos. 145-2024 y 146-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240827-36623/download"
@@ -21,7 +21,7 @@ huella: "5ac47f1dcdfff03d"
 | Tipo de acto | Acuerdo |
 | Número | 145-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36623 (2024-08-27)\|La Gaceta 36623]] del 2024-08-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36623 (2024-08-27) - Delegaciones (2)\|La Gaceta 36623]] del 2024-08-27 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdos S.D.N. Nos. 145-2024 y 146-2024 |
 

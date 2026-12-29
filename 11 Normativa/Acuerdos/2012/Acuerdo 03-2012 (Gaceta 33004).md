@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 03-2012"
 emisor: "Corte Suprema de Justicia"
 gaceta_numero: 33004
 gaceta_fecha: "2012-12-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33004 (2012-12-19)|La Gaceta 33004]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 33004 (2012-12-19) - Donación de terreno para Salud +4|La Gaceta 33004]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdos Números: 0774/2012, 0784, 0821 y 0822.CORTE SUPREMA DE JUSTICIA: Acuerdos Nos.: 03-2012.SECRETARÍA DE ESTADO EN ELDESPACHO DEL INTERIOR Y POBLACIÓN: Acuerdo No. 521-2011 B-52 y (13/2011 S-B)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121219-33004/download"
@@ -21,7 +21,7 @@ huella: "2829f708629d1bf9"
 | Tipo de acto | Acuerdo |
 | Número | 03-2012 |
 | Emisor | Corte Suprema de Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33004 (2012-12-19)\|La Gaceta 33004]] del 2012-12-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 33004 (2012-12-19) - Donación de terreno para Salud +4\|La Gaceta 33004]] del 2012-12-19 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Números: 0774/2012, 0784, 0821 y 0822.CORTE SUPREMA DE JUSTICIA: Acuerdos Nos.: 03-2012.SECRETARÍA DE ESTADO EN ELDESPACHO DEL INTERIOR Y POBLACIÓN: Acuerdo No. 521-2011 B-52 y (13/2011 S-B). |
 

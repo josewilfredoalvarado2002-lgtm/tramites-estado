@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 083-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34982
 gaceta_fecha: "2019-06-28"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34982 (2019-06-28)|La Gaceta 34982]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34982 (2019-06-28) - Acuerdo Marco de la Cadena de Papa +2|La Gaceta 34982]]"
 paginas: "A. 13 - 15"
 sumario: "Acuerdos Nos. 205-2018, 083-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190628-34982/download"
@@ -21,7 +21,7 @@ huella: "796937e350dff99f"
 | Tipo de acto | Acuerdo |
 | Número | 083-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34982 (2019-06-28)\|La Gaceta 34982]] del 2019-06-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34982 (2019-06-28) - Acuerdo Marco de la Cadena de Papa +2\|La Gaceta 34982]] del 2019-06-28 |
 | Páginas | A. 13 - 15 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 205-2018, 083-2019 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 02/2012"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 32796
 gaceta_fecha: "2012-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32796 (2012-04-16)|La Gaceta 32796]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32796 (2012-04-16) - Reforma Reglamento Depósitos en Divisas +3|La Gaceta 32796]]"
 paginas: "A. 2 - 8"
 sumario: "Acuerdo No. 02/2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120416-32796/download"
@@ -21,7 +21,7 @@ huella: "99a095d607bfa402"
 | Tipo de acto | Acuerdo |
 | Número | 02/2012 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32796 (2012-04-16)\|La Gaceta 32796]] del 2012-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32796 (2012-04-16) - Reforma Reglamento Depósitos en Divisas +3\|La Gaceta 32796]] del 2012-04-16 |
 | Páginas | A. 2 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 02/2012 |
 

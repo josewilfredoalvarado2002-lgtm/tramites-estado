@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 104-2022"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 36059
 gaceta_fecha: "2022-10-25"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36059 (2022-10-25)|La Gaceta 36059]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36059 (2022-10-25) - Lineamientos de restauración de bosques +12|La Gaceta 36059]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdos Ministeriales Nos. 099-2022, 100-2022, 101-2022, 102-2022, 103-2022, 104-2022, 105-2022, 106-2022, 107-2022, 108-2022, 112-2022, 113-2022,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221025-36059/download"
@@ -21,7 +21,7 @@ huella: "051a05e98c300084"
 | Tipo de acto | Acuerdo |
 | Número | 104-2022 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36059 (2022-10-25)\|La Gaceta 36059]] del 2022-10-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36059 (2022-10-25) - Lineamientos de restauración de bosques +12\|La Gaceta 36059]] del 2022-10-25 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 099-2022, 100-2022, 101-2022, 102-2022, 103-2022, 104-2022, 105-2022, 106-2022, 107-2022, 108-2022, 112-2022, 113-2022, |
 

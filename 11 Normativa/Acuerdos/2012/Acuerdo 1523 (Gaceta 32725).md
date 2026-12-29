@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 1523"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32725
 gaceta_fecha: "2012-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32725 (2012-01-19)|La Gaceta 32725]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32725 (2012-01-19) - Préstamo Temporal PATH Fase II +3|La Gaceta 32725]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos.: 1523, 1685, 1686 y 1695."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210119-32724/download"
@@ -21,7 +21,7 @@ huella: "33c395cd261a5d28"
 | Tipo de acto | Acuerdo |
 | Número | 1523 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32725 (2012-01-19)\|La Gaceta 32725]] del 2012-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32725 (2012-01-19) - Préstamo Temporal PATH Fase II +3\|La Gaceta 32725]] del 2012-01-19 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1523, 1685, 1686 y 1695. |
 

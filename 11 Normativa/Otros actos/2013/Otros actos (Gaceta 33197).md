@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Resolución NR011/13."
 emisor: "COMISIÓN NACIONAL DE TELECOMUNICACIONES"
 gaceta_numero: 33197
 gaceta_fecha: "2013-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33197 (2013-08-08)|La Gaceta 33197]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33197 (2013-08-08) - Amnistía a agentes de telecomunicaciones|La Gaceta 33197]]"
 paginas: "A. 1 - 4"
 sumario: "Resolución NR011/13."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130808-33197/download"
@@ -21,7 +21,7 @@ huella: "ab935e490a7f8c8d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | COMISIÓN NACIONAL DE TELECOMUNICACIONES |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33197 (2013-08-08)\|La Gaceta 33197]] del 2013-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33197 (2013-08-08) - Amnistía a agentes de telecomunicaciones\|La Gaceta 33197]] del 2013-08-08 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Resolución NR011/13. |
 

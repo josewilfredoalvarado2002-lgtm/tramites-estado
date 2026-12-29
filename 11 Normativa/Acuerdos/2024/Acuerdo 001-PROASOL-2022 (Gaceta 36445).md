@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. 001-PROASOL-2022"
 emisor: "PROGRAMA DE ACCIÓN SOLIDARIA (PROASOL)"
 gaceta_numero: 36445
 gaceta_fecha: "2024-01-27"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36445 (2024-01-27)|La Gaceta 36445]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36445 (2024-01-27) - Delegación en Subdirectora de PROASOL|La Gaceta 36445]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo de Delegación No. 001-PROASOL-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240127-36445/download"
@@ -21,7 +21,7 @@ huella: "37a58d948d230ab6"
 | Tipo de acto | Acuerdo |
 | Número | 001-PROASOL-2022 |
 | Emisor | PROGRAMA DE ACCIÓN SOLIDARIA (PROASOL) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36445 (2024-01-27)\|La Gaceta 36445]] del 2024-01-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36445 (2024-01-27) - Delegación en Subdirectora de PROASOL\|La Gaceta 36445]] del 2024-01-27 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo de Delegación No. 001-PROASOL-2022 |
 

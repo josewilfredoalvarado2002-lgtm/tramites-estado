@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33814
 gaceta_fecha: "2015-08-21"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33814 (2015-08-21)|La Gaceta 33814]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33814 (2015-08-21) - Personalidad ONGD Integración y Desarrollo|La Gaceta 33814]]"
 paginas: "A. 1 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150821-33814/download"
@@ -21,7 +21,7 @@ huella: "3f09e227a59b52da"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33814 (2015-08-21)\|La Gaceta 33814]] del 2015-08-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33814 (2015-08-21) - Personalidad ONGD Integración y Desarrollo\|La Gaceta 33814]] del 2015-08-21 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

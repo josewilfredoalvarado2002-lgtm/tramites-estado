@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos No. 128-A-2014, 317-A-2014, 10
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33964
 gaceta_fecha: "2016-02-19"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33964 (2016-02-19)|La Gaceta 33964]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33964 (2016-02-19) - Conmemoración del Diario La Gaceta|La Gaceta 33964]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos No. 128-A-2014, 317-A-2014, 10-2015, 08-2016.; Acuerdo No. 649-15."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160219-33964/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33964 (2016-02-19)\|La Gaceta 33964]] del 2016-02-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33964 (2016-02-19) - Conmemoración del Diario La Gaceta\|La Gaceta 33964]] del 2016-02-19 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos No. 128-A-2014, 317-A-2014, 10-2015, 08-2016.; Acuerdo No. 649-15. |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 5-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36460
 gaceta_fecha: "2024-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36460 (2024-02-14)|La Gaceta 36460]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36460 (2024-02-14) - Reforma Ley de Protección al Adulto Mayor +3|La Gaceta 36460]]"
 paginas: "A. 16 - 17"
 sumario: "Decretos Nos. 59-2023, 63-2023, 5-2024, 6-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240214-36460/download"
@@ -21,7 +21,7 @@ huella: "f25c6f1b9ad3d27c"
 | Tipo de acto | Decreto |
 | Número | 5-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36460 (2024-02-14)\|La Gaceta 36460]] del 2024-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36460 (2024-02-14) - Reforma Ley de Protección al Adulto Mayor +3\|La Gaceta 36460]] del 2024-02-14 |
 | Páginas | A. 16 - 17 |
 | Según el sumario de La Gaceta | Decretos Nos. 59-2023, 63-2023, 5-2024, 6-2024 |
 

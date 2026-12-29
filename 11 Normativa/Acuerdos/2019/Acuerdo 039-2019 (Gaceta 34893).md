@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 039-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34893
 gaceta_fecha: "2019-03-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34893 (2019-03-12)|La Gaceta 34893]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34893 (2019-03-12) - Compra y venta de maíz blanco +2|La Gaceta 34893]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 002-2019, 039-2019, 040-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190312-34893/download"
@@ -21,7 +21,7 @@ huella: "23bef360857c6d9d"
 | Tipo de acto | Acuerdo |
 | Número | 039-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34893 (2019-03-12)\|La Gaceta 34893]] del 2019-03-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34893 (2019-03-12) - Compra y venta de maíz blanco +2\|La Gaceta 34893]] del 2019-03-12 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 002-2019, 039-2019, 040-2019 |
 

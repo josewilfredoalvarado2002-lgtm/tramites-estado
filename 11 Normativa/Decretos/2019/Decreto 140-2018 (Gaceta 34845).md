@@ -6,7 +6,7 @@ titulo: "DECRETO No. 140-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 34845
 gaceta_fecha: "2019-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34845 (2019-01-15)|La Gaceta 34845]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34845 (2019-01-15) - Interpretación de la Amnistía Vehicular +5|La Gaceta 34845]]"
 paginas: "A. 21 - 35"
 sumario: "Decretos Nos. 140-2018, 151-2018, 157-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190115-34845/download"
@@ -21,7 +21,7 @@ huella: "fb65ff957b96e4e0"
 | Tipo de acto | Decreto |
 | Número | 140-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34845 (2019-01-15)\|La Gaceta 34845]] del 2019-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34845 (2019-01-15) - Interpretación de la Amnistía Vehicular +5\|La Gaceta 34845]] del 2019-01-15 |
 | Páginas | A. 21 - 35 |
 | Según el sumario de La Gaceta | Decretos Nos. 140-2018, 151-2018, 157-2018 |
 

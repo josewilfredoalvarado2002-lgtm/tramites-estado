@@ -6,7 +6,7 @@ titulo: "ACUERDO CSU 024-2023"
 emisor: "Universidad Pedagógica Nacional Francisco Morazán"
 gaceta_numero: 36318
 gaceta_fecha: "2023-08-26"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36318 (2023-08-26)|La Gaceta 36318]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36318 (2023-08-26) - Obra de rehabilitación, tramo Limones +3|La Gaceta 36318]]"
 paginas: "A. 9 - 11"
 sumario: "Acuerdo CSU 024-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20230826-36318/download"
@@ -21,7 +21,7 @@ huella: "e9ffc88716d13504"
 | Tipo de acto | Acuerdo |
 | Número | 024-2023 |
 | Emisor | Universidad Pedagógica Nacional Francisco Morazán |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36318 (2023-08-26)\|La Gaceta 36318]] del 2023-08-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36318 (2023-08-26) - Obra de rehabilitación, tramo Limones +3\|La Gaceta 36318]] del 2023-08-26 |
 | Páginas | A. 9 - 11 |
 | Según el sumario de La Gaceta | Acuerdo CSU 024-2023 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-038-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34094
 gaceta_fecha: "2016-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34094 (2016-07-25)|La Gaceta 34094]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34094 (2016-07-25) - Creación del SENASA +6|La Gaceta 34094]]"
 paginas: "A. 5 - 12"
 sumario: "Decretos Ejecutivos Números PCM-047-2016,PCM-038-2016, PCM-042-2016, PCM-055-2016, PCM-056-2016, PCM-058-2016,PCM-060-2016."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160725-34094/download"
@@ -21,7 +21,7 @@ huella: "28ea71fd400d5f0d"
 | Tipo de acto | Decreto |
 | Número | PCM-038-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34094 (2016-07-25)\|La Gaceta 34094]] del 2016-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34094 (2016-07-25) - Creación del SENASA +6\|La Gaceta 34094]] del 2016-07-25 |
 | Páginas | A. 5 - 12 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números PCM-047-2016,PCM-038-2016, PCM-042-2016, PCM-055-2016, PCM-056-2016, PCM-058-2016,PCM-060-2016. |
 

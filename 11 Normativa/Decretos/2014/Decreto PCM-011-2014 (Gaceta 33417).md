@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-011-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33417
 gaceta_fecha: "2014-05-03"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03)|La Gaceta 33417]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03) - Reglamento de la Ley del Voluntariado +3|La Gaceta 33417]]"
 paginas: "A. 11 - 13"
 sumario: "PODER EJECUTIVOPCM-011-2014 Decreta: DECLARACIÓN DEL SECTOR TURISMO COMO FACTOR PRIORITARIO PARA EL DESARROLLO DEL PAÍS."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140503-33417/download"
@@ -21,7 +21,7 @@ huella: "6a537fde32a82e5a"
 | Tipo de acto | Decreto |
 | Número | PCM-011-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03)\|La Gaceta 33417]] del 2014-05-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33417 (2014-05-03) - Reglamento de la Ley del Voluntariado +3\|La Gaceta 33417]] del 2014-05-03 |
 | Páginas | A. 11 - 13 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-011-2014 Decreta: DECLARACIÓN DEL SECTOR TURISMO COMO FACTOR PRIORITARIO PARA EL DESARROLLO DEL PAÍS. |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33555
 gaceta_fecha: "2014-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33555 (2014-10-14)|La Gaceta 33555]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33555 (2014-10-14) - Personalidad Asociación Orbe Honduras +1|La Gaceta 33555]]"
 paginas: "A. 1 - 6"
 sumario: "Certificación."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141014-33555/download"
@@ -21,7 +21,7 @@ huella: "06b3f3032b26604a"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33555 (2014-10-14)\|La Gaceta 33555]] del 2014-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33555 (2014-10-14) - Personalidad Asociación Orbe Honduras +1\|La Gaceta 33555]] del 2014-10-14 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Certificación. |
 

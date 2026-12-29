@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO 01-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37063
 gaceta_fecha: "2026-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37063 (2026-02-06)|La Gaceta 37063]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37063 (2026-02-06) - Ley Medidas Excepcionales Salud +52|La Gaceta 37063]]"
 paginas: "A. 1 - 2"
 sumario: "Decretos Ejecutivos Números. 01-2026, 02-2026, 03-2026, 04-2026, 05-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260206-37063/download"
@@ -21,7 +21,7 @@ huella: "87df7e5e20a441d8"
 | Tipo de acto | Decreto |
 | Número | 01-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37063 (2026-02-06)\|La Gaceta 37063]] del 2026-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37063 (2026-02-06) - Ley Medidas Excepcionales Salud +52\|La Gaceta 37063]] del 2026-02-06 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decretos Ejecutivos Números. 01-2026, 02-2026, 03-2026, 04-2026, 05-2026 |
 

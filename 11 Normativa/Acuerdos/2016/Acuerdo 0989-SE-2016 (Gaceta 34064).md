@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0989-SE-2016"
 emisor: "Secretaría de Educación"
 gaceta_numero: 34064
 gaceta_fecha: "2016-06-20"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34064 (2016-06-20)|La Gaceta 34064]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34064 (2016-06-20) - Reglamento Ley de Transporte Terrestre +6|La Gaceta 34064]]"
 paginas: "A. 33 - 45"
 sumario: "Acuerdo No. 0989-SE-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160620-34064/download"
@@ -21,7 +21,7 @@ huella: "1400aadfebc816ce"
 | Tipo de acto | Acuerdo |
 | Número | 0989-SE-2016 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34064 (2016-06-20)\|La Gaceta 34064]] del 2016-06-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34064 (2016-06-20) - Reglamento Ley de Transporte Terrestre +6\|La Gaceta 34064]] del 2016-06-20 |
 | Páginas | A. 33 - 45 |
 | Según el sumario de La Gaceta | Acuerdo No. 0989-SE-2016 |
 

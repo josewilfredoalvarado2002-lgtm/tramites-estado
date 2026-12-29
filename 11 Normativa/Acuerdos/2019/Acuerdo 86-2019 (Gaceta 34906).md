@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 86-2019"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF"
 gaceta_numero: 34906
 gaceta_fecha: "2019-03-27"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34906 (2019-03-27)|La Gaceta 34906]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34906 (2019-03-27) - Reglamento de Protección de Funcionarios +4|La Gaceta 34906]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Ejecutivo No. 86-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190327-34906/download"
@@ -21,7 +21,7 @@ huella: "288e9f94a48ea935"
 | Tipo de acto | Acuerdo |
 | Número | 86-2019 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34906 (2019-03-27)\|La Gaceta 34906]] del 2019-03-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34906 (2019-03-27) - Reglamento de Protección de Funcionarios +4\|La Gaceta 34906]] del 2019-03-27 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 86-2019 |
 

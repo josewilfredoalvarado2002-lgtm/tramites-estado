@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 001-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33107
 gaceta_fecha: "2013-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33107 (2013-04-24)|La Gaceta 33107]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33107 (2013-04-24) - Servidumbre eléctrica El Bijagual|La Gaceta 33107]]"
 paginas: "A. 1 - 16"
 sumario: "PODER EJECUTIVO001-2013 Acuerda: Declarar como obra de necesidad e interés público la imposición de la servidumbre de electroducto para establecer la Línea de Transmisión de 230 Kv. El Bijagual-Santa Lucía, San Marcos de Colón, ubicada en el departamento de Choluteca."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130424-33107/download"
@@ -21,7 +21,7 @@ huella: "4a2008bbe856ea1d"
 | Tipo de acto | Acuerdo |
 | Número | 001-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33107 (2013-04-24)\|La Gaceta 33107]] del 2013-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33107 (2013-04-24) - Servidumbre eléctrica El Bijagual\|La Gaceta 33107]] del 2013-04-24 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO001-2013 Acuerda: Declarar como obra de necesidad e interés público la imposición de la servidumbre de electroducto para establecer la Línea de Transmisión de 230 Kv. El Bijagual-Santa Lucía, San Marcos de Colón, ubicada en el departamento de Choluteca. |
 

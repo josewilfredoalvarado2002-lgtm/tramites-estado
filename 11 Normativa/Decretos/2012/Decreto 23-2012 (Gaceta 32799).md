@@ -6,7 +6,7 @@ titulo: "DECRETO No. 23-2012"
 emisor: "Poder Legislativo"
 gaceta_numero: 32799
 gaceta_fecha: "2012-04-19"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32799 (2012-04-19)|La Gaceta 32799]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32799 (2012-04-19) - Ley Disponibilidad de Activos Incautados +2|La Gaceta 32799]]"
 paginas: "A. 4 - 5"
 sumario: "Decreto 23-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120419-32799/download"
@@ -21,7 +21,7 @@ huella: "7ed71c2dc81ac609"
 | Tipo de acto | Decreto |
 | Número | 23-2012 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32799 (2012-04-19)\|La Gaceta 32799]] del 2012-04-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32799 (2012-04-19) - Ley Disponibilidad de Activos Incautados +2\|La Gaceta 32799]] del 2012-04-19 |
 | Páginas | A. 4 - 5 |
 | Según el sumario de La Gaceta | Decreto 23-2012. |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: La Regulación de Aeronáutica Civil RA
 emisor: "AGENCIA HONDUREÑA DE AERONÁUTICA CIVIL"
 gaceta_numero: 34542
 gaceta_fecha: "2018-01-15"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34542 (2018-01-15)|La Gaceta 34542]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34542 (2018-01-15) - Regulación Aeronáutica RAC 9|La Gaceta 34542]]"
 paginas: "A. 1 - 68"
 sumario: "La Regulación de Aeronáutica Civil RAC-9 FACILITACIÓN DEL TRANSPORTE AÉREO."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180115-34542/download"
@@ -21,7 +21,7 @@ huella: "0c51d847213ccb0f"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | AGENCIA HONDUREÑA DE AERONÁUTICA CIVIL |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34542 (2018-01-15)\|La Gaceta 34542]] del 2018-01-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34542 (2018-01-15) - Regulación Aeronáutica RAC 9\|La Gaceta 34542]] del 2018-01-15 |
 | Páginas | A. 1 - 68 |
 | Según el sumario de La Gaceta | La Regulación de Aeronáutica Civil RAC-9 FACILITACIÓN DEL TRANSPORTE AÉREO. |
 

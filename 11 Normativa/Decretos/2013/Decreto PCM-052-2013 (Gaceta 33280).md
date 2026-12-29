@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-052-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33280
 gaceta_fecha: "2013-11-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33280 (2013-11-16)|La Gaceta 33280]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33280 (2013-11-16) - Ventanilla Única de Exoneraciones +2|La Gaceta 33280]]"
 paginas: "A. 1 - 5"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131116-33280/download"
@@ -21,7 +21,7 @@ huella: "f82af9e3754756b6"
 | Tipo de acto | Decreto |
 | Número | PCM-052-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33280 (2013-11-16)\|La Gaceta 33280]] del 2013-11-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33280 (2013-11-16) - Ventanilla Única de Exoneraciones +2\|La Gaceta 33280]] del 2013-11-16 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 127-2017"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34518
 gaceta_fecha: "2017-12-15"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34518 (2017-12-15)|La Gaceta 34518]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34518 (2017-12-15) - Estabilización de precios de combustibles +3|La Gaceta 34518]]"
 paginas: "A. 5 - 16"
 sumario: "Acuerdo No. 653 y 665.AGENCIA DE REGULACIÓN SANITARIA: Acuerdo No. 002-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Nos. 126-2017 y 127-2017.PODER LEGISLATIVO: Decretos Números: 63-2017, 106-2017 y 112-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171215-34518/download"
@@ -21,7 +21,7 @@ huella: "fc62260ec3c526de"
 | Tipo de acto | Acuerdo |
 | Número | 127-2017 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34518 (2017-12-15)\|La Gaceta 34518]] del 2017-12-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34518 (2017-12-15) - Estabilización de precios de combustibles +3\|La Gaceta 34518]] del 2017-12-15 |
 | Páginas | A. 5 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 653 y 665.AGENCIA DE REGULACIÓN SANITARIA: Acuerdo No. 002-2017; SECRETARÍA DE DESARROLLO ECONÓMICO: Acuerdos Nos. 126-2017 y 127-2017.PODER LEGISLATIVO: Decretos Números: 63-2017, 106-2017 y 112-2017. |
 

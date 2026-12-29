@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 33579
 gaceta_fecha: "2014-11-12"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33579 (2014-11-12)|La Gaceta 33579]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33579 (2014-11-12) - Delegaciones +2|La Gaceta 33579]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141112-33579/download"
@@ -21,7 +21,7 @@ huella: "ee6cd9050f2064e8"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33579 (2014-11-12)\|La Gaceta 33579]] del 2014-11-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33579 (2014-11-12) - Delegaciones +2\|La Gaceta 33579]] del 2014-11-12 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

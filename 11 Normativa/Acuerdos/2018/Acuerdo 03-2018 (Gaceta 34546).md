@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 03-2018"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF"
 gaceta_numero: 34546
 gaceta_fecha: "2018-01-19"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34546 (2018-01-19)|La Gaceta 34546]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34546 (2018-01-19) - Presupuesto General 2018 +3|La Gaceta 34546]]"
 paginas: "A. 86 - 88"
 sumario: "Acuerdos Ejecutivos No. 02-2018, 03-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180119-34546/download"
@@ -21,7 +21,7 @@ huella: "53a1b95a46fa8583"
 | Tipo de acto | Acuerdo |
 | Número | 03-2018 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34546 (2018-01-19)\|La Gaceta 34546]] del 2018-01-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34546 (2018-01-19) - Presupuesto General 2018 +3\|La Gaceta 34546]] del 2018-01-19 |
 | Páginas | A. 86 - 88 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos No. 02-2018, 03-2018 |
 

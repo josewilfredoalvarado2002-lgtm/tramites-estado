@@ -6,7 +6,7 @@ titulo: "ACUERDO No. STSS- 395-2019"
 emisor: "Secretaría de Trabajo y Seguridad Social"
 gaceta_numero: 35036
 gaceta_fecha: "2019-08-30"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35036 (2019-08-30)|La Gaceta 35036]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35036 (2019-08-30) - Reglamento Ley Orgánica del COLPROSUMAH +4|La Gaceta 35036]]"
 paginas: "A. 31 - 32"
 sumario: "Acuerdo No. STSS-395-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190830-35036/download"
@@ -21,7 +21,7 @@ huella: "a9fa07ccaf0a71cf"
 | Tipo de acto | Acuerdo |
 | Número | STSS-395-2019 |
 | Emisor | Secretaría de Trabajo y Seguridad Social |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35036 (2019-08-30)\|La Gaceta 35036]] del 2019-08-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35036 (2019-08-30) - Reglamento Ley Orgánica del COLPROSUMAH +4\|La Gaceta 35036]] del 2019-08-30 |
 | Páginas | A. 31 - 32 |
 | Según el sumario de La Gaceta | Acuerdo No. STSS-395-2019 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-020-2016"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34024
 gaceta_fecha: "2016-05-04"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34024 (2016-05-04)|La Gaceta 34024]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34024 (2016-05-04) - Ley de Responsabilidad Fiscal +4|La Gaceta 34024]]"
 paginas: "A. 20 - 24"
 sumario: "Decreto Ejecutivo Número PCM-020-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160504-34024/download"
@@ -21,7 +21,7 @@ huella: "af3fa5e6bf1e615d"
 | Tipo de acto | Decreto |
 | Número | PCM-020-2016 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34024 (2016-05-04)\|La Gaceta 34024]] del 2016-05-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34024 (2016-05-04) - Ley de Responsabilidad Fiscal +4\|La Gaceta 34024]] del 2016-05-04 |
 | Páginas | A. 20 - 24 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-020-2016 |
 

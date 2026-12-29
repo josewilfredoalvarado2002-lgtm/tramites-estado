@@ -6,7 +6,7 @@ titulo: "DECRETO No. 101-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33204
 gaceta_fecha: "2013-08-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33204 (2013-08-16)|La Gaceta 33204]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33204 (2013-08-16) - Ley del INHIFE +1|La Gaceta 33204]]"
 paginas: "A. 1 - 5"
 sumario: "PODER LEGISLATIVO101-2013 Decreta: LEY DEL INSTITUTO HONDUREÑO DEINFRAESTRUCTURA FÍSICA EDUCATIVA (INHIFE)."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130816-33204/download"
@@ -21,7 +21,7 @@ huella: "433daa458d39dca0"
 | Tipo de acto | Decreto |
 | Número | 101-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33204 (2013-08-16)\|La Gaceta 33204]] del 2013-08-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33204 (2013-08-16) - Ley del INHIFE +1\|La Gaceta 33204]] del 2013-08-16 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO101-2013 Decreta: LEY DEL INSTITUTO HONDUREÑO DEINFRAESTRUCTURA FÍSICA EDUCATIVA (INHIFE). |
 

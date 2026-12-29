@@ -6,7 +6,7 @@ titulo: "DECRETO No. 32-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36490
 gaceta_fecha: "2024-03-20"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36490 (2024-03-20)|La Gaceta 36490]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36490 (2024-03-20) - Elección de Consejeros del CNE|La Gaceta 36490]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 32-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240320-36490/download"
@@ -21,7 +21,7 @@ huella: "650d8227f8d3a02a"
 | Tipo de acto | Decreto |
 | Número | 32-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36490 (2024-03-20)\|La Gaceta 36490]] del 2024-03-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36490 (2024-03-20) - Elección de Consejeros del CNE\|La Gaceta 36490]] del 2024-03-20 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 32-2024 |
 

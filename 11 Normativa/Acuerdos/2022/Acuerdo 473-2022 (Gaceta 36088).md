@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 473-2022"
 emisor: "DIRECCIÓN DE LA NIÑEZ, ADOLESCENCIA Y FAMILIA (DINAF)"
 gaceta_numero: 36088
 gaceta_fecha: "2022-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36088 (2022-11-28)|La Gaceta 36088]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36088 (2022-11-28) - Reforma Decreto 42-2022, Amnistía Migratoria +2|La Gaceta 36088]]"
 paginas: "A. 6 - 7"
 sumario: "Acuerdo Ejecutivo No. 473-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221128-36088/download"
@@ -21,7 +21,7 @@ huella: "bcb7fa1a21830ef0"
 | Tipo de acto | Acuerdo |
 | Número | 473-2022 |
 | Emisor | DIRECCIÓN DE LA NIÑEZ, ADOLESCENCIA Y FAMILIA (DINAF) |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36088 (2022-11-28)\|La Gaceta 36088]] del 2022-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36088 (2022-11-28) - Reforma Decreto 42-2022, Amnistía Migratoria +2\|La Gaceta 36088]] del 2022-11-28 |
 | Páginas | A. 6 - 7 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 473-2022 |
 

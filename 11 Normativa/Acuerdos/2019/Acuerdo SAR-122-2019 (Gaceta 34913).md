@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO SAR-122-2019"
 emisor: "Servicio de Administración de Rentas"
 gaceta_numero: 34913
 gaceta_fecha: "2019-04-04"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34913 (2019-04-04)|La Gaceta 34913]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34913 (2019-04-04) - Personalidad agua Pashapa, Ocotepeque +1|La Gaceta 34913]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo número SAR-122-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190404-34913/download"
@@ -21,7 +21,7 @@ huella: "65488cb03fc588d1"
 | Tipo de acto | Acuerdo |
 | Número | SAR-122-2019 |
 | Emisor | Servicio de Administración de Rentas |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34913 (2019-04-04)\|La Gaceta 34913]] del 2019-04-04 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34913 (2019-04-04) - Personalidad agua Pashapa, Ocotepeque +1\|La Gaceta 34913]] del 2019-04-04 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo número SAR-122-2019 |
 

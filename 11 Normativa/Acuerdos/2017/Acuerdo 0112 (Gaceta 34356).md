@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0112"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 34356
 gaceta_fecha: "2017-06-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34356 (2017-06-05)|La Gaceta 34356]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34356 (2017-06-05) - Proyecto Centro Cívico Gubernamental +2|La Gaceta 34356]]"
 paginas: "A. 9 - 12"
 sumario: "Acuerdo Ejecutivo No. 0112"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170605-34356/download"
@@ -21,7 +21,7 @@ huella: "12ee91bf88df1a7f"
 | Tipo de acto | Acuerdo |
 | Número | 0112 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34356 (2017-06-05)\|La Gaceta 34356]] del 2017-06-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34356 (2017-06-05) - Proyecto Centro Cívico Gubernamental +2\|La Gaceta 34356]] del 2017-06-05 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0112 |
 

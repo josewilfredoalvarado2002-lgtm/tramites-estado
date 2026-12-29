@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 148-2020"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35526
 gaceta_fecha: "2021-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35526 (2021-02-24)|La Gaceta 35526]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35526 (2021-02-24) - Reglamento Observación Primarias 2021 +1|La Gaceta 35526]]"
 paginas: "A. 11 - 12"
 sumario: "Acuerdo No. 148-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210224-35526/download"
@@ -21,7 +21,7 @@ huella: "cf75ca54e7f37828"
 | Tipo de acto | Acuerdo |
 | Número | 148-2020 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35526 (2021-02-24)\|La Gaceta 35526]] del 2021-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35526 (2021-02-24) - Reglamento Observación Primarias 2021 +1\|La Gaceta 35526]] del 2021-02-24 |
 | Páginas | A. 11 - 12 |
 | Según el sumario de La Gaceta | Acuerdo No. 148-2020 |
 

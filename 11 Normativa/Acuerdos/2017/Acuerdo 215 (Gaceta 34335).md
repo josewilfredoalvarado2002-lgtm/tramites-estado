@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 215"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34335
 gaceta_fecha: "2017-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34335 (2017-05-11)|La Gaceta 34335]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34335 (2017-05-11) - Fondos para la Comisión Liquidadora +2|La Gaceta 34335]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdo numero: 197-A y 215"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170511-34335/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 215 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34335 (2017-05-11)\|La Gaceta 34335]] del 2017-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34335 (2017-05-11) - Fondos para la Comisión Liquidadora +2\|La Gaceta 34335]] del 2017-05-11 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdo numero: 197-A y 215 |
 

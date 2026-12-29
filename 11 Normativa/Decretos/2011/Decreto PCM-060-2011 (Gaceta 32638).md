@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-060-2011"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 32638
 gaceta_fecha: "2011-10-07"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07)|La Gaceta 32638]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07) - Reforma Reglamento de Valores Gubernamentales +8|La Gaceta 32638]]"
 paginas: "A. 1 - 5"
 sumario: "PODER EJECUTIVOPCM-060-2011 Decreta: Reformar la SECCIÓN PRIMERA, del Capítulo IV, y los Artículos 44, 45 y 46 del Reglamento de Organización, Funcionamientoy Competencias del Poder Ejecutivo contenido en el Decreto Ejecutivo Número PCM-008-97, de fecha 2 de junio de 1997 y publicado el 7 de junio de 1997."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111007-32638/download"
@@ -21,7 +21,7 @@ huella: "ebe292e20e01807b"
 | Tipo de acto | Decreto |
 | Número | PCM-060-2011 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07)\|La Gaceta 32638]] del 2011-10-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32638 (2011-10-07) - Reforma Reglamento de Valores Gubernamentales +8\|La Gaceta 32638]] del 2011-10-07 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-060-2011 Decreta: Reformar la SECCIÓN PRIMERA, del Capítulo IV, y los Artículos 44, 45 y 46 del Reglamento de Organización, Funcionamientoy Competencias del Poder Ejecutivo contenido en el Decreto Ejecutivo Número PCM-008-97, de fecha 2 de junio de 1997 y publicado el 7 de junio de 1997. |
 

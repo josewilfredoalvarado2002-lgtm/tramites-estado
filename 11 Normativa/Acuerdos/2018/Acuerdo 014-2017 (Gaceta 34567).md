@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO 014-2017"
 emisor: "Secretaría de Seguridad"
 gaceta_numero: 34567
 gaceta_fecha: "2018-02-13"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34567 (2018-02-13)|La Gaceta 34567]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34567 (2018-02-13) - Ascensos en la Policía Nacional +5|La Gaceta 34567]]"
 paginas: "A. 25 - 36"
 sumario: "Acuerdos Ejecutivos 009-2017, 014-2017poder ejecutivoDecreto Ejecutivo número PCM-004-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180213-34567/download"
@@ -21,7 +21,7 @@ huella: "1d4add0be63f00f4"
 | Tipo de acto | Acuerdo |
 | Número | 014-2017 |
 | Emisor | Secretaría de Seguridad |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34567 (2018-02-13)\|La Gaceta 34567]] del 2018-02-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34567 (2018-02-13) - Ascensos en la Policía Nacional +5\|La Gaceta 34567]] del 2018-02-13 |
 | Páginas | A. 25 - 36 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos 009-2017, 014-2017poder ejecutivoDecreto Ejecutivo número PCM-004-2018 |
 

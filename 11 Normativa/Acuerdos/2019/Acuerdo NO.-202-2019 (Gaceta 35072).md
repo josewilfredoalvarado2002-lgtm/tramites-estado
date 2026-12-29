@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO DE DELEGACIÓN NO. 202-2019"
 emisor: "No consta en la fuente"
 gaceta_numero: 35072
 gaceta_fecha: "2019-10-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35072 (2019-10-14)|La Gaceta 35072]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35072 (2019-10-14) - Norma Técnica de Aguas Residuales, azúcar +2|La Gaceta 35072]]"
 paginas: "A. 7 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191014-35072/download"
@@ -21,7 +21,7 @@ huella: "0e85b04ad10a5a49"
 | Tipo de acto | Acuerdo |
 | Número | NO.-202-2019 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35072 (2019-10-14)\|La Gaceta 35072]] del 2019-10-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35072 (2019-10-14) - Norma Técnica de Aguas Residuales, azúcar +2\|La Gaceta 35072]] del 2019-10-14 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

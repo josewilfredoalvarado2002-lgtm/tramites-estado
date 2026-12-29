@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 123-2021"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35625
 gaceta_fecha: "2021-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35625 (2021-06-11)|La Gaceta 35625]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35625 (2021-06-11) - Derogación Acuerdo 023-2018 +3|La Gaceta 35625]]"
 paginas: "A. 23 - 24"
 sumario: "Acuerdo Ministerial No. 123-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210611-35625/download"
@@ -21,7 +21,7 @@ huella: "595929ad9be1488e"
 | Tipo de acto | Acuerdo |
 | Número | 123-2021 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35625 (2021-06-11)\|La Gaceta 35625]] del 2021-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35625 (2021-06-11) - Derogación Acuerdo 023-2018 +3\|La Gaceta 35625]] del 2021-06-11 |
 | Páginas | A. 23 - 24 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 123-2021 |
 

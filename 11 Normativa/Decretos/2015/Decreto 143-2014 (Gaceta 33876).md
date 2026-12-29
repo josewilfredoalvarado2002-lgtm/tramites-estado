@@ -6,7 +6,7 @@ titulo: "DECRETO No. 143-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33876
 gaceta_fecha: "2015-11-06"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06)|La Gaceta 33876]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06) - Clausura de la Comisión Nacional de Energía +6|La Gaceta 33876]]"
 paginas: "A. 1 - 15"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151106-33876/download"
@@ -21,7 +21,7 @@ huella: "680bce190fe4d7e6"
 | Tipo de acto | Decreto |
 | Número | 143-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06)\|La Gaceta 33876]] del 2015-11-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33876 (2015-11-06) - Clausura de la Comisión Nacional de Energía +6\|La Gaceta 33876]] del 2015-11-06 |
 | Páginas | A. 1 - 15 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

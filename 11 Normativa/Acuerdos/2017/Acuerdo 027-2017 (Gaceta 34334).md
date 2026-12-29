@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 027-2017"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 34334
 gaceta_fecha: "2017-05-10"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34334 (2017-05-10)|La Gaceta 34334]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34334 (2017-05-10) - Reglamento Notas de Crédito y Devoluciones +1|La Gaceta 34334]]"
 paginas: "A. 1 - 16"
 sumario: "Acuerdo No. 027-2017 Acuerdo Ejecutivo mimero 187-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170510-34334/download"
@@ -22,7 +22,7 @@ aviso_texto: "El PDF de estas páginas es una imagen. El texto se obtuvo con rec
 | Tipo de acto | Acuerdo |
 | Número | 027-2017 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34334 (2017-05-10)\|La Gaceta 34334]] del 2017-05-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34334 (2017-05-10) - Reglamento Notas de Crédito y Devoluciones +1\|La Gaceta 34334]] del 2017-05-10 |
 | Páginas | A. 1 - 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 027-2017 Acuerdo Ejecutivo mimero 187-2017 |
 

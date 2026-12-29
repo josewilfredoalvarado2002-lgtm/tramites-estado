@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-010-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33089
 gaceta_fecha: "2013-04-03"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33089 (2013-04-03)|La Gaceta 33089]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33089 (2013-04-03) - Reforma Decreto Ejecutivo PCM-39-2006|La Gaceta 33089]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130403-33089/download"
@@ -21,7 +21,7 @@ huella: "f7f527aec9be1ca7"
 | Tipo de acto | Decreto |
 | Número | PCM-010-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33089 (2013-04-03)\|La Gaceta 33089]] del 2013-04-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33089 (2013-04-03) - Reforma Decreto Ejecutivo PCM-39-2006\|La Gaceta 33089]] del 2013-04-03 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

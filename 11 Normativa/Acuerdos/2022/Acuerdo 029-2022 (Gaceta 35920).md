@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 029-2022"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 35920
 gaceta_fecha: "2022-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35920 (2022-05-11)|La Gaceta 35920]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35920 (2022-05-11) - Gastos de instalación, Oficina de Ginebra +3|La Gaceta 35920]]"
 paginas: "A. 2 - 6"
 sumario: "Acuerdo Ministerial No. 029-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220511-35920/download"
@@ -21,7 +21,7 @@ huella: "bfd26f367fc64db7"
 | Tipo de acto | Acuerdo |
 | Número | 029-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35920 (2022-05-11)\|La Gaceta 35920]] del 2022-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35920 (2022-05-11) - Gastos de instalación, Oficina de Ginebra +3\|La Gaceta 35920]] del 2022-05-11 |
 | Páginas | A. 2 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 029-2022 |
 

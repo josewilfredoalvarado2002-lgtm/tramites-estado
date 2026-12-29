@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Agencia de Regulación Sanitaria"
 gaceta_numero: 35874
 gaceta_fecha: "2022-03-16"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35874 (2022-03-16)|La Gaceta 35874]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35874 (2022-03-16) - Nombramiento de Comisionado de COPECO +11|La Gaceta 35874]]"
 paginas: "A. 7"
 sumario: "Certificaciones de los Acuerdos Nos. 041-2021, 042-2021, 043-2021, 001-2022, 002-2022, 005-2022,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220316-35874/download"
@@ -21,7 +21,7 @@ huella: "f7c06cdd4d92398d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Agencia de Regulación Sanitaria |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35874 (2022-03-16)\|La Gaceta 35874]] del 2022-03-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35874 (2022-03-16) - Nombramiento de Comisionado de COPECO +11\|La Gaceta 35874]] del 2022-03-16 |
 | Páginas | A. 7 |
 | Según el sumario de La Gaceta | Certificaciones de los Acuerdos Nos. 041-2021, 042-2021, 043-2021, 001-2022, 002-2022, 005-2022, |
 

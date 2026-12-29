@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CU-O-157-10-2017"
 emisor: "UNIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS (UNAH)"
 gaceta_numero: 34714
 gaceta_fecha: "2018-08-09"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34714 (2018-08-09)|La Gaceta 34714]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34714 (2018-08-09) - Reglamento de Posgrados de la UNAH +3|La Gaceta 34714]]"
 paginas: "A. 1 - 12"
 sumario: "Certificación del Acuerdo No.CU-O-157-10-2017.PODER EJECUTIVO: Decreto Ejecutivo No. 010-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Resolución 4-2018."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180809-34714/download"
@@ -21,7 +21,7 @@ huella: "0e18c02688a59cd5"
 | Tipo de acto | Acuerdo |
 | Número | CU-O-157-10-2017 |
 | Emisor | UNIVERSIDAD NACIONAL AUTÓNOMA DE HONDURAS (UNAH) |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34714 (2018-08-09)\|La Gaceta 34714]] del 2018-08-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34714 (2018-08-09) - Reglamento de Posgrados de la UNAH +3\|La Gaceta 34714]] del 2018-08-09 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Certificación del Acuerdo No.CU-O-157-10-2017.PODER EJECUTIVO: Decreto Ejecutivo No. 010-2018; SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN: Resolución 4-2018. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 111-2020"
 emisor: "DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF"
 gaceta_numero: 35152
 gaceta_fecha: "2020-01-18"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35152 (2020-01-18)|La Gaceta 35152]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35152 (2020-01-18) - Delegaciones (2)|La Gaceta 35152]]"
 paginas: "A. 2 - 4"
 sumario: "Acuerdos números 238-2019, 111-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200118-35152/download"
@@ -21,7 +21,7 @@ huella: "5d6d50bcba4b3a74"
 | Tipo de acto | Acuerdo |
 | Número | 111-2020 |
 | Emisor | DIRECCIÓN DE NIÑEZ, ADOLESCENCIA Y FAMILIA, DINAF |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35152 (2020-01-18)\|La Gaceta 35152]] del 2020-01-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35152 (2020-01-18) - Delegaciones (2)\|La Gaceta 35152]] del 2020-01-18 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | Acuerdos números 238-2019, 111-2020 |
 

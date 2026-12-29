@@ -6,7 +6,7 @@ titulo: "DECRETO No. 167-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34321
 gaceta_fecha: "2017-04-24"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34321 (2017-04-24)|La Gaceta 34321]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34321 (2017-04-24) - Reforma Decreto 70-2010, obras viales AMDC|La Gaceta 34321]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No. 167-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170424-34321/download"
@@ -21,7 +21,7 @@ huella: "020309a71b344bd1"
 | Tipo de acto | Decreto |
 | Número | 167-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34321 (2017-04-24)\|La Gaceta 34321]] del 2017-04-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34321 (2017-04-24) - Reforma Decreto 70-2010, obras viales AMDC\|La Gaceta 34321]] del 2017-04-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 167-2016 |
 

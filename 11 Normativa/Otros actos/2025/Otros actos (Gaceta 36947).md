@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos de DeclaratoriaDE-DCHA-001-202
 emisor: "INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE"
 gaceta_numero: 36947
 gaceta_fecha: "2025-09-20"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36947 (2025-09-20)|La Gaceta 36947]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36947 (2025-09-20) - Zona de Protección, El Liquidámbar|La Gaceta 36947]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdos de DeclaratoriaDE-DCHA-001-2025, DE-DCHA-003-2025DE-DCHA-004-2025, DE-DCHA-005-2025,DE-DCHA-006-2025, DE-DCHA-007-2025,DE-DCHA-008-2025, DE-DCHA-010-2025, DE-DCHA-011-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250920-36947/download"
@@ -21,7 +21,7 @@ huella: "480363e36d235607"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | INSTITUTO NACIONAL DE CONSERVACIÓN Y DESARROLLO FORESTAL, ÁREAS PROTEGIDAS Y VIDA SILVESTRE |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36947 (2025-09-20)\|La Gaceta 36947]] del 2025-09-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36947 (2025-09-20) - Zona de Protección, El Liquidámbar\|La Gaceta 36947]] del 2025-09-20 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdos de DeclaratoriaDE-DCHA-001-2025, DE-DCHA-003-2025DE-DCHA-004-2025, DE-DCHA-005-2025,DE-DCHA-006-2025, DE-DCHA-007-2025,DE-DCHA-008-2025, DE-DCHA-010-2025, DE-DCHA-011-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 185-2018"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34802
 gaceta_fecha: "2018-11-23"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34802 (2018-11-23)|La Gaceta 34802]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34802 (2018-11-23) - Reforma Decreto 19-2014, telecomunicaciones +6|La Gaceta 34802]]"
 paginas: "A. 18 - 21"
 sumario: "Acuerdo No. 185-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181123-347802/download"
@@ -21,7 +21,7 @@ huella: "a95861dea532157d"
 | Tipo de acto | Acuerdo |
 | Número | 185-2018 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34802 (2018-11-23)\|La Gaceta 34802]] del 2018-11-23 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34802 (2018-11-23) - Reforma Decreto 19-2014, telecomunicaciones +6\|La Gaceta 34802]] del 2018-11-23 |
 | Páginas | A. 18 - 21 |
 | Según el sumario de La Gaceta | Acuerdo No. 185-2018 |
 

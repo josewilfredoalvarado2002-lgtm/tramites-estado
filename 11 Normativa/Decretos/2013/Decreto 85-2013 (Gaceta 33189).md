@@ -6,7 +6,7 @@ titulo: "DECRETO No. 85-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33189
 gaceta_fecha: "2013-07-30"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33189 (2013-07-30)|La Gaceta 33189]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33189 (2013-07-30) - Contrato supervisión CA-3 a El Triunfo|La Gaceta 33189]]"
 paginas: "A. 1 - 8"
 sumario: "PODER LEGISLATIVO85-2013 Decreta: Aprobar en todas y cada una de sus partes LA MODIFICACIÓN No.2 DELCONTRATO DE SUPERVISIÓN DEL PROYECTO: CONSTRUCCIÓN Y PAVIMENTACIÓN DE LA CARRETERA CA-3 – EL TRIUNFO, EN EL DEPARTAMENTO DE CHOLUTECA"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130730-33189/download"
@@ -21,7 +21,7 @@ huella: "00bb3b17269c332b"
 | Tipo de acto | Decreto |
 | Número | 85-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33189 (2013-07-30)\|La Gaceta 33189]] del 2013-07-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33189 (2013-07-30) - Contrato supervisión CA-3 a El Triunfo\|La Gaceta 33189]] del 2013-07-30 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO85-2013 Decreta: Aprobar en todas y cada una de sus partes LA MODIFICACIÓN No.2 DELCONTRATO DE SUPERVISIÓN DEL PROYECTO: CONSTRUCCIÓN Y PAVIMENTACIÓN DE LA CARRETERA CA-3 – EL TRIUNFO, EN EL DEPARTAMENTO DE CHOLUTECA |
 

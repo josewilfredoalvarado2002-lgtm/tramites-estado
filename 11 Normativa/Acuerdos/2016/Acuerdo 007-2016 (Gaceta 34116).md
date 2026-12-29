@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 007-2016"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOSNATURALES, AMBIENTE Y MINASMI AMBIENTE"
 gaceta_numero: 34116
 gaceta_fecha: "2016-08-19"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34116 (2016-08-19)|La Gaceta 34116]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34116 (2016-08-19) - Reforma Reglamento Evaluación Ambiental +1|La Gaceta 34116]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo No. 007-2016; SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 153-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160819-34116/download"
@@ -21,7 +21,7 @@ huella: "75e2f29758dd59c7"
 | Tipo de acto | Acuerdo |
 | Número | 007-2016 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOSNATURALES, AMBIENTE Y MINASMI AMBIENTE |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34116 (2016-08-19)\|La Gaceta 34116]] del 2016-08-19 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34116 (2016-08-19) - Reforma Reglamento Evaluación Ambiental +1\|La Gaceta 34116]] del 2016-08-19 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 007-2016; SECRETARÍA DE DERECHOS HUMANOS,JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Resolución No. 153-2016 |
 

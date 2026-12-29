@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 205-2025"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 37002
 gaceta_fecha: "2025-11-25"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37002 (2025-11-25)|La Gaceta 37002]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 37002 (2025-11-25) - Atención de Adolescentes Infractores +1|La Gaceta 37002]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo S.D.N. No. 205-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251125-37002/download"
@@ -21,7 +21,7 @@ huella: "2dc1a7687dc9bbc9"
 | Tipo de acto | Acuerdo |
 | Número | 205-2025 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37002 (2025-11-25)\|La Gaceta 37002]] del 2025-11-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 37002 (2025-11-25) - Atención de Adolescentes Infractores +1\|La Gaceta 37002]] del 2025-11-25 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 205-2025 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO DGMM No 06-2016"
 emisor: "Dirección General de la Marina Mercante"
 gaceta_numero: 34000
 gaceta_fecha: "2016-04-05"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34000 (2016-04-05)|La Gaceta 34000]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34000 (2016-04-05) - Ley de Protección y Bienestar Animal +2|La Gaceta 34000]]"
 paginas: "A. 1 - 22"
 sumario: "Acuerdo DGMM No. 06-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160405-34000/download"
@@ -21,7 +21,7 @@ huella: "a323a3bd2211ac53"
 | Tipo de acto | Acuerdo |
 | Número | 06-2016 |
 | Emisor | Dirección General de la Marina Mercante |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34000 (2016-04-05)\|La Gaceta 34000]] del 2016-04-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34000 (2016-04-05) - Ley de Protección y Bienestar Animal +2\|La Gaceta 34000]] del 2016-04-05 |
 | Páginas | A. 1 - 22 |
 | Según el sumario de La Gaceta | Acuerdo DGMM No. 06-2016 |
 

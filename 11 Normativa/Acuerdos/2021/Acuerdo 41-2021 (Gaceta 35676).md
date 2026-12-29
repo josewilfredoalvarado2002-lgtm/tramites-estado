@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 41-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35676
 gaceta_fecha: "2021-08-03"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35676 (2021-08-03)|La Gaceta 35676]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35676 (2021-08-03) - Reforma Ley Electoral, artículo 165 +2|La Gaceta 35676]]"
 paginas: "A. 3 - 4"
 sumario: "Decreto No. 41-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210803-35676/download"
@@ -21,7 +21,7 @@ huella: "07a73d03b4822105"
 | Tipo de acto | Acuerdo |
 | Número | 41-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35676 (2021-08-03)\|La Gaceta 35676]] del 2021-08-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35676 (2021-08-03) - Reforma Ley Electoral, artículo 165 +2\|La Gaceta 35676]] del 2021-08-03 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Decreto No. 41-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SCGG-00378-2015"
 emisor: "Secretaría de Coordinación General de Gobierno"
 gaceta_numero: 33901
 gaceta_fecha: "2015-12-05"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33901 (2015-12-05)|La Gaceta 33901]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33901 (2015-12-05) - Organización de la Coordinación General +4|La Gaceta 33901]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo No. SCGG-00378-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151205-33901/download"
@@ -21,7 +21,7 @@ huella: "ed01857773d8ce10"
 | Tipo de acto | Acuerdo |
 | Número | SCGG-00378-2015 |
 | Emisor | Secretaría de Coordinación General de Gobierno |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33901 (2015-12-05)\|La Gaceta 33901]] del 2015-12-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33901 (2015-12-05) - Organización de la Coordinación General +4\|La Gaceta 33901]] del 2015-12-05 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo No. SCGG-00378-2015. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. IHTT-00003-2024"
 emisor: "Instituto Hondureño del Transporte Terrestre (IHTT)"
 gaceta_numero: 36536
 gaceta_fecha: "2024-05-17"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36536 (2024-05-17)|La Gaceta 36536]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36536 (2024-05-17) - Delegaciones (3)|La Gaceta 36536]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdos de Delegación Nos. IHTT-00002-2024, IHTT-00003-2024, IHTT-00004-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240517-36536/download"
@@ -21,7 +21,7 @@ huella: "8686620dc28a4de2"
 | Tipo de acto | Acuerdo |
 | Número | IHTT-00003-2024 |
 | Emisor | Instituto Hondureño del Transporte Terrestre (IHTT) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36536 (2024-05-17)\|La Gaceta 36536]] del 2024-05-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36536 (2024-05-17) - Delegaciones (3)\|La Gaceta 36536]] del 2024-05-17 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdos de Delegación Nos. IHTT-00002-2024, IHTT-00003-2024, IHTT-00004-2024 |
 

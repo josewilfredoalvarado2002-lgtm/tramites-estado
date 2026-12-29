@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 077-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34970
 gaceta_fecha: "2019-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34970 (2019-06-14)|La Gaceta 34970]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34970 (2019-06-14) - Compra de maíz y sorgo +8|La Gaceta 34970]]"
 paginas: "A. 11 - 13"
 sumario: "Acuerdos Nos. 077-2019, 080-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190614-34970/download"
@@ -21,7 +21,7 @@ huella: "6129c30ef296541b"
 | Tipo de acto | Acuerdo |
 | Número | 077-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34970 (2019-06-14)\|La Gaceta 34970]] del 2019-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34970 (2019-06-14) - Compra de maíz y sorgo +8\|La Gaceta 34970]] del 2019-06-14 |
 | Páginas | A. 11 - 13 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 077-2019, 080-2019 |
 

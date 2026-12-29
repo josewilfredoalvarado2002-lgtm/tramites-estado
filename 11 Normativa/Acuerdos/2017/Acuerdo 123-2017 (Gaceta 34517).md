@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 123-2017"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 34517
 gaceta_fecha: "2017-12-14"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34517 (2017-12-14)|La Gaceta 34517]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34517 (2017-12-14) - Resoluciones del COMIECO|La Gaceta 34517]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo Ministerial No. 123-2017; CONGRESO NACIONALFe de ErrataSECRETARÍA DE ESTADO EN ELDESPACHO DE SALUD: Acuerdo No. 011-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171214-34517/download"
@@ -21,7 +21,7 @@ huella: "6b2c7391e408e916"
 | Tipo de acto | Acuerdo |
 | Número | 123-2017 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34517 (2017-12-14)\|La Gaceta 34517]] del 2017-12-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34517 (2017-12-14) - Resoluciones del COMIECO\|La Gaceta 34517]] del 2017-12-14 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 123-2017; CONGRESO NACIONALFe de ErrataSECRETARÍA DE ESTADO EN ELDESPACHO DE SALUD: Acuerdo No. 011-2017. |
 

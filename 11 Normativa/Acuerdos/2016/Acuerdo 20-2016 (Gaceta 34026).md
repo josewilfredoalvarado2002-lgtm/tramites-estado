@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 20-2016"
 emisor: "SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 34026
 gaceta_fecha: "2016-05-06"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34026 (2016-05-06)|La Gaceta 34026]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34026 (2016-05-06) - Delegación en Subsecretario de Finanzas +2|La Gaceta 34026]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos. 19-2016, 20-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160506-34026/download"
@@ -21,7 +21,7 @@ huella: "97c4e339d9581d12"
 | Tipo de acto | Acuerdo |
 | Número | 20-2016 |
 | Emisor | SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34026 (2016-05-06)\|La Gaceta 34026]] del 2016-05-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34026 (2016-05-06) - Delegación en Subsecretario de Finanzas +2\|La Gaceta 34026]] del 2016-05-06 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 19-2016, 20-2016 |
 

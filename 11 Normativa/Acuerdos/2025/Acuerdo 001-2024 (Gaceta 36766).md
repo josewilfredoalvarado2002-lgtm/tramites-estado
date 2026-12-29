@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 001-2024"
 emisor: "Municipalidad de Danlí"
 gaceta_numero: 36766
 gaceta_fecha: "2025-02-14"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36766 (2025-02-14)|La Gaceta 36766]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36766 (2025-02-14) - Unidad Municipal Aguas de Trinidad +2|La Gaceta 36766]]"
 paginas: "A. 8 - 16"
 sumario: "Acuerdos Nos. 001-2024, 006-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20250214-36766/download"
@@ -21,7 +21,7 @@ huella: "c14a028ef7d052c1"
 | Tipo de acto | Acuerdo |
 | Número | 001-2024 |
 | Emisor | Municipalidad de Danlí |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36766 (2025-02-14)\|La Gaceta 36766]] del 2025-02-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36766 (2025-02-14) - Unidad Municipal Aguas de Trinidad +2\|La Gaceta 36766]] del 2025-02-14 |
 | Páginas | A. 8 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 001-2024, 006-2024 |
 

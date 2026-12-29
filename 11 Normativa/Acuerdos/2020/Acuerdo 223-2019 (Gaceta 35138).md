@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 223-2019"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 35138
 gaceta_fecha: "2020-01-02"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35138 (2020-01-02)|La Gaceta 35138]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35138 (2020-01-02) - Reforma Reglamento del Mercado de Divisas +1|La Gaceta 35138]]"
 paginas: "A. 1 - 28"
 sumario: "Acuerdo No. 223-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200102-35138/download"
@@ -21,7 +21,7 @@ huella: "f51ab01d5faba3f9"
 | Tipo de acto | Acuerdo |
 | Número | 223-2019 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35138 (2020-01-02)\|La Gaceta 35138]] del 2020-01-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35138 (2020-01-02) - Reforma Reglamento del Mercado de Divisas +1\|La Gaceta 35138]] del 2020-01-02 |
 | Páginas | A. 1 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. 223-2019 |
 

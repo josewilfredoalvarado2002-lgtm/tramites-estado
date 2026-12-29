@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 610-2012"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32860
 gaceta_fecha: "2012-06-30"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32860 (2012-06-30)|La Gaceta 32860]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32860 (2012-06-30) - Delegaciones (2)|La Gaceta 32860]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo Número 610-2012"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120630-32860/download"
@@ -21,7 +21,7 @@ huella: "86dcfb87b37d4f4f"
 | Tipo de acto | Acuerdo |
 | Número | 610-2012 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32860 (2012-06-30)\|La Gaceta 32860]] del 2012-06-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32860 (2012-06-30) - Delegaciones (2)\|La Gaceta 32860]] del 2012-06-30 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Número 610-2012 |
 

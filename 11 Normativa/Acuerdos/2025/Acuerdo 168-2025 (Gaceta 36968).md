@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 168-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36968
 gaceta_fecha: "2025-10-15"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36968 (2025-10-15)|La Gaceta 36968]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36968 (2025-10-15) - Exoneración a la Municipalidad de Danlí +1|La Gaceta 36968]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo Número 168-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251015-36968/download"
@@ -21,7 +21,7 @@ huella: "3fea441135cdbff5"
 | Tipo de acto | Acuerdo |
 | Número | 168-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36968 (2025-10-15)\|La Gaceta 36968]] del 2025-10-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36968 (2025-10-15) - Exoneración a la Municipalidad de Danlí +1\|La Gaceta 36968]] del 2025-10-15 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 168-2025 |
 

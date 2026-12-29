@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 086-2024"
 emisor: "Secretaría de Estado en el Despacho de Desarrollo Económico"
 gaceta_numero: 36575
 gaceta_fecha: "2024-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36575 (2024-07-01)|La Gaceta 36575]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36575 (2024-07-01) - Resolución de integración centroamericana +2|La Gaceta 36575]]"
 paginas: "A. 4 - 6"
 sumario: "Acuerdos Ministeriales Nos. 085-2024, 086-2024, 087-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240701-36575/download"
@@ -21,7 +21,7 @@ huella: "041ebba55e68cf3d"
 | Tipo de acto | Acuerdo |
 | Número | 086-2024 |
 | Emisor | Secretaría de Estado en el Despacho de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36575 (2024-07-01)\|La Gaceta 36575]] del 2024-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36575 (2024-07-01) - Resolución de integración centroamericana +2\|La Gaceta 36575]] del 2024-07-01 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 085-2024, 086-2024, 087-2024 |
 

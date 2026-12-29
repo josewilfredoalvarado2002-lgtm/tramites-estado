@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 08/2021.- Sesión No. 3909 del 1 de julio"
 emisor: "Banco Central de Honduras"
 gaceta_numero: 35654
 gaceta_fecha: "2021-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35654 (2021-07-12)|La Gaceta 35654]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35654 (2021-07-12) - Reforma Reglamento Compensación Electrónica +4|La Gaceta 35654]]"
 paginas: "A. 1 - 20"
 sumario: "Acuerdo No. 08/2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210712-35654/download"
@@ -21,7 +21,7 @@ huella: "bc1ca8a382e2e105"
 | Tipo de acto | Acuerdo |
 | Número | 08/2021 |
 | Emisor | Banco Central de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35654 (2021-07-12)\|La Gaceta 35654]] del 2021-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35654 (2021-07-12) - Reforma Reglamento Compensación Electrónica +4\|La Gaceta 35654]] del 2021-07-12 |
 | Páginas | A. 1 - 20 |
 | Según el sumario de La Gaceta | Acuerdo No. 08/2021 |
 

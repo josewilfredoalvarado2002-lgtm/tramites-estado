@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 003-B-2019"
 emisor: "Presidencia de la República"
 gaceta_numero: 34884
 gaceta_fecha: "2019-03-01"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34884 (2019-03-01)|La Gaceta 34884]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34884 (2019-03-01) - Reglamento Especial de Tarifas Mínimas +5|La Gaceta 34884]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Ejecutivos números 011-A-2019, 003-A-2019 y 003-B-2019."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190301-34884/download"
@@ -21,7 +21,7 @@ huella: "ecf613583b3e4bc6"
 | Tipo de acto | Acuerdo |
 | Número | 003-B-2019 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34884 (2019-03-01)\|La Gaceta 34884]] del 2019-03-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34884 (2019-03-01) - Reglamento Especial de Tarifas Mínimas +5\|La Gaceta 34884]] del 2019-03-01 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos números 011-A-2019, 003-A-2019 y 003-B-2019. |
 

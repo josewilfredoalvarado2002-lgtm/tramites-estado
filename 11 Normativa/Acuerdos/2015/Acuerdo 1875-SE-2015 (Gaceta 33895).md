@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1875-SE-2015"
 emisor: "Secretaría de Educación"
 gaceta_numero: 33895
 gaceta_fecha: "2015-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33895 (2015-11-28)|La Gaceta 33895]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33895 (2015-11-28) - Movimientos de personal en Bomberos +12|La Gaceta 33895]]"
 paginas: "A. 12 - 16"
 sumario: "Acuerdos Nos.: 1641-SE-2015 y 1875-SE-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20151128-33895/download"
@@ -21,7 +21,7 @@ huella: "a956c5119e15a458"
 | Tipo de acto | Acuerdo |
 | Número | 1875-SE-2015 |
 | Emisor | Secretaría de Educación |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33895 (2015-11-28)\|La Gaceta 33895]] del 2015-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33895 (2015-11-28) - Movimientos de personal en Bomberos +12\|La Gaceta 33895]] del 2015-11-28 |
 | Páginas | A. 12 - 16 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 1641-SE-2015 y 1875-SE-2015. |
 

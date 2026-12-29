@@ -6,7 +6,7 @@ titulo: "DECRETO No. 154-2015"
 emisor: "Poder Legislativo"
 gaceta_numero: 33947
 gaceta_fecha: "2016-01-30"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33947 (2016-01-30)|La Gaceta 33947]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 33947 (2016-01-30) - Préstamo de L500 millones +12|La Gaceta 33947]]"
 paginas: "A. 9 - 12"
 sumario: "Decreto No. 154-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160130-33947/download"
@@ -21,7 +21,7 @@ huella: "0c4bd8b3352aed10"
 | Tipo de acto | Decreto |
 | Número | 154-2015 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33947 (2016-01-30)\|La Gaceta 33947]] del 2016-01-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 33947 (2016-01-30) - Préstamo de L500 millones +12\|La Gaceta 33947]] del 2016-01-30 |
 | Páginas | A. 9 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 154-2015 |
 

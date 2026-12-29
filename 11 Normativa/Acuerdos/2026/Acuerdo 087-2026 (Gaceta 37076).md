@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 087-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37076
 gaceta_fecha: "2026-02-21"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37076 (2026-02-21)|La Gaceta 37076]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37076 (2026-02-21) - Nombramientos y cancelaciones (19)|La Gaceta 37076]]"
 paginas: "A. 2 - 3"
 sumario: "Acuerdos Ejecutivos Nos. 086-2026, 087-2026, 088-2026, 089-2026, 090-2026, 097-2026, 098-2026, 099-2026, 100-2026, 103-2026, 104-2026, 105-2026, 106-2026, 122-2026, 123-2026, 124-2026, 126-2026, 127-2026, 128-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260221-37076/download"
@@ -21,7 +21,7 @@ huella: "cf6eb77fa2a735e3"
 | Tipo de acto | Acuerdo |
 | Número | 087-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37076 (2026-02-21)\|La Gaceta 37076]] del 2026-02-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37076 (2026-02-21) - Nombramientos y cancelaciones (19)\|La Gaceta 37076]] del 2026-02-21 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos. 086-2026, 087-2026, 088-2026, 089-2026, 090-2026, 097-2026, 098-2026, 099-2026, 100-2026, 103-2026, 104-2026, 105-2026, 106-2026, 122-2026, 123-2026, 124-2026, 126-2026, 127-2026, 128-2026 |
 

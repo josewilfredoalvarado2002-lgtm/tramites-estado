@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 781-2021"
 emisor: "Secretaría de Recursos Naturales y Ambiente"
 gaceta_numero: 35659
 gaceta_fecha: "2021-07-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35659 (2021-07-17)|La Gaceta 35659]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35659 (2021-07-17) - Aduana Terrestre Pichigual +3|La Gaceta 35659]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos. 781-2021, 0783-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210717-35659/download"
@@ -21,7 +21,7 @@ huella: "14c4a6c1e5446527"
 | Tipo de acto | Acuerdo |
 | Número | 781-2021 |
 | Emisor | Secretaría de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35659 (2021-07-17)\|La Gaceta 35659]] del 2021-07-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35659 (2021-07-17) - Aduana Terrestre Pichigual +3\|La Gaceta 35659]] del 2021-07-17 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 781-2021, 0783-2021 |
 

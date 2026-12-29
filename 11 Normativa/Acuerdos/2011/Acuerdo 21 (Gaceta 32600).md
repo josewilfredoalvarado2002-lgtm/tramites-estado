@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 21"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32600
 gaceta_fecha: "2011-08-22"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32600 (2011-08-22)|La Gaceta 32600]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32600 (2011-08-22) - Dispensas de edictos matrimoniales (6)|La Gaceta 32600]]"
 paginas: "A. 1"
 sumario: "Acuerdos Nos.: 21, 22, 24, 26,27 y 28."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110822-32600/download"
@@ -21,7 +21,7 @@ huella: "55eb770afc784ec5"
 | Tipo de acto | Acuerdo |
 | Número | 21 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32600 (2011-08-22)\|La Gaceta 32600]] del 2011-08-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32600 (2011-08-22) - Dispensas de edictos matrimoniales (6)\|La Gaceta 32600]] del 2011-08-22 |
 | Páginas | A. 1 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 21, 22, 24, 26,27 y 28. |
 

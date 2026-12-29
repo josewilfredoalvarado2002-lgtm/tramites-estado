@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 067-2019"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35020
 gaceta_fecha: "2019-08-12"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35020 (2019-08-12)|La Gaceta 35020]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35020 (2019-08-12) - Resolución de la Unión Aduanera 66-2019 +1|La Gaceta 35020]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdos Ministeriales Nos. 067-2019 y 068-2019."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190812-35020/download"
@@ -21,7 +21,7 @@ huella: "7f8638daca2b9490"
 | Tipo de acto | Acuerdo |
 | Número | 067-2019 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35020 (2019-08-12)\|La Gaceta 35020]] del 2019-08-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35020 (2019-08-12) - Resolución de la Unión Aduanera 66-2019 +1\|La Gaceta 35020]] del 2019-08-12 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 067-2019 y 068-2019. |
 

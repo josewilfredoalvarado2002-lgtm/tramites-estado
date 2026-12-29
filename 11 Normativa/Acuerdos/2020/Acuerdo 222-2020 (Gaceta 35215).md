@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 222-2020"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 35215
 gaceta_fecha: "2020-04-01"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35215 (2020-04-01)|La Gaceta 35215]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35215 (2020-04-01) - Instructivo tributario Decreto 119-2016 +1|La Gaceta 35215]]"
 paginas: "A. 1 - 71"
 sumario: "Acuerdos Nos. 222-2020, 231-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200401-35215/download"
@@ -21,7 +21,7 @@ huella: "bfa24130a4358b7f"
 | Tipo de acto | Acuerdo |
 | Número | 222-2020 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35215 (2020-04-01)\|La Gaceta 35215]] del 2020-04-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35215 (2020-04-01) - Instructivo tributario Decreto 119-2016 +1\|La Gaceta 35215]] del 2020-04-01 |
 | Páginas | A. 1 - 71 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 222-2020, 231-2020 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 232-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33264
 gaceta_fecha: "2013-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33264 (2013-10-29)|La Gaceta 33264]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33264 (2013-10-29) - Reglamento Depositaria de Valores del BCH +2|La Gaceta 33264]]"
 paginas: "A. 1 - 19"
 sumario: "PODER LEGISLATIVO232-2013 Decreta: Aprobar en todas y cada una de las partes el Convenio de Facilidad de Crédito para la Exportación No. 233.136 suscrito el 5 de septiembre de 2013, entre el UniCredit Bank Austria AG, en su condición de Prestamista y el Gobierno de la República de Honduras en su Condición de Prestatario del financiamiento de hasta un monto de Seis Millones Cuatrocientos Noventa Mil Cuatrocientos Dieciséis Euros (EUR6,490,416.00), fondos destinadosa financiar la ejecución del Proyecto “Producción Bajo Riego de Cultivos de Alto Valor en los Valles de Comayagua y Guayape”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131029-33264/download"
@@ -21,7 +21,7 @@ huella: "3a067cd17307ce85"
 | Tipo de acto | Decreto |
 | Número | 232-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33264 (2013-10-29)\|La Gaceta 33264]] del 2013-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33264 (2013-10-29) - Reglamento Depositaria de Valores del BCH +2\|La Gaceta 33264]] del 2013-10-29 |
 | Páginas | A. 1 - 19 |
 | Según el sumario de La Gaceta | PODER LEGISLATIVO232-2013 Decreta: Aprobar en todas y cada una de las partes el Convenio de Facilidad de Crédito para la Exportación No. 233.136 suscrito el 5 de septiembre de 2013, entre el UniCredit Bank Austria AG, en su condición de Prestamista y el Gobierno de la República de Honduras en su Condición de Prestatario del financiamiento de hasta un monto de Seis Millones Cuatrocientos Noventa Mil Cuatrocientos Dieciséis Euros (EUR6,490,416.00), fondos destinadosa financiar la ejecución del Proyecto “Producción Bajo Riego de Cultivos de Alto Valor en los Valles de Comayagua y Guayape”. |
 

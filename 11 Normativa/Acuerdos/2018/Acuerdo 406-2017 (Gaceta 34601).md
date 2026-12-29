@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 406-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34601
 gaceta_fecha: "2018-03-24"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34601 (2018-03-24)|La Gaceta 34601]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34601 (2018-03-24) - Contrato en estanques de cosecha de agua|La Gaceta 34601]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo No. 406-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180324-34601/download"
@@ -21,7 +21,7 @@ huella: "6ac2350ee2e4b6b2"
 | Tipo de acto | Acuerdo |
 | Número | 406-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34601 (2018-03-24)\|La Gaceta 34601]] del 2018-03-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34601 (2018-03-24) - Contrato en estanques de cosecha de agua\|La Gaceta 34601]] del 2018-03-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 406-2017 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Estado de Desarrollo Económico"
 gaceta_numero: 33449
 gaceta_fecha: "2014-06-10"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33449 (2014-06-10)|La Gaceta 33449]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33449 (2014-06-10) - Terminación de relación de distribución|La Gaceta 33449]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140610-33449/download"
@@ -21,7 +21,7 @@ huella: "348a208199515d23"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Estado de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33449 (2014-06-10)\|La Gaceta 33449]] del 2014-06-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33449 (2014-06-10) - Terminación de relación de distribución\|La Gaceta 33449]] del 2014-06-10 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

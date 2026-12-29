@@ -6,7 +6,7 @@ titulo: "DECRETO No. 1-2024"
 emisor: "Poder Legislativo"
 gaceta_numero: 36450
 gaceta_fecha: "2024-02-02"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36450 (2024-02-02)|La Gaceta 36450]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36450 (2024-02-02) - Instalación de la Tercera Legislatura +1|La Gaceta 36450]]"
 paginas: "A. 4 - 12"
 sumario: "Decreto No. 1-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240202-36450/download"
@@ -21,7 +21,7 @@ huella: "b51c790e1f33ee8b"
 | Tipo de acto | Decreto |
 | Número | 1-2024 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36450 (2024-02-02)\|La Gaceta 36450]] del 2024-02-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36450 (2024-02-02) - Instalación de la Tercera Legislatura +1\|La Gaceta 36450]] del 2024-02-02 |
 | Páginas | A. 4 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 1-2024 |
 

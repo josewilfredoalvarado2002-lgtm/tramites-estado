@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33277
 gaceta_fecha: "2013-11-13"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33277 (2013-11-13)|La Gaceta 33277]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33277 (2013-11-13) - Personalidad Ministerio Vencedores por la Fe|La Gaceta 33277]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131113-33277/download"
@@ -21,7 +21,7 @@ huella: "547cc84573ace36d"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33277 (2013-11-13)\|La Gaceta 33277]] del 2013-11-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33277 (2013-11-13) - Personalidad Ministerio Vencedores por la Fe\|La Gaceta 33277]] del 2013-11-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

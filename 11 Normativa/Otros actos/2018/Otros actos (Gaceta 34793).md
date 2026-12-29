@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo 01088"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34793
 gaceta_fecha: "2018-11-13"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34793 (2018-11-13)|La Gaceta 34793]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34793 (2018-11-13) - Unidad de Género de INSEP|La Gaceta 34793]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo 01088"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181113-34793/download"
@@ -21,7 +21,7 @@ huella: "972f4cd27b2bcc89"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34793 (2018-11-13)\|La Gaceta 34793]] del 2018-11-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34793 (2018-11-13) - Unidad de Género de INSEP\|La Gaceta 34793]] del 2018-11-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo 01088 |
 

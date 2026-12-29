@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-195-2023"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36382
 gaceta_fecha: "2023-11-13"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36382 (2023-11-13)|La Gaceta 36382]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36382 (2023-11-13) - Traslado presupuestario al SANAA +3|La Gaceta 36382]]"
 paginas: "A. 14 - 17"
 sumario: "Acuerdo No. SAG-195-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231113-36382/download"
@@ -21,7 +21,7 @@ huella: "ddb416570f4461fe"
 | Tipo de acto | Acuerdo |
 | Número | SAG-195-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36382 (2023-11-13)\|La Gaceta 36382]] del 2023-11-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36382 (2023-11-13) - Traslado presupuestario al SANAA +3\|La Gaceta 36382]] del 2023-11-13 |
 | Páginas | A. 14 - 17 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-195-2023 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 225-2010"
 emisor: "Poder Legislativo"
 gaceta_numero: 32451
 gaceta_fecha: "2011-02-24"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32451 (2011-02-24)|La Gaceta 32451]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32451 (2011-02-24) - Contrato supervisión Comayagua-El Volcán +1|La Gaceta 32451]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto No.: 225-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110224-32451/download"
@@ -21,7 +21,7 @@ huella: "e94c8e1b9f6a641b"
 | Tipo de acto | Decreto |
 | Número | 225-2010 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32451 (2011-02-24)\|La Gaceta 32451]] del 2011-02-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32451 (2011-02-24) - Contrato supervisión Comayagua-El Volcán +1\|La Gaceta 32451]] del 2011-02-24 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto No.: 225-2010. |
 

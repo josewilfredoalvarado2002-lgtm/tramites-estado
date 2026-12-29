@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 01417"
 emisor: "No consta en la fuente"
 gaceta_numero: 32693
 gaceta_fecha: "2011-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32693 (2011-12-13)|La Gaceta 32693]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32693 (2011-12-13) - Tarifas mínimas de transporte de carga +1|La Gaceta 32693]]"
 paginas: "A. 1 - 3"
 sumario: "153-2011 SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA: Acuerdo No. 01417."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111213-32693/download"
@@ -21,7 +21,7 @@ huella: "38bf4454f6389975"
 | Tipo de acto | Acuerdo |
 | Número | 01417 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32693 (2011-12-13)\|La Gaceta 32693]] del 2011-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32693 (2011-12-13) - Tarifas mínimas de transporte de carga +1\|La Gaceta 32693]] del 2011-12-13 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | 153-2011 SECRETARÍA DE ESTADO EN EL DESPACHO DE OBRAS PÚBLICAS, TRANSPORTE Y VIVIENDA: Acuerdo No. 01417. |
 

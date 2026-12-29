@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-027-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34299
 gaceta_fecha: "2017-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34299 (2017-03-25)|La Gaceta 34299]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34299 (2017-03-25) - Pruebas de confianza y polígrafo +2|La Gaceta 34299]]"
 paginas: "A. 8 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170325-34299/download"
@@ -21,7 +21,7 @@ huella: "6e0870cf9861742a"
 | Tipo de acto | Decreto |
 | Número | PCM-027-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34299 (2017-03-25)\|La Gaceta 34299]] del 2017-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34299 (2017-03-25) - Pruebas de confianza y polígrafo +2\|La Gaceta 34299]] del 2017-03-25 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

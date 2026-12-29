@@ -6,7 +6,7 @@ titulo: "ACUERDO DE DELEGACIÓN No. IHTT-00009-2024"
 emisor: "Instituto Hondureño del Transporte Terrestre IHTT"
 gaceta_numero: 36689
 gaceta_fecha: "2024-11-14"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36689 (2024-11-14)|La Gaceta 36689]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36689 (2024-11-14) - Delegaciones (5)|La Gaceta 36689]]"
 paginas: "A. 3 - 5"
 sumario: "Acuerdos de Delegación Nos.IHTT-00008-2024, IHTT-00009-2024,IHTT-00010-2024, IHTT-00011-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20241114-36689/download"
@@ -21,7 +21,7 @@ huella: "0f59e91b743170ca"
 | Tipo de acto | Acuerdo |
 | Número | IHTT-00009-2024 |
 | Emisor | Instituto Hondureño del Transporte Terrestre IHTT |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36689 (2024-11-14)\|La Gaceta 36689]] del 2024-11-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36689 (2024-11-14) - Delegaciones (5)\|La Gaceta 36689]] del 2024-11-14 |
 | Páginas | A. 3 - 5 |
 | Según el sumario de La Gaceta | Acuerdos de Delegación Nos.IHTT-00008-2024, IHTT-00009-2024,IHTT-00010-2024, IHTT-00011-2024 |
 

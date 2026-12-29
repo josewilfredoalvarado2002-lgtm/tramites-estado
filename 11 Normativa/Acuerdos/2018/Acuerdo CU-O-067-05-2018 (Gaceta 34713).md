@@ -6,7 +6,7 @@ titulo: "ACUERDO No. CU-O-067-05-2018"
 emisor: "No consta en la fuente"
 gaceta_numero: 34713
 gaceta_fecha: "2018-08-08"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34713 (2018-08-08)|La Gaceta 34713]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34713 (2018-08-08) - Reforma Reglamento de Admisión de la UNAH +3|La Gaceta 34713]]"
 paginas: "A. 3 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180808-34713/download"
@@ -21,7 +21,7 @@ huella: "5081db5f47ad0a04"
 | Tipo de acto | Acuerdo |
 | Número | CU-O-067-05-2018 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34713 (2018-08-08)\|La Gaceta 34713]] del 2018-08-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34713 (2018-08-08) - Reforma Reglamento de Admisión de la UNAH +3\|La Gaceta 34713]] del 2018-08-08 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

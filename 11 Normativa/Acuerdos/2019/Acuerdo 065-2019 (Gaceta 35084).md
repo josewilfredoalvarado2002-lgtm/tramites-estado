@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO SDN No. 065-2019"
 emisor: "Secretaría de Defensa Nacional"
 gaceta_numero: 35084
 gaceta_fecha: "2019-10-29"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35084 (2019-10-29)|La Gaceta 35084]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35084 (2019-10-29) - Reglamento de Tarifas Mínimas de Carga +2|La Gaceta 35084]]"
 paginas: "A. 11"
 sumario: "Acuerdo Ejecutivo SDN No. 065-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191029-35084/download"
@@ -21,7 +21,7 @@ huella: "c52cd3bbdcb5d81f"
 | Tipo de acto | Acuerdo |
 | Número | 065-2019 |
 | Emisor | Secretaría de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35084 (2019-10-29)\|La Gaceta 35084]] del 2019-10-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35084 (2019-10-29) - Reglamento de Tarifas Mínimas de Carga +2\|La Gaceta 35084]] del 2019-10-29 |
 | Páginas | A. 11 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo SDN No. 065-2019 |
 

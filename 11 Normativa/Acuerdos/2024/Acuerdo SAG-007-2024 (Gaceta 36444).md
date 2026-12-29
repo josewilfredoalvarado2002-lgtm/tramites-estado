@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-007-2024"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 36444
 gaceta_fecha: "2024-01-26"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36444 (2024-01-26)|La Gaceta 36444]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36444 (2024-01-26) - Ascensos en la Policía Nacional +7|La Gaceta 36444]]"
 paginas: "A. 21 - 28"
 sumario: "Acuerdo No. SAG-007-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240126-36444/download"
@@ -21,7 +21,7 @@ huella: "69b0f77a09a69a2d"
 | Tipo de acto | Acuerdo |
 | Número | SAG-007-2024 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36444 (2024-01-26)\|La Gaceta 36444]] del 2024-01-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36444 (2024-01-26) - Ascensos en la Policía Nacional +7\|La Gaceta 36444]] del 2024-01-26 |
 | Páginas | A. 21 - 28 |
 | Según el sumario de La Gaceta | Acuerdo No. SAG-007-2024 |
 

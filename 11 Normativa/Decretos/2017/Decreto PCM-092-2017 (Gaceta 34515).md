@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-092-2017"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 34515
 gaceta_fecha: "2017-12-12"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34515 (2017-12-12)|La Gaceta 34515]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34515 (2017-12-12) - Prórroga de obligaciones tributarias +2|La Gaceta 34515]]"
 paginas: "A. 6 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171212-34515/download"
@@ -21,7 +21,7 @@ huella: "446b046c7acf08b9"
 | Tipo de acto | Decreto |
 | Número | PCM-092-2017 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34515 (2017-12-12)\|La Gaceta 34515]] del 2017-12-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34515 (2017-12-12) - Prórroga de obligaciones tributarias +2\|La Gaceta 34515]] del 2017-12-12 |
 | Páginas | A. 6 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

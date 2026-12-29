@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN 2339-2021"
 emisor: "Consejo Nacional Electoral"
 gaceta_numero: 35786
 gaceta_fecha: "2021-12-01"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35786 (2021-12-01)|La Gaceta 35786]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35786 (2021-12-01) - Reglamento de Reclamos Electorales +1|La Gaceta 35786]]"
 paginas: "A. 11 - 20"
 sumario: "Certificación 2339-2021-Acuerdo No. 19-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211201-35786/download"
@@ -21,7 +21,7 @@ huella: "40cb44823939a307"
 | Tipo de acto | Certificación |
 | Número | 2339-2021 |
 | Emisor | Consejo Nacional Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35786 (2021-12-01)\|La Gaceta 35786]] del 2021-12-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35786 (2021-12-01) - Reglamento de Reclamos Electorales +1\|La Gaceta 35786]] del 2021-12-01 |
 | Páginas | A. 11 - 20 |
 | Según el sumario de La Gaceta | Certificación 2339-2021-Acuerdo No. 19-2021 |
 

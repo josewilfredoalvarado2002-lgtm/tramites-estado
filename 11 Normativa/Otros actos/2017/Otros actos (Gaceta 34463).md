@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Ministeriales 0434-2017 y 0467
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 34463
 gaceta_fecha: "2017-10-10"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34463 (2017-10-10)|La Gaceta 34463]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34463 (2017-10-10) - Operador del Sistema Eléctrico Nacional|La Gaceta 34463]]"
 paginas: "A. 1 - 104"
 sumario: "Acuerdos Ministeriales 0434-2017 y 0467-2017.; Decretos Nos. 18-2017 y 69-2017; Acuerdo Número-027-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171010-34463/download"
@@ -21,7 +21,7 @@ huella: "a143e0bee83f44aa"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34463 (2017-10-10)\|La Gaceta 34463]] del 2017-10-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34463 (2017-10-10) - Operador del Sistema Eléctrico Nacional\|La Gaceta 34463]] del 2017-10-10 |
 | Páginas | A. 1 - 104 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales 0434-2017 y 0467-2017.; Decretos Nos. 18-2017 y 69-2017; Acuerdo Número-027-2017 |
 

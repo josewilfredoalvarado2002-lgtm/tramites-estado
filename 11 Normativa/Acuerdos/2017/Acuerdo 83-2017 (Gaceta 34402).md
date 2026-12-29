@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 83-2017"
 emisor: "INSTITUTO HONDUREÑO DE TURISMO"
 gaceta_numero: 34402
 gaceta_fecha: "2017-07-28"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34402 (2017-07-28)|La Gaceta 34402]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34402 (2017-07-28) - Delegación en Subdirectora de Turismo +5|La Gaceta 34402]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 047-2017; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos. 51-2016, 81-2016, 91-2016, 81-2017, 83-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170728-34402/download"
@@ -21,7 +21,7 @@ huella: "377d4ce9f85d5f48"
 | Tipo de acto | Acuerdo |
 | Número | 83-2017 |
 | Emisor | INSTITUTO HONDUREÑO DE TURISMO |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34402 (2017-07-28)\|La Gaceta 34402]] del 2017-07-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34402 (2017-07-28) - Delegación en Subdirectora de Turismo +5\|La Gaceta 34402]] del 2017-07-28 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 047-2017; SECRETARÍA DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Acuerdos Nos. 51-2016, 81-2016, 91-2016, 81-2017, 83-2017 |
 

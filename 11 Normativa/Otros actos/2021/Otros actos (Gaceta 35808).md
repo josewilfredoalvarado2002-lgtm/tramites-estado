@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Certificación 2678-221Declaratoria de 
 emisor: "CNE CONSEJO NACIONAL ELECTORAL"
 gaceta_numero: 35808
 gaceta_fecha: "2021-12-28"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35808 (2021-12-28)|La Gaceta 35808]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35808 (2021-12-28) - Declaratoria de Elecciones Generales 2021|La Gaceta 35808]]"
 paginas: "A. 1 - 132"
 sumario: "Certificación 2678-221Declaratoria de Elecciones Generales 2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211228-35808/download"
@@ -21,7 +21,7 @@ huella: "45beaea5907a12f1"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | CNE CONSEJO NACIONAL ELECTORAL |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35808 (2021-12-28)\|La Gaceta 35808]] del 2021-12-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35808 (2021-12-28) - Declaratoria de Elecciones Generales 2021\|La Gaceta 35808]] del 2021-12-28 |
 | Páginas | A. 1 - 132 |
 | Según el sumario de La Gaceta | Certificación 2678-221Declaratoria de Elecciones Generales 2021 |
 

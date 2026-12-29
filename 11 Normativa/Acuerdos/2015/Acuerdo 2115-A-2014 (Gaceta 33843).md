@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 2115-A-2014"
 emisor: "EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN"
 gaceta_numero: 33843
 gaceta_fecha: "2015-09-25"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33843 (2015-09-25)|La Gaceta 33843]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33843 (2015-09-25) - Traslados y reintegros de personal +6|La Gaceta 33843]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: 422-2014, 1943-G-2014, 1943-F-2014, 1943-H-2014, 2115-A-2014, 2117-2014 y 422-E-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150925-33843/download"
@@ -21,7 +21,7 @@ huella: "e87dd328d2bb5bbe"
 | Tipo de acto | Acuerdo |
 | Número | 2115-A-2014 |
 | Emisor | EL SECRETARIO DE ESTADO EN LOS DESPACHOS DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33843 (2015-09-25)\|La Gaceta 33843]] del 2015-09-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33843 (2015-09-25) - Traslados y reintegros de personal +6\|La Gaceta 33843]] del 2015-09-25 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 422-2014, 1943-G-2014, 1943-F-2014, 1943-H-2014, 2115-A-2014, 2117-2014 y 422-E-2014. |
 

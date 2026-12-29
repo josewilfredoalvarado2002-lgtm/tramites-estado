@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 149-2020"
 emisor: "SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 35293
 gaceta_fecha: "2020-06-24"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35293 (2020-06-24)|La Gaceta 35293]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35293 (2020-06-24) - Extensión de plazos a extranjeros +1|La Gaceta 35293]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo Ministerial No. 149-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200624-35293/download"
@@ -21,7 +21,7 @@ huella: "d91f8f996c921d24"
 | Tipo de acto | Acuerdo |
 | Número | 149-2020 |
 | Emisor | SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35293 (2020-06-24)\|La Gaceta 35293]] del 2020-06-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35293 (2020-06-24) - Extensión de plazos a extranjeros +1\|La Gaceta 35293]] del 2020-06-24 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 149-2020 |
 

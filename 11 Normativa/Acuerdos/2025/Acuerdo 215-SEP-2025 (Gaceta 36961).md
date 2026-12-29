@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 215-SEP-2025"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36961
 gaceta_fecha: "2025-10-08"
-gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36961 (2025-10-08)|La Gaceta 36961]]"
+gaceta: "[[11 Normativa/La Gaceta/2025/La Gaceta 36961 (2025-10-08) - Obra vial Las Delicias-El Bijagual +2|La Gaceta 36961]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo Ejecutivo Número 215-SEP-2025"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20251008-36961/download"
@@ -21,7 +21,7 @@ huella: "b69215684e5e9089"
 | Tipo de acto | Acuerdo |
 | Número | 215-SEP-2025 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36961 (2025-10-08)\|La Gaceta 36961]] del 2025-10-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2025/La Gaceta 36961 (2025-10-08) - Obra vial Las Delicias-El Bijagual +2\|La Gaceta 36961]] del 2025-10-08 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 215-SEP-2025 |
 

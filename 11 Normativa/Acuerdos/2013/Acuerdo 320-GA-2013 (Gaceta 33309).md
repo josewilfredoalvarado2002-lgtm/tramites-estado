@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 320-GA-2013"
 emisor: "Secretaría de Relaciones Exteriores de la República de Honduras"
 gaceta_numero: 33309
 gaceta_fecha: "2013-12-20"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33309 (2013-12-20)|La Gaceta 33309]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33309 (2013-12-20) - Ley Reconversión de Deuda +2|La Gaceta 33309]]"
 paginas: "A. 5 - 6"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20131220-33309/download"
@@ -21,7 +21,7 @@ huella: "6174df78e44aefcf"
 | Tipo de acto | Acuerdo |
 | Número | 320-GA-2013 |
 | Emisor | Secretaría de Relaciones Exteriores de la República de Honduras |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33309 (2013-12-20)\|La Gaceta 33309]] del 2013-12-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33309 (2013-12-20) - Ley Reconversión de Deuda +2\|La Gaceta 33309]] del 2013-12-20 |
 | Páginas | A. 5 - 6 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

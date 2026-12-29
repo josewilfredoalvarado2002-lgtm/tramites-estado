@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 34692
 gaceta_fecha: "2018-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34692 (2018-07-14)|La Gaceta 34692]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34692 (2018-07-14) - Reforma Decreto 34-2011, La Ceiba +5|La Gaceta 34692]]"
 paginas: "A. 7 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180714-34692/download"
@@ -21,7 +21,7 @@ huella: "f92779ceb56e9976"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34692 (2018-07-14)\|La Gaceta 34692]] del 2018-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34692 (2018-07-14) - Reforma Decreto 34-2011, La Ceiba +5\|La Gaceta 34692]] del 2018-07-14 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

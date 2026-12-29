@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 009-2024"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO"
 gaceta_numero: 36453
 gaceta_fecha: "2024-02-06"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36453 (2024-02-06)|La Gaceta 36453]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36453 (2024-02-06) - Resolución de integración centroamericana +6|La Gaceta 36453]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdos Ministeriales Nos. 009-2024, 010-2024, 011-2024, 012-2024, 013-2024, 014-2023, 015-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240206-36453/download"
@@ -21,7 +21,7 @@ huella: "bd7c4b6debbf81f3"
 | Tipo de acto | Acuerdo |
 | Número | 009-2024 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36453 (2024-02-06)\|La Gaceta 36453]] del 2024-02-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36453 (2024-02-06) - Resolución de integración centroamericana +6\|La Gaceta 36453]] del 2024-02-06 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Ministeriales Nos. 009-2024, 010-2024, 011-2024, 012-2024, 013-2024, 014-2023, 015-2024 |
 

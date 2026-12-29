@@ -6,7 +6,7 @@ titulo: "ACUERDO No. SAG-199-2026"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG)"
 gaceta_numero: 37168
 gaceta_fecha: "2026-06-15"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37168 (2026-06-15)|La Gaceta 37168]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37168 (2026-06-15) - Estructura Oficina de Comercio Exterior +3|La Gaceta 37168]]"
 paginas: "A. 15 - 16"
 sumario: "Acuerdo SAG-191-2026Acuerdo No. SAG-199-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260615-37168/download"
@@ -21,7 +21,7 @@ huella: "ca4765330c3fff2c"
 | Tipo de acto | Acuerdo |
 | Número | SAG-199-2026 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería (SAG) |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37168 (2026-06-15)\|La Gaceta 37168]] del 2026-06-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37168 (2026-06-15) - Estructura Oficina de Comercio Exterior +3\|La Gaceta 37168]] del 2026-06-15 |
 | Páginas | A. 15 - 16 |
 | Según el sumario de La Gaceta | Acuerdo SAG-191-2026Acuerdo No. SAG-199-2026 |
 

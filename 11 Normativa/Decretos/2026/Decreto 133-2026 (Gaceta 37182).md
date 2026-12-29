@@ -6,7 +6,7 @@ titulo: "DECRETO No. 133-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37182
 gaceta_fecha: "2026-07-01"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37182 (2026-07-01)|La Gaceta 37182]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37182 (2026-07-01) - Subsidio a la energía eléctrica +6|La Gaceta 37182]]"
 paginas: "A. 19 - 26"
 sumario: "Decretos Nos. 122-2026, 130-2026, 131-2026, 133-2026, 134-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260701-37182/download"
@@ -21,7 +21,7 @@ huella: "0c877dda38d6db2a"
 | Tipo de acto | Decreto |
 | Número | 133-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37182 (2026-07-01)\|La Gaceta 37182]] del 2026-07-01 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37182 (2026-07-01) - Subsidio a la energía eléctrica +6\|La Gaceta 37182]] del 2026-07-01 |
 | Páginas | A. 19 - 26 |
 | Según el sumario de La Gaceta | Decretos Nos. 122-2026, 130-2026, 131-2026, 133-2026, 134-2026 |
 

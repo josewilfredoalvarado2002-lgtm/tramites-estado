@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-028-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33174
 gaceta_fecha: "2013-07-12"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12)|La Gaceta 33174]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12) - Reglamento Reservas Naturales Privadas +3|La Gaceta 33174]]"
 paginas: "A. 4 - 7"
 sumario: "PCM-028-2013Decreta: Declarar Estado de Emergencia anivel nacional en el sistema de salud público."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130712-33174/download"
@@ -21,7 +21,7 @@ huella: "e2c6694a0f7b51dd"
 | Tipo de acto | Decreto |
 | Número | PCM-028-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12)\|La Gaceta 33174]] del 2013-07-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33174 (2013-07-12) - Reglamento Reservas Naturales Privadas +3\|La Gaceta 33174]] del 2013-07-12 |
 | Páginas | A. 4 - 7 |
 | Según el sumario de La Gaceta | PCM-028-2013Decreta: Declarar Estado de Emergencia anivel nacional en el sistema de salud público. |
 

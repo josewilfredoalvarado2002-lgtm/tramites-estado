@@ -6,7 +6,7 @@ titulo: "DECRETO No. 383-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37330
 gaceta_fecha: "2026-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37330 (2026-12-26)|La Gaceta 37330]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37330 (2026-12-26) - Compra de vehículo, Dolores Merendón +1|La Gaceta 37330]]"
 paginas: "A. 13 - 16"
 sumario: "Decreto No. 383-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261226-37330/download"
@@ -21,7 +21,7 @@ huella: "cc57a2ee7fdb78cc"
 | Tipo de acto | Decreto |
 | Número | 383-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37330 (2026-12-26)\|La Gaceta 37330]] del 2026-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37330 (2026-12-26) - Compra de vehículo, Dolores Merendón +1\|La Gaceta 37330]] del 2026-12-26 |
 | Páginas | A. 13 - 16 |
 | Según el sumario de La Gaceta | Decreto No. 383-2026 |
 

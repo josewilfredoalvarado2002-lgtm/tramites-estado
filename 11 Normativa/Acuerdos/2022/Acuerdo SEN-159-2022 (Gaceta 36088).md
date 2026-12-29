@@ -6,7 +6,7 @@ titulo: "ACUERDO SEN-159-2022"
 emisor: "SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍA"
 gaceta_numero: 36088
 gaceta_fecha: "2022-11-28"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36088 (2022-11-28)|La Gaceta 36088]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36088 (2022-11-28) - Reforma Decreto 42-2022, Amnistía Migratoria +2|La Gaceta 36088]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo SEN-159-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221128-36088/download"
@@ -21,7 +21,7 @@ huella: "02572785811e2367"
 | Tipo de acto | Acuerdo |
 | Número | SEN-159-2022 |
 | Emisor | SECRETARÍA DE ESTADO EN EL DESPACHO DE ENERGÍA |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36088 (2022-11-28)\|La Gaceta 36088]] del 2022-11-28 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36088 (2022-11-28) - Reforma Decreto 42-2022, Amnistía Migratoria +2\|La Gaceta 36088]] del 2022-11-28 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo SEN-159-2022 |
 

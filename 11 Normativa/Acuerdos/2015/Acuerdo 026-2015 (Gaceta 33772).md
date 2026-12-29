@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 026-2015"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33772
 gaceta_fecha: "2015-07-03"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33772 (2015-07-03)|La Gaceta 33772]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33772 (2015-07-03) - Compraventa de inmueble para Defensa +2|La Gaceta 33772]]"
 paginas: "A. 4 - 6"
 sumario: "PODER EJECUTIVO ACUERDO EJECUTIVO NÚMERO026-2015."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150703-33772/download"
@@ -21,7 +21,7 @@ huella: "03d1e32904be0999"
 | Tipo de acto | Acuerdo |
 | Número | 026-2015 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33772 (2015-07-03)\|La Gaceta 33772]] del 2015-07-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33772 (2015-07-03) - Compraventa de inmueble para Defensa +2\|La Gaceta 33772]] del 2015-07-03 |
 | Páginas | A. 4 - 6 |
 | Según el sumario de La Gaceta | PODER EJECUTIVO ACUERDO EJECUTIVO NÚMERO026-2015. |
 

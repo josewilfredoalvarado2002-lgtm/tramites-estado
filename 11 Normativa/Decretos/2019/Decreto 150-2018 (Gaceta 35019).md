@@ -6,7 +6,7 @@ titulo: "DECRETO No. 150-2018"
 emisor: "Poder Legislativo"
 gaceta_numero: 35019
 gaceta_fecha: "2019-08-10"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35019 (2019-08-10)|La Gaceta 35019]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35019 (2019-08-10) - Supervisión Carretera de Occidente, Lote 2|La Gaceta 35019]]"
 paginas: "A. 1 - 68"
 sumario: "Decreto No. 150-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190810-35019/download"
@@ -21,7 +21,7 @@ huella: "079433d2f62c4c81"
 | Tipo de acto | Decreto |
 | Número | 150-2018 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35019 (2019-08-10)\|La Gaceta 35019]] del 2019-08-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35019 (2019-08-10) - Supervisión Carretera de Occidente, Lote 2\|La Gaceta 35019]] del 2019-08-10 |
 | Páginas | A. 1 - 68 |
 | Según el sumario de La Gaceta | Decreto No. 150-2018 |
 

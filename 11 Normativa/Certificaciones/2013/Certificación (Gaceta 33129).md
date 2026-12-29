@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Servicio Autónomo Nacional de Acueductos y Alcantarillados"
 gaceta_numero: 33129
 gaceta_fecha: "2013-05-21"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33129 (2013-05-21)|La Gaceta 33129]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33129 (2013-05-21) - Abandono de vehículos automotores +1|La Gaceta 33129]]"
 paginas: "A. 16 - 20"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130521-33129/download"
@@ -21,7 +21,7 @@ huella: "664bd97b0d031325"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Servicio Autónomo Nacional de Acueductos y Alcantarillados |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33129 (2013-05-21)\|La Gaceta 33129]] del 2013-05-21 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33129 (2013-05-21) - Abandono de vehículos automotores +1\|La Gaceta 33129]] del 2013-05-21 |
 | Páginas | A. 16 - 20 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

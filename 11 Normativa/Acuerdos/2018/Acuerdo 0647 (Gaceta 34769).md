@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdo Ejecutivo No. 0647"
 emisor: "SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS"
 gaceta_numero: 34769
 gaceta_fecha: "2018-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34769 (2018-10-16)|La Gaceta 34769]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34769 (2018-10-16) - Transferencia de IHT y ZOLITUR a INSEP|La Gaceta 34769]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo No. 0647"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20181016-34769/download"
@@ -21,7 +21,7 @@ huella: "2f9bc167a4c980c7"
 | Tipo de acto | Acuerdo |
 | Número | 0647 |
 | Emisor | SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34769 (2018-10-16)\|La Gaceta 34769]] del 2018-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34769 (2018-10-16) - Transferencia de IHT y ZOLITUR a INSEP\|La Gaceta 34769]] del 2018-10-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0647 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 57-2021"
 emisor: "SECRETARIA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 35635
 gaceta_fecha: "2021-06-22"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35635 (2021-06-22)|La Gaceta 35635]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35635 (2021-06-22) - Contingente de arroz granza +3|La Gaceta 35635]]"
 paginas: "A. 1 - 2"
 sumario: "Acuerdos Nos. 57-2021, 79-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210622-35635/download"
@@ -21,7 +21,7 @@ huella: "7dbd05f703b9e87c"
 | Tipo de acto | Acuerdo |
 | Número | 57-2021 |
 | Emisor | SECRETARIA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35635 (2021-06-22)\|La Gaceta 35635]] del 2021-06-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35635 (2021-06-22) - Contingente de arroz granza +3\|La Gaceta 35635]] del 2021-06-22 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 57-2021, 79-2021 |
 

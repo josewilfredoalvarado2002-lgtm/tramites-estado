@@ -6,7 +6,7 @@ titulo: "DECRETO No. 136-2016"
 emisor: "Poder Legislativo"
 gaceta_numero: 34241
 gaceta_fecha: "2017-01-17"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34241 (2017-01-17)|La Gaceta 34241]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34241 (2017-01-17) - Plazo para Precios de Transferencia +1|La Gaceta 34241]]"
 paginas: "A. 1 - 7"
 sumario: "Decreto No. 136-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170117-34241/download"
@@ -21,7 +21,7 @@ huella: "7a0f94612bd2d9eb"
 | Tipo de acto | Decreto |
 | Número | 136-2016 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34241 (2017-01-17)\|La Gaceta 34241]] del 2017-01-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34241 (2017-01-17) - Plazo para Precios de Transferencia +1\|La Gaceta 34241]] del 2017-01-17 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | Decreto No. 136-2016 |
 

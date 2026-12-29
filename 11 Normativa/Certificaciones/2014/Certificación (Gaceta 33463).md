@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "Secretaría de Gobernación y Justicia"
 gaceta_numero: 33463
 gaceta_fecha: "2014-06-26"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33463 (2014-06-26)|La Gaceta 33463]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33463 (2014-06-26) - Suspensión Ley del INJUPEMP +2|La Gaceta 33463]]"
 paginas: "A. 5 - 8"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140626-33463/download"
@@ -21,7 +21,7 @@ huella: "6a1e1946a81affc7"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | Secretaría de Gobernación y Justicia |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33463 (2014-06-26)\|La Gaceta 33463]] del 2014-06-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33463 (2014-06-26) - Suspensión Ley del INJUPEMP +2\|La Gaceta 33463]] del 2014-06-26 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

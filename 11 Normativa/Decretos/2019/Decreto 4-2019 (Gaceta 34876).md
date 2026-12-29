@@ -6,7 +6,7 @@ titulo: "DECRETO No. 4-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 34876
 gaceta_fecha: "2019-02-20"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34876 (2019-02-20)|La Gaceta 34876]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 34876 (2019-02-20) - Reforma Presupuesto General 2019 +1|La Gaceta 34876]]"
 paginas: "A. 3 - 12"
 sumario: "Decreto No. 4-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20190220-34876/download"
@@ -21,7 +21,7 @@ huella: "3c820eccab3b213e"
 | Tipo de acto | Decreto |
 | Número | 4-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34876 (2019-02-20)\|La Gaceta 34876]] del 2019-02-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 34876 (2019-02-20) - Reforma Presupuesto General 2019 +1\|La Gaceta 34876]] del 2019-02-20 |
 | Páginas | A. 3 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 4-2019 |
 

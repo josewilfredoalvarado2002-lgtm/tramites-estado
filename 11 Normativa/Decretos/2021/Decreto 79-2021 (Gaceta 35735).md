@@ -6,7 +6,7 @@ titulo: "DECRETO No. 79-2021"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35735
 gaceta_fecha: "2021-10-02"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35735 (2021-10-02)|La Gaceta 35735]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35735 (2021-10-02) - Préstamo BID 5289-BL-HO|La Gaceta 35735]]"
 paginas: "A. 1 - 116"
 sumario: "Decreto No. 79-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20211002-35735/download"
@@ -21,7 +21,7 @@ huella: "f2785f57c834f15c"
 | Tipo de acto | Decreto |
 | Número | 79-2021 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35735 (2021-10-02)\|La Gaceta 35735]] del 2021-10-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35735 (2021-10-02) - Préstamo BID 5289-BL-HO\|La Gaceta 35735]] del 2021-10-02 |
 | Páginas | A. 1 - 116 |
 | Según el sumario de La Gaceta | Decreto No. 79-2021 |
 

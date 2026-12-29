@@ -6,7 +6,7 @@ titulo: "No consta en la fuente"
 emisor: "No consta en la fuente"
 gaceta_numero: 37330
 gaceta_fecha: "2026-12-26"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37330 (2026-12-26)|La Gaceta 37330]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37330 (2026-12-26) - Compra de vehículo, Dolores Merendón +1|La Gaceta 37330]]"
 paginas: "A. 1 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261226-37330/download"
@@ -21,7 +21,7 @@ huella: "69a3bc26a6db894d"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37330 (2026-12-26)\|La Gaceta 37330]] del 2026-12-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37330 (2026-12-26) - Compra de vehículo, Dolores Merendón +1\|La Gaceta 37330]] del 2026-12-26 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

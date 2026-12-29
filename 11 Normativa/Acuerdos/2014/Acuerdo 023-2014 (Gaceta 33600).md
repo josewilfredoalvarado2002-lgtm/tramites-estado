@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 023-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33600
 gaceta_fecha: "2014-12-06"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06)|La Gaceta 33600]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06) - Vigencia de Tarjetas de Identidad vencidas +3|La Gaceta 33600]]"
 paginas: "A. 1 - 3"
 sumario: "Acuerdo Ejecutivo Número 023-2014."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20141206-33600/download"
@@ -21,7 +21,7 @@ huella: "bc6babd994146e5f"
 | Tipo de acto | Acuerdo |
 | Número | 023-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06)\|La Gaceta 33600]] del 2014-12-06 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33600 (2014-12-06) - Vigencia de Tarjetas de Identidad vencidas +3\|La Gaceta 33600]] del 2014-12-06 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 023-2014. |
 

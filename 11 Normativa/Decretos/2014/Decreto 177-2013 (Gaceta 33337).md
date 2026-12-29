@@ -6,7 +6,7 @@ titulo: "DECRETO No. 177-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33337
 gaceta_fecha: "2014-01-24"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33337 (2014-01-24)|La Gaceta 33337]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33337 (2014-01-24) - Presupuesto General 2014 +5|La Gaceta 33337]]"
 paginas: "A. 96"
 sumario: "Decretos Nos.: 247-2013, 250-2013, 262-2013, 152-2013 y 177-2013."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140124-33337/download"
@@ -21,7 +21,7 @@ huella: "bb073963ff54acfb"
 | Tipo de acto | Decreto |
 | Número | 177-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33337 (2014-01-24)\|La Gaceta 33337]] del 2014-01-24 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33337 (2014-01-24) - Presupuesto General 2014 +5\|La Gaceta 33337]] del 2014-01-24 |
 | Páginas | A. 96 |
 | Según el sumario de La Gaceta | Decretos Nos.: 247-2013, 250-2013, 262-2013, 152-2013 y 177-2013. |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 031-2024"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF)"
 gaceta_numero: 36597
 gaceta_fecha: "2024-07-27"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36597 (2024-07-27)|La Gaceta 36597]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36597 (2024-07-27) - Reforma Acuerdo 005-2024, Garantías +1|La Gaceta 36597]]"
 paginas: "A. 1 - 6"
 sumario: "Acuerdo No. 031-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240727-36597/download"
@@ -21,7 +21,7 @@ huella: "4ea7ead287ea38a1"
 | Tipo de acto | Acuerdo |
 | Número | 031-2024 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre (ICF) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36597 (2024-07-27)\|La Gaceta 36597]] del 2024-07-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36597 (2024-07-27) - Reforma Acuerdo 005-2024, Garantías +1\|La Gaceta 36597]] del 2024-07-27 |
 | Páginas | A. 1 - 6 |
 | Según el sumario de La Gaceta | Acuerdo No. 031-2024 |
 

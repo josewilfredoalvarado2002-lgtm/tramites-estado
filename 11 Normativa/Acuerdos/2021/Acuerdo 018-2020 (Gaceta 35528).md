@@ -6,7 +6,7 @@ titulo: "ACUERDO 018-2020"
 emisor: "Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre"
 gaceta_numero: 35528
 gaceta_fecha: "2021-02-26"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35528 (2021-02-26)|La Gaceta 35528]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35528 (2021-02-26) - Reforma Reglamento Ley de Aeronáutica Civil +1|La Gaceta 35528]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo 018-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210226-35528/download"
@@ -21,7 +21,7 @@ huella: "d0fd4e3faf6984a4"
 | Tipo de acto | Acuerdo |
 | Número | 018-2020 |
 | Emisor | Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35528 (2021-02-26)\|La Gaceta 35528]] del 2021-02-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35528 (2021-02-26) - Reforma Reglamento Ley de Aeronáutica Civil +1\|La Gaceta 35528]] del 2021-02-26 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo 018-2020 |
 

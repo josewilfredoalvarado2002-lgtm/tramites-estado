@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 155-2011"
 emisor: "Secretaría de Industria y Comercio"
 gaceta_numero: 32476
 gaceta_fecha: "2011-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32476 (2011-03-25)|La Gaceta 32476]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32476 (2011-03-25) - Arancel cero al frijol rojo +3|La Gaceta 32476]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. 150-2011, 151-2011, 152-2011 y 155-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110325-32476/download"
@@ -21,7 +21,7 @@ huella: "729a85211d538efc"
 | Tipo de acto | Acuerdo |
 | Número | 155-2011 |
 | Emisor | Secretaría de Industria y Comercio |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32476 (2011-03-25)\|La Gaceta 32476]] del 2011-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32476 (2011-03-25) - Arancel cero al frijol rojo +3\|La Gaceta 32476]] del 2011-03-25 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 150-2011, 151-2011, 152-2011 y 155-2011. |
 

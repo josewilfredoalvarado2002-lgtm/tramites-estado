@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-129-2020"
 emisor: "No consta en la fuente"
 gaceta_numero: 35458
 gaceta_fecha: "2020-12-13"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35458 (2020-12-13)|La Gaceta 35458]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35458 (2020-12-13) - Prórroga de restricción de derechos|La Gaceta 35458]]"
 paginas: "A. 1 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20201213-35458/download"
@@ -21,7 +21,7 @@ huella: "7cc5c965ba6ab6f9"
 | Tipo de acto | Decreto |
 | Número | PCM-129-2020 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35458 (2020-12-13)\|La Gaceta 35458]] del 2020-12-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35458 (2020-12-13) - Prórroga de restricción de derechos\|La Gaceta 35458]] del 2020-12-13 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

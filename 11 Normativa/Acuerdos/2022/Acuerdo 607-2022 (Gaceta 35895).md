@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 607-2022"
 emisor: "Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente"
 gaceta_numero: 35895
 gaceta_fecha: "2022-04-09"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35895 (2022-04-09)|La Gaceta 35895]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35895 (2022-04-09) - Reglamento Registro Antecedentes Penales +1|La Gaceta 35895]]"
 paginas: "A. 7 - 8"
 sumario: "Acuerdo Ministerial No. 607-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220409-35895/download"
@@ -21,7 +21,7 @@ huella: "d25277f7e85ca496"
 | Tipo de acto | Acuerdo |
 | Número | 607-2022 |
 | Emisor | Secretaría de Estado en los Despachos de Recursos Naturales y Ambiente |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35895 (2022-04-09)\|La Gaceta 35895]] del 2022-04-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35895 (2022-04-09) - Reglamento Registro Antecedentes Penales +1\|La Gaceta 35895]] del 2022-04-09 |
 | Páginas | A. 7 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 607-2022 |
 

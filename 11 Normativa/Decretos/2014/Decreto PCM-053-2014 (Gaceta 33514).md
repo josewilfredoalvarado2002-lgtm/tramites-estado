@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM- 053-2014"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33514
 gaceta_fecha: "2014-08-25"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33514 (2014-08-25)|La Gaceta 33514]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33514 (2014-08-25) - División de Seguridad Aeroportuaria +1|La Gaceta 33514]]"
 paginas: "A. 1 - 3"
 sumario: "Decreto Ejecutivo Número PCM-053-2014"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140825-33514/download"
@@ -21,7 +21,7 @@ huella: "c5adc16e6f71d457"
 | Tipo de acto | Decreto |
 | Número | PCM-053-2014 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33514 (2014-08-25)\|La Gaceta 33514]] del 2014-08-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33514 (2014-08-25) - División de Seguridad Aeroportuaria +1\|La Gaceta 33514]] del 2014-08-25 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-053-2014 |
 

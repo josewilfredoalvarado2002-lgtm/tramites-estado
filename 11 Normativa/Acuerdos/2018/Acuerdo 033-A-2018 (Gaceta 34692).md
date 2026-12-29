@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 033-A-2018"
 emisor: "Presidencia de la República"
 gaceta_numero: 34692
 gaceta_fecha: "2018-07-14"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34692 (2018-07-14)|La Gaceta 34692]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34692 (2018-07-14) - Reforma Decreto 34-2011, La Ceiba +5|La Gaceta 34692]]"
 paginas: "A. 4"
 sumario: "Decreto No. 127-2016; PRESIDENCIA DE LA REPÚBLICA: Acuerdos Ejecutivos números 033-2018, 033-A-2018, 035-D-2018, 035-E-2018; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Certificación No. 2048-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180714-34692/download"
@@ -21,7 +21,7 @@ huella: "06a2e2ddce7aea8f"
 | Tipo de acto | Acuerdo |
 | Número | 033-A-2018 |
 | Emisor | Presidencia de la República |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34692 (2018-07-14)\|La Gaceta 34692]] del 2018-07-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34692 (2018-07-14) - Reforma Decreto 34-2011, La Ceiba +5\|La Gaceta 34692]] del 2018-07-14 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Decreto No. 127-2016; PRESIDENCIA DE LA REPÚBLICA: Acuerdos Ejecutivos números 033-2018, 033-A-2018, 035-D-2018, 035-E-2018; SECRETARÍA DE DERECHOS HUMANOS, JUSTICIA, GOBERNACIÓN Y DESCENTRALIZACIÓN: Certificación No. 2048-2017 |
 

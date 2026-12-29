@@ -6,7 +6,7 @@ titulo: "DECRETO No. 7-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 34225
 gaceta_fecha: "2016-12-29"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34225 (2016-12-29)|La Gaceta 34225]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34225 (2016-12-29) - Ley Uso de Establecimientos Escolares +2|La Gaceta 34225]]"
 paginas: "A. 1 - 3"
 sumario: "Decretos números: 7-2014 y 160-2016; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo No. 557"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20161229-34225/download"
@@ -21,7 +21,7 @@ huella: "290738ac97790fe5"
 | Tipo de acto | Decreto |
 | Número | 7-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34225 (2016-12-29)\|La Gaceta 34225]] del 2016-12-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34225 (2016-12-29) - Ley Uso de Establecimientos Escolares +2\|La Gaceta 34225]] del 2016-12-29 |
 | Páginas | A. 1 - 3 |
 | Según el sumario de La Gaceta | Decretos números: 7-2014 y 160-2016; SECRETARÍA DE FINANZAS: Acuerdo Ejecutivo No. 557 |
 

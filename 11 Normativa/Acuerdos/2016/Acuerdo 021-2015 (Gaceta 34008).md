@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 021-2015"
 emisor: "SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS"
 gaceta_numero: 34008
 gaceta_fecha: "2016-04-15"
-gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34008 (2016-04-15)|La Gaceta 34008]]"
+gaceta: "[[11 Normativa/La Gaceta/2016/La Gaceta 34008 (2016-04-15) - Reglamento de Compensación Ecosistémica|La Gaceta 34008]]"
 paginas: "A. 1 - 32"
 sumario: "Acuerdo Ejecutivo No.021-2015"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20160415-34008-2/download"
@@ -21,7 +21,7 @@ huella: "d32e4fe6fa695f17"
 | Tipo de acto | Acuerdo |
 | Número | 021-2015 |
 | Emisor | SECRETARÍA DE ENERGÍA, RECURSOS NATURALES, AMBIENTE Y MINAS |
-| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34008 (2016-04-15)\|La Gaceta 34008]] del 2016-04-15 |
+| Publicado en | [[11 Normativa/La Gaceta/2016/La Gaceta 34008 (2016-04-15) - Reglamento de Compensación Ecosistémica\|La Gaceta 34008]] del 2016-04-15 |
 | Páginas | A. 1 - 32 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No.021-2015 |
 

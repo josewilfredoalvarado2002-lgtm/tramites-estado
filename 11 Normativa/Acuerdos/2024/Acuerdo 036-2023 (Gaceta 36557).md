@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 036-2023"
 emisor: "Secretaría de Estado en los Despachos de Infraestructura y Transporte (SIT)"
 gaceta_numero: 36557
 gaceta_fecha: "2024-06-11"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36557 (2024-06-11)|La Gaceta 36557]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36557 (2024-06-11) - Obra vial Cañaveral-Caracol|La Gaceta 36557]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ministerial No. 036-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240611-36557/download"
@@ -21,7 +21,7 @@ huella: "0b59637d03e1ee04"
 | Tipo de acto | Acuerdo |
 | Número | 036-2023 |
 | Emisor | Secretaría de Estado en los Despachos de Infraestructura y Transporte (SIT) |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36557 (2024-06-11)\|La Gaceta 36557]] del 2024-06-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36557 (2024-06-11) - Obra vial Cañaveral-Caracol\|La Gaceta 36557]] del 2024-06-11 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 036-2023 |
 

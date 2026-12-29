@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 954-2010"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32412
 gaceta_fecha: "2011-01-10"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32412 (2011-01-10)|La Gaceta 32412]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32412 (2011-01-10) - Contratación directa, Policía Nacional +3|La Gaceta 32412]]"
 paginas: "A. 4"
 sumario: "Acuerdos Nos.: 952-2010, 953-2010 y 954-2010."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20110110-32412/download"
@@ -21,7 +21,7 @@ huella: "224bc7e43bb08deb"
 | Tipo de acto | Acuerdo |
 | Número | 954-2010 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32412 (2011-01-10)\|La Gaceta 32412]] del 2011-01-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32412 (2011-01-10) - Contratación directa, Policía Nacional +3\|La Gaceta 32412]] del 2011-01-10 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 952-2010, 953-2010 y 954-2010. |
 

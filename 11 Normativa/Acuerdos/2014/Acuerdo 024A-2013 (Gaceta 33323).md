@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 024A-2013"
 emisor: "No consta en la fuente"
 gaceta_numero: 33323
 gaceta_fecha: "2014-01-08"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08)|La Gaceta 33323]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08) - Convenios de Comanejo en Áreas Protegidas +5|La Gaceta 33323]]"
 paginas: "A. 1 - 7"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140108-33323/download"
@@ -21,7 +21,7 @@ huella: "e480ece4b671ac18"
 | Tipo de acto | Acuerdo |
 | Número | 024A-2013 |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08)\|La Gaceta 33323]] del 2014-01-08 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33323 (2014-01-08) - Convenios de Comanejo en Áreas Protegidas +5\|La Gaceta 33323]] del 2014-01-08 |
 | Páginas | A. 1 - 7 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

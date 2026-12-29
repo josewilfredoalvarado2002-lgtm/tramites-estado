@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Resolución No.1001-2020"
 emisor: "SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN"
 gaceta_numero: 35879
 gaceta_fecha: "2022-03-22"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35879 (2022-03-22)|La Gaceta 35879]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35879 (2022-03-22) - Personalidad jurídica agua Mogola Sector 1|La Gaceta 35879]]"
 paginas: "A. 1 - 8"
 sumario: "Resolución No.1001-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220322-35879/download"
@@ -21,7 +21,7 @@ huella: "26061a66ed2e0a11"
 | Tipo de acto | Resolución |
 | Número | 1001-2020 |
 | Emisor | SECRETARÍA DE GOBERNACIÓN, JUSTICIA Y DESCENTRALIZACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35879 (2022-03-22)\|La Gaceta 35879]] del 2022-03-22 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35879 (2022-03-22) - Personalidad jurídica agua Mogola Sector 1\|La Gaceta 35879]] del 2022-03-22 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Resolución No.1001-2020 |
 

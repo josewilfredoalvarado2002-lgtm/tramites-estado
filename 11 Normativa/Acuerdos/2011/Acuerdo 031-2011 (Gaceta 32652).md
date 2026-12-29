@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 031-2011"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32652
 gaceta_fecha: "2011-10-26"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32652 (2011-10-26)|La Gaceta 32652]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32652 (2011-10-26) - Sustitución temporal de Secretario de Estado +4|La Gaceta 32652]]"
 paginas: "A. 3"
 sumario: "Acuerdos Nos.: 42-A-2011, 66-2011, 67-2011, 3751-2011 y 031-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111026-32652/download"
@@ -21,7 +21,7 @@ huella: "ba62502bf81bb5f2"
 | Tipo de acto | Acuerdo |
 | Número | 031-2011 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32652 (2011-10-26)\|La Gaceta 32652]] del 2011-10-26 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32652 (2011-10-26) - Sustitución temporal de Secretario de Estado +4\|La Gaceta 32652]] del 2011-10-26 |
 | Páginas | A. 3 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: 42-A-2011, 66-2011, 67-2011, 3751-2011 y 031-2011. |
 

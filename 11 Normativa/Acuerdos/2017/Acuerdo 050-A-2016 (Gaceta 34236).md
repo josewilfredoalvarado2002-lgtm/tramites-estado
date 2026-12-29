@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 050-A-2016"
 emisor: "Presidencia"
 gaceta_numero: 34236
 gaceta_fecha: "2017-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34236 (2017-01-11)|La Gaceta 34236]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34236 (2017-01-11) - Autorización al Procurador General +2|La Gaceta 34236]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ejecutivo número 050 -A-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170111-34236/download"
@@ -21,7 +21,7 @@ huella: "c3a721b55ea0b42e"
 | Tipo de acto | Acuerdo |
 | Número | 050-A-2016 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34236 (2017-01-11)\|La Gaceta 34236]] del 2017-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34236 (2017-01-11) - Autorización al Procurador General +2\|La Gaceta 34236]] del 2017-01-11 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 050 -A-2016 |
 

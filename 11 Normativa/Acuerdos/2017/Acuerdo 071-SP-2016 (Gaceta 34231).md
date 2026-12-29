@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 071-SP-2016"
 emisor: "Presidencia"
 gaceta_numero: 34231
 gaceta_fecha: "2017-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34231 (2017-01-05)|La Gaceta 34231]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34231 (2017-01-05) - Reglamento Mercado Organizado de Divisas +1|La Gaceta 34231]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo Ejecutivo número 071-SP-2016"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20170105-34231/download"
@@ -21,7 +21,7 @@ huella: "0d4723514b1c3625"
 | Tipo de acto | Acuerdo |
 | Número | 071-SP-2016 |
 | Emisor | Presidencia |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34231 (2017-01-05)\|La Gaceta 34231]] del 2017-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34231 (2017-01-05) - Reglamento Mercado Organizado de Divisas +1\|La Gaceta 34231]] del 2017-01-05 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo número 071-SP-2016 |
 

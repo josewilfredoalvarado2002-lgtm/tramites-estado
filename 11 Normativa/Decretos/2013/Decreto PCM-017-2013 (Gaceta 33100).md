@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-017-2013"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 33100
 gaceta_fecha: "2013-04-16"
-gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33100 (2013-04-16)|La Gaceta 33100]]"
+gaceta: "[[11 Normativa/La Gaceta/2013/La Gaceta 33100 (2013-04-16) - Expropiación colonia Crucitas del Picacho +1|La Gaceta 33100]]"
 paginas: "A. 1 - 4"
 sumario: "PODER EJECUTIVOPCM-017- 2013 Decreta: Aprobar la negociación y autorizar la firma del “CONTRATO DE OPERACIÓN PARA LA EXPLORACIÓN Y SUBSIGUIENTE EXPLOTACIÓN DE HIDROCARBUROS EN ZONA MARÍTIMA DE LA REPÚBLICA DE HONDURAS, ENTRE EL GOBIERNO DE LA REPÚBLICA DE HONDURAS Y BG INTERNATIONAL LIMITED, SUCURSAL HONDURAS”."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20130416-33100/download"
@@ -21,7 +21,7 @@ huella: "c095c4cd541a3c97"
 | Tipo de acto | Decreto |
 | Número | PCM-017-2013 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33100 (2013-04-16)\|La Gaceta 33100]] del 2013-04-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2013/La Gaceta 33100 (2013-04-16) - Expropiación colonia Crucitas del Picacho +1\|La Gaceta 33100]] del 2013-04-16 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | PODER EJECUTIVOPCM-017- 2013 Decreta: Aprobar la negociación y autorizar la firma del “CONTRATO DE OPERACIÓN PARA LA EXPLORACIÓN Y SUBSIGUIENTE EXPLOTACIÓN DE HIDROCARBUROS EN ZONA MARÍTIMA DE LA REPÚBLICA DE HONDURAS, ENTRE EL GOBIERNO DE LA REPÚBLICA DE HONDURAS Y BG INTERNATIONAL LIMITED, SUCURSAL HONDURAS”. |
 

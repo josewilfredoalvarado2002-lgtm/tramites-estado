@@ -6,7 +6,7 @@ titulo: "DECRETO No. 58-2022"
 emisor: "Poder Legislativo"
 gaceta_numero: 35945
 gaceta_fecha: "2022-06-09"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35945 (2022-06-09)|La Gaceta 35945]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35945 (2022-06-09) - Convenio de Crédito BCH-Finanzas|La Gaceta 35945]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto No. 58-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220609-35945/download"
@@ -21,7 +21,7 @@ huella: "2877865b44e8d478"
 | Tipo de acto | Decreto |
 | Número | 58-2022 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35945 (2022-06-09)\|La Gaceta 35945]] del 2022-06-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35945 (2022-06-09) - Convenio de Crédito BCH-Finanzas\|La Gaceta 35945]] del 2022-06-09 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto No. 58-2022 |
 

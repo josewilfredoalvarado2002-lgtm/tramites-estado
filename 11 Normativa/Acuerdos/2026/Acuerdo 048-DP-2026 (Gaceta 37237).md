@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO NÚMERO 048-DP-2026"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 37237
 gaceta_fecha: "2026-09-03"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37237 (2026-09-03)|La Gaceta 37237]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37237 (2026-09-03) - Reforma Presupuesto General 2026 +2|La Gaceta 37237]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdo Ejecutivo Número 048-DP-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20260903-37237/download"
@@ -21,7 +21,7 @@ huella: "c41d9bc023b1e438"
 | Tipo de acto | Acuerdo |
 | Número | 048-DP-2026 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37237 (2026-09-03)\|La Gaceta 37237]] del 2026-09-03 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37237 (2026-09-03) - Reforma Presupuesto General 2026 +2\|La Gaceta 37237]] del 2026-09-03 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo Número 048-DP-2026 |
 

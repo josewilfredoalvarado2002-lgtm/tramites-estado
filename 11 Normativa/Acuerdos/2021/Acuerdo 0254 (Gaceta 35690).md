@@ -6,7 +6,7 @@ titulo: "ACUERDO EJECUTIVO No. 0254"
 emisor: "Secretaría de Infraestructura y Servicios Públicos"
 gaceta_numero: 35690
 gaceta_fecha: "2021-08-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35690 (2021-08-17)|La Gaceta 35690]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35690 (2021-08-17) - Préstamo BCIE 2262 +1|La Gaceta 35690]]"
 paginas: "A. 55 - 60"
 sumario: "Acuerdo Ejecutivo No. 0254"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210817-35690/download"
@@ -21,7 +21,7 @@ huella: "232a81b147cdede1"
 | Tipo de acto | Acuerdo |
 | Número | 0254 |
 | Emisor | Secretaría de Infraestructura y Servicios Públicos |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35690 (2021-08-17)\|La Gaceta 35690]] del 2021-08-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35690 (2021-08-17) - Préstamo BCIE 2262 +1\|La Gaceta 35690]] del 2021-08-17 |
 | Páginas | A. 55 - 60 |
 | Según el sumario de La Gaceta | Acuerdo Ejecutivo No. 0254 |
 

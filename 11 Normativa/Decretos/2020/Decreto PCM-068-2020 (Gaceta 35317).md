@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-068-2020"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35317
 gaceta_fecha: "2020-07-18"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35317 (2020-07-18)|La Gaceta 35317]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35317 (2020-07-18) - Prórroga de restricción de derechos|La Gaceta 35317]]"
 paginas: "A. 1 - 4"
 sumario: "Decreto Ejecutivo Número PCM-068-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200718-35317-2/download"
@@ -21,7 +21,7 @@ huella: "7b98688a4c2c9049"
 | Tipo de acto | Decreto |
 | Número | PCM-068-2020 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35317 (2020-07-18)\|La Gaceta 35317]] del 2020-07-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35317 (2020-07-18) - Prórroga de restricción de derechos\|La Gaceta 35317]] del 2020-07-18 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo Número PCM-068-2020 |
 

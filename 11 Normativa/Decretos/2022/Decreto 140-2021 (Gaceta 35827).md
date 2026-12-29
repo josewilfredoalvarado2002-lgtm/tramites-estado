@@ -6,7 +6,7 @@ titulo: "DECRETO No. 140-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35827
 gaceta_fecha: "2022-01-20"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20)|La Gaceta 35827]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20) - Reforma Ley Orgánica del Poder Legislativo +6|La Gaceta 35827]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 140-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20220120-35827/download"
@@ -21,7 +21,7 @@ huella: "e7336588d4dc1c76"
 | Tipo de acto | Decreto |
 | Número | 140-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20)\|La Gaceta 35827]] del 2022-01-20 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 35827 (2022-01-20) - Reforma Ley Orgánica del Poder Legislativo +6\|La Gaceta 35827]] del 2022-01-20 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 140-2021 |
 

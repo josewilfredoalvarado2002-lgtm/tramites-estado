@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM 28-2024"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 36636
 gaceta_fecha: "2024-09-10"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36636 (2024-09-10)|La Gaceta 36636]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36636 (2024-09-10) - Política Nacional de Primera Infancia +4|La Gaceta 36636]]"
 paginas: "A. 8 - 12"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240910-36636/download"
@@ -21,7 +21,7 @@ huella: "8ab99d11ae0c5983"
 | Tipo de acto | Decreto |
 | Número | PCM-28-2024 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36636 (2024-09-10)\|La Gaceta 36636]] del 2024-09-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36636 (2024-09-10) - Política Nacional de Primera Infancia +4\|La Gaceta 36636]] del 2024-09-10 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

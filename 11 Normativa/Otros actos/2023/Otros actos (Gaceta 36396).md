@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos Números J.D. 001-15-06-2023, 
 emisor: "CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS CONSUCOOP"
 gaceta_numero: 36396
 gaceta_fecha: "2023-11-29"
-gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36396 (2023-11-29)|La Gaceta 36396]]"
+gaceta: "[[11 Normativa/La Gaceta/2023/La Gaceta 36396 (2023-11-29) - Reforma Normas TIC para Cooperativas|La Gaceta 36396]]"
 paginas: "A. 1 - 8"
 sumario: "Acuerdos Números J.D. 001-15-06-2023, J.D. 001-16-03-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20231129-36396/download"
@@ -21,7 +21,7 @@ huella: "7598a64c18e143a7"
 | Tipo de acto | Otro acto |
 | Número | No consta en la fuente |
 | Emisor | CONSEJO NACIONAL SUPERVISOR DE COOPERATIVAS CONSUCOOP |
-| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36396 (2023-11-29)\|La Gaceta 36396]] del 2023-11-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2023/La Gaceta 36396 (2023-11-29) - Reforma Normas TIC para Cooperativas\|La Gaceta 36396]] del 2023-11-29 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Acuerdos Números J.D. 001-15-06-2023, J.D. 001-16-03-2023 |
 

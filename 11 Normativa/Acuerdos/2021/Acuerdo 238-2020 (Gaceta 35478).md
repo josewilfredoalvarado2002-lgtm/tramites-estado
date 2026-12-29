@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 238-2020"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 35478
 gaceta_fecha: "2021-01-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35478 (2021-01-05)|La Gaceta 35478]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35478 (2021-01-05) - Contrato carretera Catacamas-Talgua +2|La Gaceta 35478]]"
 paginas: "A. 23 - 25"
 sumario: "Acuerdo Ministerial número 238-2020,"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210105-35478/download"
@@ -21,7 +21,7 @@ huella: "2f76148a202ae369"
 | Tipo de acto | Acuerdo |
 | Número | 238-2020 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35478 (2021-01-05)\|La Gaceta 35478]] del 2021-01-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35478 (2021-01-05) - Contrato carretera Catacamas-Talgua +2\|La Gaceta 35478]] del 2021-01-05 |
 | Páginas | A. 23 - 25 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial número 238-2020, |
 

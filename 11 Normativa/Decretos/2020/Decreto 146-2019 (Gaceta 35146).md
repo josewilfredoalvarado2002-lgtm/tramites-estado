@@ -6,7 +6,7 @@ titulo: "DECRETO No. 146-2019"
 emisor: "Poder Legislativo"
 gaceta_numero: 35146
 gaceta_fecha: "2020-01-11"
-gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35146 (2020-01-11)|La Gaceta 35146]]"
+gaceta: "[[11 Normativa/La Gaceta/2020/La Gaceta 35146 (2020-01-11) - Reforma Ley de Cooperativas|La Gaceta 35146]]"
 paginas: "A. 1 - 12"
 sumario: "Decreto No. 146-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20200111-35146/download"
@@ -21,7 +21,7 @@ huella: "8c07f3ba1817dc86"
 | Tipo de acto | Decreto |
 | Número | 146-2019 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35146 (2020-01-11)\|La Gaceta 35146]] del 2020-01-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2020/La Gaceta 35146 (2020-01-11) - Reforma Ley de Cooperativas\|La Gaceta 35146]] del 2020-01-11 |
 | Páginas | A. 1 - 12 |
 | Según el sumario de La Gaceta | Decreto No. 146-2019 |
 

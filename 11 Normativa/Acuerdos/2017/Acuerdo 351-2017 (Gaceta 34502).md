@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 351-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34502
 gaceta_fecha: "2017-11-27"
-gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34502 (2017-11-27)|La Gaceta 34502]]"
+gaceta: "[[11 Normativa/La Gaceta/2017/La Gaceta 34502 (2017-11-27) - Contratos en estanques de cosecha de agua (3)|La Gaceta 34502]]"
 paginas: "A. 6 - 10"
 sumario: "Acuerdos Nos. 337-2017, 351-2017, 353-2017"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20171027-34502/download"
@@ -21,7 +21,7 @@ huella: "90367138c6ab0d57"
 | Tipo de acto | Acuerdo |
 | Número | 351-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34502 (2017-11-27)\|La Gaceta 34502]] del 2017-11-27 |
+| Publicado en | [[11 Normativa/La Gaceta/2017/La Gaceta 34502 (2017-11-27) - Contratos en estanques de cosecha de agua (3)\|La Gaceta 34502]] del 2017-11-27 |
 | Páginas | A. 6 - 10 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 337-2017, 351-2017, 353-2017 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 0131-ARSA-2024"
 emisor: "Agencia de Regulación Sanitaria ARSA"
 gaceta_numero: 36546
 gaceta_fecha: "2024-05-29"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36546 (2024-05-29)|La Gaceta 36546]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36546 (2024-05-29) - Nombramiento de Gobernador Departamental +19|La Gaceta 36546]]"
 paginas: "A. 16"
 sumario: "Acuerdo No. 0131-ARSA-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240529-36546/download"
@@ -21,7 +21,7 @@ huella: "e3918e62f776422f"
 | Tipo de acto | Acuerdo |
 | Número | 0131-ARSA-2024 |
 | Emisor | Agencia de Regulación Sanitaria ARSA |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36546 (2024-05-29)\|La Gaceta 36546]] del 2024-05-29 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36546 (2024-05-29) - Nombramiento de Gobernador Departamental +19\|La Gaceta 36546]] del 2024-05-29 |
 | Páginas | A. 16 |
 | Según el sumario de La Gaceta | Acuerdo No. 0131-ARSA-2024 |
 

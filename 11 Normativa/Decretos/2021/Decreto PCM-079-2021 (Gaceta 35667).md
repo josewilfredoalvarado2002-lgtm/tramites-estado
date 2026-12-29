@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-079-2021"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35667
 gaceta_fecha: "2021-07-25"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35667 (2021-07-25)|La Gaceta 35667]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35667 (2021-07-25) - Prórroga de restricción de derechos|La Gaceta 35667]]"
 paginas: "A. 1 - 8"
 sumario: "Decreto Ejecutivo número PCM-079-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210725-35667/download"
@@ -21,7 +21,7 @@ huella: "5b48a7784d57792b"
 | Tipo de acto | Decreto |
 | Número | PCM-079-2021 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35667 (2021-07-25)\|La Gaceta 35667]] del 2021-07-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35667 (2021-07-25) - Prórroga de restricción de derechos\|La Gaceta 35667]] del 2021-07-25 |
 | Páginas | A. 1 - 8 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-079-2021 |
 

@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 013-2012"
 emisor: "Tribunal Supremo Electoral"
 gaceta_numero: 32949
 gaceta_fecha: "2012-10-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32949 (2012-10-16)|La Gaceta 32949]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32949 (2012-10-16) - Reglamento Venta de Alimentos en Escuelas +1|La Gaceta 32949]]"
 paginas: "A. 5 - 8"
 sumario: "Acuerdo No. 013-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20121016-32949/download"
@@ -21,7 +21,7 @@ huella: "a0982e40062d197a"
 | Tipo de acto | Acuerdo |
 | Número | 013-2012 |
 | Emisor | Tribunal Supremo Electoral |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32949 (2012-10-16)\|La Gaceta 32949]] del 2012-10-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32949 (2012-10-16) - Reglamento Venta de Alimentos en Escuelas +1\|La Gaceta 32949]] del 2012-10-16 |
 | Páginas | A. 5 - 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 013-2012. |
 

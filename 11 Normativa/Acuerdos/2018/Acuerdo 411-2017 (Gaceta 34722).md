@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 411-2017"
 emisor: "Secretaría de Agricultura y Ganadería"
 gaceta_numero: 34722
 gaceta_fecha: "2018-08-18"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34722 (2018-08-18)|La Gaceta 34722]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34722 (2018-08-18) - Contratos de embalses de agua (6)|La Gaceta 34722]]"
 paginas: "A. 21 - 28"
 sumario: "Acuerdos Nos. 408-2017, 409-2017, 410-2017, 411-2017, 412-2017 y 417-2017."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180818-34722/download"
@@ -21,7 +21,7 @@ huella: "da1fa21625a06f9c"
 | Tipo de acto | Acuerdo |
 | Número | 411-2017 |
 | Emisor | Secretaría de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34722 (2018-08-18)\|La Gaceta 34722]] del 2018-08-18 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34722 (2018-08-18) - Contratos de embalses de agua (6)\|La Gaceta 34722]] del 2018-08-18 |
 | Páginas | A. 21 - 28 |
 | Según el sumario de La Gaceta | Acuerdos Nos. 408-2017, 409-2017, 410-2017, 411-2017, 412-2017 y 417-2017. |
 

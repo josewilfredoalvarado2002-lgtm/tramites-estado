@@ -6,7 +6,7 @@ titulo: "ACUERDO No. FGR-002-2024"
 emisor: "Ministerio Público"
 gaceta_numero: 36531
 gaceta_fecha: "2024-05-11"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36531 (2024-05-11)|La Gaceta 36531]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36531 (2024-05-11) - Adenda 6 de supervisión, Patuca III +2|La Gaceta 36531]]"
 paginas: "A. 38 - 97"
 sumario: "Acuerdos No. FGR-002-2024, FGR-JAZ-005-2024"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240511-36531/download"
@@ -21,7 +21,7 @@ huella: "bdae0b038363e5fc"
 | Tipo de acto | Acuerdo |
 | Número | FGR-002-2024 |
 | Emisor | Ministerio Público |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36531 (2024-05-11)\|La Gaceta 36531]] del 2024-05-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36531 (2024-05-11) - Adenda 6 de supervisión, Patuca III +2\|La Gaceta 36531]] del 2024-05-11 |
 | Páginas | A. 38 - 97 |
 | Según el sumario de La Gaceta | Acuerdos No. FGR-002-2024, FGR-JAZ-005-2024 |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 80-2020"
 emisor: "PODER LEGISLATIVO"
 gaceta_numero: 35546
 gaceta_fecha: "2021-03-17"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35546 (2021-03-17)|La Gaceta 35546]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35546 (2021-03-17) - Interpretación Ley General del Ambiente +2|La Gaceta 35546]]"
 paginas: "A. 1 - 2"
 sumario: "Decreto No. 80-2020"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210317-35546/download"
@@ -21,7 +21,7 @@ huella: "cf8531ec9ad09e7f"
 | Tipo de acto | Decreto |
 | Número | 80-2020 |
 | Emisor | PODER LEGISLATIVO |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35546 (2021-03-17)\|La Gaceta 35546]] del 2021-03-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35546 (2021-03-17) - Interpretación Ley General del Ambiente +2\|La Gaceta 35546]] del 2021-03-17 |
 | Páginas | A. 1 - 2 |
 | Según el sumario de La Gaceta | Decreto No. 80-2020 |
 

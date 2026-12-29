@@ -6,7 +6,7 @@ titulo: "DECRETO EJECUTIVO NÚMERO PCM-064-2019"
 emisor: "Poder Ejecutivo"
 gaceta_numero: 35126
 gaceta_fecha: "2019-12-17"
-gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35126 (2019-12-17)|La Gaceta 35126]]"
+gaceta: "[[11 Normativa/La Gaceta/2019/La Gaceta 35126 (2019-12-17) - Supresión de COALIANZA +5|La Gaceta 35126]]"
 paginas: "A. 9 - 16"
 sumario: "Decreto Ejecutivo número PCM-064-2019"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20191217-35126/download"
@@ -21,7 +21,7 @@ huella: "4c999a4211e2cb4e"
 | Tipo de acto | Decreto |
 | Número | PCM-064-2019 |
 | Emisor | Poder Ejecutivo |
-| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35126 (2019-12-17)\|La Gaceta 35126]] del 2019-12-17 |
+| Publicado en | [[11 Normativa/La Gaceta/2019/La Gaceta 35126 (2019-12-17) - Supresión de COALIANZA +5\|La Gaceta 35126]] del 2019-12-17 |
 | Páginas | A. 9 - 16 |
 | Según el sumario de La Gaceta | Decreto Ejecutivo número PCM-064-2019 |
 

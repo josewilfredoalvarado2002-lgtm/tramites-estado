@@ -6,7 +6,7 @@ titulo: "DECRETO No. 148-2014"
 emisor: "Poder Legislativo"
 gaceta_numero: 33771
 gaceta_fecha: "2015-07-02"
-gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33771 (2015-07-02)|La Gaceta 33771]]"
+gaceta: "[[11 Normativa/La Gaceta/2015/La Gaceta 33771 (2015-07-02) - Ley Marco de Protección Social +1|La Gaceta 33771]]"
 paginas: "A. 1 - 17"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20150702-33771/download"
@@ -21,7 +21,7 @@ huella: "c42ef1bba5ec97c2"
 | Tipo de acto | Decreto |
 | Número | 148-2014 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33771 (2015-07-02)\|La Gaceta 33771]] del 2015-07-02 |
+| Publicado en | [[11 Normativa/La Gaceta/2015/La Gaceta 33771 (2015-07-02) - Ley Marco de Protección Social +1\|La Gaceta 33771]] del 2015-07-02 |
 | Páginas | A. 1 - 17 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

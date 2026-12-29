@@ -6,7 +6,7 @@ titulo: "DECRETO No. 284-2026"
 emisor: "Poder Legislativo"
 gaceta_numero: 37317
 gaceta_fecha: "2026-12-10"
-gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37317 (2026-12-10)|La Gaceta 37317]]"
+gaceta: "[[11 Normativa/La Gaceta/2026/La Gaceta 37317 (2026-12-10) - Contratación directa del SAR +11|La Gaceta 37317]]"
 paginas: "A. 21 - 22"
 sumario: "Decretos Nos. 275-2026, 280-2026,284-2026, 294-2026, 297-2026, 299-2026,300-2026, 301-2026, 311-2026, 315-2026"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20261210-37317/download"
@@ -21,7 +21,7 @@ huella: "a227ab1e22a5d242"
 | Tipo de acto | Decreto |
 | Número | 284-2026 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37317 (2026-12-10)\|La Gaceta 37317]] del 2026-12-10 |
+| Publicado en | [[11 Normativa/La Gaceta/2026/La Gaceta 37317 (2026-12-10) - Contratación directa del SAR +11\|La Gaceta 37317]] del 2026-12-10 |
 | Páginas | A. 21 - 22 |
 | Según el sumario de La Gaceta | Decretos Nos. 275-2026, 280-2026,284-2026, 294-2026, 297-2026, 299-2026,300-2026, 301-2026, 311-2026, 315-2026 |
 

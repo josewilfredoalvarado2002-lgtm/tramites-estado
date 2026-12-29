@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 1397-11"
 emisor: "Secretaría de Estado en los Despachos de Agricultura y Ganadería"
 gaceta_numero: 32812
 gaceta_fecha: "2012-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32812 (2012-05-05)|La Gaceta 32812]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32812 (2012-05-05) - Contrato carretera Teupasenti-Las Crucitas +1|La Gaceta 32812]]"
 paginas: "A. 8"
 sumario: "Acuerdo No. 1397-11"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120505-32812/download"
@@ -21,7 +21,7 @@ huella: "67a4d17474722d15"
 | Tipo de acto | Acuerdo |
 | Número | 1397-11 |
 | Emisor | Secretaría de Estado en los Despachos de Agricultura y Ganadería |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32812 (2012-05-05)\|La Gaceta 32812]] del 2012-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32812 (2012-05-05) - Contrato carretera Teupasenti-Las Crucitas +1\|La Gaceta 32812]] del 2012-05-05 |
 | Páginas | A. 8 |
 | Según el sumario de La Gaceta | Acuerdo No. 1397-11 |
 

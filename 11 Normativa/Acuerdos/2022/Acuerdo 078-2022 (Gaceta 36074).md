@@ -6,7 +6,7 @@ titulo: "ACUERDO S.D.N. No. 078-2022"
 emisor: "Secretaría de Estado en el Despacho de Defensa Nacional"
 gaceta_numero: 36074
 gaceta_fecha: "2022-11-11"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36074 (2022-11-11)|La Gaceta 36074]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36074 (2022-11-11) - Reforma Reglamento Universidad de Defensa +1|La Gaceta 36074]]"
 paginas: "A. 1 - 5"
 sumario: "Acuerdo S.D.N. No. 078-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221111-36074/download"
@@ -21,7 +21,7 @@ huella: "f06eee953bfa11b8"
 | Tipo de acto | Acuerdo |
 | Número | 078-2022 |
 | Emisor | Secretaría de Estado en el Despacho de Defensa Nacional |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36074 (2022-11-11)\|La Gaceta 36074]] del 2022-11-11 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36074 (2022-11-11) - Reforma Reglamento Universidad de Defensa +1\|La Gaceta 36074]] del 2022-11-11 |
 | Páginas | A. 1 - 5 |
 | Según el sumario de La Gaceta | Acuerdo S.D.N. No. 078-2022 |
 

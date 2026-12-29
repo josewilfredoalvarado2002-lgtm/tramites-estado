@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 024-2011"
 emisor: "SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN"
 gaceta_numero: 32661
 gaceta_fecha: "2011-11-05"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32661 (2011-11-05)|La Gaceta 32661]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32661 (2011-11-05) - Dispensas de edictos matrimoniales (5)|La Gaceta 32661]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdos Nos.: GDO-042-2011, GDO 043-2011, 40, 22-2011, 23-2011 y 024-2011."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111105-32661/download"
@@ -21,7 +21,7 @@ huella: "d6a7b337a812c446"
 | Tipo de acto | Acuerdo |
 | Número | 024-2011 |
 | Emisor | SECRETARÍA DE ESTADO EN LOS DESPACHOS DEL INTERIOR Y POBLACIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32661 (2011-11-05)\|La Gaceta 32661]] del 2011-11-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32661 (2011-11-05) - Dispensas de edictos matrimoniales (5)\|La Gaceta 32661]] del 2011-11-05 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdos Nos.: GDO-042-2011, GDO 043-2011, 40, 22-2011, 23-2011 y 024-2011. |
 

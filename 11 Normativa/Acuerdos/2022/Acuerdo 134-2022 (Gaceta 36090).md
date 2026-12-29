@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL NÚMERO 134-2022"
 emisor: "SECRETARÍA DE DESARROLLO ECONÓMICO"
 gaceta_numero: 36090
 gaceta_fecha: "2022-11-30"
-gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36090 (2022-11-30)|La Gaceta 36090]]"
+gaceta: "[[11 Normativa/La Gaceta/2022/La Gaceta 36090 (2022-11-30) - Licencias de importación de cebolla|La Gaceta 36090]]"
 paginas: "A. 1 - 4"
 sumario: "Acuerdo Ministerial Número 134-2022"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20221130-36090/download"
@@ -21,7 +21,7 @@ huella: "c2912e659f7ed040"
 | Tipo de acto | Acuerdo |
 | Número | 134-2022 |
 | Emisor | SECRETARÍA DE DESARROLLO ECONÓMICO |
-| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36090 (2022-11-30)\|La Gaceta 36090]] del 2022-11-30 |
+| Publicado en | [[11 Normativa/La Gaceta/2022/La Gaceta 36090 (2022-11-30) - Licencias de importación de cebolla\|La Gaceta 36090]] del 2022-11-30 |
 | Páginas | A. 1 - 4 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial Número 134-2022 |
 

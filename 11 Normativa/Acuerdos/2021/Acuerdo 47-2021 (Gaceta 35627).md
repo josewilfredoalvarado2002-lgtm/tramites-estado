@@ -6,7 +6,7 @@ titulo: "ACUERDO No. 47-2021"
 emisor: "Secretaría de Gobernación, Justicia y Descentralización"
 gaceta_numero: 35627
 gaceta_fecha: "2021-06-14"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35627 (2021-06-14)|La Gaceta 35627]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35627 (2021-06-14) - Recurso de Empresa Energía Honduras +1|La Gaceta 35627]]"
 paginas: "A. 3 - 4"
 sumario: "Acuerdo No. 47-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210614-35627/download"
@@ -21,7 +21,7 @@ huella: "6228178c9701c2fd"
 | Tipo de acto | Acuerdo |
 | Número | 47-2021 |
 | Emisor | Secretaría de Gobernación, Justicia y Descentralización |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35627 (2021-06-14)\|La Gaceta 35627]] del 2021-06-14 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35627 (2021-06-14) - Recurso de Empresa Energía Honduras +1\|La Gaceta 35627]] del 2021-06-14 |
 | Páginas | A. 3 - 4 |
 | Según el sumario de La Gaceta | Acuerdo No. 47-2021 |
 

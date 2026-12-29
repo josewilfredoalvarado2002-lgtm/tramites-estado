@@ -6,7 +6,7 @@ titulo: "DECRETO No. 10-2021"
 emisor: "Poder Legislativo"
 gaceta_numero: 35590
 gaceta_fecha: "2021-05-05"
-gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35590 (2021-05-05)|La Gaceta 35590]]"
+gaceta: "[[11 Normativa/La Gaceta/2021/La Gaceta 35590 (2021-05-05) - Préstamo BID 4926-GN-HO|La Gaceta 35590]]"
 paginas: "A. 1 - 60"
 sumario: "Decreto No. 10-2021"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20210505-35590/download"
@@ -21,7 +21,7 @@ huella: "597c165cc36e93b9"
 | Tipo de acto | Decreto |
 | Número | 10-2021 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35590 (2021-05-05)\|La Gaceta 35590]] del 2021-05-05 |
+| Publicado en | [[11 Normativa/La Gaceta/2021/La Gaceta 35590 (2021-05-05) - Préstamo BID 4926-GN-HO\|La Gaceta 35590]] del 2021-05-05 |
 | Páginas | A. 1 - 60 |
 | Según el sumario de La Gaceta | Decreto No. 10-2021 |
 

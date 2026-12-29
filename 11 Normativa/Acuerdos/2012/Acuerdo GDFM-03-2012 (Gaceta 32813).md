@@ -6,7 +6,7 @@ titulo: "ACUERDO No. GDFM 03-2012"
 emisor: "Secretaría de Estado en los Despachos del Interior y Población"
 gaceta_numero: 32813
 gaceta_fecha: "2012-05-07"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07)|La Gaceta 32813]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07) - Reforma Acuerdo Ejecutivo 1770-2011 +3|La Gaceta 32813]]"
 paginas: "A. 4"
 sumario: "Acuerdo No. GDFM-03-2012."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120507-32813/download"
@@ -21,7 +21,7 @@ huella: "c844e992ecf8fefe"
 | Tipo de acto | Acuerdo |
 | Número | GDFM-03-2012 |
 | Emisor | Secretaría de Estado en los Despachos del Interior y Población |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07)\|La Gaceta 32813]] del 2012-05-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32813 (2012-05-07) - Reforma Acuerdo Ejecutivo 1770-2011 +3\|La Gaceta 32813]] del 2012-05-07 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdo No. GDFM-03-2012. |
 

@@ -6,7 +6,7 @@ titulo: "Según el sumario de La Gaceta: Acuerdos STLCC No. 001-SG-2023,004-SG-2
 emisor: "SECRETARÍA DE TRANSPARENCIA Y LUCHA CONTRA LA CORRUPCIÓN"
 gaceta_numero: 36494
 gaceta_fecha: "2024-03-25"
-gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36494 (2024-03-25)|La Gaceta 36494]]"
+gaceta: "[[11 Normativa/La Gaceta/2024/La Gaceta 36494 (2024-03-25) - Guía de Control Interno, Municipalidades|La Gaceta 36494]]"
 paginas: "A. 1 - 104"
 sumario: "Acuerdos STLCC No. 001-SG-2023,004-SG-2023"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20240325-36494/download"
@@ -21,7 +21,7 @@ huella: "de5c763c00ae53ce"
 | Tipo de acto | Acuerdo |
 | Número | 001-SG-2023 |
 | Emisor | SECRETARÍA DE TRANSPARENCIA Y LUCHA CONTRA LA CORRUPCIÓN |
-| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36494 (2024-03-25)\|La Gaceta 36494]] del 2024-03-25 |
+| Publicado en | [[11 Normativa/La Gaceta/2024/La Gaceta 36494 (2024-03-25) - Guía de Control Interno, Municipalidades\|La Gaceta 36494]] del 2024-03-25 |
 | Páginas | A. 1 - 104 |
 | Según el sumario de La Gaceta | Acuerdos STLCC No. 001-SG-2023,004-SG-2023 |
 

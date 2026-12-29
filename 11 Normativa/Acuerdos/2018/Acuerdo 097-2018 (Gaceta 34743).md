@@ -6,7 +6,7 @@ titulo: "ACUERDO MINISTERIAL No. 097-2018"
 emisor: "Secretaría de Desarrollo Económico"
 gaceta_numero: 34743
 gaceta_fecha: "2018-09-12"
-gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34743 (2018-09-12)|La Gaceta 34743]]"
+gaceta: "[[11 Normativa/La Gaceta/2018/La Gaceta 34743 (2018-09-12) - Reforma Decreto 36-2018, sesiones +7|La Gaceta 34743]]"
 paginas: "A. 8 - 12"
 sumario: "Acuerdo Ministerial No. 097-2018"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20180912-34743/download"
@@ -21,7 +21,7 @@ huella: "3bd9d3a10fe7f24c"
 | Tipo de acto | Acuerdo |
 | Número | 097-2018 |
 | Emisor | Secretaría de Desarrollo Económico |
-| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34743 (2018-09-12)\|La Gaceta 34743]] del 2018-09-12 |
+| Publicado en | [[11 Normativa/La Gaceta/2018/La Gaceta 34743 (2018-09-12) - Reforma Decreto 36-2018, sesiones +7\|La Gaceta 34743]] del 2018-09-12 |
 | Páginas | A. 8 - 12 |
 | Según el sumario de La Gaceta | Acuerdo Ministerial No. 097-2018 |
 

@@ -6,7 +6,7 @@ titulo: "CERTIFICACIÓN"
 emisor: "No consta en la fuente"
 gaceta_numero: 32690
 gaceta_fecha: "2011-12-09"
-gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32690 (2011-12-09)|La Gaceta 32690]]"
+gaceta: "[[11 Normativa/La Gaceta/2011/La Gaceta 32690 (2011-12-09) - Sistema de Monitoreo de Educación +1|La Gaceta 32690]]"
 paginas: "A. 2 - 4"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20111209-32690/download"
@@ -21,7 +21,7 @@ huella: "6be9f92fef710184"
 | Tipo de acto | Certificación |
 | Número | No consta en la fuente |
 | Emisor | No consta en la fuente |
-| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32690 (2011-12-09)\|La Gaceta 32690]] del 2011-12-09 |
+| Publicado en | [[11 Normativa/La Gaceta/2011/La Gaceta 32690 (2011-12-09) - Sistema de Monitoreo de Educación +1\|La Gaceta 32690]] del 2011-12-09 |
 | Páginas | A. 2 - 4 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

@@ -6,7 +6,7 @@ titulo: "DECRETO No. 406-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33373
 gaceta_fecha: "2014-03-07"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33373 (2014-03-07)|La Gaceta 33373]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33373 (2014-03-07) - Ley Clasificación de Documentos Públicos +4|La Gaceta 33373]]"
 paginas: "A. 8 - 9"
 sumario: "No consta en la fuente"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140307-33373/download"
@@ -21,7 +21,7 @@ huella: "6ec42bef4d0f7884"
 | Tipo de acto | Decreto |
 | Número | 406-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33373 (2014-03-07)\|La Gaceta 33373]] del 2014-03-07 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33373 (2014-03-07) - Ley Clasificación de Documentos Públicos +4\|La Gaceta 33373]] del 2014-03-07 |
 | Páginas | A. 8 - 9 |
 | Según el sumario de La Gaceta | No consta en la fuente |
 

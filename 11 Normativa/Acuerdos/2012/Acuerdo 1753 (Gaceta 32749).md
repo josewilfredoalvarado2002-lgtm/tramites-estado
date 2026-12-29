@@ -6,7 +6,7 @@ titulo: "ACUERDO NÚMERO 1753"
 emisor: "Secretaría de Finanzas"
 gaceta_numero: 32749
 gaceta_fecha: "2012-02-16"
-gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32749 (2012-02-16)|La Gaceta 32749]]"
+gaceta: "[[11 Normativa/La Gaceta/2012/La Gaceta 32749 (2012-02-16) - Convenios Educación, INPREMA y Finanzas +4|La Gaceta 32749]]"
 paginas: "A. 4"
 sumario: "Acuerdos Ejecutivos Nos.: 1676-2011, 1692-2011, 1718 y Acuerdo número 1753"
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20120216-32750/download"
@@ -21,7 +21,7 @@ huella: "6b989b686c01b05a"
 | Tipo de acto | Acuerdo |
 | Número | 1753 |
 | Emisor | Secretaría de Finanzas |
-| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32749 (2012-02-16)\|La Gaceta 32749]] del 2012-02-16 |
+| Publicado en | [[11 Normativa/La Gaceta/2012/La Gaceta 32749 (2012-02-16) - Convenios Educación, INPREMA y Finanzas +4\|La Gaceta 32749]] del 2012-02-16 |
 | Páginas | A. 4 |
 | Según el sumario de La Gaceta | Acuerdos Ejecutivos Nos.: 1676-2011, 1692-2011, 1718 y Acuerdo número 1753 |
 

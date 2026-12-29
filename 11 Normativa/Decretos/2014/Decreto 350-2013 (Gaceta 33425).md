@@ -6,7 +6,7 @@ titulo: "DECRETO No. 350-2013"
 emisor: "Poder Legislativo"
 gaceta_numero: 33425
 gaceta_fecha: "2014-05-13"
-gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33425 (2014-05-13)|La Gaceta 33425]]"
+gaceta: "[[11 Normativa/La Gaceta/2014/La Gaceta 33425 (2014-05-13) - Reforma Ley de Fondos de Garantía Recíproca +2|La Gaceta 33425]]"
 paginas: "A. 2 - 3"
 sumario: "350-2013 Decreta: Autorizar a la Municipalidad de El Progreso, departamento de Yoro, para suscribir la prórroga por un período de siete (7) años a partir del 25 de enero del año 2014, sin perjuicio de su prórroga por acuerdo entre las partes."
 url_pdf: "https://enag.gob.hn/index.php/gaceta-digital/20140513-33425/download"
@@ -21,7 +21,7 @@ huella: "2a195fb9068785ec"
 | Tipo de acto | Decreto |
 | Número | 350-2013 |
 | Emisor | Poder Legislativo |
-| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33425 (2014-05-13)\|La Gaceta 33425]] del 2014-05-13 |
+| Publicado en | [[11 Normativa/La Gaceta/2014/La Gaceta 33425 (2014-05-13) - Reforma Ley de Fondos de Garantía Recíproca +2\|La Gaceta 33425]] del 2014-05-13 |
 | Páginas | A. 2 - 3 |
 | Según el sumario de La Gaceta | 350-2013 Decreta: Autorizar a la Municipalidad de El Progreso, departamento de Yoro, para suscribir la prórroga por un período de siete (7) años a partir del 25 de enero del año 2014, sin perjuicio de su prórroga por acuerdo entre las partes. |
 
