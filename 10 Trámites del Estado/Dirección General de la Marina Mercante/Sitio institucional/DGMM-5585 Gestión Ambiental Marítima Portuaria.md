@@ -9646,7 +9646,7 @@ A MEM
 - Resolución 387-2019 → no aparece en la colección de La Gaceta de la bóveda
 - Resolución 868-2019 → no aparece en la colección de La Gaceta de la bóveda
 - Acuerdo 118-2019 → no aparece en la colección de La Gaceta de la bóveda
-- Acuerdo 114-2019 → posible: [[Acuerdo 114-2019 (Gaceta 35100)]] (Secretaría de Derechos Humanos); [[Acuerdo 114-2019 (Gaceta 34991)]] (Secretaría de Gobernación, Justicia y Descentralización)
+- Acuerdo 114-2019 → posible: [[Acuerdo 114-2019 (Gaceta 34991)]] (Secretaría de Gobernación, Justicia y Descentralización); [[Acuerdo 114-2019 (Gaceta 35100)]] (Secretaría de Derechos Humanos)
 - Resolución 870-2019 → no aparece en la colección de La Gaceta de la bóveda
 - Decreto Ejecutivo PCM-009-2018 → [[Decreto PCM-009-2018 (Gaceta 34600)]] (La Gaceta del 2018-03-23; emisor: Poder Ejecutivo)
 <!-- normas:fin -->

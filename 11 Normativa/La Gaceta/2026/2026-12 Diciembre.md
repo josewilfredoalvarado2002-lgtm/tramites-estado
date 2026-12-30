@@ -8,8 +8,10 @@ tipo: "normativa_mes"
 
 | Fecha | Edición | Actos de la Sección A |
 | --- | --- | --- |
+| 2026-12-29 | [[11 Normativa/La Gaceta/2026/La Gaceta 37332 (2026-12-29) - Tema por revisar\|La Gaceta 37332]] | 3 |
 | 2026-12-28 | [[11 Normativa/La Gaceta/2026/La Gaceta 37331 (2026-12-28) - Subsidio a gasolina y diésel +18\|La Gaceta 37331]] | 19 |
 | 2026-12-26 | [[11 Normativa/La Gaceta/2026/La Gaceta 37330 (2026-12-26) - Compra de vehículo, Dolores Merendón +1\|La Gaceta 37330]] | 2 |
+| 2026-12-24 | [[11 Normativa/La Gaceta/2026/La Gaceta 37329 (2026-12-24) - Tema por revisar\|La Gaceta 37329]] | 3 |
 | 2026-12-23 | [[11 Normativa/La Gaceta/2026/La Gaceta 37328 (2026-12-23) - Ascensos en la Policía Nacional (3)\|La Gaceta 37328]] | 3 |
 | 2026-12-22 | [[11 Normativa/La Gaceta/2026/La Gaceta 37327 (2026-12-22) - Presupuesto General 2027\|La Gaceta 37327]] | 1 |
 | 2026-12-21 | [[11 Normativa/La Gaceta/2026/La Gaceta 37326 (2026-12-21) - Reforma Reglamento de Tarifas, CREE +4\|La Gaceta 37326]] | 5 |

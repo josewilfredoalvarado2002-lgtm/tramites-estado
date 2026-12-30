@@ -99,6 +99,14 @@ Tegucigalpa Municipio del Distrito Central a los del mes del año .
 
 - Ficha: https://amdc.hn/gerencia-de-gestion-ambiental/
 - Fecha y hora de extracción: 2026-12-30 02:28 (hora de Honduras, UTC-6)
+
+<!-- normas:inicio -->
+## Normas citadas
+
+> [!info] Decretos, acuerdos y resoluciones que menciona el texto de arriba, buscados por número entre los actos de La Gaceta que están en la bóveda (publicados desde 2011). «Posible» quiere decir que el número coincide pero no se pudo confirmar que lo haya emitido esta institución: revisalo antes de usarlo.
+
+- Decreto 181-2007 → anterior a 2011: no está en la colección de La Gaceta de la bóveda
+<!-- normas:fin -->
 <!-- portal:fin -->
 
 ## Notas propias

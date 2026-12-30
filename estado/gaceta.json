@@ -83117,6 +83117,23 @@
    "tamano": "7.26 MB",
    "version": 2
   },
+  "37329": {
+   "actos": 3,
+   "extraido": "2026-12-30",
+   "fecha": "2026-12-24",
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 393-2026 (Gaceta 37329).md",
+    "11 Normativa/Decretos/2026/Decreto 399-2026 (Gaceta 37329).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo DM-DIGER-010-2026 (Gaceta 37329).md"
+   ],
+   "paginas": 28,
+   "paginas_a": 12,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37329 (2026-12-24) - Tema por revisar.md",
+   "tamano": "2.8 MB",
+   "version": 2
+  },
   "37330": {
    "actos": 2,
    "cotejo": "cotejada",
@@ -83165,6 +83182,23 @@
    "resultado": "ok",
    "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37331 (2026-12-28) - Subsidio a gasolina y diésel +18.md",
    "tamano": "4.65 MB",
+   "version": 2
+  },
+  "37332": {
+   "actos": 3,
+   "extraido": "2026-12-30",
+   "fecha": "2026-12-29",
+   "notas": [
+    "11 Normativa/Decretos/2026/Decreto 290-2026 (Gaceta 37332).md",
+    "11 Normativa/Decretos/2026/Decreto 313-2026 (Gaceta 37332).md",
+    "11 Normativa/Acuerdos/2026/Acuerdo CREE-136-2026 (Gaceta 37332).md"
+   ],
+   "paginas": 140,
+   "paginas_a": 120,
+   "paginas_sin_texto": 0,
+   "resultado": "ok",
+   "ruta": "11 Normativa/La Gaceta/2026/La Gaceta 37332 (2026-12-29) - Tema por revisar.md",
+   "tamano": "2.91 MB",
    "version": 2
   }
  },
@@ -83359,6 +83393,6 @@
   "2026-09",
   "2026-10"
  ],
- "ultima_corrida": "2026-12-29 10:40",
+ "ultima_corrida": "2026-12-30 11:01",
  "version": 1
 }
